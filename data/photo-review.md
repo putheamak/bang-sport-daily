@@ -34,16 +34,6 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 
 ---
 
-## 📝 DRAFT · From Stevenage to Seven World Titles: The Life Story of Lewis Hamilton
-`2026-11-29-athl-eeaef7` · 2026-11-29
-
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Ron_Dennis_2016_Goodwood_Festival_of_Speed.jpg/1280px-Ron_Dennis_2016_Goodwood_Festival_of_Speed.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **Ron Dennis**<br>2016 · CC BY-SA 2.0 · [source](https://commons.wikimedia.org/wiki/File:Ron_Dennis_2016_Goodwood_Festival_of_Speed.jpg)<br>AI sees: _Ron Dennis smiling at an outdoor event_
-<br clear="left">
-
----
-
 ## 📝 DRAFT · From High School Cut to Global Icon: The Life and Legacy of Michael Jordan
 `2026-11-27-athl-5e9dcf` · 2026-11-27
 
