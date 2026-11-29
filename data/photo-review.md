@@ -1,6 +1,6 @@
 # Photo review — 2026-11-29
 
-Drafts and stories published in the last 3 days. **🔴 wrong: 2 · 🟠 to look at: 1**
+Drafts and stories published in the last 3 days. **🔴 wrong: 1 · 🟠 to look at: 1**
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
@@ -9,22 +9,17 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 
 <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Victor_Wembanyama_San_Antonio_Spurs_2024.jpg/1280px-Victor_Wembanyama_San_Antonio_Spurs_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
 
-**1. 🟢 OK** · cover<br>Caption: **Victor Wembanyama**<br>2024 · CC BY 4.0 · [source](https://commons.wikimedia.org/wiki/File:Victor_Wembanyama_San_Antonio_Spurs_2024.jpg)<br>AI sees: _Victor Wembanyama wearing a San Antonio Spurs jersey_
-<br clear="left">
-
-<img src="https://upload.wikimedia.org/wikipedia/commons/c/c7/Stephon_Castle_in_2026_Western_Conference_Finals_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
-
-**2. 🔴 WRONG**<br>Caption: **Stephon Castle**<br>2026 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Stephon_Castle_in_2026_Western_Conference_Finals_(cropped).jpg)<br>AI sees: _Dejounte Murray playing for the San Antonio Spurs_<br>Why: The photo shows former Spurs player Dejounte Murray wearing jersey number 5, not Stephon Castle.
+**1. 🟢 OK** · cover<br>Caption: **Victor Wembanyama of the San Antonio Spurs**<br>2024 · CC BY 4.0 · [source](https://commons.wikimedia.org/wiki/File:Victor_Wembanyama_San_Antonio_Spurs_2024.jpg)
 <br clear="left">
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/b/be/Luka_Don%C4%8Di%C4%87_and_Marines%2C_2026_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
 
-**3. 🟢 OK**<br>Caption: **Luka Dončić**<br>2026 · Public domain · [source](https://commons.wikimedia.org/wiki/File:Luka_Don%C4%8Di%C4%87_and_Marines,_2026_(cropped).jpg)<br>AI sees: _Luka Dončić wearing a Jordan baseball cap and white shirt_
+**2. 🟢 OK**<br>Caption: **Luka Dončić of the Los Angeles Lakers**<br>2026 · Public domain · [source](https://commons.wikimedia.org/wiki/File:Luka_Don%C4%8Di%C4%87_and_Marines,_2026_(cropped).jpg)
 <br clear="left">
 
 <img src="../docs/photos/card-2026-11-29-news-d42b7a.png" width="240" align="left" hspace="10">
 
-**4. 🟢 our score card**<br>Caption: **San Antonio Spurs 99 - 96 Los Angeles Lakers · NBA Cup**<br>2026 · Own work
+**3. 🟢 our score card**<br>Caption: **San Antonio Spurs 99 - 96 Los Angeles Lakers · NBA Cup**<br>2026 · Own work
 <br clear="left">
 
 ---

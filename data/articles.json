@@ -434,40 +434,16 @@
         "width": 1200,
         "height": 1600,
         "year": 2024,
-        "subject": "Victor Wembanyama",
-        "asked": "Victor Wembanyama",
-        "page_title": "Victor Wembanyama",
+        "subject": "Victor Wembanyama of the San Antonio Spurs",
+        "editor": true,
         "check": {
           "v": 2,
-          "key": "https://commons.wikimedia.org/wiki/file:victor_wembanyama_san_antonio_spurs_2024.jpg|Victor Wembanyama",
+          "key": "https://commons.wikimedia.org/wiki/file:victor_wembanyama_san_antonio_spurs_2024.jpg|Victor Wembanyama of the San Antonio Spurs",
           "verdict": "ok",
           "flags": [],
-          "shows": "Victor Wembanyama wearing a San Antonio Spurs jersey",
-          "reason": "The photo clearly shows basketball player Victor Wembanyama in his San Antonio Spurs uniform.",
-          "by": "ai"
-        }
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Stephon_Castle_in_2026_Western_Conference_Finals_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "page": "https://commons.wikimedia.org/wiki/File:Stephon_Castle_in_2026_Western_Conference_Finals_(cropped).jpg",
-        "artist": "Petsbikes",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "description": "Stephon Castle in 2026 Western Conference Finals",
-        "width": 1200,
-        "height": 1601,
-        "year": 2026,
-        "subject": "Stephon Castle",
-        "asked": "Stephon Castle",
-        "page_title": "Stephon Castle",
-        "check": {
-          "v": 2,
-          "key": "https://commons.wikimedia.org/wiki/file:stephon_castle_in_2026_western_conference_finals_(cropped).jpg|Stephon Castle",
-          "verdict": "wrong",
-          "flags": [],
-          "shows": "Dejounte Murray playing for the San Antonio Spurs",
-          "reason": "The photo shows former Spurs player Dejounte Murray wearing jersey number 5, not Stephon Castle.",
-          "by": "ai"
+          "shows": "",
+          "reason": "",
+          "by": "editor"
         }
       },
       {
@@ -480,17 +456,16 @@
         "width": 1200,
         "height": 1636,
         "year": 2026,
-        "subject": "Luka Dončić",
-        "asked": "Luka Dončić",
-        "page_title": "Luka Dončić",
+        "subject": "Luka Dončić of the Los Angeles Lakers",
+        "editor": true,
         "check": {
           "v": 2,
-          "key": "https://commons.wikimedia.org/wiki/file:luka_don%c4%8di%c4%87_and_marines,_2026_(cropped).jpg|Luka Dončić",
+          "key": "https://commons.wikimedia.org/wiki/file:luka_don%c4%8di%c4%87_and_marines,_2026_(cropped).jpg|Luka Dončić of the Los Angeles Lakers",
           "verdict": "ok",
           "flags": [],
-          "shows": "Luka Dončić wearing a Jordan baseball cap and white shirt",
-          "reason": "The photo clearly shows NBA basketball player Luka Dončić.",
-          "by": "ai"
+          "shows": "",
+          "reason": "",
+          "by": "editor"
         }
       },
       {
@@ -509,18 +484,14 @@
     ],
     "standards": [
       {
-        "level": "BLOCK",
-        "area": "photos",
-        "msg": "Photo 2 captioned 'Stephon Castle' looks WRONG (shows Dejounte Murray playing for the San Antonio Spurs; The photo shows former Spurs player Dejounte Murray wearing jersey number 5, not Stephon Castle.). Replace or remove it in photos.yaml — see data/photo-review.md"
-      },
-      {
         "level": "WARN",
         "area": "sources",
         "msg": "No major or official outlet among the sources (e.g. BBC, Reuters, AP, ESPN, the Guardian, FIFA/UEFA/AFC, the club or federation)"
       }
     ],
     "updated_at": "2026-11-29T13:36:10+07:00",
-    "translated_at": "2026-11-29T13:36:10+07:00"
+    "translated_at": "2026-11-29T13:36:10+07:00",
+    "photos_override": "{\"mode\": \"replace\", \"photos\": [{\"caption\": \"Victor Wembanyama of the San Antonio Spurs\", \"commons\": \"File:Victor_Wembanyama_San_Antonio_Spurs_2024.jpg\"}, {\"caption\": \"Luka Dončić of the Los Angeles Lakers\", \"commons\": \"File:Luka_Dončić_and_Marines,_2026_(cropped).jpg\"}]}"
   },
   {
     "id": "2026-11-28-news-fb6895",
