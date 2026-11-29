@@ -1,72 +1,75 @@
-2026-11-29 17:42:09,611 INFO BBC Sport                         43 items
-2026-11-29 17:42:09,715 INFO The Guardian Sport                24 items
-2026-11-29 17:42:09,756 INFO ESPN                              30 items
-2026-11-29 17:42:09,817 INFO Sky Sports                        20 items
-2026-11-29 17:42:15,404 WARNING Feed unreadable Google News – Sports (EN): <unknown>:2:252: not well-formed (invalid token)
-2026-11-29 17:42:23,190 WARNING Feed unreadable Google News – 体育 (ZH): <unknown>:2:252: not well-formed (invalid token)
-2026-11-29 17:42:29,129 WARNING Feed unreadable Google News – Спорт (RU): <unknown>:2:252: not well-formed (invalid token)
-2026-11-29 17:42:29,785 INFO Championat                        30 items
-2026-11-29 17:42:30,214 INFO Sports.ru                         18 items
-2026-11-29 17:42:31,054 INFO Спорт-Экспресс                   443 items
-2026-11-29 17:42:32,202 INFO РИА Новости Спорт                 20 items
-2026-11-29 17:42:32,492 INFO 中国新闻网 体育                          28 items
-2026-11-29 17:42:38,878 WARNING Feed unreadable Google News – Cambodia sport: <unknown>:2:252: not well-formed (invalid token)
-2026-11-29 17:42:46,540 WARNING Feed unreadable Google News – Southeast Asia sport: <unknown>:2:252: not well-formed (invalid token)
-2026-11-29 17:42:55,015 WARNING Feed unreadable Google News – Combat promotions: <unknown>:2:252: not well-formed (invalid token)
-2026-11-29 17:43:02,952 WARNING Feed unreadable Google News – Boxing: <unknown>:2:252: not well-formed (invalid token)
-2026-11-29 17:43:09,063 WARNING Feed unreadable Google News – Kun Khmer: <unknown>:2:252: not well-formed (invalid token)
-2026-11-29 17:43:18,278 WARNING Feed unreadable Google News – គុនខ្មែរ (Khmer): <unknown>:2:252: not well-formed (invalid token)
-2026-11-29 17:43:27,999 WARNING Feed unreadable Google News – Единоборства (RU): <unknown>:2:252: not well-formed (invalid token)
-2026-11-29 17:43:36,483 WARNING Feed unreadable Google News – 格斗 (ZH): <unknown>:2:252: not well-formed (invalid token)
-2026-11-29 17:43:36,545 INFO MMA Fighting                      10 items
-2026-11-29 17:43:44,763 WARNING Feed unreadable Google News – Khmer Times sport: <unknown>:2:252: not well-formed (invalid token)
-2026-11-29 17:43:45,250 INFO BBC Sport – Tennis                 4 items
-2026-11-29 17:43:45,386 INFO BBC Sport – Formula 1              3 items
-2026-11-29 17:43:45,493 INFO BBC Sport – Cricket                4 items
-2026-11-29 17:43:45,610 INFO BBC Sport – Boxing                 2 items
-2026-11-29 17:43:45,770 INFO BBC Sport – Athletics              0 items
-2026-11-29 17:43:45,812 INFO The Guardian – Tennis              1 items
-2026-11-29 17:43:46,151 INFO The Guardian – Formula 1           3 items
-2026-11-29 17:43:46,191 INFO The Guardian – Cricket             3 items
-2026-11-29 17:43:46,244 INFO Sherdog                            0 items
-2026-11-29 17:43:46,298 INFO Sky Sports – Football             19 items
-2026-11-29 17:43:46,885 INFO Чемпионат – Теннис                31 items
-2026-11-29 17:43:47,474 INFO Чемпионат – Хоккей                30 items
-2026-11-29 17:43:47,538 INFO MMA Fighting – latest             10 items
-2026-11-29 17:43:47,591 INFO BBC Sport – Football              40 items
-2026-11-29 17:43:47,690 INFO The Guardian – Football           18 items
-2026-11-29 17:43:48,613 INFO Yahoo Sports – Soccer             50 items
-2026-11-29 17:43:48,897 INFO Yahoo Sports – MMA                33 items
-2026-11-29 17:43:49,358 INFO Yahoo Sports – Tennis             48 items
-2026-11-29 17:43:49,633 INFO Yahoo Sports – NBA                46 items
-2026-11-29 17:43:49,780 INFO The Independent – Sport           39 items
-2026-11-29 17:43:59,382 WARNING Feed unreadable Google News – Tennis: <unknown>:2:252: not well-formed (invalid token)
-2026-11-29 17:44:09,002 WARNING Feed unreadable Google News – Basketball: <unknown>:2:252: not well-formed (invalid token)
-2026-11-29 17:44:14,647 WARNING Feed unreadable Google News – Motorsport: <unknown>:2:252: not well-formed (invalid token)
-2026-11-29 17:44:21,817 WARNING Feed unreadable Google News – Badminton, athletics, table tennis: <unknown>:2:252: not well-formed (invalid token)
-2026-11-29 17:44:29,409 WARNING Feed unreadable Google News – Cricket: <unknown>:2:252: not well-formed (invalid token)
-2026-11-29 17:44:39,165 WARNING Feed unreadable Google News – 网球与篮球 (ZH): <unknown>:2:252: not well-formed (invalid token)
-2026-11-29 17:44:48,888 WARNING Feed unreadable Google News – 羽毛球与乒乓 (ZH): <unknown>:2:252: not well-formed (invalid token)
-2026-11-29 17:44:55,357 WARNING Feed unreadable Google News – Теннис и баскетбол (RU): <unknown>:2:252: not well-formed (invalid token)
-2026-11-29 17:45:05,037 WARNING Feed unreadable Google News – Формула-1 и биатлон (RU): <unknown>:2:252: not well-formed (invalid token)
-2026-11-29 17:45:05,908 INFO Candidate stories after clustering: 874
-2026-11-29 17:45:06,986 INFO Trending skipped (not our audience): NFL week 12: Falcons v Vikings, Ravens v Texans, Saints v Bengals, and more – live
-2026-11-29 17:45:06,986 INFO Trending skipped (not our audience): Rodgers has no suitors as sources break down QB's messy split with Steelers
-2026-11-29 17:45:08,062 INFO Trending skipped (not our audience): NFL week 12: Falcons v Vikings, Ravens v Texans, Saints v Bengals, and more – live
-2026-11-29 17:45:08,062 INFO Trending skipped (not our audience): Rodgers has no suitors as sources break down QB's messy split with Steelers
-2026-11-29 17:45:08,414 INFO Trending skipped (not our audience): NFL week 12: Falcons v Vikings, Ravens v Texans, Saints v Bengals, and more – live
-2026-11-29 17:45:08,414 INFO Trending skipped (not our audience): Rodgers has no suitors as sources break down QB's messy split with Steelers
-2026-11-29 17:45:08,764 INFO Trending skipped (not our audience): NFL week 12: Falcons v Vikings, Ravens v Texans, Saints v Bengals, and more – live
-2026-11-29 17:45:08,764 INFO Trending skipped (not our audience): Rodgers has no suitors as sources break down QB's messy split with Steelers
-2026-11-29 17:45:11,042 INFO Gemini models available: 26 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
-2026-11-29 17:45:22,593 INFO Talking Points: 28 new own headlines
-2026-11-29 17:45:22,593 INFO Talking points: 5 stories (not sent now: due=False quiet=True)
-2026-11-29 17:45:22,593 INFO   1. [en 6 outlets, heat 16.1] Who had a game to forget? - player ratings for Everton v Liverpool
-2026-11-29 17:45:22,593 INFO   2. [en 5 outlets, heat 14.3] Arsenal v Manchester City: Premier League – live
-2026-11-29 17:45:22,593 INFO   3. [ru 4 outlets, heat 12.3] Музетти обыграл Ходара в первом матче финала Кубка Дэвиса
-2026-11-29 17:45:22,593 INFO   4. [en 4 outlets, heat 11.9] Qatar Grand Prix: F1 world champion Kimi Antonelli wins 10th race of season – live
-2026-11-29 17:45:22,593 INFO   5. [ru 4 outlets, heat 11.5] Расселл потерял поул, Антонелли первый в Гран-при Катара
-2026-11-29 17:45:22,593 INFO   C1. [en 2 outlets, heat 7.0] Matt Brown offers advice to Navajo Stirling amid calls for him to fight Carlos Ulberg next
-2026-11-29 17:45:22,593 INFO   C2. [en 2 outlets, heat 6.9] Artem Lobov blames Khabib Nurmagomedov for escalating infamous confrontation: ‘He came back with 10 
-2026-11-29 17:45:22,593 INFO   C3. [en 2 outlets, heat 6.1] Henry Cejudo vs. Arman Tsarukyan headlines RAF 17
-2026-11-29 17:45:22,600 INFO Gemini today (2026-11-29, Pacific): gemini-3.8-flash 61 ok / 0 failed (121,018 in / 133,757 out tokens) · estimated cost if billed: US$0.592
+2026-11-29 18:18:28,301 INFO BBC Sport                         44 items
+2026-11-29 18:18:28,433 INFO The Guardian Sport                24 items
+2026-11-29 18:18:28,488 INFO ESPN                               0 items
+2026-11-29 18:18:28,679 INFO Sky Sports                        20 items
+2026-11-29 18:18:28,998 INFO Google News – Sports (EN)         58 items
+2026-11-29 18:18:29,540 INFO Google News – 体育 (ZH)             45 items
+2026-11-29 18:18:30,516 INFO Google News – Спорт (RU)          42 items
+2026-11-29 18:18:31,235 INFO Championat                        31 items
+2026-11-29 18:18:32,224 INFO Sports.ru                         18 items
+2026-11-29 18:18:33,612 INFO Спорт-Экспресс                   446 items
+2026-11-29 18:18:34,348 INFO РИА Новости Спорт                 20 items
+2026-11-29 18:18:35,128 INFO 中国新闻网 体育                          28 items
+2026-11-29 18:18:35,582 INFO Google News – Cambodia sport      18 items
+2026-11-29 18:18:36,073 INFO Google News – Southeast Asia sport  46 items
+2026-11-29 18:18:36,617 INFO Google News – Combat promotions   84 items
+2026-11-29 18:18:37,065 INFO Google News – Boxing              43 items
+2026-11-29 18:18:37,293 INFO Google News – Kun Khmer            1 items
+2026-11-29 18:18:37,515 INFO Google News – គុនខ្មែរ (Khmer)     0 items
+2026-11-29 18:18:38,159 INFO Google News – Единоборства (RU)   97 items
+2026-11-29 18:18:38,457 INFO Google News – 格斗 (ZH)             18 items
+2026-11-29 18:18:38,642 INFO MMA Fighting                      10 items
+2026-11-29 18:18:38,898 INFO Google News – Khmer Times sport   13 items
+2026-11-29 18:18:39,112 INFO BBC Sport – Tennis                 5 items
+2026-11-29 18:18:39,377 INFO BBC Sport – Formula 1              3 items
+2026-11-29 18:18:39,712 INFO BBC Sport – Cricket                4 items
+2026-11-29 18:18:39,992 INFO BBC Sport – Boxing                 2 items
+2026-11-29 18:18:40,309 INFO BBC Sport – Athletics              0 items
+2026-11-29 18:18:40,364 INFO The Guardian – Tennis              1 items
+2026-11-29 18:18:40,742 INFO The Guardian – Formula 1           4 items
+2026-11-29 18:18:41,120 INFO The Guardian – Cricket             3 items
+2026-11-29 18:18:41,232 INFO Sherdog                            0 items
+2026-11-29 18:18:41,296 INFO Sky Sports – Football             19 items
+2026-11-29 18:18:41,982 INFO Чемпионат – Теннис                31 items
+2026-11-29 18:18:42,531 INFO Чемпионат – Хоккей                30 items
+2026-11-29 18:18:42,594 INFO MMA Fighting – latest             10 items
+2026-11-29 18:18:42,776 INFO BBC Sport – Football              40 items
+2026-11-29 18:18:42,902 INFO The Guardian – Football           18 items
+2026-11-29 18:18:43,594 INFO Yahoo Sports – Soccer             50 items
+2026-11-29 18:18:44,170 INFO Yahoo Sports – MMA                34 items
+2026-11-29 18:18:44,753 INFO Yahoo Sports – Tennis             48 items
+2026-11-29 18:18:45,513 INFO Yahoo Sports – NBA                46 items
+2026-11-29 18:18:45,708 INFO The Independent – Sport           37 items
+2026-11-29 18:18:46,319 INFO Google News – Tennis              92 items
+2026-11-29 18:18:46,809 INFO Google News – Basketball          86 items
+2026-11-29 18:18:47,402 INFO Google News – Motorsport          97 items
+2026-11-29 18:18:47,968 INFO Google News – Badminton, athletics, table tennis  79 items
+2026-11-29 18:18:48,470 INFO Google News – Cricket             97 items
+2026-11-29 18:18:48,983 INFO Google News – 网球与篮球 (ZH)          81 items
+2026-11-29 18:18:49,386 INFO Google News – 羽毛球与乒乓 (ZH)         77 items
+2026-11-29 18:18:49,880 INFO Google News – Теннис и баскетбол (RU) 100 items
+2026-11-29 18:18:50,448 INFO Google News – Формула-1 и биатлон (RU)  88 items
+2026-11-29 18:18:53,128 INFO Candidate stories after clustering: 1727
+2026-11-29 18:18:56,589 INFO Trending skipped (not our audience): Polymarket Promo Code TIMES | $25 Bonus for NFL, NBA, NCAAF & more (Nov. 29)
+2026-11-29 18:18:56,591 INFO Trending skipped (not our audience): Table tennis titans clash in divisional finals
+2026-11-29 18:18:56,592 INFO Trending skipped (not our audience): Kalshi promo code “OREGONLIVE55” updates $55 bonus for NFL and NBA this Sunday
+2026-11-29 18:18:56,593 INFO Trending skipped (not our audience): No. 25 Ohio State routs Michigan 45-0 as Jeremiah Smith sets Big Ten touchdown record
+2026-11-29 18:18:56,596 INFO Trending skipped (not our audience): Week 12 Fantasy Football Start 'Em, Sit 'Em: Lineup advice from Justin Boone
+2026-11-29 18:18:56,600 INFO Trending skipped (politics): «Мирре подходит прозвище Дива». Путинцева — о конфликте Пегулы и Андреевой
+2026-11-29 18:18:56,601 INFO Trending skipped (not our audience): Aaron Rodgers Leaking McCarthy Info Reportedly Was Proposed by Steelers Teammate Before Mc
+2026-11-29 18:18:56,604 INFO Trending skipped (clickbait): Сразу две сенсации в масс-стартах на Кубке Содружества: Метеля и Домичек удивили!
+2026-11-29 18:18:56,605 INFO Trending skipped (not our audience): Tua Tagovailoa released by Falcons after just three passes thrown for Atlanta
+2026-11-29 18:19:01,097 INFO Gemini models available: 26 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
+2026-11-29 18:19:10,609 INFO Talking Points: 15 new own headlines
+2026-11-29 18:19:10,609 INFO Talking points: 5 stories (not sent now: due=False quiet=True)
+2026-11-29 18:19:10,609 INFO   1. [en 29 outlets, heat 65.2] Italy Davis Cup Finals Tennis
+2026-11-29 18:19:10,609 INFO   2. [en 21 outlets, heat 46.1] England hold off mighty Marsh in T20 thriller to seal series against Australia
+2026-11-29 18:19:10,609 INFO   3. [en 19 outlets, heat 43.4] Antonelli wins in Qatar after offering victory to Russell
+2026-11-29 18:19:10,609 INFO   4. [ru 13 outlets, heat 29.0] Терещенко победила в масс-старте 1 этапа Кубка Содружества в Ханты-Мансийске
+2026-11-29 18:19:10,609 INFO   5. [ru 10 outlets, heat 24.0] Антонелли стал победителем Гран-при Катара «Формулы-1», Расселл — второй
+2026-11-29 18:19:10,609 INFO   C1. [ru 7 outlets, heat 17.8] Карина Ибрагимова стала первой финалисткой Кубка мира по боксу от сборной Казахстана
+2026-11-29 18:19:10,609 INFO   C2. [en 7 outlets, heat 17.6] Agit Kabayel retains WBC World Heavyweight title in BIZARRE finish!
+2026-11-29 18:19:10,609 INFO   C3. [en 6 outlets, heat 14.9] Arman Tsarukyan Adds Another Former UFC Champion to His RAF Resume With Quick Anthony Pettis Win
+2026-11-29 18:19:10,609 INFO   C4. [en 5 outlets, heat 13.0] Kabayel makes quick work of Hysa to retain WBC heavyweight belt
+2026-11-29 18:19:10,609 INFO   C5. [en 5 outlets, heat 12.9] Matt Brown offers advice to Navajo Stirling amid calls for him to fight Carlos Ulberg next
+2026-11-29 18:19:10,618 INFO Gemini today (2026-11-29, Pacific): gemini-3.8-flash 61 ok / 0 failed (119,811 in / 133,436 out tokens) · estimated cost if billed: US$0.590
