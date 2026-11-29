@@ -79,6 +79,21 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 
 ---
 
+## 📝 DRAFT · Agit Kabayel Retains WBC Heavyweight Belt After Bizarre Second-Round Stoppage
+`2026-11-29-news-017517` · 2026-11-29
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Merkur-Spiel-Arena.jpg/1280px-Merkur-Spiel-Arena.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**1. 🟢 OK** · cover<br>Caption: **Merkur Spiel-Arena**<br>2021 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Merkur-Spiel-Arena.jpg)<br>AI sees: _aerial view of the Merkur Spiel-Arena stadium_
+<br clear="left">
+
+<img src="../docs/photos/card-2026-11-29-news-017517.png" width="240" align="left" hspace="10">
+
+**2. 🟢 our score card**<br>Caption: **Agit Kabayel def. Nelson Hysa · TKO (corner stoppage) · Round 2 · 2:42 · Queensberry: Kabayel vs Hysa**<br>2026 · Own work
+<br clear="left">
+
+---
+
 ## 📝 DRAFT · From Rejected Gymnast to Pole Vault Royalty: The Life of Yelena Isinbayeva
 `2026-11-29-athl-a01ba7` · 2026-11-29
 

@@ -4,10 +4,10 @@
   "no_search": false,
   "usage": {
     "gemini-3.8-flash": {
-      "ok": 26,
+      "ok": 29,
       "fail": 0,
-      "in": 51828,
-      "out": 64748
+      "in": 57728,
+      "out": 72173
     }
   }
 }

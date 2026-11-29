@@ -1,4 +1,13 @@
-2026-11-24 04:01:52,116 WARNING Feed unreadable Google News search: <unknown>:2:252: not well-formed (invalid token)
-2026-11-24 04:01:52,116 WARNING Talking point 407b89e179 skipped: fewer than 2 outlets report this exact story: Баку и Алматы примут турниры UFC в 2027 году
-2026-11-24 04:01:53,392 INFO Website built: 75 published stories, 270 pages
-2026-11-24 04:01:53,392 INFO Explainers written: 0 (0 kept for review)
+2026-11-29 11:49:41,493 INFO Writing explainer 3cb224252a: Agit Kabayel retains WBC World Heavyweight title in BIZZARE finish!
+2026-11-29 11:49:41,493 INFO Writing news (EN) ...
+2026-11-29 11:49:42,866 INFO Gemini models available: 26 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
+2026-11-29 11:50:16,271 INFO Adapting to zh, ru ...
+2026-11-29 11:50:54,633 INFO Looking up photos for 2026-11-29-news-017517: ['Agit Kabayel', 'Nelson Hysa', 'Merkur Spiel-Arena', 'Laurence Cole']
+2026-11-29 11:50:57,945 INFO Photo check Merkur-Spiel-Arena.jpg (Wikimedia Commons, 1900x1265): OK, licence 'CC BY-SA 4.0'
+2026-11-29 11:50:57,945 INFO Photo for 'Merkur Spiel-Arena': Merkur-Spiel-Arena.jpg (Peter Weihs, CC BY-SA 4.0)
+2026-11-29 11:50:59,128 INFO Fight card added to 2026-11-29-news-017517
+2026-11-29 11:51:11,380 INFO Replaced 8 Google News links with the outlets' own links
+2026-11-29 11:51:19,565 INFO Photo check 2026-11-29-news-017517 #1 'Merkur Spiel-Arena': OK
+2026-11-29 11:51:23,463 INFO Website built: 114 published stories, 393 pages
+2026-11-29 11:51:23,464 INFO Explainers written: 1 (1 kept for review)
+2026-11-29 11:51:23,464 INFO Gemini today (2026-11-29, Pacific): gemini-3.8-flash 29 ok / 0 failed (57,728 in / 72,173 out tokens) · estimated cost if billed: US$0.314
