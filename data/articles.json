@@ -5,7 +5,7 @@
     "date": "2026-11-29",
     "created": "2026-11-29T18:50:54+07:00",
     "type": "news",
-    "status": "draft",
+    "status": "published",
     "model": "gemini-3.8-flash",
     "sport": "Boxing",
     "tags": [
@@ -59,7 +59,20 @@
         "url": "https://www.foxsports.com/stories/boxing/agit-kabayel-retains-wbc-heavyweight-title-after-early-injury-to-nelson-hysa"
       }
     ],
-    "published_to": [],
+    "published_to": [
+      {
+        "channel": "telegram-en",
+        "at": "2026-11-29T18:59:44+07:00"
+      },
+      {
+        "channel": "telegram-zh",
+        "at": "2026-11-29T18:59:45+07:00"
+      },
+      {
+        "channel": "telegram-ru",
+        "at": "2026-11-29T18:59:46+07:00"
+      }
+    ],
     "originality": {
       "overlap": 0.0,
       "longest": 0,
@@ -138,7 +151,8 @@
       }
     ],
     "updated_at": "2026-11-29T18:58:26+07:00",
-    "translated_at": "2026-11-29T18:58:26+07:00"
+    "translated_at": "2026-11-29T18:58:26+07:00",
+    "published_at": "2026-11-29T18:59:46+07:00"
   },
   {
     "id": "2026-11-29-athl-a01ba7",
