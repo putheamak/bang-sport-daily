@@ -1,8 +1,9 @@
-# Pictures for the Daily Bulletin test, by script paragraph. Video-safe licences only (CC0, public domain, CC BY);
-# the USWNT and Italy players' Commons photos are CC BY-SA, so those segments use our own graphics.
-1: {commons: "File:Victor_Wembanyama_San_Antonio_Spurs_2024.jpg"}
-3: {graphic: {kind: score, title: "NBA Cup · West Group C", winner: 0, rows: [["San Antonio Spurs", "99"], ["Los Angeles Lakers", "96"]]}}
-4: {commons: "File:Bennie_Boatwright_2026.jpg"}
-5: {graphic: {kind: score, title: "Concacaf W Championship · Quarter-final", winner: 0, rows: [["United States", "8"], ["El Salvador", "0"]]}}
-6: {graphic: {kind: tie, title: "Davis Cup semifinal · Bologna", left: "ITALY", right: "CZECHIA", score: "2-1", note: "Final today: Italy chase a 4th straight title"}}
-7: {graphic: {kind: big, top: "Bang Sport Daily", main: "Full stories", bottom: "bangsportdaily.com"}}
+# Pictures for the Daily Bulletin test, by script paragraph (editor, 29 Nov 2026: more player photos, fewer graphics).
+# Video-safe licences only (CC0, public domain, CC BY). No video-safe photo of Ashley Sanchez exists on Commons, so the
+# USWNT part shows Sophia Wilson (then Sophia Smith, 2021), who also scored and is named in that part.
+1: {commons: "Victor_Wembanyama_San_Antonio_Spurs_2024.jpg", focus: [0.5, 0.25]}
+3: {commons: "Luka_Doncic_(55095317361)_(cropped).jpg", focus: [0.5, 0.3]}
+4: {commons: "Bennie_Boatwright_2026.jpg", focus: [0.5, 0.3]}
+5: {commons: "Sophia_Smith.jpg", focus: [0.5, 0.35]}
+6: {commons: "Musetti_MC2023.png", focus: [0.42, 0.55]}
+7: {commons: "Kai_sotto_yokohama_b_corsairs_b_league.jpg", focus: [0.5, 0.25]}
