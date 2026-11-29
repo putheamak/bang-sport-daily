@@ -1,6 +1,6 @@
 # Photo review — 2026-11-29
 
-Drafts and stories published in the last 3 days. **🔴 wrong: 1 · 🟠 to look at: 1**
+Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look at: 1**
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
@@ -10,26 +10,6 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Lord_Coe_-_World_Economic_Forum_Annual_Meeting_2012_cropped.jpg/1280px-Lord_Coe_-_World_Economic_Forum_Annual_Meeting_2012_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
 
 **1. 🟢 OK** · cover<br>Caption: **Sebastian Coe**<br>2012 · CC BY-SA 2.0 · [source](https://commons.wikimedia.org/wiki/File:Lord_Coe_-_World_Economic_Forum_Annual_Meeting_2012_cropped.jpg)<br>AI sees: _Sebastian Coe speaking at a conference_
-<br clear="left">
-
----
-
-## 📝 DRAFT · From Foster Care to Paris Gold: The Extraordinary Life of Simone Biles
-`2026-11-29-athl-86ac4f` · 2026-11-29
-
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Simone_Biles_National_Team_2024.jpg/1280px-Simone_Biles_National_Team_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **Simone Biles**<br>2024 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Simone_Biles_National_Team_2024.jpg)<br>AI sees: _gymnast Simone Biles wearing a red Team USA jacket_
-<br clear="left">
-
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Jonathan_Owens_%28cropped%29.jpg/1280px-Jonathan_Owens_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **Jonathan Owens**<br>2022 · CC BY-SA 2.0 · [source](https://commons.wikimedia.org/wiki/File:Jonathan_Owens_(cropped).jpg)<br>AI sees: _Houston Texans player Jonathan Owens in action during an NFL game_
-<br clear="left">
-
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Esplanade_Palais_Omnisports_Paris_Bercy_-_Paris_XII_%28FR75%29_-_2026-08-18_-_1.jpg/1280px-Esplanade_Palais_Omnisports_Paris_Bercy_-_Paris_XII_%28FR75%29_-_2026-08-18_-_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
-
-**3. 🔴 WRONG**<br>Caption: **Accor Arena**<br>Asked for: Bercy Arena → got page: Accor Arena<br>2026 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Esplanade_Palais_Omnisports_Paris_Bercy_-_Paris_XII_(FR75)_-_2026-08-18_-_1.jpg)<br>AI sees: _Exterior of the Accor Arena in Paris with grass-covered sloping walls_<br>Why: The image clearly shows the exterior of the Accor Arena (Bercy), the Paris 2024 gymnastics venue.<br>⚑ asked for 'Bercy Arena' but the photo comes from the page 'Accor Arena'
 <br clear="left">
 
 ---
