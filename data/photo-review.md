@@ -29,26 +29,6 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 
 ---
 
-## 📝 DRAFT · Diana Shnaider Names Wins Over Pegula, Sabalenka and Chwalinska as Highlights of Her 2026 Season
-`2026-11-29-news-d41980` · 2026-11-29
-
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Diana_Shnaider_%282023_US_Open%29_05_%28cropped%29.jpg/1280px-Diana_Shnaider_%282023_US_Open%29_05_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **Diana Shnaider**<br>2023 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Diana_Shnaider_(2023_US_Open)_05_(cropped).jpg)<br>AI sees: _Diana Shnaider playing tennis_
-<br clear="left">
-
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Jessica_Pegula_%282025_DC_Open%29_01_%28cropped%29.jpg/1280px-Jessica_Pegula_%282025_DC_Open%29_01_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **Jessica Pegula**<br>2025 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Jessica_Pegula_(2025_DC_Open)_01_(cropped).jpg)<br>AI sees: _Jessica Pegula in tennis attire wearing a white visor_
-<br clear="left">
-
-<img src="https://upload.wikimedia.org/wikipedia/commons/5/57/Aryna_Sabalenka_Miami_Open_Final.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
-
-**3. 🟢 OK**<br>Caption: **Aryna Sabalenka**<br>2026 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Aryna_Sabalenka_Miami_Open_Final.jpg)<br>AI sees: _tennis player Aryna Sabalenka sitting courtside in a pink top_
-<br clear="left">
-
----
-
 ## 📝 DRAFT · China Open Mixed Team World Cup Defense With 8-1 Rout of Brazil
 `2026-11-29-news-bbce83` · 2026-11-29
 
@@ -155,6 +135,26 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 <img src="../docs/photos/card-2026-11-29-news-d42b7a.png" width="240" align="left" hspace="10">
 
 **3. 🟢 our score card**<br>Caption: **San Antonio Spurs 99 - 96 Los Angeles Lakers · NBA Cup**<br>2026 · Own work
+<br clear="left">
+
+---
+
+## ✅ live · Diana Shnaider Names Wins Over Pegula, Sabalenka and Chwalinska as Highlights of Her 2026 Season
+`2026-11-29-news-d41980` · 2026-11-29
+
+<img src="../docs/photos/c/f0192ab80d19db62-640.jpg" width="240" align="left" hspace="10">
+
+**1. 🟢 OK** · cover<br>Caption: **Diana Shnaider**<br>2023 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Diana_Shnaider_(2023_US_Open)_05_(cropped).jpg)<br>AI sees: _Diana Shnaider playing tennis_
+<br clear="left">
+
+<img src="../docs/photos/c/acc5ba0d947fa67d-640.jpg" width="240" align="left" hspace="10">
+
+**2. 🟢 OK**<br>Caption: **Jessica Pegula**<br>2025 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Jessica_Pegula_(2025_DC_Open)_01_(cropped).jpg)<br>AI sees: _Jessica Pegula in tennis attire wearing a white visor_
+<br clear="left">
+
+<img src="../docs/photos/c/2c1c5f4082d4dc39-640.jpg" width="240" align="left" hspace="10">
+
+**3. 🟢 OK**<br>Caption: **Aryna Sabalenka**<br>2026 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Aryna_Sabalenka_Miami_Open_Final.jpg)<br>AI sees: _tennis player Aryna Sabalenka sitting courtside in a pink top_
 <br clear="left">
 
 ---
