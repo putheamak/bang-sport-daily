@@ -160,7 +160,7 @@
     "date": "2026-11-29",
     "created": "2026-11-29T18:42:46+07:00",
     "type": "athlete_story",
-    "status": "draft",
+    "status": "rejected",
     "model": "gemini-3.8-flash",
     "sport": "athletics",
     "tags": [
@@ -374,7 +374,7 @@
     "date": "2026-11-29",
     "created": "2026-11-29T18:41:14+07:00",
     "type": "news",
-    "status": "draft",
+    "status": "rejected",
     "model": "gemini-3.8-flash",
     "sport": "football",
     "tags": [
