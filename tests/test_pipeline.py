@@ -1630,3 +1630,12 @@ def test_link_card_crop_keeps_top_of_portrait(tmp_path, monkeypatch):
     assert out.endswith("-og.jpg")
     card = Image.open(p.with_name(p.stem + "-og.jpg"))
     assert card.size == (1200, 630) and card.getpixel((600, 50))[0] > 200   # top part kept
+
+
+def test_daily_bulletin_story(repo):
+    """29 Nov 2026: a Daily Bulletin video covers several published stories under one id."""
+    from sportnews.voiceover import story_for
+    assert story_for({"x": {"id": "x"}}, "x") == {"id": "x"}
+    b = story_for({}, "bulletin-2026-11-29")
+    assert b["bulletin"] and b["id"] == "bulletin-2026-11-29"
+    assert story_for({}, "bulletin-today") is None and story_for({}, "2026-11-29-news-zzzzzz") is None

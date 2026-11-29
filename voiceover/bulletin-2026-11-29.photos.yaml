@@ -1,0 +1,8 @@
+# Pictures for the Daily Bulletin test, by script paragraph. Video-safe licences only (CC0, public domain, CC BY);
+# the USWNT and Italy players' Commons photos are CC BY-SA, so those segments use our own graphics.
+1: {commons: "File:Victor_Wembanyama_San_Antonio_Spurs_2024.jpg"}
+3: {graphic: {kind: score, title: "NBA Cup · West Group C", winner: 0, rows: [["San Antonio Spurs", "99"], ["Los Angeles Lakers", "96"]]}}
+4: {commons: "File:Bennie_Boatwright_2026.jpg"}
+5: {graphic: {kind: score, title: "Concacaf W Championship · Quarter-final", winner: 0, rows: [["United States", "8"], ["El Salvador", "0"]]}}
+6: {graphic: {kind: tie, title: "Davis Cup semifinal · Bologna", left: "ITALY", right: "CZECHIA", score: "2-1", note: "Final today: Italy chase a 4th straight title"}}
+7: {graphic: {kind: big, top: "Bang Sport Daily", main: "Full stories", bottom: "bangsportdaily.com"}}

@@ -259,7 +259,7 @@ def make(cfg, a: dict, voice: str, lead_in: float = 1.3) -> Path | None:
         for i, cap in enumerate(caps):
             low = spoken[i].lower()
             kind = "hook" if i == 0 else "brand" if "this is bang sport daily" in low else \
-                "cta" if i == len(caps) - 1 and "bangsportdaily" in low else "text"
+                "cta" if i == len(caps) - 1 and "bangsportdaily" in low and not a.get("bulletin") else "text"
             p, fg = Path(tmp) / f"c{i}.png", Path(tmp) / f"c{i}-text.png"
             card = _card(cfg, a, cap, kind, i, "World sport, told with sources", photos.get(i + 1))
             dur = times[i + 1] - times[i]

@@ -168,13 +168,25 @@ def mix(voice_wav: Path, seconds: float, mood: str, out_mp3: Path, dry_mp3: Path
                         str(dry_mp3)], check=True)
 
 
+def story_for(arts: dict, sid: str) -> dict | None:
+    """A published story, or a Daily Bulletin: "bulletin-YYYY-MM-DD" covers several published stories in one video
+    (editor, 29 Nov 2026: test of the AI studio idea). Its script, captions and pictures sit in voiceover/ like a
+    story's; the facts must come from stories already published."""
+    if sid in arts:
+        return arts[sid]
+    if re.fullmatch(r"bulletin-\d{4}-\d{2}-\d{2}", sid):
+        return {"id": sid, "type": "news", "sport": "", "bulletin": True,
+                "en": {"headline": "Bang Sport Daily Bulletin"}}
+    return None
+
+
 def run(ids: list[str], voices: list[str]) -> list[Path]:
     from .sound import mood_for
     arts = {a["id"]: a for a in load_articles()}
     OUT.mkdir(parents=True, exist_ok=True)
     made = []
     for sid in ids:
-        a = arts.get(sid)
+        a = story_for(arts, sid)
         if not a:
             log.warning("Voice-over skipped: story %s not found", sid)
             continue
