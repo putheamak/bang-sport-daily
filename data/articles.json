@@ -171,7 +171,7 @@
     "date": "2026-11-29",
     "created": "2026-11-29T15:40:58+07:00",
     "type": "news",
-    "status": "draft",
+    "status": "published",
     "model": "gemini-3.8-flash",
     "sport": "combat",
     "tags": [
@@ -216,7 +216,20 @@
         "url": "https://sports.ru/boxing/1117452236-pinas-o-snyatii-susurkaeva-s-boya-ty-ssykun-poetomu-ya-i-nazyval-tebya.html"
       }
     ],
-    "published_to": [],
+    "published_to": [
+      {
+        "channel": "telegram-en",
+        "at": "2026-11-29T16:00:16+07:00"
+      },
+      {
+        "channel": "telegram-zh",
+        "at": "2026-11-29T16:00:16+07:00"
+      },
+      {
+        "channel": "telegram-ru",
+        "at": "2026-11-29T16:00:17+07:00"
+      }
+    ],
     "originality": {
       "overlap": 0.0,
       "longest": 0,
@@ -310,7 +323,8 @@
       }
     ],
     "updated_at": "2026-11-29T15:59:03+07:00",
-    "translated_at": "2026-11-29T15:59:03+07:00"
+    "translated_at": "2026-11-29T15:59:03+07:00",
+    "published_at": "2026-11-29T16:00:17+07:00"
   },
   {
     "id": "2026-11-29-news-bbce83",

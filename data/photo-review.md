@@ -4,21 +4,6 @@ Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
-## 📝 DRAFT · Baisangur Susurkaev Out of UFC 335 Fight With Damian Pinas After Breaking Foot
-`2026-11-29-news-f7e5e6` · 2026-11-29
-
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/T_Mobile_Arena_The_Strip_Las_Vegas_%2829798246202%29.jpg/1280px-T_Mobile_Arena_The_Strip_Las_Vegas_%2829798246202%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **T-Mobile Arena**<br>2016 · CC BY-SA 2.0 · [source](https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg)<br>AI sees: _exterior of T-Mobile Arena in Las Vegas_
-<br clear="left">
-
-<img src="https://upload.wikimedia.org/wikipedia/commons/0/00/Ilham_Aliyev_received_Dana_White%2C_June_2025_%283x4_cropped_and_rotated_on_White%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **Dana White**<br>2025 · CC BY 4.0 · [source](https://commons.wikimedia.org/wiki/File:Ilham_Aliyev_received_Dana_White,_June_2025_(3x4_cropped_and_rotated_on_White).jpg)<br>AI sees: _Dana White smiling in a black jacket_<br>⚑ file looks like a non-sport scene (received)
-<br clear="left">
-
----
-
 ## 📝 DRAFT · China Open Mixed Team World Cup Defense With 8-1 Rout of Brazil
 `2026-11-29-news-bbce83` · 2026-11-29
 
@@ -65,6 +50,21 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 <img src="https://upload.wikimedia.org/wikipedia/commons/a/a0/Dean_Smith_1973.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
 
 **1. 🟠 CHECK** · cover<br>Caption: **Dean Smith**<br>1973 · Public domain · [source](https://commons.wikimedia.org/wiki/File:Dean_Smith_1973.jpg)<br>AI sees: _portrait of college basketball coach Dean Smith_<br>Why: The photo accurately shows legendary North Carolina basketball coach Dean Smith from the 1970s era.<br>⚑ photo is from 1973: too old for a story about current athletes
+<br clear="left">
+
+---
+
+## ✅ live · Baisangur Susurkaev Out of UFC 335 Fight With Damian Pinas After Breaking Foot
+`2026-11-29-news-f7e5e6` · 2026-11-29
+
+<img src="../docs/photos/c/ce383b737675d5e4-640.jpg" width="240" align="left" hspace="10">
+
+**1. 🟢 OK** · cover<br>Caption: **T-Mobile Arena**<br>2016 · CC BY-SA 2.0 · [source](https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg)<br>AI sees: _exterior of T-Mobile Arena in Las Vegas_
+<br clear="left">
+
+<img src="../docs/photos/c/7f6f9ef5b60d446c-640.jpg" width="240" align="left" hspace="10">
+
+**2. 🟢 OK**<br>Caption: **Dana White**<br>2025 · CC BY 4.0 · [source](https://commons.wikimedia.org/wiki/File:Ilham_Aliyev_received_Dana_White,_June_2025_(3x4_cropped_and_rotated_on_White).jpg)<br>AI sees: _Dana White smiling in a black jacket_<br>⚑ file looks like a non-sport scene (received)
 <br clear="left">
 
 ---
