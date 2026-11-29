@@ -4,26 +4,6 @@ Drafts and stories published in the last 3 days. **🔴 wrong: 1 · 🟠 to look
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
-## 📝 DRAFT · Spurs Overturn 20-Point Deficit to Beat Lakers 99-96 and Reach NBA Cup Quarter-Finals
-`2026-11-29-news-d42b7a` · 2026-11-29
-
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Victor_Wembanyama_San_Antonio_Spurs_2024.jpg/1280px-Victor_Wembanyama_San_Antonio_Spurs_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **Victor Wembanyama of the San Antonio Spurs**<br>2024 · CC BY 4.0 · [source](https://commons.wikimedia.org/wiki/File:Victor_Wembanyama_San_Antonio_Spurs_2024.jpg)
-<br clear="left">
-
-<img src="https://upload.wikimedia.org/wikipedia/commons/b/be/Luka_Don%C4%8Di%C4%87_and_Marines%2C_2026_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **Luka Dončić of the Los Angeles Lakers**<br>2026 · Public domain · [source](https://commons.wikimedia.org/wiki/File:Luka_Don%C4%8Di%C4%87_and_Marines,_2026_(cropped).jpg)
-<br clear="left">
-
-<img src="../docs/photos/card-2026-11-29-news-d42b7a.png" width="240" align="left" hspace="10">
-
-**3. 🟢 our score card**<br>Caption: **San Antonio Spurs 99 - 96 Los Angeles Lakers · NBA Cup**<br>2026 · Own work
-<br clear="left">
-
----
-
 ## 📝 DRAFT · Maria Wophill Named 2026 World Athletics Woman of the Year
 `2026-11-29-news-7bab33` · 2026-11-29
 
@@ -60,6 +40,26 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 <img src="https://upload.wikimedia.org/wikipedia/commons/a/a0/Dean_Smith_1973.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
 
 **1. 🟠 CHECK** · cover<br>Caption: **Dean Smith**<br>1973 · Public domain · [source](https://commons.wikimedia.org/wiki/File:Dean_Smith_1973.jpg)<br>AI sees: _portrait of college basketball coach Dean Smith_<br>Why: The photo accurately shows legendary North Carolina basketball coach Dean Smith from the 1970s era.<br>⚑ photo is from 1973: too old for a story about current athletes
+<br clear="left">
+
+---
+
+## ✅ live · Spurs Overturn 20-Point Deficit to Beat Lakers 99-96 and Reach NBA Cup Quarter-Finals
+`2026-11-29-news-d42b7a` · 2026-11-29
+
+<img src="../docs/photos/c/8fe9da1d5712abd4-640.jpg" width="240" align="left" hspace="10">
+
+**1. 🟢 OK** · cover<br>Caption: **Victor Wembanyama of the San Antonio Spurs**<br>2024 · CC BY 4.0 · [source](https://commons.wikimedia.org/wiki/File:Victor_Wembanyama_San_Antonio_Spurs_2024.jpg)
+<br clear="left">
+
+<img src="../docs/photos/c/18205e7d55238e64.jpg" width="240" align="left" hspace="10">
+
+**2. 🟢 OK**<br>Caption: **Luka Dončić of the Los Angeles Lakers**<br>2026 · Public domain · [source](https://commons.wikimedia.org/wiki/File:Luka_Don%C4%8Di%C4%87_and_Marines,_2026_(cropped).jpg)
+<br clear="left">
+
+<img src="../docs/photos/card-2026-11-29-news-d42b7a.png" width="240" align="left" hspace="10">
+
+**3. 🟢 our score card**<br>Caption: **San Antonio Spurs 99 - 96 Los Angeles Lakers · NBA Cup**<br>2026 · Own work
 <br clear="left">
 
 ---

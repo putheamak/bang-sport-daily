@@ -333,7 +333,7 @@
     "date": "2026-11-29",
     "created": "2026-11-29T00:12:58+07:00",
     "type": "news",
-    "status": "draft",
+    "status": "published",
     "model": "gemini-3.8-flash",
     "sport": "basketball",
     "tags": [
@@ -397,7 +397,20 @@
         "url": "https://lakersnation.com/jj-redick-reveals-message-to-lakers-after-loss-to-spurs/"
       }
     ],
-    "published_to": [],
+    "published_to": [
+      {
+        "channel": "telegram-en",
+        "at": "2026-11-29T13:38:27+07:00"
+      },
+      {
+        "channel": "telegram-zh",
+        "at": "2026-11-29T13:38:28+07:00"
+      },
+      {
+        "channel": "telegram-ru",
+        "at": "2026-11-29T13:38:28+07:00"
+      }
+    ],
     "originality": {
       "overlap": 0.0,
       "longest": 0,
@@ -491,7 +504,8 @@
     ],
     "updated_at": "2026-11-29T13:36:10+07:00",
     "translated_at": "2026-11-29T13:36:10+07:00",
-    "photos_override": "{\"mode\": \"replace\", \"photos\": [{\"caption\": \"Victor Wembanyama of the San Antonio Spurs\", \"commons\": \"File:Victor_Wembanyama_San_Antonio_Spurs_2024.jpg\"}, {\"caption\": \"Luka Dončić of the Los Angeles Lakers\", \"commons\": \"File:Luka_Dončić_and_Marines,_2026_(cropped).jpg\"}]}"
+    "photos_override": "{\"mode\": \"replace\", \"photos\": [{\"caption\": \"Victor Wembanyama of the San Antonio Spurs\", \"commons\": \"File:Victor_Wembanyama_San_Antonio_Spurs_2024.jpg\"}, {\"caption\": \"Luka Dončić of the Los Angeles Lakers\", \"commons\": \"File:Luka_Dončić_and_Marines,_2026_(cropped).jpg\"}]}",
+    "published_at": "2026-11-29T13:38:28+07:00"
   },
   {
     "id": "2026-11-28-news-fb6895",
