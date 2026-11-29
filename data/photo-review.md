@@ -79,7 +79,7 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 
 ---
 
-## 📝 DRAFT · Agit Kabayel Retains WBC Heavyweight Belt After Bizarre Second-Round Stoppage
+## 📝 DRAFT · Agit Kabayel Keeps WBC Heavyweight Title as Injured Hysa's Corner Throws in the Towel
 `2026-11-29-news-017517` · 2026-11-29
 
 <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Merkur-Spiel-Arena.jpg/1280px-Merkur-Spiel-Arena.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
