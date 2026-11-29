@@ -1,8 +1,68 @@
-# Photo review — 2026-11-29
+# Photo review — 2026-11-30
 
-Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look at: 0**
+Drafts and stories published in the last 3 days. **🔴 wrong: 1 · 🟠 to look at: 0**
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
+
+## 📝 DRAFT · Sukant Kadam Clinches Singles Gold and Doubles Silver at Thailand Para Badminton International 2026
+`2026-11-30-news-ddead8` · 2026-11-30
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Sukant_Kadam_IND_AS7_6216.jpg/1280px-Sukant_Kadam_IND_AS7_6216.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**1. 🟢 OK** · cover<br>Caption: **Sukant Kadam**<br>2019 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Sukant_Kadam_IND_AS7_6216.jpg)<br>AI sees: _Sukant Kadam competing in the 2019 BWF Para-Badminton World Championships_
+<br clear="left">
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/4Y1A1159_Bangkok_%2833536795515%29.jpg/1280px-4Y1A1159_Bangkok_%2833536795515%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**2. 🟢 OK**<br>Caption: **Bangkok**<br>2017 · CC BY 2.0 · [source](https://commons.wikimedia.org/wiki/File:4Y1A1159_Bangkok_(33536795515).jpg)<br>AI sees: _cityscape of Bangkok featuring the King Power Mahanakhon tower_
+<br clear="left">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/2d/Mariam_Eniola_Bolaji.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+
+**3. 🟢 OK**<br>Caption: **Mariam Eniola Bolaji**<br>2024 · CC0 · [source](https://commons.wikimedia.org/wiki/File:Mariam_Eniola_Bolaji.png)<br>AI sees: _Mariam Eniola Bolaji with her Paris 2024 Paralympic bronze medal and mascot_
+<br clear="left">
+
+---
+
+## 📝 DRAFT · Elvira Öberg Sweeps Kontiolahti Opener as Éric Perrot Takes Men's Biathlon Sprint
+`2026-11-30-news-d915f6` · 2026-11-30
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/2025-01-11_IBU_World_Cup_Biathlon_Oberhof_2025_STP_5095_%28cropped%29.jpg/1280px-2025-01-11_IBU_World_Cup_Biathlon_Oberhof_2025_STP_5095_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**1. 🟢 OK** · cover<br>Caption: **Elvira Öberg**<br>2025 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:2025-01-11_IBU_World_Cup_Biathlon_Oberhof_2025_STP_5095_(cropped).jpg)<br>AI sees: _Swedish biathlete Elvira Öberg being interviewed with ski equipment_
+<br clear="left">
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Perrot_E._%E2%80%93_Biathlon_WCh_2024_Nove_Mesto_3018.jpg/1280px-Perrot_E._%E2%80%93_Biathlon_WCh_2024_Nove_Mesto_3018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**2. 🟢 OK**<br>Caption: **Éric Perrot**<br>2024 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Perrot_E._%E2%80%93_Biathlon_WCh_2024_Nove_Mesto_3018.jpg)<br>AI sees: _French biathlete Éric Perrot in competition gear_
+<br clear="left">
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/2025-01-09_IBU_World_Cup_Biathlon_Oberhof_2025_STP_4696_%28cropped%29.jpg/1280px-2025-01-09_IBU_World_Cup_Biathlon_Oberhof_2025_STP_4696_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**3. 🟢 OK**<br>Caption: **Justine Braisaz-Bouchet**<br>2025 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:2025-01-09_IBU_World_Cup_Biathlon_Oberhof_2025_STP_4696_(cropped).jpg)<br>AI sees: _Justine Braisaz-Bouchet holding skis at a biathlon event_
+<br clear="left">
+
+---
+
+## 📝 DRAFT · On This Day in 1872: Scotland and England Play Football's First International
+`2026-11-30-hist-1b3b6f` · 2026-11-30
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/07/West_of_Scotland_Cricket_Ground_-_geograph.org.uk_-_47582.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+
+**1. 🟢 OK** · cover<br>Caption: **Hamilton Crescent**<br>2005 · CC BY-SA 2.0 · [source](https://commons.wikimedia.org/wiki/File:West_of_Scotland_Cricket_Ground_-_geograph.org.uk_-_47582.jpg)<br>AI sees: _Hamilton Crescent cricket ground in Partick, Glasgow_
+<br clear="left">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/80/Ranji_1897_page_364-2_Charles_W._Alcock.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+
+**2. 🔴 WRONG**<br>Caption: **Charles W. Alcock**<br>Asked for: C. W. Alcock → got page: Charles W. Alcock<br>2018 · Public domain · [source](https://commons.wikimedia.org/wiki/File:Ranji_1897_page_364-2_Charles_W._Alcock.jpg)<br>AI sees: _Portrait of Charles W. Alcock_<br>Why: The image is a well-known historic portrait of Charles William Alcock, matching the era and caption.<br>⚑ asked for 'C. W. Alcock' but the photo comes from the page 'Charles W. Alcock'
+<br clear="left">
+
+<img src="../docs/photos/card-2026-11-30-hist-1b3b6f.png" width="240" align="left" hspace="10">
+
+**3. 🟢 our score card**<br>Caption: **Scotland 0 - 0 England · International Friendly**<br>2026 · Own work
+<br clear="left">
+
+---
 
 ## ✅ live · Baisangur Susurkaev Out of UFC 335 Fight With Damian Pinas After Breaking Foot
 `2026-11-29-news-f7e5e6` · 2026-11-29
@@ -306,118 +366,6 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 <img src="../docs/photos/c/edf91c86f2a66eb7.jpg" width="240" align="left" hspace="10">
 
 **2. 🟢 OK**<br>Caption: **Gerard Piqué**<br>2012 · CC BY-SA 3.0 · [source](https://commons.wikimedia.org/wiki/File:Gerard_Piqu%C3%A9_Euro_2012_vs_France_01.jpg)<br>AI sees: _Gerard Piqué in a Spain national team jacket_
-<br clear="left">
-
----
-
-## ✅ live · Jannik Sinner Withdrawn From 2027 Australian Open Following Right Knee Surgery
-`2026-11-26-news-cfdcd3` · 2026-11-26
-
-<img src="../docs/photos/c/d978a00801746da9-640.jpg" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **Jannik Sinner**<br>2025 · Public domain · [source](https://commons.wikimedia.org/wiki/File:Jannik_Sinner_2025_US_Open.jpg)<br>AI sees: _tennis player Jannik Sinner on court holding a racket_
-<br clear="left">
-
-<img src="../docs/photos/c/0c7ad74a9db38d8e-640.jpg" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **Melbourne Park**<br>2010 · CC BY-SA 2.0 · [source](https://commons.wikimedia.org/wiki/File:Melbourne_Park_-_Tennis.jpg)<br>AI sees: _aerial view of Melbourne Park and surrounding sports precinct_
-<br clear="left">
-
-<img src="../docs/photos/c/df69886f32165bfc-640.jpg" width="240" align="left" hspace="10">
-
-**3. 🟢 OK**<br>Caption: **Alexander Zverev**<br>2026 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Alexander_Zverev_in_Miami.jpg)<br>AI sees: _Alexander Zverev wearing a black Adidas headband and shirt_
-<br clear="left">
-
----
-
-## ✅ live · Daniel Dubois to Defend WBO Heavyweight Title Against Joseph Parker in Manchester
-`2026-11-26-news-90b9af` · 2026-11-26
-
-<img src="../docs/photos/c/649b304ceab5c1c4-640.jpg" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **Daniel Dubois**<br>2025 · CC BY 4.0 · [source](https://commons.wikimedia.org/wiki/File:Daniel_Dubois_walkout_(cropped).jpg)<br>AI sees: _Daniel Dubois making a ring walk surrounded by his team_
-<br clear="left">
-
-<img src="../docs/photos/c/2d542d3aef7cc5c9-640.jpg" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **Co-op Live**<br>2024 · CC BY-SA 2.0 · [source](https://commons.wikimedia.org/wiki/File:The_Co-Op_Live_Arena_(geograph_7796386).jpg)<br>AI sees: _Exterior of the Co-op Live arena in Manchester_
-<br clear="left">
-
-<img src="../docs/photos/c/85d5dd8768d1d293.jpg" width="240" align="left" hspace="10">
-
-**3. 🟢 OK**<br>Caption: **Frank Warren (promoter)**<br>2010 · CC BY 3.0 · [source](https://commons.wikimedia.org/wiki/File:Frank_Warren.jpg)<br>AI sees: _boxing promoter Frank Warren in a suit and tie_
-<br clear="left">
-
----
-
-## ✅ live · Bennie Boatwright Debuts as Kai Sotto Boosts Gilas Pilipinas for FIBA Window 5
-`2026-11-26-news-6daa79` · 2026-11-26
-
-<img src="../docs/photos/c/862a54e34c16fc9d-640.jpg" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **Bennie Boatwright**<br>2026 · CC BY 4.0 · [source](https://commons.wikimedia.org/wiki/File:Bennie_Boatwright_2026.jpg)<br>AI sees: _Bennie Boatwright in San Miguel Beermen uniform_
-<br clear="left">
-
-<img src="../docs/photos/c/0d3fa0b9b925f047.jpg" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **Kai Sotto**<br>2024 · CC0 · [source](https://commons.wikimedia.org/wiki/File:Kai_sotto_yokohama_b_corsairs_b_league.jpg)<br>AI sees: _Kai Sotto playing for Yokohama B-Corsairs_
-<br clear="left">
-
-<img src="../docs/photos/c/b1e0247dd5f1d5d8-640.jpg" width="240" align="left" hspace="10">
-
-**3. 🟢 OK**<br>Caption: **Tim Cone**<br>2018 · Public domain · [source](https://commons.wikimedia.org/wiki/File:Barangay_Ginebra_PBA_champions_victory_party_Tim_Cone(cropped).jpg)<br>AI sees: _Basketball coach Tim Cone speaking into a microphone_
-<br clear="left">
-
----
-
-## ✅ live · David Beckham Surprises 39 Youth Players at Singapore Football Clinic
-`2026-11-26-news-494315` · 2026-11-26
-
-<img src="../docs/photos/c/4bf9d41d7f57a9c7.jpg" width="240" align="left" hspace="10">
-
-**1. ⚪ not checked** · cover<br>Caption: **David Beckham**<br>2021 · CC BY 3.0 · [source](https://commons.wikimedia.org/wiki/File:David_Beckham_UNICEF_(cropped2).jpg)
-<br clear="left">
-
-<img src="../docs/photos/c/e5381b19f982c289.jpg" width="240" align="left" hspace="10">
-
-**2. ⚪ not checked**<br>Caption: **Singapore goalkeeper Hassan Sunny**<br>2015 · CC BY 3.0 · [source](https://commons.wikimedia.org/wiki/File:HassanSunny.jpg)
-<br clear="left">
-
-🔗 Embedded post: [CNA (official Facebook page)](https://www.facebook.com/reel/1982174182757033/) — {'en': "CNA video: David Beckham's surprise visit to Bedok South Secondary School", 'zh': 'CNA视频：贝克汉姆突访勿洛南中学', 'ru': 'Видео CNA: неожиданный визит Дэвида Бекхэма в школу Бедок-Саут'}
-
----
-
-## ✅ live · Oliver Bearman Signs Haas Contract Extension for 2027 Season
-`2026-11-26-news-0b230b` · 2026-11-26
-
-<img src="../docs/photos/c/86fa85ae89f168bb-640.jpg" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **Oliver Bearman**<br>2025 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:2025_Japan_GP_-_Haas_-_Oliver_Bearman_-_Thursday_(cropped).jpg)<br>AI sees: _Oliver Bearman in Haas team kit signing autographs_
-<br clear="left">
-
-<img src="../docs/photos/c/4e9afceb20bc3ee9-640.jpg" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **Rafael Câmara**<br>2022 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Rafael_C%C3%A2mara_in_2022.jpg)<br>AI sees: _portrait of racing driver Rafael Câmara near a track sign_
-<br clear="left">
-
----
-
-## ✅ live · On This Day in 1917: How an Owner Feud Birthed the National Hockey League
-`2026-11-26-hist-9bf47d` · 2026-11-26
-
-<img src="../docs/photos/c/7e90d3391cdb7032-640.jpg" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **Frank Calder**<br>2010 · Public domain · [source](https://commons.wikimedia.org/wiki/File:Frank_Calder.jpg)<br>AI sees: _portrait of Frank Calder, first NHL president_
-<br clear="left">
-
-<img src="../docs/photos/c/1b0df1219421a9ce-640.jpg" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **Windsor Hotel (Montreal)**<br>Asked for: The Windsor Hotel (Montreal) → got page: Windsor Hotel (Montreal)<br>2008 · Public domain · [source](https://commons.wikimedia.org/wiki/File:Dominion_Square_and_Windsor_Hotel,_Montreal,_QC,_about_1890.jpg)<br>AI sees: _Windsor Hotel and Dominion Square in Montreal_
-<br clear="left">
-
-<img src="../docs/photos/c/c9910e7d6c740a42.jpg" width="240" align="left" hspace="10">
-
-**3. 🟢 OK**<br>Caption: **Frank Nighbor**<br>2018 · Public domain · [source](https://commons.wikimedia.org/wiki/File:Frank_Nighbor,_Vancouver_Millionaires.jpg)<br>AI sees: _Frank Nighbor in a Vancouver Millionaires hockey jersey_
 <br clear="left">
 
 ---
