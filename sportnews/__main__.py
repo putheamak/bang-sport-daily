@@ -36,6 +36,9 @@ def main(argv=None):
     rp.add_argument("id"); rp.add_argument("titles", help="Wikipedia article titles, separated by |")
     vo = sub.add_parser("voiceover", help="AI presenter voice-over for a story (script in voiceover/<id>.en.txt)")
     vo.add_argument("ids"); vo.add_argument("--voices", default="Charon,Kore")
+    sub.add_parser("studio-template", help="make the OBS studio template (studio/BangStudio-template.zip)")
+    rd = sub.add_parser("rundown", help="daily studio pack: teleprompter, lower thirds, pictures (output/studio/<date>.zip)")
+    rd.add_argument("date", nargs="?", default=""); rd.add_argument("--ids", default="", help="story IDs, comma-separated")
     sub.add_parser("build-style")
     p = sub.add_parser("publish"); p.add_argument("ids", nargs="+"); p.add_argument("--force", action="store_true", help="publish even with BLOCK problems")
     sub.add_parser("publish-anyway").add_argument("ids", nargs="+")
@@ -79,6 +82,14 @@ def main(argv=None):
     elif a.cmd == "reelphotos":
         from .voicereel import fetch_photos
         print(fetch_photos(a.id, [t.strip() for t in a.titles.split("|") if t.strip()]))
+    elif a.cmd == "studio-template":
+        from .studio import make_template
+        print(make_template())
+    elif a.cmd == "rundown":
+        from .common import log_to_file, today
+        log_to_file("last_rundown.log")
+        from .studio import make_rundown
+        print(make_rundown(cfg, a.date or today(cfg), [i.strip() for i in a.ids.split(",") if i.strip()] or None))
     elif a.cmd == "voiceover":
         from .voiceover import run as voiceover
         for x in voiceover([i.strip() for i in a.ids.split(",") if i.strip()], [v.strip() for v in a.voices.split(",") if v.strip()]):

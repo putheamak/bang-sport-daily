@@ -1,0 +1,2690 @@
+{
+ "name": "Bang Sport Daily Studio",
+ "current_scene": "1 Opening",
+ "current_program_scene": "1 Opening",
+ "scene_order": [
+  {
+   "name": "1 Opening"
+  },
+  {
+   "name": "2 Presenter"
+  },
+  {
+   "name": "3 Story 1"
+  },
+  {
+   "name": "3b Story 1 full picture"
+  },
+  {
+   "name": "4 Story 2"
+  },
+  {
+   "name": "4b Story 2 full picture"
+  },
+  {
+   "name": "5 Story 3"
+  },
+  {
+   "name": "5b Story 3 full picture"
+  },
+  {
+   "name": "6 Story 4"
+  },
+  {
+   "name": "6b Story 4 full picture"
+  },
+  {
+   "name": "7 Phone close-up"
+  },
+  {
+   "name": "8 Closing"
+  }
+ ],
+ "sources": [
+  {
+   "name": "1 Opening",
+   "uuid": "362ca4f0-ec1c-4461-b110-195bd32dd7e7",
+   "id": "scene",
+   "versioned_id": "scene",
+   "settings": {
+    "items": [
+     {
+      "name": "Opening card",
+      "source_uuid": "93f1ac58-0843-4cd6-80e7-f85a78642e83",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "id": 1,
+      "bounds_type": 2,
+      "bounds_align": 0,
+      "bounds": {
+       "x": 1920.0,
+       "y": 1080.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "private_settings": {}
+     }
+    ],
+    "id_counter": 1,
+    "custom_size": false
+   },
+   "enabled": true,
+   "flags": 0,
+   "mixers": 0,
+   "filters": []
+  },
+  {
+   "name": "2 Presenter",
+   "uuid": "007d0e67-0662-438d-9178-9d4fd52ed493",
+   "id": "scene",
+   "versioned_id": "scene",
+   "settings": {
+    "items": [
+     {
+      "name": "Studio background",
+      "source_uuid": "f98c5005-3ae4-48e9-bc90-ca1cb0abd705",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "id": 1,
+      "bounds_type": 2,
+      "bounds_align": 0,
+      "bounds": {
+       "x": 1920.0,
+       "y": 1080.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "private_settings": {}
+     },
+     {
+      "name": "Camera (laptop webcam)",
+      "source_uuid": "edde15ea-2443-4f4d-ae91-987eb9a0d301",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "id": 2,
+      "bounds_type": 2,
+      "bounds_align": 0,
+      "bounds": {
+       "x": 1920.0,
+       "y": 1080.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "private_settings": {}
+     },
+     {
+      "name": "Desk",
+      "source_uuid": "227b18dd-3ded-4438-b96e-6747b32ddaf7",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "id": 3,
+      "bounds_type": 2,
+      "bounds_align": 0,
+      "bounds": {
+       "x": 1920.0,
+       "y": 1080.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "private_settings": {}
+     },
+     {
+      "name": "Lower-third bar",
+      "source_uuid": "fae57fda-06e8-4825-b249-ff5ee5d0e2e8",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "id": 4,
+      "bounds_type": 2,
+      "bounds_align": 0,
+      "bounds": {
+       "x": 1920.0,
+       "y": 1080.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "private_settings": {}
+     },
+     {
+      "name": "Welcome line",
+      "source_uuid": "f33c643a-08aa-4dba-ba6f-486a9cba0fbf",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 330.0,
+       "y": 872.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "id": 5,
+      "bounds_type": 0,
+      "bounds_align": 0,
+      "bounds": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "private_settings": {}
+     },
+     {
+      "name": "Date line",
+      "source_uuid": "5f614b35-b7ed-48f8-a31c-ff5c65d03109",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 330.0,
+       "y": 958.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "id": 6,
+      "bounds_type": 0,
+      "bounds_align": 0,
+      "bounds": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "private_settings": {}
+     },
+     {
+      "name": "Logo",
+      "source_uuid": "b4ae497a-8703-421f-9727-7b1a54ac078c",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "id": 7,
+      "bounds_type": 2,
+      "bounds_align": 0,
+      "bounds": {
+       "x": 1920.0,
+       "y": 1080.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "private_settings": {}
+     }
+    ],
+    "id_counter": 7,
+    "custom_size": false
+   },
+   "enabled": true,
+   "flags": 0,
+   "mixers": 0,
+   "filters": []
+  },
+  {
+   "name": "3 Story 1",
+   "uuid": "08988c72-9fda-43d5-b072-f1717fcfdfc6",
+   "id": "scene",
+   "versioned_id": "scene",
+   "settings": {
+    "items": [
+     {
+      "name": "Studio background",
+      "source_uuid": "f98c5005-3ae4-48e9-bc90-ca1cb0abd705",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "id": 1,
+      "bounds_type": 2,
+      "bounds_align": 0,
+      "bounds": {
+       "x": 1920.0,
+       "y": 1080.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "private_settings": {}
+     },
+     {
+      "name": "Story 1 picture",
+      "source_uuid": "e084a920-3c67-480d-bb2a-c5cf0e10a551",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 1008.0,
+       "y": 128.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "id": 2,
+      "bounds_type": 2,
+      "bounds_align": 0,
+      "bounds": {
+       "x": 864.0,
+       "y": 584.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "private_settings": {}
+     },
+     {
+      "name": "Photo frame",
+      "source_uuid": "e574cb06-6a7c-4185-966e-d06b56230a50",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "id": 3,
+      "bounds_type": 2,
+      "bounds_align": 0,
+      "bounds": {
+       "x": 1920.0,
+       "y": 1080.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "private_settings": {}
+     },
+     {
+      "name": "Camera (laptop webcam)",
+      "source_uuid": "edde15ea-2443-4f4d-ae91-987eb9a0d301",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": -420.0,
+       "y": 0.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "id": 4,
+      "bounds_type": 2,
+      "bounds_align": 0,
+      "bounds": {
+       "x": 1920.0,
+       "y": 1080.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "private_settings": {}
+     },
+     {
+      "name": "Desk",
+      "source_uuid": "227b18dd-3ded-4438-b96e-6747b32ddaf7",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "id": 5,
+      "bounds_type": 2,
+      "bounds_align": 0,
+      "bounds": {
+       "x": 1920.0,
+       "y": 1080.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "private_settings": {}
+     },
+     {
+      "name": "Lower-third bar",
+      "source_uuid": "fae57fda-06e8-4825-b249-ff5ee5d0e2e8",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "id": 6,
+      "bounds_type": 2,
+      "bounds_align": 0,
+      "bounds": {
+       "x": 1920.0,
+       "y": 1080.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "private_settings": {}
+     },
+     {
+      "name": "Story 1 headline",
+      "source_uuid": "0c7828f9-489f-4f7d-929e-382589211947",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 330.0,
+       "y": 872.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "id": 7,
+      "bounds_type": 0,
+      "bounds_align": 0,
+      "bounds": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "private_settings": {}
+     },
+     {
+      "name": "Story 1 photo credit",
+      "source_uuid": "c5069f70-6dcb-4568-8f72-c5dae2f736b1",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 330.0,
+       "y": 960.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "id": 8,
+      "bounds_type": 0,
+      "bounds_align": 0,
+      "bounds": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "private_settings": {}
+     },
+     {
+      "name": "Logo",
+      "source_uuid": "b4ae497a-8703-421f-9727-7b1a54ac078c",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "id": 9,
+      "bounds_type": 2,
+      "bounds_align": 0,
+      "bounds": {
+       "x": 1920.0,
+       "y": 1080.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "private_settings": {}
+     }
+    ],
+    "id_counter": 9,
+    "custom_size": false
+   },
+   "enabled": true,
+   "flags": 0,
+   "mixers": 0,
+   "filters": []
+  },
+  {
+   "name": "3b Story 1 full picture",
+   "uuid": "f99fbabb-9b60-4b46-90db-510faae9d689",
+   "id": "scene",
+   "versioned_id": "scene",
+   "settings": {
+    "items": [
+     {
+      "name": "Story 1 picture",
+      "source_uuid": "e084a920-3c67-480d-bb2a-c5cf0e10a551",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "id": 1,
+      "bounds_type": 2,
+      "bounds_align": 0,
+      "bounds": {
+       "x": 1920.0,
+       "y": 1080.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "private_settings": {}
+     },
+     {
+      "name": "Lower-third bar",
+      "source_uuid": "fae57fda-06e8-4825-b249-ff5ee5d0e2e8",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "id": 2,
+      "bounds_type": 2,
+      "bounds_align": 0,
+      "bounds": {
+       "x": 1920.0,
+       "y": 1080.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "private_settings": {}
+     },
+     {
+      "name": "Story 1 headline",
+      "source_uuid": "0c7828f9-489f-4f7d-929e-382589211947",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 330.0,
+       "y": 872.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "id": 3,
+      "bounds_type": 0,
+      "bounds_align": 0,
+      "bounds": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "private_settings": {}
+     },
+     {
+      "name": "Story 1 photo credit",
+      "source_uuid": "c5069f70-6dcb-4568-8f72-c5dae2f736b1",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 330.0,
+       "y": 960.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "id": 4,
+      "bounds_type": 0,
+      "bounds_align": 0,
+      "bounds": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "private_settings": {}
+     },
+     {
+      "name": "Logo",
+      "source_uuid": "b4ae497a-8703-421f-9727-7b1a54ac078c",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "id": 5,
+      "bounds_type": 2,
+      "bounds_align": 0,
+      "bounds": {
+       "x": 1920.0,
+       "y": 1080.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "private_settings": {}
+     }
+    ],
+    "id_counter": 5,
+    "custom_size": false
+   },
+   "enabled": true,
+   "flags": 0,
+   "mixers": 0,
+   "filters": []
+  },
+  {
+   "name": "4 Story 2",
+   "uuid": "96c2de40-f78a-4f03-84fc-2d07efbaa326",
+   "id": "scene",
+   "versioned_id": "scene",
+   "settings": {
+    "items": [
+     {
+      "name": "Studio background",
+      "source_uuid": "f98c5005-3ae4-48e9-bc90-ca1cb0abd705",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "id": 1,
+      "bounds_type": 2,
+      "bounds_align": 0,
+      "bounds": {
+       "x": 1920.0,
+       "y": 1080.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "private_settings": {}
+     },
+     {
+      "name": "Story 2 picture",
+      "source_uuid": "51fb765e-2dd1-4037-abe7-47a49174d888",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 1008.0,
+       "y": 128.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "id": 2,
+      "bounds_type": 2,
+      "bounds_align": 0,
+      "bounds": {
+       "x": 864.0,
+       "y": 584.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "private_settings": {}
+     },
+     {
+      "name": "Photo frame",
+      "source_uuid": "e574cb06-6a7c-4185-966e-d06b56230a50",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "id": 3,
+      "bounds_type": 2,
+      "bounds_align": 0,
+      "bounds": {
+       "x": 1920.0,
+       "y": 1080.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "private_settings": {}
+     },
+     {
+      "name": "Camera (laptop webcam)",
+      "source_uuid": "edde15ea-2443-4f4d-ae91-987eb9a0d301",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": -420.0,
+       "y": 0.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "id": 4,
+      "bounds_type": 2,
+      "bounds_align": 0,
+      "bounds": {
+       "x": 1920.0,
+       "y": 1080.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "private_settings": {}
+     },
+     {
+      "name": "Desk",
+      "source_uuid": "227b18dd-3ded-4438-b96e-6747b32ddaf7",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "id": 5,
+      "bounds_type": 2,
+      "bounds_align": 0,
+      "bounds": {
+       "x": 1920.0,
+       "y": 1080.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "private_settings": {}
+     },
+     {
+      "name": "Lower-third bar",
+      "source_uuid": "fae57fda-06e8-4825-b249-ff5ee5d0e2e8",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "id": 6,
+      "bounds_type": 2,
+      "bounds_align": 0,
+      "bounds": {
+       "x": 1920.0,
+       "y": 1080.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "private_settings": {}
+     },
+     {
+      "name": "Story 2 headline",
+      "source_uuid": "a66c4757-21a5-4160-9306-62409fe39fbe",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 330.0,
+       "y": 872.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "id": 7,
+      "bounds_type": 0,
+      "bounds_align": 0,
+      "bounds": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "private_settings": {}
+     },
+     {
+      "name": "Story 2 photo credit",
+      "source_uuid": "51b9a758-5935-4a9d-ac93-e8ccdbcfac19",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 330.0,
+       "y": 960.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "id": 8,
+      "bounds_type": 0,
+      "bounds_align": 0,
+      "bounds": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "private_settings": {}
+     },
+     {
+      "name": "Logo",
+      "source_uuid": "b4ae497a-8703-421f-9727-7b1a54ac078c",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "id": 9,
+      "bounds_type": 2,
+      "bounds_align": 0,
+      "bounds": {
+       "x": 1920.0,
+       "y": 1080.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "private_settings": {}
+     }
+    ],
+    "id_counter": 9,
+    "custom_size": false
+   },
+   "enabled": true,
+   "flags": 0,
+   "mixers": 0,
+   "filters": []
+  },
+  {
+   "name": "4b Story 2 full picture",
+   "uuid": "fd64232d-1aaf-41af-bd8e-f710dad0478b",
+   "id": "scene",
+   "versioned_id": "scene",
+   "settings": {
+    "items": [
+     {
+      "name": "Story 2 picture",
+      "source_uuid": "51fb765e-2dd1-4037-abe7-47a49174d888",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "id": 1,
+      "bounds_type": 2,
+      "bounds_align": 0,
+      "bounds": {
+       "x": 1920.0,
+       "y": 1080.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "private_settings": {}
+     },
+     {
+      "name": "Lower-third bar",
+      "source_uuid": "fae57fda-06e8-4825-b249-ff5ee5d0e2e8",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "id": 2,
+      "bounds_type": 2,
+      "bounds_align": 0,
+      "bounds": {
+       "x": 1920.0,
+       "y": 1080.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "private_settings": {}
+     },
+     {
+      "name": "Story 2 headline",
+      "source_uuid": "a66c4757-21a5-4160-9306-62409fe39fbe",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 330.0,
+       "y": 872.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "id": 3,
+      "bounds_type": 0,
+      "bounds_align": 0,
+      "bounds": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "private_settings": {}
+     },
+     {
+      "name": "Story 2 photo credit",
+      "source_uuid": "51b9a758-5935-4a9d-ac93-e8ccdbcfac19",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 330.0,
+       "y": 960.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "id": 4,
+      "bounds_type": 0,
+      "bounds_align": 0,
+      "bounds": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "private_settings": {}
+     },
+     {
+      "name": "Logo",
+      "source_uuid": "b4ae497a-8703-421f-9727-7b1a54ac078c",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "id": 5,
+      "bounds_type": 2,
+      "bounds_align": 0,
+      "bounds": {
+       "x": 1920.0,
+       "y": 1080.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "private_settings": {}
+     }
+    ],
+    "id_counter": 5,
+    "custom_size": false
+   },
+   "enabled": true,
+   "flags": 0,
+   "mixers": 0,
+   "filters": []
+  },
+  {
+   "name": "5 Story 3",
+   "uuid": "dd1276e1-38f9-429f-8cba-3150b2b1c427",
+   "id": "scene",
+   "versioned_id": "scene",
+   "settings": {
+    "items": [
+     {
+      "name": "Studio background",
+      "source_uuid": "f98c5005-3ae4-48e9-bc90-ca1cb0abd705",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "id": 1,
+      "bounds_type": 2,
+      "bounds_align": 0,
+      "bounds": {
+       "x": 1920.0,
+       "y": 1080.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "private_settings": {}
+     },
+     {
+      "name": "Story 3 picture",
+      "source_uuid": "c83b4e7b-22ef-4928-9d40-9a7c947df9db",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 1008.0,
+       "y": 128.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "id": 2,
+      "bounds_type": 2,
+      "bounds_align": 0,
+      "bounds": {
+       "x": 864.0,
+       "y": 584.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "private_settings": {}
+     },
+     {
+      "name": "Photo frame",
+      "source_uuid": "e574cb06-6a7c-4185-966e-d06b56230a50",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "id": 3,
+      "bounds_type": 2,
+      "bounds_align": 0,
+      "bounds": {
+       "x": 1920.0,
+       "y": 1080.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "private_settings": {}
+     },
+     {
+      "name": "Camera (laptop webcam)",
+      "source_uuid": "edde15ea-2443-4f4d-ae91-987eb9a0d301",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": -420.0,
+       "y": 0.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "id": 4,
+      "bounds_type": 2,
+      "bounds_align": 0,
+      "bounds": {
+       "x": 1920.0,
+       "y": 1080.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "private_settings": {}
+     },
+     {
+      "name": "Desk",
+      "source_uuid": "227b18dd-3ded-4438-b96e-6747b32ddaf7",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "id": 5,
+      "bounds_type": 2,
+      "bounds_align": 0,
+      "bounds": {
+       "x": 1920.0,
+       "y": 1080.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "private_settings": {}
+     },
+     {
+      "name": "Lower-third bar",
+      "source_uuid": "fae57fda-06e8-4825-b249-ff5ee5d0e2e8",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "id": 6,
+      "bounds_type": 2,
+      "bounds_align": 0,
+      "bounds": {
+       "x": 1920.0,
+       "y": 1080.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "private_settings": {}
+     },
+     {
+      "name": "Story 3 headline",
+      "source_uuid": "d5bf59f0-7a95-4862-8a7f-dafbdb9649f7",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 330.0,
+       "y": 872.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "id": 7,
+      "bounds_type": 0,
+      "bounds_align": 0,
+      "bounds": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "private_settings": {}
+     },
+     {
+      "name": "Story 3 photo credit",
+      "source_uuid": "3ccf1d89-fbb2-4cf9-9989-3c22830bd26c",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 330.0,
+       "y": 960.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "id": 8,
+      "bounds_type": 0,
+      "bounds_align": 0,
+      "bounds": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "private_settings": {}
+     },
+     {
+      "name": "Logo",
+      "source_uuid": "b4ae497a-8703-421f-9727-7b1a54ac078c",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "id": 9,
+      "bounds_type": 2,
+      "bounds_align": 0,
+      "bounds": {
+       "x": 1920.0,
+       "y": 1080.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "private_settings": {}
+     }
+    ],
+    "id_counter": 9,
+    "custom_size": false
+   },
+   "enabled": true,
+   "flags": 0,
+   "mixers": 0,
+   "filters": []
+  },
+  {
+   "name": "5b Story 3 full picture",
+   "uuid": "7215c9d4-60dd-4159-9e5c-904d741334ae",
+   "id": "scene",
+   "versioned_id": "scene",
+   "settings": {
+    "items": [
+     {
+      "name": "Story 3 picture",
+      "source_uuid": "c83b4e7b-22ef-4928-9d40-9a7c947df9db",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "id": 1,
+      "bounds_type": 2,
+      "bounds_align": 0,
+      "bounds": {
+       "x": 1920.0,
+       "y": 1080.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "private_settings": {}
+     },
+     {
+      "name": "Lower-third bar",
+      "source_uuid": "fae57fda-06e8-4825-b249-ff5ee5d0e2e8",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "id": 2,
+      "bounds_type": 2,
+      "bounds_align": 0,
+      "bounds": {
+       "x": 1920.0,
+       "y": 1080.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "private_settings": {}
+     },
+     {
+      "name": "Story 3 headline",
+      "source_uuid": "d5bf59f0-7a95-4862-8a7f-dafbdb9649f7",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 330.0,
+       "y": 872.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "id": 3,
+      "bounds_type": 0,
+      "bounds_align": 0,
+      "bounds": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "private_settings": {}
+     },
+     {
+      "name": "Story 3 photo credit",
+      "source_uuid": "3ccf1d89-fbb2-4cf9-9989-3c22830bd26c",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 330.0,
+       "y": 960.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "id": 4,
+      "bounds_type": 0,
+      "bounds_align": 0,
+      "bounds": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "private_settings": {}
+     },
+     {
+      "name": "Logo",
+      "source_uuid": "b4ae497a-8703-421f-9727-7b1a54ac078c",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "id": 5,
+      "bounds_type": 2,
+      "bounds_align": 0,
+      "bounds": {
+       "x": 1920.0,
+       "y": 1080.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "private_settings": {}
+     }
+    ],
+    "id_counter": 5,
+    "custom_size": false
+   },
+   "enabled": true,
+   "flags": 0,
+   "mixers": 0,
+   "filters": []
+  },
+  {
+   "name": "6 Story 4",
+   "uuid": "15baa625-2edd-4251-bc8d-003a2ce40416",
+   "id": "scene",
+   "versioned_id": "scene",
+   "settings": {
+    "items": [
+     {
+      "name": "Studio background",
+      "source_uuid": "f98c5005-3ae4-48e9-bc90-ca1cb0abd705",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "id": 1,
+      "bounds_type": 2,
+      "bounds_align": 0,
+      "bounds": {
+       "x": 1920.0,
+       "y": 1080.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "private_settings": {}
+     },
+     {
+      "name": "Story 4 picture",
+      "source_uuid": "7fec0f9d-3df1-4f4c-8d87-7852d2d6082a",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 1008.0,
+       "y": 128.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "id": 2,
+      "bounds_type": 2,
+      "bounds_align": 0,
+      "bounds": {
+       "x": 864.0,
+       "y": 584.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "private_settings": {}
+     },
+     {
+      "name": "Photo frame",
+      "source_uuid": "e574cb06-6a7c-4185-966e-d06b56230a50",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "id": 3,
+      "bounds_type": 2,
+      "bounds_align": 0,
+      "bounds": {
+       "x": 1920.0,
+       "y": 1080.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "private_settings": {}
+     },
+     {
+      "name": "Camera (laptop webcam)",
+      "source_uuid": "edde15ea-2443-4f4d-ae91-987eb9a0d301",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": -420.0,
+       "y": 0.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "id": 4,
+      "bounds_type": 2,
+      "bounds_align": 0,
+      "bounds": {
+       "x": 1920.0,
+       "y": 1080.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "private_settings": {}
+     },
+     {
+      "name": "Desk",
+      "source_uuid": "227b18dd-3ded-4438-b96e-6747b32ddaf7",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "id": 5,
+      "bounds_type": 2,
+      "bounds_align": 0,
+      "bounds": {
+       "x": 1920.0,
+       "y": 1080.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "private_settings": {}
+     },
+     {
+      "name": "Lower-third bar",
+      "source_uuid": "fae57fda-06e8-4825-b249-ff5ee5d0e2e8",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "id": 6,
+      "bounds_type": 2,
+      "bounds_align": 0,
+      "bounds": {
+       "x": 1920.0,
+       "y": 1080.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "private_settings": {}
+     },
+     {
+      "name": "Story 4 headline",
+      "source_uuid": "50cf488e-6fe3-4df7-a411-85d22e782099",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 330.0,
+       "y": 872.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "id": 7,
+      "bounds_type": 0,
+      "bounds_align": 0,
+      "bounds": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "private_settings": {}
+     },
+     {
+      "name": "Story 4 photo credit",
+      "source_uuid": "87cbc057-42fb-4190-8628-f5aac2b6d38f",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 330.0,
+       "y": 960.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "id": 8,
+      "bounds_type": 0,
+      "bounds_align": 0,
+      "bounds": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "private_settings": {}
+     },
+     {
+      "name": "Logo",
+      "source_uuid": "b4ae497a-8703-421f-9727-7b1a54ac078c",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "id": 9,
+      "bounds_type": 2,
+      "bounds_align": 0,
+      "bounds": {
+       "x": 1920.0,
+       "y": 1080.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "private_settings": {}
+     }
+    ],
+    "id_counter": 9,
+    "custom_size": false
+   },
+   "enabled": true,
+   "flags": 0,
+   "mixers": 0,
+   "filters": []
+  },
+  {
+   "name": "6b Story 4 full picture",
+   "uuid": "c37a7d21-34ce-4e87-9700-d2c0def2e385",
+   "id": "scene",
+   "versioned_id": "scene",
+   "settings": {
+    "items": [
+     {
+      "name": "Story 4 picture",
+      "source_uuid": "7fec0f9d-3df1-4f4c-8d87-7852d2d6082a",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "id": 1,
+      "bounds_type": 2,
+      "bounds_align": 0,
+      "bounds": {
+       "x": 1920.0,
+       "y": 1080.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "private_settings": {}
+     },
+     {
+      "name": "Lower-third bar",
+      "source_uuid": "fae57fda-06e8-4825-b249-ff5ee5d0e2e8",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "id": 2,
+      "bounds_type": 2,
+      "bounds_align": 0,
+      "bounds": {
+       "x": 1920.0,
+       "y": 1080.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "private_settings": {}
+     },
+     {
+      "name": "Story 4 headline",
+      "source_uuid": "50cf488e-6fe3-4df7-a411-85d22e782099",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 330.0,
+       "y": 872.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "id": 3,
+      "bounds_type": 0,
+      "bounds_align": 0,
+      "bounds": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "private_settings": {}
+     },
+     {
+      "name": "Story 4 photo credit",
+      "source_uuid": "87cbc057-42fb-4190-8628-f5aac2b6d38f",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 330.0,
+       "y": 960.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "id": 4,
+      "bounds_type": 0,
+      "bounds_align": 0,
+      "bounds": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "private_settings": {}
+     },
+     {
+      "name": "Logo",
+      "source_uuid": "b4ae497a-8703-421f-9727-7b1a54ac078c",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "id": 5,
+      "bounds_type": 2,
+      "bounds_align": 0,
+      "bounds": {
+       "x": 1920.0,
+       "y": 1080.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "private_settings": {}
+     }
+    ],
+    "id_counter": 5,
+    "custom_size": false
+   },
+   "enabled": true,
+   "flags": 0,
+   "mixers": 0,
+   "filters": []
+  },
+  {
+   "name": "7 Phone close-up",
+   "uuid": "7ddf886b-f018-497a-85a7-39b88d5004bb",
+   "id": "scene",
+   "versioned_id": "scene",
+   "settings": {
+    "items": [
+     {
+      "name": "Studio background",
+      "source_uuid": "f98c5005-3ae4-48e9-bc90-ca1cb0abd705",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "id": 1,
+      "bounds_type": 2,
+      "bounds_align": 0,
+      "bounds": {
+       "x": 1920.0,
+       "y": 1080.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "private_settings": {}
+     },
+     {
+      "name": "Phone camera",
+      "source_uuid": "ef120bf6-12a5-4413-a000-f08dff8ad5b1",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "id": 2,
+      "bounds_type": 2,
+      "bounds_align": 0,
+      "bounds": {
+       "x": 1920.0,
+       "y": 1080.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "private_settings": {}
+     },
+     {
+      "name": "Lower-third bar",
+      "source_uuid": "fae57fda-06e8-4825-b249-ff5ee5d0e2e8",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "id": 3,
+      "bounds_type": 2,
+      "bounds_align": 0,
+      "bounds": {
+       "x": 1920.0,
+       "y": 1080.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "private_settings": {}
+     },
+     {
+      "name": "Welcome line",
+      "source_uuid": "f33c643a-08aa-4dba-ba6f-486a9cba0fbf",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 330.0,
+       "y": 872.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "id": 4,
+      "bounds_type": 0,
+      "bounds_align": 0,
+      "bounds": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "private_settings": {}
+     },
+     {
+      "name": "Date line",
+      "source_uuid": "5f614b35-b7ed-48f8-a31c-ff5c65d03109",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 330.0,
+       "y": 958.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "id": 5,
+      "bounds_type": 0,
+      "bounds_align": 0,
+      "bounds": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "private_settings": {}
+     },
+     {
+      "name": "Logo",
+      "source_uuid": "b4ae497a-8703-421f-9727-7b1a54ac078c",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "id": 6,
+      "bounds_type": 2,
+      "bounds_align": 0,
+      "bounds": {
+       "x": 1920.0,
+       "y": 1080.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "private_settings": {}
+     }
+    ],
+    "id_counter": 6,
+    "custom_size": false
+   },
+   "enabled": true,
+   "flags": 0,
+   "mixers": 0,
+   "filters": []
+  },
+  {
+   "name": "8 Closing",
+   "uuid": "72efbe5e-2f83-4fac-9cc1-820da8f8ccd1",
+   "id": "scene",
+   "versioned_id": "scene",
+   "settings": {
+    "items": [
+     {
+      "name": "Closing card",
+      "source_uuid": "2225d5ea-a016-4414-b851-82b4d846b9ec",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "id": 1,
+      "bounds_type": 2,
+      "bounds_align": 0,
+      "bounds": {
+       "x": 1920.0,
+       "y": 1080.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "private_settings": {}
+     }
+    ],
+    "id_counter": 1,
+    "custom_size": false
+   },
+   "enabled": true,
+   "flags": 0,
+   "mixers": 0,
+   "filters": []
+  },
+  {
+   "name": "Studio background",
+   "uuid": "f98c5005-3ae4-48e9-bc90-ca1cb0abd705",
+   "id": "image_source",
+   "versioned_id": "image_source",
+   "settings": {
+    "file": "C:/BangStudio/template/studio-bg.png",
+    "unload": false
+   },
+   "enabled": true,
+   "muted": false,
+   "volume": 1.0,
+   "flags": 0,
+   "mixers": 0,
+   "filters": []
+  },
+  {
+   "name": "Desk",
+   "uuid": "227b18dd-3ded-4438-b96e-6747b32ddaf7",
+   "id": "image_source",
+   "versioned_id": "image_source",
+   "settings": {
+    "file": "C:/BangStudio/template/desk.png",
+    "unload": false
+   },
+   "enabled": true,
+   "muted": false,
+   "volume": 1.0,
+   "flags": 0,
+   "mixers": 0,
+   "filters": []
+  },
+  {
+   "name": "Lower-third bar",
+   "uuid": "fae57fda-06e8-4825-b249-ff5ee5d0e2e8",
+   "id": "image_source",
+   "versioned_id": "image_source",
+   "settings": {
+    "file": "C:/BangStudio/template/lower-third.png",
+    "unload": false
+   },
+   "enabled": true,
+   "muted": false,
+   "volume": 1.0,
+   "flags": 0,
+   "mixers": 0,
+   "filters": []
+  },
+  {
+   "name": "Logo",
+   "uuid": "b4ae497a-8703-421f-9727-7b1a54ac078c",
+   "id": "image_source",
+   "versioned_id": "image_source",
+   "settings": {
+    "file": "C:/BangStudio/template/logo-bug.png",
+    "unload": false
+   },
+   "enabled": true,
+   "muted": false,
+   "volume": 1.0,
+   "flags": 0,
+   "mixers": 0,
+   "filters": []
+  },
+  {
+   "name": "Photo frame",
+   "uuid": "e574cb06-6a7c-4185-966e-d06b56230a50",
+   "id": "image_source",
+   "versioned_id": "image_source",
+   "settings": {
+    "file": "C:/BangStudio/template/photo-frame.png",
+    "unload": false
+   },
+   "enabled": true,
+   "muted": false,
+   "volume": 1.0,
+   "flags": 0,
+   "mixers": 0,
+   "filters": []
+  },
+  {
+   "name": "Camera (laptop webcam)",
+   "uuid": "edde15ea-2443-4f4d-ae91-987eb9a0d301",
+   "id": "dshow_input",
+   "versioned_id": "dshow_input",
+   "settings": {},
+   "enabled": true,
+   "muted": false,
+   "volume": 1.0,
+   "flags": 0,
+   "mixers": 0,
+   "filters": [
+    {
+     "name": "Green screen",
+     "uuid": "4507587f-f29b-499d-9048-febc7edafd21",
+     "id": "chroma_key_filter",
+     "versioned_id": "chroma_key_filter_v2",
+     "enabled": true,
+     "settings": {
+      "key_color_type": "green",
+      "similarity": 400,
+      "smoothness": 80
+     }
+    }
+   ]
+  },
+  {
+   "name": "Phone camera",
+   "uuid": "ef120bf6-12a5-4413-a000-f08dff8ad5b1",
+   "id": "dshow_input",
+   "versioned_id": "dshow_input",
+   "settings": {},
+   "enabled": true,
+   "muted": false,
+   "volume": 1.0,
+   "flags": 0,
+   "mixers": 0,
+   "filters": [
+    {
+     "name": "Green screen",
+     "uuid": "0f9e07a5-fe3a-41c8-8e4a-ebb2fb159fae",
+     "id": "chroma_key_filter",
+     "versioned_id": "chroma_key_filter_v2",
+     "enabled": true,
+     "settings": {
+      "key_color_type": "green",
+      "similarity": 400,
+      "smoothness": 80
+     }
+    }
+   ]
+  },
+  {
+   "name": "Opening card",
+   "uuid": "93f1ac58-0843-4cd6-80e7-f85a78642e83",
+   "id": "image_source",
+   "versioned_id": "image_source",
+   "settings": {
+    "file": "C:/BangStudio/template/opening.png",
+    "unload": false
+   },
+   "enabled": true,
+   "muted": false,
+   "volume": 1.0,
+   "flags": 0,
+   "mixers": 0,
+   "filters": []
+  },
+  {
+   "name": "Closing card",
+   "uuid": "2225d5ea-a016-4414-b851-82b4d846b9ec",
+   "id": "image_source",
+   "versioned_id": "image_source",
+   "settings": {
+    "file": "C:/BangStudio/template/closing.png",
+    "unload": false
+   },
+   "enabled": true,
+   "muted": false,
+   "volume": 1.0,
+   "flags": 0,
+   "mixers": 0,
+   "filters": []
+  },
+  {
+   "name": "Date line",
+   "uuid": "5f614b35-b7ed-48f8-a31c-ff5c65d03109",
+   "id": "text_gdiplus",
+   "versioned_id": "text_gdiplus_v2",
+   "settings": {
+    "read_from_file": true,
+    "file": "C:/BangStudio/today/date.txt",
+    "font": {
+     "face": "Arial",
+     "size": 30,
+     "style": "Regular",
+     "flags": 0
+    },
+    "color": 4294967295
+   },
+   "enabled": true,
+   "muted": false,
+   "volume": 1.0,
+   "flags": 0,
+   "mixers": 0,
+   "filters": []
+  },
+  {
+   "name": "Welcome line",
+   "uuid": "f33c643a-08aa-4dba-ba6f-486a9cba0fbf",
+   "id": "text_gdiplus",
+   "versioned_id": "text_gdiplus_v2",
+   "settings": {
+    "read_from_file": true,
+    "file": "C:/BangStudio/today/lower0.txt",
+    "font": {
+     "face": "Arial",
+     "size": 52,
+     "style": "Bold",
+     "flags": 1
+    },
+    "color": 4279243800
+   },
+   "enabled": true,
+   "muted": false,
+   "volume": 1.0,
+   "flags": 0,
+   "mixers": 0,
+   "filters": []
+  },
+  {
+   "name": "Story 1 picture",
+   "uuid": "e084a920-3c67-480d-bb2a-c5cf0e10a551",
+   "id": "image_source",
+   "versioned_id": "image_source",
+   "settings": {
+    "file": "C:/BangStudio/today/story1.jpg",
+    "unload": false
+   },
+   "enabled": true,
+   "muted": false,
+   "volume": 1.0,
+   "flags": 0,
+   "mixers": 0,
+   "filters": []
+  },
+  {
+   "name": "Story 1 headline",
+   "uuid": "0c7828f9-489f-4f7d-929e-382589211947",
+   "id": "text_gdiplus",
+   "versioned_id": "text_gdiplus_v2",
+   "settings": {
+    "read_from_file": true,
+    "file": "C:/BangStudio/today/lower1.txt",
+    "font": {
+     "face": "Arial",
+     "size": 52,
+     "style": "Bold",
+     "flags": 1
+    },
+    "color": 4279243800
+   },
+   "enabled": true,
+   "muted": false,
+   "volume": 1.0,
+   "flags": 0,
+   "mixers": 0,
+   "filters": []
+  },
+  {
+   "name": "Story 1 photo credit",
+   "uuid": "c5069f70-6dcb-4568-8f72-c5dae2f736b1",
+   "id": "text_gdiplus",
+   "versioned_id": "text_gdiplus_v2",
+   "settings": {
+    "read_from_file": true,
+    "file": "C:/BangStudio/today/credit1.txt",
+    "font": {
+     "face": "Arial",
+     "size": 26,
+     "style": "Regular",
+     "flags": 0
+    },
+    "color": 4294967295
+   },
+   "enabled": true,
+   "muted": false,
+   "volume": 1.0,
+   "flags": 0,
+   "mixers": 0,
+   "filters": []
+  },
+  {
+   "name": "Story 2 picture",
+   "uuid": "51fb765e-2dd1-4037-abe7-47a49174d888",
+   "id": "image_source",
+   "versioned_id": "image_source",
+   "settings": {
+    "file": "C:/BangStudio/today/story2.jpg",
+    "unload": false
+   },
+   "enabled": true,
+   "muted": false,
+   "volume": 1.0,
+   "flags": 0,
+   "mixers": 0,
+   "filters": []
+  },
+  {
+   "name": "Story 2 headline",
+   "uuid": "a66c4757-21a5-4160-9306-62409fe39fbe",
+   "id": "text_gdiplus",
+   "versioned_id": "text_gdiplus_v2",
+   "settings": {
+    "read_from_file": true,
+    "file": "C:/BangStudio/today/lower2.txt",
+    "font": {
+     "face": "Arial",
+     "size": 52,
+     "style": "Bold",
+     "flags": 1
+    },
+    "color": 4279243800
+   },
+   "enabled": true,
+   "muted": false,
+   "volume": 1.0,
+   "flags": 0,
+   "mixers": 0,
+   "filters": []
+  },
+  {
+   "name": "Story 2 photo credit",
+   "uuid": "51b9a758-5935-4a9d-ac93-e8ccdbcfac19",
+   "id": "text_gdiplus",
+   "versioned_id": "text_gdiplus_v2",
+   "settings": {
+    "read_from_file": true,
+    "file": "C:/BangStudio/today/credit2.txt",
+    "font": {
+     "face": "Arial",
+     "size": 26,
+     "style": "Regular",
+     "flags": 0
+    },
+    "color": 4294967295
+   },
+   "enabled": true,
+   "muted": false,
+   "volume": 1.0,
+   "flags": 0,
+   "mixers": 0,
+   "filters": []
+  },
+  {
+   "name": "Story 3 picture",
+   "uuid": "c83b4e7b-22ef-4928-9d40-9a7c947df9db",
+   "id": "image_source",
+   "versioned_id": "image_source",
+   "settings": {
+    "file": "C:/BangStudio/today/story3.jpg",
+    "unload": false
+   },
+   "enabled": true,
+   "muted": false,
+   "volume": 1.0,
+   "flags": 0,
+   "mixers": 0,
+   "filters": []
+  },
+  {
+   "name": "Story 3 headline",
+   "uuid": "d5bf59f0-7a95-4862-8a7f-dafbdb9649f7",
+   "id": "text_gdiplus",
+   "versioned_id": "text_gdiplus_v2",
+   "settings": {
+    "read_from_file": true,
+    "file": "C:/BangStudio/today/lower3.txt",
+    "font": {
+     "face": "Arial",
+     "size": 52,
+     "style": "Bold",
+     "flags": 1
+    },
+    "color": 4279243800
+   },
+   "enabled": true,
+   "muted": false,
+   "volume": 1.0,
+   "flags": 0,
+   "mixers": 0,
+   "filters": []
+  },
+  {
+   "name": "Story 3 photo credit",
+   "uuid": "3ccf1d89-fbb2-4cf9-9989-3c22830bd26c",
+   "id": "text_gdiplus",
+   "versioned_id": "text_gdiplus_v2",
+   "settings": {
+    "read_from_file": true,
+    "file": "C:/BangStudio/today/credit3.txt",
+    "font": {
+     "face": "Arial",
+     "size": 26,
+     "style": "Regular",
+     "flags": 0
+    },
+    "color": 4294967295
+   },
+   "enabled": true,
+   "muted": false,
+   "volume": 1.0,
+   "flags": 0,
+   "mixers": 0,
+   "filters": []
+  },
+  {
+   "name": "Story 4 picture",
+   "uuid": "7fec0f9d-3df1-4f4c-8d87-7852d2d6082a",
+   "id": "image_source",
+   "versioned_id": "image_source",
+   "settings": {
+    "file": "C:/BangStudio/today/story4.jpg",
+    "unload": false
+   },
+   "enabled": true,
+   "muted": false,
+   "volume": 1.0,
+   "flags": 0,
+   "mixers": 0,
+   "filters": []
+  },
+  {
+   "name": "Story 4 headline",
+   "uuid": "50cf488e-6fe3-4df7-a411-85d22e782099",
+   "id": "text_gdiplus",
+   "versioned_id": "text_gdiplus_v2",
+   "settings": {
+    "read_from_file": true,
+    "file": "C:/BangStudio/today/lower4.txt",
+    "font": {
+     "face": "Arial",
+     "size": 52,
+     "style": "Bold",
+     "flags": 1
+    },
+    "color": 4279243800
+   },
+   "enabled": true,
+   "muted": false,
+   "volume": 1.0,
+   "flags": 0,
+   "mixers": 0,
+   "filters": []
+  },
+  {
+   "name": "Story 4 photo credit",
+   "uuid": "87cbc057-42fb-4190-8628-f5aac2b6d38f",
+   "id": "text_gdiplus",
+   "versioned_id": "text_gdiplus_v2",
+   "settings": {
+    "read_from_file": true,
+    "file": "C:/BangStudio/today/credit4.txt",
+    "font": {
+     "face": "Arial",
+     "size": 26,
+     "style": "Regular",
+     "flags": 0
+    },
+    "color": 4294967295
+   },
+   "enabled": true,
+   "muted": false,
+   "volume": 1.0,
+   "flags": 0,
+   "mixers": 0,
+   "filters": []
+  }
+ ],
+ "groups": [],
+ "current_transition": "Fade",
+ "transition_duration": 300,
+ "transitions": [],
+ "quick_transitions": [],
+ "saved_projectors": [],
+ "modules": {}
+}

@@ -1,0 +1,47 @@
+name: Studio rundown (daily pack for OBS)
+
+on:
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Date (YYYY-MM-DD). Empty = today"
+        required: false
+        default: ""
+      ids:
+        description: "Story IDs, comma-separated. Empty = the 4 most recently published stories"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sportnews
+  cancel-in-progress: false
+
+jobs:
+  rundown:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Make the pack (nothing is posted)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          DATE: ${{ inputs.date }}
+          IDS: ${{ inputs.ids }}
+        run: python -m sportnews rundown "$DATE" --ids "$IDS"
+      - run: |
+          git config user.name  "sportnews-bot"
+          git config user.email "sportnews-bot@users.noreply.github.com"
+          git add output/studio data/last_rundown.log
+          git diff --cached --quiet || git commit -m "Studio rundown ${{ inputs.date }}"
+          for i in 1 2 3; do
+            git pull --rebase --autostash && git push && break
+            sleep 10
+          done

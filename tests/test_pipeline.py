@@ -1639,3 +1639,37 @@ def test_daily_bulletin_story(repo):
     b = story_for({}, "bulletin-2026-11-29")
     assert b["bulletin"] and b["id"] == "bulletin-2026-11-29"
     assert story_for({}, "bulletin-today") is None and story_for({}, "2026-11-29-news-zzzzzz") is None
+
+
+def test_studio_template_and_rundown(repo):
+    """29 Nov 2026: OBS studio template + daily rundown pack (facts only from published stories, video-safe pictures)."""
+    import json as _j, zipfile
+    from sportnews import studio
+    from sportnews.common import save_articles
+    col = studio.scene_collection()
+    names = [s["name"] for s in col["scene_order"]]
+    assert names[0] == "1 Opening" and names[-1].endswith("Closing") and "3 Story 1" in names
+    by_uuid = {s["uuid"] for s in col["sources"]}
+    for s in col["sources"]:
+        for it in (s.get("settings") or {}).get("items", []):
+            assert it["source_uuid"] in by_uuid                     # every scene item points to a real source
+    files = {s["settings"].get("file") for s in col["sources"] if s.get("settings", {}).get("file")}
+    assert "C:/BangStudio/today/lower1.txt" in files and "C:/BangStudio/template/studio-bg.png" in files
+    z = studio.make_template(repo / "studio" / "template")
+    assert {"template/BangStudio.json", "template/studio-bg.png", "template/desk.png"} <= set(zipfile.ZipFile(z).namelist())
+    base = {"type": "news", "status": "published", "sources": [], "published_to": [], "date": "2026-11-29"}
+    save_articles([
+        dict(base, id="a1", slug="spurs", published_at="2026-11-29T13:40:00+07:00", sport="basketball",
+             images=[{"url": "https://u/sa.jpg", "license": "CC BY-SA 4.0"}],
+             en={"headline": "Spurs Overturn 20-Point Deficit to Beat Lakers 99-96 and Reach NBA Cup Quarter-Finals",
+                 "subheadline": "Castle scored 26.", "body_markdown": "x"}),
+        dict(base, id="a2", slug="old", published_at="2026-11-20T10:00:00+07:00", en={"headline": "Old", "body_markdown": "y"}),
+        dict(base, id="a3", slug="draft", status="draft", en={"headline": "Draft", "body_markdown": "z"})])
+    zp = studio.make_rundown(cfg(), "2026-11-29")
+    today = repo / "output/studio/2026-11-29/today"
+    assert (today / "lower1.txt").read_text().startswith("Spurs Overturn") and len((today / "lower1.txt").read_text()) <= 63
+    assert (today / "credit1.txt").read_text() == "Graphic: Bang Sport Daily"      # CC BY-SA photo never used in video
+    assert "Castle scored 26." in (today / "teleprompter.html").read_text()
+    yt = (today / "youtube.txt").read_text()
+    assert "https://bangsportdaily.com/en/spurs" in yt and "Draft" not in yt
+    assert (today / "lower3.txt").read_text() == "" and "today/story4.jpg" in zipfile.ZipFile(zp).namelist()
