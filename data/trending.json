@@ -1,616 +1,198 @@
 {
-  "updated": "2026-11-29T13:42:38+00:00",
+  "updated": "2026-11-29T17:45:07+00:00",
   "stories": [
     {
-      "key": "936dcb5eca",
-      "title": "Feliciano Lopez admits if he will be supporting Spain against Italy despite being Davis Cup Finals tournament director",
-      "summary": "Feliciano Lopez will be present for the Davis Cup Final between Spain and Italy Lopez is a four-time Davis Cup champion with Spain, and was...",
+      "key": "d53033d87c",
+      "title": "Who had a game to forget? - player ratings for Everton v Liverpool",
+      "summary": "How Everton and Liverpool's players rated in their Premier League match",
       "lang": "en",
-      "sport": "tennis",
-      "outlets": 30,
+      "sport": "football",
+      "outlets": 6,
       "growth": 0,
-      "heat": 64.2,
-      "published": "2026-11-29T08:00:00+00:00",
-      "latest": "2026-11-29T12:19:24+00:00",
+      "heat": 16.13,
+      "published": "2026-11-29T13:53:50+00:00",
+      "latest": "2026-11-29T17:10:37+00:00",
       "refs": [
         {
-          "source": "Yahoo Sports – Tennis",
-          "link": "https://sports.yahoo.com/tennis/articles/feliciano-lopez-admits-supporting-spain-080000690.html",
-          "title": "Feliciano Lopez admits if he will be supporting Spain against Italy despite being Davis Cup Finals tournament director"
+          "source": "BBC Sport",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cv62pzkpdklgo?at_medium=RSS&at_campaign=rss",
+          "title": "Who had a game to forget? - player ratings for Everton v Liverpool"
         },
         {
-          "source": "Tennishead",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWl9KeUs5cTVVMTdqdDVITml1aV90RFNGbXU4VHoyQTVfdGRzb3NhQVgxUWl2dEdsc1VqOHpRVkNpSmY0dlpmbFBBaG5yV3ZWSTloVkg5ZkZNc3hqVjVTSmNPdE90V0xjcjR0VHdHOE5obElCbERaUTcyTDlIR0lvZWJER19uSWNGWXFoLUlfLTVweEFiN0lxd25vUUsxUFZCS3I5VVBoMXVyT2FvRUNNRTJVbVVOOUdSYm1laXF6dUhnR0RsR2N6ZENyODhmNlhWRnZuZEQ2aUhBQQ?oc=5",
-          "title": "Feliciano Lopez admits if he will be supporting Spain against Italy despite being Davis Cup Finals tournament director"
+          "source": "ESPN",
+          "link": "https://www.espn.com/soccer/story/_/id/50633431/liverpool-everton-merseyside-derby-premier-league",
+          "title": "Draw at Everton is reality check for Liverpool title ambitions"
         },
         {
-          "source": "Springfield News-Sun",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYTBGQmVJUENrYzItRjdfYkhLb05pSlN2SUtaRWVJdWNfanRfbS1XdWUyb0dEVm9KdlNLa3FPREhKQTJJeERIb1hPeWVKb01nWmNRemNMUXA4cnhwYkQ4eHJlQ0NmaVdUVFhnQkpyMFdaaGdHYmZHTDZudHN3TjEzZlZNWHNMbklEcnBNNnp2c0VvVHlham05aUVKOHhicTJZTFF4YjRpaXdGcnFwTGk5Q1JLQjA2emFKUUxrTTNjdnBha21nTVIyTnRMSjVkUQ?oc=5",
-          "title": "APTOPIX Italy Davis Cup Finals Tennis"
+          "source": "The Independent – Sport",
+          "link": "https://www.independent.co.uk/sport/football/everton-liverpool-live-stream-score-premier-league-b3093213.html",
+          "title": "Everton v Liverpool LIVE: Frantic Merseyside derby ends all square after Frimpong clanger cancels out Szoboszlai cracker"
         },
         {
-          "source": "WV News",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZXlsOXdSdmY5SEtwOU05QWZJRHpESHpXN1VmQWJ5LVdrUml5WThIVTZUVFNBOWRWWENxaHhXb3luR01iOWpCRjR4YkpydlI5aExrcW1YNFVDUVE0UElGdHowZW56XzdrNi1ZQ0hRazVxOHBYM2FyU2R4NVg5dHM4ZTIzUnlqeFZXVXpWSU5EdjU1c3hrZkY3ZVQ1bWZNZTdhRTNwYi1xa1pxcU0xcGRrTg?oc=5",
-          "title": "Italy Davis Cup Finals Tennis"
+          "source": "The Guardian Sport",
+          "link": "https://www.theguardian.com/football/2026/nov/29/everton-liverpool-premier-league-match-report",
+          "title": "Everton battle back to draw with Liverpool in frantic Merseyside derby"
+        },
+        {
+          "source": "Yahoo Sports – Soccer",
+          "link": "https://sports.yahoo.com/soccer/articles/liverpool-left-one-regret-spurning-152408994.html",
+          "title": "Liverpool left with one regret after spurning derby opportunity in Everton stalemate"
         },
         {
           "source": "Sky Sports",
-          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxONnNwdmZQOFFmR0NaQ3p3RDJQTDR5b2V1UWhUcG8ydHE4bGVZcXkxOWNjQmlPQUd5SXdtVWdGZE9ZU3RwbmdCRy12MHRKOURveThMcWtnTHQzQWtMaEY5QUVKT3N1T2VsTUlwSTZwOHkzTUpjb0NOVi0zdi1DVkVMRXdfYVVyUjVCSzFqd214NmRFeUhEdlgxdGx3aEJNQmxHeDZYa0NmRkZIdVFvUDNhSHhWVVY3Z2dteUZIMXZMektZd3gtVW5nQkxMRTMwVmN6QzBDWElVQ3NrRllQUWRIeEZPRHY3c0ZtUUhEN1pxLTVnTWpWdXBTWHhWMHVkaUZp?oc=5",
-          "title": "Davis Cup tennis: Great Britain beaten in semi-finals as Carlos Alcaraz thrashes Arthur Fery to set up Spain-Italy final"
-        },
-        {
-          "source": "The Guardian",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQamt1cGlZSTBLd3ZSVGpJRURIdmRZbHlvOU9sLTZCTmc0eVJGb0Q4MkpMZFdteE5qU2hfQnBRRmpLWUVJVkVBSU8ySE9JNnBOSzZOY0hIbEhJV3dTNndtOWlxOUVINFc4Uk5DZUxfcDVkTzctMkJtcEdoR09FRzdSUTFQbjJVZzBlZGI1aEVFR3lFOUN2UHRuYTJxdHpSc2s?oc=5",
-          "title": "Great Britain crash out of Davis Cup after Carlos Alcaraz dominates Arthur Fery"
-        },
-        {
-          "source": "The Times",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcXdnOGNlcFpyQ0tPdFhsQllVYmR0YkZ4U3pLQUJVUFhmWTBqQ2pRNkNmWGxwbTRXZTFaODV6eWp2MGRBczYtWXVnMGhmSW95ZldyaXFNNTIxRjNPWEFlY1NLS2Fuc0k3M0N3dGE5aWViWkgwUlVwdXQ3TW5QVXBQTnRrdzdSR0Y4V3hzczJldEZacXVzTUdjak56RkRyTTNKMjh1RFppS2xhS2Fnbmh5UkxSWmFVWWg5ZEh4OWlaY25WQW9ZbUY2YVcza1Y?oc=5",
-          "title": "Great Britain denied Davis Cup final as Carlos Alcaraz beats Arthur Fery"
-        },
-        {
-          "source": "The Guardian – Tennis",
-          "link": "https://www.theguardian.com/sport/2026/nov/28/gb-davis-cup-carlos-alcaraz-arthur-fery-tennis-spain",
-          "title": "Great Britain crash out of Davis Cup after Carlos Alcaraz dominates Arthur Fery"
+          "link": "https://www.skysports.com/football/everton-vs-liverpool/report/559557",
+          "title": "Liverpool held by Everton in lively derby as Szoboszlai scores stunner"
         }
       ],
-      "first_seen": "2026-11-29T13:42:38+00:00"
+      "first_seen": "2026-11-29T17:45:07+00:00"
     },
     {
-      "key": "65cc75a361",
-      "title": "England Beat Australia In Thrilling 4th T20I Despite Mitchell Marsh's 119, Clinch Series Win",
-      "summary": "England Beat Australia In Thrilling 4th T20I Despite Mitchell Marsh's 119, Clinch Series Win NDTV Sports",
+      "key": "e048bb59ec",
+      "title": "Arsenal v Manchester City: Premier League – live",
+      "summary": "⚽️ Premier League updates from the 4.30pm GMT kick-off ⚽️ Live match centre | Latest table | Follow us on BlueSky Declan Rice is the shock absentee from the Arsenal team. He picked up a dead leg in the Champions League game against Borussia Dortmund on Tuesday night and while it is not serious and he was almost able to shake it off, the decision has been taken not to risk him. Andoni Iraola lament",
       "lang": "en",
-      "sport": "cricket",
-      "outlets": 21,
+      "sport": "football",
+      "outlets": 5,
       "growth": 0,
-      "heat": 46.1,
-      "published": "2026-11-29T12:54:13+00:00",
-      "latest": "2026-11-29T13:22:58+00:00",
+      "heat": 14.32,
+      "published": "2026-11-29T17:34:42+00:00",
+      "latest": "2026-11-29T17:38:58+00:00",
       "refs": [
         {
-          "source": "NDTV Sports",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdWV0dkJUbjBDMHc0cWJNQ2VyeXV6eGoybTAyLUdsemFlM0M3OUNEM2h0TDZ6MGFkalVaYUwxRlVOZmprM000MDJiTkFFQU9xOE9rdXF4cWJfNG9RaEZ3ZkNQTXdtRTRUZm5LMTFUVWRqZGNYQzNVX0dXTEtYeUx3aFJLMVFUVU9PU3hqRGpmRFZXSzNJZlFvT2ViXzN6ZldDWjR3N3BrT3hMbnZtRVM2WXdRS01OS0xNSS1YSnpOaWdXZm1iVnExU0lacw?oc=5",
-          "title": "England Beat Australia In Thrilling 4th T20I Despite Mitchell Marsh's 119, Clinch Series Win"
+          "source": "The Guardian – Football",
+          "link": "https://www.theguardian.com/football/live/2026/nov/29/arsenal-v-manchester-city-premier-league-live-score-updates",
+          "title": "Arsenal v Manchester City: Premier League – live"
         },
         {
-          "source": "The Times of India",
-          "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQakpYc3BGaG5PWmpFU19ENlhDbWlPb3I0NFBTOFRneF83R0Y4THdxcUZvdGRjWU15Rkd1SXh4X1BScmtaWm9oWS1oaDJkcjc0RXRFR0RET1NvNWN5LXFIUEhON0l3dGc2S1VpTHdnZm5PZmxmNFotM0lhWGswOThjMGZIMk92ci1ZVGlOdEtTcnlITVkzVHRILXZrLWNfakdsUGJMVHd3QnlScmo5aFFOT09jYXI2MVRWTTljN0NRWnY0WHBpWUh2aXhfUkNMQ3dxb1RXUnk4MDJxd213dzUyTUYwdWt3V3cxc2U5THpLZW42M0FPMlNEQjBpXzR1X1RGbG9UY1czeEFLWjFfQmfSAZMCQVVfeXFMUGs5ZE1uVXktcXQ2YlZRQXl3V2s4azVWZnMzVTRTSXVoMjdNQVF6Q3FITTUtRFBuX1F6bU00Qi1wQ1lkdzJucmZabmdQbXJtVUN2VUdmeVdhbU5sRS03TGRxZkpOMnBsSnZQcXczTm5idll5b0luUEVQWTN1eEI4WlB0aEZjZWx5d0c4Q04yMG55RlN0NVNLTUZoQ3QxcXN6bXp1eks3X09qd3VmZU1TUmhYdURwUEo2dTV6Tkkydk81VzNGR0R2MjZLT1ZWNGd1cU9ESmxNUE92UWd0cmxmWnRXUThhUmJOaU9BdmpWaU12V3JTeW9GLXRKdnppNDlNNzViTU1nQnJsZFVpUkJCS1RYV0U?oc=5",
-          "title": "Mitchell Marsh's stunning 119 goes in vain as England beat Australia in thriller to seal T20I series"
+          "source": "Yahoo Sports – Soccer",
+          "link": "https://sports.yahoo.com/soccer/articles/mikel-arteta-suspended-arsenal-next-172055483.html",
+          "title": "Mikel Arteta suspended for Arsenal’s next match after breaking Premier League rule"
         },
         {
-          "source": "Howl.Link",
-          "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1KNEFjVGhTRmlXbFR3b0dITE1uN2FaSVNGU09Na19rejUzMmw5Vm95bm92ODNEOG01NkRB?oc=5",
-          "title": "Australia v England | Fourth T20I"
+          "source": "The Independent – Sport",
+          "link": "https://www.independent.co.uk/sport/football/mikel-arteta-suspension-booking-arsenal-brentford-premier-league-b3093501.html",
+          "title": "Mikel Arteta suspended for Arsenal’s next match after breaking Premier League rule"
         },
         {
-          "source": "cricket.com.au",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObHpKOU5CRllVQTZISHlXSHpQUHg2OHlxVFhMb1FwR0hpX0g3RUJFTkxjNzVzS2hvZEpTYlJKMTc0ZGt0WmQ3Z3FKcUlGMmhFSjVVZjQ2RFZTMnNhRmRBYWdJUU0tZXYzMk9kaHNfNnJ5QlNWNEVEYUY4YU5jdE1ZWTRYOWRPT3BOazY3QllxRkMxa0swdU90czJUc2ptcTZhYjNfS1NTS2RaY0k3UE1CQUdQU3V2YmpKR0UyWkYybkIxTHc?oc=5",
-          "title": "Australia v England | Fourth T20I"
+          "source": "BBC Sport – Football",
+          "link": "https://www.bbc.co.uk/sport/football/articles/c60md827w38mo?at_medium=RSS&at_campaign=rss",
+          "title": "Why counter-attacks will be crucial for Man City against Arsenal - Pulis"
         },
         {
-          "source": "India Today",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNS1hPQ3M5QXl4QUVOd2lNS0hJMjFDMmJlOU82azBMYjZGcVFLY011d3lGMS1xeC10LUU0OF9IUFF5UTJPR3J4eFNjSmRfMHR2cUpkSmZWLTd4ZEk3ak9tOEhDVUp1eV9LY2hKUHZ5V3NLcmxDbUktQk00SnNwZDY4TE1QSmZ5WXZOMzZyVXRyb2FHelZTTm11VWZmUzl6WGpxSndCVGdIN1NtdUVRcFVEZUZrbTQtRlh4ZG0zRDNTRDc3ajdGaE13RmlfdjdJUnVFSjVpbE12UdIB3AFBVV95cUxPT29zb0JCS3VtZEZfYldoQXdwbW1lTUcyOHBlb3FFMS1SQ3dWbnhKZG5PNEtFdkZjTkRJSE9jSXB5RFUzRXBRcFVrQjNnUlZwNHdnTnRJNkYydS1scjlGQ0hqT2h2U0JHOE1ic1RQZWo2QlVsSEJkcXk5SXI2ZFlsU0tqbHphbTRYeVNHRVg5YzJNVXZ2SnBIOVMwVllMcVg4YXpfcllrRjY3ZngxZEdMRGhyNHBtcmIxWVRtdlh4T0Z0TWxkX3dlb2FjT1Qzc05UbnZXSUlIaWZPRGNm?oc=5",
-          "title": "Mitchell Marsh's heroic century in vain as England clinch T20I series vs Australia"
-        },
-        {
-          "source": "Breaking News, Latest News and Videos",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaTZQX012QWtJaV9RS0x1cDFjcXBUdFVRdkdyOWE4UXl4RTVvMlNWWEFVaFRjZGRhS2FMc2VBQnRIM0s4ZlVBRmZpb19ZY0tkS1IwRDZ5QkdET050bWQ5UDJzX2djSHdWR2xtdnRUSmZ0T2hQb3dvNTN0dFFfRVNpTmRaN1dlUTRZel9uSTJMY0xFcFlaR0VPb1g4a9IBoAFBVV95cUxOUGtHZEI1RTdOZXFQZlBqa3dNelZQMEotNGJZSVFrbnRZMFpzU0EyN1JBSlVNWE44VTRyWlMyWExuelY0SXIxRHNsdm1JdDF0U3pRT0dIeWY5a19yZXo2UGRXck5Vc1g2cTNENE9aaUkzaWNXN3JURzhQamNkZ0M4ancwdUM0TC16c3g5d2t5clBBLXlSSm5ibjM3SjhkLWlw?oc=5",
-          "title": "England wins the toss and bats first against Australia in 4th cricket T20 at SCG - ABC News"
-        },
-        {
-          "source": "Toronto Star",
-          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNM1g4cTVJM3Q1LUY5SzZSdWwxRVd3YkNqU1JqOWJLdzZqenlvUHhsRktidkV1aVRaSEk2VndGSzdBV0dfQjlzMmxhbjVJajNHZzdGbHdjRm5tXzh3WFdaUkozMHZXZ01vQTFKTjBvem0zMGxlVG94bnJwa2k0WlUtNGNQcnozLVZadjZuMGRwLXA3TDdBNE92anBfcTRjYzJnM2lUQl90eU5JZGZPUE0tMGRqRjRNYWh4cEthZ0huVUxrYl9pb3EtTjRoVVNGYXRuZDhOVkhVcGhWZzZOUmlsTHlqZ1JiRDZzaTFYVkEyOHdWWnp2TFQ5TEhraTFTZw?oc=5",
-          "title": "England wins the toss and bats first against Australia in 4th cricket T20 at SCG"
-        },
-        {
-          "source": "The News-Enterprise",
-          "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPMEgxeTRsdFNfV2cyMTQwQnVjLVlUczU1azNZYVJNTlhMZ2x0eHBBNkVQUjhMMEZVZzZrdnY1ZzZUWXJ1MmNNVWpPZVBZc25oYlRvcm4zNktoTjZTcUN6QnR5Rk92SlZ6Zk9KNkVnd0pfTDZfYzlwMjRNLUZzRkZ4TUR4T1hhei10eFFfWWxhZkx5cHl2R0dNMW1XZFF5YjI4emdMNnVFa2NaSlpEbi0wbjNqRUkzSVY4QWRmR3pjclM5VVA4QXp4a1ZrZUZFbjZhRVBaQ19zY2QzbVZQMWMtY291LVBNcE5YOFpiOGVMYzl3RkdqMFQ4eXNNLXFYQ1dsTVNDcG1BbUxxTmVlR0dZcA?oc=5",
-          "title": "England wins the toss and bats first against Australia in 4th cricket T20 at SCG"
+          "source": "Sky Sports",
+          "link": "https://www.skysports.com/football/arsenal-vs-manchester-city/live/559554",
+          "title": "Fernandez puts Man City back in front against Arsenal LIVE!"
         }
       ],
-      "first_seen": "2026-11-29T13:42:38+00:00"
+      "first_seen": "2026-11-29T17:45:07+00:00"
     },
     {
-      "key": "8a6936de1b",
-      "title": "Терещенко победила в масс-старте 1 этапа Кубка Содружества в Ханты-Мансийске",
-      "summary": "Терещенко победила в масс-старте 1 этапа Кубка Содружества в Ханты-Мансийске Rusbiathlon.ru",
+      "key": "340768fca5",
+      "title": "Музетти обыграл Ходара в первом матче финала Кубка Дэвиса",
+      "summary": "",
       "lang": "ru",
-      "sport": null,
-      "outlets": 13,
+      "sport": "tennis",
+      "outlets": 4,
       "growth": 0,
-      "heat": 30.36,
-      "published": "2026-11-29T12:00:30+00:00",
-      "latest": "2026-11-29T13:08:47+00:00",
+      "heat": 12.27,
+      "published": "2026-11-29T17:26:09+00:00",
+      "latest": "2026-11-29T17:26:09+00:00",
       "refs": [
-        {
-          "source": "Rusbiathlon.ru",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXaFFuZy1SeHE0bFdHVWhINk1vOWp2NmhOcE1ZYTVUTTVnRV9UemlXTkphMUE2alhmandKS0I2WEd0WmIxVnA3RG43b0VpcTZobnZLQk5UOGpHUQ?oc=5",
-          "title": "Терещенко победила в масс-старте 1 этапа Кубка Содружества в Ханты-Мансийске"
-        },
-        {
-          "source": "Журнал \"Лыжный Спорт\"",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9nT2ptUHpabTBCYzJjUzRQQjBkam9tMXg1cTkwQ1JGcnU1YjdTNjJJSkdORFM0eWdyLWo0MG11bmVHUzctNHVFRnRMUFg0NXB6empV?oc=5",
-          "title": "Олег Домичек и Инна Терещенко выиграли масс-старты Кубка Содружества по биатлону в Ханты-Мансийске"
-        },
         {
           "source": "РИА Новости Спорт",
-          "link": "https://ria.ru/20261129/biatlon-2134705873.html",
-          "title": "Терещенко выиграла масс-старт на этапе Кубка Содружества в Ханты-Мансийске"
+          "link": "https://ria.ru/20261129/devis-2134756113.html",
+          "title": "Музетти обыграл Ходара в первом матче финала Кубка Дэвиса"
         },
         {
-          "source": "Sport.ru",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORTZmOUxDS3RhbVJlMFNNRTh2M3BtY2ozUzFZdUtjQ1lEdFZiSllUY2luTWRocmVJQWkzWDVDXzNfSFBLeDFRa0FxempYTmprT0dfdTZlTXpIbWsyUzhaeVJKdDM3bzZOLWxtTl9YXzJlWUs5UkJRZWdscHBobGhtTVFpRWNZM3djYXQ3UEEyVFNFTXA2VTM1VmtDN2RFQlN6ekIzNEJFdkRQTGxSMGVKdng1azBKU1B4a0ctMmRn?oc=5",
-          "title": "Терещенко выиграла масс-старт на этапе Кубке Содружества в Ханты-Мансийске, Метеля - вторая"
+          "source": "Championat",
+          "link": "https://www.championat.com/tennis/news-6719432-lorenco-muzetti-odolel-rafaelya-hodara-v-finalnom-matche-kubka-devisa-2026.html",
+          "title": "Лоренцо Музетти одолел Рафаэля Ходара в финальном матче Кубка Дэвиса — 2026"
         },
         {
-          "source": "Sportbox",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOMFZjb1Rkd0dFSHBhcHNDMTRwYVFUdlh5M0ZZS1FMaGdtM3FlOGdrdmxsQWoxNkJDb2JzS2xuWHd6YkIwT0swbk05dzdFRWR3M1pscmlIRUZyZXRIMDRKSTZvZlRMc3ptQ0REWTlNWmtMQUpNVU1lV2JlWDA1SUF5V1ZSMDdMYk9wRkV2QlVUMHB6QzlSUHFIal9zR01FSXZRd2VuOWp2cWVmRXdpUEctaVBIb0dXUHVBclN5TVhrdW4tMThJYWRoQVhuZi0wU2RCRXRjQzA5Sk9OTHBEVzgtank1ZXJkSFMxY2Rj?oc=5",
-          "title": "Биатлонистка Терещенко победила в масс‑старте на этапе Кубка Содружества в Ханты‑Мансийске"
-        },
-        {
-          "source": "Матч ТВ",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdGk2OWZ3azdHNVdiZTFtQzZoRkhENk0tNXZzXzRUV1F4WWxJUEljTXJXdjJGclk1NmJ4VHpVZDhXcEZiQzdKUmdtbWdHRmtmRDl4Nm9vUVptTXFITmhrbjJfdmh5UnJ0UFk4TENmSDRDekMwQ0NOYUdtMkFhb3R6c0JuUHlPb24xM3k2YUJfcklvdFlmM2JkT3BiV1picUJLUTFkR3F6bW1rUkdzcXBSODlEUVlaRnBhQUxNTUxoZWFtNU1SZlo2QkE2Um02NUExY1Q5b3ctU3JuZw?oc=5",
-          "title": "Биатлонистка Терещенко победила в масс‑старте на этапе Кубка Содружества в Ханты‑Мансийске"
+          "source": "Sports.ru",
+          "link": "https://www.sports.ru/tennis/1117452919-muzetti-vzyal-12-iz-13-poslednix-gejmov-v-matche-s-xodarom-v-finale-ku.html",
+          "title": "Музетти взял 12 из 13 последних геймов в матче с Ходаром в финале Кубка Дэвиса"
         },
         {
           "source": "Спорт-Экспресс",
-          "link": "https://www.sport-express.ru/biathlon/news/biatlon-rezultat-mass-starta-u-zhenschin-na-1-etape-kubka-sodruzhestva-v-hanty-mansiyske-29-noyabrya-2026-2480339/",
-          "title": "Терещенко стала победительницей масс-старта на этапе Кубка Содружества в Ханты-Мансийске"
-        },
-        {
-          "source": "sport-express.net",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPS0Fkckstc2liNEx6SFJyQXR0UG0weUR1TjROV2N2eTVSbm9uazh4cGZMUm9WeWVlS3VTck5FeFF1NmFFTFd2Y1BRdHJ5R0pkYUthdGwxSUtPam1xR01vV05mRnlOM2hzcGJlaU83RldMWlMya1B0UXJZYjFlUzlIMWgyd2N5MW9DRlhBT1NvdWcxbkN4bU9Rcm9sLTNLWF9RRmVuT3dwRXVjdmpKQzgxcU43VS1CTEVkNlJrQTJTdmZmZHBJSmFybnZYUmV5VzVKR01mbXFSYWVjTnlmYzAwOHEzWTgzWUU1VjdRd1FySQ?oc=5",
-          "title": "Терещенко стала победительницей масс-старта на этапе Кубка Содружества в Ханты-Мансийске"
+          "link": "https://www.sport-express.ru/tennis/davis-cup/news/alkaras-i-hodar-vyveli-ispaniyu-v-final-kubka-devisa-gde-sygrayut-s-italiey-2480119/",
+          "title": "Алькарас и Ходар вывели Испанию в финал Кубка Дэвиса и теперь сыграют с Италией"
         }
       ],
-      "first_seen": "2026-11-29T13:42:38+00:00"
+      "first_seen": "2026-11-29T17:45:07+00:00"
     },
     {
-      "key": "c0b1daaa4e",
-      "title": "Agit Kabayel retains WBC World Heavyweight title in BIZARRE finish!",
-      "summary": "Agit Kabayel retains WBC World Heavyweight title in BIZARRE finish! Sky Sports",
+      "key": "22abcdce06",
+      "title": "Qatar Grand Prix: F1 world champion Kimi Antonelli wins 10th race of season – live",
+      "summary": "Updates from Lusail International Circuit, 4pm GMT start Get in touch: email Alex and follow us over on BlueSky The warm-up lap is under way – the start is imminent; a vital one given how passing could be challenging today. Ted Kravitz confirms that Ferrari have fixed the “small issue” with Leclerc’s car. Continue reading...",
       "lang": "en",
-      "sport": "combat",
-      "outlets": 12,
+      "sport": "motorsport",
+      "outlets": 4,
       "growth": 0,
-      "heat": 29.55,
-      "published": "2026-11-29T09:06:40+00:00",
-      "latest": "2026-11-29T12:52:00+00:00",
+      "heat": 11.92,
+      "published": "2026-11-29T17:41:43+00:00",
+      "latest": "2026-11-29T17:41:43+00:00",
       "refs": [
+        {
+          "source": "The Guardian – Formula 1",
+          "link": "https://www.theguardian.com/sport/live/2026/nov/29/qatar-grand-prix-formula-one-race-updates-live",
+          "title": "Qatar Grand Prix: F1 world champion Kimi Antonelli wins 10th race of season – live"
+        },
+        {
+          "source": "ESPN",
+          "link": "https://www.espn.com/f1/story/_/id/50604069/qatar-grand-prix-2026-live-updates-results-analysis-commentary",
+          "title": "Qatar Grand Prix LIVE! Mercedes' George Russell holds lead from teammate Kimi Antonelli"
+        },
         {
           "source": "Sky Sports",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQR1ZydDJuaVg4NlhNMlEtdGRUYmRzdE83bmw2ODBhb0tlaFVHcWE4N2NDb0VNa3k4UDk4SDdSSzA1TVN0QWtRZ0ZlWnoxVWZ0cXBzaDhCMXcxSkhVRVpuei10WXk0SHJiaHRBdE5iNHJsRTMzbXFhckhBNUlFbzhIcjhQNWh1bWZ6UDlfMkpydjBocC1ET0RHS3hxeUQxbHdRNEx0WEJmWTkwZkdaSjdRVg?oc=5",
-          "title": "Agit Kabayel retains WBC World Heavyweight title in BIZARRE finish!"
+          "link": "https://www.skysports.com/f1/live-blog/12040/13617480/f1-qatar-gp-live-race-updates-results-stream-and-highlights-from-22nd-round-of-2026-formula-1-season-in-doha",
+          "title": "Qatar GP: Antonelli wins after Russell's fresh misfortune LIVE!"
         },
         {
-          "source": "1News.az",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONXlFTjVKaHR5TG1kNmdtdmVDck51OHkwWHJXVHdHU3FwTENtaTZwYVJrUGF4anhEdXNiVVM3MFFvV3BrZzlBVXA1dnpuN0o1dlRJWWtCOXIzNkhsRFVrQWprQTRFZmVEajJLdHpnUWhNamtLa3pmM1dDU2xZUWVLTkV4Q0VrWjU0MTF3QzVVUDFUc0pra3c?oc=5",
-          "title": "Agit Kabayel defends WBC world heavyweight title"
-        },
-        {
-          "source": "BBC",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA3U2ZjbTBxQTJ6aFVwSzRtWTdScmJScGV3VVlTZXVNWmlVTFdvbklZZ3hjdGNtUjdKcWNteFk3ZE03VklOT3JwN0s5OEs2QmNiVWptMHd3MzJFNFdrTTdJQV8xd0hyQQ?oc=5",
-          "title": "Kabayel vs Hysa: World champion retains heavyweight title after injury to challenger"
-        },
-        {
-          "source": "The Straits Times",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNXVMZEtkWDVtZzhoWm9CTUR5TEE5ZDlCMlcwM2VXRlFQLUh2Nk5sUjdzVWZBRTNjSnpacmxTVUVfb29Hbk14NGFJdEtFRVFlU1BjNllJMkNmb1IybTIza09WWHlXOWZYS3l0TjhVWWtBY0g1VjBuZzM3U0tsLVBxU0dOSExhTkJpT09HTGVlVE0yb3FmUl9aYW1HdG9TdUFReGhvZXpmaURHUXZhdTVtR19NUDdmSXZpcTBJZg?oc=5",
-          "title": "Agit Kabayel stops injured Nelson Hysa in two to retain WBC heavyweight belt"
-        },
-        {
-          "source": "The Sun",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNGpsSkRxY1hXYWtkUmM0VUhOR1otRnQtei00ZmhBbGJKN0FsTElESnRfZnpsZUhyUnd6V050OHhEQmtTMWtqOTNDZDVXdWFTXzVRYUJKRl9jcVNBTGw3STJsN0doRVdsNWhEd1hYbW1pRXgyQl9mTTNaSmlpOGpUY3VNdmdVQ1VnU1cyLU9HZ29wbUlhM3kw?oc=5",
-          "title": "Agit Kabayel retains WBC world title in underwhelming homecoming after Nelson Hysa QUITS on his feet"
-        },
-        {
-          "source": "Yahoo Sports",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOem9adEExZVdMWC1QV3VsRlRoazNQQXBDRUQ4d0dfVzdSM2s0YmtURGM5RG4ya0pxdEVuaEl4UjNpeTdhWFhVeDBHcXAyVDJOU005TF9FMmxTRTdELUNXYk1NWjFGUWdjZEFYSnE1V3BZVTBQSllqcTlCb1lQXzNGZktXNkNzd09XaFRlUHBLeGkwcks2bVNj?oc=5",
-          "title": "Agit Kabayel retains WBC heavyweight title after early injury to Nelson Hysa"
-        },
-        {
-          "source": "Boxing News 24",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9HQm84R1hUdjJ4aW1DZDc3WHFLZlF5R2dXSVhxaGk3QnY4SWRRVHE1RWZ4VE40MjJaQld2VHZ3T3NZVUY1Z3JIbWpnX1kyVVVFS1FQT2N3RUxZMGgyU0VtU1JFRV9jdXp3ZDhjSE5n?oc=5",
-          "title": "Agit Kabayel Retains His WBC Heavyweight World Title As He Beats Nelson Hysa"
-        },
-        {
-          "source": "cwibc.co.id",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5YV2hCMG4xTTFaT0huZDhaeWdZd2JwdU1XQ21SMnJtUEtQYldEajhYcG9vZWl3Y24xOXZrWUYxUURqZHBtY19YOTQwNU1YczFCWHhaSDdDVHYyS1llSk81eHRNTE9kalNwN0VtZDhR?oc=5",
-          "title": "Kabayel Defends WBC Heavyweight Title Against Hysa in Germany"
+          "source": "BBC Sport – Formula 1",
+          "link": "https://www.bbc.co.uk/sport/formula1/articles/ckz74rr521xpo?at_medium=RSS&at_campaign=rss",
+          "title": "Russell beats champion Antonelli to Qatar pole"
         }
       ],
-      "first_seen": "2026-11-29T13:42:38+00:00"
+      "first_seen": "2026-11-29T17:45:07+00:00"
     },
     {
-      "key": "ed44067f2f",
-      "title": "乒乓球混团世界杯：中国8-1击败印度取得两连胜",
-      "summary": "乒乓球混团世界杯：中国8-1击败印度取得两连胜 极目新闻",
-      "lang": "zh",
-      "sport": "olympic",
-      "outlets": 9,
+      "key": "734ed79408",
+      "title": "Расселл потерял поул, Антонелли первый в Гран-при Катара",
+      "summary": "Самый молодой чемпион Формулы-1, пилот «Мерседеса» Андреа Кими Антонелли стал победителем 22-го этапа Формулы-1 в сезоне-2026 — Гран-при Катара.",
+      "lang": "ru",
+      "sport": null,
+      "outlets": 4,
       "growth": 0,
-      "heat": 22.47,
-      "published": "2026-11-29T13:36:03+00:00",
-      "latest": "2026-11-29T13:36:03+00:00",
+      "heat": 11.54,
+      "published": "2026-11-29T17:38:14+00:00",
+      "latest": "2026-11-29T17:38:14+00:00",
       "refs": [
         {
-          "source": "极目新闻",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVWlBLOG8xNkhHR2IzZTVFdE9mZHowVDc0cU5KSWVaQW44d2EwV0pnUTZtRWhVaTVOMFJ0bTR4YU4tQy04alRSUjZsTlg4Qk1xZm9vTmNfVUt1M2s?oc=5",
-          "title": "乒乓球混团世界杯：中国8-1击败印度取得两连胜"
+          "source": "Championat",
+          "link": "https://www.championat.com/auto/news-6719456-rassell-poteryal-poul-antonelli-pervyj-v-gran-pri-katara.html",
+          "title": "Расселл потерял поул, Антонелли первый в Гран-при Катара"
         },
         {
-          "source": "TDM",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNY2trR2szbFdZWWVnR0Ytb01Sa3RRWlRibkc3Q1ZoaWlKcHdRckZTUGg1bDNaQkczX2VLc1JNbGJpOU8zYzJsQ0JtdXBvVW13OHhESWV0SDZRQks3VDZna1ZSU2xoTHRMSlJmeUhpRVJoVHVYdUlxN0tJVzh2RnhhOVJ1azFRRV9hWm5Ld0VHVGY0RWp4ekxDMFA5Vmpoem8?oc=5",
-          "title": "乒乓球混团世界杯：国家队8比1击败巴西取得首胜"
+          "source": "РИА Новости Спорт",
+          "link": "https://ria.ru/20261129/f1-2134756567.html",
+          "title": "Кими Антонелли стал победителем Гран-при Катара \"Формулы-1\""
         },
         {
-          "source": "央视网体育",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE44d2ZvZGxROUdlemhfeUpiZmZHT3Jpakt5dnhSRFZZX1FKYWtBc0lIeFZYREgzRGFrNVgxZDhkMGlyVy1XUDd0QXlKekRfMGlya1JXQzBsal9hekhwb3ZKTHRzQ1pXV2tJN1gyVHh1T0lFVEdfYlFTNFlYOA?oc=5",
-          "title": "[乒乓球]国际乒联混合团体世界杯第一阶段：中国VS印度"
+          "source": "Sports.ru",
+          "link": "https://www.sports.ru/automoto/1117446852-gran-pri-katara-2026-gonka.html",
+          "title": "Гран-при Катара-2026. Антонелли выиграл гонку, Расселл – 2-й, Пиастри – 3-й"
         },
         {
-          "source": "中华网",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Dd1dfcEV6djc4NTRnZGM0RGZ2XzNTMl94ek0zMWNTb29qb1EyY2hKSktQUjZ1UmRMZUJVOXJ1aEczWWZnbTk1SmkwSUtiLVQ4bXlPVFBzdVpkSnZmUG1zSHN1Z2MxbXpKQkt6X1dkTUQ?oc=5",
-          "title": "混团世界杯中国香港队险胜瑞典 规则下的逆转胜"
-        },
-        {
-          "source": "Sohu",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaWp6azJhSWxpTUpQYV9PaklvOWlTeEM2aTJiZ040S0l3Y0NWZzR6UTBTNUhNZHFQbG9QUzk2LUxuQTNCWV8yQ19ESngybXNiby1HWGFURDZxY010MmsyRVdZOGs3U1lLQjZuZWJzTlNnRDJMZHFOblNyNC1CNUwzaUkwQjBoQ0w0S0pXNTZ5MA?oc=5",
-          "title": "王励勤：中国乒乓球队成都混合团体世界杯肩负双重任务"
-        },
-        {
-          "source": "新浪网",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1SQUhjeUVEUUhUN3R0WjRwbVRBcFZ3VktyQlRNYnpWb3NLM0xjWE5CakFWWW9mb2diQ1lwWGo5ZUFHOEt5YlBWWi1iNkNkdzMtUGtvdkd5VnRFRFFiR01lNlJabw?oc=5",
-          "title": "索林说中国球迷最懂乒乓球，百年历程在蓉城收官|佩特拉·索林|国际奥委会|国际乒联|WTT|混合团体世界杯|成都_新浪新闻"
-        },
-        {
-          "source": "央广网",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBxZzMyQVhiRW81amxyWFc2SGJRcmV3ajg0c054N2dudUtwZUh6WkVreWJRUG41eThRQk44OU8xMGRUX2NPNHpoajFEYndsY1g0UE9ITTVobnNTeXFsYUUtQ2h1N3l3R0ZvcVhvbF9pSk9vNmk2OUdz?oc=5",
-          "title": "弦歌赴盛会，武侯之声唱响混团世界杯开幕式"
-        },
-        {
-          "source": "新华网",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQR3R3NkNHMWNfelRmeGxXNTV5Q2V5UE5CTmgtaWZOcEw1RnRTcHMta01wWU5NVE9kRDA4aHpmeGNpRl9lNmpWaXp5Z3czUmdraGZQa3dZV3I3Vnh1OUkyQktZcHVuNlRoRUNOLWtKeVBJbWdOWWo2aW5ta2U3VEpwYw?oc=5",
-          "title": "国际乒联混团世界杯中国队获两连胜"
+          "source": "Спорт-Экспресс",
+          "link": "https://www.sport-express.ru/autosport/formula1/news/formula-1-rezultat-kvalifikacii-gran-pri-katara-28-noyabrya-2026-2480192/",
+          "title": "Расселл выиграл квалификацию Гран-при Катара, Антонелли — второй, Норрис — третий"
         }
       ],
-      "first_seen": "2026-11-29T13:42:38+00:00"
+      "first_seen": "2026-11-29T17:45:07+00:00"
     }
   ],
   "known": {
-    "802343c833": {
-      "key": "802343c833",
-      "title": "Субханкулов уступил Крусу в бою за титул чемпиона мира IBF в легком весе",
-      "summary": "",
-      "lang": "ru",
-      "sport": "combat",
-      "outlets": 4,
-      "growth": 0,
-      "heat": 10.6,
-      "kun_khmer": false,
-      "needs_source": false,
-      "published": "2026-11-27T19:27:35+00:00",
-      "refs": [
-        {
-          "source": "РИА Новости Спорт",
-          "link": "https://ria.ru/20261127/subhankulov-2134490224.html",
-          "title": "Субханкулов уступил Крусу в бою за титул чемпиона мира IBF в легком весе"
-        },
-        {
-          "source": "Sport24.ru",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONkVoZFFIS1lpRHByNEtlUEZ1VFZNQzkxeldDVVFDb2tEX2NpN3pCd0hKdkNQdnZFOGkwX2ZFSFdvZ3BUS3BWenJvOXJaUDBzelJHSTF6Q01GanhFZFRsZGs2aVJFaFRrcElJU2NQbC13UEJQU1h3blZrQ2ZMYlduYWpUWWNWbVdPTVdTSW05cnhWcmNkUXB0dDlfSk1UVndI0gGmAUFVX3lxTE9aZDBSejJhS21ra1VwNmt0ZGpEdmVsT19KekJNZXBPUGpXdDFSSVNvM2wtTUstZWh1b1J1UFVMYVhVTXdxU3VwTWVUV05TOTg0d3ppVW1QRWhMbldGdjliZGQ4V2hvRmF4dFVaa3hjNGxFbzlZSW41My1tbUdlYlVqS0Q5T0MwYlJBQ2RoQ0Vyb2dGSF9fOEM3YllQYzlzdGZhVmFIUnc?oc=5",
-          "title": "Субханкулов проиграл Крусу в бою за пояс IBF в легком весе"
-        },
-        {
-          "source": "Спорт-Экспресс",
-          "link": "https://www.sport-express.ru/martial/boxing/professional/news/artur-subhankulov-endi-krus-gomes-rezultat-poedinka-za-poyas-ibf-na-turnire-v-ufe-27-noyabrya-2026-2479850/",
-          "title": "Субханкулов не смог завоевать титул чемпиона мира IBF"
-        },
-        {
-          "source": "Матч ТВ",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQelNUaTFyczFzWXBZNVhMNzdBbTBQOGI1RF9HMVl5NHEyNzVhVFZHOUF0NDVVb0xWY0Zkalh1cmo0NTdRRllLOGZVMFE4bksxVnhJbXRDdHRad0xvOUxMLU9YWlZibGVxZDU2R3ZnRzJONkJrd1BiMmwxSWFXNW9mTWZnc184eTFsSGxQa1ZYbjNoWkQySENmWUZKYUw0Qll3LTNhUFBUUWV1RWZSWEE5RFU4ejYxMGUtYlF0TVh3TUhhNnY1eDF2aF9PUkh6N2lJbFlxcUVuNUI?oc=5",
-          "title": "Российский боксер Субханкулов уступил Крусу в бою за титул чемпиона мира IBF в легком весе"
-        }
-      ],
-      "first_seen": "2026-11-27T22:21:20+00:00"
-    },
-    "1df281570a": {
-      "key": "1df281570a",
-      "title": "APTOPIX Italy Davis Cup Finals Tennis",
-      "summary": "APTOPIX Italy Davis Cup Finals Tennis Springfield News-Sun",
-      "lang": "en",
-      "sport": "tennis",
-      "outlets": 18,
-      "growth": 0,
-      "heat": 40.41,
-      "published": "2026-11-27T19:17:09+00:00",
-      "latest": "2026-11-27T22:50:23+00:00",
-      "refs": [
-        {
-          "source": "Springfield News-Sun",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSEpKU0FSRjFmS0lCODRjRkNkbUNmZHRpYzZjcG1sX01CdmNfRWpqRG9QeDYtRTlkc0FWaC1BaFNXbmJ2OGZ6bTZSQ0h4ZHRCSkU1SGJXMGZMRXBVdWVndjEwZE94UGliS2lSbGt0b0JKbUtrRXVydjF4dWxVbXl2ZVg5RFJfd1BBenoteGlXN2xHU28takF4bldTc1RIVmNGUjVrTEUxVXFTbTJ0d1RhbnFDZGdsVjUyM0YzT01nT0hHVnowMWtPNjE4T09DUQ?oc=5",
-          "title": "APTOPIX Italy Davis Cup Finals Tennis"
-        },
-        {
-          "source": "The Frederick News-Post",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbndOWWJDMHBKZmdyOV96UzZvUFlnbzdGVWVFWlhHU0o3NGhoSHZsVDY2czlaT0lSaVd1eTZCVlZuWFVNUnpPaDF1eWFWZzVmRjRqV1htRlhBSXdKajdXS1JNM2pRXzlPNDlsMkQxTWJTQWhPSEJkMXZ4ZGtVdUh3NUx0Tm95Nm5IWERJdlpRVzdVOHBmWXVZTnRxQ05oeVZVUmZfN3hFMTI?oc=5",
-          "title": "Italy ATP Finals Tennis"
-        },
-        {
-          "source": "UA.NEWS",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZjJWT1BYbkl2UkpQXzJ1aDI5aHFRMzU1cUhpV2tKMDJ6cVd2MjZ3WmEteVVtaURKYnRaUzVqZXBhalZMeDlxaERLUjlLWFhYU1htQkdBTzR3TnAxdm03bnZtM2N5Mlc3Z2tTMi0xZmZ3QkJIdGN4dy03N1RfcEJtV00wQkozaWY2M2g1T2VURGsxbUtQdGdpVEV5S2JiMFp6TGJXSHNReE54WXI0NFZGd0FR?oc=5",
-          "title": "Tennis player Musetti puts Italy ahead in Davis Cup semi-final — Channel NewsAsia"
-        },
-        {
-          "source": "WV News",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSTBDNDhJSjRsTjJ2ZTRlU1pJSmt6UHR4bGx5UC11M2dFejFkQUZtdF9ZYnlIa0duV2lCUHl1RTVXd0FBa3dIOVBkQkhidVIyLTlkbjNmZ2JOb1BhRm9GRloxVjFzT2xSSWlWN20xaDZkcDNMbEp5V0ppR1gzTEhmZEY2NU5RVnpuemlPVGdOdVgwWHdnRnBEU2hhT2VwMGZ5U1JCVHAyTkdSV01FLVFqdA?oc=5",
-          "title": "Italy Davis Cup Finals Tennis"
-        },
-        {
-          "source": "Athens Daily Review",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUWlaY3ZmcnBBbzRBMllkbkJ4LXBBRVliOGJxS2VCdHJTc0JfLWdQdGtDQnNuNmpoWFE0NXVueWI2bHBaZXhiTXhnOGxEdHdnakhoVUVDRGlES1poQXVUMk5iOGl2R093X19kNHVmSFVMSXZ0VV9PWnNyS1BOVEt2SkxfY0h6eEJud0Z5aXh5Rzh0NXpnNlJSajNzRk9JZlY0cFNWOHNqZ3FxX1NjR09NSUc4TnZESm10S3RlQ1BJRHY2Q1FXWUtuVw?oc=5",
-          "title": "Italy Davis Cup Finals Tennis"
-        },
-        {
-          "source": "Dayton Daily News",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSjBEQjgxdExOUHdyS2FDQmp1bGtvemZzU1QxUVo3LVVNeWQ5d2dvSWlrUlZOLUpOMnE1VXFtOEJpWmxGZ0pQSnozZEtsc3drRnBrVFVMcWdqRGF4eGctVF9VNTViaVEzbkc5SFkxaE1XaW5tZFFBMkZscHQxN082OF85bi1uSzNJbDBsWHZRVnVCdzhxdFpJaWFiTUl5dVg0UUptR2ZFOXlCRU1JRWdZeGpSaDhxQTRNbE9xVWoyNWpPbG1CbHg2aGlB?oc=5",
-          "title": "APTOPIX Italy Davis Cup Finals Tennis"
-        },
-        {
-          "source": "Reuters",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNR2ZCOUdneDVzeE9zQXhWTTluVkV4algzN0hkb3ZOYWdnU0hrVW9ETmFueUtzSzhuSmhtY0F6a011UFFTODlIcUE1OU9jYmFGZy1lX2JWVk1mbHhMaHZVN1h1MElRZ3R3enY4TEpCSERZVXBDNkcyYTdlM3FWd29WV2h4ZnJJdnJveF9RRHpCNk9wX2ZycVhMTy1uWQ?oc=5",
-          "title": "Holders Italy edge out Czechs to reach Davis Cup final again"
-        },
-        {
-          "source": "beIN SPORTS",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMWl2NkowRmhCOV9MMElBVmR3OGVLVkpaeU9GN0RTS3BqZlVBMnd4enRtbzZTT3c2ZW0zVTlDcUlkdUtIb1gtUFVTVzQxSXFmVTlLZUJZN08tX3Z0WkRxeDFoeVRidmMxNzZxVF9hT295bFVTenRYV0k1cGFjZXU0VmhXOVZVbDVvN1dBNHM2MkltR2toUHc0R0xHRlFJTnFIZWNlWlNPOVE4S2x4TUp3?oc=5",
-          "title": "Holder Italy edges Czechs to reach Davis Cup final"
-        }
-      ],
-      "first_seen": "2026-11-28T01:42:34+00:00"
-    },
-    "bd8aa98593": {
-      "key": "bd8aa98593",
-      "title": "Carlos Alcaraz’s full doubles record ahead of Spain vs Great Britain at the Davis Cup",
-      "summary": "Carlos Alcaraz was selected to play doubles against Austria in the Davis Cup quarter-finals. Rested for singles, Alcaraz was ready to play alongside Marcel Granollers,...",
-      "lang": "en",
-      "sport": null,
-      "outlets": 17,
-      "growth": 2,
-      "heat": 40.33,
-      "published": "2026-11-27T23:00:00+00:00",
-      "latest": "2026-11-28T03:00:00+00:00",
-      "refs": [
-        {
-          "source": "Yahoo Sports – Tennis",
-          "link": "https://sports.yahoo.com/tennis/articles/carlos-alcaraz-full-doubles-record-230000199.html",
-          "title": "Carlos Alcaraz’s full doubles record ahead of Spain vs Great Britain at the Davis Cup"
-        },
-        {
-          "source": "LTA",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNXZTb1hFUFhqZjZqZzdOOTNhTl9Qc1JjUm1VbnRYaUZtSFRFWFJzS0NQd3k4cnZyc01PcndZOGhBNml3dGlFV0hob1dZdlRUY0RDSmV6aTh6aXI2VkViT2tpbUY5cWxtTlhZejNLQ01Jc0lxRHJqNlhjdGZNVm1mNHdWSQ?oc=5",
-          "title": "Davis Cup Finals 2026: Great Britain vs Spain - preview"
-        },
-        {
-          "source": "Tennishead",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ1gzQ0pKVmFkVnljX2pmMHhRREVaM3lqeVB3Y3dfWTM2Z2MxMzhNNFFCaVVSYldudVEycmtUbjZLemVKeVpzVmtaYURCd21LSGVVVXBsbmVBbTBveTNqcEFTSjlIckpTd2Jua2IwdVpxbmR2WU1qd1pvdU1jdktlbERIQS1yRHZ6cmlxcGRibHByVzNUX0RBamxlaURvSnhBS3hjeGh0UGo3YlM2Z1ItUnJ4NDZFNHM?oc=5",
-          "title": "The five best players who never won the Davis Cup as Carlos Alcaraz searches for first title"
-        },
-        {
-          "source": "Olympics",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOVV9KTWg3NG93N2U2WXhiYUhra3psdVBaeFhqUDZKaDZYSHlwdkd2elJKb0Jhb1EwRmhPT2lGY1cyeUF4bmhDZEM0U0dEZXRzTlpGVno5QW5oMFJuTjU1NFhnRHExQjVkSTc0WFJwM044cWVUUi1kS00zaUQ3ZDdUb1hRNjdwOGpVTVQ0TGNBcWlUUGMtcUo1eW9DNThHVzAtTmNrNFpKMDVNcXBNcU9OVWVOSGlRYzFPQkcwQmgzeVpzSzJvaUtLZTROYWI2SzJyam92d295M3czWjBmRkZUVWJHX2s?oc=5",
-          "title": "Davis Cup Final 8: Great Britain face Carlos Alcaraz’s Spain as Italy face Czechia - Semi-final schedule and all results"
-        },
-        {
-          "source": "Yahoo Sports",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYjdmUnlTT2lWNm1hVE8zWlQyUUJLVHpPcVJJbHZQdGJlLUh5WktLS1pTV0F6emwtNXVnV0RJQWVZaEdVbHA0YlNydk1YMGNnYXFBRFdQdW1Na0FPdmlzLUNuc0J4bnFzRHJGdDlxYXVJVlI2OTdEWHQ3VmpkYlFIUnM4LUFSbl83cDlydnEyTmswQQ?oc=5",
-          "title": "Carlos Alcaraz is Chasing a Feat Even the Big Three Never Achieved"
-        },
-        {
-          "source": "ESPN Singapore",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQamV4RFVxZ1dBekNRUUJLa2x6dVBnTGlfdmI0bVM5NmhkcXduTmhIWU04eWJqNVhpV3lSQk45VmtrZllrbE9wQ2szWkdPejJiWWQxTnFUYTZiZjIwZlFDcWdwUEdaR1ZMY3RobWJ2cHVZeHhQUF9mUVhyaWp3QVZWNGpGZTdLTGNlc09BUVd6dmR1Ylc3b1lMcDRLSFpXRk1obTZ1U3pud0o?oc=5",
-          "title": "Spain beats Austria 2-0 to set up Davis Cup semifinal vs. Britain"
-        },
-        {
-          "source": "Oskaloosa Herald",
-          "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNWkhXZ0c2MUFUTXBHUEJheTN0QlR5ekVPNnVER05TdnRGcTZCYkZrRmNxdk44UjdYNjFnODJUYW5UTHlRQUR0b3RKcGt2YklnSlVqMklXRXZ2Vl9EYTQ1YkJSSGZSdXhjZWtIZlNYNGZLZW03V1U4NFBTV25pMFdxLXB4M2VLX2RtSmROYnBjVmI3MldTRm9kaG13SHJyb3JXeTZ5ejFsREdzUnlwOGt3TFkzVERuT3JxWHROOVgwWjRMUnJhSWNtVndIZ0NFSE4yODkxbUdsbnBVaWk4Qld3TjhpX0VxV0FHdEpGWHdBQ2RNNVJydWVOVXBQbWFrbzZtdXNIWjJMZGtZV3NyVExseEpjQ2FYdw?oc=5",
-          "title": "Spain beats Austria to set up Davis Cup semifinal against Britain, Zverev and Germany out"
-        },
-        {
-          "source": "AP News",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTWR2RHh1ZFo0dGxIM3R6dUtxdkJGMEtYQVM1YmVsdU9jdHVIOVZTbFJndEs3cENIdnJVUjBKbmpMRGxMSnhvd2hqRHRSZEZ6enFUYzZZaEFFWDZQbnNRTDVMbXBIT2NBMW53U3BIWV9xdUZYWGJWRG9aX1JZbkVmSHd4S1dLNnhYaGFaeGhkT2ZoVUpGZ3ZZY2tQU1FkMHdETjFqTm1POUhXbGFCWDlUcEpPUQ?oc=5",
-          "title": "Spain beats Austria to set up Davis Cup semifinal against Britain, Zverev and Germany out"
-        }
-      ],
-      "first_seen": "2026-11-28T01:42:34+00:00"
-    },
-    "8d9e9a1b2c": {
-      "key": "8d9e9a1b2c",
-      "title": "All-time MotoGP great Marquez announces retirement",
-      "summary": "All-time MotoGP great Marquez announces retirement Sport Nation",
-      "lang": "en",
-      "sport": "motorsport",
-      "outlets": 15,
-      "growth": 0,
-      "heat": 33.39,
-      "published": "2026-11-27T20:07:38+00:00",
-      "latest": "2026-11-27T20:07:38+00:00",
-      "refs": [
-        {
-          "source": "Sport Nation",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNM18xcGdWOVdGVko5Um5WQ0NWVC1mZ08wUV9Eb1FWS2JLUEdUbUk3Vlg3MWZHWGVoWGgwaG1zT2hpZWtjemFOQTZuVlkzLVBqal8zelRHWS13VzR4alF1eEVkYV9ZLU95UDB6dFBxVWxMMUVpeUpXMFQtTVhlYWw3SHR5N2xXV25T?oc=5",
-          "title": "All-time MotoGP great Marquez announces retirement"
-        },
-        {
-          "source": "DIVEBOMB Motorsport",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZWlUMm15cWZFV0FEcF9JckU2US1YSGVYZnN6aTlPejhfUkw3V0RkVzZtdHd0UXNocUVyT0lxTTlRR1RENVdsSmFRaE13bld1OE0xQ3hmMURCQjZtRWRkZ1pCX19fcVJadVBvN2J0cWZfeW1oSk9vRDBMZjMtTGZnM093ekRpTDBwZkhEUTBTMTd6NU4wN0R1b0U0dEVlc1c3bXFF?oc=5",
-          "title": "Márquez announces MotoGP retirement: A look back at his journey"
-        },
-        {
-          "source": "Yahoo Sports",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTEJIMkhFRktBc1QyNi02cExfaWkzWWFpTFl4elNXZjYtLTdTSGJ4Yk1wMjFXMGhWMmJMLWNDWWk4Ynd1U2tWQVhXWXoxc2tSbXJsSm56dTFhZEQ2aFhOcUQ5ZVcxOUxZQ2FZU0x0ZG1Xa09iVTNlN29lSWRoS2E3RjBfMEhhNnV3bzNVcVdmWDdJSGlINDN3?oc=5",
-          "title": "Fernando Alonso Pens Heartfelt Note as Marc Marquez Announces Retirement From MotoGP"
-        },
-        {
-          "source": "Reuters",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQi1LclRONjUyZXFIckxacGFscWNHTng2ZmUtTjM3eE1OV1V6anlZWDU4M3lJMHJGUlZlbkFuRmxNRWNMVTdsTjJ2RDNmYTJ6ZWlidThLYjdkUUFWMUpHMUdCTXBaaV9qMjgtVDFIOWtobUd3UHZJSlBqTVBJS1B6bzlqenB6SzBMWVVnZVY5LTl0TnAxSWc?oc=5",
-          "title": "End of an era as Marquez announces shock retirement after eighth MotoGP title"
-        },
-        {
-          "source": "Motorsport.com",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObDRjX1dIOWVGb3VZLUthaVdrZTZEZTJad1dYRUk3OUlwQm53azRpX3BJcGZ2TEd5OTFIdW50dmVfeXZUSWdqVjBEbHBKd0NtdVRJV2xOdElyaV82N3hoQnV4cjlETTNNendHUnBMTmttUmJMSE1aMHozUUFQTG9rUERVNC1tQzZxUTg1RzRkT0NacnNvTjJDb2pKbXctcU5YVDhtcl9B?oc=5",
-          "title": "Marc Marquez announces immediate retirement from MotoGP in bombshell announcement"
-        },
-        {
-          "source": "motogp.com",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVFFDZ3k1anQyVFpvU1hnN3VBalVJYk00LXpMRlRaRkx6UWF1YW5ySm9HSFU4aDRwMTNuZ2tIQVdLYi1KQmt5NlQ4R1A0STJWUFpwajZmdVlyNWVsOEtWUzVER2hmb0ptbWZSQ3IyeXp4TTR6VzJYZmR6enNOUWE2TzRCUEkyTzVEcGZxNWRHeTNzbS16bl9CakRvc21ldVZJUVMxWjJ0NGh5TmtJRHFwODB6V3RRazNaVk80MU9KVm4?oc=5",
-          "title": "Bezzecchi fastest as Marc Marquez announces MotoGP retirement in Valencia"
-        },
-        {
-          "source": "Crash.net",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZFV0TWVUQ2EwOFUzazhTRTl0ajl5MFVSY2JuYlBIWFVfYkhJUmh4dDBzc1U4RnJmdDJlbVZtUmpvM2xjWUdRSTVwNWYyZHR0WVdqcGxidHpUNWlLQU83aDJsYm1DWHgwRWgzZ3gwTllNc0M4X185akxMWGJvV3VnVDdHODg1XzREMWJYZm84MWhuNDlwaHdoQVV3VUEyQ21tVWQwN3FUdmpRV1Y4S3p4bENBdlI?oc=5",
-          "title": "Marc Marquez feels \"free\", Alex’s Catalunya crash a factor in MotoGP retirement decision"
-        },
-        {
-          "source": "DW.com",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOU2hCS19nNWh5VnNxaWQzRmJtTTczWEJ0Q2NCT2pvNU1qYWc5RXp0Q2dLdWV0aUV1VWx2N2NXWUwwUW5DVkJYZFJfb1VXOFFYYXJZT0JabVlyNEtkUXdQMmZhdU8zUlhrREd5NGI3YVdIZ1c2WGg4dW54cHo3RVlfR2wwQmlZSWRPX0J5SDU0ZGV3VFVneFJmU0FiWGhhUHdJUks4MXRmRUpKd0pXQWJubHotRkFlVkd1b0dpTG1DUFdZRkdqcEF2ZGtUSdIBywFBVV95cUxPZDdoNHZOWlFjNFEzd0h1TUxUTk9DXzVUdG5LSktaeXpRcVVGOGJNcnJBYXJreXRwU0pxcERiZkJJM2VhZTNrU2VtNE16Qld2VE1pckZxYThGakVwbVNISVJYZGF6NVlheUJGdElYUW5YRG0tNTlWN1kyRWhVWmlCczJhMHpCYlBld3JlVXFYb245S3VidDh3UDBYN3FnbEV4LV9iM0NmWDBFODAycVFZU3VhM00yY1UtT25QVzlsZl9CcXdYclB0anpjNA?oc=5",
-          "title": "Spanish rider Marc Marquez announces MotoGP retirement, days after clinching record 8th world title"
-        }
-      ],
-      "first_seen": "2026-11-28T01:42:34+00:00"
-    },
-    "b705686bf9": {
-      "key": "b705686bf9",
-      "title": "Гран-при Японии по фигурному катанию — 2026: расписание соревнований на 28 ноября",
-      "summary": "Гран-при Японии по фигурному катанию — 2026: расписание соревнований на 28 ноября The World Inform",
-      "lang": "ru",
-      "sport": "olympic",
-      "outlets": 6,
-      "growth": 0,
-      "heat": 16.18,
-      "published": "2026-11-28T01:05:16+00:00",
-      "latest": "2026-11-28T01:05:16+00:00",
-      "refs": [
-        {
-          "source": "The World Inform",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWGdOcGtGakM3S1ljaGxNQ0NyME1mc3dLaHZOWGZucjQxakJJZ1NsdTRVYUl6Ujc0TUREYlA0Z1BwdjQwU3l2YURSQXpLMTI0T0J6azl0VEN6ajI4Mm9jZmUxYTJ2NS1BZWxOVnd6VEctU2RsUUFjTWNaRWRZbEdDSEVxZWowaXBrUlhUQWhIaG9TSzBkVEZ1dlIzN1NIZUxaLTVLNU5hVzJqVVA3NzZzejlzUmszY3cyQmlqejBFSQ?oc=5",
-          "title": "Гран-при Японии по фигурному катанию — 2026: расписание соревнований на 28 ноября"
-        },
-        {
-          "source": "Спорт-Экспресс",
-          "link": "https://www.sport-express.ru/figure-skating/news/raspisanie-gran-pri-yaponii-po-figurnomu-kataniyu-na-28-noyabrya-2026-2479577/",
-          "title": "Гран-при Японии по фигурному катанию — 2026: расписание соревнований на 28 ноября"
-        },
-        {
-          "source": "Sport.ru",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORWR1cFhfcFJUU3lPU2RFWVprZjhRV1dLdEwtZkpNWF9WY0RFQ05ydzI5eGNoZ1RRcnRkUjB0MVVBTUxFbm5aYkZQYVlfWE9hTk13NnhkVU9valZDZDFHNDZzcGV5aWNkNDhOcVdpUjhjYS1BbE4tVVlJdU9ZQ0VIUVFwVWFaYXpKbDhfb1hqQlRIaW5mbWFieVdSTkUyY3M4Z3lySWplZmFwMEVCT0g1dTNR?oc=5",
-          "title": "Фигурное катание. Гран-при Японии. Расписание на 28 ноября"
-        },
-        {
-          "source": "Olympteka.ru",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1jRUN5cGdnMUxESE5qVUhkYmpCaU5pajlqcUJxYkw2VXFYaHdMaGU5eTByLXA5a3k4eWdhN0JXUVA3d2FTMnlKRG9uNEJsU1dIMWNXakxZdzQyRklpUC1yZlVwRERLd2RS?oc=5",
-          "title": "Алина Горбачёва — третья в короткой программе на Гран-при Японии, Аделия Петросян — восьмая"
-        },
-        {
-          "source": "Sport24.ru",
-          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOazdNbGJwaE5uUl9OY1Y1M1NVb3kwZ21ZcVFVZVFsTzV3VWJxUUZrQTZWclVReDNvemdnX1hYSFNsQlRsa1RaNHRsaERZR3FvbnhMa2ZmZmJ0VTU0VEI0UjVNay1YM1BTU1B2UDJ3RFFhSjVVOGpSb3dSTzB5QVBaR3lraHNXbHZRQms1Q0x0dUNKYkMzT21jQ092dTBKRDIzUl9vSmE0ZVJmN1plMnlWdjRtUTd3Um9VSmh5Tnp1eU9jU0hiX0lVcUJmOWNhMUdESF9DWnNOMFEyZWtwSmk4VVZHWW45aVXSAewBQVVfeXFMTTJMa2lRTXB4aXpDVWpVbDlUd2RJbXB1Ujc3dkhZdHF4R1BfR21Zeko3Vk0wdndXTjNZa005ZXlwZllEMGFHTnVzRmZfbEtkOG9qWi1iYTdSM3hGN3RuMUVhc25iZjRKVVNVTF9lVEN6dzNvZkZYeTdYR2RMejZWUEI4VXBmMnd6MVh0UklDX3pGYVNMQmFOZXdQVWQ2My1GbjhZd3pZaUtxR0xqNnVNNEx5dG1TenBlMElGb2VPUXdzdHozbFhfTVFjR3ltdUNKcjZqUFpZT3BRb2JfbEJ2aVBsRmY4Yy1wb3lpYmw?oc=5",
-          "title": "Фигурное катание. Гран-при Японии. Расписание на 28 ноября. Петросян выступит в 11:08 мск, Гуменник — в 14:32"
-        },
-        {
-          "source": "https://www.championat.ru/",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNak5PMGVMdklGdmZFN2RNRENQbWcyQW93T0QybmlDVFZvNk5Ud1lxSkpkZHYtOTcyWW5NTTBibFk5Y1JBR0hsRC1BNFo1QXY0ODAwRFA5cm1qdkJyY21GUDZNUFNyS0N6UnV3UWJNLWx1MmY1ZEExV1FfbUJLMTk1V1BwUHhnMjNvS19FTUVXcGVjYVBvWWNYb1BSUi1YdWlQVVkxV3BRb3J6UERQQjZpVndRXzRqUGJXTXdwVjQwdHRpck5fZkZwNl9BWnhVREhxZFg5cmgzWHgxbzFPTTducU53?oc=5",
-          "title": "Гран-при Японии по фигурному катанию — 2026, 6-й этап, NHK Trophy: результаты 27 ноября"
-        }
-      ],
-      "first_seen": "2026-11-28T01:42:34+00:00"
-    },
-    "8079fa70b9": {
-      "key": "8079fa70b9",
-      "title": "Cody Garbrandt confirms UFC 'farewell' fight planned for Cleveland",
-      "summary": "Cody Garbrandt confirms UFC 'farewell' fight planned for Cleveland MMA Junkie",
-      "lang": "en",
-      "sport": "combat",
-      "outlets": 6,
-      "growth": 0,
-      "heat": 14.75,
-      "kun_khmer": false,
-      "needs_source": false,
-      "published": "2026-11-27T19:50:00+00:00",
-      "refs": [
-        {
-          "source": "MMA Junkie",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTHRNcVNtM0VidnVsWjM5VUs0aXZKdTVBUV8yVWgzQV9PTDNtVnA5UlY4ZExLdkNpSU11cjZyajFfTEowMEhkOVVQWndfcDVKZXJnZURpYVFsa1NYMFRRcFhkRGVKXy1fNUNQbVpDYmttZ2JHMzZzWWNadlR1MUtzLW9LbWloS3l5R1VlSllmck9HRUEyTkh1TENhYVJOenptWVNjWllKYlA1RENnWExlWTVPd0ROY09SaHROTGZERlR2eXo4UXE5VkdMRHpXVENX?oc=5",
-          "title": "Cody Garbrandt confirms UFC 'farewell' fight planned for Cleveland"
-        },
-        {
-          "source": "Yahoo Sports",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLVF6NVVNVTFBT1A3X0lwbWNFSEN2LTRnQXRCajBoUWdfck1LQzBkZGRQdXhHM0hyMFVkOFBKZFl3eU9yVkwzTlF2OG1RTXRLUXJ6M0hTUGRfZWRGaU9FTnk0ZVp1UzVQU3RiZVpLWElGZXRfeVpqUWpHQjNVNWVYaUd6RTZIY3JEZnVlc0hmcjNHQVhuS0hPRQ?oc=5",
-          "title": "Cody Garbrandt confirms UFC retirement fight planned for Cleveland"
-        },
-        {
-          "source": "Yahoo Sports – MMA",
-          "link": "https://sports.yahoo.com/mma/articles/cody-garbrandt-confirms-ufc-farewell-191545766.html",
-          "title": "Cody Garbrandt confirms UFC 'farewell' fight planned for Cleveland"
-        },
-        {
-          "source": "MMA Fighting",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQODNuUWR4QkFqdUJsME5lamN3WFNwSXJLcE9qdEZ2dzFNMUdRYVJhZ0FEdEoxZVQyU3dncWFwWTYzQW9abWIwYW95XzBLY1RpdGhQU2djdUJjRzFwbTIxOThrUVl3R0hJSnVlZHl1dUxBbWEySVRqTHdyOEJGV19Sd294S3JrUjlqWFpTODc3em55bkFWY2Y3ZmQtRHJIUEFTVlRuUGFYcTVWY041S1FJ?oc=5",
-          "title": "Cody Garbrandt announces retirement bout to take place at UFC Cleveland"
-        },
-        {
-          "source": "MMA Fighting – latest",
-          "link": "https://www.mmafighting.com/ufc/523641/cody-garbrandt-announces-retirement-bout-to-take-place-at-ufc-cleveland",
-          "title": "Cody Garbrandt announces retirement bout to take place at UFC Cleveland"
-        },
-        {
-          "source": "LowKickMMA.com",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB0ZUFsYmtrcl9XQjdjR252OHlvaC0wVWd0anl2RWU0S3RTUWtRRjR4blBFQWM3T1pOTlBrQkZubXUyTzI3bkFjY0poemNJay0weC02aDJzaVRLWUtSYXd5cnpQN2ZwdVo5bVF1dDJId2tTV0lIUzhz?oc=5",
-          "title": "\"My Farewell From The UFC\" - Cody Garbrandt Plans To Retire After Cleveland Fight Night In February 2027"
-        }
-      ],
-      "first_seen": "2026-11-28T01:42:34+00:00"
-    },
-    "5532537dfd": {
-      "key": "5532537dfd",
-      "title": "UFC Newcomer Booked to Fight on Less Than 2 Weeks' Notice at UFC Saudi Arabia",
-      "summary": "UFC Newcomer Booked to Fight on Less Than 2 Weeks' Notice at UFC Saudi Arabia Yahoo Sports",
-      "lang": "en",
-      "sport": "combat",
-      "outlets": 5,
-      "growth": 0,
-      "heat": 12.3,
-      "kun_khmer": false,
-      "needs_source": false,
-      "published": "2026-11-27T18:23:00+00:00",
-      "refs": [
-        {
-          "source": "Yahoo Sports",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeEJYcEhkZ2pVUHRlTjhsYllyWGJMNkVXLW9JNXUydk12T3B1bFlYbndWTm5xelRqdnczZE8waEQxV1Z5TDBHOUlLRjJqRDZnTmxlR09OTG05Sjdwd0IzSVpEdVJXXzRUZ004cGs4UmxUczlpUTZ2SGg2QVNLcmxqOFNCdUFEOUE2UDd3?oc=5",
-          "title": "UFC Newcomer Booked to Fight on Less Than 2 Weeks' Notice at UFC Saudi Arabia"
-        },
-        {
-          "source": "Yahoo Sports – MMA",
-          "link": "https://sports.yahoo.com/mma/articles/ufc-newcomer-booked-fight-less-182300517.html",
-          "title": "UFC Newcomer Booked to Fight on Less Than 2 Weeks' Notice at UFC Saudi Arabia"
-        },
-        {
-          "source": "MMA Junkie",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZXhzTHNsSndEQ0xKZUJWcnRwNmt6WnBLeE5IZ0VVVUpsZFI0Yml4RkEzQ0JQUU9HNHRhMnBIa1hLUkp1cTdCV05adWd0UVFPMmMtR0QtSjF5UEQ3bXgwRDBXZllUSDFFeHhnU2VUR0FYZXd5XzloMVk0c0RlbmotcnVYdWZkb01oWTNKVUZXYjRDaG5YOHdOODJ5ZERlZHJmUDZpczBxS2htTFNRaUxHZG05LXdacXpTUTVTOHNvUnRTdw?oc=5",
-          "title": "UFC Saudi Arabia gets late middleweight addition"
-        },
-        {
-          "source": "MMA Sucka",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbmxwc005MnhGWnhiSV9WNTNqclk0VjJRNzJWY1hhcUREWFBNeFQzbFNKUlVhWVJ0TlFGMDFubWphYXE4WTVkU254VV9NaDkybFprX3NxU19nYktKZDM3ZzNjbjVnX01BMUdJSjRiOG5kbGNhTm56RzVfY05NRklRcjJlTDNNLXFsNVpfdkdoWi1Jdy1rb0pBc3Y2LVZtMnFILWZ3TDJTeThIQW8?oc=5",
-          "title": "Mike Perry dissects Ian Machado Garry vs. Yaroslav Amosov before UFC Saudi Arabia"
-        },
-        {
-          "source": "MMA Mania",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNSHBadGJkcGZNbTZRZDlPNGZxY09wZU5aOVJiQWNHTUtmS1AxWjlFWDFHUC1kYjN4dE1qV3ZSNFJtT1I2TTdNQTB5THROVkNLaWhHelBtMkhIbEhPV1FfZWFfYlQyOFZ3LXg0cHRobzZ3dmo3Rm9iRHBXNWczS1p2a21kQ292Qlpad3lWaVk3c0FVaFVvOGd1Y09GcFM1bXppLVNBenpGLW8ydUpaWlpfa0M4YnduT2NzYm5DQ3JubTEycEl3RlRCRTAyRndwcmlodDFpcC1fR1ZZTzY4X3NYYmtZTUwxbnBT?oc=5",
-          "title": "Camp change unlikely to save Israel Adesanya’s career at UFC Saudi Arabia — ‘No scenario where Izzy gets better’"
-        }
-      ],
-      "first_seen": "2026-11-28T01:42:34+00:00"
-    },
     "6aa5d0fb80": {
       "key": "6aa5d0fb80",
       "title": "Henry Cejudo reflects on passing of Eddie Cha: ‘Master Cha, you will always be remembered’",
@@ -3218,9 +2800,9 @@
       "summary": "Arman Tsarukyan is still waiting for the call to fight for a UFC title, but he’ll get his chance to tangle with a two-time UFC champion on the RAF mats soon. On Saturday, following RAF 15, MMA Fighting’s Mike Heck confirmed with RAF co-founder Chad Bronstein that Tsarukyan is set to wrestle former UFC bantamweight […]",
       "lang": "en",
       "sport": "combat",
-      "outlets": 6,
+      "outlets": 2,
       "growth": 0,
-      "heat": 14.89,
+      "heat": 6.07,
       "kun_khmer": false,
       "needs_source": false,
       "published": "2026-11-29T05:12:23+00:00",
@@ -3234,26 +2816,6 @@
           "source": "Yahoo Sports – MMA",
           "link": "https://sports.yahoo.com/mma/articles/henry-cejudo-vs-arman-tsarukyan-051223729.html",
           "title": "Henry Cejudo vs. Arman Tsarukyan headlines RAF 17"
-        },
-        {
-          "source": "MMA Sucka",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaldRdk02MnlxeGtxUE5IWnFEbnZOY0FJV29YLVBVeGpUODFHTndpMkgtRzM3OV9SUVBFVUkyU1VsSWFfc0dfU3pjT1c4UkhaYzQ3M29qS01ZSFRhTmtTd1NIWU45enRHaXVCcXJZcVRMWEg2c0lIOTMxNzdITmNMbXdwWDU4MmgtNHNxTHZPSHlMcnowczc1U1E0WW1vMGc?oc=5",
-          "title": "Arman Tsarukyan Rejects Gaethje vs. Volkanovski Title Fight"
-        },
-        {
-          "source": "Yahoo Sports",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTTdnRzlFTXpFRVlKNmo5ZlZ2Z212WGlRbVFncHVabnpvd2RuR3J3Vi03Z3JBT25lUGtaemZmanBZTWVHRXJENGN4djUzRGtNOXNJbU9vTUJURWUwamdwSXVISTlmcVU1Rm4yMlJUdzZoaVJncTVEbmliMURnemkzUVhVUG9RaGJWeHBjYmdmS3pHRVAwRWk2dXBoTnNsSFE?oc=5",
-          "title": "Arman Tsarukyan rejects Alexander Volkanovski skipping over him for lightweight title: ‘This is only bullsh*t’"
-        },
-        {
-          "source": "MMA Fighting",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdDRweXVwelgxNjVtbjlkNlYtc0lmZkhVUDlmcUhEa2VOdmN4ZzNLYktkbFpYM3ZFZmdWUEk0UzcxY2ZWRU8tWFNheUhISFEyb3RwamtPT2JZcnhzRlVqdldrd0dJMGhER19rbm1jSlJlRFJBdW0zMExPTTVYd3BLcnpkanl3UGpzQlpGcnhkTlJQM0o4T0xOZWVoNG05MnhWRGU0b0JsR21ib0VQNlBfREpXLU5JZ3FDUGVXTzBwV240bXlCNmZxdlBJZkY5Yk1JWno2bzFPVGczYnNQbEE?oc=5",
-          "title": "Arman Tsarukyan rejects Alexander Volkanovski skipping over him for lightweight title: ‘This is only bullsh*t’"
-        },
-        {
-          "source": "MMA Mania",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOQTNaVlBvT1pYcklEdjhWRkw2Uk1KeGxWVGl6a3E1Mzlfc2ZGdXFITWM2RmxVTlc4Q1k4QzlqRTJnZlFURk9xNUdLN1NZZlB2YV9BZUFhVVQza2F2a3YwOHY0Z3lFazhxaGljem9pdWRtdHJNbGFpT0J1TVBTR1ZEUHoxQnJ4SDZSbnBiS1lDbng2N2lhLTlWbHRtZnFETDV3a0d1Ymo1TWIxUC1famJkcWtGV0YxLW1oU2JBeVota3FTckVSYXNYY2dFS01rdERWcHl6bGVoSVVpb0dPdXJNN0xTT2hQZ0dhNkE?oc=5",
-          "title": "Arman Tsarukyan shuts down Alexander Volkanovski’s ‘bulls—t’ title shot: ‘UFC told me that I’m fighting for the belt’"
         }
       ],
       "first_seen": "2026-11-29T05:42:37+00:00"
@@ -4206,6 +3768,248 @@
         }
       ],
       "first_seen": "2026-11-29T13:42:38+00:00"
+    },
+    "d53033d87c": {
+      "key": "d53033d87c",
+      "title": "Who had a game to forget? - player ratings for Everton v Liverpool",
+      "summary": "How Everton and Liverpool's players rated in their Premier League match",
+      "lang": "en",
+      "sport": "football",
+      "outlets": 6,
+      "growth": 0,
+      "heat": 16.13,
+      "published": "2026-11-29T13:53:50+00:00",
+      "latest": "2026-11-29T17:10:37+00:00",
+      "refs": [
+        {
+          "source": "BBC Sport",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cv62pzkpdklgo?at_medium=RSS&at_campaign=rss",
+          "title": "Who had a game to forget? - player ratings for Everton v Liverpool"
+        },
+        {
+          "source": "ESPN",
+          "link": "https://www.espn.com/soccer/story/_/id/50633431/liverpool-everton-merseyside-derby-premier-league",
+          "title": "Draw at Everton is reality check for Liverpool title ambitions"
+        },
+        {
+          "source": "The Independent – Sport",
+          "link": "https://www.independent.co.uk/sport/football/everton-liverpool-live-stream-score-premier-league-b3093213.html",
+          "title": "Everton v Liverpool LIVE: Frantic Merseyside derby ends all square after Frimpong clanger cancels out Szoboszlai cracker"
+        },
+        {
+          "source": "The Guardian Sport",
+          "link": "https://www.theguardian.com/football/2026/nov/29/everton-liverpool-premier-league-match-report",
+          "title": "Everton battle back to draw with Liverpool in frantic Merseyside derby"
+        },
+        {
+          "source": "Yahoo Sports – Soccer",
+          "link": "https://sports.yahoo.com/soccer/articles/liverpool-left-one-regret-spurning-152408994.html",
+          "title": "Liverpool left with one regret after spurning derby opportunity in Everton stalemate"
+        },
+        {
+          "source": "Sky Sports",
+          "link": "https://www.skysports.com/football/everton-vs-liverpool/report/559557",
+          "title": "Liverpool held by Everton in lively derby as Szoboszlai scores stunner"
+        }
+      ],
+      "first_seen": "2026-11-29T17:45:07+00:00"
+    },
+    "e048bb59ec": {
+      "key": "e048bb59ec",
+      "title": "Arsenal v Manchester City: Premier League – live",
+      "summary": "⚽️ Premier League updates from the 4.30pm GMT kick-off ⚽️ Live match centre | Latest table | Follow us on BlueSky Declan Rice is the shock absentee from the Arsenal team. He picked up a dead leg in the Champions League game against Borussia Dortmund on Tuesday night and while it is not serious and he was almost able to shake it off, the decision has been taken not to risk him. Andoni Iraola lament",
+      "lang": "en",
+      "sport": "football",
+      "outlets": 5,
+      "growth": 0,
+      "heat": 14.32,
+      "published": "2026-11-29T17:34:42+00:00",
+      "latest": "2026-11-29T17:38:58+00:00",
+      "refs": [
+        {
+          "source": "The Guardian – Football",
+          "link": "https://www.theguardian.com/football/live/2026/nov/29/arsenal-v-manchester-city-premier-league-live-score-updates",
+          "title": "Arsenal v Manchester City: Premier League – live"
+        },
+        {
+          "source": "Yahoo Sports – Soccer",
+          "link": "https://sports.yahoo.com/soccer/articles/mikel-arteta-suspended-arsenal-next-172055483.html",
+          "title": "Mikel Arteta suspended for Arsenal’s next match after breaking Premier League rule"
+        },
+        {
+          "source": "The Independent – Sport",
+          "link": "https://www.independent.co.uk/sport/football/mikel-arteta-suspension-booking-arsenal-brentford-premier-league-b3093501.html",
+          "title": "Mikel Arteta suspended for Arsenal’s next match after breaking Premier League rule"
+        },
+        {
+          "source": "BBC Sport – Football",
+          "link": "https://www.bbc.co.uk/sport/football/articles/c60md827w38mo?at_medium=RSS&at_campaign=rss",
+          "title": "Why counter-attacks will be crucial for Man City against Arsenal - Pulis"
+        },
+        {
+          "source": "Sky Sports",
+          "link": "https://www.skysports.com/football/arsenal-vs-manchester-city/live/559554",
+          "title": "Fernandez puts Man City back in front against Arsenal LIVE!"
+        }
+      ],
+      "first_seen": "2026-11-29T17:45:07+00:00"
+    },
+    "340768fca5": {
+      "key": "340768fca5",
+      "title": "Музетти обыграл Ходара в первом матче финала Кубка Дэвиса",
+      "summary": "",
+      "lang": "ru",
+      "sport": "tennis",
+      "outlets": 4,
+      "growth": 0,
+      "heat": 12.27,
+      "published": "2026-11-29T17:26:09+00:00",
+      "latest": "2026-11-29T17:26:09+00:00",
+      "refs": [
+        {
+          "source": "РИА Новости Спорт",
+          "link": "https://ria.ru/20261129/devis-2134756113.html",
+          "title": "Музетти обыграл Ходара в первом матче финала Кубка Дэвиса"
+        },
+        {
+          "source": "Championat",
+          "link": "https://www.championat.com/tennis/news-6719432-lorenco-muzetti-odolel-rafaelya-hodara-v-finalnom-matche-kubka-devisa-2026.html",
+          "title": "Лоренцо Музетти одолел Рафаэля Ходара в финальном матче Кубка Дэвиса — 2026"
+        },
+        {
+          "source": "Sports.ru",
+          "link": "https://www.sports.ru/tennis/1117452919-muzetti-vzyal-12-iz-13-poslednix-gejmov-v-matche-s-xodarom-v-finale-ku.html",
+          "title": "Музетти взял 12 из 13 последних геймов в матче с Ходаром в финале Кубка Дэвиса"
+        },
+        {
+          "source": "Спорт-Экспресс",
+          "link": "https://www.sport-express.ru/tennis/davis-cup/news/alkaras-i-hodar-vyveli-ispaniyu-v-final-kubka-devisa-gde-sygrayut-s-italiey-2480119/",
+          "title": "Алькарас и Ходар вывели Испанию в финал Кубка Дэвиса и теперь сыграют с Италией"
+        }
+      ],
+      "first_seen": "2026-11-29T17:45:07+00:00"
+    },
+    "22abcdce06": {
+      "key": "22abcdce06",
+      "title": "Qatar Grand Prix: F1 world champion Kimi Antonelli wins 10th race of season – live",
+      "summary": "Updates from Lusail International Circuit, 4pm GMT start Get in touch: email Alex and follow us over on BlueSky The warm-up lap is under way – the start is imminent; a vital one given how passing could be challenging today. Ted Kravitz confirms that Ferrari have fixed the “small issue” with Leclerc’s car. Continue reading...",
+      "lang": "en",
+      "sport": "motorsport",
+      "outlets": 4,
+      "growth": 0,
+      "heat": 11.92,
+      "published": "2026-11-29T17:41:43+00:00",
+      "latest": "2026-11-29T17:41:43+00:00",
+      "refs": [
+        {
+          "source": "The Guardian – Formula 1",
+          "link": "https://www.theguardian.com/sport/live/2026/nov/29/qatar-grand-prix-formula-one-race-updates-live",
+          "title": "Qatar Grand Prix: F1 world champion Kimi Antonelli wins 10th race of season – live"
+        },
+        {
+          "source": "ESPN",
+          "link": "https://www.espn.com/f1/story/_/id/50604069/qatar-grand-prix-2026-live-updates-results-analysis-commentary",
+          "title": "Qatar Grand Prix LIVE! Mercedes' George Russell holds lead from teammate Kimi Antonelli"
+        },
+        {
+          "source": "Sky Sports",
+          "link": "https://www.skysports.com/f1/live-blog/12040/13617480/f1-qatar-gp-live-race-updates-results-stream-and-highlights-from-22nd-round-of-2026-formula-1-season-in-doha",
+          "title": "Qatar GP: Antonelli wins after Russell's fresh misfortune LIVE!"
+        },
+        {
+          "source": "BBC Sport – Formula 1",
+          "link": "https://www.bbc.co.uk/sport/formula1/articles/ckz74rr521xpo?at_medium=RSS&at_campaign=rss",
+          "title": "Russell beats champion Antonelli to Qatar pole"
+        }
+      ],
+      "first_seen": "2026-11-29T17:45:07+00:00"
+    },
+    "734ed79408": {
+      "key": "734ed79408",
+      "title": "Расселл потерял поул, Антонелли первый в Гран-при Катара",
+      "summary": "Самый молодой чемпион Формулы-1, пилот «Мерседеса» Андреа Кими Антонелли стал победителем 22-го этапа Формулы-1 в сезоне-2026 — Гран-при Катара.",
+      "lang": "ru",
+      "sport": null,
+      "outlets": 4,
+      "growth": 0,
+      "heat": 11.54,
+      "published": "2026-11-29T17:38:14+00:00",
+      "latest": "2026-11-29T17:38:14+00:00",
+      "refs": [
+        {
+          "source": "Championat",
+          "link": "https://www.championat.com/auto/news-6719456-rassell-poteryal-poul-antonelli-pervyj-v-gran-pri-katara.html",
+          "title": "Расселл потерял поул, Антонелли первый в Гран-при Катара"
+        },
+        {
+          "source": "РИА Новости Спорт",
+          "link": "https://ria.ru/20261129/f1-2134756567.html",
+          "title": "Кими Антонелли стал победителем Гран-при Катара \"Формулы-1\""
+        },
+        {
+          "source": "Sports.ru",
+          "link": "https://www.sports.ru/automoto/1117446852-gran-pri-katara-2026-gonka.html",
+          "title": "Гран-при Катара-2026. Антонелли выиграл гонку, Расселл – 2-й, Пиастри – 3-й"
+        },
+        {
+          "source": "Спорт-Экспресс",
+          "link": "https://www.sport-express.ru/autosport/formula1/news/formula-1-rezultat-kvalifikacii-gran-pri-katara-28-noyabrya-2026-2480192/",
+          "title": "Расселл выиграл квалификацию Гран-при Катара, Антонелли — второй, Норрис — третий"
+        }
+      ],
+      "first_seen": "2026-11-29T17:45:07+00:00"
+    },
+    "bbfe72ffb8": {
+      "key": "bbfe72ffb8",
+      "title": "Matt Brown offers advice to Navajo Stirling amid calls for him to fight Carlos Ulberg next",
+      "summary": "Navajo Stirling might soon find himself in a tough position. Following his stunning knockout win over Jiri Prochazka at UFC Qatar, the popular opinion is that Stirling could be next in line for a title shot but that puts him in direct opposition to his teammate Carlos Ulberg, who is the reigning UFC light heavyweight […]",
+      "lang": "en",
+      "sport": "combat",
+      "outlets": 2,
+      "growth": 0,
+      "heat": 6.97,
+      "kun_khmer": false,
+      "needs_source": false,
+      "published": "2026-11-29T17:00:00+00:00",
+      "refs": [
+        {
+          "source": "MMA Fighting",
+          "link": "https://www.mmafighting.com/ufc/523365/matt-brown-offers-advice-to-navajo-stirling-amid-calls-for-him-to-fight-carlos-ulberg-next",
+          "title": "Matt Brown offers advice to Navajo Stirling amid calls for him to fight Carlos Ulberg next"
+        },
+        {
+          "source": "Yahoo Sports – MMA",
+          "link": "https://sports.yahoo.com/mma/articles/navajo-stirling-faces-ufc-dilemma-211835692.html",
+          "title": "Navajo Stirling Faces A UFC Dilemma As City Kickboxing's Rule Opens The Door For Josh Hokit"
+        }
+      ],
+      "first_seen": "2026-11-29T17:45:07+00:00"
+    },
+    "ce93d921c5": {
+      "key": "ce93d921c5",
+      "title": "Artem Lobov blames Khabib Nurmagomedov for escalating infamous confrontation: ‘He came back with 10 people’",
+      "summary": "Artem Lobov still remembers the part he played in one of the ugliest incidents in UFC history. April 2018. Brooklyn. UFC 223 fight week. Lobov has a heated confrontation with soon-to-be lightweight champion Khabib Nurmagomedov at a hotel, kicking off a chain of events that ends with Lobov’s close friend Conor McGregor flying in from […]",
+      "lang": "en",
+      "sport": "combat",
+      "outlets": 2,
+      "growth": 0,
+      "heat": 6.87,
+      "kun_khmer": false,
+      "needs_source": false,
+      "published": "2026-11-29T16:00:00+00:00",
+      "refs": [
+        {
+          "source": "MMA Fighting",
+          "link": "https://www.mmafighting.com/ufc/523880/artem-lobov-blames-khabib-nurmagomedov-for-escalating-infamous-confrontation-he-came-back-with-10-people",
+          "title": "Artem Lobov blames Khabib Nurmagomedov for escalating infamous confrontation: ‘He came back with 10 people’"
+        },
+        {
+          "source": "Yahoo Sports – MMA",
+          "link": "https://sports.yahoo.com/mma/articles/yaroslav-amosov-compared-favorably-khabib-222855889.html",
+          "title": "Yaroslav Amosov Compared Favorably to Khabib Nurmagomedov"
+        }
+      ],
+      "first_seen": "2026-11-29T17:45:07+00:00"
     }
   },
   "sent": [
@@ -4489,239 +4293,82 @@
   "tg_offset": 360028013,
   "combat": [
     {
-      "key": "c0b1daaa4e",
-      "title": "Agit Kabayel retains WBC World Heavyweight title in BIZARRE finish!",
-      "summary": "Agit Kabayel retains WBC World Heavyweight title in BIZARRE finish! Sky Sports",
+      "key": "bbfe72ffb8",
+      "title": "Matt Brown offers advice to Navajo Stirling amid calls for him to fight Carlos Ulberg next",
+      "summary": "Navajo Stirling might soon find himself in a tough position. Following his stunning knockout win over Jiri Prochazka at UFC Qatar, the popular opinion is that Stirling could be next in line for a title shot but that puts him in direct opposition to his teammate Carlos Ulberg, who is the reigning UFC light heavyweight […]",
       "lang": "en",
       "sport": "combat",
-      "outlets": 8,
+      "outlets": 2,
       "growth": 0,
-      "heat": 20.38,
+      "heat": 6.97,
       "kun_khmer": false,
       "needs_source": false,
-      "published": "2026-11-29T09:06:40+00:00",
+      "published": "2026-11-29T17:00:00+00:00",
       "refs": [
-        {
-          "source": "Sky Sports",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQR1ZydDJuaVg4NlhNMlEtdGRUYmRzdE83bmw2ODBhb0tlaFVHcWE4N2NDb0VNa3k4UDk4SDdSSzA1TVN0QWtRZ0ZlWnoxVWZ0cXBzaDhCMXcxSkhVRVpuei10WXk0SHJiaHRBdE5iNHJsRTMzbXFhckhBNUlFbzhIcjhQNWh1bWZ6UDlfMkpydjBocC1ET0RHS3hxeUQxbHdRNEx0WEJmWTkwZkdaSjdRVg?oc=5",
-          "title": "Agit Kabayel retains WBC World Heavyweight title in BIZARRE finish!"
-        },
-        {
-          "source": "1News.az",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONXlFTjVKaHR5TG1kNmdtdmVDck51OHkwWHJXVHdHU3FwTENtaTZwYVJrUGF4anhEdXNiVVM3MFFvV3BrZzlBVXA1dnpuN0o1dlRJWWtCOXIzNkhsRFVrQWprQTRFZmVEajJLdHpnUWhNamtLa3pmM1dDU2xZUWVLTkV4Q0VrWjU0MTF3QzVVUDFUc0pra3c?oc=5",
-          "title": "Agit Kabayel defends WBC world heavyweight title"
-        },
-        {
-          "source": "BBC",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA3U2ZjbTBxQTJ6aFVwSzRtWTdScmJScGV3VVlTZXVNWmlVTFdvbklZZ3hjdGNtUjdKcWNteFk3ZE03VklOT3JwN0s5OEs2QmNiVWptMHd3MzJFNFdrTTdJQV8xd0hyQQ?oc=5",
-          "title": "Kabayel vs Hysa: World champion retains heavyweight title after injury to challenger"
-        },
-        {
-          "source": "The Straits Times",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNXVMZEtkWDVtZzhoWm9CTUR5TEE5ZDlCMlcwM2VXRlFQLUh2Nk5sUjdzVWZBRTNjSnpacmxTVUVfb29Hbk14NGFJdEtFRVFlU1BjNllJMkNmb1IybTIza09WWHlXOWZYS3l0TjhVWWtBY0g1VjBuZzM3U0tsLVBxU0dOSExhTkJpT09HTGVlVE0yb3FmUl9aYW1HdG9TdUFReGhvZXpmaURHUXZhdTVtR19NUDdmSXZpcTBJZg?oc=5",
-          "title": "Agit Kabayel stops injured Nelson Hysa in two to retain WBC heavyweight belt"
-        },
-        {
-          "source": "The Sun",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNGpsSkRxY1hXYWtkUmM0VUhOR1otRnQtei00ZmhBbGJKN0FsTElESnRfZnpsZUhyUnd6V050OHhEQmtTMWtqOTNDZDVXdWFTXzVRYUJKRl9jcVNBTGw3STJsN0doRVdsNWhEd1hYbW1pRXgyQl9mTTNaSmlpOGpUY3VNdmdVQ1VnU1cyLU9HZ29wbUlhM3kw?oc=5",
-          "title": "Agit Kabayel retains WBC world title in underwhelming homecoming after Nelson Hysa QUITS on his feet"
-        },
-        {
-          "source": "Yahoo Sports",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOem9adEExZVdMWC1QV3VsRlRoazNQQXBDRUQ4d0dfVzdSM2s0YmtURGM5RG4ya0pxdEVuaEl4UjNpeTdhWFhVeDBHcXAyVDJOU005TF9FMmxTRTdELUNXYk1NWjFGUWdjZEFYSnE1V3BZVTBQSllqcTlCb1lQXzNGZktXNkNzd09XaFRlUHBLeGkwcks2bVNj?oc=5",
-          "title": "Agit Kabayel retains WBC heavyweight title after early injury to Nelson Hysa"
-        },
-        {
-          "source": "Boxing News 24",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9HQm84R1hUdjJ4aW1DZDc3WHFLZlF5R2dXSVhxaGk3QnY4SWRRVHE1RWZ4VE40MjJaQld2VHZ3T3NZVUY1Z3JIbWpnX1kyVVVFS1FQT2N3RUxZMGgyU0VtU1JFRV9jdXp3ZDhjSE5n?oc=5",
-          "title": "Agit Kabayel Retains His WBC Heavyweight World Title As He Beats Nelson Hysa"
-        },
-        {
-          "source": "cwibc.co.id",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5YV2hCMG4xTTFaT0huZDhaeWdZd2JwdU1XQ21SMnJtUEtQYldEajhYcG9vZWl3Y24xOXZrWUYxUURqZHBtY19YOTQwNU1YczFCWHhaSDdDVHYyS1llSk81eHRNTE9kalNwN0VtZDhR?oc=5",
-          "title": "Kabayel Defends WBC Heavyweight Title Against Hysa in Germany"
-        }
-      ],
-      "first_seen": "2026-11-29T13:42:38+00:00"
-    },
-    {
-      "key": "1e9c1123c6",
-      "title": "Arman Tsarukyan Adds Another Former UFC Champion to His RAF Resume With Quick Anthony Pettis Win",
-      "summary": "Arman Tsarukyan Adds Another Former UFC Champion to His RAF Resume With Quick Anthony Pettis Win BVM Sports",
-      "lang": "en",
-      "sport": "combat",
-      "outlets": 7,
-      "growth": 0,
-      "heat": 17.36,
-      "kun_khmer": false,
-      "needs_source": false,
-      "published": "2026-11-29T10:53:00+00:00",
-      "refs": [
-        {
-          "source": "BVM Sports",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQOUhOc3Y0ckhLWGExaVFSVXNqSGJOTjdpNkdlVGxQeEl0eVBIc2NaMnVLdkdONmNjdVVuWjVRamhEWkxUb2haLVVObzlCaU9VVjFsWDdPVGJjRVZBeWV4d2Z3WjM0OE5qdGU3a01jSnJXYUNfcmJKR01wTXJNVmxoUGowWE4wWTJfb01ORkdDdGk1Ri1KcVdFN1gyRGJ6WFNhdUhQZmZIUzVOUTU1QlZoMlVqOVZvYlZpbDhDNG5uY1h4aUN4akJ6VGF3?oc=5",
-          "title": "Arman Tsarukyan Adds Another Former UFC Champion to His RAF Resume With Quick Anthony Pettis Win"
-        },
-        {
-          "source": "LowKickMMA.com",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYW5IeFQ2WVJfNVhqZ01hcU1TVkFGYXZfNi1KN3Utdnh3dFNRbFRGNWhBTFhZOU01WkZnN3FOYVZ0UHFmaW1PSVFNZTZiel9rWFR1QnhhZnN5M2FkOUFUcUF0aUxOSllCV2NYNnRJNkZwZ2hhQkVzNzYyVjc5U0VPRVlkU2VhUDRKaHNMT0RhTlFzeUw3UXZBN1JoaGFoU3QwcGh3VVU3cktUemdpZ1hqWnJ2ZEhmeFh4SVhhX2UwMnQtUQ?oc=5",
-          "title": "Arman Tsarukyan Adds Another Former UFC Champion to His RAF Resume With Quick Anthony Pettis Win"
-        },
         {
           "source": "MMA Fighting",
-          "link": "https://www.mmafighting.com/raf-wrestling/523689/raf-15-live-blog-arman-tsarukyan-vs-anthony-pettis",
-          "title": "RAF 15 live blog: Arman Tsarukyan vs. Anthony Pettis"
+          "link": "https://www.mmafighting.com/ufc/523365/matt-brown-offers-advice-to-navajo-stirling-amid-calls-for-him-to-fight-carlos-ulberg-next",
+          "title": "Matt Brown offers advice to Navajo Stirling amid calls for him to fight Carlos Ulberg next"
         },
-        {
-          "source": "Yahoo Sports",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVDNNUjRJcGxQNDI2WWJTRTRLZHJkUjFjbUh4amM4ZVRzeGZMa3RWSmNpbzRDSmtteGJ4cEVrYk1JanpRZEMzT0RPTEFkNkxUUHhSZ1U1a2xuOEp2TFhiV0RKc1R0TkhYZGRrRzJjbHduclFtT0JCSm5DekI3Nk5VbzBSWDYtS2JpSzVBLW1OaGJobkpqYXc?oc=5",
-          "title": "Ex-Kickboxing Champion Adds to Undefeated MMA Record With Vicious First-Round Finish"
-        },
-        {
-          "source": "MMA Sucka",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeTlmbWRNb0FESm53MWFVT2hELVpMVmZpVi1LTUVEREFUcjNlX3FTQ21zamZRVFF4eXZydFd1b25oUW94dk5HUjlBMndQbzgzbTJQa0k0dU5ZZW9FZWZGYTJRTDFWYjJiM3c0YTk4eU80cWoxNFlJS25sbGlRWGxlWUF6TjdQVkh6U2J1TEZlMDdDZ1lHa1JxY1hEbzY2WVJLWDZYQWFESnFqalZ2ZF9JUg?oc=5",
-          "title": "Neeraj Goyat to fight Akzhol Sulaimanbek before Anthony Pettis boxing match in India"
-        },
-        {
-          "source": "World Boxing Council",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeW1Id0JBZGNfWll2Y0V0amZCeW9uaW40QTZjcWxjYzhoaE9QVUdIQzhIWUh2OGY0VTlCUWdTdGJSWmxYUE1PU3RtcmJ5V2V3cDZ6UjNCVVZWYnJCZXBtY1pIbWdBazBlUm5aSGxGUFNUNTJ2X2dMX3NoMGh2Y2JoLXNSUjZxU2ViTzItQ1BtcHgzVDNsdmVkVUFXR0pyV2JoSFpfTEpDTW8?oc=5",
-          "title": "The WBC Mourns the Passing of Former World Champion Alfredo “El Salsero” Escalera"
-        },
-        {
-          "source": "MMA Mania",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNN1hJS0JFeEpqem5HNUlwMTdvMGtUaFB0emxxcENqeU80SlJuREhrUktDc1dUQ2tzOUVoRTB3bUdVdVFrckJPU2lGREhJak40QXI3c1dWR0k5ckQ1dWtSTURnV0ZnejBMYmx5bUFfa0Izemg0VjRBVWpOYkxvRXA0b01vTWllWnVGY0U5bGpGZlNETUwtRHFBNFgzclVJYUpnc1d4TEw0dHoxNHlOZkRZc3JHZzRzUHFnTndvaHNGcHhmYkRnLVVHT1kxX1h3MW1u?oc=5",
-          "title": "UFC Ready? Former GLORY Champ Shines With 78-Second KO"
-        }
-      ],
-      "first_seen": "2026-11-29T13:42:38+00:00"
-    },
-    {
-      "key": "a2c2f48151",
-      "title": "Карина Ибрагимова поборется за золото Кубка мира по боксу",
-      "summary": "Карина Ибрагимова поборется за золото Кубка мира по боксу DKNews.kz",
-      "lang": "ru",
-      "sport": "combat",
-      "outlets": 6,
-      "growth": 0,
-      "heat": 16.22,
-      "kun_khmer": false,
-      "needs_source": false,
-      "published": "2026-11-29T13:25:00+00:00",
-      "refs": [
-        {
-          "source": "DKNews.kz",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTVlKNVRsRmRjRTVFTG95SFBlMWxnZm5PbWxTc25DNWtlQlVNV1FFbUhmQlVVSkVfU3RlMUNRS1NhRTgyVXBsX0dybFJBWW84Wkg2bHo1b3RfVFZadklsX3p0d24tTnhsVFJYNWt6ZFFrTHZUTjllR1dKaDBINkhRN09jOUtPajdwZHluWWdjcw?oc=5",
-          "title": "Карина Ибрагимова поборется за золото Кубка мира по боксу"
-        },
-        {
-          "source": "vRINGe.com",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbVpsYUVNMDB3OXFWSXh1TE85V3ZfZnRKYVEyR08wRVpDTUY5ZlFUenAtVUg2cHJHNmpVeFJLd25GbW1SdFZhVmpEX21OejB1YjlYa1duWE5oQkdub1Q2R2Zna3p6SkhUbzFfaVhxYXR0eHFNZmtONzllNUtVX1BmcThudGc?oc=5",
-          "title": "Карина Ибрагимова вышла в финал Кубка мира по боксу в Ташкенте"
-        },
-        {
-          "source": "www.caravan.kz",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUV82MnhZUTNUYjdvcWJsMHpEOEgyTnpwVjZUUmJxTm5URmxfUjJMVF9NN0FNM1hMaDZhdHBUZlBqeTl6QnhyMHI0cThOdlFnVjRkbm1TNUtuMkJSTzVHSVVCWE9oaHN5WHNpVFhLdnJNVUlUc2RRdVR0N1k3TWhybTRzM25uSklza3BPTWZGaXNLUHFoaC13QQ?oc=5",
-          "title": "Карина Ибрагимова вышла в финал Кубка мира по боксу в Ташкенте"
-        },
-        {
-          "source": "airpress.kz",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPLWloQ0F4VnJLMHlKcjI2WDhxd1NKN1NEMDAzR256Y1NHbE03OE5BbGFvMWd0WEo0d0Fxdmp6aEo2c29STzZpNzhfbk5HWE1nOENEVUxhSWF0WXVzNFBycVpCVEFWODI4UjJqQzRvR1AtWlFjUW42UDhhRTNYQXk4eQ?oc=5",
-          "title": "Карина Ибрагимова вышла в финал Кубка мира по боксу в Ташкенте"
-        },
-        {
-          "source": "Ұлттық олимпиадалық комитет",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPS1F3eF9pbVo1RUk1SnN3U2lObmtLeGNVUnZnSTJXRDhkSWtEX0dieXNac0FmN2ItR1RGMWVFZHBGN1VFVFlHS1FNcVAwelNRdnhOZE1US3RMUHRFRngyX1g2eGJhYThiSnk2cFZJWUV6eDVYN0RCRk1TdHUzZjZRQ3ZEaWxoWF8xZ2p2Y3pKSFZmOHYyaV9abDlyTUVMSUw2ZkE?oc=5",
-          "title": "Карина Ибрагимова вышла в финал Кубка мира по боксу в Ташкенте"
-        },
-        {
-          "source": "Sportarena.kz",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVk12QUd3d0t2WlVSZDJ6SVFIQkNaeXR1eXVyTU90ZHJ0TXRINGtBeUlwVml1Z2J5d2Z4eVhUaEY5WTBjbENKSTJRMnZDcS1RVUh1MExFVkpYQ19jMzlaOGNDWFc0MWFJanA0TU9raEIxc1kxVXFfSmZoRWdhNWlKbkhrZzF1VHFsN2dVRElCZVozcDdXZ09LNmIyQ0NrQ05zcHBocUxQMHNkUWU5ZVhIVnpB0gG3AUFVX3lxTE1BVW1kdmJCQmZnRllFYTdIZHRZeE9DTjQ1UUNLMWllY1RFSExPdGQ4ejRIY20xZjJVck5iV2ZvSVVFVjhjc1ZTWDdfbDF3d3psSWx1TjlWZUw4Y2d6WV9QdlNZd0laR2JHU2EwdGo2b09DWW9FU3Qyd2Z6eVkzT2xJVnMzMTBKWHBHcktNVmFzbHY5bEk5TkNLSk5kaFBqVTZmVHBZOUlUMXZfb0lLV184LWFqQTlYMA?oc=5",
-          "title": "Карина Ибрагимова вышла в финал этапа Кубка мира по боксу в Ташкенте"
-        }
-      ],
-      "first_seen": "2026-11-29T13:42:38+00:00"
-    },
-    {
-      "key": "22a8258022",
-      "title": "MMA schedule and results 2026",
-      "summary": "Schedule and results for the biggest MMA fights in 2026.",
-      "lang": "en",
-      "sport": "combat",
-      "outlets": 6,
-      "growth": 0,
-      "heat": 16.16,
-      "kun_khmer": false,
-      "needs_source": false,
-      "published": "2026-11-29T12:48:11+00:00",
-      "refs": [
         {
           "source": "Yahoo Sports – MMA",
-          "link": "https://sports.yahoo.com/general/articles/mma-schedule-results-2026-124811156.html",
-          "title": "MMA schedule and results 2026"
-        },
-        {
-          "source": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdHVZQjdzaUFzbFo2Yk9XT0FCSXNfX2R3SGoyZmxYeERoYmoyajNUYmc1ajIzOUtacEFDQVV4ZHI5ZUhVT3Rhc2NxNUt4SF9yc3RETmN3M2FCRFlaWkt4bEJsRjZ6OEdURG0ybHF1V0RTczBiS1Z1VGlhWDRrY2FIdkdUTVpLZEg4UGxmMG5GbFhJSEhuZkJCdks0eXJSMGpTcG9OX2JB?oc=5",
-          "title": "Results and football schedule for November 29th: HAGL stages a spectacular comeback, MU suffers a heavy defeat."
-        },
-        {
-          "source": "Sporting News AU",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbklrR3pleDVVbFVsMVhSQzMyckVCTmMwOVBtNmlVTUNKNGpGSFp5cDdIRHJsVFA5Y3V1OHN3NXZOWFRDdlFBR1pxVllSanduSEhyRVVITi1DNXBVMDEtRV9rWl9Rb3pjTG1OVy1yaDNWLXpQZ0hQVnVLMWRYMlNtYUREN0hOUm5TaXgwdXZxVmdxLWRybjZfb0w0Q0NVV0VWZFBaRDZ2M3ExakRHRmZ5VllFa0ZIeGtJR1laMl9WVDhLTkhjQkE?oc=5",
-          "title": "Australian cricket team schedule 2026-27: All Tests, ODIs and T20 matches, results in the summer"
-        },
-        {
-          "source": "Olympics",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNODhCRDNveW5wY0RBd2NGYzVCVnBJUzlMa0J6ZlV0RUtvTF95SVFXajk4djBWcTlNVGpoNFVnV1BKRlgxaDA4VUlKVkdxaGw5ZmN1WmlJaEtmR2tCbGxmYXJWWFd5VmNJSmFhdF9janZwSElNNU56SmQ1LTNUZjlsRnBhTjhhdURhSkh2TjBBNA?oc=5",
-          "title": "Davis Cup Final 8: Carlos Alcaraz’s Spain beat Great Britain in semi-finals: Schedule and results"
-        },
-        {
-          "source": "懂球帝",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5YN3VIZmdMT2hYbEJGaDRNdmM5NGV0Y25KZldNUk1NcU1oQXlERUtncXhhV0ZXU1dmcXBXSXFOYmJfMmM0bkRCdEV3RHdETGsxOThjQV9YVnc3enZO?oc=5",
-          "title": "Svay Rieng fixtures 2026/27: schedule and results | All Football"
-        },
-        {
-          "source": "Esports Charts",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQk54UmpXTldmcEkyeFB4MnR1T0JoMjFFTjRoRDJ0dGV4dVplZ2hCRkVaLTNpRlBUOWZUNGZOSG1KOTJ3aTRpbDVlLTZSUmVSUExqbllSZ2lFUms1bzJCeXc2V0NKSkUxM0FiNVdVTXN3ZkFlUmtaOGZLZlJTbHduZFF0bkFFRkpLT1VLV3pESjlGeHVESHVQLVE2UEFTcmhIVm1lcXY1Rmg4QWwtTms5NHZwSG55UmpjNXduVkdqZ0hPdw?oc=5",
-          "title": "2026 Asian Games Esports Events Mobile Legends: Bang Bang Qualifiers - MLBB - Schedule and Results"
+          "link": "https://sports.yahoo.com/mma/articles/navajo-stirling-faces-ufc-dilemma-211835692.html",
+          "title": "Navajo Stirling Faces A UFC Dilemma As City Kickboxing's Rule Opens The Door For Josh Hokit"
         }
       ],
-      "first_seen": "2026-11-29T13:42:38+00:00"
+      "first_seen": "2026-11-29T17:45:07+00:00"
     },
     {
-      "key": "4bd3a81844",
-      "title": "Сусуркаев сообщил о снятии с боя против Пинаса на UFC 335 из-за перелома ноги",
-      "summary": "Сусуркаев сообщил о снятии с боя против Пинаса на UFC 335 из-за перелома ноги 1istochnik",
-      "lang": "ru",
+      "key": "ce93d921c5",
+      "title": "Artem Lobov blames Khabib Nurmagomedov for escalating infamous confrontation: ‘He came back with 10 people’",
+      "summary": "Artem Lobov still remembers the part he played in one of the ugliest incidents in UFC history. April 2018. Brooklyn. UFC 223 fight week. Lobov has a heated confrontation with soon-to-be lightweight champion Khabib Nurmagomedov at a hotel, kicking off a chain of events that ends with Lobov’s close friend Conor McGregor flying in from […]",
+      "lang": "en",
       "sport": "combat",
-      "outlets": 4,
+      "outlets": 2,
       "growth": 0,
-      "heat": 10.8,
+      "heat": 6.87,
       "kun_khmer": false,
       "needs_source": false,
-      "published": "2026-11-29T08:17:00+00:00",
+      "published": "2026-11-29T16:00:00+00:00",
       "refs": [
         {
-          "source": "1istochnik",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9iaTNiMTlVbkQ4XzlfSm51UkhiOFhEeFRORk05QnhjVS03WXpsT2lrQloyVXF6c2pKZVl3cExYSEhsRUxMaEs0TnJn?oc=5",
-          "title": "Сусуркаев сообщил о снятии с боя против Пинаса на UFC 335 из-за перелома ноги"
+          "source": "MMA Fighting",
+          "link": "https://www.mmafighting.com/ufc/523880/artem-lobov-blames-khabib-nurmagomedov-for-escalating-infamous-confrontation-he-came-back-with-10-people",
+          "title": "Artem Lobov blames Khabib Nurmagomedov for escalating infamous confrontation: ‘He came back with 10 people’"
         },
         {
-          "source": "Allboxing",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbkZpdmN6bUI4b0ZaQmJjcEJReENtMktuamE2eUNuOW03T3dQS2ZGTlFmWnZMWFM3V1YwcTUtX0pOUGJJZUoyYnpRaFNkc29zVEE0U0J1NkZCeDdHakl4Sm1YRG9BV2MxV0c5akRKZk9qRkJfdm53X1pkbFRCUzNCWnZpdlU5eUE4aTJLR3hoZEhsVzg?oc=5",
-          "title": "Сусуркаев снялся с боя на UFC 335 из-за травмы"
-        },
-        {
-          "source": "https://www.championat.ru/",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONENIbk05U2lsemZkOWg2a0RiMjBqZjdGN1ZDdVFTbnFOS3huMWNLQThZVHppZFhWdmdOS1k5Q0dMUTVVT3FQV3pPdWpvamkzQndVaU4wWFJlSGZFN1N2d3NfVEZJSG5mQXdwRFRTazg2ZTFpY3pDR0JieUlYenJKc1VwU0dhWDhiMVhjSE9KQ0ItWkJQbGJoTk55VWtfWWxxb3RYYk1hZVJuWjR3QkM2VlNPeV82OURtOWhBRFNoSk9NWG1XS201dzJXbw?oc=5",
-          "title": "Байсангур Сусуркаев сообщил о снятии с боя против Пинаса на UFC 335 из-за перелома ноги"
-        },
-        {
-          "source": "Meta MMA",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUUtfWnhMV2h5OV85RHVYdTNHSjV1cktJRjFIUzJ6OC1rQksteHNpZkRVcy1vY044Q2x1UnJFYTJwT3lMZndrYUd3Z3dyaGc2YmNBS0h5SHFjOW90QXZzQ1N6cWd2QzFmMkw4OGZSQXFoNmRDdlhQTGhwV2JuN3JlVlY1OEd2ZGprSFFRX01IRXliTmM2YnBwY2hYTGUyY0lNcXI1SUw4Yw?oc=5",
-          "title": "Пинас – Сусуркаеву: ты трус, столько болтал, а в итоге снялся с боя"
+          "source": "Yahoo Sports – MMA",
+          "link": "https://sports.yahoo.com/mma/articles/yaroslav-amosov-compared-favorably-khabib-222855889.html",
+          "title": "Yaroslav Amosov Compared Favorably to Khabib Nurmagomedov"
         }
       ],
-      "first_seen": "2026-11-29T13:42:38+00:00"
+      "first_seen": "2026-11-29T17:45:07+00:00"
+    },
+    {
+      "key": "74a57a7e15",
+      "title": "Henry Cejudo vs. Arman Tsarukyan headlines RAF 17",
+      "summary": "Arman Tsarukyan is still waiting for the call to fight for a UFC title, but he’ll get his chance to tangle with a two-time UFC champion on the RAF mats soon. On Saturday, following RAF 15, MMA Fighting’s Mike Heck confirmed with RAF co-founder Chad Bronstein that Tsarukyan is set to wrestle former UFC bantamweight […]",
+      "lang": "en",
+      "sport": "combat",
+      "outlets": 2,
+      "growth": 0,
+      "heat": 6.07,
+      "kun_khmer": false,
+      "needs_source": false,
+      "published": "2026-11-29T05:12:23+00:00",
+      "refs": [
+        {
+          "source": "MMA Fighting",
+          "link": "https://www.mmafighting.com/raf-wrestling/523815/henry-cejudo-vs-arman-tsarukyan-headlines-raf-17",
+          "title": "Henry Cejudo vs. Arman Tsarukyan headlines RAF 17"
+        },
+        {
+          "source": "Yahoo Sports – MMA",
+          "link": "https://sports.yahoo.com/mma/articles/henry-cejudo-vs-arman-tsarukyan-051223729.html",
+          "title": "Henry Cejudo vs. Arman Tsarukyan headlines RAF 17"
+        }
+      ],
+      "first_seen": "2026-11-29T05:42:37+00:00"
     }
   ],
   "combat_sent": [
@@ -4962,37 +4609,6 @@
     }
   ],
   "first_seen": {
-    "f0c1aef59d": "2026-11-27T10:09:16+00:00",
-    "8e89efe650": "2026-11-27T13:42:43+00:00",
-    "a15f9c9c69": "2026-11-27T13:42:43+00:00",
-    "756938c03d": "2026-11-27T13:42:43+00:00",
-    "12a073983c": "2026-11-27T13:42:43+00:00",
-    "bd1e20dab7": "2026-11-27T13:42:43+00:00",
-    "73e0794b59": "2026-11-27T13:42:43+00:00",
-    "c845a45a2b": "2026-11-27T13:42:43+00:00",
-    "8100ffedc5": "2026-11-27T13:42:43+00:00",
-    "a649e45c8c": "2026-11-27T13:42:43+00:00",
-    "c04ad6e456": "2026-11-27T13:42:43+00:00",
-    "22e6f51fa6": "2026-11-27T13:42:43+00:00",
-    "107cf3826a": "2026-11-27T13:42:43+00:00",
-    "aa873aa5da": "2026-11-27T13:42:43+00:00",
-    "5c1ea8a7b4": "2026-11-27T13:42:43+00:00",
-    "a95629b486": "2026-11-27T13:42:43+00:00",
-    "0e30680b6e": "2026-11-27T13:42:43+00:00",
-    "9fc3c058d0": "2026-11-27T13:42:43+00:00",
-    "70eb2e062c": "2026-11-27T13:42:43+00:00",
-    "e782aededd": "2026-11-27T13:42:43+00:00",
-    "47efdbb53f": "2026-11-27T17:42:57+00:00",
-    "233e48f129": "2026-11-27T17:42:57+00:00",
-    "8528909aba": "2026-11-27T17:42:57+00:00",
-    "f3cb03a369": "2026-11-27T17:42:57+00:00",
-    "53816194b6": "2026-11-27T17:42:57+00:00",
-    "bc55516315": "2026-11-27T17:42:57+00:00",
-    "e61cb6dd94": "2026-11-27T17:42:57+00:00",
-    "46e05f94d6": "2026-11-27T17:42:57+00:00",
-    "6a85c493d0": "2026-11-27T17:42:57+00:00",
-    "f881dae5c6": "2026-11-27T17:42:57+00:00",
-    "af2151c6a2": "2026-11-27T17:42:57+00:00",
     "493c9e4851": "2026-11-27T17:42:57+00:00",
     "a36e91e5cd": "2026-11-27T17:42:57+00:00",
     "7bad5a58b8": "2026-11-27T17:42:57+00:00",
@@ -5261,257 +4877,410 @@
     "a75fff5a41": "2026-11-29T13:42:38+00:00",
     "b2f618ed20": "2026-11-29T13:42:38+00:00",
     "219d623bb8": "2026-11-29T13:42:38+00:00",
-    "e3590e6c66": "2026-11-29T13:42:38+00:00"
+    "e3590e6c66": "2026-11-29T13:42:38+00:00",
+    "d53033d87c": "2026-11-29T17:45:07+00:00",
+    "e048bb59ec": "2026-11-29T17:45:07+00:00",
+    "340768fca5": "2026-11-29T17:45:07+00:00",
+    "22abcdce06": "2026-11-29T17:45:07+00:00",
+    "734ed79408": "2026-11-29T17:45:07+00:00",
+    "bbfe72ffb8": "2026-11-29T17:45:07+00:00",
+    "ce93d921c5": "2026-11-29T17:45:07+00:00",
+    "9d8258646f": "2026-11-29T17:45:07+00:00",
+    "20dc8fcd18": "2026-11-29T17:45:07+00:00",
+    "5d7c330ae5": "2026-11-29T17:45:07+00:00",
+    "7afd5d3493": "2026-11-29T17:45:07+00:00",
+    "b2d39e8b0f": "2026-11-29T17:45:07+00:00",
+    "c9f5560969": "2026-11-29T17:45:07+00:00",
+    "446bfa9bc5": "2026-11-29T17:45:07+00:00",
+    "97ba38a5d1": "2026-11-29T17:45:07+00:00",
+    "00ce5d79cc": "2026-11-29T17:45:07+00:00",
+    "baff92a4ab": "2026-11-29T17:45:07+00:00",
+    "5fc59ae4ba": "2026-11-29T17:45:07+00:00",
+    "83b596d616": "2026-11-29T17:45:07+00:00",
+    "fa520b9757": "2026-11-29T17:45:07+00:00",
+    "d3b1b61c24": "2026-11-29T17:45:07+00:00",
+    "fcc3c2104b": "2026-11-29T17:45:07+00:00",
+    "5580a180ee": "2026-11-29T17:45:07+00:00",
+    "90cb3eac68": "2026-11-29T17:45:07+00:00",
+    "a10a8b2ede": "2026-11-29T17:45:07+00:00",
+    "c73d1dafc9": "2026-11-29T17:45:07+00:00",
+    "546df85fd7": "2026-11-29T17:45:07+00:00",
+    "44a0faf898": "2026-11-29T17:45:07+00:00",
+    "e8b3f6b1bf": "2026-11-29T17:45:07+00:00",
+    "a88b603a7e": "2026-11-29T17:45:07+00:00",
+    "e7e58a7524": "2026-11-29T17:45:07+00:00"
   },
   "board": {
     "en": [
       {
-        "key": "6d6c6f34f3",
-        "title": "Rookie Henry Crocombe stars as England hold nerve to seal T20 series",
-        "summary": "Henry Crocombe faced down Mitchell Marsh in a dramatic finale as England won by seven runs",
+        "key": "9d8258646f",
+        "title": "James Maddison scores direct from corner as Tottenham win at 10-man Sunderland",
+        "summary": "Once again, this fixture proved synonymous with suffering and sadness. The only difference was that, this time, Tottenham were the team inflicting the wounds. Almost eight months on from Roberto De Zerbi’s first game in charge of a then relegation-threatened Spurs ended in a debilitating 1-0 defeat that left players close to tears in the away dressing room, it was Sunderland’s turn to feel doubt-i",
         "lang": "en",
-        "sport": "cricket",
-        "outlets": 2,
+        "sport": "football",
+        "outlets": 4,
         "growth": 0,
-        "heat": 10.03,
-        "published": "2026-11-29T13:37:36+00:00",
-        "latest": "2026-11-29T13:37:36+00:00",
+        "heat": 14.06,
+        "published": "2026-11-29T16:23:49+00:00",
+        "latest": "2026-11-29T17:30:00+00:00",
         "refs": [
           {
+            "source": "The Guardian Sport",
+            "link": "https://www.theguardian.com/football/2026/nov/29/sunderland-tottenham-premier-league-match-report",
+            "title": "James Maddison scores direct from corner as Tottenham win at 10-man Sunderland"
+          },
+          {
+            "source": "Yahoo Sports – Soccer",
+            "link": "https://sports.yahoo.com/soccer/articles/james-maddison-scores-spectacular-goal-161321332.html",
+            "title": "James Maddison scores spectacular goal directly from corner as Spurs beat Sunderland"
+          },
+          {
             "source": "The Independent – Sport",
-            "link": "https://www.independent.co.uk/sport/cricket/henry-crocombe-mitchell-marsh-england-australia-t20-sydney-b3093432.html",
-            "title": "Rookie Henry Crocombe stars as England hold nerve to seal T20 series"
+            "link": "https://www.independent.co.uk/sport/football/james-maddison-corner-goal-sunderland-tottenham-b3093479.html",
+            "title": "James Maddison scores spectacular goal directly from corner as Spurs beat Sunderland"
+          },
+          {
+            "source": "Sky Sports",
+            "link": "https://www.skysports.com/football/sunderland-vs-tottenham-hotspur/report/559563",
+            "title": "Maddison scores direct from a corner as Spurs win at 10-man Sunderland"
+          }
+        ],
+        "first_seen": "2026-11-29T17:45:07+00:00",
+        "headline_own": "Maddison converts corner kick as Tottenham defeat 10-man Sunderland"
+      },
+      {
+        "key": "20dc8fcd18",
+        "title": "Important win for Newcastle as Brighton's unbeaten home record ends",
+        "summary": "FREE TO WATCH: Highlights from the Premier League match between Brighton and Newcastle United.",
+        "lang": "en",
+        "sport": "football",
+        "outlets": 4,
+        "growth": 0,
+        "heat": 12.46,
+        "published": "2026-11-29T16:14:00+00:00",
+        "latest": "2026-11-29T16:29:01+00:00",
+        "refs": [
+          {
+            "source": "Sky Sports",
+            "link": "https://www.skysports.com/watch/video/13618031/brighton-0-1-newcastle-premier-league-highlights",
+            "title": "Important win for Newcastle as Brighton's unbeaten home record ends"
+          },
+          {
+            "source": "The Guardian Sport",
+            "link": "https://www.theguardian.com/football/2026/nov/29/brighton-newcastle-premier-league-match-report",
+            "title": "Newcastle hold on after Barnes’s early penalty and bring Brighton back down to earth"
+          },
+          {
+            "source": "Yahoo Sports – Soccer",
+            "link": "https://sports.yahoo.com/soccer/articles/brighton-suffer-shock-loss-newcastle-162901633.html",
+            "title": "Brighton suffer shock loss to Newcastle for second straight defeat"
+          },
+          {
+            "source": "The Independent – Sport",
+            "link": "https://www.independent.co.uk/sport/football/brighton-newcastle-premier-league-result-harvey-barnes-b3093486.html",
+            "title": "Brighton suffer shock loss to Newcastle for second straight defeat"
+          }
+        ],
+        "first_seen": "2026-11-29T17:45:07+00:00",
+        "headline_own": "Newcastle defeat Brighton away to halt hosts' unbeaten run"
+      },
+      {
+        "key": "5d7c330ae5",
+        "title": "Hull hold on for all three points at Palace",
+        "summary": "FREE TO WATCH: Highlights from the Premier League match between Crystal Palace and Hull City.",
+        "lang": "en",
+        "sport": "football",
+        "outlets": 4,
+        "growth": 0,
+        "heat": 12.21,
+        "published": "2026-11-29T16:26:00+00:00",
+        "latest": "2026-11-29T17:17:02+00:00",
+        "refs": [
+          {
+            "source": "Sky Sports",
+            "link": "https://www.skysports.com/watch/video/13618041/crystal-palace-2-3-hull-premier-league-highlights",
+            "title": "Hull hold on for all three points at Palace"
+          },
+          {
+            "source": "The Guardian Sport",
+            "link": "https://www.theguardian.com/football/2026/nov/29/crystal-palace-hull-premier-league-match-report",
+            "title": "McBurnie on target again for Hull to give Crystal Palace and Frank that sinking feeling"
+          },
+          {
+            "source": "Yahoo Sports – Soccer",
+            "link": "https://sports.yahoo.com/soccer/articles/crystal-palace-remain-rock-bottom-171702484.html",
+            "title": "Crystal Palace remain rock bottom despite grandstand finish against Hull"
+          },
+          {
+            "source": "The Independent – Sport",
+            "link": "https://www.independent.co.uk/sport/football/crystal-palace-hull-premier-league-oli-mcburnie-b3093484.html",
+            "title": "Crystal Palace remain rock bottom despite grandstand finish against Hull"
+          }
+        ],
+        "first_seen": "2026-11-29T17:45:07+00:00",
+        "headline_own": "Hull defeat Crystal Palace away to secure three points"
+      },
+      {
+        "key": "22abcdce06",
+        "title": "Qatar Grand Prix: F1 world champion Kimi Antonelli wins 10th race of season – live",
+        "summary": "Updates from Lusail International Circuit, 4pm GMT start Get in touch: email Alex and follow us over on BlueSky The warm-up lap is under way – the start is imminent; a vital one given how passing could be challenging today. Ted Kravitz confirms that Ferrari have fixed the “small issue” with Leclerc’s car. Continue reading...",
+        "lang": "en",
+        "sport": "motorsport",
+        "outlets": 4,
+        "growth": 0,
+        "heat": 11.92,
+        "published": "2026-11-29T17:41:43+00:00",
+        "latest": "2026-11-29T17:41:43+00:00",
+        "refs": [
+          {
+            "source": "The Guardian – Formula 1",
+            "link": "https://www.theguardian.com/sport/live/2026/nov/29/qatar-grand-prix-formula-one-race-updates-live",
+            "title": "Qatar Grand Prix: F1 world champion Kimi Antonelli wins 10th race of season – live"
+          },
+          {
+            "source": "ESPN",
+            "link": "https://www.espn.com/f1/story/_/id/50604069/qatar-grand-prix-2026-live-updates-results-analysis-commentary",
+            "title": "Qatar Grand Prix LIVE! Mercedes' George Russell holds lead from teammate Kimi Antonelli"
+          },
+          {
+            "source": "Sky Sports",
+            "link": "https://www.skysports.com/f1/live-blog/12040/13617480/f1-qatar-gp-live-race-updates-results-stream-and-highlights-from-22nd-round-of-2026-formula-1-season-in-doha",
+            "title": "Qatar GP: Antonelli wins after Russell's fresh misfortune LIVE!"
+          },
+          {
+            "source": "BBC Sport – Formula 1",
+            "link": "https://www.bbc.co.uk/sport/formula1/articles/ckz74rr521xpo?at_medium=RSS&at_campaign=rss",
+            "title": "Russell beats champion Antonelli to Qatar pole"
+          }
+        ],
+        "first_seen": "2026-11-29T17:45:07+00:00",
+        "headline_own": "Kimi Antonelli claims Qatar Grand Prix win ahead of George Russell"
+      },
+      {
+        "key": "7afd5d3493",
+        "title": "Scotland well beaten by Argentina in Nations Championship",
+        "summary": "Watch highlights from Scotland's defeat by Argentina in the Nations Championship.",
+        "lang": "en",
+        "sport": null,
+        "outlets": 4,
+        "growth": 0,
+        "heat": 11.72,
+        "published": "2026-11-29T16:08:55+00:00",
+        "latest": "2026-11-29T17:29:39+00:00",
+        "refs": [
+          {
+            "source": "BBC Sport",
+            "link": "https://www.bbc.co.uk/sport/rugby-union/videos/c670280ryzdjo?at_medium=RSS&at_campaign=rss",
+            "title": "Scotland well beaten by Argentina in Nations Championship"
+          },
+          {
+            "source": "The Guardian Sport",
+            "link": "https://www.theguardian.com/sport/live/2026/nov/29/scotland-v-argentina-nations-championship-rugby-union-live",
+            "title": "Scotland 26-34 Argentina: Nations Championship rugby union – as it happened"
+          },
+          {
+            "source": "Sky Sports",
+            "link": "https://www.skysports.com/rugby-union/scotland-vs-argentina/report/111704",
+            "title": "Poor Scotland beaten by Argentina in Nations Championship at Twickenham"
+          },
+          {
+            "source": "The Independent – Sport",
+            "link": "https://www.independent.co.uk/sport/rugby/rugby-union/france-south-africa-live-score-result-springboks-nations-championship-b3093168.html",
+            "title": "France v South Africa LIVE: Arendse sees red as Springboks struggle in Nations Championship final"
+          }
+        ],
+        "first_seen": "2026-11-29T17:45:07+00:00",
+        "headline_own": "Argentina overcome Scotland in Nations Championship clash"
+      },
+      {
+        "key": "b2d39e8b0f",
+        "title": "Hearts supporter arrested after Celtic star Yang Hyun Jun alleges racial abuse",
+        "summary": "The South Korea star was left visibly upset after an incident involving Hearts supporters at Tynecastle",
+        "lang": "en",
+        "sport": null,
+        "outlets": 4,
+        "growth": 0,
+        "heat": 11.63,
+        "published": "2026-11-29T17:31:46+00:00",
+        "latest": "2026-11-29T17:31:46+00:00",
+        "refs": [
+          {
+            "source": "Yahoo Sports – Soccer",
+            "link": "https://sports.yahoo.com/soccer/articles/celtic-winger-yang-hyun-jun-165400877.html",
+            "title": "Hearts supporter arrested after Celtic star Yang Hyun Jun alleges racial abuse"
+          },
+          {
+            "source": "The Independent – Sport",
+            "link": "https://www.independent.co.uk/sport/football/hearts-celtic-yang-hyun-jun-fan-abuse-b3093498.html",
+            "title": "Hearts supporter arrested after Celtic star Yang Hyun Jun alleges racial abuse"
+          },
+          {
+            "source": "The Guardian Sport",
+            "link": "https://www.theguardian.com/football/2026/nov/29/hearts-celtic-scottish-premiership-match-report",
+            "title": "McPake’s stunner helps Hearts grab slice of revenge on damaging weekend for Celtic"
+          },
+          {
+            "source": "Sky Sports",
+            "link": "https://www.skysports.com/football/hearts-vs-celtic/report/558419",
+            "title": "McPake hits stunner as Hearts stop Celtic from reclaiming top spot"
+          }
+        ],
+        "first_seen": "2026-11-29T17:45:07+00:00",
+        "headline_own": "Fan detained following alleged racial abuse of Celtic's Yang Hyun Jun"
+      },
+      {
+        "key": "c9f5560969",
+        "title": "Police called to Manchester United’s training ground after fan protest",
+        "summary": "GMP called to Carrington training complex on Sunday No arrests after protest ‘passed peacefully and dispersed’ Police were called to attend a protest outside Manchester United’s training ground on Sunday, but no arrests were made. It is understood there were very few people at the Carrington complex, with the players being on a day off following United’s 4-0 home defeat to Brentford . That match h",
+        "lang": "en",
+        "sport": null,
+        "outlets": 4,
+        "growth": 0,
+        "heat": 11.52,
+        "published": "2026-11-29T15:20:07+00:00",
+        "latest": "2026-11-29T15:20:07+00:00",
+        "refs": [
+          {
+            "source": "The Guardian Sport",
+            "link": "https://www.theguardian.com/football/2026/nov/29/police-called-manchester-united-training-ground-fan-protest",
+            "title": "Police called to Manchester United’s training ground after fan protest"
           },
           {
             "source": "BBC Sport",
-            "link": "https://www.bbc.co.uk/sport/cricket/articles/c8752qglyp5xo?at_medium=RSS&at_campaign=rss",
-            "title": "England hold nerve to seal T20 series victory"
+            "link": "https://www.bbc.co.uk/news/articles/cqlyklkdkg3eo?at_medium=RSS&at_campaign=rss",
+            "title": "Police at Man Utd training ground over fan protest"
+          },
+          {
+            "source": "The Independent – Sport",
+            "link": "https://www.independent.co.uk/sport/football/man-utd-news-police-protest-fans-training-ground-b3093460.html",
+            "title": "Police officers rush to Man United’s training ground amid fan protest"
+          },
+          {
+            "source": "Sky Sports – Football",
+            "link": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+            "title": "Man Utd latest: Police called to protest at club's training ground"
           }
         ],
-        "first_seen": "2026-11-29T13:42:38+00:00",
-        "headline_own": "Henry Crocombe helps England secure T20 series win"
+        "first_seen": "2026-11-29T17:45:07+00:00",
+        "headline_own": "Police respond to supporter protest at Manchester United training base"
       },
       {
-        "key": "1c0c2fb012",
-        "title": "Everton v Liverpool LIVE: Dewsbury-Hall goes close as Toffees sense famous victory in Merseyside derby",
-        "summary": "The Reds have the chance to go second in the Premier League but Everton are out for revenge as they seek a first win over their rivals in their new stadium",
+        "key": "446bfa9bc5",
+        "title": "Jose Mourinho equals Leo Beenhakker’s record as 5th coach with most matches for Real Madrid",
+        "summary": "Real Madrid’s recent defeat to Deportivo Alaves was Jose Mourinho’s 197th game in charge of the club and the game couldn’t have gone more poorly for the Portuguese tactician.It was a match where...",
         "lang": "en",
-        "sport": "football",
+        "sport": null,
         "outlets": 3,
         "growth": 0,
-        "heat": 9.86,
-        "published": "2026-11-29T13:32:46+00:00",
-        "latest": "2026-11-29T13:32:46+00:00",
+        "heat": 9.61,
+        "published": "2026-11-29T14:51:00+00:00",
+        "latest": "2026-11-29T16:20:00+00:00",
+        "refs": [
+          {
+            "source": "Yahoo Sports – Soccer",
+            "link": "https://sports.yahoo.com/soccer/articles/jose-mourinho-equals-leo-beenhakker-145100469.html",
+            "title": "Jose Mourinho equals Leo Beenhakker’s record as 5th coach with most matches for Real Madrid"
+          },
+          {
+            "source": "The Guardian – Football",
+            "link": "https://www.theguardian.com/football/2026/nov/28/jude-bellingham-sent-off-for-diving-real-madrid-alaves-la-liga",
+            "title": "Jude Bellingham sent off for diving as Real Madrid slip to shock loss against Alavés"
+          },
+          {
+            "source": "The Independent – Sport",
+            "link": "https://www.independent.co.uk/sport/football/jose-mourinho-jude-bellingham-red-card-real-madrid-b3093421.html",
+            "title": "Jose Mourinho makes bold referee accusation over controversial Jude Bellingham red card"
+          }
+        ],
+        "first_seen": "2026-11-29T17:45:07+00:00",
+        "headline_own": "Real Madrid fall to Alaves after Bellingham red card as Mourinho reacts"
+      },
+      {
+        "key": "97ba38a5d1",
+        "title": "Everton v Liverpool LIVE: Frantic Merseyside derby ends all square after Frimpong clanger cancels out Szoboszlai cracker",
+        "summary": "The Reds were forced to take a point after Everton hit back after Dominik Szoboszlai’s sublime opener",
+        "lang": "en",
+        "sport": null,
+        "outlets": 3,
+        "growth": 0,
+        "heat": 9.22,
+        "published": "2026-11-29T15:34:17+00:00",
+        "latest": "2026-11-29T15:34:17+00:00",
         "refs": [
           {
             "source": "The Independent – Sport",
             "link": "https://www.independent.co.uk/sport/football/everton-liverpool-live-stream-score-premier-league-b3093213.html",
-            "title": "Everton v Liverpool LIVE: Dewsbury-Hall goes close as Toffees sense famous victory in Merseyside derby"
-          },
-          {
-            "source": "Yahoo Sports – Soccer",
-            "link": "https://sports.yahoo.com/soccer/articles/breaking-everton-liverpool-xis-confirmed-104600809.html",
-            "title": "🚨 BREAKING: Everton & Liverpool XIs confirmed for Merseyside derby"
-          },
-          {
-            "source": "Sky Sports",
-            "link": "https://www.skysports.com/football/everton-vs-liverpool/live/559557",
-            "title": "Everton still frustrating Liverpool in lively Merseyside derby LIVE!"
-          }
-        ],
-        "first_seen": "2026-11-29T13:42:38+00:00",
-        "headline_own": "Everton face Liverpool in the Merseyside derby"
-      },
-      {
-        "key": "589ee11501",
-        "title": "Bristol Rovers sack Evans after latest home defeat",
-        "summary": "Bristol Rovers part company with manager Steve Evans following a 10th defeat of the season against Tranmere Rovers.",
-        "lang": "en",
-        "sport": null,
-        "outlets": 3,
-        "growth": 0,
-        "heat": 9.59,
-        "published": "2026-11-29T12:03:45+00:00",
-        "latest": "2026-11-29T12:57:56+00:00",
-        "refs": [
-          {
-            "source": "Yahoo Sports – Soccer",
-            "link": "https://sports.yahoo.com/soccer/articles/bristol-rovers-sack-evans-latest-120345479.html",
-            "title": "Bristol Rovers sack Evans after latest home defeat"
-          },
-          {
-            "source": "BBC Sport",
-            "link": "https://www.bbc.co.uk/sport/football/articles/cwkgry7e4g39o?at_medium=RSS&at_campaign=rss",
-            "title": "Bristol Rovers sack Evans after latest home defeat"
+            "title": "Everton v Liverpool LIVE: Frantic Merseyside derby ends all square after Frimpong clanger cancels out Szoboszlai cracker"
           },
           {
             "source": "The Guardian Sport",
-            "link": "https://www.theguardian.com/football/2026/nov/28/ashley-cole-bristol-rovers-manager-steve-evans-league-two",
-            "title": "Ashley Cole holds talks with Bristol Rovers for first management job in England"
-          }
-        ],
-        "first_seen": "2026-11-29T13:42:38+00:00",
-        "headline_own": "Bristol Rovers dismiss Evans and open talks with Ashley Cole"
-      },
-      {
-        "key": "415c6f5d0e",
-        "title": "Scotland v Argentina: Nations Championship rugby union – live",
-        "summary": "Nations Championship updates; 1.10pm GMT match start Sign up to get The Breakdown newsletter | Email Daniel Ooh, how’s this for a cracking stat from ITV: There has been a different winner in each of the kast seven meetings between Scotland and Argentina. Continue reading...",
-        "lang": "en",
-        "sport": null,
-        "outlets": 3,
-        "growth": 0,
-        "heat": 9.53,
-        "published": "2026-11-29T13:33:59+00:00",
-        "latest": "2026-11-29T13:33:59+00:00",
-        "refs": [
-          {
-            "source": "The Guardian Sport",
-            "link": "https://www.theguardian.com/sport/live/2026/nov/29/scotland-v-argentina-nations-championship-rugby-union-live",
-            "title": "Scotland v Argentina: Nations Championship rugby union – live"
-          },
-          {
-            "source": "The Independent – Sport",
-            "link": "https://www.independent.co.uk/sport/rugby/rugby-union/england-new-zealand-result-score-all-blacks-nations-championship-b3093253.html",
-            "title": "New Zealand exploit familiar England flaw to gain Nations Championship revenge"
+            "link": "https://www.theguardian.com/football/2026/nov/29/everton-liverpool-premier-league-match-report",
+            "title": "Everton battle back to draw with Liverpool in frantic Merseyside derby"
           },
           {
             "source": "Sky Sports",
-            "link": "https://www.skysports.com/rugby-union/live-blog/12040/13617585/france-vs-south-africa-live-nations-championship-grand-final-updates-latest-scores-team-news-commentary-from-allianz-stadium-twickenham",
-            "title": "Scotland and Argentina trade early tries at Twickenham LIVE!"
+            "link": "https://www.skysports.com/football/everton-vs-liverpool/report/559557",
+            "title": "Liverpool held by Everton in lively derby as Szoboszlai scores stunner"
           }
         ],
-        "first_seen": "2026-11-29T13:42:38+00:00",
-        "headline_own": "Scotland and Argentina meet at Twickenham in the Nations Championship"
+        "first_seen": "2026-11-29T17:45:07+00:00",
+        "headline_own": "Everton hold Liverpool to a draw in eventful Merseyside clash"
       },
       {
-        "key": "b6fee4fcca",
-        "title": "England hold off mighty Marsh in T20 thriller to seal series win over Australia",
-        "summary": "A sizzling, spiky night in Sydney looked destined to be remembered for one of the great lone-hand innings in T20 international cricket when Mitch Marsh was wielding his bat like a blacksmith at the forge en route to a century tinged with catharsis. Previously consumed by the stress of sandpaper-gate, Marsh dragged Australia to the verge of levelling this T20 series, winning a personal duel with Ja",
+        "key": "bbfe72ffb8",
+        "title": "Matt Brown offers advice to Navajo Stirling amid calls for him to fight Carlos Ulberg next",
+        "summary": "Navajo Stirling might soon find himself in a tough position. Following his stunning knockout win over Jiri Prochazka at UFC Qatar, the popular opinion is that Stirling could be next in line for a title shot but that puts him in direct opposition to his teammate Carlos Ulberg, who is the reigning UFC light heavyweight […]",
         "lang": "en",
-        "sport": "cricket",
+        "sport": "combat",
         "outlets": 2,
         "growth": 0,
-        "heat": 9.35,
-        "published": "2026-11-29T12:14:03+00:00",
-        "latest": "2026-11-29T12:14:03+00:00",
+        "heat": 7.85,
+        "published": "2026-11-29T17:00:00+00:00",
+        "latest": "2026-11-29T17:00:00+00:00",
         "refs": [
           {
-            "source": "The Guardian – Cricket",
-            "link": "https://www.theguardian.com/sport/2026/nov/29/england-australia-fourth-t20-cricket-international-match-report",
-            "title": "England hold off mighty Marsh in T20 thriller to seal series win over Australia"
+            "source": "MMA Fighting",
+            "link": "https://www.mmafighting.com/ufc/523365/matt-brown-offers-advice-to-navajo-stirling-amid-calls-for-him-to-fight-carlos-ulberg-next",
+            "title": "Matt Brown offers advice to Navajo Stirling amid calls for him to fight Carlos Ulberg next"
           },
           {
-            "source": "Sky Sports",
-            "link": "https://www.skysports.com/cricket/live-blog/12040/13617441/australia-vs-england-fourth-t20-live-latest-cricket-score-and-updates-from-the-sydney-cricket-ground-as-harry-brooks-side-target-series-win",
-            "title": "Marsh's 'piano playing' comes in losing cause as Australia beaten again"
+            "source": "Yahoo Sports – MMA",
+            "link": "https://sports.yahoo.com/mma/articles/navajo-stirling-faces-ufc-dilemma-211835692.html",
+            "title": "Navajo Stirling Faces A UFC Dilemma As City Kickboxing's Rule Opens The Door For Josh Hokit"
           }
         ],
-        "first_seen": "2026-11-29T13:42:38+00:00",
-        "headline_own": "England overcome Australia and Marsh to claim T20 series victory"
-      },
-      {
-        "key": "b47c4ac8ca",
-        "title": "England call up Wubben-Moy for World Cup play-off",
-        "summary": "Arsenal defender Lotte Wubben-Moy is called up to the England squad for next month's Women's World Cup play-off ties against Ukraine, with Lauren Hemp and Jess Carter withdrawing.",
-        "lang": "en",
-        "sport": "football",
-        "outlets": 2,
-        "growth": 0,
-        "heat": 8.62,
-        "published": "2026-11-29T13:02:43+00:00",
-        "latest": "2026-11-29T13:02:43+00:00",
-        "refs": [
-          {
-            "source": "Yahoo Sports – Soccer",
-            "link": "https://sports.yahoo.com/womens-college-basketball/articles/england-call-wubben-moy-world-134652952.html",
-            "title": "England call up Wubben-Moy for World Cup play-off"
-          },
-          {
-            "source": "BBC Sport – Football",
-            "link": "https://www.bbc.co.uk/sport/football/articles/cwe9krv444mjo?at_medium=RSS&at_campaign=rss",
-            "title": "England call up Wubben-Moy for World Cup play-off"
-          }
-        ],
-        "first_seen": "2026-11-29T13:42:38+00:00",
-        "headline_own": "Wubben-Moy added to England squad for World Cup play-off"
+        "first_seen": "2026-11-29T17:45:07+00:00",
+        "headline_own": "Matt Brown shares guidance with Navajo Stirling over future matchups"
       }
     ],
     "zh": [],
     "ru": [
       {
-        "key": "b33c5f32fc",
-        "title": "Француз Перро выиграл спринт на первом этапе Кубка мира по биатлону",
-        "summary": "Французский биатлонист Эрик Перро стал победителем спринтерской гонки на первом этапе Кубка мира-2026/27 в Контиолахти (Финляндия).",
-        "lang": "ru",
-        "sport": null,
-        "outlets": 2,
-        "growth": 0,
-        "heat": 13.92,
-        "published": "2026-11-29T13:14:00+00:00",
-        "latest": "2026-11-29T13:14:00+00:00",
-        "refs": [
-          {
-            "source": "Спорт-Экспресс",
-            "link": "https://www.sport-express.ru/biathlon/news/kubok-mira-po-biatlonu-29-noyabrya-2026-rezultaty-muzhskogo-sprinta-v-kontiolahti-2480419/",
-            "title": "Француз Перро выиграл спринт на первом этапе Кубка мира по биатлону"
-          },
-          {
-            "source": "РИА Новости Спорт",
-            "link": "https://ria.ru/20261129/perro-2134731636.html",
-            "title": "Перро выиграл спринт на первом этапе Кубка мира по биатлону"
-          }
-        ],
-        "first_seen": "2026-11-29T13:42:38+00:00",
-        "headline_own": "Французский биатлонист Перро стал первым в спринте на Кубке мира"
-      },
-      {
-        "key": "eec867b6fe",
-        "title": "Диана Шнайдер ответила, сожалеет ли, что стала соперницей Мирры Андреевой на Итоговом",
-        "summary": "Серебряный призёр Олимпиады-2024 в парном разряде, 11-я ракетка мира российская теннисистка Диана Шнайдер рассказала, какие эмоции испытала от того, что её единственным матчем на Итоговом чемпионате WTA — 2026 (куда она попала в роли запасной) стала встреча с Миррой Андреевой.",
+        "key": "340768fca5",
+        "title": "Музетти обыграл Ходара в первом матче финала Кубка Дэвиса",
+        "summary": "",
         "lang": "ru",
         "sport": "tennis",
-        "outlets": 2,
+        "outlets": 4,
         "growth": 0,
-        "heat": 11.81,
-        "published": "2026-11-29T11:09:05+00:00",
-        "latest": "2026-11-29T11:09:05+00:00",
+        "heat": 12.26,
+        "published": "2026-11-29T17:26:09+00:00",
+        "latest": "2026-11-29T17:26:09+00:00",
         "refs": [
           {
-            "source": "Чемпионат – Теннис",
-            "link": "https://www.championat.com/tennis/news-6718932-diana-shnajder-otvetila-sozhaleet-li-chto-stala-sopernicej-mirry-andreevoj-na-itogovom.html",
-            "title": "Диана Шнайдер ответила, сожалеет ли, что стала соперницей Мирры Андреевой на Итоговом"
+            "source": "РИА Новости Спорт",
+            "link": "https://ria.ru/20261129/devis-2134756113.html",
+            "title": "Музетти обыграл Ходара в первом матче финала Кубка Дэвиса"
           },
           {
-            "source": "Спорт-Экспресс",
-            "link": "https://www.sport-express.ru/tennis/wta/news/vesnina-ob-andreevoy-u-mirry-est-vse-shansy-stat-pervoy-raketkoy-mira-2480377/",
-            "title": "Веснина — об Андреевой: «У Мирры есть все шансы стать первой ракеткой мира»"
-          }
-        ],
-        "first_seen": "2026-11-29T13:42:38+00:00",
-        "headline_own": "Шнайдер высказалась о встрече с Андреевой на Итоговом турнире"
-      },
-      {
-        "key": "dfb4ce1f03",
-        "title": "Кто станет чемпионом Кубка Дэвиса — Испания или Италия?",
-        "summary": "С 24 по 29 ноября в Болонье, Италия, проходит финальный раунд Кубка Дэвиса – 2026.",
-        "lang": "ru",
-        "sport": null,
-        "outlets": 3,
-        "growth": 0,
-        "heat": 11.53,
-        "published": "2026-11-29T10:06:28+00:00",
-        "latest": "2026-11-29T13:21:00+00:00",
-        "refs": [
-          {
-            "source": "Чемпионат – Теннис",
-            "link": "https://www.championat.com/tennis/news-6718860-kto-stanet-chempionom-kubka-devisa-2026.html",
-            "title": "Кто станет чемпионом Кубка Дэвиса — Испания или Италия?"
+            "source": "Championat",
+            "link": "https://www.championat.com/tennis/news-6719432-lorenco-muzetti-odolel-rafaelya-hodara-v-finalnom-matche-kubka-devisa-2026.html",
+            "title": "Лоренцо Музетти одолел Рафаэля Ходара в финальном матче Кубка Дэвиса — 2026"
           },
           {
             "source": "Sports.ru",
-            "link": "https://www.sports.ru/tennis/1117452425-kubok-devisa-2026-rezultaty-finala.html",
-            "title": "Кубок Дэвиса. Финал. Испания сыграет с Италией: Алькарас встретится с Коболли, Ходар – с Музетти"
+            "link": "https://www.sports.ru/tennis/1117452919-muzetti-vzyal-12-iz-13-poslednix-gejmov-v-matche-s-xodarom-v-finale-ku.html",
+            "title": "Музетти взял 12 из 13 последних геймов в матче с Ходаром в финале Кубка Дэвиса"
           },
           {
             "source": "Спорт-Экспресс",
@@ -5519,159 +5288,282 @@
             "title": "Алькарас и Ходар вывели Испанию в финал Кубка Дэвиса и теперь сыграют с Италией"
           }
         ],
-        "first_seen": "2026-11-29T13:42:38+00:00",
-        "headline_own": "Сборные Испании и Италии встретятся в финале Кубка Дэвиса"
+        "first_seen": "2026-11-29T17:45:07+00:00",
+        "headline_own": "Музетти переиграл Ходара на старте финала Кубка Дэвиса"
       },
       {
-        "key": "ce0f8535ef",
-        "title": "«Крылья Советов» – «Динамо»: стартовые составы команд на матч Премьер-лиги России (РПЛ), 29 ноября 2026 года",
-        "summary": "«Крылья Советов» и «Динамо» объявили стартовые составы на матч Премьер-лиги России, который состоится 29 ноября 2026 года в Самаре. Стартовый состав «Крылья Советов» «Крылья Советов» выходят с одним нападающим на острие и пятью полузащитниками, которые будут поддерживать атаку из глубины. Линия обороны состоит из четырех защитников, а вратарь занимает место в рамке. Такой рисунок предполагает насы",
+        "key": "734ed79408",
+        "title": "Расселл потерял поул, Антонелли первый в Гран-при Катара",
+        "summary": "Самый молодой чемпион Формулы-1, пилот «Мерседеса» Андреа Кими Антонелли стал победителем 22-го этапа Формулы-1 в сезоне-2026 — Гран-при Катара.",
+        "lang": "ru",
+        "sport": null,
+        "outlets": 4,
+        "growth": 0,
+        "heat": 11.54,
+        "published": "2026-11-29T17:38:14+00:00",
+        "latest": "2026-11-29T17:38:14+00:00",
+        "refs": [
+          {
+            "source": "Championat",
+            "link": "https://www.championat.com/auto/news-6719456-rassell-poteryal-poul-antonelli-pervyj-v-gran-pri-katara.html",
+            "title": "Расселл потерял поул, Антонелли первый в Гран-при Катара"
+          },
+          {
+            "source": "РИА Новости Спорт",
+            "link": "https://ria.ru/20261129/f1-2134756567.html",
+            "title": "Кими Антонелли стал победителем Гран-при Катара \"Формулы-1\""
+          },
+          {
+            "source": "Sports.ru",
+            "link": "https://www.sports.ru/automoto/1117446852-gran-pri-katara-2026-gonka.html",
+            "title": "Гран-при Катара-2026. Антонелли выиграл гонку, Расселл – 2-й, Пиастри – 3-й"
+          },
+          {
+            "source": "Спорт-Экспресс",
+            "link": "https://www.sport-express.ru/autosport/formula1/news/formula-1-rezultat-kvalifikacii-gran-pri-katara-28-noyabrya-2026-2480192/",
+            "title": "Расселл выиграл квалификацию Гран-при Катара, Антонелли — второй, Норрис — третий"
+          }
+        ],
+        "first_seen": "2026-11-29T17:45:07+00:00",
+        "headline_own": "Антонелли стал триумфатором Гран-при Катара «Формулы-1»"
+      },
+      {
+        "key": "00ce5d79cc",
+        "title": "Радимов назвал проблему «Динамо» после ничьей с «Крыльями Советов»",
+        "summary": "Бывший футболист московского «Динамо» Владислав Радимов заявил, что у команды есть проблемы с игровой дисциплиной.",
         "lang": "ru",
         "sport": "football",
         "outlets": 3,
         "growth": 0,
-        "heat": 10.76,
-        "published": "2026-11-29T13:33:08+00:00",
-        "latest": "2026-11-29T13:33:08+00:00",
+        "heat": 9.86,
+        "published": "2026-11-29T17:35:05+00:00",
+        "latest": "2026-11-29T17:35:05+00:00",
         "refs": [
           {
-            "source": "Sports.ru",
-            "link": "https://www.sports.ru/football/1117452615-krylya-sovetov-dinamo-startovye-sostavy-komand-na-match-premer-ligi-ro.html",
-            "title": "«Крылья Советов» – «Динамо»: стартовые составы команд на матч Премьер-лиги России (РПЛ), 29 ноября 2026 года"
+            "source": "Championat",
+            "link": "https://www.championat.com/football/news-6719426-radimov-nazval-problemu-dinamo-posle-nichej-s-krylyami-sovetov.html",
+            "title": "Радимов назвал проблему «Динамо» после ничьей с «Крыльями Советов»"
           },
           {
             "source": "Спорт-Экспресс",
-            "link": "https://www.sport-express.ru/football/rfpl/news/krylya-sovetov-dinamo-startovye-sostavy-komand-na-match-rpl-29-noyabrya-2026-goda-2480426/",
-            "title": "«Крылья Советов» — «Динамо»: стартовые составы на матч РПЛ"
+            "link": "https://www.sport-express.ru/football/rfpl/news/shvarc-o-nichey-s-krylyami-sovetov-razocharovany-odnim-ochkom-no-v-to-zhe-vremya-dinamo-proyavilo-harakter-2480495/",
+            "title": "Шварц — о ничьей «Динамо» с «Крыльями Советов»: «Разочарованы тем, что смогли завоевать только одно очко»"
           },
           {
-            "source": "Championat",
-            "link": "https://www.championat.com/football/news-6718928-krylya-sovetov-dinamo-moskva-startovye-sostavy-komand-na-match-16-go-tura-rpl-sezona-2026-2027-29-noyabrya-2026.html",
-            "title": "«Крылья Советов» — «Динамо»: стартовые составы команд на матч 16-го тура РПЛ"
+            "source": "РИА Новости Спорт",
+            "link": "https://ria.ru/20261129/rpl-2134753434.html",
+            "title": "\"Динамо\" сыграло вничью с \"Крыльями Советов\""
           }
         ],
-        "first_seen": "2026-11-29T13:42:38+00:00",
-        "headline_own": "Объявлены составы на встречу РПЛ «Крылья Советов» — «Динамо»"
+        "first_seen": "2026-11-29T17:45:07+00:00",
+        "headline_own": "Московское «Динамо» разошлось миром с «Крыльями Советов»"
       },
       {
-        "key": "f677f4f4a2",
-        "title": "СКА прервал серию домашних поражений в КХЛ",
+        "key": "baff92a4ab",
+        "title": "СКА разгромил \"Салават Юлаев\" в КХЛ",
         "summary": "",
         "lang": "ru",
         "sport": "hockey",
         "outlets": 3,
         "growth": 0,
-        "heat": 10.33,
+        "heat": 9.83,
         "published": "2026-11-29T13:23:56+00:00",
-        "latest": "2026-11-29T13:23:56+00:00",
+        "latest": "2026-11-29T17:40:05+00:00",
         "refs": [
           {
             "source": "РИА Новости Спорт",
             "link": "https://ria.ru/20261129/khokkey-2134732945.html",
-            "title": "СКА прервал серию домашних поражений в КХЛ"
-          },
-          {
-            "source": "Championat",
-            "link": "https://www.championat.com/hockey/news-6719080-ska-salavat-yulaev-rezultat-matcha-29-noyabrya-2026-goda-schet-6-1-regulyarnyj-chempionat-khl-2026-2027.html",
-            "title": "СКА разгромил «Салават Юлаев» и прервал серию поражений"
+            "title": "СКА разгромил \"Салават Юлаев\" в КХЛ"
           },
           {
             "source": "Спорт-Экспресс",
-            "link": "https://www.sport-express.ru/hockey/nhl/news/sietl-edmonton-schet-i-rezultat-matcha-regulyarnogo-chempionata-nhl-29-noyabrya-2026-2480303/",
-            "title": "«Эдмонтон» обыграл «Сиэтл» в овертайме и прервал серию из пяти поражений"
-          }
-        ],
-        "first_seen": "2026-11-29T13:42:38+00:00",
-        "headline_own": "СКА разгромил «Салават Юлаев» и остановил череду домашних неудач"
-      },
-      {
-        "key": "a75fff5a41",
-        "title": "«Было важно наконец-то выиграть». Якимушкин — о победе на этапе Кубка России в Вершине Тёи",
-        "summary": "Серебряный призёр Олимпиады — 2022 в марафоне российский лыжник Иван Якимушкин прокомментировал свою победу в гонке на 15 км свободным стилем на первом этапе Кубка России, который проходит в Вершине Тёи.",
-        "lang": "ru",
-        "sport": "olympic",
-        "outlets": 2,
-        "growth": 0,
-        "heat": 10.11,
-        "published": "2026-11-29T13:22:11+00:00",
-        "latest": "2026-11-29T13:22:11+00:00",
-        "refs": [
-          {
-            "source": "Championat",
-            "link": "https://www.championat.com/skiing/news-6719102-bylo-vazhno-nakonec-to-vyigrat-yakimushkin-o-pobede-na-etape-kubka-rossii-v-vershine-tyoi.html",
-            "title": "«Было важно наконец-то выиграть». Якимушкин — о победе на этапе Кубка России в Вершине Тёи"
+            "link": "https://www.sport-express.ru/hockey/khl/news/ska-salavat-yulaev-schet-i-rezultat-matcha-khl-29-noyabrya-2026-2480421/",
+            "title": "СКА разгромил «Салават Юлаев» в домашнем матче"
           },
           {
-            "source": "Спорт-Экспресс",
-            "link": "https://www.sport-express.ru/skiing/news/lyzhnye-gonki-rezultat-gonki-razdelnym-startom-na-15-km-svobodnym-stilem-na-1-etape-kubka-rossii-29-noyabrya-2026-2480315/",
-            "title": "Якимушкин выиграл гонку раздельным стартом на этапе Кубка России в Вершине Теи, Большунов — третий"
+            "source": "Championat",
+            "link": "https://www.championat.com/hockey/news-6719420-uzhe-nevozmozhno-bylo-proigryvat-zaschitnik-ska-ocenil-pobedu-nad-salavatom-yulaevym.html",
+            "title": "«Уже невозможно было проигрывать». Защитник СКА оценил победу над «Салаватом Юлаевым»"
           }
         ],
-        "first_seen": "2026-11-29T13:42:38+00:00",
-        "headline_own": "Якимушкин первенствовал в разделке на Кубке России в Вершине Тёи"
+        "first_seen": "2026-11-29T17:45:07+00:00",
+        "headline_own": "СКА добился крупной победы над «Салаватом Юлаевым» в КХЛ"
       },
       {
-        "key": "b2f618ed20",
-        "title": "«Читалось». Генич отреагировал на уход Благоевича из «Акрона»",
-        "summary": "Футбольный комментатор и эксперт Константин Генич высказался о прекращении сотрудничества «Акрона» с главным тренером Срджаном Благоевичем, о чём было объявлено сегодня, 29 ноября.",
+        "key": "5fc59ae4ba",
+        "title": "Женская сборная России выиграла турнир IHF Nations Trophy. Это первый международный старт российских гандболисток за пять лет",
+        "summary": "Женская сборная России по гандболу обыграла Беларусь в финале турнира IHF Nations Trophy в болгарском Краневе. На групповом этапе россиянки победили Бельгию и Косово, в 1/2 финала одолели Болгарию. Международный турнир IHF Nations Trophy стал для российской команды первым официальным за пять лет. Россиянки не выступали на турнирах под эгидой Международной федерации гандбола (IHF) с чемпионата мира",
         "lang": "ru",
-        "sport": "football",
+        "sport": null,
         "outlets": 3,
         "growth": 0,
-        "heat": 9.83,
-        "published": "2026-11-29T13:27:35+00:00",
-        "latest": "2026-11-29T13:27:35+00:00",
+        "heat": 9.64,
+        "published": "2026-11-29T17:35:00+00:00",
+        "latest": "2026-11-29T17:35:00+00:00",
         "refs": [
           {
-            "source": "Championat",
-            "link": "https://www.championat.com/football/news-6719106-chitalos-genich-otreagiroval-na-uhod-blagoevicha-iz-akrona.html",
-            "title": "«Читалось». Генич отреагировал на уход Благоевича из «Акрона»"
+            "source": "Sports.ru",
+            "link": "https://www.sports.ru/handball/1117448407-ihf-nations-trophy-zhenskaya-sbornaya-rossii-pobedila-belgiyu-i-sygrae.html",
+            "title": "Женская сборная России выиграла турнир IHF Nations Trophy. Это первый международный старт российских гандболисток за пять лет"
+          },
+          {
+            "source": "Спорт-Экспресс",
+            "link": "https://www.sport-express.ru/handball/russia/news/rossiya-zh-belorussiya-zh-schet-i-rezultat-finala-kubka-naciy-29-noyabrya-2026-2480492/",
+            "title": "Женская сборная России по гандболу выиграла Кубок наций"
           },
           {
             "source": "РИА Новости Спорт",
-            "link": "https://ria.ru/20261129/akron-2134727808.html",
-            "title": "\"Акрон\" уволил сербского тренера Благоевича"
-          },
-          {
-            "source": "Спорт-Экспресс",
-            "link": "https://www.sport-express.ru/football/rfpl/news/blagoevich-pokinul-post-glavnogo-trenera-akrona-2480402/",
-            "title": "Благоевич покинул пост главного тренера «Акрона»"
+            "link": "https://ria.ru/20261129/gandbolistki-2134755716.html",
+            "title": "Российские гандболистки выиграли IHF Nations Trophy в Болгарии"
           }
         ],
-        "first_seen": "2026-11-29T13:42:38+00:00",
-        "headline_own": "Сербский специалист Благоевич уволен из «Акрона»"
+        "first_seen": "2026-11-29T17:45:07+00:00",
+        "headline_own": "Российские гандболистки стали победительницами IHF Nations Trophy"
       },
       {
-        "key": "219d623bb8",
-        "title": "Российские лыжники не смогут выступить на этапе Кубка мира в Норвегии",
+        "key": "83b596d616",
+        "title": "Хет-трик Рафиньи помог \"Барселоне\" разгромить \"Депортиво\"",
         "summary": "",
         "lang": "ru",
         "sport": null,
-        "outlets": 2,
+        "outlets": 3,
         "growth": 0,
-        "heat": 9.22,
-        "published": "2026-11-29T11:30:14+00:00",
-        "latest": "2026-11-29T11:30:14+00:00",
+        "heat": 9.63,
+        "published": "2026-11-29T17:18:04+00:00",
+        "latest": "2026-11-29T17:34:00+00:00",
         "refs": [
           {
             "source": "РИА Новости Спорт",
-            "link": "https://ria.ru/20261129/korostelev-2134720720.html",
-            "title": "Российские лыжники не смогут выступить на этапе Кубка мира в Норвегии"
+            "link": "https://ria.ru/20261129/futbol-2134755362.html",
+            "title": "Хет-трик Рафиньи помог \"Барселоне\" разгромить \"Депортиво\""
           },
           {
             "source": "Спорт-Экспресс",
-            "link": "https://www.sport-express.ru/skiing/kubok-mira/news/korostelev-soobschil-chto-rossiyskie-lyzhniki-propustyat-etap-kubka-mira-v-norvegii-2480390/",
-            "title": "Коростелев сообщил, что российские лыжники не выступят на этапе Кубка мира в Норвегии"
+            "link": "https://www.sport-express.ru/football/spain/news/deportivo-barselona-1-5-schet-i-rezultat-matcha-chempionata-ispanii-29-noyabrya-2026-2480491/",
+            "title": "«Барселона» разгромила «Депортиво», Рафинья оформил хет-трик"
+          },
+          {
+            "source": "Sports.ru",
+            "link": "https://www.sports.ru/football/1117449989-chempionat-ispanii-levante-protiv-rasinga.html",
+            "title": "Чемпионат Испании. «Барселона» забила 5 голов «Депортиво», «Реал Сосьедад» Захаряна принимает «Севилью», «Сельта» – «Вильярреал»"
           }
         ],
-        "first_seen": "2026-11-29T13:42:38+00:00",
-        "headline_own": "Лыжники из России пропустят кубковый этап в Норвегии"
+        "first_seen": "2026-11-29T17:45:07+00:00",
+        "headline_own": "«Барселона» разгромила «Депортиво» благодаря трем голам Рафиньи"
+      },
+      {
+        "key": "fa520b9757",
+        "title": "Квартальнов о 3:4 от «Северстали»: «Локомотив» не должен делать такие подарки. Две нелепые ошибки привели к голу в конце»",
+        "summary": "Главный тренер « Локомотива » Дмитрий Квартальнов подвел итоги игры с « Северсталью » (3:4) в Фонбет Чемпионате КХЛ. – Хорошо начали, повели в счете. В конце две нелепые ошибки привели к голу. Могли довести до ничьей, но что есть, то есть. – В чем была причина того, что «Северсталь» сравняла счет? – По всем предыдущим эпизодам приняли правильные решения, потом пропустили гол в меньшинстве. Игра пе",
+        "lang": "ru",
+        "sport": "hockey",
+        "outlets": 3,
+        "growth": 0,
+        "heat": 9.6,
+        "published": "2026-11-29T17:26:00+00:00",
+        "latest": "2026-11-29T17:26:00+00:00",
+        "refs": [
+          {
+            "source": "Sports.ru",
+            "link": "https://www.sports.ru/hockey/1117452913-kvartalnov-o-34-ot-severstali-lokomotiv-ne-dolzhen-delat-takie-podarki.html",
+            "title": "Квартальнов о 3:4 от «Северстали»: «Локомотив» не должен делать такие подарки. Две нелепые ошибки привели к голу в конце»"
+          },
+          {
+            "source": "РИА Новости Спорт",
+            "link": "https://ria.ru/20261129/kkhl-2134752624.html",
+            "title": "\"Северсталь\" одержала победу над \"Локомотивом\" в матче КХЛ"
+          },
+          {
+            "source": "Спорт-Экспресс",
+            "link": "https://www.sport-express.ru/hockey/khl/news/severstal-lokomotiv-schet-i-rezultat-matcha-khl-29-noyabrya-2026-2480480/",
+            "title": "«Северсталь» победила «Локомотив» благодаря голу за 30 секунд до конца матча"
+          }
+        ],
+        "first_seen": "2026-11-29T17:45:07+00:00",
+        "headline_own": "«Северсталь» вырвала победу у «Локомотива» в концовке встречи КХЛ"
+      },
+      {
+        "key": "d3b1b61c24",
+        "title": "Карен Хачанов проиграл Александру Бублику на турнире «Трофеи Северной Пальмиры»",
+        "summary": "Серебряный призёр Олимпиады-2020, 24-я ракетка мира россиянин Карен Хачанов не сумел одержать победу в матче с 25-м номером мирового рейтинга казахстанским теннисистом Александром Бубликом на турнире «Трофеи Северной Пальмиры» — 2026 в Санкт-Петербурге.",
+        "lang": "ru",
+        "sport": "tennis",
+        "outlets": 2,
+        "growth": 0,
+        "heat": 8.13,
+        "published": "2026-11-29T15:05:05+00:00",
+        "latest": "2026-11-29T17:41:29+00:00",
+        "refs": [
+          {
+            "source": "Чемпионат – Теннис",
+            "link": "https://www.championat.com/tennis/news-6719244-aleksandr-bublik-karen-hachanov-rezultat-matcha-29-noyabrya-2026-schyot-1-0-turnir-trofei-severnoj-palmiry.html",
+            "title": "Карен Хачанов проиграл Александру Бублику на турнире «Трофеи Северной Пальмиры»"
+          },
+          {
+            "source": "Спорт-Экспресс",
+            "link": "https://www.sport-express.ru/tennis/news/diana-shnayder-razgromila-anastasiyu-potapovu-na-trofeyah-severnoy-palmiry-rezultat-matcha-29-noyabrya-2026-2480454/",
+            "title": "Шнайдер разгромила Потапову на «Трофеях Северной Пальмиры»"
+          }
+        ],
+        "first_seen": "2026-11-29T17:45:07+00:00",
+        "headline_own": "Бублик переиграл Хачанова на турнире в Санкт-Петербурге"
+      },
+      {
+        "key": "fcc3c2104b",
+        "title": "«На футбольном поле друзей нет». Иванов — о конфликте Глушенкова и Кругового",
+        "summary": "Бывший футболист ЦСКА Василий Иванов высказался о конфликте игрока армейцев Данила Кругового и нападающего «Зенита» Максима Глушенкова.",
+        "lang": "ru",
+        "sport": "football",
+        "outlets": 2,
+        "growth": 0,
+        "heat": 7.88,
+        "published": "2026-11-29T17:40:05+00:00",
+        "latest": "2026-11-29T17:40:05+00:00",
+        "refs": [
+          {
+            "source": "Championat",
+            "link": "https://www.championat.com/football/news-6719454-na-futbolnom-pole-druzej-net-ivanov-o-konflikte-glushenkova-i-krugovogo.html",
+            "title": "«На футбольном поле друзей нет». Иванов — о конфликте Глушенкова и Кругового"
+          },
+          {
+            "source": "Спорт-Экспресс",
+            "link": "https://www.sport-express.ru/football/rfpl/news/bystrov-schitaet-chto-glushenkov-vyshel-pobeditelem-iz-protivostoyaniya-s-krugovym-2480368/",
+            "title": "Быстров считает, что Глушенков вышел победителем из противостояния с Круговым"
+          }
+        ],
+        "first_seen": "2026-11-29T17:45:07+00:00",
+        "headline_own": "Эксперты высказались об эпизоде с участием Глушенкова и Кругового"
+      },
+      {
+        "key": "5580a180ee",
+        "title": "«Локомотив» — «Динамо» Махачкала: ничья после первого тайма",
+        "summary": "«Локомотив» и «Динамо» Махачкала завершили первый тайм матча 16-го тура чемпионата России вничью — 1:1.",
+        "lang": "ru",
+        "sport": "football",
+        "outlets": 2,
+        "growth": 0,
+        "heat": 7.85,
+        "published": "2026-11-29T17:35:00+00:00",
+        "latest": "2026-11-29T17:35:00+00:00",
+        "refs": [
+          {
+            "source": "Спорт-Экспресс",
+            "link": "https://www.sport-express.ru/football/rfpl/news/lokomotiv-dinamo-mahachkala-schet-posle-pervogo-tayma-matcha-16-tura-rpl-2480496/",
+            "title": "«Локомотив» — «Динамо» Махачкала: ничья после первого тайма"
+          },
+          {
+            "source": "Sports.ru",
+            "link": "https://www.sports.ru/football/1117452301-lokomotiv-primet-dinamo-maxachkala-v-16-m-ture-alfa-bank-rpl-nachalo-m.html",
+            "title": "«Локомотив» принимает «Динамо» Махачкала в 16-м туре Альфа-Банк РПЛ. 1:1 – Комличенко ответил на гол Кузяева"
+          }
+        ],
+        "first_seen": "2026-11-29T17:45:07+00:00",
+        "headline_own": "«Локомотив» и махачкалинское «Динамо» сыграли вничью в первом тайме"
       }
     ]
   },
   "spotlight_history": {
     "en": [
-      "tennis",
       "basketball",
       "combat",
       "football",
@@ -5680,10 +5572,10 @@
       "basketball",
       "football",
       "combat",
-      "tennis"
+      "tennis",
+      "football"
     ],
     "ru": [
-      "hockey",
       "olympic",
       "tennis",
       "football",
@@ -5692,7 +5584,8 @@
       "olympic",
       "tennis",
       "hockey",
-      "olympic"
+      "olympic",
+      "tennis"
     ],
     "zh": [
       "olympic",
@@ -5700,63 +5593,250 @@
     ]
   },
   "spotlight": {
-    "en": {},
-    "zh": {},
-    "ru": {
-      "sport": "olympic",
-      "total": 3,
+    "en": {
+      "sport": "football",
+      "total": 11,
       "items": [
         {
-          "key": "e3590e6c66",
-          "title": "Энберт — о Гуменнике в Японии: невозможно за неделю готовить четыре-пять четверных",
-          "summary": "Серебряный призёр Олимпиады-2018 в командном первенстве, бронзовый призёр чемпионата мира — 2019 в парном катании Александр Энберт высказался о результатах выступления Петра Гуменника на этапе Гран-при ISU в Токио, Япония.",
-          "lang": "ru",
-          "sport": "olympic",
+          "key": "90cb3eac68",
+          "title": "Brillliant Bournemouth make it 11 wins in a row after Kluivert strikes at Fulham",
+          "summary": "Bournemouth extended their club-record winning streak to 11 matches as Justin Kluivert’s second-half goal secured a 2-1 triumph over Fulham at Craven Cottage. This astonishing run from Marco Rose’s side is beginning to feel like it might never end, so confident and accomplished have they looked since they were last denied victory on 10 October. This result moved them to within a point of the Champ",
+          "lang": "en",
+          "sport": "football",
           "outlets": 2,
           "growth": 0,
-          "heat": 8.12,
-          "published": "2026-11-29T13:26:08+00:00",
-          "latest": "2026-11-29T13:26:08+00:00",
+          "heat": 9.36,
+          "published": "2026-11-29T16:17:21+00:00",
+          "latest": "2026-11-29T16:31:00+00:00",
           "refs": [
             {
-              "source": "Championat",
-              "link": "https://www.championat.com/figureskating/news-6719108-enbert-o-gumennike-v-yaponii-nevozmozhno-za-nedelyu-gotovit-chetyre-pyat-chetvernyh.html",
-              "title": "Энберт — о Гуменнике в Японии: невозможно за неделю готовить четыре-пять четверных"
+              "source": "The Guardian Sport",
+              "link": "https://www.theguardian.com/football/2026/nov/29/fulham-bournemouth-premier-league-match-report",
+              "title": "Brillliant Bournemouth make it 11 wins in a row after Kluivert strikes at Fulham"
+            },
+            {
+              "source": "Sky Sports",
+              "link": "https://www.skysports.com/football/fulham-vs-bournemouth/report/559558",
+              "title": "Ruthless Bournemouth make it 11 in a row with Fulham victory"
+            }
+          ],
+          "first_seen": "2026-11-29T17:45:07+00:00",
+          "headline_own": "Bournemouth extend winning streak to 11 matches with victory at Fulham"
+        },
+        {
+          "key": "a10a8b2ede",
+          "title": "Mikel Arteta suspended for Arsenal’s next match after breaking Premier League rule",
+          "summary": "Arteta will serve his suspension when Arsenal face Brentford on Wednesday",
+          "lang": "en",
+          "sport": "football",
+          "outlets": 2,
+          "growth": 0,
+          "heat": 8.24,
+          "published": "2026-11-29T17:20:55+00:00",
+          "latest": "2026-11-29T17:20:55+00:00",
+          "refs": [
+            {
+              "source": "Yahoo Sports – Soccer",
+              "link": "https://sports.yahoo.com/soccer/articles/mikel-arteta-suspended-arsenal-next-172055483.html",
+              "title": "Mikel Arteta suspended for Arsenal’s next match after breaking Premier League rule"
+            },
+            {
+              "source": "The Independent – Sport",
+              "link": "https://www.independent.co.uk/sport/football/mikel-arteta-suspension-booking-arsenal-brentford-premier-league-b3093501.html",
+              "title": "Mikel Arteta suspended for Arsenal’s next match after breaking Premier League rule"
+            }
+          ],
+          "first_seen": "2026-11-29T17:45:07+00:00",
+          "headline_own": "Mikel Arteta receives touchline ban for Arsenal's upcoming fixture"
+        },
+        {
+          "key": "c73d1dafc9",
+          "title": "Rose delights in 'remarkable' Bournemouth winning run",
+          "summary": "Bournemouth head coach Marco Rose highlights the \"quality\" and \"togetherness\" of his side in their sixth successive victory in the Premier League, this time defeating Fulham at Craven Cottage.",
+          "lang": "en",
+          "sport": "football",
+          "outlets": 2,
+          "growth": 0,
+          "heat": 8.23,
+          "published": "2026-11-29T16:48:06+00:00",
+          "latest": "2026-11-29T17:20:00+00:00",
+          "refs": [
+            {
+              "source": "BBC Sport",
+              "link": "https://www.bbc.co.uk/sport/football/videos/c39w9yzx1dj7o?at_medium=RSS&at_campaign=rss",
+              "title": "Rose delights in 'remarkable' Bournemouth winning run"
+            },
+            {
+              "source": "Sky Sports – Football",
+              "link": "https://www.skysports.com/football/live-blog/11095/13279286/bournemouth-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+              "title": "Bournemouth latest: No trophies for 11 wins as Rose praises Tavernier"
+            }
+          ],
+          "first_seen": "2026-11-29T17:45:07+00:00",
+          "headline_own": "Bournemouth manager Rose praises team after 11th consecutive win"
+        },
+        {
+          "key": "546df85fd7",
+          "title": "'100% sure there was contact' - Bellingham denies diving",
+          "summary": "Jude Bellingham denies diving after he was sent off during Real Madrid's 2-1 defeat by Alaves in La Liga on Saturday.",
+          "lang": "en",
+          "sport": "football",
+          "outlets": 2,
+          "growth": 0,
+          "heat": 8.17,
+          "published": "2026-11-29T15:25:31+00:00",
+          "latest": "2026-11-29T15:25:31+00:00",
+          "refs": [
+            {
+              "source": "Yahoo Sports – Soccer",
+              "link": "https://sports.yahoo.com/soccer/articles/100-sure-contact-bellingham-denies-151156603.html",
+              "title": "'100% sure there was contact' - Bellingham denies diving"
+            },
+            {
+              "source": "BBC Sport",
+              "link": "https://www.bbc.co.uk/sport/football/articles/cqx2xrx3ex90o?at_medium=RSS&at_campaign=rss",
+              "title": "'100% sure there was contact' - Bellingham denies diving"
+            }
+          ],
+          "first_seen": "2026-11-29T17:45:07+00:00",
+          "headline_own": "Bellingham insists on contact following red card for simulation"
+        },
+        {
+          "key": "44a0faf898",
+          "title": "Draw at Everton is reality check for Liverpool title ambitions",
+          "summary": "Perhaps it was a bridge too far to expect that Liverpool would cap off a dream week with a Premier League win at Everton in the 249th Merseyside derby.",
+          "lang": "en",
+          "sport": "football",
+          "outlets": 2,
+          "growth": 0,
+          "heat": 7.74,
+          "published": "2026-11-29T17:10:37+00:00",
+          "latest": "2026-11-29T17:10:37+00:00",
+          "refs": [
+            {
+              "source": "ESPN",
+              "link": "https://www.espn.com/soccer/story/_/id/50633431/liverpool-everton-merseyside-derby-premier-league",
+              "title": "Draw at Everton is reality check for Liverpool title ambitions"
+            },
+            {
+              "source": "Yahoo Sports – Soccer",
+              "link": "https://sports.yahoo.com/soccer/articles/branthwaite-gets-7-barry-5-150000597.html",
+              "title": "Branthwaite Gets 7, Barry With 5.5 | Everton Players Rated In Hard-Fought Draw Vs Liverpool"
+            }
+          ],
+          "first_seen": "2026-11-29T17:45:07+00:00",
+          "headline_own": "Everton secure hard-fought draw against rivals Liverpool"
+        },
+        {
+          "key": "e8b3f6b1bf",
+          "title": "Why Rayan Cherki is Absent From Manchester City Matchday Squad for Arsenal Clash",
+          "summary": "Cherki, 23, scored an 86th-minute equaliser and was named UEFA Player of the Match in Tuesday's 2-2 UEFA Champions League draw with Napoli.Manchester City have won only two of their last seven matches...",
+          "lang": "en",
+          "sport": "football",
+          "outlets": 2,
+          "growth": 0,
+          "heat": 7.58,
+          "published": "2026-11-29T15:26:00+00:00",
+          "latest": "2026-11-29T16:38:03+00:00",
+          "refs": [
+            {
+              "source": "Yahoo Sports – Soccer",
+              "link": "https://sports.yahoo.com/soccer/articles/rayan-cherki-absent-manchester-city-152600374.html",
+              "title": "Why Rayan Cherki is Absent From Manchester City Matchday Squad for Arsenal Clash"
+            },
+            {
+              "source": "The Independent – Sport",
+              "link": "https://www.independent.co.uk/sport/football/rayan-cherki-dropped-man-city-arsenal-enzo-maresca-b3093482.html",
+              "title": "Enzo Maresca explains shock decision to drop Rayan Cherki from Arsenal clash"
+            }
+          ],
+          "first_seen": "2026-11-29T17:45:07+00:00",
+          "headline_own": "Maresca details reason behind dropping Cherki for Arsenal fixture"
+        }
+      ]
+    },
+    "zh": {},
+    "ru": {
+      "sport": "tennis",
+      "total": 5,
+      "items": [
+        {
+          "key": "a88b603a7e",
+          "title": "Медведев примет участие в турнире «Шлем шести королей»",
+          "summary": "Даниил Медведев сообщил об участии в выставочном турнире «Шлем шести королей».",
+          "lang": "ru",
+          "sport": "tennis",
+          "outlets": 2,
+          "growth": 0,
+          "heat": 7.45,
+          "published": "2026-11-29T15:32:00+00:00",
+          "latest": "2026-11-29T15:32:00+00:00",
+          "refs": [
+            {
+              "source": "Спорт-Экспресс",
+              "link": "https://www.sport-express.ru/tennis/atp/news/medvedev-primet-uchastie-v-turnire-shlem-shesti-koroley-2480447/",
+              "title": "Медведев примет участие в турнире «Шлем шести королей»"
+            },
+            {
+              "source": "Чемпионат – Теннис",
+              "link": "https://www.championat.com/tennis/news-6719296-daniil-medvedev-primet-uchastie-v-vystavochnom-turnire-six-kings-slam-2026-v-er-riyade.html",
+              "title": "Даниил Медведев примет участие в выставочном турнире Six Kings Slam — 2026 в Эр-Рияде"
+            }
+          ],
+          "first_seen": "2026-11-29T17:45:07+00:00",
+          "headline_own": "Медведев заявлен на выставочный турнир Six Kings Slam в Эр-Рияде"
+        },
+        {
+          "key": "eec867b6fe",
+          "title": "Диана Шнайдер ответила, сожалеет ли, что стала соперницей Мирры Андреевой на Итоговом",
+          "summary": "Серебряный призёр Олимпиады-2024 в парном разряде, 11-я ракетка мира российская теннисистка Диана Шнайдер рассказала, какие эмоции испытала от того, что её единственным матчем на Итоговом чемпионате WTA — 2026 (куда она попала в роли запасной) стала встреча с Миррой Андреевой.",
+          "lang": "ru",
+          "sport": "tennis",
+          "outlets": 2,
+          "growth": 0,
+          "heat": 6.7,
+          "published": "2026-11-29T11:09:05+00:00",
+          "latest": "2026-11-29T12:15:05+00:00",
+          "refs": [
+            {
+              "source": "Чемпионат – Теннис",
+              "link": "https://www.championat.com/tennis/news-6718932-diana-shnajder-otvetila-sozhaleet-li-chto-stala-sopernicej-mirry-andreevoj-na-itogovom.html",
+              "title": "Диана Шнайдер ответила, сожалеет ли, что стала соперницей Мирры Андреевой на Итоговом"
             },
             {
               "source": "Спорт-Экспресс",
-              "link": "https://www.sport-express.ru/figure-skating/grand-pri/news/gumennik-stal-luchshim-iz-rossiyan-na-etape-gran-pri-v-yaponii-pobedu-oderzhal-malinin-2480087/",
-              "title": "Гуменник и Дикиджи остались без медалей на Гран-при Японии, Малинин взял золото"
+              "link": "https://www.sport-express.ru/tennis/wta/news/vesnina-ob-andreevoy-u-mirry-est-vse-shansy-stat-pervoy-raketkoy-mira-2480377/",
+              "title": "Веснина — об Андреевой: «У Мирры есть все шансы стать первой ракеткой мира»"
             }
           ],
           "first_seen": "2026-11-29T13:42:38+00:00",
-          "headline_own": "Малинин завоевал золото Гран-при Японии, россияне остались без наград"
+          "headline_own": "Шнайдер высказалась о встрече с Андреевой на Итоговом турнире"
         },
         {
-          "key": "0b576771a6",
-          "title": "Хейсканен, Нельсон и Готье признаны тремя звёздами игрового дня в НХЛ",
-          "summary": "В Национальной хоккейной лиге определили трёх лучших игроков минувшего игрового дня регулярного чемпионата.",
+          "key": "e7e58a7524",
+          "title": "«Будем встречаться через неделю». Шнайдер — о подготовке с Бажиным к новому сезону",
+          "summary": "11-я ракетка мира российская теннисистка Диана Шнайдер рассказала, когда они с тренером Сашей Бажиным начнут подготовку к сезону-2027.",
           "lang": "ru",
-          "sport": "olympic",
+          "sport": "tennis",
           "outlets": 2,
           "growth": 0,
-          "heat": 6.76,
-          "published": "2026-11-29T08:54:41+00:00",
-          "latest": "2026-11-29T08:54:41+00:00",
+          "heat": 5.94,
+          "published": "2026-11-29T11:00:05+00:00",
+          "latest": "2026-11-29T11:00:05+00:00",
           "refs": [
             {
-              "source": "Чемпионат – Хоккей",
-              "link": "https://www.championat.com/hockey/news-6718760-hejskanen-nelson-i-gote-priznany-tremya-zvyozdami-igrovogo-dnya-v-nhl.html",
-              "title": "Хейсканен, Нельсон и Готье признаны тремя звёздами игрового дня в НХЛ"
+              "source": "Чемпионат – Теннис",
+              "link": "https://www.championat.com/tennis/news-6718906-budem-vstrechatsya-cherez-nedelyu-shnajder-o-podgotovke-s-bazhinym-k-novomu-sezonu.html",
+              "title": "«Будем встречаться через неделю». Шнайдер — о подготовке с Бажиным к новому сезону"
             },
             {
               "source": "Спорт-Экспресс",
-              "link": "https://www.sport-express.ru/hockey/nhl/news/heyskanen-nelson-i-gote-priznany-tremya-zvezdami-igrovogo-dnya-v-nhl-2480334/",
-              "title": "Хейсканен, Нельсон и Готье признаны тремя звездами игрового дня в НХЛ"
+              "link": "https://www.sport-express.ru/tennis/wta/news/vesnina-ocenila-sotrudnichestvo-shnayder-s-trenerom-bazhinym-2480378/",
+              "title": "Веснина оценила сотрудничество Шнайдер с тренером Бажиным"
             }
           ],
-          "first_seen": "2026-11-29T09:42:35+00:00",
-          "headline_own": "НХЛ назвала Хейсканена, Нельсона и Готье главными игроками дня"
+          "first_seen": "2026-11-29T17:45:07+00:00",
+          "headline_own": "Шнайдер рассказала о тренировочном процессе с Бажиным"
         }
       ]
     }
@@ -6061,6 +6141,34 @@
     "ru:a75fff5a41": "Якимушкин первенствовал в разделке на Кубке России в Вершине Тёи",
     "ru:b2f618ed20": "Сербский специалист Благоевич уволен из «Акрона»",
     "ru:219d623bb8": "Лыжники из России пропустят кубковый этап в Норвегии",
-    "ru:e3590e6c66": "Малинин завоевал золото Гран-при Японии, россияне остались без наград"
+    "ru:e3590e6c66": "Малинин завоевал золото Гран-при Японии, россияне остались без наград",
+    "en:9d8258646f": "Maddison converts corner kick as Tottenham defeat 10-man Sunderland",
+    "en:20dc8fcd18": "Newcastle defeat Brighton away to halt hosts' unbeaten run",
+    "en:5d7c330ae5": "Hull defeat Crystal Palace away to secure three points",
+    "en:22abcdce06": "Kimi Antonelli claims Qatar Grand Prix win ahead of George Russell",
+    "en:7afd5d3493": "Argentina overcome Scotland in Nations Championship clash",
+    "en:b2d39e8b0f": "Fan detained following alleged racial abuse of Celtic's Yang Hyun Jun",
+    "en:c9f5560969": "Police respond to supporter protest at Manchester United training base",
+    "en:446bfa9bc5": "Real Madrid fall to Alaves after Bellingham red card as Mourinho reacts",
+    "en:97ba38a5d1": "Everton hold Liverpool to a draw in eventful Merseyside clash",
+    "en:bbfe72ffb8": "Matt Brown shares guidance with Navajo Stirling over future matchups",
+    "en:90cb3eac68": "Bournemouth extend winning streak to 11 matches with victory at Fulham",
+    "en:a10a8b2ede": "Mikel Arteta receives touchline ban for Arsenal's upcoming fixture",
+    "en:c73d1dafc9": "Bournemouth manager Rose praises team after 11th consecutive win",
+    "en:546df85fd7": "Bellingham insists on contact following red card for simulation",
+    "en:44a0faf898": "Everton secure hard-fought draw against rivals Liverpool",
+    "en:e8b3f6b1bf": "Maresca details reason behind dropping Cherki for Arsenal fixture",
+    "ru:340768fca5": "Музетти переиграл Ходара на старте финала Кубка Дэвиса",
+    "ru:734ed79408": "Антонелли стал триумфатором Гран-при Катара «Формулы-1»",
+    "ru:00ce5d79cc": "Московское «Динамо» разошлось миром с «Крыльями Советов»",
+    "ru:baff92a4ab": "СКА добился крупной победы над «Салаватом Юлаевым» в КХЛ",
+    "ru:5fc59ae4ba": "Российские гандболистки стали победительницами IHF Nations Trophy",
+    "ru:83b596d616": "«Барселона» разгромила «Депортиво» благодаря трем голам Рафиньи",
+    "ru:fa520b9757": "«Северсталь» вырвала победу у «Локомотива» в концовке встречи КХЛ",
+    "ru:d3b1b61c24": "Бублик переиграл Хачанова на турнире в Санкт-Петербурге",
+    "ru:fcc3c2104b": "Эксперты высказались об эпизоде с участием Глушенкова и Кругового",
+    "ru:5580a180ee": "«Локомотив» и махачкалинское «Динамо» сыграли вничью в первом тайме",
+    "ru:a88b603a7e": "Медведев заявлен на выставочный турнир Six Kings Slam в Эр-Рияде",
+    "ru:e7e58a7524": "Шнайдер рассказала о тренировочном процессе с Бажиным"
   }
 }
