@@ -1,8 +1,8 @@
-2026-11-28 15:35:56,654 INFO Updating story 2026-11-28-news-80638d from inbox
-2026-11-28 15:35:56,655 INFO Adapting to zh, ru ...
-2026-11-28 15:35:57,248 INFO Gemini models available: 26 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
-2026-11-28 15:36:25,039 INFO Exported 9 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-11-28
-2026-11-28 15:36:25,813 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
-2026-11-28 15:36:27,990 INFO Website built: 111 published stories, 384 pages
-2026-11-28 15:36:27,990 INFO Imported 1 editor's article(s): 2026-11-28-news-80638d
-2026-11-28 15:36:27,992 INFO Gemini today (2026-11-28, Pacific): gemini-3.8-flash 30 ok / 0 failed (51,361 in / 52,136 out tokens) · estimated cost if billed: US$0.234
+2026-11-29 06:35:27,201 INFO Updating story 2026-11-29-news-d42b7a from inbox
+2026-11-29 06:35:27,202 INFO Adapting to zh, ru ...
+2026-11-29 06:35:27,983 INFO Gemini models available: 26 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
+2026-11-29 06:36:10,366 INFO Exported 3 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-11-29
+2026-11-29 06:36:11,022 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
+2026-11-29 06:36:13,222 INFO Website built: 112 published stories, 387 pages
+2026-11-29 06:36:13,223 INFO Imported 1 editor's article(s): 2026-11-29-news-d42b7a
+2026-11-29 06:36:13,224 INFO Gemini today (2026-11-28, Pacific): gemini-3.8-flash 44 ok / 0 failed (82,082 in / 85,612 out tokens) · estimated cost if billed: US$0.383

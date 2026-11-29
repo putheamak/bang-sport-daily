@@ -1,33 +1,39 @@
-# Spurs Overcome 20-Point Deficit to Beat Lakers 99-96 in NBA Cup
+# Spurs Overturn 20-Point Deficit to Beat Lakers 99-96 and Reach NBA Cup Quarter-Finals
 
-*Stephon Castle scores 26 points and Victor Wembanyama grabs 16 rebounds as San Antonio secures a quarterfinal berth.*
+*Stephon Castle scored 26 points and Victor Wembanyama added 25 points and 16 rebounds as San Antonio knocked Los Angeles out of the in-season tournament.*
 
 **News** · 2026-11-29
 
-On Friday, Nov. 27, 2026, the San Antonio Spurs overcame a 20-point first-half deficit to defeat the Los Angeles Lakers 99-96 at the Frost Bank Center, clinching a wild-card berth in the NBA Cup knockout rounds and eliminating Los Angeles from the in-season competition.
+The San Antonio Spurs came back from 20 points down to beat the Los Angeles Lakers 99-96 at the Frost Bank Center on Friday, 27 November, earning a place in the NBA Cup quarter-finals and knocking the Lakers out of the in-season tournament.
 
-Stephon Castle scored a team-high 26 points on 10-of-15 shooting from the floor, while Victor Wembanyama added 25 points and 16 rebounds to lift San Antonio to a 16-4 overall season record. Los Angeles surged to an early 34-17 advantage in the second quarter and went into halftime ahead 54-38. San Antonio erased that gap with a 30-14 third quarter, limiting the Lakers to 6-of-24 shooting from the field and 2-of-13 from three-point territory. Keldon Johnson drained a three-pointer with two seconds remaining in the period to tie the score at 68-68 entering the fourth.
+Stephon Castle led San Antonio with 26 points and nine assists, and Victor Wembanyama added 25 points and 16 rebounds. The West Group C game brought together the two best teams of the season's first five weeks.
 
-## Castle and Wembanyama execute in the clutch
+## A first half for the Lakers
 
-San Antonio maintained momentum in the fourth quarter behind Castle, who sank a stepback three-pointer off an offensive rebound by De'Aaron Fox with 43.4 seconds left to establish a 96-90 lead. Austin Reaves answered for Los Angeles with a 25-foot three-pointer with 34 seconds remaining to pull within 96-93, and Jake LaRavia added two free throws with 7.7 seconds left to cut the margin to 96-95.
+Los Angeles controlled the opening 24 minutes. Luka Dončić scored 14 points in the first quarter alone as the Lakers went 27-14 up, and the visitors stretched their lead to 20 in the second quarter before taking a 54-38 advantage into half-time. It was San Antonio's lowest-scoring half of the season.
 
-Fox, returning after missing two games with an injury, made a pair of free throws with 6.6 seconds remaining to push the lead to 98-95. Following an intentional foul, Los Angeles guard Quentin Grimes converted one of two free throws before Wembanyama secured the defensive rebound and split two free throws with 2.3 seconds left. Dylan Harper scored 14 points off the bench for the Spurs after missing four games with a hip ailment, while Fox contributed 12 points.
+The game turned in the third quarter, which the Spurs won 30-14. Wembanyama had nine points and six rebounds in that period, and the Lakers, who shot 34.5% from the field after the break, finished the night 12 of 42 from three-point range.
 
-## Dončić struggles from deep as Lakers exit tournament
+## Castle's late three
 
-Luka Dončić led all scorers with 31 points, eight assists and six rebounds for the Lakers, but shot 1-of-13 from three-point range on 14-of-31 shooting overall. Reaves finished with 21 points on 5-of-9 three-point attempts in his return from a five-game absence caused by a left heel bruise, and center Walker Kessler grabbed 13 rebounds alongside 10 points.
+With the Spurs ahead in the final minute, Castle hit a three-pointer with 43.4 seconds left to make it 96-90. The shot came after De'Aaron Fox collected the rebound from a missed Wembanyama free throw. Austin Reaves answered with a long three to cut the gap to 96-93, and the Lakers had one last chance to force overtime, but Reaves' attempt to tie the game missed.
 
-Lakers head coach JJ Redick took responsibility for the fourth-quarter collapse. "I can think of five or six dumb things that I did tonight," Redick told reporters after the game. "But to beat these teams, you can't have those momentary mental lapses."
+Dončić led all scorers with 31 points but made only one of his 13 three-point attempts. Reaves, back after missing five games with a bruised left heel, scored 21 points with eight rebounds but also committed seven turnovers. Walker Kessler had 10 points and 13 rebounds.
 
-San Antonio finished West Group C play with a 3-1 record, advancing to the quarterfinals on point differential as the Western Conference wild card to face the Dallas Mavericks. The Spurs host the Boston Celtics on Sunday, Nov. 29, while the Lakers (15-4 overall, 2-2 in Cup play) are scheduled to play the Oklahoma City Thunder on Dec. 6.
+## Redick takes the blame
+
+Lakers coach JJ Redick took part of the responsibility on himself. He said he had done "five or six dumb things" during the game and that teams like San Antonio punish "momentary mental lapses". He also called the Spurs "the barometer in the West right now".
+
+## What comes next
+
+San Antonio finished group play 3-1 and went through as the Western Conference wild card on point differential, after Portland won West Group C. The Spurs, now 16-4, will face the Dallas Mavericks in the quarter-finals. The Lakers fell to 15-4 overall and finished 2-2 in Cup play.
 
 ---
 **Sources**
 
-- [Spurs outlast Lakers 99–96 to reach NBA Cup knockout](https://cebudailynews.inquirer.net/files/2026/11/download-48-1200x740.jpg)
-- [Lakers blow 20-point lead, lose to Spurs and miss NBA Cup quarterfinals](https://www.latimes.com/sports/lakers/story/2026-11-28/lakers-spurs-nba-cup)
-- [JJ Redick admits making 'dumb' decisions in Lakers loss to Spurs](https://basketnews.com/news-215354-jj-redick-admits-making-dumb-decisions-in-lakers-loss-to-spurs.html)
-- [Taipei Times: Spurs rally to beat Lakers in NBA Cup](https://news.google.com/rss/articles/CBMieEFVX3lxTE1kREJ5eTJ3cERWWnlUSmNuWmVhbTZqRHE4NkhzeVFyQkh4RnhMVEd3RzVBYllCTlFUSV8tZ1ZheElMNE1pS1Vaa0dQb0hacHdZaW53LVlQQ2kwalFkUDBNZlJhMFJMamFuZlRkUTBscEFBRnlsTEhhSg?oc=5)
-- [Yahoo Sports: Lakers Blow 20-Point Lead, Eliminated From NBA Cup in Loss to Spurs](https://news.google.com/rss/articles/CBMihAFBVV95cUxOOFloaE9tNm9wdHN5ekZqZGg1NDByb19wRDUyNkk4SlBqakh1NDdraHJ0dlhLbmFOSE12YkNzWGxSV0lNMkVRaGdrZWdoMlI1Y1RRMERTZmhzTHNMc2lKSE5PREdlb2JoWnctakEtbExCOHFScVd1WldZX3c5anBOSlZERDA?oc=5)
-- [Yahoo Sports – NBA: Spurs use strong second half to rally for win over Lakers](https://sports.yahoo.com/nba/articles/spurs-strong-second-half-rally-080640809.html)
+- [Kuwait Times: Spurs rally past Lakers 99-96 to reach NBA Cup quarterfinals](https://kuwaittimes.com/article/54505/sports/spurs-rally-past-lakers-99-96-to-reach-nba-cup-quarterfinals/amp/)
+- [The Sporting Tribune: Lakers fade after strong start, blow 20-point lead in NBA Cup loss to Spurs](https://www.thesportingtribune.com/2026/11/27/lakers-fade-after-strong-start-blow-20-point-lead-in-nba-cup-loss-to-spurs)
+- [Yahoo Sports: Spurs erase halftime gap, stun Lakers 99-96 in comeback NBA Cup victory](https://sports.yahoo.com/nba/articles/spurs-erase-halftime-gap-stun-071630346.html)
+- [TalkBasket: JJ Redick on Reaves' turnovers](https://www.talkbasket.net/230613-jj-redick-on-reaves-turnovers-a-lot-of-wemby)
+- [Basketnews: JJ Redick admits making 'dumb' decisions in Lakers loss to Spurs](https://basketnews.com/news-260381-jj-redick-admits-making-dumb-decisions-in-lakers-loss-to-spurs.html)
+- [Lakers Nation: JJ Redick reveals message to Lakers after blown lead to Spurs](https://lakersnation.com/jj-redick-reveals-message-to-lakers-after-loss-to-spurs/)

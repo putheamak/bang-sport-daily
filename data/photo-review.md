@@ -4,7 +4,7 @@ Drafts and stories published in the last 3 days. **🔴 wrong: 2 · 🟠 to look
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
-## 📝 DRAFT · Spurs Overcome 20-Point Deficit to Beat Lakers 99-96 in NBA Cup
+## 📝 DRAFT · Spurs Overturn 20-Point Deficit to Beat Lakers 99-96 and Reach NBA Cup Quarter-Finals
 `2026-11-29-news-d42b7a` · 2026-11-29
 
 <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Victor_Wembanyama_San_Antonio_Spurs_2024.jpg/1280px-Victor_Wembanyama_San_Antonio_Spurs_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">

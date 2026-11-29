@@ -1,33 +1,39 @@
-# 马刺上演20分惊天大逆转99-96险胜湖人，挺进NBA杯淘汰赛
+# 马刺上演20分惊天大逆转99-96险胜湖人，挺进NBA杯八强
 
-*卡斯尔轰下26分，文班亚马揽下16个篮板，圣安东尼奥力克湖人锁定八强席位。*
+*卡斯尔砍下26分，文班亚马贡献25分16个篮板，圣安东尼奥终结洛杉矶季中锦标赛之旅。*
 
 **新闻** · 2026-11-29
 
-2026年11月27日星期五，在霜冻银行中心（Frost Bank Center），圣安东尼奥马刺在上半场一度落后20分的不利局面下绝地反击，最终以99-96力克洛杉矶湖人。这场胜利不仅让马刺锁定了NBA杯淘汰赛的外卡席位，同时也宣告了湖人在本届季中锦标赛中提前出局。
+11月27日星期五，圣安东尼奥马刺在弗罗斯特银行中心上演了一场惊心动魄的20分大逆转，最终以99-96力克洛杉矶湖人。此役过后，马刺昂首挺进NBA杯八强，同时也将卫冕冠军湖人淘汰出局。
 
-斯蒂芬·卡斯尔（Stephon Castle）全场15投10中，砍下全队最高的26分；维克托·文班亚马贡献25分并抢下16个篮板，带领圣安东尼奥将本赛季总战绩改写为16胜4负。湖人曾在次节打出进攻狂潮，一度建立起34-17的巨大优势，并以54-38领先结束半场。但易边再战，马刺在第三节打出30-14的单节比分抹平分差，将湖人的投篮命中率限制在24投仅6中（三分球13投2中）。在该节还剩2秒时，凯尔登·约翰逊飙中一记关键三分，将比分追至68平，双方回到同一起跑线进入末节决战。
+斯蒂芬·卡斯尔（Stephon Castle）扛起全队大旗，轰下26分并送出9次助攻，维克托·文班亚马添上25分和16个篮板的豪华两双。这场西区C组的头名之争，汇聚了本赛季开局前五周战绩最耀眼的两支劲旅。
 
-## 卡斯尔与文班亚马决胜时刻显身手
+## 湖人掌控的上半场
 
-第四节决胜阶段，马刺在卡斯尔的带领下延续了反扑势头。比赛还剩43.4秒时，达龙·福克斯拼抢下前场篮板，卡斯尔接球后撤步命中三分，为马刺奠定96-90的领先局势。湖人并未放弃，奥斯汀·里夫斯在还剩34秒时于25英尺外远投命中追至96-93；随后杰克·拉拉维亚在终场前7.7秒两罚全中，将分差迫近至96-95。
+比赛前24分钟完全处于客队的掌控之中。卢卡·东契奇首节便独得14分，率领湖人打出27-14的完美开局；次节他们一度将领先优势扩大到20分，并以54-38领先进入更衣室。半场仅得38分，也创下了马刺本赛季半场得分新低。
 
-此前因伤缺席两场的福克斯顶住压力，在还剩6.6秒时稳稳两罚全中，将优势扩大到98-95。湖人随后采取犯规战术，后卫昆汀·格莱姆斯两罚一中；文班亚马保护下关键防守篮板并在终场前2.3秒两罚一中，将比分定格在99-96。因髋部伤势休战四场的迪伦·哈珀替补登场贡献14分，福克斯则入账12分。
+转折点出现在第三节，马刺单节打出30-14的进攻高潮一举扭转战局。文班亚马在该节独揽9分和6个篮板，而湖人进攻端彻底哑火，下半场投篮命中率跌至34.5%，全场三分线外更是交出了惨淡的42投12中。
 
-## 东契奇外线手感冰凉，湖人遗憾止步杯赛
+## 卡斯尔致命三分锁定胜局
 
-湖人方面，卢卡·东契奇砍下全场最高的31分，外加8次助攻和6个篮板，但他在外线手感全无，三分线外仅13投1中，整场投篮为31投14中。因左脚后跟挫伤连缺五场的里夫斯迎来复出，三分球9投5中得到21分；中锋沃克·凯斯勒交出10分13个篮板的两双答卷。
+比赛进入最后一分钟，双方拼杀进入白热化。终场前43.4秒，文班亚马罚球不中，但达龙·福克斯拼抢下关键前场篮板，卡斯尔随即命中致命三分，将比分改写为96-90。尽管奥斯汀·里夫斯随后迎着防守飙进超远三分将分差迫近至96-93，湖人也获得了最后一攻扳平比分的机会，但里夫斯绝平三分偏出篮筐。
 
-湖人主帅JJ·雷迪克赛后主动揽责：“我今晚能数出自己犯下的五六个愚蠢错误，”雷迪克在赛后新闻发布会上表示，“面对这种级别的强队，你绝不能出现任何短暂的断电。”
+东契奇空砍全场最高的31分，但在三分线外手感冰凉，仅有13投1中。此前因左脚后跟挫伤缺席五场的里夫斯复出拿下21分和8个篮板，但也出现了全队最多的7次失误。中锋沃克·凯斯勒贡献10分和13个篮板。
 
-圣安东尼奥马刺以3胜1负的战绩结束了西部C组的争夺，凭借净胜分优势斩获西部外卡资格挺进八强，他们将在四分之一决赛迎战达拉斯独行侠。马刺将于11月29日周日坐镇主场迎战波士顿凯尔特人；而总战绩15胜4负、杯赛战绩2胜2负的湖人，则将在12月6日迎战俄克拉荷马城雷霆。
+## 雷迪克赛后揽责
+
+湖人主帅JJ·雷迪克赛后主动承担了失利责任。他直言自己在临场指挥中犯了“五六处愚蠢的错误”，并坦言面对马刺这样的顶级球队，任何“瞬间的心智松懈”都会招致惩罚。雷迪克更是盛赞马刺是“当下西部联盟的晴雨表”。
+
+## 后续赛况
+
+小组赛阶段马刺取得3胜1负，在波特兰开拓者锁定西区C组第一的情况下，马刺凭借净胜分优势斩获西区唯一的外卡名额晋级淘汰赛。战绩来到16胜4负的马刺将在四分之一决赛遭遇达拉斯独行侠；而湖人总战绩滑落至15胜4负，NBA杯小组赛战绩定格为2胜2负，遗憾出局。
 
 ---
 **来源**
 
-- [Spurs outlast Lakers 99–96 to reach NBA Cup knockout](https://cebudailynews.inquirer.net/files/2026/11/download-48-1200x740.jpg)
-- [Lakers blow 20-point lead, lose to Spurs and miss NBA Cup quarterfinals](https://www.latimes.com/sports/lakers/story/2026-11-28/lakers-spurs-nba-cup)
-- [JJ Redick admits making 'dumb' decisions in Lakers loss to Spurs](https://basketnews.com/news-215354-jj-redick-admits-making-dumb-decisions-in-lakers-loss-to-spurs.html)
-- [Taipei Times: Spurs rally to beat Lakers in NBA Cup](https://news.google.com/rss/articles/CBMieEFVX3lxTE1kREJ5eTJ3cERWWnlUSmNuWmVhbTZqRHE4NkhzeVFyQkh4RnhMVEd3RzVBYllCTlFUSV8tZ1ZheElMNE1pS1Vaa0dQb0hacHdZaW53LVlQQ2kwalFkUDBNZlJhMFJMamFuZlRkUTBscEFBRnlsTEhhSg?oc=5)
-- [Yahoo Sports: Lakers Blow 20-Point Lead, Eliminated From NBA Cup in Loss to Spurs](https://news.google.com/rss/articles/CBMihAFBVV95cUxOOFloaE9tNm9wdHN5ekZqZGg1NDByb19wRDUyNkk4SlBqakh1NDdraHJ0dlhLbmFOSE12YkNzWGxSV0lNMkVRaGdrZWdoMlI1Y1RRMERTZmhzTHNMc2lKSE5PREdlb2JoWnctakEtbExCOHFScVd1WldZX3c5anBOSlZERDA?oc=5)
-- [Yahoo Sports – NBA: Spurs use strong second half to rally for win over Lakers](https://sports.yahoo.com/nba/articles/spurs-strong-second-half-rally-080640809.html)
+- [Kuwait Times: Spurs rally past Lakers 99-96 to reach NBA Cup quarterfinals](https://kuwaittimes.com/article/54505/sports/spurs-rally-past-lakers-99-96-to-reach-nba-cup-quarterfinals/amp/)
+- [The Sporting Tribune: Lakers fade after strong start, blow 20-point lead in NBA Cup loss to Spurs](https://www.thesportingtribune.com/2026/11/27/lakers-fade-after-strong-start-blow-20-point-lead-in-nba-cup-loss-to-spurs)
+- [Yahoo Sports: Spurs erase halftime gap, stun Lakers 99-96 in comeback NBA Cup victory](https://sports.yahoo.com/nba/articles/spurs-erase-halftime-gap-stun-071630346.html)
+- [TalkBasket: JJ Redick on Reaves' turnovers](https://www.talkbasket.net/230613-jj-redick-on-reaves-turnovers-a-lot-of-wemby)
+- [Basketnews: JJ Redick admits making 'dumb' decisions in Lakers loss to Spurs](https://basketnews.com/news-260381-jj-redick-admits-making-dumb-decisions-in-lakers-loss-to-spurs.html)
+- [Lakers Nation: JJ Redick reveals message to Lakers after blown lead to Spurs](https://lakersnation.com/jj-redick-reveals-message-to-lakers-after-loss-to-spurs/)
