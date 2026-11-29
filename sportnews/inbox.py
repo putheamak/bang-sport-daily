@@ -128,6 +128,9 @@ def _update_existing(cfg: dict, meta: dict, body: str, social: str) -> dict | No
     for k in ("facts_to_verify", "tags", "image_subjects"):
         if k in meta:
             a[k] = meta[k]
+    from .regions import DEFAULT_TARGETS
+    if meta.get("region") in DEFAULT_TARGETS:        # correct a wrong region tag (counts for the regional quota)
+        a["region"] = meta["region"]
     if meta.get("sources"):
         a["sources"] = [x for x in meta["sources"] if isinstance(x, dict) and x.get("url")]
     log.info("Updating story %s from inbox", a["id"])

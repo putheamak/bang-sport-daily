@@ -329,6 +329,21 @@ def test_inbox_update_existing_story(repo):
     assert arts[0]["slug"] == "keep-slug" and arts[0]["images"][0]["url"] == "u" and arts[0].get("updated_at")
 
 
+def test_inbox_update_corrects_region(repo):
+    from sportnews import pipeline
+    from sportnews.common import save_articles, load_articles
+    save_articles([{"id": "s2", "slug": "s2", "date": "2026-11-29", "created": "2026-11-29T06:00:00+07:00",
+                    "type": "news", "status": "draft", "region": "china", "sources": [], "published_to": [],
+                    "en": {"headline": "Old", "body_markdown": "x"}}])
+    (repo / "inbox").mkdir()
+    (repo / "inbox" / "fix.md").write_text("---\nupdate: s2\nregion: global\n---\nSpurs won 99-96.\n")
+    pipeline.run_inbox()
+    assert load_articles()[0]["region"] == "global"
+    (repo / "inbox" / "fix2.md").write_text("---\nupdate: s2\nregion: mars\n---\nSpurs won 99-96.\n")
+    pipeline.run_inbox()
+    assert load_articles()[0]["region"] == "global"          # unknown region ignored
+
+
 def test_stale_translation_hidden(repo):
     from sportnews import site
     from sportnews.common import save_articles

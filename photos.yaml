@@ -458,3 +458,13 @@
       caption: "The Oakland Coliseum, one of the venues discussed for the 2034 T20 World Cup"
     - wikipedia: "Nassau County International Cricket Stadium"
       caption: "The temporary Nassau County stadium in New York, a venue at the 2024 T20 World Cup"
+
+# 29 Nov 2026: photo check said WRONG on the "Stephon Castle" photo (it may show Dejounte Murray), so it is removed;
+# the two checked photos (Wembanyama, Dončić) stay, and the score card is kept automatically.
+2026-11-29-news-d42b7a:
+  mode: replace
+  photos:
+    - commons: "File:Victor_Wembanyama_San_Antonio_Spurs_2024.jpg"
+      caption: "Victor Wembanyama of the San Antonio Spurs"
+    - commons: "File:Luka_Dončić_and_Marines,_2026_(cropped).jpg"
+      caption: "Luka Dončić of the Los Angeles Lakers"
