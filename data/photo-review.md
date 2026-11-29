@@ -29,7 +29,7 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 
 ---
 
-## 📝 DRAFT · Diana Shnaider Names Pegula, Sabalenka and Chwalinska as Standout Wins of 2026
+## 📝 DRAFT · Diana Shnaider Names Wins Over Pegula, Sabalenka and Chwalinska as Highlights of Her 2026 Season
 `2026-11-29-news-d41980` · 2026-11-29
 
 <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Diana_Shnaider_%282023_US_Open%29_05_%28cropped%29.jpg/1280px-Diana_Shnaider_%282023_US_Open%29_05_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">

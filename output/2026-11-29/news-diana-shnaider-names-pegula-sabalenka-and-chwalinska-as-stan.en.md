@@ -1,51 +1,39 @@
-# Diana Shnaider Names Pegula, Sabalenka and Chwalinska as Standout Wins of 2026
+# Diana Shnaider Names Wins Over Pegula, Sabalenka and Chwalinska as Highlights of Her 2026 Season
 
-*The world No. 11 reflects on snapping a four-match skid against Jessica Pegula and conquering Roland Garros and Cincinnati challenges.*
+*The Russian, who ended the year with her sixth career title in Tokyo, looked back on her best moments in an interview with Championat.*
 
 **News** · 2026-11-29
 
-World No. 11 Diana Shnaider identified her victories over Jessica Pegula, Aryna Sabalenka, and Maja Chwalinska as the defining moments of her 2026 campaign during an interview with Championat reporter Daniil Salnikov on Sunday, 29 November 2026.
+Russian tennis player Diana Shnaider has named her wins over Jessica Pegula, Aryna Sabalenka and Maja Chwalinska as the most memorable moments of her 2026 season, in an interview with Championat published on Sunday.
 
-The 22-year-old left-hander, who captured an Olympic silver medal in women's doubles at Paris 2024, pointed to her round-of-16 triumph over Pegula at the WTA 1000 tournament in Toronto as her most satisfying breakthrough. Shnaider had lost all four of their previous meetings before defeating the American world No. 3 in straight sets, 6-3, 6-3, on 8 August 2026.
+The 22-year-old left-hander, who climbed to a joint career-high of world No. 11 after winning the Tokyo title in November, said her straight-sets win over Pegula in Toronto stood out because of their history.
 
-"Well, of course, it was very great to beat Pegula in Toronto; after all, I had lost all four times to her before that," Shnaider told Championat. "I was very happy at that moment that I finally managed to beat her."
+"Well, of course, it was very great to beat Pegula in Toronto; after all, I had lost all four times to her before that," Shnaider told Championat (translated from Russian).
 
-## Upsetting Sabalenka and Conquering Chwalinska
+## Toronto: a first win over Pegula
 
-Shnaider also revisited her Roland Garros quarter-final victory on 3 June 2026, when she rallied to eliminate world No. 1 Aryna Sabalenka 3-6, 7-5, 6-0 on Court Philippe-Chatrier. The result secured Shnaider's maiden Grand Slam singles semi-final.
+Shnaider, seeded 15th, beat the world No. 3 6-3, 6-3 in the round of 16 of the WTA 1000 event in Toronto on 8 August. The win, which took 73 minutes, ended a run of four straight defeats against the American and sent the Russian into a quarter-final against Iga Swiatek.
 
-"And, of course, against Sabalenka I also kind of didn't believe everything would work out," Shnaider noted when asked about her triumphs over top-10 opposition.
+## Roland Garros: the comeback against Sabalenka
 
-Outside the elite bracket, Shnaider singled out her 6-2, 7-6(3) third-round victory over Poland's Maja Chwalinska at the Cincinnati Open on 17 August 2026. Chwalinska had defeated Shnaider in the Roland Garros semi-finals two months earlier.
+The biggest result of her year came at Roland Garros on 3 June. Seeded 25th, Shnaider came back from a set and a double break down to beat world No. 1 Aryna Sabalenka 3-6, 7-5, 6-0 in the quarter-finals, winning the last ten games of the match to reach her first Grand Slam semi-final. There she met Polish qualifier Maja Chwalinska.
 
-"And not from the top 10 — that's when I beat Chwalinska in Cincinnati," Shnaider explained. "She is a very, very difficult player — with her you really have to physically give it everything. So I was pleased with my game there".
+"And, of course, against Sabalenka I also kind of didn't believe everything would work out," Shnaider said.
 
-## Tokyo Title and 2027 Preparation
+She also picked out a win over Chwalinska later in the season as her best result against a player outside the top 10. "She is a very, very difficult player — with her you really have to physically give it everything," she said.
 
-The Russian wrapped up her official 2026 WTA tournament schedule on 31 October by winning the WTA 500 Toray Pan Pacific Open in Tokyo, defeating Leylah Fernandez 6-4, 5-7, 6-2 to secure her sixth career tour-level singles title. 
+## A title to finish the year
 
-Shnaider subsequently traveled to Riyadh as an alternate for the WTA Finals, stepping onto the court for a round-robin fixture against Olympic doubles partner Mirra Andreeva. 
-
-Working under coach Sascha Bajin since August 2025, Shnaider confirmed in Saint Petersburg that she will reunite with the German coach in early December to begin pre-season preparations for 2027.
+Shnaider ended her season by winning the WTA 500 Pan Pacific Open in Tokyo on 1 November, beating Canada's Leylah Fernandez 6-4, 5-7, 6-2 in the final. It was her first title of 2026 and the sixth of her career. On the way, the third seed came from a set down to beat the Philippines' Alexandra Eala, the tournament's eighth seed, 2-6, 7-6 (5), 6-4 in a quarter-final lasting almost three hours.
 
 ---
 **Sources**
 
-- [Championat](https://www.championat.com/tennis/news-6718890-diana-shnajder-nazvala-svoi-samye-zapominayuschiesya-pobedy-v-sezone-2026.html)
-- [WTA Official](https://www.wtatennis.com)
-- [championat.ru](https://www.championat.ru/tennis/article-6718740-diana-shnajder-v-sankt-peterburge-2026-chto-skazala-o-sezone-top-pobedah-matche-s-mirroj-andreevoj-na-itogovom-korotkom-otpuske.html)
-- [nationalbankopen.com](https://nationalbankopen.com/matches-players/results/2026/pegula_vs_shnaider)
-- [tennistemple.com](https://en.tennistemple.com/video/diana-shnaider-defeats-jessica-pegula-at-national/IRYqb)
-- [reddit.com](https://www.reddit.com/r/tennis/comments/1vj64n6/wta_1000_toronto_r4_15_d_shnaider_def_3_j_pegula/)
-- [youtube.com](https://www.youtube.com/watch?v=_twiGIBfRPk)
-- [liveresult.ru](https://www.liveresult.ru/tips/tennis/Canada/tip413016-Jessica-Pegula-Diana-Shnaider)
-- [athlonsports.com](https://athlonsports.com/tennis/explore-diana-shnaiders-personal-life-parents-siblings-relationship-status-coaches)
-- [sports.kz](https://www.sports.kz/news/wta-vyidelila-osobennost-matcha-elena-ryibakina-diana-shnayder-v-tsintsinnati)
-- [tennistemple.com](https://en.tennistemple.com/video/diana-shnaider-defeats-maja-chwalinska-at/gropb)
-- [tennistemple.com](https://en.tennistemple.com/match/shnaider-chwali%C5%84ska-cincinnati-2026/9477515/)
-- [sport24.ru](https://sport24.ru/tennis/news-894334-shnayder-posle-pobedy-na-turnire-v-tokio-khochu-vyrazit-ogromnuyu-blagodarnost-svoyey-semye)
-- [forbes.ru](https://www.forbes.ru/sport/570764-opredelilis-vse-ucastnicy-itogovogo-turnira-wta-2026-goda)
-- [vseprosport.ru](https://www.vseprosport.ru/lenta/2026/11/29/diana-shnajder-ne-zhaleet-chto-ejo-sopernicej-na-itogovom-wta-stala-mirra-andreeva-ca93461)
-- [matchtv.ru](https://matchtv.ru/tennis/matchtvnews_NI2229317_Shnajder_nachala_sotrudnichestvo_s_byvshim_sparringpartnerom_Sereny_Uiljams)
-- [www.championat.ru: Диана Шнайдер назвала свои самые запоминающиеся победы в сезоне-2026](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaDZsSllpUHBnQURwMDEwQ2hqT3hrb0FlQVRlSl82dms2U3pfZEM4Z3BCblJjUVk4U2NHLVJPNFp6UnViN2tPajNpczBTcnpDeFNYZGJ2T3VjeFJacEJJdWJnUXV2dzdJM25mWmR4bU9pZ3FOMjhadG9xazdEanRNZUV5MXZNQ2twcXV1bFB5ZE1ZSmxKam5SaEJVWkhWTzEzdHpnYm9BNW1XTmRZempxQmdBZWRBMFZxOU9jcnBCSVc1dw?oc=5)
-- [GoTennis.ru: Диана Шнайдер назвала самые запоминающиеся турниры и моменты сезона](https://news.google.com/rss/articles/CBMirAFBVV95cUxQZl82R1NsZE1HbHBSVHBCTGlEVW5LYUdxOHg0XzZjLVpZSUpycjRkMlhKZl9Fc2FzM0RqZFBTOTZRd3p3dDI2ZzJwNXppeWxPSVZJUjNWRXFQSjlSeDV0X0FQZUZmTk0wejBMRVJGa2NUR1pJei1kR1ZuVUMxcVlXMVEtcGc4YnQxMDkxUTBoLUg1dG8zSy1USUMtaFNpc1F3T3dZb1V0SlhFTmxM?oc=5)
+- [Championat: Diana Shnaider names her most memorable wins of the 2026 season](https://www.championat.com/tennis/news-6718890-diana-shnajder-nazvala-svoi-samye-zapominayuschiesya-pobedy-v-sezone-2026.html)
+- [Championat: Diana Shnaider in Saint Petersburg on her 2026 season](https://www.championat.ru/tennis/article-6718740-diana-shnajder-v-sankt-peterburge-2026-chto-skazala-o-sezone-top-pobedah-matche-s-mirroj-andreevoj-na-itogovom-korotkom-otpuske.html)
+- [Tennis Majors: Sabalenka and Pegula, two of Toronto's biggest favourites, both fall in the round of 16](https://www.tennismajors.com/?p=858071)
+- [Flashscore: Shnaider shrugs off Pegula to book Toronto quarter-final with Swiatek](https://www.flashscore.com/news/tennis-toronto-wta-singles-shnaider-shrugs-off-pegula-to-book-toronto-quarter-final-with-swiatek/tGRzmwAj/)
+- [WTA: From 6-3, 4-1 down, Shnaider stuns Sabalenka to make first Slam semifinal](https://www.wtatennis.com/news/4513532/from-6-3-4-1-down-shnaider-stuns-sabalenka-to-make-first-slam-semifinal)
+- [Sky Sports: Sabalenka knocked out of Roland Garros quarter-finals by Diana Shnaider](https://www.skysports.com/tennis/news/12110/13550369/french-open-aryna-sabalenka-knocked-out-of-roland-garros-quarter-finals-by-diana-shnaider-in-huge-shock-from-commanding-position)
+- [Reuters (via The Star): Shnaider downs Fernandez in Pan Pacific Open final in Tokyo](https://www.thestar.com.my/sport/tennis/2026/11/01/tennis-shnaider-downs-fernandez-in-pan-pacific-open-final-in-tokyo)
+- [Tennis Majors: Shnaider wins sixth career title in Tokyo as Fernandez loses a second final in a row](https://www.tennismajors.com/wta-tour-news/toray-pan-pacific-open-tennis/toray-pan-pacific-open-tennis-shnaider-lifts-the-trophy-864778.html)
