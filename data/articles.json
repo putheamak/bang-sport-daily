@@ -1,5 +1,537 @@
 [
   {
+    "id": "2026-11-29-athl-eeaef7",
+    "slug": "from-stevenage-to-seven-world-titles-the-life-story-of-lewis",
+    "date": "2026-11-29",
+    "created": "2026-11-29T15:42:47+07:00",
+    "type": "athlete_story",
+    "status": "draft",
+    "model": "gemini-3.8-flash",
+    "sport": "Formula 1",
+    "tags": [
+      "Lewis Hamilton",
+      "Formula 1",
+      "Mercedes F1",
+      "Scuderia Ferrari",
+      "McLaren"
+    ],
+    "athletes": [
+      "Lewis Hamilton"
+    ],
+    "image_subjects": [
+      "Lewis Hamilton",
+      "Ron Dennis",
+      "Mercedes-Benz in Formula One",
+      "Scuderia Ferrari"
+    ],
+    "match": null,
+    "fight": null,
+    "facts_to_verify": [
+      "Hamilton's contract with Ferrari signed for 2025 and lasting until at least the end of 2027."
+    ],
+    "sources": [
+      {
+        "title": "Lewis Hamilton - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lewis_Hamilton"
+      },
+      {
+        "title": "Hamilton beats Verstappen to first win since 2021 with record-breaking 9th British Grand Prix victory - F1",
+        "url": "https://www.formula1.com/en/latest/article/hamilton-beats-verstappen-to-first-win-since-2021-with-record-breaking-9th.5v19Y62aC6M8m9C0f0k6k.html"
+      },
+      {
+        "title": "formula1.com",
+        "url": "https://www.formula1.com/en/drivers/lewis-hamilton"
+      },
+      {
+        "title": "wikipedia.org",
+        "url": "https://en.wikipedia.org/wiki/Lewis_Hamilton"
+      },
+      {
+        "title": "f1stat.com",
+        "url": "https://f1stat.com/drivers/hamilton"
+      },
+      {
+        "title": "f1report.net",
+        "url": "https://f1report.net/drivers/hamilton"
+      },
+      {
+        "title": "statsf1.com",
+        "url": "https://www.statsf1.com/en/lewis-hamilton/pole.aspx"
+      },
+      {
+        "title": "reddit.com",
+        "url": "https://www.reddit.com/r/formula1/comments/pvxmr1/lewis_hamilton_has_100_wins_and_101_pole/"
+      },
+      {
+        "title": "youtube.com",
+        "url": "https://www.youtube.com/watch?v=oQeCVTe-hpI"
+      },
+      {
+        "title": "formula1.com",
+        "url": "https://www.formula1.com/en/latest/article/hamilton-beats-verstappen-to-first-win-since-2021-with-record-breaking-9th.3teU9bznaWJlC2TGAYh0Vl"
+      },
+      {
+        "title": "wikipedia.org",
+        "url": "https://en.wikipedia.org/wiki/2024_British_Grand_Prix"
+      },
+      {
+        "title": "motorauthority.com",
+        "url": "https://www.motorauthority.com/news/1143727_2024-f1-british-grand-prix-results"
+      },
+      {
+        "title": "motorsportmagazine.com",
+        "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/why-2024-british-gp-was-hamiltons-greatest-f1-win/"
+      }
+    ],
+    "published_to": [],
+    "originality": {
+      "overlap": 0.024,
+      "longest": 20,
+      "phrases": [
+        "hi i'm lewis hamilton i won the british championship and one day i want to be racing your cars dennis",
+        "lived with his mother and older half sisters samantha and nicola until",
+        "born on 7 january 1985 in stevenage hertfordshire",
+        "and putting up signs for estate agents while"
+      ]
+    },
+    "grounded": true,
+    "en": {
+      "headline": "From Stevenage to Seven World Titles: The Life Story of Lewis Hamilton",
+      "seo_title": "Lewis Hamilton: Life Story of F1's Seven-Time Champion",
+      "subheadline": "How paternal sacrifice, early adversity and 106 Grand Prix victories propelled Formula One's first Black driver into the history books.",
+      "body_markdown": "Sir Lewis Carl Davidson Hamilton stands tied with Michael Schumacher on seven Formula One World Drivers' Championships, holding the all-time records for 106 Grand Prix victories, 105 pole positions and 209 podium finishes. His journey from an eight-year-old karting novice in Hertfordshire to motor racing's most successful competitor spans four decades, defined by intense family sacrifices, barriers broken as the sport's first Black driver, and an unprecedented run of hybrid-era supremacy. Today racing for Scuderia Ferrari on a contract running through at least 2027, Hamilton's story remains one of sport's most compelling transformations.\n\n## From Stevenage karts to Dennis's notebook\n\nBorn on 7 January 1985 in Stevenage, Hertfordshire, Hamilton was raised in a mixed-race household by his Afro-Grenadian father Anthony Hamilton and White British mother Carmen Larbalestier. Following his parents' separation when he was two years old, Hamilton lived with his mother and older half-sisters, Samantha and Nicola, until age twelve, before moving in with his father, stepmother Linda, and half-brother Nicolas. Subjected to racist abuse at early club events and bullying at school, he took up karate at age five for self-defence. At The John Henry Newman School, he competed in cricket and played association football alongside future England international Ashley Young, before continuing his education at Cambridge Arts and Sciences in 2001.\n\nHamilton's competitive driving began with a radio-controlled car bought by his father when he was five, leading to a runner-up finish against adults in the national BRCA championship a year later. A second-hand go-kart followed for Christmas at age six, accompanied by Anthony's promise to support the venture as long as Lewis worked hard at school. To finance racing expenses, Anthony took redundancy from an IT manager role and worked up to four jobs at once—including dishwasher, double glazing salesman, and putting up signs for estate agents—while serving as mechanic and manager. In 1995, ten-year-old Hamilton walked up to McLaren team principal Ron Dennis at the Autosport Awards, saying: \"Hi. I'm Lewis Hamilton. I won the British Championship and one day I want to be racing your cars.\" Dennis signed his autograph book with a note to call in nine years; Dennis called just three years later in 1998 to sign Hamilton to the McLaren-Mercedes Young Driver Programme.\n\nHamilton validated McLaren's faith through junior categories, claiming the European Karting Championship in 2000 alongside teammate Nico Rosberg and earning public praise from Michael Schumacher during an exhibition meeting in 2001. He captured the 2003 Formula Renault UK title with Manor Motorsport by winning 10 of 15 races, before collecting consecutive crowns in the 2005 Formula 3 Euro Series and the 2006 GP2 Series.\n\n## Silver Arrows dominance and the Schumacher record\n\nDennis gave Hamilton his Formula One debut with McLaren at the 2007 Australian Grand Prix alongside double world champion Fernando Alonso. Hamilton ended his rookie campaign with four Grand Prix wins and tied Alonso on 109 points, missing the title to Ferrari's Kimi Räikkönen by a single point. Twelve months later at Interlagos in 2008, Hamilton secured his maiden World Drivers' Championship with an overtake on the final lap of the Brazilian Grand Prix, becoming the youngest champion in Formula One history at that time.\n\nAfter six seasons and 21 wins with McLaren, Hamilton departed in 2013 to partner Rosberg at Mercedes. The introduction of V6 turbo-hybrid engines in 2014 unleashed an era of dominance: Hamilton and Rosberg won 51 of 59 races between 2014 and 2016. Hamilton clinched the 2014 and 2015 titles before losing a bitter intra-team duel to Rosberg in 2016. Following Rosberg's retirement, Hamilton erased mid-season deficits against Ferrari's Sebastian Vettel to capture back-to-back championships in 2017 and 2018. Further crowns followed in 2019 and 2020. At the 2020 Portuguese Grand Prix, Hamilton surpassed Schumacher's record of 91 victories, before equalling the German's mark of seven world titles weeks later in Turkey.\n\n## Adversity, Silverstone revival and the Ferrari switch\n\nIn 2021, Hamilton became the first driver to reach 100 pole positions and 100 race victories, concluding a ferocious championship battle against Max Verstappen as runner-up after a controversial safety-car restart at the Abu Dhabi Grand Prix. Ground-effect regulation changes left Mercedes off the pace, resulting in winless campaigns for Hamilton in 2022 and 2023.\n\nThe 945-day drought ended on 7 July 2024 at Silverstone. In changing wet-and-dry conditions, Hamilton took the lead and held off Verstappen and Lando Norris to win the British Grand Prix. It was his 104th career win and his record ninth victory at a single circuit, eclipsing Schumacher's venue record.\n\nBeyond track records, Hamilton established himself as a cultural figure: he was knighted by Queen Elizabeth II in 2020, named in Time magazine's 100 most influential people, and established Mission 44 to promote diversity in motorsport. In early 2024, Hamilton confirmed his move to Ferrari for the 2025 season, extending a historic career into his forties with the pursuit of an unprecedented eighth championship.",
+      "social_post": "106 Grand Prix wins, 105 pole positions, and seven world titles all trace back to an eight-year-old boy racing radio-controlled cars in Stevenage. Lewis Hamilton’s journey through junior karting, four jobs worked simultaneously by his father Anthony, and title duels against Fernando Alonso, Nico Rosberg, and Max Verstappen redefined modern motorsport. Now chasing glory in Ferrari red, where does Hamilton stand on your list of all-time sports legends? #LewisHamilton #F1 #ScuderiaFerrari"
+    },
+    "zh": {
+      "headline": "从斯蒂夫尼奇到七冠王：路易斯·汉密尔顿的传奇人生",
+      "seo_title": "汉密尔顿传记：从卡丁车少年到F1七冠王的传奇之路",
+      "subheadline": "父亲的倾力奉献、早年的逆境磨砺与106场大奖赛胜利，如何将F1历史首位黑人车手载入史册。",
+      "body_markdown": "路易斯·卡尔·戴维森·汉密尔顿爵士（Sir Lewis Carl Davidson Hamilton）以七座F1世界车手总冠军奖杯与迈克尔·舒马赫并列历史第一，并独享106次大奖赛分站冠军、105次杆位以及209次登台的历史纪录。从赫特福德郡一名年仅八岁的卡丁车初学者，到位列赛车运动殿堂之巅，他的赛车生涯跨越了整整四十年。这段历程饱含家庭的巨大牺牲、打破F1首位黑人车手壁垒的艰难求索，以及混动时代近乎不可思议的绝对统治。如今，身披法拉利战袍、合同至少签至2027赛季的汉密尔顿，依然在书写世界体坛最具史诗感的蜕变传奇。\n\n## 从斯蒂夫尼奇的泥泞卡丁到丹尼斯的签名本\n\n1985年1月7日，汉密尔顿出生于赫特福德郡的斯蒂夫尼奇。他成长于一个混血家庭，父亲安东尼·汉密尔顿（Anthony Hamilton）是非裔格林纳达人，母亲卡门·拉巴莱斯蒂尔（Carmen Larbalestier）是英国白人。两岁那年父母离异后，汉密尔顿一直跟随母亲及两位同母异父的姐姐萨曼莎（Samantha）、尼古拉（Nicola）生活，直到十二岁才搬去与父亲、继母琳达（Linda）以及患有脑瘫的同父异母弟弟尼古拉斯（Nicolas）同住。早年在俱乐部比赛中遭受种族主义辱骂，在学校也常被霸凌，迫使他五岁便开始修习空手道防身。在约翰·亨利·纽曼天主教学校就读期间，他还曾涉足板球，并与日后的英格兰国脚阿什利·扬（Ashley Young）同场踢足球，随后于2001年前往剑桥艺术与科学学院继续学业。\n\n汉密尔顿的竞速之路，始于五岁时父亲赠予的一辆遥控赛车。仅仅一年后，他便在全英BRCA锦标赛中与成年车手同台竞技并斩获亚军。六岁那年圣诞节，一台二手卡丁车成了他的新礼物，父亲安东尼承诺：只要他在学校刻苦读书，就全力支持他的赛车梦。为了筹措昂贵的参赛费用，安东尼辞去了IT经理的稳定职位，最多时一人兼做四份工——洗碗工、双层玻璃推销员、房地产中介指示牌搭建工，同时兼任儿子的机械师与经纪人。1995年，十岁的汉密尔顿在《赛车运动》（Autosport）年度颁奖典礼上径直走向迈凯伦领队罗恩·丹尼斯，直言道：“你好，我是路易斯·汉密尔顿。我拿了英国卡丁车冠军，未来的某一天，我要开上你的赛车。”丹尼斯在他的签名本上写下留言，让他九年后再打电话；但仅仅三年后的1998年，丹尼斯便主动打来电话，正式将他招入迈凯伦-梅赛德斯青训营。\n\n汉密尔顿在各级青年方程式中迅速证明了丹尼斯的眼光：2000年，他与队友尼科·罗斯伯格携手夺得欧洲卡丁车锦标赛冠军；2001年的一场表演赛中，更是赢得了迈克尔·舒马赫的公开称赞。2003年，他代表Manor车队在英国雷诺方程式锦标赛中以15战10胜的绝对统治力夺冠；随后又在2005年欧洲F3锦标赛和2006年GP2系列赛中相继加冕。\n\n## 银箭帝国的统治力与追平舒马赫神迹\n\n2007年澳大利亚大奖赛，丹尼斯安排汉密尔顿代表迈凯伦上演F1首秀，搭档两届世界冠军费尔南多·阿隆索。这位初出茅庐的新秀在其处子赛季一举轰下四场大奖赛胜利，最终积分达到109分与阿隆索并列，仅以1分之差遗憾惜败于法拉利车手基米·莱科宁。然而仅仅十二个月后，在2008年巴西大奖赛的英特拉格斯赛道，汉密尔顿在最后一圈完成绝杀超车，锁定个人首座车手世界冠军，成为当时F1历史上最年轻的总冠军得主。\n\n在迈凯伦效力六个赛季、斩获21胜后，汉密尔顿于2013年转投梅赛德斯车队，与老友罗斯伯格再度联手。2014年F1步入V6涡轮增压混合动力时代，银箭帝国开启了震古烁今的统治王朝：2014至2016年间，汉密尔顿与罗斯伯格在59场比赛中豪取51胜。汉密尔顿连续斩获2014和2015年车手总冠军，随后在2016年极其惨烈的队内搏杀中惜败给罗斯伯格。在罗斯伯格激流勇退后，汉密尔顿在2017和2018赛季多次在半程落后的被动局面下逆风翻盘，力克法拉利领军人物塞巴斯蒂安·维特尔，实现两连冠。此后，他于2019与2020赛季再下两城。2020年葡萄牙大奖赛，他打破了舒马赫保持的91场分站冠军纪录；数周后的土耳其大奖赛，他追平了德国车王七夺世界冠军的历史丰碑。\n\n## 逆境折戟、银石涅槃与红色救赎\n\n2021赛季，汉密尔顿成为F1历史上首位突破百个杆位与百场胜利的车手。在那场与马克斯·维斯塔潘贯穿全年的惨烈争夺中，阿布扎比大奖赛极具争议的安全车重启程序让他最终屈居年度亚军。随后地面效应规则的推行让梅赛德斯赛车跌入谷底，汉密尔顿在2022和2023赛季遭遇了职业生涯罕见的分站冠军荒。\n\n长达945天的冠军荒最终在2024年7月7日的银石赛道破冰。在雨晴难测的复杂天气下，汉密尔顿凭借无懈可击的策略与控车，成功挡住了维斯塔潘和兰多·诺里斯的步步紧逼，在主场赢下英国大奖赛。这是他职业生涯的第104胜，也是他在同一条赛道拿下的第9个分站冠军，一举改写了由舒马赫保持的单赛道胜场纪录。\n\n在赛道之外，汉密尔顿同样扮演着极具影响力的文化偶像角色：2020年他获英女王伊丽莎白二世册封为爵士，数次入选《时代》周刊全球百大最具影响力人物，并创立了“Mission 44”慈善基金会，致力于提升赛车界的多样性与包容度。2024年初，汉密尔顿正式宣布将于2025年加盟法拉利，将自己的传奇生涯延续至不惑之年，向那座前无古人的第八座世界冠军王座发起最后的冲锋。",
+      "social_post": "106场分站冠军、105个杆位、7座世界冠军奖杯——这一切的起点，不过是当年斯蒂夫尼奇手握遥控车的小男孩。从父亲身兼四职的倾力支撑，到与阿隆索、罗斯伯格、维斯塔潘的史诗对决，刘易斯·汉密尔顿改写了现代赛车历史。如今身披法拉利红战袍，在你心中，他能否称得上体坛历史最伟大的传奇？ #F1 #汉密尔顿 #法拉利车队 #赛车传奇"
+    },
+    "ru": {
+      "headline": "Из Стивениджа — к семи титулам: история жизни Льюиса Хэмилтона",
+      "seo_title": "Льюис Хэмилтон: биография семикратного чемпиона Формулы-1",
+      "subheadline": "Как отцовское самопожертвование, тяжелое детство и 106 побед на Гран-при вписали первого темнокожего пилота Формулы-1 в зал славы автоспорта.",
+      "body_markdown": "Сэр Льюис Карл Дэвидсон Хэмилтон делит с Михаэлем Шумахером абсолютный рекорд по числу титулов чемпиона мира в Формуле-1 — у обоих их по семь. Британцу принадлежат все главные исторические ориентиры «Королевских гонок»: 106 побед на Гран-при, 105 поул-позиций и 209 подиумов. Путь от восьмилетнего картингиста из Хартфордшира до самого титулованного гонщика в истории автоспорта занял сорок лет — путь, сотканный из семейных жертв, преодоления расовых предрассудков и беспрецедентного доминирования в гибридную эру. Сегодня, выступая за «Феррари» по контракту минимум до конца 2027 года, Хэмилтон остается героем одной из самых впечатляющих историй успеха в мировом спорте.\n\n## От картинга в Стивенидже до записной книжки Денниса\n\nХэмилтон родился 7 января 1985 года в городке Стивенидж (графство Хартфордшир) в межрасовой семье: его отец Энтони Хэмилтон — выходец из Гренады, а мать Кармен Ларбалестьер — белая британка. Родители развелись, когда мальчику было два года. До двенадцати лет Льюис жил с матерью и старшими единоутробными сестрами Самантой и Николой, а затем переехал к отцу, мачехе Линде и единокровному брату Николасу. Столкнувшись с расистскими оскорблениями на первых детских соревнованиях и буллингом в школе, Хэмилтон в пять лет пошел на карате ради самообороны. В школе имени Джона Генри Ньюмана он играл в крикет и выступал в футбольной команде вместе с будущим игроком сборной Англии Эшли Янгом, а в 2001 году продолжил образование в Кембриджском колледже искусств и наук (Cambridge Arts and Sciences).\n\nТяга к скорости проявилась у Льюиса в пять лет, когда отец купил ему радиоуправляемую машинку. Уже через год мальчик занял второе место на взрослом чемпионате Великобритании по версии BRCA. На Рождество в шесть лет отец подарил ему подержанный карт, поставив условие: полная поддержка гонок в обмен на хорошую учебу. Чтобы покрывать неподъемные расходы на трассе, Энтони ушел с должности IT-менеджера и работал на четырех работах одновременно: мыл посуду, продавал стеклопакеты, устанавливал рекламные щиты агентств недвижимости, попутно выступая механиком и менеджером сына. В 1995 году на церемонии Autosport Awards десятилетний Льюис подошел к боссу «Макларена» Рону Деннису: «Здравствуйте. Я Льюис Хэмилтон. Я выиграл чемпионат Великобритании и однажды хочу выступать на ваших машинах». Деннис оставил автограф в его блокноте с припиской: «Позвони мне через девять лет». Но набрал номер юного дарования всего три года спустя, в 1998-м, подписав контракт по молодежной программе McLaren-Mercedes.\n\nХэмилтон сполна оправдал авансы: в 2000 году вместе с напарником Нико Росбергом он выиграл чемпионат Европы по картингу, а в 2001-м заслужил публичную похвалу от самого Михаэля Шумахера на показательных заездах. В 2003 году в составе Manor Motorsport Льюис завоевал титул в британской Формуле-Рено (10 побед в 15 гонках), после чего последовательно выиграл Евросерию Формулы-3 в 2005-м и серию GP2 в 2006-м.\n\n## Доминирование «Серебряных стрел» и рекорд Шумахера\n\nДеннис доверил Хэмилтону боевой кокпит «Макларена» на Гран-при Австралии 2007 года — его партнером стал двукратный чемпион мира Фернандо Алонсо. В дебютном сезоне новичок сенсационно выиграл четыре гонки и набрал 109 очков, сравнявшись с Алонсо и уступив титул пилоту «Феррари» Кими Райкконену всего одно очко. Спустя год на «Интерлагосе» Хэмилтон совершил исторический обгон в последнем повороте финального круга Гран-при Бразилии и завоевал свой первый чемпионский титул, став на тот момент самым молодым чемпионом в истории Формулы-1.\n\nПроведя в «Макларене» шесть сезонов и одержав 21 победу, в 2013 году Хэмилтон решился на переход в «Мерседес» к Росбергу. Переход на 1,6-литровые турбогибридные моторы V6 в 2014 году положил начало тотальной гегемонии: с 2014 по 2016 год Хэмилтон и Росберг выиграли 51 гонку из 59. Взяв титулы в 2014 и 2015 годах, Льюис уступил напарнику в ожесточенной междоусобице 2016-го. После внезапного ухода Росберга из спорта Хэмилтон дважды отыгрывал отставание от Себастьяна Феттеля на «Феррари», завоевав корону в 2017 и 2018 годах, а затем закрепил успех трофеями 2019 и 2020 годов. На Гран-при Португалии 2020 года Льюис превзошел казавшийся вечным рекорд Шумахера (91 победа), а спустя несколько недель в Турции сравнялся с Красным Бароном по числу чемпионских титулов.\n\n## Спад, триумф в Сильверстоуне и вызов в Маранелло\n\nВ сезоне-2021 Хэмилтон стал первым в истории гонщиком, покорившим рубежи в 100 поулов и 100 побед. Тот драматичный чемпионат закончился для него вторым местом в споре с Максом Ферстаппеном после скандального рестарта за машиной безопасности на Гран-при Абу-Даби. Смена технического регламента и граунд-эффект отбросили «Мерседес» назад — сезоны 2022 и 2023 годов Льюис впервые в карьере завершил без единой победы.\n\nСерия без побед, затянувшаяся на 945 дней, оборвалась 7 июля 2024 года в Сильверстоуне. В переменчивых погодных условиях Хэмилтон перехватил лидерство и сдержал натиск Ферстаппена и Ландо Норриса, выиграв домашний Гран-при Великобритании. Это была его 104-я победа в карьере и рекордная девятая на одной трассе, что позволило ему превзойти еще одно достижение Шумахера.\n\nПомимо спорта, Хэмилтон стал глобальной культурной фигурой: в 2020 году королева Елизавета II посвятила его в рыцари, журнал Time включил его в сотню самых влиятельных людей мира, а основанный им фонд Mission 44 борется за инклюзивность и разнообразие в автоспорте. В начале 2024 года Хэмилтон ошеломил мир объявлением о переходе в «Феррари» с сезона-2025. Ему уже за сорок, но легендарная карьера продолжается — ради долгожданного, исторического восьмого титула.",
+      "social_post": "106 побед, 105 поулов и 7 чемпионских титулов берут начало в Стивенидже, где восьмилетний мальчик гонял радиоуправляемую машинку. История Льюиса Хэмилтона — от четырех работ отца до эпохальных дуэлей с Алонсо, Росбергом и Ферстаппеном — навсегда изменила мировой автоспорт. Теперь он в красном комбинезоне «Феррари». Какое место Хэмилтон занимает в вашем списке величайших легенд спорта? #Формула1 #Хэмилтон #Ф1 #Ferrari"
+    },
+    "region": "global",
+    "images": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Ron_Dennis_2016_Goodwood_Festival_of_Speed.jpg/1280px-Ron_Dennis_2016_Goodwood_Festival_of_Speed.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Ron_Dennis_2016_Goodwood_Festival_of_Speed.jpg",
+        "artist": "Matthew Lamb",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "description": "Goodwood Festival of Speed - 2016 Goodwood House England Sunday 26th June 2016",
+        "width": 1200,
+        "height": 1793,
+        "year": 2016,
+        "subject": "Ron Dennis",
+        "asked": "Ron Dennis",
+        "page_title": "Ron Dennis",
+        "check": {
+          "v": 2,
+          "key": "https://commons.wikimedia.org/wiki/file:ron_dennis_2016_goodwood_festival_of_speed.jpg|Ron Dennis",
+          "verdict": "ok",
+          "flags": [],
+          "shows": "Ron Dennis smiling at an outdoor event",
+          "reason": "The photo clearly shows former McLaren team principal Ron Dennis, who played a key role in Lewis Hamilton's career.",
+          "by": "ai"
+        }
+      }
+    ],
+    "standards": [
+      {
+        "level": "BLOCK",
+        "area": "photos",
+        "msg": "Only 1 picture(s). Rule: at least 2 relevant pictures (people in the story, venue, match card). Add free photos in photos.yaml, or use publish-anyway if no free photo exists"
+      },
+      {
+        "level": "INFO",
+        "area": "facts",
+        "msg": "Strong claim 'debut': confirm it in a source before publishing"
+      },
+      {
+        "level": "INFO",
+        "area": "facts",
+        "msg": "Verify: Hamilton's contract with Ferrari signed for 2025 and lasting until at least the end of 2027."
+      },
+      {
+        "level": "INFO",
+        "area": "sources",
+        "msg": "2 weaker source(s) (blog/social). Do not rely on them alone"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-29-news-f7e5e6",
+    "slug": "baysangur-susurkaev-withdraws-from-ufc-335-bout-against-dami",
+    "date": "2026-11-29",
+    "created": "2026-11-29T15:40:58+07:00",
+    "type": "news",
+    "status": "draft",
+    "model": "gemini-3.8-flash",
+    "sport": "combat",
+    "tags": [
+      "UFC",
+      "MMA",
+      "Baysangur Susurkaev",
+      "Damian Pinas",
+      "UFC 335"
+    ],
+    "athletes": [
+      "Baysangur Susurkaev",
+      "Damian Pinas"
+    ],
+    "image_subjects": [
+      "Damian Pinas",
+      "T-Mobile Arena",
+      "UFC 335",
+      "Dana White"
+    ],
+    "match": null,
+    "fight": null,
+    "facts_to_verify": [],
+    "sources": [
+      {
+        "title": "Советский спорт: Россиянин Сусуркаев снялся с боя против Пинаса на UFC 335",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTVlwU2pKUVhoYzBjVzJCV1hON1NlSmlWU1B5bHBST3piekZ2T0QzVm9aSkxFWkpsWmc2UzI4bmhJZGxoR1diVi00bGZKakZRdmpGOG9YZFcxbXZrNE9TdElqN0loeko5OEJqMVFBSW96U3hnWHFkWm5kQXh1WjZnanNDOVpfSkxmNHQ5YmtuVjhnVEctd0NxQ0Rn?oc=5"
+      },
+      {
+        "title": "vRINGe: Сусуркаев выбыл из UFC 335: бой с Пинасом сорвала травма",
+        "url": "https://vringe.com/mma/news/182885-susurkaev-vybyl-iz-ufc-335-boy-s-pinasom-sorvala-travma.htm"
+      },
+      {
+        "title": "Sherdog: Khamzat Chimaev's undefeated teammate reportedly lands UFC 335 fight",
+        "url": "https://www.sherdog.com/news/news/Khamzat-Chimaevs-undefeated-teammate-reportedly-lands-UFC-335-fight-195973"
+      },
+      {
+        "title": "sherdog.com",
+        "url": "https://www.sherdog.com/news/news/Khamzat-Chimaevs-undefeated-teammate-reportedly-lands-UFC-335-fight-203498"
+      },
+      {
+        "title": "limapagi.id",
+        "url": "https://www.limapagi.id/en/susurkaev-withdraws-ufc-335"
+      },
+      {
+        "title": "vringe.com",
+        "url": "https://vringe.com/mma/news/205462-susurkaev-vybyl-iz-ufc-335.htm"
+      },
+      {
+        "title": "allboxing.ru",
+        "url": "https://allboxing.ru/news/20261129-1413/susurkaev-snyalsya-s-boya-na-ufc-335-iz-za-travmy"
+      },
+      {
+        "title": "vringe.com",
+        "url": "https://vringe.com/mma/news/205449-baysangur-susurkaev-12-0.htm"
+      },
+      {
+        "title": "agentmma.com",
+        "url": "https://agentmma.com/news/93447-reports-say-baisangur-susurkaev-has-pulled-out-of-his-fight-with-damian-pinas"
+      },
+      {
+        "title": "ufc.com",
+        "url": "https://www.ufc.com/athlete/baisangur-susurkaev"
+      },
+      {
+        "title": "vk.ru",
+        "url": "https://m.vk.ru/wall-7837366_234027"
+      },
+      {
+        "title": "wikipedia.org",
+        "url": "https://en.wikipedia.org/wiki/UFC_335"
+      },
+      {
+        "title": "Allboxing: Сусуркаев снялся с боя на UFC 335 из-за травмы",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbkZpdmN6bUI4b0ZaQmJjcEJReENtMktuamE2eUNuOW03T3dQS2ZGTlFmWnZMWFM3V1YwcTUtX0pOUGJJZUoyYnpRaFNkc29zVEE0U0J1NkZCeDdHakl4Sm1YRG9BV2MxV0c5akRKZk9qRkJfdm53X1pkbFRCUzNCWnZpdlU5eUE4aTJLR3hoZEhsVzg?oc=5"
+      },
+      {
+        "title": "legalbet.ru: Сусуркаев сломал ногу и снялся с боя против Пинаса на UFC 335",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOenQ1US1hcldha1VaWDBWVEp0RGNQVDlOUWdGXzBtbklhb0QzcGFjZTlTQm11TTBqT1lzb3J0c0cxbU82cTRwVmZPVWFHb0NsdUdsUllfS2pnUkxkeGVFd1N4akJLdG1iamNqTXFOMTVoajBKNjIzckRIYmxsQVJsT2o4eENxV3VkRzhGU1B4QzRnMWtPVzNz?oc=5"
+      },
+      {
+        "title": "Meta MMA: Сусуркаев снялся с боя против Пинаса на турнире UFC 335",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWEtIOFJNQkRfVnBTRFNlTkhLZE9xMXU2X296Y28xNkdOZnkzcnp0dVNfdTBTZHk3T19QRzdORlcxR1JXQTZPV0dUNGpUc2hwTmdCLV92SHhxYWY4LUJQWWdyVmU4ekJhd2NycjN4Z3lkelplbmNfNzhwY1l3R1c2NXJkQzVrVVFSdndGVmRXQkpEZXVVVTFGb2xlbjR4OHM?oc=5"
+      },
+      {
+        "title": "vRINGe.com: Байсангур Сусуркаев снялся с боя с Дэмианом Пинасом на UFC 335 из-за травмы",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE81VHl2clR2ckVtSUhfR1g5U0ZUWmhtNnEyY1JQVHZqaXBhZTFrRk84OE4wNDhpVzI3RVhzWUlBY0ZhWTc2TUR3NTV1REpJZlg2Nngyc00wbWRhUDVPeE1ST2dsWDMxRWctMXhQLS1NLVUzOEk?oc=5"
+      },
+      {
+        "title": "https://www.championat.ru/: Байсангур Сусуркаев сообщил о снятии с боя против Пинаса на UFC 335 из-за перелома ноги",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONENIbk05U2lsemZkOWg2a0RiMjBqZjdGN1ZDdVFTbnFOS3huMWNLQThZVHppZFhWdmdOS1k5Q0dMUTVVT3FQV3pPdWpvamkzQndVaU4wWFJlSGZFN1N2d3NfVEZJSG5mQXdwRFRTazg2ZTFpY3pDR0JieUlYenJKc1VwU0dhWDhiMVhjSE9KQ0ItWkJQbGJoTk55VWtfWWxxb3RYYk1hZVJuWjR3QkM2VlNPeV82OURtOWhBRFNoSk9NWG1XS201dzJXbw?oc=5"
+      }
+    ],
+    "published_to": [],
+    "originality": {
+      "overlap": 0.0,
+      "longest": 0,
+      "phrases": []
+    },
+    "grounded": true,
+    "en": {
+      "headline": "Baysangur Susurkaev Withdraws From UFC 335 Bout Against Damian Pinas With Broken Foot",
+      "seo_title": "Susurkaev Out of UFC 335 Fight With Damian Pinas",
+      "subheadline": "The undefeated 12-0 middleweight broke his foot in sparring after cutting 11 kilograms, leaving Pinas without an opponent two weeks before Las Vegas.",
+      "body_markdown": "## Training injury sidelines the Chechen middleweight\n\nUndefeated Russian middleweight Baysangur Susurkaev has withdrawn from his scheduled December 12 bout against Damian Pinas at UFC 335 in Las Vegas after suffering a broken foot during training.\n\nThe 25-year-old prospect announced the injury on his social media accounts on Sunday, November 29, confirming he sustained the fracture in sparring the previous Saturday. Susurkaev stated that he had already shed more than 11 kilograms in preparation for the 185-pound contest before the injury occurred.\n\n\"Sometimes things don’t go according to plan,\" Susurkaev wrote on Instagram. \"I did everything I could, but sometimes injuries are part of the sport. This is not the end, but only a temporary setback. I will return. I never back down from a fight. But sometimes the fight you must win is the battle with your own injuries. I will recover, come back, and finish what I started.\"\n\nSusurkaev added an apology to UFC chief executive Dana White, matchmaker Mick Maynard, and his scheduled opponent.\n\n## Bitter feud halted ahead of T-Mobile Arena\n\nThe matchup at T-Mobile Arena had been framed as a collision between two of the middleweight division's most prolific finishers. Susurkaev holds an unblemished professional record of 12 wins, nine by knockout and two by submission. He entered the promotion through Dana White's Contender Series in August 2025 before earning stoppage wins over Eric Nolan, Eric McConico, and Djorden Santos.\n\nPinas, a 24-year-old Suriname-born striker nicknamed \"The Baba Yaga,\" is 11-1 professionally and 3-0 inside the Octagon. All 11 of his professional victories have come by finish. During 2026, Pinas secured three consecutive first-round stoppage wins, defeating Wesley Schultz in February, Cesar Almeida in July, and Andrey Pulyaev in October.\n\nThe two competitors had engaged in an extended public feud on social media following Pinas's summer victory. After reports of the injury emerged on Saturday night, Pinas posted to X to express frustration over the cancellation.\n\n## Second autumn withdrawal forces card reshuffle\n\nThe setback marks Susurkaev's second withdrawal in two months. The Grozny-born fighter was previously scheduled to face Donte Johnson at UFC 334 in November before pulling out due to an undisclosed injury.\n\nUFC 335 represents the promotion's final numbered event of 2026, headlined by a lightweight bout between Charles Oliveira and Diego Lopes, alongside a heavyweight clash featuring Alex Pereira and Sergei Pavlovich. UFC matchmakers have not announced whether Pinas will receive a short-notice replacement for the December 12 event or be held back for a future card.",
+      "social_post": "23 combined professional wins and 22 stoppage finishes were lined up for Las Vegas, but the middleweight clash is off. Baysangur Susurkaev (12-0) has withdrawn from his UFC 335 bout against Damian Pinas (11-1) at T-Mobile Arena after breaking his foot in sparring. Susurkaev had already cut 11 kilograms before the fracture ended his camp. Should the UFC find a short-notice replacement for Pinas on December 12, or rebook the fight for early 2027? Let us know in the comments. #UFC #UFC335 #MMA #CombatSports"
+    },
+    "zh": {
+      "headline": "因实战遭遇脚部骨折，拜桑古尔·苏苏尔卡耶夫退出UFC 335对阵达米安·皮纳斯的较量",
+      "seo_title": "苏苏尔卡耶夫脚部骨折退出UFC 335无缘战皮纳斯",
+      "subheadline": "这位12战全胜的中量级超新星在减掉11公斤后实战骨折，距拉斯维加斯大赛仅剩两周，皮纳斯陷入无对手可打的困境。",
+      "body_markdown": "## 备战实战突遭伤病，车臣中量级新星憾别擂台\n\n俄罗斯不败中量级悍将拜桑古尔·苏苏尔卡耶夫（Baysangur Susurkaev）因在训练中遭遇脚部骨折，已正式退出原定于12月12日在拉斯维加斯举行的UFC 335，他原本将在该场比赛中迎战达米安·皮纳斯（Damian Pinas）。\n\n这位25岁的新星于11月29日周日在个人社交媒体上公布了这一伤情，确认自己在前一天（周六）的实战对抗中发生骨折。苏苏尔卡耶夫表示，在骨折发生前，为了备战这场185磅中量级对决，自己已经艰难减掉了超过11公斤的体重。\n\n「有时事情就是无法按照计划进行，」苏苏尔卡耶夫在Instagram上写道，「我已经倾尽所能，但伤病有时就是这项运动的一部分。这不是终点，只是一次暂时的挫折。我一定会回来的。我从未在任何战斗前退缩过。但有时，你必须去赢下的战役，是与伤病本身的较量。我会彻底康复、强势归来，去完成我未竟的事业。」\n\n苏苏尔卡耶夫随后还向UFC首席执行官白大拿（Dana White）、赛事配对师米克·梅纳德（Mick Maynard）以及原定对手皮纳斯表达了歉意。\n\n## 宿怨碰撞被迫搁浅，T-Mobile竞技场大战失约\n\n这场在T-Mobile竞技场上演的对决，原本被视为中量级两位最恐怖「终结大师」之间的火星撞地球。苏苏尔卡耶夫目前保持着12战全胜的职业战绩，其中包含9次KO和2次降服。他在2025年8月通过白大拿挑战者系列赛（DWCS）杀入八角笼，随后相继终结埃里克·诺兰（Eric Nolan）、埃里克·麦考尼科（Eric McConico）和乔登·桑托斯（Djorden Santos）。\n\n而24岁、出生于苏里南的打击系高手皮纳斯绰号「芭芭雅嘎」（The Baba Yaga），职业战绩11胜1负，八角笼内保持3战全胜。值得一提的是，他职业生涯的全部11场胜利均以终结方式拿下。在整个2026年，皮纳斯状态火热，打出了一波连续首回合终结的三连胜：2月击败韦斯利·舒尔茨（Wesley Schultz），7月搞定塞萨尔·阿尔梅达（Cesar Almeida），10月终结安德烈·普利亚耶夫（Andrey Pulyaev）。\n\n自皮纳斯夏季取胜以来，两人就在社交媒体上爆发了旷日持久的口水战。伤病消息于周六晚曝光后，皮纳斯第一时间在X平台发文，对比赛泡汤表达了极大的沮丧与不满。\n\n## 两个月内两度因伤退赛，年终压轴大牌阵脚生变\n\n这次伤退也是苏苏尔卡耶夫在短短两个月内第二次无缘比赛。这位出生于格罗兹尼的拳手原定于今年11月在UFC 334出战唐特·约翰逊（Donte Johnson），但赛前因未公开伤病宣布退赛。\n\nUFC 335是该联盟2026年的最后一场数字主赛，头条主赛由查尔斯·奥利维拉（Charles Oliveira）对阵迭戈·洛佩斯（Diego Lopes）的轻量级大战领衔，联合主赛则是亚历克斯·佩雷拉（Alex Pereira）与谢尔盖·帕夫洛维奇（Sergei Pavlovich）的重量级对撞。目前UFC官方尚未透露是否会在12月12日之前为皮纳斯安排紧急替补，还是直接将比赛推迟至后续赛事。",
+      "social_post": "合计23场职业胜利、22次终结！原本定于拉斯维加斯上演的中量级终结者对决突遭变故。拜桑古尔·苏苏尔卡耶夫（12-0）在实战中脚部骨折，正式退出UFC 335与达米安·皮纳斯（11-1）的火线碰撞。在骨折前，苏苏尔卡耶夫已经苦减11公斤！你认为UFC应该为皮纳斯紧急寻找替补，还是将这场恶战推迟到2027年初？欢迎在评论区聊聊！ #UFC #UFC335 #综合格斗 #MMA"
+    },
+    "ru": {
+      "headline": "Байсангур Сусуркаев сломал ногу и снялся с боя против Дамиана Пинаса на UFC 335",
+      "seo_title": "Сусуркаев — Пинас: Байсангур сломал ногу и снялся с UFC 335",
+      "subheadline": "Непобежденный средневес с рекордом 12-0 сломал ногу в спарринге после сгонки 11 килограммов — Пинас остался без соперника за две недели до турнира в Лас-Вегасе.",
+      "body_markdown": "## Травма на тренировке выбила чеченского средневеса из строя\n\nНепобежденный российский средневес Байсангур Сусуркаев был вынужден сняться с поединка против Дамиана Пинаса (Damian Pinas), запланированного на 12 декабря в рамках турнира UFC 335 в Лас-Вегасе. Причиной стал перелом ноги, полученный во время тренировочного процесса.\n\n25-летний проспект сообщил о травме в социальных сетях в воскресенье, 29 ноября, уточнив, что перелом произошел в спарринге в субботу. Сусуркаев также отметил, что в рамках подготовки к лимиту средней весовой категории (до 84 кг / 185 фунтов) он уже успел согнать более 11 килограммов до того, как случилась травма.\n\n«Иногда все идет не по плану, — написал Сусуркаев в Instagram. — Я сделал все, что мог, но травмы — это часть спорта. Это не конец, а лишь временная преграда. Я вернусь. Я никогда не бегал от боев. Но порой главная битва, которую нужно выиграть, — это сражение с собственными травмами. Я восстановлюсь, вернусь и закончу начатое».\n\nСусуркаев также принес извинения генеральному директору UFC Дане Уайту, матчмейкеру Мику Мейнарду и своему сопернику.\n\n## Жаркий конфликт остался без развязки на «Ти-Мобайл Арене»\n\nПротивостояние на арене «Ти-Мобайл» (T-Mobile Arena) позиционировалось как столкновение двух самых беспощадных финишеров дивизиона. В активе Сусуркаева идеальный рекорд 12-0: девять побед нокаутом и две сабмишеном. Он пробился в промоушен через Претендентскую серию Даны Уайта (DWCS) в августе 2025 года, после чего досрочно победил Эрика Нолана (Eric Nolan), Эрика Макконико (Eric McConico) и Джордена Сантоса (Djorden Santos).\n\n24-летний уроженец Суринама Пинас по прозвищу Баба-яга подошел к поединку с рекордом 11-1 (3-0 в UFC). Все 11 профессиональных побед он одержал досрочно. В течение 2026 года Пинас оформил три победы нокаутом подряд уже в первых раундах: в феврале над Уэсли Шульцем (Wesley Schultz), в июле над Сезаром Алмейдой (Cesar Almeida) и в октябре над Андреем Пуляевым.\n\nПосле июльской победы Пинаса бойцы вели ожесточенную перепалку в соцсетях. Когда в субботу вечером появились первые сообщения о травме россиянина, Пинас опубликовал пост в X, выразив крайнее разочарование отменой боя.\n\n## Вторая отмена за осень вынуждает матчмейкеров менять кард\n\nДля уроженца Грозного это уже второй срыв боя за последние два месяца. Ранее Сусуркаев должен был встретиться с Донте Джонсоном (Donte Johnson) на турнире UFC 334 в ноябре, однако снялся из-за нераскрытой травмы.\n\nUFC 335 станет заключительным номерным турниром промоушена в 2026 году. Главным событием вечера станет бой в легком весе между Чарльзом Оливейрой и Диего Лопесом, а во втором по значимости поединке в тяжелом весе сойдутся Алекс Перейра и Сергей Павлович. Руководство UFC пока не объявило, выйдет ли кто-то на коротком уведомлении против Пинаса 12 декабря или же суринамца перенесут на один из следующих турниров.",
+      "social_post": "23 победы на двоих и 22 досрочных финиша — бой мечты в среднем весе сорвался за две недели до турнира. Байсангур Сусуркаев (12-0) сломал ногу в спарринге и не выйдет на бой против Дамиана Пинаса (11-1) на UFC 335. Чеченский проспект успел согнать 11 кг, но травма поставила крест на лагере. Стоит ли UFC искать замену на 12 декабря или перенести эту рубку на начало 2027 года? Пишите в комментариях! #UFC #UFC335 #ММА #Единоборства"
+    },
+    "region": "russia",
+    "images": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/T_Mobile_Arena_The_Strip_Las_Vegas_%2829798246202%29.jpg/1280px-T_Mobile_Arena_The_Strip_Las_Vegas_%2829798246202%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg",
+        "artist": "Tomás Del Coro from Las Vegas, Nevada, USA",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "description": "TDelCoro September 24, 2016",
+        "width": 1200,
+        "height": 657,
+        "year": 2016,
+        "subject": "T-Mobile Arena",
+        "asked": "T-Mobile Arena",
+        "page_title": "T-Mobile Arena",
+        "check": {
+          "v": 2,
+          "key": "https://commons.wikimedia.org/wiki/file:t_mobile_arena_the_strip_las_vegas_(29798246202).jpg|T-Mobile Arena",
+          "verdict": "ok",
+          "flags": [],
+          "shows": "exterior of T-Mobile Arena in Las Vegas",
+          "reason": "The image clearly shows T-Mobile Arena with visible signage, correctly matching the caption.",
+          "by": "ai"
+        }
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Ilham_Aliyev_received_Dana_White%2C_June_2025_%283x4_cropped_and_rotated_on_White%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File:Ilham_Aliyev_received_Dana_White,_June_2025_(3x4_cropped_and_rotated_on_White).jpg",
+        "artist": "Press Service of the President of the Republic of Azerbaijan",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "description": "Ilham Aliyev received Dana White, President of the Ultimate Fighting Championship (UFC)",
+        "width": 1200,
+        "height": 1600,
+        "year": 2025,
+        "subject": "Dana White",
+        "asked": "Dana White",
+        "page_title": "Dana White",
+        "check": {
+          "v": 2,
+          "key": "https://commons.wikimedia.org/wiki/file:ilham_aliyev_received_dana_white,_june_2025_(3x4_cropped_and_rotated_on_white).jpg|Dana White",
+          "verdict": "ok",
+          "flags": [
+            "file looks like a non-sport scene (received)"
+          ],
+          "shows": "Dana White smiling in a black jacket",
+          "reason": "The photo clearly depicts UFC president/CEO Dana White as captioned.",
+          "by": "ai"
+        }
+      }
+    ],
+    "standards": [
+      {
+        "level": "WARN",
+        "area": "photos",
+        "msg": "Cover photo is from 2016. Use the most recent free photo available (for example the latest title celebration), even if it is not from this event"
+      },
+      {
+        "level": "INFO",
+        "area": "facts",
+        "msg": "Strong claim 'undefeated': confirm it in a source before publishing"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-29-news-bbce83",
+    "slug": "china-open-mixed-team-world-cup-defense-with-8-1-rout-of-bra",
+    "date": "2026-11-29",
+    "created": "2026-11-29T15:39:25+07:00",
+    "type": "news",
+    "status": "draft",
+    "model": "gemini-3.8-flash",
+    "sport": "Table Tennis",
+    "tags": [
+      "Table Tennis",
+      "ITTF Mixed Team World Cup",
+      "China",
+      "Brazil",
+      "Wang Chuqin",
+      "Sun Yingsha",
+      "Chengdu"
+    ],
+    "athletes": [
+      "Wang Chuqin",
+      "Sun Yingsha",
+      "Lin Shidong",
+      "Kuai Man",
+      "Guilherme Teodoro",
+      "Giulia Takahashi",
+      "Leonardo Iizuka",
+      "Laura Watanabe"
+    ],
+    "image_subjects": [
+      "Wang Chuqin",
+      "Sun Yingsha",
+      "Lin Shidong",
+      "Kuai Man"
+    ],
+    "match": {
+      "competition": "ITTF Mixed Team World Cup",
+      "date": "29 November 2026",
+      "home": "China",
+      "away": "Brazil",
+      "home_score": 8,
+      "away_score": 1,
+      "home_scorers": [],
+      "away_scorers": [],
+      "note": "China reach eight-game victory threshold in Group 1"
+    },
+    "fight": null,
+    "facts_to_verify": [],
+    "sources": [
+      {
+        "title": "乒乓球——混合团体世界杯小组赛：中国队胜巴西队",
+        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5lUWJEb2lZS3VNRExpSEtkZXlfMTVVb1ZMZ2dKSER1SWprM0tsVGZObERhZWdoV2VObmJKZGN4QVFpQ1ZJa1NvYg?oc=5"
+      },
+      {
+        "title": "Everything you need to know: ITTF Mixed Team World Cup Chengdu 2026",
+        "url": "https://www.ittf.com"
+      },
+      {
+        "title": "Sohu: （体育）乒乓球——混合团体世界杯小组赛：中国队胜巴西队",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQY25nVEFMZEs0RU5XSlhtTWRLdjhjeV91S0w4VEdtSkU1SnNCQzZTaFF3RmtHVjhIV0swOGx4b3RoYW1FVTlLUnNrRkxlQzlfYms3OHVLWTRmb1gzc051MEQyWUx5Z0s0a1R1SjMxVlBieXBVa2FpOHhBUGRwZnA4QkJJMHlfR2hzeUF3?oc=5"
+      }
+    ],
+    "published_to": [],
+    "originality": {
+      "overlap": 0.0,
+      "longest": 0,
+      "phrases": []
+    },
+    "grounded": true,
+    "en": {
+      "headline": "China Open Mixed Team World Cup Defense With 8-1 Rout of Brazil",
+      "seo_title": "China 8-1 Brazil: ITTF Mixed Team World Cup opener",
+      "subheadline": "Wang Chuqin and Sun Yingsha record straight-game singles wins in Chengdu after an opening mixed doubles battle.",
+      "body_markdown": "Defending champions China launched their campaign at the 2026 ITTF Mixed Team World Cup with an 8-1 victory over Brazil on Sunday, 29 November 2026, at the Chengdu High-Tech Zone Center Gymnasium in Sichuan Province. The host nation required only three matches to reach the eight individual game wins needed to seal the Group 1 round-robin tie.\n\n## Early battle in mixed doubles\n\nThe opening mixed doubles rubber pitted Lin Shidong and Kuai Man against Brazil's Guilherme Teodoro and Giulia Takahashi. Lin and Kuai captured a tight opening game 11-9 before the Brazilian tandem responded with aggressive counter-hitting to claim the second 13-11. The Chinese pair steadied in the deciding third game, controlling the table to finish 11-4 and give China an initial 2-1 lead in the overall contest.\n\n## Clean sweeps for Wang and Sun\n\nMen's singles world number one Wang Chuqin extended China's advantage against Leonardo Iizuka. Wang neutralised Iizuka's service variations to secure the opening two games by identical 11-7 margins. In the third, Wang built an early 9-1 lead before closing out an 11-4 victory to seal a 3-0 sweep.\n\n\"Everything is going well,\" Wang said after his match. \"I feel my competitive spirit and desire to play are gradually returning.\"\n\nSun Yingsha then delivered the decisive points in women's singles against Laura Watanabe. The top-ranked woman conceded only six points across the first two games, posting consecutive 11-3 scores. Watanabe called a tactical timeout in the third, but Sun held firm to win 11-4, completing a 3-0 sweep that pushed China over the required eight-game threshold.\n\n\"We are a team,\" Sun said post-match. \"No matter what the score is, whether a game is dropped or an unexpected situation occurs, it is completely normal. We are a collective and must stay united and give everything.\"\n\n## Chasing a fourth consecutive title\n\nChina enter Chengdu seeking a fourth straight title in the event, having lifted the Guoliang-Sörling Trophy in 2023, 2024, and 2025. The 2026 tournament features an expanded 20-team roster competing for a $900,000 overall prize pool, including $205,000 for the winners. Brazil competed without their highest-ranked player, world top-10 competitor Hugo Calderano.\n\nThe tournament holds added long-term significance with the mixed team discipline scheduled to make its official Olympic debut at the Los Angeles 2028 Summer Games. China share Group 1 with South Korea, France, Sweden, Hong Kong, India, Singapore, Croatia, and Great Britain. The hosts will continue their group schedule aiming for a top-two finish to secure a direct semifinal berth.",
+      "social_post": "8 games won out of 9: China opened their 2026 ITTF Mixed Team World Cup title defense in Chengdu with an emphatic 8-1 win over Brazil on Sunday. Lin Shidong, Kuai Man, Wang Chuqin, and Sun Yingsha dropped just one frame across three fixtures at the High-Tech Zone Center Gymnasium. With mixed team table tennis heading to the Los Angeles 2028 Olympics, can any nation challenge the three-time champions this week? Share your thoughts below! #TableTennis #ITTFMixedTeamWorldCup #ChinaTableTennis"
+    },
+    "zh": {
+      "headline": "成都混团世界杯卫冕首战，中国队8-1轻取巴西迎开门红",
+      "seo_title": "中国8-1巴西：国乒混团世界杯开门红",
+      "subheadline": "林诗栋/蒯曼混双先失一局后稳住阵脚，王楚钦、孙颖莎单打均直落三局锁定胜局。",
+      "body_markdown": "2026年11月29日周日，在四川省成都市高新体育中心，卫冕冠军中国队在2026年国际乒联混合团体世界杯首轮较量中，以总比分8-1大胜巴西队，顺利开启卫冕征程。根据八局胜制规则，东道主仅耗时三盘便拿满所需的8个胜局，轻松拿下第1组循环赛的开门红。\n\n## 混双先拔头筹，略遇波折\n\n首盘混双较量，国乒派出年轻组合林诗栋/蒯曼迎战巴西搭档吉列尔梅·特奥多罗（Guilherme Teodoro）与朱莉娅·高桥（Giulia Takahashi）。首局林诗栋/蒯曼在胶着战况中以11-9险胜，次局巴西组合加强反手相持与搏杀，以13-11扳回一城。决胜局国乒组合迅速调整节奏，通过前三板牢牢掌控台面，以11-4利落收官，帮助中国队在大比分上以2-1抢得先机。\n\n## 单打渐入佳境：王楚钦、孙颖莎横扫对手\n\n第二盘男单比赛，现世界排名第一的王楚钦登场对阵莱昂纳多·饭冢（Leonardo Iizuka）。王楚钦很好地破解了对手的发球变化，以两个11-7连下两城。第三局王楚钦更是打出9-1的梦幻开局，最终以11-4锁定胜局，3-0横扫对手，将总比分扩大为5-1。\n\n“一切都在朝好的方向发展，”王楚钦赛后坦言，“我能感觉到自己的求胜欲和比赛状态正在逐步恢复。”\n\n随后，女单世界第一孙颖莎出战第三盘，面对巴西选手劳拉·渡边（Laura Watanabe）。孙颖莎全场火力全开，前两局仅让对手合计拿到6分，打出两局干脆利落的11-3。第三局渡边虽叫出战术暂停试图打乱节奏，但孙颖莎发挥稳健，以11-4再下一城，同样以3-0结束战斗。至此，中国队累计胜局达到8局，提前终结了整场对决。\n\n“我们是一个团队，”孙颖莎在赛后表示，“无论场上比分如何，丢掉一局或者遇到突发状况都很正常。我们作为集体，必须团结一心，全力以赴拼下每一分。”\n\n## 剑指四连冠与洛杉矶奥运练兵\n\n此前国乒已在2023、2024和2025年连续三次捧起“国梁-索林杯”，本届成都之行他们的目标正是实现四连冠。2026年赛事实行扩军，共有20支队伍争夺高达90万美元的总奖金池，其中冠军奖金为20.5万美元。此役巴西队头号主力、世界排名前十的雨果·卡尔德拉诺（Hugo Calderano）并未随队出战。\n\n由于混合团体项目已确定将于2028年洛杉矶奥运会迎来奥运首秀，本届赛事的练兵意义更加突出。中国队与韩国、法国、瑞典、中国香港、印度、新加坡、克罗地亚以及英国同处第1组。东道主接下来将继续出战小组赛，力争以小组前两名的身份直接晋级半决赛。",
+      "social_post": "9局取8胜！2026年成都国际乒联混合团体世界杯首轮，卫冕冠军中国队以8-1大胜巴西队迎来开门红。林诗栋/蒯曼、王楚钦、孙颖莎三盘较量仅丢一局，展现强劲统治力。随着混合团体确定亮相2028洛杉矶奥运会，本届赛事哪支队伍能撼动国乒的霸主地位？欢迎在评论区留下你的看法！🏓🇨🇳 #乒乓球 #成都混团世界杯 #国乒"
+    },
+    "ru": {
+      "headline": "Китай начал защиту титула на смешанном Кубке мира с разгрома Бразилии со счетом 8:1",
+      "seo_title": "Китай — Бразилия 8:1: победный старт на смешанном Кубке мира ITTF",
+      "subheadline": "Ван Чуцинь и Сунь Инша в Чэнду не отдали ни одной партии в одиночных встречах после стартовой борьбы в миксте.",
+      "body_markdown": "Действующие чемпионы мира сборная Китая уверенно открыла выступление на смешанном командном Кубке мира ITTF 2026 года, разгромив Бразилию со счетом 8:1. Стартовый матч группы 1 состоялся в воскресенье, 29 ноября 2026 года, на арене спортивного центра зоны высоких технологий в Чэнду (провинция Сычуань). Хозяевам турнира потребовалось провести всего три встречи, чтобы набрать необходимые восемь победных партий для досрочной победы в матчевой встрече.\n\n## Борьба на старте в смешанном парном разряде\n\nОткрывал программу поединок микстов: Линь Шидун и Куай Мань сошлись с бразильским дуэтом Гильерме Теодоро (Guilherme Teodoro) / Джулия Такахаси (Giulia Takahashi). Китайская пара вырвала тяжелейший первый сет (11:9), однако бразильцы ответили агрессивными контратаками и забрали вторую партию на балансе — 13:11. В решающем третьем сете Линь и Куай взяли стол под полный контроль и оформили победу со счетом 11:4, выведя сборную Китая вперед (2:1 по партиям).\n\n## Безупречные серии Вана и Сунь\n\nЛидер мирового рейтинга в мужском одиночном разряде Ван Чуцинь укрепил преимущество хозяев в поединке против Леонардо Иидзуки (Leonardo Iizuka). Ван нейтрализовал вариативные подачи соперника и забрал первые две партии с одинаковым счетом 11:7. В третьем сете китаец сразу оторвался вперед — 9:1 — и без труда довел дело до победы (11:4), оформив уверенные 3:0.\n\n«Все идет как надо, — подчеркнул Ван Чуцинь после игры. — Я чувствую, как ко мне постепенно возвращаются былой соревновательный кураж и жажда игры».\n\nПобедную точку в противостоянии поставила первая ракетка мира среди женщин Сунь Инша, сыгравшая с Лаурой Ватанабе (Laura Watanabe). Китаянка отдала сопернице всего шесть очков за первые два сета, выиграв оба с зеркальным счетом 11:3. В третьей партии Ватанабе взяла тактический тайм-аут, но Сунь сохранила хладнокровие, довела сет до счета 11:4 и также одержала победу 3:0, принеся Китаю заветное восьмое очко.\n\n«Мы — одна команда, — отметила Сунь Инша. — Не имеет значения, каков счет на табло, уступили ли мы партию или возникла неожиданная ситуация, это совершенно нормально для спорта. Мы единый коллектив и должны сохранять сплоченность и выкладываться без остатка».\n\n## Погоня за четвертым трофеем подряд\n\nСборная Китая приехала в Чэнду в статусе главного фаворита с целью завоевать трофей Голяна — Сёрлинг в четвертый раз подряд: ранее команда побеждала на турнире в 2023, 2024 и 2025 годах. В 2026 году турнир собрал расширенный состав из 20 команд, борющихся за общий призовой фонд в размере 900 000 долларов (победителям достанется 205 000 долларов). Бразильцы выступали без своего лидера — входящего в топ-10 мирового рейтинга Уго Кальдерано.\n\nТурнир имеет особое значение в свете долгосрочной олимпийской перспективы: дисциплина смешанных команд дебютирует в официальной программе летних Олимпийских игр 2028 года в Лос-Анджелесе. В группе 1 конкуренцию Китаю составляют Южная Корея, Франция, Швеция, Гонконг, Индия, Сингапур, Хорватия и Великобритания. Для прямого выхода в полуфинал хозяевам соревнований необходимо финишировать в двойке сильнейших.",
+      "social_post": "8 победных партий из 9: Китай начал защиту титула на Кубке мира по настольному теннису в Чэнду с разгрома Бразилии со счетом 8:1! Линь Шидун, Куай Мань, Ван Чуцинь и Сунь Инша отдали всего один сет за три матча. С учетом дебюта микст-команд на Олимпиаде-2028 в Лос-Анджелесе, способен ли кто-то остановить гегемонию Китая на этой неделе? Делитесь мнениями в комментариях! 🏓🇨🇳 #НастольныйТеннис #ITTF #Чэнду2026"
+    },
+    "region": "china",
+    "images": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Table_tennis_at_the_2018_Summer_Youth_Olympics_%E2%80%93_Men%27s_Singles_Gold_Medal_Match_068_%28cropped%29.jpg/1280px-Table_tennis_at_the_2018_Summer_Youth_Olympics_%E2%80%93_Men%27s_Singles_Gold_Medal_Match_068_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Table_tennis_at_the_2018_Summer_Youth_Olympics_%E2%80%93_Men%27s_Singles_Gold_Medal_Match_068_(cropped).jpg",
+        "artist": "Marcus Cyron",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "description": "Table tennis at the 2018 Summer Youth Olympics at 9 October 2018 – Girl's Singles Final – Tomokazu Harimoto (JPN) Vs Wang Chuqin (CHN) 1:4",
+        "width": 1200,
+        "height": 1422,
+        "year": 2018,
+        "subject": "Wang Chuqin",
+        "asked": "Wang Chuqin",
+        "page_title": "Wang Chuqin",
+        "check": {
+          "v": 2,
+          "key": "https://commons.wikimedia.org/wiki/file:table_tennis_at_the_2018_summer_youth_olympics_%e2%80%93_men%27s_singles_gold_medal_match_068_(cropped).jpg|Wang Chuqin",
+          "verdict": "ok",
+          "flags": [],
+          "shows": "Wang Chuqin playing table tennis in a red Chinese national team shirt",
+          "reason": "The photo accurately depicts Chinese table tennis player Wang Chuqin.",
+          "by": "ai"
+        }
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Sun_Yingsha.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File:Sun_Yingsha.png",
+        "artist": "China News Service",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "description": "​当地时间8月11日，孙颖莎在法国接受了中新社记者的专访。她表示，这届奥运会收获很多，非常开心能够为国而战。 “在女单方面，虽然有些可惜，但我觉得我和梦姐也都捍卫了中国女乒的荣誉，我们各自守住自己的半区，会师到决赛。我觉得我们也没有失败者。”孙颖莎谈到。",
+        "width": 1200,
+        "height": 1561,
+        "year": 2024,
+        "subject": "Sun Yingsha",
+        "asked": "Sun Yingsha",
+        "page_title": "Sun Yingsha",
+        "check": {
+          "v": 2,
+          "key": "https://commons.wikimedia.org/wiki/file:sun_yingsha.png|Sun Yingsha",
+          "verdict": "ok",
+          "flags": [],
+          "shows": "Chinese table tennis player Sun Yingsha being interviewed",
+          "reason": "The photo clearly shows Sun Yingsha wearing the official Chinese Olympic team jacket during an interview.",
+          "by": "ai"
+        }
+      },
+      {
+        "url": "../photos/card-2026-11-29-news-bbce83.png",
+        "page": "",
+        "artist": "Bang Sport Daily (graphic)",
+        "license": "Own work",
+        "license_url": "",
+        "subject": "China 8 - 1 Brazil · ITTF Mixed Team World Cup",
+        "via": "",
+        "card": true,
+        "card_v": 2,
+        "year": 2026,
+        "width": 1200,
+        "height": 675
+      }
+    ],
+    "standards": [
+      {
+        "level": "WARN",
+        "area": "photos",
+        "msg": "Cover photo is from 2018. Use the most recent free photo available (for example the latest title celebration), even if it is not from this event"
+      },
+      {
+        "level": "INFO",
+        "area": "facts",
+        "msg": "Strong claim 'debut': confirm it in a source before publishing"
+      },
+      {
+        "level": "WARN",
+        "area": "sources",
+        "msg": "No major or official outlet among the sources (e.g. BBC, Reuters, AP, ESPN, the Guardian, FIFA/UEFA/AFC, the club or federation)"
+      },
+      {
+        "level": "WARN",
+        "area": "sources",
+        "msg": "1 source(s) are homepages, not articles: https://www.ittf.com"
+      }
+    ]
+  },
+  {
     "id": "2026-11-29-athl-86ac4f",
     "slug": "from-foster-care-to-paris-gold-the-extraordinary-life-of-sim",
     "date": "2026-11-29",

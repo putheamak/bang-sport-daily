@@ -4,12 +4,57 @@ Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
+## 📝 DRAFT · Baysangur Susurkaev Withdraws From UFC 335 Bout Against Damian Pinas With Broken Foot
+`2026-11-29-news-f7e5e6` · 2026-11-29
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/T_Mobile_Arena_The_Strip_Las_Vegas_%2829798246202%29.jpg/1280px-T_Mobile_Arena_The_Strip_Las_Vegas_%2829798246202%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**1. 🟢 OK** · cover<br>Caption: **T-Mobile Arena**<br>2016 · CC BY-SA 2.0 · [source](https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg)<br>AI sees: _exterior of T-Mobile Arena in Las Vegas_
+<br clear="left">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/00/Ilham_Aliyev_received_Dana_White%2C_June_2025_%283x4_cropped_and_rotated_on_White%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+
+**2. 🟢 OK**<br>Caption: **Dana White**<br>2025 · CC BY 4.0 · [source](https://commons.wikimedia.org/wiki/File:Ilham_Aliyev_received_Dana_White,_June_2025_(3x4_cropped_and_rotated_on_White).jpg)<br>AI sees: _Dana White smiling in a black jacket_<br>⚑ file looks like a non-sport scene (received)
+<br clear="left">
+
+---
+
+## 📝 DRAFT · China Open Mixed Team World Cup Defense With 8-1 Rout of Brazil
+`2026-11-29-news-bbce83` · 2026-11-29
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Table_tennis_at_the_2018_Summer_Youth_Olympics_%E2%80%93_Men%27s_Singles_Gold_Medal_Match_068_%28cropped%29.jpg/1280px-Table_tennis_at_the_2018_Summer_Youth_Olympics_%E2%80%93_Men%27s_Singles_Gold_Medal_Match_068_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**1. 🟢 OK** · cover<br>Caption: **Wang Chuqin**<br>2018 · CC BY-SA 3.0 · [source](https://commons.wikimedia.org/wiki/File:Table_tennis_at_the_2018_Summer_Youth_Olympics_%E2%80%93_Men%27s_Singles_Gold_Medal_Match_068_(cropped).jpg)<br>AI sees: _Wang Chuqin playing table tennis in a red Chinese national team shirt_
+<br clear="left">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/16/Sun_Yingsha.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+
+**2. 🟢 OK**<br>Caption: **Sun Yingsha**<br>2024 · CC BY 3.0 · [source](https://commons.wikimedia.org/wiki/File:Sun_Yingsha.png)<br>AI sees: _Chinese table tennis player Sun Yingsha being interviewed_
+<br clear="left">
+
+<img src="../docs/photos/card-2026-11-29-news-bbce83.png" width="240" align="left" hspace="10">
+
+**3. 🟢 our score card**<br>Caption: **China 8 - 1 Brazil · ITTF Mixed Team World Cup**<br>2026 · Own work
+<br clear="left">
+
+---
+
 ## 📝 DRAFT · Maria Wophill Named 2026 World Athletics Woman of the Year
 `2026-11-29-news-7bab33` · 2026-11-29
 
 <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Lord_Coe_-_World_Economic_Forum_Annual_Meeting_2012_cropped.jpg/1280px-Lord_Coe_-_World_Economic_Forum_Annual_Meeting_2012_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
 
 **1. 🟢 OK** · cover<br>Caption: **Sebastian Coe**<br>2012 · CC BY-SA 2.0 · [source](https://commons.wikimedia.org/wiki/File:Lord_Coe_-_World_Economic_Forum_Annual_Meeting_2012_cropped.jpg)<br>AI sees: _Sebastian Coe speaking at a conference_
+<br clear="left">
+
+---
+
+## 📝 DRAFT · From Stevenage to Seven World Titles: The Life Story of Lewis Hamilton
+`2026-11-29-athl-eeaef7` · 2026-11-29
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Ron_Dennis_2016_Goodwood_Festival_of_Speed.jpg/1280px-Ron_Dennis_2016_Goodwood_Festival_of_Speed.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**1. 🟢 OK** · cover<br>Caption: **Ron Dennis**<br>2016 · CC BY-SA 2.0 · [source](https://commons.wikimedia.org/wiki/File:Ron_Dennis_2016_Goodwood_Festival_of_Speed.jpg)<br>AI sees: _Ron Dennis smiling at an outdoor event_
 <br clear="left">
 
 ---
