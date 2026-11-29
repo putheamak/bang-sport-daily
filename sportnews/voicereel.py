@@ -111,7 +111,7 @@ def _card(cfg, a: dict, text: str, kind: str, n: int, lead_hint: str = "", photo
             else:
                 size = 104 if head else (84 if len(text) < 120 else 72)
                 top_y, bottom_y = 560, H - 170
-                _text(d, (70, 470), _sport(cfg, a, "en"), 46, True, RED)
+                _text(d, (70, 470), "DAILY BULLETIN" if a.get("bulletin") else _sport(cfg, a, "en"), 46, True, RED)
             lead = int(size * (1.2 if head else 1.3))
             lines = _wrap(d, text, size, head, W - 140)
             while photo and top_y + len(lines) * lead > bottom_y and size > 44:
@@ -217,7 +217,7 @@ def load_photos(sid: str) -> dict[int, dict]:
             graphic(e["graphic"]).save(path)
             out[int(para)] = {"path": path, "focus": [0.5, 0.5], "credit": "Graphic: Bang Sport Daily"}
             continue
-        name = str(e["commons"]).replace(" ", "_")
+        name = re.sub(r"^(?i:file):", "", str(e["commons"]).strip()).replace(" ", "_")   # "File:x.jpg" or "x.jpg"
         info = index.get(name)
         path = cache / f"{info['n']:02d}.jpg" if info else None
         if not (path and path.exists()):
