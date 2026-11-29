@@ -1,18 +1,8 @@
 # Photo review — 2026-11-29
 
-Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look at: 1**
+Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look at: 0**
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
-
-## 📝 DRAFT · From High School Cut to Global Icon: The Life and Legacy of Michael Jordan
-`2026-11-27-athl-5e9dcf` · 2026-11-27
-
-<img src="https://upload.wikimedia.org/wikipedia/commons/a/a0/Dean_Smith_1973.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
-
-**1. 🟠 CHECK** · cover<br>Caption: **Dean Smith**<br>1973 · Public domain · [source](https://commons.wikimedia.org/wiki/File:Dean_Smith_1973.jpg)<br>AI sees: _portrait of college basketball coach Dean Smith_<br>Why: The photo accurately shows legendary North Carolina basketball coach Dean Smith from the 1970s era.<br>⚑ photo is from 1973: too old for a story about current athletes
-<br clear="left">
-
----
 
 ## ✅ live · Baisangur Susurkaev Out of UFC 335 Fight With Damian Pinas After Breaking Foot
 `2026-11-29-news-f7e5e6` · 2026-11-29
