@@ -5,7 +5,7 @@
     "date": "2026-11-29",
     "created": "2026-11-29T21:42:19+07:00",
     "type": "athlete_story",
-    "status": "draft",
+    "status": "rejected",
     "model": "gemini-3.8-flash",
     "sport": "Gymnastics",
     "tags": [
@@ -351,7 +351,7 @@
     "date": "2026-11-29",
     "created": "2026-11-29T21:39:26+07:00",
     "type": "news",
-    "status": "draft",
+    "status": "rejected",
     "model": "gemini-3.8-flash",
     "sport": "olympic",
     "tags": [
@@ -1086,7 +1086,7 @@
     "date": "2026-11-29",
     "created": "2026-11-29T18:40:03+07:00",
     "type": "news",
-    "status": "draft",
+    "status": "rejected",
     "model": "gemini-3.8-flash",
     "sport": "tennis",
     "tags": [
@@ -1661,7 +1661,7 @@
     "date": "2026-11-29",
     "created": "2026-11-29T15:39:25+07:00",
     "type": "news",
-    "status": "draft",
+    "status": "rejected",
     "model": "gemini-3.8-flash",
     "sport": "Table Tennis",
     "tags": [
@@ -1997,7 +1997,7 @@
     "date": "2026-11-29",
     "created": "2026-11-29T00:14:26+07:00",
     "type": "news",
-    "status": "draft",
+    "status": "rejected",
     "model": "gemini-3.8-flash",
     "sport": "Athletics",
     "tags": [
