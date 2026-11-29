@@ -29,6 +29,26 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 
 ---
 
+## 📝 DRAFT · Diana Shnaider Names Pegula, Sabalenka and Chwalinska as Standout Wins of 2026
+`2026-11-29-news-d41980` · 2026-11-29
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Diana_Shnaider_%282023_US_Open%29_05_%28cropped%29.jpg/1280px-Diana_Shnaider_%282023_US_Open%29_05_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**1. 🟢 OK** · cover<br>Caption: **Diana Shnaider**<br>2023 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Diana_Shnaider_(2023_US_Open)_05_(cropped).jpg)<br>AI sees: _Diana Shnaider playing tennis_
+<br clear="left">
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Jessica_Pegula_%282025_DC_Open%29_01_%28cropped%29.jpg/1280px-Jessica_Pegula_%282025_DC_Open%29_01_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**2. 🟢 OK**<br>Caption: **Jessica Pegula**<br>2025 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Jessica_Pegula_(2025_DC_Open)_01_(cropped).jpg)<br>AI sees: _Jessica Pegula in tennis attire wearing a white visor_
+<br clear="left">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/57/Aryna_Sabalenka_Miami_Open_Final.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+
+**3. 🟢 OK**<br>Caption: **Aryna Sabalenka**<br>2026 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Aryna_Sabalenka_Miami_Open_Final.jpg)<br>AI sees: _tennis player Aryna Sabalenka sitting courtside in a pink top_
+<br clear="left">
+
+---
+
 ## 📝 DRAFT · China Open Mixed Team World Cup Defense With 8-1 Rout of Brazil
 `2026-11-29-news-bbce83` · 2026-11-29
 
@@ -55,6 +75,41 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Lord_Coe_-_World_Economic_Forum_Annual_Meeting_2012_cropped.jpg/1280px-Lord_Coe_-_World_Economic_Forum_Annual_Meeting_2012_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
 
 **1. 🟢 OK** · cover<br>Caption: **Sebastian Coe**<br>2012 · CC BY-SA 2.0 · [source](https://commons.wikimedia.org/wiki/File:Lord_Coe_-_World_Economic_Forum_Annual_Meeting_2012_cropped.jpg)<br>AI sees: _Sebastian Coe speaking at a conference_
+<br clear="left">
+
+---
+
+## 📝 DRAFT · ITTF Mixed Team World Cup Opens in Chengdu as Format Builds Toward Los Angeles 2028
+`2026-11-29-news-762d2d` · 2026-11-29
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/4/47/Petra_Sorling_50A8226_%2851473274180%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+
+**1. 🟢 OK** · cover<br>Caption: **Petra Sörling**<br>2021 · CC BY 2.0 · [source](https://commons.wikimedia.org/wiki/File:Petra_Sorling_50A8226_(51473274180)_(cropped).jpg)<br>AI sees: _portrait of ITTF President Petra Sörling_
+<br clear="left">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/16/Sun_Yingsha.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+
+**2. 🟢 OK**<br>Caption: **Sun Yingsha**<br>2024 · CC BY 3.0 · [source](https://commons.wikimedia.org/wiki/File:Sun_Yingsha.png)<br>AI sees: _Chinese table tennis player Sun Yingsha speaking into a microphone_
+<br clear="left">
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Table_tennis_at_the_2018_Summer_Youth_Olympics_%E2%80%93_Men%27s_Singles_Gold_Medal_Match_068_%28cropped%29.jpg/1280px-Table_tennis_at_the_2018_Summer_Youth_Olympics_%E2%80%93_Men%27s_Singles_Gold_Medal_Match_068_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**3. 🟢 OK**<br>Caption: **Wang Chuqin**<br>2018 · CC BY-SA 3.0 · [source](https://commons.wikimedia.org/wiki/File:Table_tennis_at_the_2018_Summer_Youth_Olympics_%E2%80%93_Men%27s_Singles_Gold_Medal_Match_068_(cropped).jpg)<br>AI sees: _Chinese table tennis player Wang Chuqin playing a match_
+<br clear="left">
+
+---
+
+## 📝 DRAFT · Simone Biles: The Life Story of Gymnastics' Most Decorated Champion
+`2026-11-29-athl-dc6160` · 2026-11-29
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Simone_Biles_National_Team_2024.jpg/1280px-Simone_Biles_National_Team_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**1. 🟢 OK** · cover<br>Caption: **Simone Biles**<br>2024 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Simone_Biles_National_Team_2024.jpg)<br>AI sees: _Simone Biles smiling in a red Team USA jacket_
+<br clear="left">
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Jonathan_Owens_%28cropped%29.jpg/1280px-Jonathan_Owens_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**2. 🟢 OK**<br>Caption: **Jonathan Owens**<br>2022 · CC BY-SA 2.0 · [source](https://commons.wikimedia.org/wiki/File:Jonathan_Owens_(cropped).jpg)<br>AI sees: _Jonathan Owens playing for the Houston Texans in an NFL game_
 <br clear="left">
 
 ---
