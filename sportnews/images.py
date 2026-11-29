@@ -484,10 +484,29 @@ def match_card(a: dict) -> dict | None:
     if m.get("date"):
         center(str(m["date"]), 98, _font(26, False), (150, 150, 160))
     home, away = str(m["home"]), str(m["away"])
-    center(home, 220, fit(home, 48, 400), x0=0, x1=440)
-    center(away, 220, fit(away, 48, 400), x0=760, x1=W)
+    # Three columns that never overlap (editor, 29 Nov 2026: "San Antonio Spurs" ran into the score):
+    # team names in 30-410 and 790-1170, score in 430-770. Long names go on two lines before they shrink.
+    def team(text, x0, x1):
+        maxw = x1 - x0
+        lines = [text]
+        if d.textlength(text, font=_font(48)) > maxw and " " in text:
+            words = text.split()
+            best = min(range(1, len(words)), key=lambda k: max(d.textlength(" ".join(words[:k]), font=_font(48)),
+                                                               d.textlength(" ".join(words[k:]), font=_font(48))))
+            lines = [" ".join(words[:best]), " ".join(words[best:])]
+        size = 48
+        while size > 24 and max(d.textlength(t, font=_font(size)) for t in lines) > maxw:
+            size -= 2
+        f = _font(size)
+        y = 240 - (len(lines) * (size + 8)) // 2
+        for t in lines:
+            center(t, y, f, x0=x0, x1=x1)
+            y += size + 8
+    team(home, 30, 410)
+    team(away, 790, W - 30)
     score = f'{m["home_score"]} - {m["away_score"]}'
-    center(score, 180, _font(120), (255, 255, 255), 440, 760)
+    sfont = fit(score, 120, 340)
+    center(score, 240 - sfont.size * 0.6, sfont, (255, 255, 255), 430, 770)
     sf = _font(24, False)
     for side, x0, x1 in (("home_scorers", 0, 440), ("away_scorers", 760, W)):
         y = 300
@@ -504,7 +523,31 @@ def match_card(a: dict) -> dict | None:
     from datetime import date as _D
     return {"url": f"../photos/{name}", "page": "", "artist": "Bang Sport Daily (graphic)", "license": "Own work",
             "license_url": "", "subject": f"{home} {score} {away}" + (f" · {m.get('competition')}" if m.get("competition") else ""),
-            "via": "", "card": True, "year": _D.today().year, "width": W, "height": H}
+            "via": "", "card": True, "card_v": CARD_VERSION, "year": _D.today().year, "width": W, "height": H}
+
+
+CARD_VERSION = 2          # raise when the match card layout changes: "Rebuild website" then redraws old cards
+
+
+def refresh_match_cards(articles: list[dict]) -> int:
+    """Redraw match cards made with an older layout (same place in the story, same file name)."""
+    n = 0
+    for a in articles:
+        imgs = a.get("images") or []
+        for k, im in enumerate(imgs):
+            if im.get("card") and im.get("url", "").startswith("../photos/card-") and im.get("card_v", 1) < CARD_VERSION \
+                    and valid_match(a.get("match")):
+                try:
+                    new = match_card(a)
+                except Exception as e:  # noqa: BLE001
+                    log.warning("Match card redraw failed for %s: %s", a.get("id"), e)
+                    continue
+                if new:
+                    imgs[k] = new
+                    n += 1
+    if n:
+        log.info("Redrew %d match card(s) with the new layout", n)
+    return n
 
 
 def valid_fight(f) -> bool:

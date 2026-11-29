@@ -230,6 +230,8 @@ def main(argv=None):
             save_articles(arts)
         changed = backfill(arts) if cfg["publish"].get("photos", True) else 0
         changed += apply_overrides(arts, load_overrides())
+        from .images import refresh_match_cards
+        changed += refresh_match_cards(arts)
         from .images import unique_covers
         changed += unique_covers(arts)               # every story has its own cover photo
         if changed:

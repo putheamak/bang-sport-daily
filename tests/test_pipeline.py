@@ -835,6 +835,20 @@ def test_match_card_and_two_picture_rule(repo):
     assert not images.ensure_match_card({"id": "x", "images": [], "match": {"home": "A", "away": "B"}})  # no score: no card
 
 
+def test_match_card_team_names_never_touch_score(repo):
+    """29 Nov 2026: 'San Antonio Spurs' ran into '99 - 96'. Names wrap/shrink in their own column; old cards are redrawn."""
+    from PIL import Image
+    from sportnews import images
+    a = {"id": "2026-11-29-news-d42b7a", "images": [{"url": "../photos/card-2026-11-29-news-d42b7a.png", "card": True}],
+         "match": {"competition": "NBA Cup", "date": "27 November 2026", "home": "San Antonio Spurs",
+                   "away": "Los Angeles Lakers", "home_score": 99, "away_score": 96, "note": "Spurs advance"}}
+    assert images.refresh_match_cards([a]) == 1 and a["images"][0]["card_v"] == images.CARD_VERSION
+    assert images.refresh_match_cards([a]) == 0                                  # redrawn once only
+    img = Image.open(repo / "docs/photos/card-2026-11-29-news-d42b7a.png").convert("RGB")
+    for x in (412, 418, 424, 776, 782, 788):                                     # the gaps between the columns stay empty
+        assert all(img.getpixel((x, y)) == (17, 20, 26) for y in range(150, 340)), x
+
+
 def test_inbox_adds_match_card_to_existing_story(repo):
     from sportnews import inbox, common
     common.save_articles([{"id": "2026-11-13-news-211d3b", "status": "published", "type": "news", "date": "2026-11-13",
