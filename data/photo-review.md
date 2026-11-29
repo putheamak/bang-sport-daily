@@ -1,8 +1,33 @@
 # Photo review — 2026-11-29
 
-Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look at: 1**
+Drafts and stories published in the last 3 days. **🔴 wrong: 1 · 🟠 to look at: 1**
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
+
+## 📝 DRAFT · Carlos Alcaraz and Rafael Jódar Sweep Britain to Send Spain into Davis Cup Final
+`2026-11-29-news-ed4cb1` · 2026-11-29
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/e4/Rafael_J%C3%B3dar_Roland_Garros_2026_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+
+**1. 🟢 OK** · cover<br>Caption: **Rafael Jódar**<br>2026 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Rafael_J%C3%B3dar_Roland_Garros_2026_(cropped).jpg)<br>AI sees: _a young male tennis player preparing to serve on a clay court_
+<br clear="left">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/d4/25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Carlos_Alcaraz_-_240422_192324_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+
+**2. 🟢 OK**<br>Caption: **Carlos Alcaraz**<br>2024 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Carlos_Alcaraz_-_240422_192324_(cropped).jpg)<br>AI sees: _Carlos Alcaraz wearing a tuxedo at an awards event_
+<br clear="left">
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Fery_WMQ22_%2813%29_%2852191184348%29.jpg/1280px-Fery_WMQ22_%2813%29_%2852191184348%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**3. 🟢 OK**<br>Caption: **Arthur Fery**<br>2022 · CC BY-SA 2.0 · [source](https://commons.wikimedia.org/wiki/File:Fery_WMQ22_(13)_(52191184348).jpg)<br>AI sees: _A male tennis player holding a racket on a grass court_
+<br clear="left">
+
+<img src="../docs/photos/card-2026-11-29-news-ed4cb1.png" width="240" align="left" hspace="10">
+
+**4. 🟢 our score card**<br>Caption: **Spain 2 - 0 Great Britain · Davis Cup Finals**<br>2026 · Own work
+<br clear="left">
+
+---
 
 ## 📝 DRAFT · China Open Mixed Team World Cup Defense With 8-1 Rout of Brazil
 `2026-11-29-news-bbce83` · 2026-11-29
@@ -24,12 +49,52 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 
 ---
 
+## 📝 DRAFT · New Zealand Stun Philippines 3-0 as Early Surge Avenges World Cup Defeat
+`2026-11-29-news-b60542` · 2026-11-29
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/de/Indiah_Paige_Riley_20191106_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+
+**1. 🟢 OK** · cover<br>Caption: **Indiah-Paige Riley**<br>2019 · CC BY 4.0 · [source](https://commons.wikimedia.org/wiki/File:Indiah_Paige_Riley_20191106_(cropped).jpg)<br>AI sees: _Indiah-Paige Riley representing Australia's youth football team in 2019_
+<br clear="left">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/36/Malia_Steinmetz_for_Western_Sydney_Wanderers_FC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+
+**2. 🟢 OK**<br>Caption: **Malia Steinmetz**<br>2022 · CC BY 3.0 · [source](https://commons.wikimedia.org/wiki/File:Malia_Steinmetz_for_Western_Sydney_Wanderers_FC.jpg)<br>AI sees: _Malia Steinmetz in a Western Sydney Wanderers football kit_
+<br clear="left">
+
+<img src="../docs/photos/card-2026-11-29-news-b60542.png" width="240" align="left" hspace="10">
+
+**3. 🟢 our score card**<br>Caption: **New Zealand 3 - 0 Philippines · Women's International Friendly**<br>2026 · Own work
+<br clear="left">
+
+---
+
 ## 📝 DRAFT · Maria Wophill Named 2026 World Athletics Woman of the Year
 `2026-11-29-news-7bab33` · 2026-11-29
 
 <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Lord_Coe_-_World_Economic_Forum_Annual_Meeting_2012_cropped.jpg/1280px-Lord_Coe_-_World_Economic_Forum_Annual_Meeting_2012_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
 
 **1. 🟢 OK** · cover<br>Caption: **Sebastian Coe**<br>2012 · CC BY-SA 2.0 · [source](https://commons.wikimedia.org/wiki/File:Lord_Coe_-_World_Economic_Forum_Annual_Meeting_2012_cropped.jpg)<br>AI sees: _Sebastian Coe speaking at a conference_
+<br clear="left">
+
+---
+
+## 📝 DRAFT · From Rejected Gymnast to Pole Vault Royalty: The Life of Yelena Isinbayeva
+`2026-11-29-athl-a01ba7` · 2026-11-29
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/ce/Yelena_Isinbayeva_by_Augustas_Didzgalvis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+
+**1. 🟢 OK** · cover<br>Caption: **Yelena Isinbayeva**<br>2013 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Yelena_Isinbayeva_by_Augustas_Didzgalvis.jpg)<br>AI sees: _Yelena Isinbayeva celebrating in a Russian athletics uniform_
+<br clear="left">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/d5/Svetlana_Feofanova_Daegu_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+
+**2. 🟢 OK**<br>Caption: **Svetlana Feofanova**<br>2011 · GFDL · [source](https://commons.wikimedia.org/wiki/File:Svetlana_Feofanova_Daegu_2011.jpg)<br>AI sees: _Svetlana Feofanova celebrating with a Russian flag_
+<br clear="left">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/7f/%D0%95%D0%B2%D0%B3%D0%B5%D0%BD%D0%B8%D0%B9_%D0%9F%D1%80%D0%B8%D0%B3%D0%BE%D0%B6%D0%B8%D0%BD_%2809-08-2016%29_%28cropped_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+
+**3. 🔴 WRONG**<br>Caption: **Yevgeny Prigozhin**<br>Asked for: Yevgeny Trofimov → got page: Yevgeny Prigozhin<br>2016 · CC BY 4.0 · [source](https://commons.wikimedia.org/wiki/File:%D0%95%D0%B2%D0%B3%D0%B5%D0%BD%D0%B8%D0%B9_%D0%9F%D1%80%D0%B8%D0%B3%D0%BE%D0%B6%D0%B8%D0%BD_(09-08-2016)_(cropped_2).jpg)<br>AI sees: _portrait of Yevgeny Prigozhin in a suit and tie_<br>Why: The photo clearly shows the captioned subject, Russian businessman Yevgeny Prigozhin.<br>⚑ asked for 'Yevgeny Trofimov' but the photo comes from the page 'Yevgeny Prigozhin'
 <br clear="left">
 
 ---
