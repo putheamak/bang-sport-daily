@@ -214,7 +214,29 @@ def plan(cfg: dict, date: str, stories: list[dict], draft: dict | None = None, v
     while len(paras) > 2 + MIN_STORIES and sum(len(p["spoken"].split()) for p in paras) > WORD_BUDGET:
         log.info("Bulletin too long: %s left out", paras[-2]["ids"][0])
         paras.pop(-2)
-    return {"date": date, "paragraphs": paras}
+    return {"date": date, "paragraphs": paras, "style": choose_style(date)}
+
+
+def choose_style(date: str) -> dict:
+    """A different look each night (editor, 30 Nov 2026): accent colour, hook animation and background, caption
+    size and words per caption, cut pace and zoom, graphic pattern. Never the same colour or hook style as the
+    previous bulletin, and no combination repeated within 2 weeks."""
+    from .clipreel import ACCENTS, HOOKS, PATTERNS
+    st = _state()
+    recent = [v.get("style", {}) for k, v in sorted(st.items()) if k < date][-14:]
+    last = recent[-1] if recent else {}
+    rnd = random.Random("look-" + date)
+    for _ in range(200):
+        s = {"accent": rnd.choice(list(ACCENTS)), "hook": rnd.choice(HOOKS),
+             "hook_bg": rnd.choice(["accent", "accent", "dark"]), "cap": rnd.choice([80, 88, 96, 104]),
+             "words": rnd.choice([2, 3, 3, 4]), "cut": rnd.choice([1.6, 2.0, 2.4, 2.8]),
+             "zoom": rnd.choice([0.04, 0.06, 0.09]), "pattern": rnd.choice(PATTERNS)}
+        if s["accent"] == last.get("accent") or s["hook"] == last.get("hook"):
+            continue
+        if any(all(s[k] == r.get(k) for k in ("accent", "hook", "hook_bg", "pattern")) for r in recent):
+            continue
+        return s
+    return s
 
 
 def write_files(sid: str, p: dict, stories: list[dict], cfg: dict) -> None:
@@ -275,6 +297,7 @@ def build(date: str | None = None, ids: list[str] | None = None, voice: str = "C
     (OUT / f"{sid}.txt").write_text(text, encoding="utf-8")
     st = _state()
     st[date] = {"ids": [i for x in p["paragraphs"] for i in x["ids"] if x["kind"] == "story"],
-                "made": datetime.now(timezone.utc).isoformat(timespec="seconds"), "approved": False}
+                "made": datetime.now(timezone.utc).isoformat(timespec="seconds"), "approved": False,
+                "style": p.get("style", {})}
     STATE.write_text(json.dumps(st, ensure_ascii=False, indent=1), encoding="utf-8")
     return made + [OUT / f"{sid}.txt"]

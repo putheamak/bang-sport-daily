@@ -30,6 +30,24 @@ VIS_TOP, VIS_H = 250, 1080            # picture area (square) under the top bar
 CAP_Y = 1440                          # captions
 GREY = (170, 176, 186)
 
+# Look of the night (editor, 30 Nov 2026: pace, colours, text size and hook style vary from one bulletin to the
+# next; the BANG logo stays). Chosen in bulletin.choose_style, stored in the plan, read here.
+ACCENTS = {"red": (225, 6, 0), "blue": (0, 98, 204), "green": (0, 135, 80), "orange": (226, 88, 0),
+           "purple": (118, 44, 196), "magenta": (196, 0, 110)}
+PATTERNS = ("stripes", "grid", "dots")
+HOOKS = ("slam", "rise", "type", "flash")
+S = {"accent": "red", "hook_bg": "accent", "hook": "slam", "cap": 92, "words": 3, "cut": 2.2, "zoom": 0.06,
+     "pattern": "stripes"}
+
+
+def _acc():
+    return ACCENTS.get(S["accent"], ACCENTS["red"])
+
+
+def _acc_light():
+    r, g, b = _acc()
+    return tuple(int(c + (255 - c) * 0.35) for c in (r, g, b))
+
 
 def _plan(sid: str) -> dict:
     return json.loads((SCRIPTS / f"{sid}.plan.json").read_text(encoding="utf-8"))
@@ -79,11 +97,21 @@ def _key_graphic(sport: str, key: str, headline: str):
     from .reels import BG, RED, _len, _text, _wrap
     im = Image.new("RGB", (1080, VIS_H), (22, 28, 38))
     d = ImageDraw.Draw(im)
-    for k in range(0, 1080 + VIS_H, 90):                      # diagonal stripes: a broadcast look, nothing copied
-        d.line([(k, 0), (k - VIS_H, VIS_H)], fill=(28, 35, 47), width=30)
+    if S["pattern"] == "grid":                                 # background pattern: drawn here, nothing copied
+        for k in range(0, 1080, 72):
+            d.line([(k, 0), (k, VIS_H)], fill=(30, 38, 50), width=3)
+        for k in range(0, VIS_H, 72):
+            d.line([(0, k), (1080, k)], fill=(30, 38, 50), width=3)
+    elif S["pattern"] == "dots":
+        for y in range(20, VIS_H, 48):
+            for x in range(20 + (y // 48 % 2) * 24, 1080, 48):
+                d.ellipse([x - 5, y - 5, x + 5, y + 5], fill=(34, 42, 56))
+    else:
+        for k in range(0, 1080 + VIS_H, 90):
+            d.line([(k, 0), (k - VIS_H, VIS_H)], fill=(28, 35, 47), width=30)
     d.rectangle([60, 300, 1020, 780], fill=BG)
-    d.rectangle([60, 300, 80, 780], fill=RED)
-    _text(d, (120, 330), (sport or "sport").upper(), 46, True, RED)
+    d.rectangle([60, 300, 80, 780], fill=_acc())
+    _text(d, (120, 330), (sport or "sport").upper(), 46, True, _acc_light())
     main = key or headline
     size = 150
     lines = _wrap(d, main.upper(), size, True, 860)
@@ -115,7 +143,8 @@ def _base(v: dict):
     return bg
 
 
-def _chunks(text: str, n: int = 3) -> list[str]:
+def _chunks(text: str, n: int | None = None) -> list[str]:
+    n = n or S["words"]
     words = text.split()
     out, cur = [], []
     for w in words:
@@ -133,7 +162,7 @@ def _caption_layer(text: str):
     from .reels import RED, _len, _text, _wrap
     im = Image.new("RGBA", (1080, 330), (0, 0, 0, 0))
     d = ImageDraw.Draw(im)
-    size = 92
+    size = S["cap"]
     lines = _wrap(d, text.upper(), size, True, 960)
     while len(lines) > 2 and size > 60:
         size -= 6
@@ -145,7 +174,7 @@ def _caption_layer(text: str):
             piece = word + (" " if k < len(ln.split(" ")) - 1 else "")
             for dx, dy in ((4, 4), (-2, 4), (4, -2)):                     # outline/shadow for any background
                 _text(d, (x + dx, y + dy), piece, size, True, (0, 0, 0))
-            _text(d, (x, y), piece, size, True, RED if re.search(r"\d", word) else "white")
+            _text(d, (x, y), piece, size, True, _acc_light() if re.search(r"\d", word) else "white")
             x += _len(d, piece, size, True)
         y += int(size * 1.15)
     return im
@@ -161,7 +190,7 @@ def _chrome(label: str, counter: str, date_label: str):
     _brand(d)
     _text(d, (70, 185), f"DAILY BULLETIN · {date_label}", 40, True, GREY)
     if label:
-        _text(d, (1080 - 70 - d.textlength(label, font=_font(40)), 185), label, 40, True, RED)
+        _text(d, (1080 - 70 - d.textlength(label, font=_font(40)), 185), label, 40, True, _acc_light())
     if counter:
         _text(d, (1080 - 70 - d.textlength(counter, font=_font(54)), 95), counter, 54, True, "white")
     d.rectangle([0, VIS_TOP + VIS_H, 1080, 1920], fill=BG)
@@ -180,7 +209,7 @@ def _key_layer(key: str):
     while _len(d, key.upper(), size, True) > 900 and size > 50:
         size -= 6
     w = int(_len(d, key.upper(), size, True)) + 80
-    d.rectangle([60, 40, 60 + w, 40 + int(size * 1.45)], fill=RED)
+    d.rectangle([60, 40, 60 + w, 40 + int(size * 1.45)], fill=_acc())
     _text(d, (100, 40 + int(size * 0.12)), key.upper(), size, True, "white")
     return im
 
@@ -197,12 +226,14 @@ def _scaled(layer, s: float):
     return out
 
 
-def _full_card(lines: list[tuple[str, int, object]], bg, sub: str = ""):
+def _full_card(lines: list[tuple[str, int, object]], bg, sub: str = "", bar: bool = False):
     from PIL import Image, ImageDraw
     from .reels import _brand, _font, _len, _text, _wrap
     im = Image.new("RGB", (1080, 1920), bg)
     d = ImageDraw.Draw(im)
-    _brand(d, on_red=True)
+    _brand(d, on_red=not bar)
+    if bar:                                                       # dark card: a thick accent bar on the left
+        d.rectangle([0, 520, 28, 1300], fill=_acc())
     y = 560
     for text, size, fill in lines:
         if not text:
@@ -259,6 +290,8 @@ def make(sid: str, voice: str, lead_in: float = 1.3) -> Path | None:
         log.warning("Bulletin video %s: voice-over missing", sid)
         return None
     plan = _plan(sid)
+    S.update(plan.get("style") or {})
+    log.info("Bulletin look: %s", S)
     paras = plan["paragraphs"]
     starts = boundaries([p["spoken"] for p in paras], duration(dry_mp3), pauses(dry_mp3))
     total = duration(mix_mp3)
@@ -288,12 +321,30 @@ def make(sid: str, voice: str, lead_in: float = 1.3) -> Path | None:
                 acc += w
             cap_layers = [_caption_layer(c) for c in chunks]
             if p["kind"] == "hook":
-                card = _full_card([(f"DAILY BULLETIN · {date_label}", 50, (255, 225, 222)), ("", 0, None),
-                                   (p["caption"].upper(), 118, "white")], RED)
+                hook_bg = _acc() if S["hook_bg"] == "accent" else (13, 17, 23)
+                words = p["caption"].upper().split()
+                full = _full_card([(f"DAILY BULLETIN · {date_label}", 50, (255, 225, 222)), ("", 0, None),
+                                   (" ".join(words), 118, "white")], hook_bg, bar=S["hook_bg"] != "accent")
+                cache = {}
                 for f in range(n_frames):
                     t = f / FPS
-                    s = 1.25 - 0.25 * min(1, t / 0.3)                   # slam-in
-                    fr = _scaled(card.convert("RGBA"), s) if t < 0.3 else card.convert("RGBA")
+                    if S["hook"] == "type":                            # words appear one by one
+                        k = min(len(words), 1 + int(t / 0.12))
+                        if k not in cache:
+                            cache[k] = _full_card([(f"DAILY BULLETIN · {date_label}", 50, (255, 225, 222)),
+                                                   ("", 0, None), (" ".join(words[:k]), 118, "white")], hook_bg,
+                                                  bar=S["hook_bg"] != "accent").convert("RGBA")
+                        fr = cache[k].copy()
+                    elif S["hook"] == "rise" and t < 0.35:             # text rises into place
+                        fr = Image.new("RGBA", (1080, 1920), hook_bg + (255,))
+                        fr.alpha_composite(full.convert("RGBA").crop((0, 0, 1080, 1920 - int(220 * (1 - t / 0.35)))),
+                                           (0, int(220 * (1 - t / 0.35))))
+                    elif S["hook"] == "flash" and t < 0.2:             # white flash, then the card
+                        fr = Image.blend(Image.new("RGB", (1080, 1920), "white"), full, t / 0.2).convert("RGBA")
+                    elif S["hook"] == "slam" and t < 0.3:
+                        fr = _scaled(full.convert("RGBA"), 1.25 - 0.25 * t / 0.3)
+                    else:
+                        fr = full.convert("RGBA")
                     ci = max([j for j, a in enumerate(chunk_at) if a <= t] or [-1])
                     if ci >= 0 and t >= voice_from:
                         fr.alpha_composite(_pop(cap_layers[ci], t - chunk_at[ci]), (0, 1480))
@@ -302,7 +353,8 @@ def make(sid: str, voice: str, lead_in: float = 1.3) -> Path | None:
                 continue
             if p["kind"] == "outro":
                 card = _full_card([("FULL STORIES", 120, "white"), ("BANGSPORTDAILY.COM", 96, "white"),
-                                   ("", 0, None), ("Follow for tomorrow's results", 56, (255, 225, 222))], RED)
+                                   ("", 0, None), ("Follow for tomorrow's results", 56, (255, 225, 222))],
+                                  _acc() if S["hook_bg"] == "accent" else (13, 17, 23), bar=S["hook_bg"] != "accent")
                 for f in range(n_frames):
                     t = f / FPS
                     s = 1.12 - 0.12 * min(1, t / 0.25)
@@ -319,7 +371,7 @@ def make(sid: str, voice: str, lead_in: float = 1.3) -> Path | None:
                 vis.append({"kind": "graphic", "image": _key_graphic(_sport(cfg, a, "en") if a else "", p.get("key", ""),
                                                                       p.get("headline", ""))})
             bases = [_base(x) for x in vis]
-            per = max(1.8, (t1 - t0) / len(bases))
+            per = max(S["cut"], (t1 - t0) / len(bases))
             chrome = _chrome(_sport(cfg, a, "en") if a else "", f"{k_story}/{n_st}", date_label)
             key = _key_layer(p.get("key", ""))
             credit_cache = {}
@@ -328,7 +380,7 @@ def make(sid: str, voice: str, lead_in: float = 1.3) -> Path | None:
                 vi = min(len(bases) - 1, int(t // per))
                 tl = t - vi * per
                 base = bases[vi]
-                z = 1.0 + 0.06 * min(1, tl / per) + (0.05 if vi % 2 else 0)      # punch-in on every cut
+                z = 1.0 + S["zoom"] * min(1, tl / per) + (0.05 if vi % 2 else 0)   # punch-in on every cut
                 cw, ch = int(base.width / z), int(base.height / z)
                 cx, cy = (base.width - cw) // 2, (base.height - ch) // 2
                 pic = base.crop((cx, cy, cx + cw, cy + ch)).resize((1080, VIS_H), Image.BILINEAR)

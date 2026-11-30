@@ -39,7 +39,9 @@ stop and ask the editor.** When in doubt, do not publish.
    video-safe free licences only (no share-alike) with the credit on screen, or our own cards and graphics; never
    match footage, TV screenshots, Getty or social-media images. "AI voice" on every frame and in the description.
    **Nothing is posted automatically**: the video and its description (`output/voice/bulletin-<date>.txt`) wait
-   for the editor's approval. Vary the hook and running order (the code does); when the editor records himself in
+   for the editor's approval. The editor approved the format (30 Nov 2026) and left the look to Claude: each night
+the accent colour, hook animation, caption size, pace and graphic pattern change (`bulletin.choose_style`; never the
+same colour or hook as the night before), the BANG logo stays. Vary the hook and running order (the code does); when the editor records himself in
    the studio, his opening can replace the AI hook (repetitive AI-only videos risk YouTube monetisation).
    Facebook itself sometimes notifies the editor with a "Create event" form built from one of our posts (its own
    suggestion, with a made-up date). Nothing is created until someone clicks "Create event". Tell the editor to
