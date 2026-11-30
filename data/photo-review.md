@@ -4,21 +4,6 @@ Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
-## 📝 DRAFT · Malaysia Threatens 2028 Thomas and Uber Cups Boycott Over Format Change
-`2026-11-30-news-f91be5` · 2026-11-30
-
-<img src="https://upload.wikimedia.org/wikipedia/commons/9/92/Tengku_Zafrul_2022_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **Tengku Zafrul Aziz**<br>2022 · Public domain · [source](https://commons.wikimedia.org/wiki/File:Tengku_Zafrul_2022_(cropped).jpg)<br>AI sees: _portrait of Malaysian politician Tengku Zafrul Aziz in a suit_
-<br clear="left">
-
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Lee_Chong_Wei_in_the_2012_Summer_Olympics_%283to4_portrait%29.jpg/1280px-Lee_Chong_Wei_in_the_2012_Summer_Olympics_%283to4_portrait%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **Lee Chong Wei**<br>2012 · CC BY-SA 2.0 · [source](https://commons.wikimedia.org/wiki/File:Lee_Chong_Wei_in_the_2012_Summer_Olympics_(3to4_portrait).jpg)<br>AI sees: _Malaysian badminton player Lee Chong Wei competing in mid-air_
-<br clear="left">
-
----
-
 ## 📝 DRAFT · Sukant Kadam Wins SL4 Singles Gold and Doubles Silver at Thailand Para Badminton International
 `2026-11-30-news-ddead8` · 2026-11-30
 
@@ -55,6 +40,21 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Alison_dos_Santos_sets_a_world_record_in_the_400_meter_hurdles_at_the_Wanda_Diamond_League%E2%80%99s_Weltklasse_Z%C3%BCrich_athletics_competition._01.jpg/1280px-Alison_dos_Santos_sets_a_world_record_in_the_400_meter_hurdles_at_the_Wanda_Diamond_League%E2%80%99s_Weltklasse_Z%C3%BCrich_athletics_competition._01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
 
 **3. 🟢 OK**<br>Caption: **Alison dos Santos**<br>2026 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Alison_dos_Santos_sets_a_world_record_in_the_400_meter_hurdles_at_the_Wanda_Diamond_League%E2%80%99s_Weltklasse_Z%C3%BCrich_athletics_competition._01.jpg)<br>AI sees: _Brazilian hurdler Alison dos Santos smiling with flowers at a track meeting_
+<br clear="left">
+
+---
+
+## ✅ live · Malaysia Threatens 2028 Thomas and Uber Cups Boycott Over Format Change
+`2026-11-30-news-f91be5` · 2026-11-30
+
+<img src="../docs/photos/c/84e2195d1e649075-640.jpg" width="240" align="left" hspace="10">
+
+**1. 🟢 OK** · cover<br>Caption: **Tengku Zafrul Aziz**<br>2022 · Public domain · [source](https://commons.wikimedia.org/wiki/File:Tengku_Zafrul_2022_(cropped).jpg)<br>AI sees: _portrait of Malaysian politician Tengku Zafrul Aziz in a suit_
+<br clear="left">
+
+<img src="../docs/photos/c/ed6842ee50275805-640.jpg" width="240" align="left" hspace="10">
+
+**2. 🟢 OK**<br>Caption: **Lee Chong Wei**<br>2012 · CC BY-SA 2.0 · [source](https://commons.wikimedia.org/wiki/File:Lee_Chong_Wei_in_the_2012_Summer_Olympics_(3to4_portrait).jpg)<br>AI sees: _Malaysian badminton player Lee Chong Wei competing in mid-air_
 <br clear="left">
 
 ---
