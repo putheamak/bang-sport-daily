@@ -1,0 +1,110 @@
+[
+  {
+    "run_at": "2026-11-30T08:42:02+00:00",
+    "radar_updated": "2026-11-30T05:42:33+00:00",
+    "top": [
+      {
+        "key": "6319710d87",
+        "title": "Alcaraz and Jodar fire Spain into Davis Cup final",
+        "lang": "en",
+        "sport": "tennis",
+        "outlets": 34,
+        "heat": 76.8
+      },
+      {
+        "key": "65cc75a361",
+        "title": "England Beat Australia In Thrilling 4th T20I Despite Mitchell Marsh's 119, Clinch Series Win",
+        "lang": "en",
+        "sport": "cricket",
+        "outlets": 21,
+        "heat": 46.1
+      },
+      {
+        "key": "28d2e7d9fc",
+        "title": "Antonelli Wins Qatar Grand Prix for 10th Victory of 2026",
+        "lang": "en",
+        "sport": "motorsport",
+        "outlets": 20,
+        "heat": 45.48
+      },
+      {
+        "key": "a7195c470f",
+        "title": "Dos Santos and Russell Crowned World Athletes of the Year After Record-Breaking 2026",
+        "lang": "en",
+        "sport": "olympic",
+        "outlets": 16,
+        "heat": 36.71
+      },
+      {
+        "key": "0f66e94112",
+        "title": "Терещенко завоевала золото в масс‑старте на этапе Кубка Содружества в Ханты‑Мансийске",
+        "lang": "ru",
+        "sport": null,
+        "outlets": 12,
+        "heat": 28.28
+      }
+    ],
+    "combat": [
+      {
+        "key": "e69702b13f",
+        "title": "UFC Champion Justin Gaethje Picks Between Arman Tsarukyan and Alexander Volkanovski for Next Title Fight",
+        "lang": "en",
+        "sport": "combat",
+        "outlets": 9,
+        "heat": 22.45
+      },
+      {
+        "key": "c0b1daaa4e",
+        "title": "Agit Kabayel retains WBC World Heavyweight title in BIZARRE finish!",
+        "lang": "en",
+        "sport": "combat",
+        "outlets": 8,
+        "heat": 20.25
+      },
+      {
+        "key": "a378f47c3b",
+        "title": "Henry Cejudo vs. Arman Tsarukyan Set to Headline RAF 17 In Charlotte",
+        "lang": "en",
+        "sport": "combat",
+        "outlets": 5,
+        "heat": 13.84
+      },
+      {
+        "key": "3ba6397af7",
+        "title": "​Карина Ибрагимова вышла в финал Кубка мира по боксу!",
+        "lang": "ru",
+        "sport": "combat",
+        "outlets": 5,
+        "heat": 13.55
+      },
+      {
+        "key": "a56159a40e",
+        "title": "Baisangur Susurkaev Withdraws from UFC 335 Due to Injury",
+        "lang": "en",
+        "sport": "combat",
+        "outlets": 5,
+        "heat": 13.5
+      }
+    ],
+    "picks": [
+      {
+        "id": "2026-11-30-news-92d26a",
+        "type": "news",
+        "headline": "Lebanon Edge China 101-100 in Overtime Thriller to Seal World Cup Berth",
+        "region": "china",
+        "sport": "basketball",
+        "top_rank": null,
+        "combat_rank": null
+      },
+      {
+        "id": "2026-11-30-news-f4cfe2",
+        "type": "news",
+        "headline": "Italy Clinch Fourth Consecutive Davis Cup as Musetti and Vavassori Defeat Spain in Bologna",
+        "region": "global",
+        "sport": "tennis",
+        "top_rank": 1,
+        "combat_rank": null
+      }
+    ]
+  }
+]

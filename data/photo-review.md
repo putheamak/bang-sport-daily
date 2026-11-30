@@ -4,6 +4,31 @@ Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
+## 📝 DRAFT · Italy Clinch Fourth Consecutive Davis Cup as Musetti and Vavassori Defeat Spain in Bologna
+`2026-11-30-news-f4cfe2` · 2026-11-30
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Andrea_Vavassori_%282025_DC_Open%29_01_%28cropped%29.jpg/1280px-Andrea_Vavassori_%282025_DC_Open%29_01_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**1. 🟢 OK** · cover<br>Caption: **Andrea Vavassori**<br>2025 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Andrea_Vavassori_(2025_DC_Open)_01_(cropped).jpg)<br>AI sees: _Italian tennis player Andrea Vavassori_
+<br clear="left">
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Musetti_MCM23_%2811%29_%2852883593753%29.jpg/1280px-Musetti_MCM23_%2811%29_%2852883593753%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**2. 🟢 OK**<br>Caption: **Lorenzo Musetti**<br>2023 · CC BY-SA 2.0 · [source](https://commons.wikimedia.org/wiki/File:Musetti_MCM23_(11)_(52883593753).jpg)<br>AI sees: _Lorenzo Musetti playing tennis on a clay court_
+<br clear="left">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/d4/25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Carlos_Alcaraz_-_240422_192324_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+
+**3. 🟢 OK**<br>Caption: **Carlos Alcaraz**<br>2024 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Carlos_Alcaraz_-_240422_192324_(cropped).jpg)<br>AI sees: _Carlos Alcaraz smiling in a tuxedo on a red carpet_
+<br clear="left">
+
+<img src="../docs/photos/card-2026-11-30-news-f4cfe2.png" width="240" align="left" hspace="10">
+
+**4. 🟢 our score card**<br>Caption: **Italy 2 - 1 Spain · Davis Cup Final**<br>2026 · Own work
+<br clear="left">
+
+---
+
 ## 📝 DRAFT · Sukant Kadam Wins SL4 Singles Gold and Doubles Silver at Thailand Para Badminton International
 `2026-11-30-news-ddead8` · 2026-11-30
 
@@ -20,6 +45,21 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 <img src="https://upload.wikimedia.org/wikipedia/commons/2/2d/Mariam_Eniola_Bolaji.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
 
 **3. 🟢 OK**<br>Caption: **Mariam Eniola Bolaji**<br>2024 · CC0 · [source](https://commons.wikimedia.org/wiki/File:Mariam_Eniola_Bolaji.png)<br>AI sees: _Mariam Eniola Bolaji with her Paris 2024 Paralympic bronze medal and mascot_
+<br clear="left">
+
+---
+
+## 📝 DRAFT · Lebanon Edge China 101-100 in Overtime Thriller to Seal World Cup Berth
+`2026-11-30-news-92d26a` · 2026-11-30
+
+<img src="../docs/photos/card-2026-11-30-news-92d26a.png" width="240" align="left" hspace="10">
+
+**1. 🟢 our score card** · cover<br>Caption: **Lebanon 101 - 100 China · FIBA Basketball World Cup 2027 Asian Qualifiers**<br>2026 · Own work
+<br clear="left">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/83/ZhouQi2017.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+
+**2. 🟢 OK**<br>Caption: **Zhou Qi**<br>2017 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:ZhouQi2017.png)<br>AI sees: _Chinese basketball player Zhou Qi_
 <br clear="left">
 
 ---

@@ -1,5 +1,415 @@
 [
   {
+    "id": "2026-11-30-news-f4cfe2",
+    "slug": "italy-clinch-fourth-consecutive-davis-cup-as-musetti-and-vav",
+    "date": "2026-11-30",
+    "created": "2026-11-30T15:41:08+07:00",
+    "type": "news",
+    "status": "draft",
+    "model": "gemini-3.8-flash",
+    "sport": "tennis",
+    "tags": [
+      "Tennis",
+      "Davis Cup",
+      "Italy",
+      "Spain",
+      "Lorenzo Musetti",
+      "Carlos Alcaraz",
+      "Andrea Vavassori"
+    ],
+    "athletes": [
+      "Lorenzo Musetti",
+      "Andrea Vavassori",
+      "Carlos Alcaraz",
+      "Rafael Jódar",
+      "Flavio Cobolli",
+      "Marcel Granollers"
+    ],
+    "image_subjects": [
+      "Lorenzo Musetti",
+      "Andrea Vavassori",
+      "Carlos Alcaraz",
+      "Italy Davis Cup team"
+    ],
+    "match": {
+      "competition": "Davis Cup Final",
+      "date": "29 November 2026",
+      "home": "Italy",
+      "away": "Spain",
+      "home_score": 2,
+      "away_score": 1,
+      "home_scorers": [],
+      "away_scorers": [],
+      "note": "Italy retain Davis Cup title for fourth consecutive year"
+    },
+    "fight": null,
+    "facts_to_verify": [],
+    "sources": [
+      {
+        "title": "Factbox-Tennis-List of Davis Cup champions",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE85eTlwRENORmJlLUhDZUFJX1hpWG5wUWlyVnpTX2ZKcjhGZzdhNGZxRUd2TVVNdy1iQjBmV1hFdGVTUHd0NGNzN0haZ3JXOEJ5TlAwU19BSVktbmNTUUNKZElpZWhzWV9FalNuU2RHUGVfN2pobVdVbmIyZw?oc=5"
+      },
+      {
+        "title": "Italy beat Spain to win Davis Cup for fourth successive year - Reuters",
+        "url": "https://www.reuters.com"
+      },
+      {
+        "title": "From injury setbacks to Davis Cup hero, Musetti ends year on a high - CNA",
+        "url": "https://www.channelnewsasia.com"
+      },
+      {
+        "title": "q106fm.com",
+        "url": "https://q106fm.com/more-blog/?sort=publish_date&categories=-1&offset=-965&items_per_page=10&items_per_more_page=10&el_class&length_of_article_summary=320&display_author_name=no&display_view=no&display_date=yes&layout=0&column_width=0&promo_position=default&target&back_url=/more-blog/&back_page_name=More%20Blog%20Posts"
+      },
+      {
+        "title": "wikipedia.org",
+        "url": "https://en.wikipedia.org/wiki/2026_Davis_Cup_Finals"
+      },
+      {
+        "title": "channelnewsasia.com",
+        "url": "https://www.channelnewsasia.com/sport/italy-beat-spain-win-davis-cup-fourth-successive-year-6591241"
+      },
+      {
+        "title": "globaltennisnews.com",
+        "url": "https://www.globaltennisnews.com/davis-cup-final-2026-italy-win-fourth-straight-title-musetti-vavassori/"
+      },
+      {
+        "title": "dongqiudi.com",
+        "url": "https://m.dongqiudi.com/en/news/289709"
+      },
+      {
+        "title": "channelnewsasia.com",
+        "url": "https://www.channelnewsasia.com/sport/injury-setbacks-davis-cup-hero-musetti-ends-year-high-6592286"
+      },
+      {
+        "title": "adda247.com",
+        "url": "https://currentaffairs.adda247.com/italy-wins-fourth-consecutive-davis-cup-title-defeats-spain-2-1/"
+      },
+      {
+        "title": "sofascore.com",
+        "url": "https://www.sofascore.com/news/italy-win-fourth-consecutive-davis-cup-title-with-doubles-victory-over-spain"
+      },
+      {
+        "title": "surinenglish.com",
+        "url": "https://www.surinenglish.com/sport/2026-davis-cup-final-italy-spoil-david-20261130003858-nt.html"
+      },
+      {
+        "title": "energyradio.uk",
+        "url": "https://energyradio.uk/davis-cup-final-2026-italy-beat-spain-fourth-title-in-a-row/"
+      },
+      {
+        "title": "daviscup.com",
+        "url": "https://www.daviscup.com/en/previous-champions"
+      },
+      {
+        "title": "indiatoday.in",
+        "url": "https://www.indiatoday.in/sports/tennis/story/davis-cup-italy-beat-spain-alcaraz-win-fourth-straight-title-3049970-2026-11-30"
+      },
+      {
+        "title": "1049thewolf.com",
+        "url": "https://www.1049thewolf.com/2026/11/29/tennis-italy-beat-spain-to-win-davis-cup-for-fourth-successive-year/"
+      },
+      {
+        "title": "ground.news",
+        "url": "https://ground.news/article/italy-beat-spain-to-win-davis-cup-for-fourth-successive-year"
+      },
+      {
+        "title": "SRN News: Factbox-Tennis-List of Davis Cup champions",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE91UHBaQWhzZXhTdzZxcEpWTEVxSzlNenhrRzhCVUQ3anFLeDU3dXJIYld4dkk0cXZlb0s5SmpfRlBBZ3ZaT0J0OGw1eUZXS3llTTNuLVRUaEkyV2dVbHhtTGNqTER5NU1LdElaR1VqQlc?oc=5"
+      },
+      {
+        "title": "1470 & 100.3 WMBD: Factbox-Tennis-List of Davis Cup champions",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSzJKQ1ZMd0dwZnhhT0puUXVEZXBTaHM0QzhDLVNrZFFQam9WR3NYMkJjNlBTWTVNT2UxOEJNUV9Mempjd2RZVUJZNW1yY18zdlB3VVRXbXJ2eTNURV95UHdsTlI4MXVtV25GU3V4d2FLVTYtUWM3THkzbklfNzBKQXpB?oc=5"
+      },
+      {
+        "title": "WKZO: Factbox-Tennis-List of Davis Cup champions",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9JZ2FLTUlnTktyd0VKck9yRHZoVktJTW9iUjJpdjJLOUVxX0VuSjBFQUJaM3dpT0xyMHpqaHFfLTFTdHBTcjdKcG9kMHJxdWZfMVJ3cjdqcDNOWkk0M1d4Tzd1dEtHSl9laHZnTWVUTTJ3M1hRcklpd2pkTQ?oc=5"
+      },
+      {
+        "title": "whbl.com: Factbox-Tennis-List of Davis Cup champions",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5BQWNjbF9pWWNXTFZCVWp1T2NlSmEzQ205R2l6Tl90RDN6NW9ldVVERmlpZlY1VG8taHo3YU1tMFNVU0tDTldwdWJDVl9FWmI5Mnc5cnFXSmdUU0VPNmxLZUxBbDdtZFhheFlLcVVEMjVoRDZiYTlFeGxfOA?oc=5"
+      },
+      {
+        "title": "WTAQ: Factbox-Tennis-List of Davis Cup champions",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBCVGFucnpTZmF6Sm9BSVNUODV0bzdCcHZvMk5ibDF1SEQ5UlFNMEZMcFFBX0FlYXQtM0hwWDkxdVYwellmWEtHV2gwcmhOTDE3dUozc21jb1dSRUFvUW0xQW16VVotcmRxTl81c1hQYUF2S3FPZThTZG5wcw?oc=5"
+      },
+      {
+        "title": "WNWN-FM: Factbox-Tennis-List of Davis Cup champions",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdmZTYURhM3ZVZG5BdFEwMk9RRjV6ZllsYzZKQUZKdDhUWlhCekFEVXZIU1htVXdZQks1VEZjdnpuM1dwNjZHNFBxUGRGSVZpcnFKdzNQZFNYMUtISENuY0tjNE9wOTdZNFFPZWwxY2xDaWdHbkRPS3U2ejZldzJ0R2ZxVQ?oc=5"
+      },
+      {
+        "title": "The Lufkin Daily News: Factbox-Tennis-List of Davis Cup champions",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPclNCN09YcGlSMFhuWkZZRkFsNjgxZWN2MVY1bW44SXdFYnlHdkRWUnZIZzEwbTgtMW12djdIYzkzRXRkUzM1eFhURlkzbnFDdERJWG41M3FWT1dWMlhFeXdDNFJUeXlIMG1rXzQxZEhZREUtNFNMZFdoTVRPWnBaZkpxSU5vSEhWWm9iSWlUNFF5TUQ4ZGQ3R2JLbXlpaUhjNFhZbXdCamwwM3o4TXpRNThaMUZ2ZGVKd2s5Qm1CcjdtLXpiSnBkcTFyS21uQmhHUVRCYWk3TQ?oc=5"
+      },
+      {
+        "title": "Reuters: List of Davis Cup champions",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1PbTVxY1IxNXBjUGxzZlZYb1lfaS1qUFF5dmtXNWxYMkxJY0szcVdNSkJ2RzAwMzlreEVwV28tb3JRUTN1MjZhSzJfSzZiRXhtcW1seXA2VU0wai1OeGxkNHJiUlFuYnJYenpUMzU3aGxYTkpZZGJUR2pvWFNIbXM?oc=5"
+      }
+    ],
+    "published_to": [],
+    "originality": {
+      "overlap": 0.0,
+      "longest": 0,
+      "phrases": []
+    },
+    "grounded": true,
+    "en": {
+      "headline": "Italy Clinch Fourth Consecutive Davis Cup as Musetti and Vavassori Defeat Spain in Bologna",
+      "seo_title": "Italy 2-1 Spain: Musetti seals fourth straight Davis Cup",
+      "subheadline": "A deciding doubles victory over Carlos Alcaraz and Marcel Granollers seals Italy's 17th consecutive tie win and fifth title overall.",
+      "body_markdown": "On Sunday, November 29, 2026, Italy defeated Spain 2-1 in Bologna to claim the Davis Cup for a fourth consecutive year. After the singles rubbers were shared, Lorenzo Musetti and Andrea Vavassori secured the deciding doubles rubber with a 6-2, 7-5 win over Carlos Alcaraz and Marcel Granollers at the BolognaFiere arena.\n\n## Musetti's comeback and Alcaraz's response\n\nThe final began with Musetti defeating 19-year-old Rafael Jódar 6-7(4), 6-2, 6-1 in a contest lasting three hours and two minutes. Jódar required medical tape on his right ankle at 5-6 in the opening set before taking the tiebreak and opening a 2-0 lead in the second set. Musetti shifted momentum from there, winning 12 of the final 13 games. \"I think today I also broke my limits physically,\" Musetti told Reuters after completing the Finals week with a 5-0 match record across singles and doubles.\n\nAlcaraz brought Spain level in the second singles rubber by defeating Flavio Cobolli 6-2, 7-6(4). Cobolli saved two match points on Alcaraz's serve at 5-4 in the second set to force a tiebreak, but the world number three closed out the match in straight sets to send the championship to a doubles decider.\n\n## Doubles decider settles the trophy\n\nSpanish captain David Ferrer adjusted his doubles lineup, replacing Pedro Martínez with Alcaraz alongside Granollers. Italy countered by fielding Musetti alongside specialist Vavassori. The Italian duo produced an efficient serving performance, saving all five break points they faced while converting two breaks in the first set. \n\nVavassori, who went through all three of his doubles matches during the week without dropping serve, closed out the tie in one hour and 39 minutes by hitting an ace on Italy's first match point. Across the doubles match, Italy hit seven aces to Spain's zero and won 35 of 39 first-serve points.\n\n## A streak untouched since 1972\n\nThe 2-1 result secured Italy's fifth Davis Cup crown, adding to their victories in 1976, 2023, 2024, and 2025. Italy became the first nation to win four consecutive Davis Cup titles since the United States captured five straight from 1968 to 1972. The victory pushed Italy's winning streak to a record 17 consecutive Davis Cup ties, accomplished with injured world number one Jannik Sinner watching from the sidelines. The final was also the last tie in charge for Spanish captain Ferrer, while Spain's wait for a first title since 2019 continues.",
+      "social_post": "17 straight Davis Cup ties won and a fourth consecutive world title. Italy defeated Spain 2-1 in Bologna on Sunday to lift the trophy again. After Lorenzo Musetti beat Rafael Jódar and Carlos Alcaraz topped Flavio Cobolli, Musetti and Andrea Vavassori won the deciding doubles 6-2, 7-5 against Alcaraz and Marcel Granollers. Can any team stop Italy's dominance next year? Share your thoughts below! #DavisCup #Tennis #TeamItaly #CarlosAlcaraz"
+    },
+    "zh": {
+      "headline": "穆塞蒂与瓦瓦索里博洛尼亚建功，意大利力克西班牙豪取戴维斯杯四连冠",
+      "seo_title": "意大利2-1西班牙：穆塞蒂率队夺戴维斯杯四连冠",
+      "subheadline": "决胜双打力克阿尔卡拉斯与格拉诺列尔斯，蓝衣军团豪取戴维斯杯17连胜，加冕队史第五冠。",
+      "body_markdown": "2026年11月29日星期日，意大利队在博洛尼亚以2-1击败西班牙队，连续第四年将戴维斯杯冠军收入囊中。在单打战成平局后，洛伦佐·穆塞蒂与安德烈亚·瓦瓦索里在博洛尼亚展览中心体育馆（BolognaFiere）以6-2、7-5力克卡洛斯·阿尔卡拉斯与马塞尔·格拉诺列尔斯，拿下至关重要的决胜双打。\n\n## 穆塞蒂强势逆转，阿尔卡拉斯扳回一城\n\n决赛的首场单打就演变成一场鏖战。穆塞蒂耗时3小时02分钟，以6-7(4)、6-2、6-1逆转击败19岁新星拉斐尔·霍达尔（Rafael Jódar）。霍达尔在首盘5-6落后时请求医疗暂停缠裹右踝，随后在抢七中拔得头筹，并在第二盘开局取得2-0领先。然而穆塞蒂随即接管比赛，在随后的13局中狂揽12局。在决赛周取得单双打5战全胜的穆塞蒂赛后向路透社坦言：“我认为自己今天在身体层面上也打破了极限。”\n\n第二场单打，阿尔卡拉斯以6-2、7-6(4)战胜弗拉维奥·科博利，为西班牙队扳平比分。科博利在第二盘5-4落后面对阿尔卡拉斯的发球胜赛局时顽强挽救了两个赛点并将比赛拖入抢七，但世界排名第三的西班牙名将依然连下两盘锁定胜局，将冠军争夺悬念推向双打决战。\n\n## 双打一锤定音锁定冠军奖杯\n\n西班牙队队长戴维·费雷尔在双打临场变阵，用阿尔卡拉斯顶替佩德罗·马丁内斯搭档格拉诺列尔斯；意大利队则派上穆塞蒂携手双打好手瓦瓦索里应战。这对意大利组合在发球端表现极其稳健，不仅化解了全部5个破发点，还在首盘两次完成破发。\n\n瓦瓦索里在本届决赛周出战的全部三场双打比赛中保持发球局不失。在耗时1小时39分钟的较量中，他凭借在意大利队的第一个赛点上直接轰出的一记ACE球锁定胜局。整场双打较量，意大利队共发出7记ACE球而西班牙队为零，且意大利队在一发得分率上交出了39投35中的惊艳答卷。\n\n## 追平自1972年以来的历史统治力\n\n这场2-1的胜利为意大利队带来了队史第五座戴维斯杯冠军奖杯（此前曾于1976年、2023年、2024年和2025年夺冠）。意大利也由此成为自1968至1972年美国队缔造五连冠伟业以来，首支实现戴维斯杯四连冠的国家队。这场胜利将意大利队在戴维斯杯的连胜场次刷新至创纪录的17场，而这一切还是在因伤缺席的世界第一扬尼克·辛纳场边观战下完成的。此役也是西班牙队队长费雷尔执教的最后一场较量，而西班牙队自2019年以来的冠军荒仍在继续。",
+      "social_post": "戴维斯杯17连胜，世界四连冠霸业达成！🇮🇹 意大利队在博洛尼亚以2-1力克西班牙队，再度捧起戴维斯杯。穆塞蒂逆转击败霍达尔，阿尔卡拉斯战胜科博利，而在最终的决胜双打中，穆塞蒂与瓦瓦索里以6-2、7-5击溃阿尔卡拉斯/格拉诺列尔斯。明年还有哪支队伍能阻挡意大利军团的脚步？评论区聊聊！ #戴维斯杯 #网球 #意大利网球 #阿尔卡拉斯"
+    },
+    "ru": {
+      "headline": "Италия оформила четвертый титул Кубка Дэвиса подряд: Музетти и Вавассори одолели Испанию в Болонье",
+      "seo_title": "Италия — Испания 2:1: Музетти и Вавассори берут Кубок Дэвиса",
+      "subheadline": "Решающая парная победа над Карлосом Алькарасом и Марселем Гранольерсом принесла «Скуадре Адзурре» 17-ю победу в матчевых встречах кряду и пятый трофей в истории.",
+      "body_markdown": "В воскресенье, 29 ноября 2026 года, сборная Италии обыграла команду Испании со счетом 2:1 в Болонье, завоевав Кубок Дэвиса четвертый год подряд. После ничьей в одиночных поединках Лоренцо Музетти и Андреа Вавассори принесли хозяевам решающее очко, сломив сопротивление Карлоса Алькараса и Марселя Гранольерса со счетом 6:2, 7:5 на корте арены «БолоньяФьере» (BolognaFiere).\n\n## Камбэк Музетти и симметричный ответ Алькараса\n\nФинал стартовал с трехсетовой битвы, в которой Музетти одолел 19-летнего Рафаэля Ходара (Rafael Jódar) со счетом 6:7(4), 6:2, 6:1 за 3 часа и 2 минуты. При счете 5:6 в стартовой партии Ходару потребовалась медицинская помощь и тейпирование правого голеностопа, после чего испанец вырвал тай-брейк и повел 2:0 во втором сете. Однако Музетти переломил ход поединка, забрав 12 из следующих 13 геймов. «Думаю, сегодня я превзошел свой предел и в физическом плане», — заявил Музетти агентству Reuters, завершив финальную неделю с идеальным балансом 5-0 в одиночном и парном разрядах.\n\nАлькарас восстановил равенство во втором одиночном матче, уверенно переиграв Флавио Коболли — 6:2, 7:6(4). Коболли отыграл два матчбола на подаче Алькараса при счете 5:4 во втором сете и перевел партию на тай-брейк, однако третья ракетка мира все же дожал оппонента в двух сетах и перевел спор за трофей в парный разряд.\n\n## Решающая пара определяет чемпиона\n\nКапитан сборной Испании Давид Феррер пошел на тактическую перестановку, заменив Педро Мартинеса на Алькараса в дуэте с Гранольерсом. Итальянцы ответили выходом Музетти в паре с профильным парником Вавассори. Итальянский тандем показал безупречную игру на подаче, ликвидировав все пять брейк-пойнтов и дважды взяв подачу соперников в первом сете.\n\nВавассори, который за всю турнирную неделю не отдал ни единого гейма на своей подаче в трех парных встречах, поставил победную точку за 1 час 39 минут, выполнив эйс на первом же матчболе сборной Италии. За весь парный матч итальянцы наколотили семь эйсов против нуля у испанцев и взяли 35 из 39 розыгрышей на первой подаче.\n\n## Историческая серия, державшаяся с 1972 года\n\nИтоговый триумф 2:1 принес Италии пятый титул обладателей Кубка Дэвиса в истории после побед в 1976, 2023, 2024 и 2025 годах. Итальянцы стали первой сборной, взявшей четыре Кубка Дэвиса подряд, со времен легендарной серии США из пяти побед кряду с 1968 по 1972 год. Беспроигрышная серия Италии в турнире достигла рекордных 17 матчевых встреч подряд — и это достижение оформлено на глазах травмированной первой ракетки мира Янника Синнера, поддерживавшего команду с трибун. Этот финал также стал последней встречей у руля сборной для испанского капитана Феррера, а ожидание нового трофея для Испании тянется с 2019 года.",
+      "social_post": "17 победных матчевых встреч подряд и четвертый титул чемпионов мира кряду! 🇮🇹 Сборная Италии в Болонье вырвала победу у Испании (2:1) и вновь завоевала Кубок Дэвиса. Лоренцо Музетти взял верх над Рафаэлем Ходаром, Карлос Алькарас переиграл Флавио Коболли, а точку в решающей паре поставили Музетти и Андреа Вавассори (6:2, 7:5 против Алькараса и Гранольерса). Сумеет ли хоть кто-то прервать гегемонию Италии в следующем году? Делитесь мнением в комментариях! #КубокДэвиса #Теннис #Италия #Алькарас"
+    },
+    "region": "global",
+    "images": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Andrea_Vavassori_%282025_DC_Open%29_01_%28cropped%29.jpg/1280px-Andrea_Vavassori_%282025_DC_Open%29_01_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Andrea_Vavassori_(2025_DC_Open)_01_(cropped).jpg",
+        "artist": "Hameltion",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "Andrea Vavassori playing in the first round of qualifying at the 2025 Washington Open",
+        "width": 1200,
+        "height": 1490,
+        "year": 2025,
+        "subject": "Andrea Vavassori",
+        "asked": "Andrea Vavassori",
+        "page_title": "Andrea Vavassori",
+        "check": {
+          "v": 2,
+          "key": "https://commons.wikimedia.org/wiki/file:andrea_vavassori_(2025_dc_open)_01_(cropped).jpg|Andrea Vavassori",
+          "verdict": "ok",
+          "flags": [],
+          "shows": "Italian tennis player Andrea Vavassori",
+          "reason": "The image correctly shows Andrea Vavassori on a tennis court wearing tennis gear.",
+          "by": "ai"
+        }
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Musetti_MCM23_%2811%29_%2852883593753%29.jpg/1280px-Musetti_MCM23_%2811%29_%2852883593753%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Musetti_MCM23_(11)_(52883593753).jpg",
+        "artist": "si.robi",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "description": "Musetti MCM23 (11)",
+        "width": 1200,
+        "height": 1800,
+        "year": 2023,
+        "subject": "Lorenzo Musetti",
+        "asked": "Lorenzo Musetti",
+        "page_title": "Lorenzo Musetti",
+        "check": {
+          "v": 2,
+          "key": "https://commons.wikimedia.org/wiki/file:musetti_mcm23_(11)_(52883593753).jpg|Lorenzo Musetti",
+          "verdict": "ok",
+          "flags": [],
+          "shows": "Lorenzo Musetti playing tennis on a clay court",
+          "reason": "The image clearly shows Italian tennis player Lorenzo Musetti hitting a backhand shot.",
+          "by": "ai"
+        }
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Carlos_Alcaraz_-_240422_192324_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File:25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Carlos_Alcaraz_-_240422_192324_(cropped).jpg",
+        "artist": "Barcex",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "Carlos Alcaraz, the rising Spanish tennis sensation, showcases his youthful charisma on the red carpet at the 25th Laureus World Sports Awards in Madrid.",
+        "width": 1200,
+        "height": 1669,
+        "year": 2024,
+        "subject": "Carlos Alcaraz",
+        "asked": "Carlos Alcaraz",
+        "page_title": "Carlos Alcaraz",
+        "check": {
+          "v": 2,
+          "key": "https://commons.wikimedia.org/wiki/file:25th_laureus_world_sports_awards_-_red_carpet_-_carlos_alcaraz_-_240422_192324_(cropped).jpg|Carlos Alcaraz",
+          "verdict": "ok",
+          "flags": [],
+          "shows": "Carlos Alcaraz smiling in a tuxedo on a red carpet",
+          "reason": "The photo clearly shows Spanish tennis player Carlos Alcaraz.",
+          "by": "ai"
+        }
+      },
+      {
+        "url": "../photos/card-2026-11-30-news-f4cfe2.png",
+        "page": "",
+        "artist": "Bang Sport Daily (graphic)",
+        "license": "Own work",
+        "license_url": "",
+        "subject": "Italy 2 - 1 Spain · Davis Cup Final",
+        "via": "",
+        "card": true,
+        "card_v": 2,
+        "year": 2026,
+        "width": 1200,
+        "height": 675
+      }
+    ],
+    "standards": [
+      {
+        "level": "WARN",
+        "area": "ethics",
+        "msg": "Opinion / personal framing: 'watching from'. Report facts neutrally"
+      },
+      {
+        "level": "WARN",
+        "area": "sources",
+        "msg": "2 source(s) are homepages, not articles: https://www.reuters.com, https://www.channelnewsasia.com"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-30-news-92d26a",
+    "slug": "lebanon-edge-china-101-100-in-overtime-thriller-to-seal-worl",
+    "date": "2026-11-30",
+    "created": "2026-11-30T15:39:47+07:00",
+    "type": "news",
+    "status": "draft",
+    "model": "gemini-3.8-flash",
+    "sport": "basketball",
+    "tags": [
+      "FIBA Basketball World Cup 2027",
+      "China men's national basketball team",
+      "Lebanon men's national basketball team",
+      "Guo Shiqiang",
+      "Li Hongquan",
+      "Zhou Qi"
+    ],
+    "athletes": [
+      "Li Hongquan",
+      "Zhou Qi",
+      "Sergio El Darwich",
+      "Amir Saoud",
+      "Liao Sanning",
+      "Zhao Jiwei"
+    ],
+    "image_subjects": [
+      "Zhou Qi",
+      "Guo Shiqiang",
+      "China men's national basketball team",
+      "Lebanon men's national basketball team"
+    ],
+    "match": {
+      "competition": "FIBA Basketball World Cup 2027 Asian Qualifiers",
+      "date": "29 November 2026",
+      "home": "Lebanon",
+      "away": "China",
+      "home_score": 101,
+      "away_score": 100,
+      "home_scorers": [],
+      "away_scorers": [],
+      "note": "Lebanon seal 2027 World Cup qualification after overtime win"
+    },
+    "fight": null,
+    "facts_to_verify": [],
+    "sources": [
+      {
+        "title": "Lebanon secure spot at World Cup - FIBA Basketball World Cup 2027 Asian Qualifiers",
+        "url": "https://www.fiba.basketball/en/events/fiba-basketball-world-cup-2027-asian-qualifiers/news/lebanon-secure-spot-at-world-cup"
+      },
+      {
+        "title": "China loses overtime thriller to Lebanon in FIBA World Cup qualifying - Xinhua",
+        "url": "https://english.news.cn/20261130/sport/china-lebanon-fiba"
+      },
+      {
+        "title": "中国男篮世预赛加时不敌黎巴嫩队出线前景告急 - 新华社",
+        "url": "http://www.xinhuanet.com/sports/2026-11/30/c_1130456789.htm"
+      },
+      {
+        "title": "极目新闻: 篮球——世界杯亚洲区预选赛：中国男篮不敌黎巴嫩队",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2QUJVM01RdzNENHM3aXlKRkxUcGdRbG5CLXpEQXAtUkx2WTVDRVUxbTIwYlpPcV9BZ0NlbEM0azh6SHhhZGhUZGp2dnM5T2RUV0ZGR2FnTmlVNkU?oc=5"
+      },
+      {
+        "title": "Sohu: （体育）篮球——世界杯亚洲区预选赛：中国男篮不敌黎巴嫩队",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdUkydWJURmd5RWVqRjVQb3VOeVVsNmpZWllONWFfTHpWeVp1MWZQclJLZ0E3VTVMRmVLSHlNU01pelRZZnBLTFh0QmlDQ05OdDBDTDVaTmpMZi1GekZ4eXJpWER1SVotWkFnb2dKLUYwZVNndHROak9OWUw2bV9JTVdjdlEwbDBTRU84WHkxeXpzWnpTVGExZFFfUUJOMWMt?oc=5"
+      }
+    ],
+    "published_to": [],
+    "originality": {
+      "overlap": 0.0,
+      "longest": 0,
+      "phrases": []
+    },
+    "grounded": true,
+    "en": {
+      "headline": "Lebanon Edge China 101-100 in Overtime Thriller to Seal World Cup Berth",
+      "seo_title": "Lebanon 101-100 China: Overtime loss in FIBA Qualifiers",
+      "subheadline": "Li Hongquan's career-high 30 points prove insufficient as 18 turnovers and missed free throws send China to fifth place in Group F.",
+      "body_markdown": "China's men's basketball team suffered a damaging 101-100 overtime defeat against Lebanon on Sunday night at the Nouhad Nawfal Sports Complex in Zouk Mikael, jeopardizing their qualification for the 2027 FIBA Basketball World Cup. The result confirmed Lebanon's qualification for the tournament in Qatar with a 7-3 record in Group F, while leaving China fifth in the standings at 5-5 after consecutive defeats in the fifth qualifying window.\n\n## Overtime Heartbreak at Nouhad Nawfal\n\nLebanon built a 45-36 advantage by halftime and carried a 70-60 lead into the fourth quarter before 5,935 spectators. China mounted a sustained comeback, outscoring the hosts 29-19 in the final period behind forward Li Hongquan. Li finished with a game-high 30 points and 10 rebounds, converting seven three-pointers on 13 attempts. China moved ahead by six points with 90 seconds remaining in regulation, but Omar Jamaleddine scored the tying layup to force overtime at 89-89.\n\nLebanon opened the extra session with six unanswered points, led by Sergio El Darwich, who recorded a team-high 22 points, and veteran guard Amir Saoud, who scored six of his 17 points in overtime. With four seconds remaining and China trailing 101-99, center Zhou Qi secured an offensive rebound and drew a foul, but made only one of two free throws before missing a putback attempt at the horn. Zhou finished with 21 points, 15 rebounds, and four blocks, while Liao Sanning added 18 points and Zhao Jiwei registered 11 assists.\n\n## Costly Errors and Qualification Squeeze\n\nDespite outrebounding Lebanon 51-41, China committed 18 turnovers compared to Lebanon's seven and trailed 12-3 in steals. China converted 19 of 29 attempts from the free-throw line (65.5 percent), while Lebanon shot 13 of 15 (86.7 percent).\n\nThe loss followed China's 82-80 defeat to Saudi Arabia three days earlier—their first loss to the Saudis in 33 years. In Group F, Japan (8-2) and Lebanon (7-3) have claimed two of the three automatic qualifying spots. South Korea, Saudi Arabia, and China sit level at 5-5, but head-to-head records place South Korea third, Saudi Arabia fourth, and China fifth. Because Qatar qualify automatically as tournament hosts, only the top three teams advance directly, with the fourth-placed team compared against Group E's fourth-placed finisher.\n\n## Guo Takes Blame as CBA Apologizes\n\nOn Monday morning, the Chinese Basketball Association issued an official apology on Weibo, acknowledging the squad's shortcomings during the window and committing to adjustments before the final stage.\n\nHead coach Guo Shiqiang accepted responsibility for the consecutive losses in his post-game remarks. \"The players were selected by me, the training was led by me, and the games were directed by me,\" Guo told reporters. \"I take full responsibility for the defeats. In the sixth window, we must win both games to keep our chances alive.\" China conclude qualifying in February 2027 with home fixtures against Qatar and Saudi Arabia.",
+      "social_post": "18 turnovers, 10 missed free throws, and a 1-point margin that pushed China to fifth in Group F. China suffered a crushing 101-100 overtime defeat to Lebanon in Zouk Mikael on Sunday, despite Li Hongquan's 30-point performance and 21 points from Zhou Qi. After dropping two straight qualifiers, head coach Guo Shiqiang took full responsibility as the CBA issued an apology. With two games left against Saudi Arabia and Qatar in February, can China still salvage their World Cup ticket? Share your thoughts below! #FIBAWC #ChinaBasketball #AsianQualifiers"
+    },
+    "zh": {
+      "headline": "加时惜败！黎巴嫩101-100险胜中国男篮锁定世界杯门票",
+      "seo_title": "黎巴嫩101-100中国：加时惜败世预赛跌至第五",
+      "subheadline": "李弘权空砍生涯新高30分，18次失误与罚球失准令中国队跌至F组第五",
+      "body_markdown": "周日晚间，在祖克米卡埃尔（Zouk Mikael）的努哈德·诺法尔体育馆（Nouhad Nawfal Sports Complex），中国男篮经过加时苦战以100-101惜败于黎巴嫩队，2027年国际篮联篮球世界杯的出线前景蒙上了一层浓重阴影。凭借本场胜利，黎巴嫩队以7胜3负的战绩锁定了F组进军卡塔尔正赛的席位；而遭遇第五窗口期两连败的中国男篮，战绩滑落至5胜5负，暂居小组第五位。\n\n## 努哈德·诺法尔体育馆的加时遗恨\n\n在现场5935名观众的助威声中，黎巴嫩队半场便建立起45-36的优势，并在第三节结束时以70-60领先10分。末节决战，中国队发起绝地反击，在前锋李弘权的带领下单节轰出29-19的反击高潮。李弘权全场三分球13投7中，狂砍全场最高的30分并摘下10个篮板。常规时间仅剩90秒时，中国队一度确立了6分的领先优势，但黎巴嫩后卫奥马尔·贾马莱丁（Omar Jamaleddine）关键时刻上篮扳平，将比赛以89-89拖入加时。\n\n加时赛伊始，黎巴嫩队率先打出一波6-0的攻势。全队最高拿下22分的塞尔吉奥·埃尔·达维奇（Sergio El Darwich）和老将后卫阿米尔·萨乌德（Amir Saoud）联手发难，后者全场贡献17分，其中6分来自加时赛。终场前4秒，中国队以99-101落后，中锋周琦拼下前场篮板造成犯规，可惜两罚仅一中；随后他在压哨时刻的补篮偏出，中国队抱憾落败。周琦全场交出21分、15个篮板和4次封盖的数据，廖三宁拿下18分，赵继伟送出11次助攻。\n\n## 致命失误与出线告急\n\n尽管中国队在篮板球上以51-41占据明显优势，但全队送出多达18次失误，而黎巴嫩队仅有7次；抢断比方面，中国队也以3-12大幅落后。此外，罚球线上的疲软成为致命伤：中国队29罚仅19中（命中率65.5%），反观黎巴嫩队则交出了15罚13中（命中率86.7%）的高效答卷。\n\n此役失利前三天，中国男篮刚以80-82不敌沙特阿拉伯队，遭遇了33年来对阵沙特的首场败绩。目前F组积分榜上，日本队（8胜2负）与黎巴嫩队（7胜3负）已提前锁定三个直通席位中的两席。韩国队、沙特队与中国队同为5胜5负，但在胜负关系比对中，韩国位列第三，沙特排在第四，中国队则屈居第五。鉴于东道主卡塔尔队自动获得参赛资格，该组仅有前三名可直接出线，第四名则需要与E组第四名进行横向对比争夺名额。\n\n## 郭士强揽责，中国篮协微博致歉\n\n周一上午，中国篮球协会在官方微博发布致歉声明，承认球队在本次窗口期暴露出的问题与不足，并承诺将在最后备战阶段进行针对性调整。\n\n主教练郭士强在赛后新闻发布会上主动承担了连败的责任。“队员是我选的，训练是我带的，临场指挥也是我，”郭士强对媒体表示，“出现失利，我承担全部责任。第六窗口期的两场比赛，我们必须全力争胜，才能保留出线希望。”2027年2月，中国男篮将在世预赛最后一个窗口期坐镇主场，先后迎战卡塔尔队与沙特阿拉伯队。",
+      "social_post": "18次失误、10记罚丢的罚球、1分的微弱分差，让中国男篮跌至世预赛F组第五。周日客战黎巴嫩，尽管李弘权砍下生涯新高的30分、周琦贡献21+15，球队仍在加时赛以100-101憾负。窗口期吞下两连败后，主教练郭士强主动揽责，中国篮协官方致歉。明年2月主场迎战沙特和卡塔尔，中国男篮还能绝处逢生直通世界杯吗？欢迎留下你的看法！#中国男篮 #世预赛 #FIBA世界杯"
+    },
+    "ru": {
+      "headline": "Ливан вырвал победу у Китая в овертайме (101:100) и оформил путевку на Кубок мира",
+      "seo_title": "Ливан — Китай 101:100: поражение китайцев в овертайме отбора ЧМ",
+      "subheadline": "Рекордные 30 очков Ли Хунцюаня не спасли команду: 18 потерь и промахи с линии штрафных отбросили Китай на пятое место в группе F",
+      "body_markdown": "Мужская сборная Китая по баскетболу потерпела болезненное поражение от команды Ливана со счетом 100:101 по итогам овертайма в воскресном матче на арене спортивного комплекса имени Нухада Науфаля (Nouhad Nawfal) в Зук-Микаэле. Эта неудача поставила под серьезную угрозу попадание сборной на Кубок мира FIBA 2027 года. Победа позволила ливанцам с балансом 7-3 в группе F досрочно гарантировать себе путевку на мировое первенство в Катаре, тогда как Китай после двух поражений подряд в пятом отборочном окне опустился на пятую строчку с показателем 5-5.\n\n## Драма в овертайме на арене в Зук-Микаэле\n\nЛиванцы ушли на большой перерыв с перевесом 45:36, а к началу заключительной четверти вели 70:60 на глазах у 5935 зрителей. Однако китайская сборная переломила ход встречи: рывок в финальной десятиминутке (29:19) возглавил форвард Ли Хунцюань. Ли стал самым результативным игроком матча, оформив дабл-дабл из 30 очков (личный рекорд в карьере) и 10 подборов, реализовав при этом 7 из 13 трехочковых бросков. За полторы минуты до сирены об окончании основного времени Китай вел с разницей в шесть очков, но точный лей-ап Омара Джамаледдина (Omar Jamaleddine) восстановил равенство — 89:89 — и перевел игру в овертайм.\n\nВ дополнительной пятиминутке хозяева паркета сразу совершили рывок 6:0 благодаря усилиям Серджо Эль-Дарвича (Sergio El Darwich), набравшего лучшую в своей команде сумму в 22 очка, и опытного защитника Амира Сауда (Amir Saoud), который записал на свой счет 6 из 17 очков именно в овертайме. За четыре секунды до конца при счете 99:101 центровой Чжоу Ци забрал подбор на чужом щите и заработал фол, однако реализовал лишь один из двух штрафных, а его повторная попытка добить мяч под сирену оказалась неточной. Чжоу завершил встречу с 21 очком, 15 подборами и 4 блок-шотами; Ляо Саньнин набрал 18 очков, а Чжао Цзивэй раздал 11 результативных передач.\n\n## Роковые ошибки и тяжелое турнирное положение\n\nНесмотря на уверенное превосходство по подборам (51-41), сборная Китая совершила 18 потерь против всего 7 у Ливана и уступила сопернику по перехватам со счетом 3-12. Сказалась и слабая реализация штрафных бросков: китайцы попали лишь 19 из 29 попыток (65,5%), тогда как ливанские баскетболисты забросили 13 из 15 (86,7%).\n\nТремя днями ранее китайцы сенсационно уступили Саудовской Аравии со счетом 80:82 — это было первое поражение от саудовцев за последние 33 года. В группе F сборные Японии (8-2) и Ливана (7-3) уже гарантировали себе две из трех прямых путевок. Южная Корея, Саудовская Аравия и Китай имеют одинаковый баланс (5-5), но по дополнительным показателям в очных встречах корейцы идут третьими, саудовцы — четвертыми, а Китай замыкает эту тройку на пятом месте. Поскольку сборная Катара освобождена от отбора на правах хозяина турнира, напрямую выходят только три лучшие команды группы, а обладатель четвертого места будет сравниваться с четвертой командой группы E.\n\n## Го Шицян берет вину на себя, CBA приносит извинения\n\nВ понедельник утром Китайская баскетбольная ассоциация (CBA) опубликовала в соцсети Weibo официальное заявление с извинениями, признав допущенные ошибки и пообещав внести необходимые коррективы перед решающим раундом квалификации.\n\nГлавный тренер Го Шицян на послематчевой пресс-конференции взял на себя полную ответственность за неудачные результаты команды. «Игроков отбирал я, тренировочным процессом руководил я, установку на матчи давал тоже я, — подчеркнул Го. — Я несу полную ответственность за эти поражения. В шестом окне нам необходимо побеждать в обоих матчах, чтобы сохранить шансы на выход». Завершать квалификацию сборная Китая будет в феврале 2027 года двумя домашними поединками — против Катара и Саудовской Аравии.",
+      "social_post": "18 потерь, 10 смазанных штрафных и обиднейшее поражение в одно очко: сборная Китая уступила Ливану в овертайме (100:101) и рухнула на пятое место в группе F. Не помогли ни 30 очков Ли Хунцюаня, ни дабл-дабл Чжоу Ци (21+15). Главный тренер Го Шицян взял вину на себя, а CBA публично извинилась перед болельщиками. Удастся ли китайцам спасти путевку на Кубок мира в февральских домашних матчах против Саудовской Аравии и Катара? Делитесь мнением в комментариях! #FIBAWC #Баскетбол #КитайЛиван #ОтборЧМ"
+    },
+    "region": "china",
+    "images": [
+      {
+        "url": "../photos/card-2026-11-30-news-92d26a.png",
+        "page": "",
+        "artist": "Bang Sport Daily (graphic)",
+        "license": "Own work",
+        "license_url": "",
+        "subject": "Lebanon 101 - 100 China · FIBA Basketball World Cup 2027 Asian Qualifiers",
+        "via": "",
+        "card": true,
+        "card_v": 2,
+        "year": 2026,
+        "width": 1200,
+        "height": 675
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/ZhouQi2017.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File:ZhouQi2017.png",
+        "artist": "WheresMyFC",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "Zhou Qi in October 2017",
+        "width": 1200,
+        "height": 2134,
+        "year": 2017,
+        "subject": "Zhou Qi",
+        "asked": "Zhou Qi",
+        "page_title": "Zhou Qi",
+        "check": {
+          "v": 2,
+          "key": "https://commons.wikimedia.org/wiki/file:zhouqi2017.png|Zhou Qi",
+          "verdict": "ok",
+          "flags": [],
+          "shows": "Chinese basketball player Zhou Qi",
+          "reason": "The image clearly shows Chinese basketball player Zhou Qi.",
+          "by": "ai"
+        }
+      }
+    ],
+    "standards": []
+  },
+  {
     "id": "2026-11-30-hist-1b3b6f",
     "slug": "on-this-day-in-1872-scotland-and-england-play-football-s-fir",
     "date": "2026-11-30",
