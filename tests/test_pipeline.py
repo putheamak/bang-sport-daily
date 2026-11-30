@@ -1714,3 +1714,21 @@ def test_weekly_features_take_turns_and_follow_region_quota():
     # history last -> life story next
     hist = [{"type": "history", "date": "2026-11-20", "model": g, "status": "published", "region": "china"}]
     assert feature_plan(cfg, plan, hist, "2026-11-30")[:2] == (0, 1)
+
+
+def test_radar_watch_records_picks_and_reports_decisions(repo):
+    import sportnews.common as c
+    from sportnews import radarwatch
+    importlib.reload(radarwatch)
+    c.DATA.mkdir(parents=True, exist_ok=True)
+    c.write_json(c.DATA / "trending.json", {"updated": "2026-11-30T05:00:00+00:00",
+        "stories": [{"key": "k1", "title": "Antonelli wins Qatar Grand Prix", "lang": "en", "sport": "motorsport", "outlets": 20},
+                    {"key": "k2", "title": "Italy beat Spain to lift Davis Cup", "lang": "en", "sport": "tennis", "outlets": 18}],
+        "combat": []})
+    a1 = {"id": "x1", "model": "gemini", "type": "news", "en": {"headline": "Antonelli takes tenth win of 2026 in Qatar"}}
+    a2 = {"id": "x2", "model": "gemini", "type": "news", "en": {"headline": "Kadam wins para badminton gold"}}
+    radarwatch.record([a1, a2, {"id": "x3", "model": "editor", "en": {"headline": "own"}}])
+    a1["status"], a2["status"] = "published", "rejected"
+    text = radarwatch.report([a1, a2])
+    assert "radar #1 → **published**" in text and "not in radar → **rejected**" in text
+    assert "| in radar | 1 | 0 | 0 |" in text and "Davis Cup" in text.split("Biggest radar stories")[1]

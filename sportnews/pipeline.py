@@ -416,6 +416,11 @@ def run_daily(publish_now: bool | None = None, once: bool = False) -> list[dict]
     retry_translations(cfg, articles)
     save_articles(articles)
     log.info("Wrote %d new articles for %s", len(new), date)
+    try:
+        from .radarwatch import record
+        record(new)                          # one-week radar test (editor, 30 Nov 2026): no AI cost
+    except Exception as e:  # noqa: BLE001
+        log.warning("Radar watch not saved: %s", e)
     if kept:                                 # only a run with real drafts counts; if the AI failed or every draft
         st = read_json(STATE, {})            # was auto-rejected, the next scheduled time tries again
         st["daily_done"] = date

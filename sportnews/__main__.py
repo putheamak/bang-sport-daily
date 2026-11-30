@@ -54,6 +54,8 @@ def main(argv=None):
     r = sub.add_parser("reject"); r.add_argument("ids", nargs="+")
     b = sub.add_parser("book"); b.add_argument("month"); b.add_argument("--published-only", action="store_true"); b.add_argument("--lang", choices=["en", "zh", "ru"])
     sub.add_parser("site")
+    rw = sub.add_parser("radar-report", help="radar watch: radar top stories vs drafts vs editor decisions")
+    rw.add_argument("--days", type=int, default=7)
     sub.add_parser("headlines")
     sub.add_parser("trending")
     sub.add_parser("replies")
@@ -230,6 +232,10 @@ def main(argv=None):
                                     post=a.mode != "reel", reel=a.mode != "post", everything=arts)
             save_articles(arts)
             print("Posted to Facebook: " + (", ".join(done) or "nothing (already posted or not published)"))
+    elif a.cmd == "radar-report":
+        from .common import load_articles
+        from .radarwatch import report
+        print(report(load_articles(), a.days))
     elif a.cmd == "site":
         from .common import load_articles, log_to_file, save_articles
         log_to_file("last_rebuild.log")
