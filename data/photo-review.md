@@ -24,26 +24,6 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 
 ---
 
-## 📝 DRAFT · Sabastian Sawe wins World Athletics Moment of the Year for sub-two-hour marathon
-`2026-11-30-news-a7cf46` · 2026-11-30
-
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Sabastian_Sawe_%28KEN%29_2025.jpg/1280px-Sabastian_Sawe_%28KEN%29_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **Sabastian Sawe**<br>2025 · CC0 · [source](https://commons.wikimedia.org/wiki/File:Sabastian_Sawe_(KEN)_2025.jpg)<br>AI sees: _Sabastian Sawe running in a marathon_
-<br clear="left">
-
-<img src="https://upload.wikimedia.org/wikipedia/commons/7/71/2023_London_Marathon_-_Sir_Mo_Farah_%282%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **Mo Farah**<br>2023 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:2023_London_Marathon_-_Sir_Mo_Farah_(2)_(cropped).jpg)<br>AI sees: _Sir Mo Farah running in British athletic kit_
-<br clear="left">
-
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Alison_dos_Santos_sets_a_world_record_in_the_400_meter_hurdles_at_the_Wanda_Diamond_League%E2%80%99s_Weltklasse_Z%C3%BCrich_athletics_competition._01.jpg/1280px-Alison_dos_Santos_sets_a_world_record_in_the_400_meter_hurdles_at_the_Wanda_Diamond_League%E2%80%99s_Weltklasse_Z%C3%BCrich_athletics_competition._01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
-
-**3. 🟢 OK**<br>Caption: **Alison dos Santos**<br>2026 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Alison_dos_Santos_sets_a_world_record_in_the_400_meter_hurdles_at_the_Wanda_Diamond_League%E2%80%99s_Weltklasse_Z%C3%BCrich_athletics_competition._01.jpg)<br>AI sees: _Brazilian hurdler Alison dos Santos smiling with flowers at a track meeting_
-<br clear="left">
-
----
-
 ## ✅ live · Malaysia Threatens 2028 Thomas and Uber Cups Boycott Over Format Change
 `2026-11-30-news-f91be5` · 2026-11-30
 
