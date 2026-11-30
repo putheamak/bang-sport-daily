@@ -1,6 +1,6 @@
 # Photo review — 2026-11-30
 
-Drafts and stories published in the last 3 days. **🔴 wrong: 1 · 🟠 to look at: 0**
+Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look at: 0**
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
@@ -20,26 +20,6 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 <img src="https://upload.wikimedia.org/wikipedia/commons/2/2d/Mariam_Eniola_Bolaji.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
 
 **3. 🟢 OK**<br>Caption: **Mariam Eniola Bolaji**<br>2024 · CC0 · [source](https://commons.wikimedia.org/wiki/File:Mariam_Eniola_Bolaji.png)<br>AI sees: _Mariam Eniola Bolaji with her Paris 2024 Paralympic bronze medal and mascot_
-<br clear="left">
-
----
-
-## 📝 DRAFT · On This Day in 1872: Scotland and England Play Football's First International
-`2026-11-30-hist-1b3b6f` · 2026-11-30
-
-<img src="https://upload.wikimedia.org/wikipedia/commons/0/07/West_of_Scotland_Cricket_Ground_-_geograph.org.uk_-_47582.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **Hamilton Crescent**<br>2005 · CC BY-SA 2.0 · [source](https://commons.wikimedia.org/wiki/File:West_of_Scotland_Cricket_Ground_-_geograph.org.uk_-_47582.jpg)<br>AI sees: _Hamilton Crescent cricket ground in Partick, Glasgow_
-<br clear="left">
-
-<img src="https://upload.wikimedia.org/wikipedia/commons/8/80/Ranji_1897_page_364-2_Charles_W._Alcock.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
-
-**2. 🔴 WRONG**<br>Caption: **Charles W. Alcock**<br>Asked for: C. W. Alcock → got page: Charles W. Alcock<br>2018 · Public domain · [source](https://commons.wikimedia.org/wiki/File:Ranji_1897_page_364-2_Charles_W._Alcock.jpg)<br>AI sees: _Portrait of Charles W. Alcock_<br>Why: The image is a well-known historic portrait of Charles William Alcock, matching the era and caption.<br>⚑ asked for 'C. W. Alcock' but the photo comes from the page 'Charles W. Alcock'
-<br clear="left">
-
-<img src="../docs/photos/card-2026-11-30-hist-1b3b6f.png" width="240" align="left" hspace="10">
-
-**3. 🟢 our score card**<br>Caption: **Scotland 0 - 0 England · International Friendly**<br>2026 · Own work
 <br clear="left">
 
 ---
