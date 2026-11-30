@@ -4,15 +4,15 @@
   {
    "kind": "hook",
    "caption": "Italy win fourth straight Davis Cup",
-   "spoken": "Italy win fourth straight Davis Cup. Davis Cup, badminton, basketball and biathlon. This is Bang Sport Daily.",
+   "spoken": "Italy win fourth straight Davis Cup. Davis Cup, badminton, table tennis, basketball and biathlon. This is Bang Sport Daily.",
    "ids": [
     "2026-11-30-news-f4cfe2"
    ]
   },
   {
    "kind": "story",
-   "caption": "Italy beat Spain 2-1 to win a fourth straight Davis Cup, becoming the first nation to do so since 1972.",
-   "spoken": "Italy beat Spain 2 to 1 to win a fourth straight Davis Cup, becoming the first nation to do so since 1972.",
+   "caption": "Italy beat Spain 2-1 to become the first nation since 1972 to win four straight titles.",
+   "spoken": "Italy beat Spain 2 to 1 to become the first nation since 1972 to win four straight titles.",
    "key": "Italy 2-1 Spain",
    "ids": [
     "2026-11-30-news-f4cfe2"
@@ -22,9 +22,20 @@
   },
   {
    "kind": "story",
-   "caption": "Malaysia threatened to boycott the 2028 Thomas and Uber Cups after the BWF cut ties from five matches to three.",
-   "spoken": "Malaysia threatened to boycott the 2028 Thomas and Uber Cups after the BWF cut ties from five matches to three.",
-   "key": "Badminton boycott threat",
+   "caption": "India's Sukant Kadam won SL4 singles gold and doubles silver at the Thailand Para Badminton International.",
+   "spoken": "India's Sukant Kadam won SL4 singles gold and doubles silver at the Thailand Para Badminton International.",
+   "key": "Gold and silver",
+   "ids": [
+    "2026-11-30-news-ddead8"
+   ],
+   "sport": "badminton",
+   "headline": "Sukant Kadam Wins SL4 Singles Gold and Doubles Silver at Thailand Para Badminton International"
+  },
+  {
+   "kind": "story",
+   "caption": "Malaysia threatened to boycott the 2028 Thomas and Uber Cups after ties were cut to three matches.",
+   "spoken": "Malaysia threatened to boycott the 2028 Thomas and Uber Cups after ties were cut to three matches.",
+   "key": "Malaysia boycott threat",
    "ids": [
     "2026-11-30-news-f91be5"
    ],
@@ -33,8 +44,19 @@
   },
   {
    "kind": "story",
-   "caption": "Lebanon edged China 101-100 in overtime to seal a 2027 World Cup spot, leaving China fifth in Group F.",
-   "spoken": "Lebanon edged China 101 to 100 in overtime to seal a 2027 World Cup spot, leaving China fifth in Group F.",
+   "caption": "China routed Hong Kong 8-1 to stay perfect at the ITTF Mixed Team World Cup.",
+   "spoken": "China routed Hong Kong 8 to 1 to stay perfect at the ITTF Mixed Team World Cup.",
+   "key": "China 8-1 Hong Kong",
+   "ids": [
+    "2026-11-30-news-aa1a94"
+   ],
+   "sport": "table tennis",
+   "headline": "China Beat Hong Kong 8-1 for Third Straight Win at ITTF Mixed Team World Cup"
+  },
+  {
+   "kind": "story",
+   "caption": "Lebanon edged China 101-100 in overtime to seal their 2027 FIBA World Cup berth.",
+   "spoken": "Lebanon edged China 101 to 100 in overtime to seal their 2027 FIBA World Cup berth.",
    "key": "Lebanon 101-100 China",
    "ids": [
     "2026-11-30-news-92d26a"
@@ -44,9 +66,9 @@
   },
   {
    "kind": "story",
-   "caption": "Elvira Öberg swept the Kontiolahti World Cup opener by winning the sprint, while Éric Perrot took the men's race.",
-   "spoken": "Elvira Öberg swept the Kontiolahti World Cup opener by winning the sprint, while Éric Perrot took the men's race.",
-   "key": "Öberg sweeps opener",
+   "caption": "Elvira Öberg swept the Kontiolahti World Cup opener, while Éric Perrot won the men's sprint.",
+   "spoken": "Elvira Öberg swept the Kontiolahti World Cup opener, while Éric Perrot won the men's sprint.",
+   "key": "Öberg and Perrot win",
    "ids": [
     "2026-11-30-news-d915f6"
    ],
@@ -59,5 +81,15 @@
    "spoken": "Full stories at bang sport daily dot com.",
    "ids": []
   }
- ]
+ ],
+ "style": {
+  "accent": "purple",
+  "hook": "rise",
+  "hook_bg": "dark",
+  "cap": 104,
+  "words": 2,
+  "cut": 2.8,
+  "zoom": 0.06,
+  "pattern": "grid"
+ }
 }
