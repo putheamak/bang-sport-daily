@@ -1,5 +1,402 @@
 [
   {
+    "id": "2026-11-30-news-a7cf46",
+    "slug": "sabastian-sawe-wins-world-athletics-moment-of-the-year-for-s",
+    "date": "2026-11-30",
+    "created": "2026-11-30T18:40:51+07:00",
+    "type": "news",
+    "status": "draft",
+    "model": "gemini-3.8-flash",
+    "sport": "Athletics",
+    "tags": [
+      "World Athletics Awards",
+      "London Marathon",
+      "Sabastian Sawe",
+      "Marathon",
+      "World Record"
+    ],
+    "athletes": [
+      "Sabastian Sawe",
+      "Mo Farah",
+      "Josh Kerr",
+      "Alison dos Santos",
+      "Masai Russell",
+      "Yan Ziyi"
+    ],
+    "image_subjects": [
+      "Sabastian Sawe",
+      "London Marathon",
+      "Mo Farah",
+      "Alison dos Santos"
+    ],
+    "match": null,
+    "fight": null,
+    "facts_to_verify": [],
+    "sources": [
+      {
+        "title": "Sawe's sub-two-hour marathon wins moment of year",
+        "url": "https://www.bbc.co.uk/sport/athletics/articles/cje39x7y57n2o"
+      },
+      {
+        "title": "Sawe beats England's Kerr to claim World Athletics Moment of the Year award",
+        "url": "https://www.mozzartsport.co.ke/athletics/news/sawe-beats-englands-kerr-to-claim-world-athletics-moment-of-the-year-award/71040"
+      },
+      {
+        "title": "eastleighvoice.co.ke",
+        "url": "https://eastleighvoice.co.ke/sports/429598/kenyas-sabastian-sawe-wins-world-athletics-moment-of-the-year-for-historic-sub-two-hour-marathon?amp=1"
+      },
+      {
+        "title": "marathonhandbook.com",
+        "url": "https://marathonhandbook.com/athletes/sabastian-sawe/"
+      },
+      {
+        "title": "theguardian.com",
+        "url": "https://www.theguardian.com/sport/2026/nov/29/sabastian-sawe-london-marathon-josh-kerr-masai-russell-world-athletics-awards"
+      },
+      {
+        "title": "worldathletics.org",
+        "url": "https://worldathletics.org/awards/news/focus-on-finalists-2026-moment-of-the-year"
+      },
+      {
+        "title": "sportsbeat.co.ke",
+        "url": "https://sportsbeat.co.ke/athletics/article/2043/sawe-misses-out-on-male-athlete-of-the-year-award-but-wins-world-athletics-moment-of-the-year"
+      },
+      {
+        "title": "worldathletics.org",
+        "url": "https://worldathletics.org/news/feature/finalists-2026-moment-of-the-year"
+      },
+      {
+        "title": "liyu-sport.com",
+        "url": "https://liyu-sport.com/article/352"
+      },
+      {
+        "title": "BBC Sport: Sawe's sub-two-hour marathon wins moment of year",
+        "url": "https://www.bbc.co.uk/sport/athletics/articles/cje39x7y57n2o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "title": "BBC: Sabastian Sawe wins World Athletics Moment of the Year for sub-two-hour London Marathon",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1RU0t2QWpBVDJYelJ2aHJaMFdwU0tONkY4c05pOFptTjJzMWR6SThrc1Y0SjJtdzB1d2JheHdfd2ZNeG9zVmNzVUNabW9jR2Y2MF9Tc0hWdmN0eUh4aGNsd2c4aTM4a21vbGc?oc=5"
+      },
+      {
+        "title": "NTV Kenya: Sabastian Sawe’s historic sub-two-hour marathon named World Athletics’ moment of the year",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcVVMdjhvOVNxa2hzb2Q0TzY0SFpjUzRGVnE1RnlPRnlqN1pHQWNZZG1USmwyUlltMHFyQUVuMWRFdER2amlVYW1NVXNYbnV3YjlZNmlablpDcjFyTk5yQkJrZFJwYmVoejZOXy0ySnFlU3NMdlZaTUEwYnNsblhpWkhvR3NobFptNk90YWwtU2gzN3ZnRFBEVkIzNEtkdlJ5d1FlUV9kMmxQY2tOcTJhWVkxVWpHV0U?oc=5"
+      },
+      {
+        "title": "The Eastleigh Voice: Kenya’s Sabastian Sawe wins World Athletics Moment of the Year for historic sub-two-hour marathon",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTFRaLVRDNGdSRTdueTM2ZWRKeF83LS1kTF9RQ0hLdkxHT0FHUWplVlc2dHA3UkdyTVVmZlBWMmFVT3FJaVFYRkpkMWY3eVhKRkZzTzNuTUl0c2ZBb2xKV1g2eFk1NjFaSEV1ZnZNUzdzYWdNbkRtMTBmZmZackFGSDNyOS1BV200amd1Wi03TG1mZlBFTU9BWHFSYjM2U0tpWnlKMXJfb0NuRHQ0SVV0bHhiLW0yT1RUVHAtZ0xnVEp6Mzd3UjhZQzhFel95b0dPUkxvczRn?oc=5"
+      },
+      {
+        "title": "Marathon Handbook: Sabastian Sawe’s Sub-Two-Hour Marathon Wins World Athletics’ First Moment of the Year",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPeGpwdDcxdnVJZkZEZ3IxUlBHM1RGbnNJNW1SX21BU25BS1BrV3duOG0zemRGbmhtUjc4dDBKVVduVEtTUjRZWlhqQnQtMjFic2pGbE5sOThBUF8tLXFGOVl3QW94Rlc0VlJRRFE0OU9neDNURW5fdWRkYlVsbWFVNV9YQ2tTUQ?oc=5"
+      }
+    ],
+    "published_to": [],
+    "originality": {
+      "overlap": 0.099,
+      "longest": 20,
+      "phrases": [
+        "i didn't think it would happen so soon i thought it would take time but i'm so happy it did",
+        "to run a world record and go sub two i was so happy i was so so emotional",
+        "off the previous world record of 2 00 35 set by the late kelvin kiptum",
+        "what we achieved was something unbelievable beyond even what i had imagined",
+        "100m hurdles performances of the year and set a world record"
+      ]
+    },
+    "grounded": true,
+    "en": {
+      "headline": "Sabastian Sawe wins World Athletics Moment of the Year for sub-two-hour marathon",
+      "seo_title": "Sabastian Sawe wins World Athletics Moment of the Year",
+      "subheadline": "The 31-year-old Kenyan was honoured in Monaco after clocking 1:59:30 in London, edging Josh Kerr's mile record.",
+      "body_markdown": "Kenyan distance runner Sabastian Sawe received World Athletics’ inaugural Moment of the Year award at an awards ceremony in Monaco on Sunday, November 29, 2026. The 31-year-old was recognized for becoming the first runner in history to complete an official, record-eligible marathon in under two hours, clocking 1:59:30 at the London Marathon on April 26.\n\nFormer British Olympic distance champion Sir Mo Farah presented Sawe with the trophy. Sawe’s winning time in London took 65 seconds off the previous world record of 2:00:35, set by the late Kelvin Kiptum at the Chicago Marathon in October 2023.\n\n\"What we achieved was something unbelievable, beyond even what I had imagined,\" Sawe said after accepting the award. \"To run a world record, and go sub-two, I was so happy. I was so, so emotional. I didn't think it would happen so soon, I thought it would take time. But I'm so happy it did.\"\n\n## Negative split rewrote road racing history\n\nSawe produced his historic mark through an aggressive second half on the streets of London. He reached the 10-kilometre mark in 28:34 and passed halfway in 1:00:29 before running the second 21.1 kilometres in 59:01. His move in the closing stages carried him across the line ahead of Ethiopia's Yomif Kejelcha (1:59:41) and Uganda's Jacob Kiplimo (2:00:28).\n\nA right tibia stress fracture interrupted Sawe’s racing schedule later in the season, ruling him out of his scheduled title defence at the Berlin Marathon in September. Working under coach Claudio Berardelli at the 2Running Club camp in Kapsabet, Sawe has targeted a return to competition for the London Marathon in April 2027.\n\n## Monaco honours hurdlers and rising stars\n\nSawe secured the new award ahead of British middle-distance runner Josh Kerr and Botswana's men's 4x400m relay squad. Kerr was shortlisted after clocking 3:42.66 in London in July, breaking the 27-year-old men's mile world record of 3:43.13 previously held by Morocco's Hicham El Guerrouj.\n\nWorld Athletics also crowned Brazil's Alison dos Santos and American Masai Russell as the 2026 World Athletes of the Year. Dos Santos, 26, lowered the men's 400m hurdles world record to 45.80 seconds at the Diamond League meeting in Zurich in August. Russell, 26, produced the five fastest women's 100m hurdles performances of the year and set a world record of 12.09 seconds at the same Zurich meeting. In the youth categories, American 800m specialist Cooper Lutkenhaus and Chinese javelin thrower Yan Ziyi collected the 2026 Rising Star awards.",
+      "social_post": "1 hour, 59 minutes and 30 seconds: Sabastian Sawe made marathon history in London, taking 65 seconds off the world record to break the two-hour barrier in an official race. On Sunday in Monaco, the 31-year-old Kenyan collected World Athletics' inaugural Moment of the Year award from Sir Mo Farah, beating Josh Kerr's world mile record. Did Sawe deliver the most remarkable athletic performance of 2026? Tell us what you think in the comments. #WorldAthletics #LondonMarathon #SabastianSawe #Athletics"
+    },
+    "zh": {
+      "headline": "打破马拉松两小时大关！塞巴斯蒂安·萨韦斩获世界田联年度时刻奖",
+      "seo_title": "萨韦破2小时夺年度时刻奖：1小时59分30秒创马拉松历史",
+      "subheadline": "31岁肯尼亚名将在伦敦跑出1小时59分30秒，力压克尔的一英里世界纪录，在摩纳哥加冕殊荣。",
+      "body_markdown": "在2026年11月29日于摩纳哥举行的年度颁奖典礼上，肯尼亚长跑名将塞巴斯蒂安·萨韦（Sabastian Sawe）荣膺世界田联首届“年度时刻”奖。这位31岁的老将获此殊荣，是为了表彰他在4月26日伦敦马拉松上跑出1小时59分30秒的壮举，他也由此成为人类历史上首位在正式合规比赛中跑进两小时大关的选手。\n\n英国长跑传奇、多枚奥运金牌得主莫·法拉赫爵士（Sir Mo Farah）亲自为萨韦颁发了奖杯。萨韦在伦敦创造的这一惊人战绩，将此前由已故名将凯尔文·基普图姆（Kelvin Kiptum）在2023年10月芝加哥马拉松上跑出的2小时00分35秒的世界纪录足足缩短了65秒。\n\n“我们所取得的成就简直不可思议，甚至超出了我最大胆的想象，”萨韦在领奖后感慨道，“能够打破世界纪录并成功破二，我真的太高兴了，内心百感交集。我曾以为破二还需要很长时间，没想到这一刻来得这么快，但我真的无比庆幸它实现了。”\n\n## 负分段配速重写路跑历史\n\n萨韦之所以能在伦敦街头铸就历史，得益于他在后半程展现出的极具侵略性的反扑。他在前10公里用时28分34秒，以1小时00分29秒通过半程点，随后在后半程的21.1公里中风驰电掣般跑出了59分01秒的“负分段”（后半程快于前半程）。正是这记冲刺阶段的致命绝杀，让他率先撞线，力压跑出1小时59分41秒的埃塞俄比亚选手约米夫·卡杰尔查（Yomif Kejelcha）以及跑出2小时00分28秒的乌干达名将雅各布·基普利莫（Jacob Kiplimo）。\n\n不过，右胫骨应力性骨折打乱了他本赛季后半段的参赛计划，导致他不得不放弃原定于9月举行的柏林马拉松卫冕战。目前萨韦正在肯尼亚卡普萨贝特的2Running Club训练营，在名帅克劳迪奥·贝拉尔代利（Claudio Berardelli）的指导下积极康复，将复出目标锁定在2027年4月的伦敦马拉松。\n\n## 摩纳哥星光璀璨：跨栏健儿与新星同登荣耀之巅\n\n在本次“年度时刻”奖的争夺中，萨韦击败了英国中跑名将乔希·克尔（Josh Kerr）以及博茨瓦纳男子4×400米接力队。克尔在今年7月的伦敦跑出一英里3分42秒66，打破了摩洛哥传奇希查姆·埃尔·盖鲁伊（Hicham El Guerrouj）尘封27年之久的3分43秒13世界纪录，此前也是该奖项的大热门。\n\n世界田联还在盛典上揭晓了2026年年度最佳男女运动员，巴西跨栏名将阿利森·多斯·桑托斯（Alison dos Santos）与美国栏后玛赛·拉塞尔（Masai Russell）携手当选。26岁的多斯·桑托斯在8月的苏黎世钻石联赛中将男子400米栏世界纪录改写为45秒80；同样26岁的拉塞尔则包揽了本年度女子100米栏前五快成绩，并在苏黎世同一站赛事中跑出12秒09刷新世界纪录。新星奖方面，美国800米新秀库珀·卢特肯豪斯（Cooper Lutkenhaus）与中国女子标枪新星严子怡分别斩获男女年度希望之星殊荣。",
+      "social_post": "1小时59分30秒！肯尼亚名将塞巴斯蒂安·萨韦在伦敦马拉松一举将世界纪录提升65秒，成为首位在正规赛事中破二的跑者。在摩纳哥的颁奖礼上，他从莫·法拉赫手中接过世界田联首届“年度时刻”奖杯，击败了克尔打破一英里纪录的壮举。你认为萨韦的破二是2026年体坛最震撼的表现吗？欢迎在评论区分享你的看法！ #世界田联 #伦敦马拉松 #萨韦破二 #田径 #马拉松"
+    },
+    "ru": {
+      "headline": "Марафон из двух часов: Себастьян Саве получил премию World Athletics «Момент года»",
+      "seo_title": "Саве признан автором момента года: марафон из двух часов в Лондоне",
+      "subheadline": "31-летний кениец с результатом 1:59:30 опередил в Монако рекорд Джоша Керра на миле.",
+      "body_markdown": "Кенийский стайер Себастьян Саве (Sabastian Sawe) стал лауреатом первой в истории премии World Athletics «Момент года», врученной на торжественной церемонии в Монако в воскресенье, 29 ноября 2026 года. Награда досталась 31-летнему атлету за эпохальное достижение: он стал первым человеком в истории, разменявшим два часа на официальном марафоне, показав 26 апреля в Лондоне фантастические 1:59:30.\n\nЗаветный трофей Саве вручил четырехкратный олимпийский чемпион сэр Мо Фара (Mo Farah). Победное время кенийца в британской столице сняло сразу 65 секунд с предыдущего мирового рекорда (2:00:35), установленного покойным Келвином Киптумом в октябре 2023 года в Чикаго.\n\n«То, чего мы добились, — это нечто за гранью реальности, даже смелее моих собственных мечтаний, — признался Саве после награждения. — Побить мировой рекорд и выбежать из двух часов... Я был невероятно счастлив, эмоции просто зашкаливали. Я думал, на это уйдут годы, не ожидал, что все случится так быстро. Но я бесконечно рад, что все получилось».\n\n## Отрицательный сплит, переписавший историю шоссейного бега\n\nИсторический результат Саве ковался в агрессивном стиле на второй половине лондонской трассы. Стартовые 10 километров он преодолел за 28:34, а отметку полумарафона пересек за 1:00:29. Вторые 21,1 километра кениец пролетел за потрясающие 59:01, выдав классический «отрицательный сплит». Мощнейшая концовка позволила ему уверенно опередить эфиопа Йомифа Кеджелчу (Yomif Kejelcha, 1:59:41) и угандийца Джейкоба Киплимо (Jacob Kiplimo, 2:00:28).\n\nПозже стрессовый перелом правой большеберцовой кости смазал Саве концовку сезона и вынудил сняться с сентябрьского Берлинского марафона, где он планировал защищать титул. Сейчас стайер восстанавливается в лагере 2Running Club в Капсабете под руководством тренера Клаудио Берарделли (Claudio Berardelli) и рассчитывает вернуться на трассу на Лондонском марафоне в апреле 2027 года.\n\n## Триумф барьеристов и восходящих звезд в Монако\n\nВ борьбе за дебютную награду Саве обошел британского средневика Джоша Керра (Josh Kerr) и мужскую эстафетную четверку Ботсваны 4х400 м. Керр претендовал на приз благодаря июльскому забегу в Лондоне, где он преодолел милю за 3:42,66 и сбросил с трона рекорд легендарного марокканца Хишама Эль-Герружа (3:43,13), державшийся 27 лет.\n\nГлавные же титулы спортсменов года World Athletics присудила бразильцу Алисону дос Сантосу (Alison dos Santos) и американке Масаи Расселл (Masai Russell). 26-летний дос Сантос в августе на этапе «Бриллиантовой лиги» в Цюрихе обновил мировой рекорд на 400 м с барьерами до 45,80 секунды. Его ровесница Расселл выдала пять быстрейших результатов сезона на 100 м с барьерами и на том же турнире в Цюрихе установила мировой рекорд — 12,09 секунды. Награды в номинации «Восходящая звезда» достались американскому бегуну на 800 метров Куперу Луткенхаусу (Cooper Lutkenhaus) и китайской копьеметательнице Янь Цзыи (Yan Ziyi).",
+      "social_post": "1 час, 59 минут и 30 секунд: Себастьян Саве переписал историю марафона в Лондоне, сбросив 65 секунд с мирового рекорда и преодолев двухчасовой рубеж в официальной гонке. В воскресенье в Монако сэр Мо Фара вручил 31-летнему кенийцу дебютную награду World Athletics «Момент года», в споре за которую Саве обошел даже мировой рекорд Джоша Керра на миле. Считаете ли вы забег Саве главным спортивным событием 2026 года? Делитесь мнением в комментариях! #WorldAthletics #ЛондонскийМарафон #СебастьянСаве #ЛегкаяАтлетика"
+    },
+    "region": "global",
+    "images": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Sabastian_Sawe_%28KEN%29_2025.jpg/1280px-Sabastian_Sawe_%28KEN%29_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Sabastian_Sawe_(KEN)_2025.jpg",
+        "artist": "Leonhard Lenz",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "description": "Sabastian Sawe at the Berlin Marathon .",
+        "width": 1200,
+        "height": 1420,
+        "year": 2025,
+        "subject": "Sabastian Sawe",
+        "asked": "Sabastian Sawe",
+        "page_title": "Sabastian Sawe",
+        "check": {
+          "v": 2,
+          "key": "https://commons.wikimedia.org/wiki/file:sabastian_sawe_(ken)_2025.jpg|Sabastian Sawe",
+          "verdict": "ok",
+          "flags": [],
+          "shows": "Sabastian Sawe running in a marathon",
+          "reason": "The runner's bib clearly displays his name 'SAWE' at the Berlin Marathon, matching the caption.",
+          "by": "ai"
+        }
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/2023_London_Marathon_-_Sir_Mo_Farah_%282%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File:2023_London_Marathon_-_Sir_Mo_Farah_(2)_(cropped).jpg",
+        "artist": "Katie Chan",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "2023 TCS London Marathon - Elite men race - Sir Mo Farah (9)",
+        "width": 1200,
+        "height": 1595,
+        "year": 2023,
+        "subject": "Mo Farah",
+        "asked": "Mo Farah",
+        "page_title": "Mo Farah",
+        "check": {
+          "v": 2,
+          "key": "https://commons.wikimedia.org/wiki/file:2023_london_marathon_-_sir_mo_farah_(2)_(cropped).jpg|Mo Farah",
+          "verdict": "ok",
+          "flags": [],
+          "shows": "Sir Mo Farah running in British athletic kit",
+          "reason": "The image clearly shows British distance runner Sir Mo Farah.",
+          "by": "ai"
+        }
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Alison_dos_Santos_sets_a_world_record_in_the_400_meter_hurdles_at_the_Wanda_Diamond_League%E2%80%99s_Weltklasse_Z%C3%BCrich_athletics_competition._01.jpg/1280px-Alison_dos_Santos_sets_a_world_record_in_the_400_meter_hurdles_at_the_Wanda_Diamond_League%E2%80%99s_Weltklasse_Z%C3%BCrich_athletics_competition._01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Alison_dos_Santos_sets_a_world_record_in_the_400_meter_hurdles_at_the_Wanda_Diamond_League%E2%80%99s_Weltklasse_Z%C3%BCrich_athletics_competition._01.jpg",
+        "artist": "Quejaytee",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "Alison dos Santos sets a world record in the 400 meter hurdles at the Wanda Diamond League’s Weltklasse Zürich athletics competition.",
+        "width": 1200,
+        "height": 1200,
+        "year": 2026,
+        "subject": "Alison dos Santos",
+        "asked": "Alison dos Santos",
+        "page_title": "Alison dos Santos",
+        "check": {
+          "v": 2,
+          "key": "https://commons.wikimedia.org/wiki/file:alison_dos_santos_sets_a_world_record_in_the_400_meter_hurdles_at_the_wanda_diamond_league%e2%80%99s_weltklasse_z%c3%bcrich_athletics_competition._01.jpg|Alison dos Santos",
+          "verdict": "ok",
+          "flags": [],
+          "shows": "Brazilian hurdler Alison dos Santos smiling with flowers at a track meeting",
+          "reason": "Alison dos Santos is clearly recognizable and his bib partially shows 'DOS SANTOS'.",
+          "by": "ai"
+        }
+      }
+    ],
+    "standards": [
+      {
+        "level": "INFO",
+        "area": "facts",
+        "msg": "Strong claim 'world record': confirm it in a source before publishing"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-30-news-f91be5",
+    "slug": "malaysia-threatens-2028-thomas-and-uber-cups-boycott-over-fo",
+    "date": "2026-11-30",
+    "created": "2026-11-30T18:39:33+07:00",
+    "type": "news",
+    "status": "draft",
+    "model": "gemini-3.8-flash",
+    "sport": "badminton",
+    "tags": [
+      "badminton",
+      "Thomas Cup",
+      "Uber Cup",
+      "Malaysia",
+      "BWF"
+    ],
+    "athletes": [
+      "Lee Chong Wei"
+    ],
+    "image_subjects": [
+      "Tengku Zafrul Aziz",
+      "Lee Chong Wei",
+      "Badminton Association of Malaysia",
+      "Thomas Cup"
+    ],
+    "match": null,
+    "fight": null,
+    "facts_to_verify": [],
+    "sources": [
+      {
+        "title": "The Star: BAM boss raises boycott threat, rallies Asian nations against BWF's shorter Thomas-Uber Cup format",
+        "url": "https://www.thestar.com.my/sport/badminton/2026/11/30/bam-boss-raises-boycott-threat-rallies-asian-nations-against-bwfs-shorter-thomas-uber-cup-format"
+      },
+      {
+        "title": "Free Malaysia Today: BAM threatens to boycott 2028 Thomas, Uber Cups over format change",
+        "url": "https://www.freemalaysiatoday.com/category/sports/badminton/2026/11/30/bam-threatens-to-boycott-2028-thomas-uber-cups-over-format-change/"
+      },
+      {
+        "title": "New Straits Times: Chong Wei backs Malaysia's move to boycott Thomas Cup",
+        "url": "https://www.nst.com.my/sports/badminton/2026/11/1140939/chong-wei-backs-malaysias-move-boycott-thomas-cup"
+      },
+      {
+        "title": "freemalaysiatoday.com",
+        "url": "https://www.freemalaysiatoday.com/category/nation/2026/11/30/bam-threatens-to-boycott-2028-thomas-and-uber-cups-over-format-change"
+      },
+      {
+        "title": "thestar.com.my",
+        "url": "https://www.thestar.com.my/sport/badminton/2026/11/30/bam-boss-raises-boycott-threat-rallies-asian-nations-against-bwfs-shorter-thomas-uber-cup-format"
+      },
+      {
+        "title": "badmintonplanet.com",
+        "url": "https://www.badmintonplanet.com/badminton-news/bwf-members-question-thomas-uber-cup-format-changes.html"
+      },
+      {
+        "title": "news.cn",
+        "url": "https://english.news.cn/20261126/4e366c7620c9427fbc69c9909e0512da/c.html"
+      },
+      {
+        "title": "malaymail.com",
+        "url": "https://www.malaymail.com/news/malaysia/2026/11/30/bam-chief-warns-malaysia-could-boycott-2028-thomas-and-uber-cups-over-format-change/245312"
+      },
+      {
+        "title": "nst.com.my",
+        "url": "https://www.nst.com.my/sports/badminton/2026/11/1589330/chong-wei-backs-malaysias-move-boycott-thomas-cup?source=widget"
+      },
+      {
+        "title": "youtube.com",
+        "url": "https://www.youtube.com/post/UgkxojfMhHf7UXu3t1eNOTtWL51AvpwQ9X7k"
+      },
+      {
+        "title": "Times Now: Malaysia Threatens to Boycott 2028 Thomas and Uber Cups in New Delhi Over Format Changes",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNYlNBWHRaTzlvM1pyYnZZRmRJWTJoWFFmYmFRT09qYUJoQmctVERxQVk5c0paSkJpaEZfSDFiREFyLXNUelZpcmtaSGZWeHFUZGptVGpMR00ydmNXbUNmb2JRWFF3UU9kbWRLeUx4eXFCUVBtT0NOQWV4d2FjbFkzUkNXbzhhM1NkMmY1M25YdzBCa0VTQTlheVluZHo4N1hPallCSk9CQ2N3TU42eGp6alZTcFhBN3dzMURPN3g2ZDFFaVBQSkdMRWR4X29lOVhyUldsY09qSzNoeDdfYzZpUk04aEhROE3SAewBQVVfeXFMTXBsSWx3WDRybzRXbU15RE9HZlRSM1l2REJkc18xd3l6VGdPbWNoaGZnbmtCQ05ZSW91M3hKYVU3aGJMeUlmNkpFLVNKTC1TcE9wbjR4VXZySnFBY2x0RW1nMkE3YUhPM0dGS08zTFpmd2lLTjBuVEl2MXZrSmhyWXVBMUtPeHVPTHFYVkJPQ1E2Vm81NE1iS1EzVnBycHloZ1Z5LTdxVEZQUV9Ka2ZIcTg5dWVtazVFb2RTc2dXcUlTWm5kNDZZQV9KRmRaRlhoUUZOaTM5NzVSVGdhM0Ryc1VxbURUS0JqeklmTHM?oc=5"
+      },
+      {
+        "title": "Wisevoter: Malaysia Threatens Boycott Over Badminton Format Change",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQazZvSmctTjVqVVJjMERNR0xBWVRTcXVDQ2lkSEJrR3dXcHJwMUdfRWo2c01PQ2g1dFF2NnJydXAyckhLWEIxTzFINUdDLWZLb3pLRGNaLTFaVzFLUXhfaGZrdXFlX2phcTVPM3lvOHVZUngyLXZSamVwMjV2OU9vNURvcHROc3lNWV9zX0IzNnJaRVZSbnBSMFpNNzRKcDQ?oc=5"
+      },
+      {
+        "title": "Sportstar: Badminton Malaysia threatens to boycott 2028 Thomas and Uber Cup over BWF’s new three-match format",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbTdNTER4WmVuX2RIb1J0SG1BeFpYdnV6eXAzRmtGaVBwX1Q3eVlOWVdqOEs2aHY0Z2s3WTItTEVJbjZZXzZPYkI1T2UxSWpGb0hfNFowS1BIZVhRMHpLY2Fxei1RU1BXSmtxVldndk9xNnVPN0k5OWlOTGlnZWlqTnFMekE4aHFLNVBzQXhxVHZkTmtTRjFJempHRmktOXRrX3A1Z1pPWmk2YWoteWRtZFFUVU80ajJzY2lrTEl3QURBaVlydzM1UGZXTURyV3l2Y3Y0dDM5blh1WU9lLUtJ0gHmAUFVX3lxTE5Nc2xDbHBlRlF1SVJFbjNLbEs4dnAtRnNpYWRzQUUwdUxIZF92dGk4VFZxUHN4djBLamgycFNvUkdaTGliZFNZbFBpdFhza0c0Tl93TVBLRTc3eDFyRXllbkpqaFZ6WjAzckRzeHVIM0tiQzIwQ1VIZVdqMHNZMS1zWC1QM0N6eVR0YllsTnBQTGQ5b3hRemxrRG40Y0IzQ2twUVlrdXV5d2FZcVJDUGdlQVpxWi1PcURIQ0JkLTlEZ2VJcUVMRkNIM1RBY0FXWWd3RHlicWFSaGJlNl9JbFJWRDBRTXFB?oc=5"
+      },
+      {
+        "title": "The Vibes: BAM threatens Thomas and Uber Cup boycott over BWF’s three-match format",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaXNiX0NKalp3cmJzRDFmb29pSG1DMk1RSGRjTjN4VFAtSUdZRzhuTkJCcV80RXhGZWFiUEUxZ3dsSk14TmZSbjdIZmVrdS1Nc0pzOURfckJNd0pnZzFmX2NYVWxUZkV3QXN6WEU5dHBVZ3FyR1oxT2VzRENoQmIwdDhLXzdhNGQzejlzNVdSdDQxSVAwbm9DaVdhMGJuQXVlcE41d1dTOGxKMndpck56aGNpZ0lOeG9xZkE?oc=5"
+      },
+      {
+        "title": "Free Malaysia Today: BAM threatens to boycott 2028 Thomas, Uber Cups over format change",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRkRUZmlycnNSNkJzVy1JR241MDR4aUlXVXJCVVdnOGNyRktSdjhEMlVpR1dVZEFkN3d2Q2NyQUZZMGh2VFd3S3diMDlOT05QNjRrbV9rNGwyUlBDOHhDVjVrUGtVdVh2QVJtS0QtVlRoMExGanpiMGFHQTMxWWxla2hCMUN1YkQxaHh4UjhMOE5vSlUyMmltZnMwY0thQkVMQ2R4U3NSQnZEZHhGUkxENV9NNDlGcERBeDU2RjR5WWtMOHBDT0F0VVR3?oc=5"
+      },
+      {
+        "title": "BusinessToday Malaysia: Malaysia Threatens Thomas, Uber Cup Boycott Over BWF Format Change",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdjEyQlc4Qm9yb095QkFIZ0lIUHlXd04xNmFhQ1dGSUhIVU54MG5PUllfODVPQVFubWhqS01Zc0IxZkFORkV3WjdyMWtNTlU5elhVMzBnMlBBUk9XbFFVY2NMU0VmT2tZNnpkd3JUOTRDbzZWb01XVGQ5dGp0ZU80VXQtdnpBRjZwMm1jMFBKWGcxYmJiT054YXBtUWNyMjNPOFVzR2w4OGRPU2F1Z1o0?oc=5"
+      },
+      {
+        "title": "Newswav: BAM chief warns Malaysia could boycott 2028 Thomas and Uber Cups over format change",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRkF6ZlFXQ2VEUEVCN29FdEZzRFQxYjl0bVJxUGtSNEdIc0o5b0gzblJ5ZG9TeWJzejFrTDZVTmJHeUkxd1RDNXFaaGhUVHRjQjRnbVFPX1kzSVdGQlcwM2pJZGpvZ3F6djR6Z3g5Sy1JdDJ5ZmRIdHpIWmZwZ1p1VTlBT3E3Zm9vRWw5SGY4X2M5VnZMdWExdVhseF9iWTZlUVU3XzlUUTh1UTJfUlpQcFZYNF9KZWs?oc=5"
+      },
+      {
+        "title": "scoop.my: BAM threatens Thomas, Uber Cup boycott if BWF refuses to reverse format change",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbGxxN1dkdEhoWEF5cnFPYXlSQW1YNG8zajUtMVdWU19RaHJ2aTJoTEJHclY0MTNYeGNzSDZXVVdxc2xiMl9QT3FzQVNQaXJhbVR5bGNGLUNhYnNPcGpVUzF5RThsYUVYSDI4bW9HQ2ZLeGlvMVdyX3JlRWdjT0VyaXh4YWN6T01zZktfOVlkTUk0MmtXZVkweDlLd0tsT3FLR1d0U0FRdS1YN0RSVTZGMHlaVQ?oc=5"
+      }
+    ],
+    "published_to": [],
+    "originality": {
+      "overlap": 0.0,
+      "longest": 0,
+      "phrases": []
+    },
+    "grounded": true,
+    "en": {
+      "headline": "Malaysia Threatens 2028 Thomas and Uber Cups Boycott Over Format Change",
+      "seo_title": "Malaysia Threatens Boycott of 2028 Thomas and Uber Cups",
+      "subheadline": "BAM president Tengku Zafrul rallies Asian powerhouses China and Indonesia after BWF cuts ties to three matches.",
+      "body_markdown": "KUALA LUMPUR — The Badminton Association of Malaysia (BAM) announced on Monday, Nov. 30, that it is prepared to propose a boycott of the 2028 Thomas Cup and Uber Cup Finals in New Delhi unless the Badminton World Federation (BWF) rescinds its decision to shorten ties from five matches to three.\n\nBAM president Tengku Datuk Seri Zafrul Abdul Aziz called on Asian counterparts, including China and Indonesia, to consider joint action after the world governing body implemented the change despite formal objections from Badminton Asia.\n\n## Clash over squad depth and tradition\n\nThe BWF confirmed the overhaul on Nov. 26, reducing each Thomas and Uber Cup tie from the traditional five-match contest—three singles and two doubles rubbers—to a three-match format featuring two singles and one doubles encounter. The governing body also expanded the finals tournament from 16 to 24 teams.\n\nMalaysian officials argue the change damages the essence of the world's premier team competitions.\n\n\"The Thomas and Uber Cups are the pinnacle of international team badminton,\" Zafrul said in an official statement. \"They are meant to test the overall strength, depth and versatility of a country's national squad, not merely the strength of a handful of its best players.\"\n\nZafrul noted that trimming ties reduces opportunities for emerging athletes and offers an unfair advantage to countries that possess only one or two world-class players. Malaysian badminton icon Lee Chong Wei publicly endorsed BAM's position on Monday, backing calls to resist the revised format.\n\n## Asian powers urged to unite\n\nThe dispute highlights friction between the BWF and Asian federations that dominate global badminton. Malaysia, Indonesia, and China invest heavily in multi-tier national teams with deep pools of singles and doubles specialists. Under the new structure, a country could secure a tie victory with just one singles victory and one doubles win.\n\nZafrul stated that several Asian associations had voiced opposition earlier in the year, with Badminton Asia officially lodging written objections. Despite those warnings, the BWF council approved the new rules.\n\n\"Should BWF refuse to reconsider, I am prepared to propose that Malaysia boycott the 2028 Thomas and Uber Cups,\" Zafrul said. \"I also call upon our counterparts in Indonesia, China and other Asian Member Associations to stand together and consider a collective boycott.\"\n\n## BWF's push for global expansion\n\nBWF President Khunying Patama Leeswadtrakul defended the new system, stating that expanding the field to 24 nations and shortening ties will lower barriers for emerging badminton nations and create tighter schedules for broadcasters and spectators. The 2028 New Delhi finals will also incorporate a league stage where squads earn match points before the top 12 advance into knockout brackets.\n\nThe Thomas Cup, established in 1949, and the Uber Cup, founded in 1956, have served as the sport's definitive measure of national strength. Malaysia has lifted the Thomas Cup five times, most recently in 1992. The impending standoff sets up a major political dispute ahead of the 2028 finals.",
+      "social_post": "From Kuala Lumpur to New Delhi 🇲🇾 Malaysia is threatening a historic boycott of the 2028 Thomas and Uber Cups. Badminton Association of Malaysia president Tengku Zafrul Aziz wants the BWF to scrap plans to cut ties from five matches to three, warning it punishes squad depth. With legend Lee Chong Wei backing the stance, BAM is urging China and Indonesia to unite. #Badminton #ThomasCup #MalaysiaBadminton Should the BWF reverse this format change? Share your thoughts below!"
+    },
+    "zh": {
+      "headline": "抗议世界羽联赛制大幅缩水：马来西亚扬言抵制2028年汤尤杯",
+      "seo_title": "马来西亚或抵制2028汤尤杯：抗议赛制改革",
+      "subheadline": "世界羽联强推“五场改三场”，大马羽总会长扎夫鲁呼吁中印等亚洲羽毛球强国联手反制。",
+      "body_markdown": "吉隆坡——马来西亚羽毛球总会（BAM）在11月30日（周一）正式表态：除非世界羽联（BWF）撤销将每场团体对决从“五场制”缩减至“三场制”的决议，否则大马羽总准备提议全面抵制2028年在新德里举行的汤姆斯杯与尤伯杯决赛圈。\n\n尽管此前亚洲羽毛球联合会已正式提出异议，但世界羽联依然强行通过了这项改革。对此，大马羽总会长东姑赛夫鲁（Tengku Datuk Seri Zafrul Abdul Aziz）呼吁中国、印度尼西亚等亚洲传统强队共同采取联合行动。\n\n## 阵容厚度与历史传统的正面冲突\n\n世界羽联于11月26日确认了这项重大改革：汤尤杯传统的五场三胜制（三单打、两双打）被彻底砍断，改为两场单打和一场双打的“三场制”。与此同时，决赛圈参赛队伍规模将从16支扩军至24支。\n\n大马羽坛官员直言，此举彻底摧毁了世界顶级团体赛事的精髓所在。\n\n“汤姆斯杯和尤伯杯是国际羽坛团队赛事的最高殿堂，”扎夫鲁在一份官方声明中指出，“这两项赛事的初衷，在于考验一个国家羽毛球整体的综合实力、板凳厚度以及技战术的多面性，绝不仅仅是检验少数一两名顶尖球星个人实力的试金石。”\n\n扎夫鲁强调，缩减场次不仅会挤压年轻球员的上升空间，还会让那些仅靠一两位世界级顶尖选手支撑的队伍获得不公平的竞争优势。周一，马来西亚羽坛传奇李宗伟也公开力挺大马羽总的立场，明确支持抵制这一改制方案。\n\n## 呼吁亚洲羽毛球阵营团结反制\n\n这场风波凸显了世界羽联与长期统领世界羽坛的亚洲传统力量之间的深层分歧。马来西亚、印度尼西亚和中国等羽毛球强国，长年深耕梯队建设，在单双打各单项上都拥有极其深厚的储备。然而在新赛制下，一支球队只需赢下一场单打和一场双打，就能直接锁定整场团体赛的胜利。\n\n扎夫鲁表示，今年早些时候已有多家亚洲羽协明确表达反对意见，亚洲羽联也正式提交了书面异议。遗憾的是，世界羽联赛事理事会依然强行批准了这一方案。\n\n“如果世界羽联拒绝重新考虑，我准备正式提议马来西亚抵制2028年汤尤杯，”扎夫鲁直言不讳，“同时，我也呼吁印度尼西亚、中国以及其他亚洲会员协会团结一致，共同考虑联合抵制。”\n\n## 商业全球化与竞技本质的博弈\n\n世界羽联主席坤莹帕塔玛（Khunying Patama Leeswadtrakul）则为新赛制辩护，坚称将参赛队伍扩充至24支并缩短比赛时间，能降低新兴羽毛球国家的参赛门槛，同时为转播机构与观赛球迷提供更加紧凑高效的赛程安排。根据新规则，2028年新德里总决赛还将引入积分联赛机制，排名前12位的队伍方能晋级淘汰赛。\n\n分别创立于1949年和1956年的汤姆斯杯与尤伯杯，一直以来都是衡量世界各国羽毛球综合国力的标尺。马来西亚历史上曾五次捧起汤姆斯杯，最近一次夺冠还要追溯到1992年。如今各方剑拔弩张，一场足以撼动世界羽坛格局的政治博弈已然在2028年总决赛前夕拉开大幕。",
+      "social_post": "从吉隆坡到新德里 🇲🇾 马来西亚羽总正式发出强硬信号：若世界羽联执意将汤尤杯“五场改三场”，大马将不惜抵制2028年新德里汤尤杯！传奇名将李宗伟发声力挺，羽总会长扎夫鲁更是呼吁中国和印尼联手抗议！大家怎么看？新赛制到底是在推广羽毛球还是在扼杀传统？欢迎在评论区聊聊！#羽毛球 #汤姆斯杯 #尤伯杯 #李宗伟 #世界羽联"
+    },
+    "ru": {
+      "headline": "Малайзия угрожает бойкотом Кубка Томаса и Кубка Убер 2028 года из-за реформы формата",
+      "seo_title": "Малайзия грозит бойкотом Кубка Томаса и Убер 2028 года",
+      "subheadline": "Глава BAM Тенгку Зафрул призывает Китай и Индонезию объединить усилия после того, как BWF урезала матчи до трех встреч.",
+      "body_markdown": "КУАЛА-ЛУМПУР — Национальная ассоциация бадминтона Малайзии (BAM) объявила в понедельник, 30 ноября, что готова инициировать бойкот финальной части Кубка Томаса и Кубка Убер 2028 года в Нью-Дели. Ультиматум вступит в силу, если Всемирная федерация бадминтона (BWF) не отменит свое решение о сокращении матчевых противостояний с пяти игр до трех.\n\nПрезидент BAM Тенгку Датук Сери Зафрул Абдул Азиз призвал азиатские державы, включая Китай и Индонезию, рассмотреть вопрос о совместных действиях. Международная федерация продавила спорную реформу, проигнорировав официальный протест Азиатской конфедерации бадминтона.\n\n## Удар по глубине состава и традициям\n\nBWF утвердила кардинальные изменения 26 ноября. Привычный классический формат командных матчей на Кубке Томаса и Кубке Убер — три одиночные и две парные встречи — урезали всего до трех поединков: двух одиночных и одного парного. Одновременно с этим состав участников финального турнира был расширен с 16 до 24 сборных.\n\nВ руководстве малайзийского бадминтона убеждены: это нововведение разрушает саму суть главных командных соревнований планеты.\n\n«Кубок Томаса и Кубок Убер — это вершина мирового командного бадминтона, — подчеркнул Зафрул в официальном заявлении. — Их историческая миссия в том, чтобы проверять общую силу, глубину состава и универсализм всей национальной сборной, а не просто форму двух-трех лучших игроков».\n\nЗафрул отметил, что сокращение программы матчей лишает соревновательной практики молодых перспективных бадминтонистов и дает несправедливое преимущество странам, где есть лишь один или два спортсмена экстра-класса. В понедельник легенда малайзийского спорта Ли Чонг Вей публично поддержал жесткую позицию BAM и высказался против нового регламента.\n\n## Азиатские гранды должны сплотиться\n\nРазгоревшийся конфликт обнажил растущую пропасть между BWF и ведущими азиатскими федерациями, которые исторически доминируют в мировом бадминтоне. Малайзия, Индонезия и Китай вкладывают колоссальные ресурсы в многоуровневую подготовку резерва, располагая глубочайшим пулом специалистов как в одиночном, так и в парном разрядах. По новой же формуле для общей победы в матче сборной достаточно зацепить одну одиночку и одну пару.\n\nПо словам Зафрула, ряд азиатских ассоциаций выразил категорическое несогласие еще в начале года, а Азиатская конфедерация бадминтона направила официальное письменное возражение. Несмотря на эти предупреждения, совет BWF проголосовал за утверждение новых правил.\n\n«Если BWF откажется пересмотреть это решение, я готов предложить Малайзии бойкотировать Кубок Томаса и Кубок Убер 2028 года, — заявил Зафрул. — Я также призываю наших коллег в Индонезии, Китае и других ассоциациях-членах из Азии проявить солидарность и рассмотреть возможность коллективного бойкота».\n\n## Курс BWF на глобализацию\n\nПрезидент BWF Куньин Патама Лиисвадтракул (Khunying Patama Leeswadtrakul) встала на защиту нового формата. По ее словам, расширение сетки до 24 команд и сокращение продолжительности встреч снизят барьер входа для развивающихся бадминтонных стран, а также сделают расписание более компактным и привлекательным для телевещателей и зрителей. На турнире 2028 года в Нью-Дели также появится групповой этап с начислением очков, по итогам которого 12 сильнейших сборных выйдут в плей-офф.\n\nКубок Томаса, разыгрываемый с 1949 года, и Кубок Убер, основанный в 1956-м, на протяжении десятилетий оставались главным мерилом командной силы национальных школ бадминтона. Малайзия завоевывала Кубок Томаса пять раз (в последний раз — в 1992 году). Надвигающийся демарш азиатских сборных грозит перерасти в крупнейший политический кризис в мировом бадминтоне за долгое время.",
+      "social_post": "Скандал в мировом бадминтоне 🇲🇾 Малайзия угрожает бойкотом Кубка Томаса и Кубка Убер 2028 года! BWF решила сократить формат матчей с пяти до трех игр, что наносит удар по глубине состава грандов. Президент BAM Тенгку Зафрул и легендарный Ли Чонг Вей призывают Китай и Индонезию к совместному демаршу. Должна ли федерация отменить реформу? Делитесь мнением в комментариях! #бадминтон #ThomasCup #КубокТомаса #КубокУбер"
+    },
+    "region": "sea",
+    "images": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Tengku_Zafrul_2022_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File:Tengku_Zafrul_2022_(cropped).jpg",
+        "artist": "U.S. Embassy KL",
+        "license": "Public domain",
+        "license_url": "",
+        "description": "Minister of International Trade and Industry, Tengku Zafrul met with US Ambassador to Malaysia Brian D. McFeeters in 2023",
+        "width": 1200,
+        "height": 1599,
+        "year": 2022,
+        "subject": "Tengku Zafrul Aziz",
+        "asked": "Tengku Zafrul Aziz",
+        "page_title": "Tengku Zafrul Aziz",
+        "check": {
+          "v": 2,
+          "key": "https://commons.wikimedia.org/wiki/file:tengku_zafrul_2022_(cropped).jpg|Tengku Zafrul Aziz",
+          "verdict": "ok",
+          "flags": [],
+          "shows": "portrait of Malaysian politician Tengku Zafrul Aziz in a suit",
+          "reason": "The photo correctly shows Tengku Zafrul Aziz, who is accurately captioned.",
+          "by": "ai"
+        }
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Lee_Chong_Wei_in_the_2012_Summer_Olympics_%283to4_portrait%29.jpg/1280px-Lee_Chong_Wei_in_the_2012_Summer_Olympics_%283to4_portrait%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Lee_Chong_Wei_in_the_2012_Summer_Olympics_(3to4_portrait).jpg",
+        "artist": "Antony Stanley",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "description": "Mens badminton singles final between Lin Dan (China) and Lee Chong Wei (Malaysia) at the Wembley Arena, London 2012 Olympics",
+        "width": 1200,
+        "height": 1600,
+        "year": 2012,
+        "subject": "Lee Chong Wei",
+        "asked": "Lee Chong Wei",
+        "page_title": "Lee Chong Wei",
+        "check": {
+          "v": 2,
+          "key": "https://commons.wikimedia.org/wiki/file:lee_chong_wei_in_the_2012_summer_olympics_(3to4_portrait).jpg|Lee Chong Wei",
+          "verdict": "ok",
+          "flags": [],
+          "shows": "Malaysian badminton player Lee Chong Wei competing in mid-air",
+          "reason": "The photo clearly shows Malaysian badminton legend Lee Chong Wei competing at the London 2012 Olympics.",
+          "by": "ai"
+        }
+      }
+    ],
+    "standards": [
+      {
+        "level": "WARN",
+        "area": "photos",
+        "msg": "Cover photo is from 2022. Use the most recent free photo available (for example the latest title celebration), even if it is not from this event"
+      },
+      {
+        "level": "INFO",
+        "area": "sources",
+        "msg": "1 weaker source(s) (blog/social). Do not rely on them alone"
+      }
+    ]
+  },
+  {
     "id": "2026-11-30-news-f4cfe2",
     "slug": "italy-clinch-fourth-consecutive-davis-cup-as-musetti-and-vav",
     "date": "2026-11-30",
