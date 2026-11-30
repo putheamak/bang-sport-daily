@@ -188,6 +188,32 @@ def run_inbox() -> list[dict]:
     return new
 
 
+FEATURES = ("history", "athlete_story")
+
+
+def feature_plan(cfg: dict, plan: dict, articles: list[dict], date: str):
+    """Weekly features (editor, 30 Nov 2026): at most `features_per_week` history / life stories in any 7 days,
+    at least `feature_gap_days` apart, history and life story in turn, each time for the region furthest behind
+    its quota among the features of the last 90 days. Returns (do_history, do_athlete, region)."""
+    from datetime import date as _D, timedelta as _TD
+    from .regions import counts, next_region
+    feats = sorted((a for a in articles if a.get("type") in FEATURES and a.get("model") not in ("editor", "mock")),
+                   key=lambda a: (str(a.get("date", "")), str(a.get("created", ""))))
+    d = _D.fromisoformat(date)
+    start = max((d - _TD(days=6)).isoformat(), str(plan.get("features_counted_from", "")))
+    week = [a for a in feats if str(a.get("date", "")) >= start]
+    if len(week) >= int(plan.get("features_per_week", 2)):
+        log.info("Feature: %d already written this week: none today", len(week))
+        return 0, 0, None
+    if feats and str(feats[-1].get("date", "")) > (d - _TD(days=int(plan.get("feature_gap_days", 3)))).isoformat():
+        log.info("Feature: last one on %s; the next comes later in the week", feats[-1].get("date"))
+        return 0, 0, None
+    hist = not feats or feats[-1]["type"] == "athlete_story"
+    region = next_region(cfg, counts(feats, date, 90))
+    log.info("Feature today: %s for region %s", "history" if hist else "life story", region)
+    return (plan.get("history", 0) if hist else 0), (0 if hist else plan.get("athlete_story", 0)), region
+
+
 def ai_drafts_since_billing_day(articles: list[dict], now=None) -> int:
     """Stories the AI wrote since Google's billing day began (midnight Pacific time = 15:00 Cambodia time in
     winter, 14:00 in summer), whatever happened to them: a rejected draft is still paid for. One count = one bar
@@ -300,7 +326,10 @@ def run_daily(publish_now: bool | None = None, once: bool = False) -> list[dict]
     from .regions import LABEL, article_region, counts, next_region
     win = (cfg.get("regions") or {}).get("window_days", 7)
     do_history, do_athlete = plan.get("history", 0), plan.get("athlete_story", 0)
-    if plan.get("alternate_features"):       # one feature a day: history on even days, life story on odd days
+    feat_focus = None
+    if plan.get("features_per_week"):        # editor, 30 Nov 2026: 1-2 features a week, history and life story in turn
+        do_history, do_athlete, feat_focus = feature_plan(cfg, plan, load_articles() + new, date)
+    elif plan.get("alternate_features"):     # one feature a day: history on even days, life story on odd days
         from datetime import date as _D
         even = _D.fromisoformat(date).toordinal() % 2 == 0
         do_history, do_athlete = (do_history and even), (do_athlete and not even)
@@ -310,11 +339,13 @@ def run_daily(publish_now: bool | None = None, once: bool = False) -> list[dict]
         log.info("History story for %s already written (%s): not repeated", date, done_hist[0]["id"])
     if do_history and not done_hist and "skip: history" not in memo and room():
         try:
-            focus = next_region(cfg, counts(load_articles() + new, date, win))
+            focus = feat_focus or next_region(cfg, counts(load_articles() + new, date, win))
             from .factsource import history_context
             hctx = history_context(date[5:], focus)
             if not hctx:
                 log.warning("No dated sport event found for %s: no history story today (never written from memory)", date[5:])
+                if feat_focus:                   # weekly feature: write the life story instead
+                    do_athlete = plan.get("athlete_story", 0)
             else:
                 art = write_article(cfg, "history", hctx, date)
                 art["region"] = article_region(art) if article_region(art) != "global" else hctx.get("region_hint", "global")
@@ -325,7 +356,7 @@ def run_daily(publish_now: bool | None = None, once: bool = False) -> list[dict]
     athletes = load_athletes()
     if do_athlete and athletes and "skip: athlete" not in memo and room():
         idx = state.get("athlete_idx", 0) % len(athletes)
-        focus = next_region(cfg, counts(load_articles() + new, date, win))
+        focus = feat_focus or next_region(cfg, counts(load_articles() + new, date, win))
         order = [(idx + k) % len(athletes) for k in range(len(athletes))]
         # never repeat an athlete written about in the last 6 months (13 Nov 2026: Sorn Seavmey came up twice)
         from datetime import date as _D, timedelta as _TD

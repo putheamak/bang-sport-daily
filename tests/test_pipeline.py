@@ -87,7 +87,7 @@ def test_daily_publish_site(repo, monkeypatch):
         "sources": "EVENT: 1994 Foreman", "source_links": [{"title": "Wikipedia: Foreman", "url": "https://en.wikipedia.org/wiki/George_Foreman"}]})
     monkeypatch.setattr(factsource, "athlete_context", lambda name: ("WIKIPEDIA: " + name, [{"title": name, "url": "https://en.wikipedia.org/wiki/X"}]))
     cfgp = repo / "config.yaml"
-    cfgp.write_text(cfgp.read_text().replace("news: 2 ", "news: 3 ").replace("alternate_features: true", "alternate_features: false"))
+    cfgp.write_text(cfgp.read_text().replace("news: 2 ", "news: 3 ").replace("alternate_features: true", "alternate_features: false").replace("features_per_week: 2", "features_per_week: 0").replace("max_drafts_24h: 6", "max_drafts_24h: 0"))
     new = pipeline.run_daily(publish_now=False)
     assert [a["type"] for a in new] == ["news", "news", "news", "history", "athlete_story"]
     assert all(a.get("zh") and a.get("ru") for a in new)
@@ -777,7 +777,7 @@ def test_history_not_repeated_same_day(repo, monkeypatch):
     calls = []
     monkeypatch.setattr(factsource, "history_context", lambda md, focus: calls.append(md) or None)
     cfgp = repo / "config.yaml"
-    cfgp.write_text(cfgp.read_text().replace("alternate_features: true", "alternate_features: false")
+    cfgp.write_text(cfgp.read_text().replace("alternate_features: true", "alternate_features: false").replace("features_per_week: 2", "features_per_week: 0").replace("max_drafts_24h: 6", "max_drafts_24h: 0")
                     .replace("athlete_story: 1 ", "athlete_story: 0 "))
     common.save_articles([{"id": "2026-11-05-hist-aaaaaa", "type": "history", "status": "published", "date": "2026-11-05",
                            "slug": "wada", "created": "2026-11-05T10:00:00+07:00", "sources": [], "tags": [],
@@ -1695,3 +1695,22 @@ def test_ai_draft_limit_counts_the_google_billing_day():
         {"created": "2026-11-30T15:45:00+07:00", "model": "editor", "status": "draft"},               # own story
     ]
     assert ai_drafts_since_billing_day(arts, now) == 1
+
+
+def test_weekly_features_take_turns_and_follow_region_quota():
+    from sportnews.common import load_config
+    from sportnews.pipeline import feature_plan
+    cfg, plan = load_config(), {"features_per_week": 2, "feature_gap_days": 3, "history": 1, "athlete_story": 1}
+    g = "gemini-3.8-flash"
+    # last feature was a life story 4 days ago -> history today
+    arts = [{"type": "athlete_story", "date": "2026-11-26", "model": g, "status": "published", "region": "global"}]
+    h, a, region = feature_plan(cfg, plan, arts, "2026-11-30")
+    assert (h, a) == (1, 0) and region != "global"      # global already has its share among features
+    # last feature 1 day ago -> wait
+    assert feature_plan(cfg, plan, [dict(arts[0], date="2026-11-29")], "2026-11-30")[:2] == (0, 0)
+    # two this week already -> none
+    two = [dict(arts[0], date="2026-11-24"), {"type": "history", "date": "2026-11-26", "model": g, "status": "rejected"}]
+    assert feature_plan(cfg, plan, two, "2026-11-30")[:2] == (0, 0)
+    # history last -> life story next
+    hist = [{"type": "history", "date": "2026-11-20", "model": g, "status": "published", "region": "china"}]
+    assert feature_plan(cfg, plan, hist, "2026-11-30")[:2] == (0, 1)

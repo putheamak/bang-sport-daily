@@ -93,7 +93,10 @@ daily_plan:
   news: 2            # best sport stories of the last 24-36h (regionally balanced)
   history: 1         # "On this day in sport" (from Wikipedia's dated list, never from AI memory)
   athlete_story: 1   # life story of a legendary / rising athlete (rotates athletes.yaml, from Wikipedia)
-  alternate_features: true   # 3 stories a day: 2 news + history OR life story (alternating days)
+  alternate_features: true   # (old rule, used only when features_per_week is 0) history OR life story every day
+  features_per_week: 2       # editor, 30 Nov 2026: history + life stories together, 1-2 a week, in turn,
+  feature_gap_days: 3        # at least 3 days apart; region = the one furthest behind its quota among features
+  features_counted_from: "2026-11-30"   # the weekly count starts with this rule (older daily features not counted)
   max_per_sport: 1   # variety: no more than N news stories from the same sport per day
   min_asia_news: 1   # at least 1 daily news story from Asia (Cambodia, Southeast Asia or China) when a confirmed one exists
   asia_min_share: 0.3  # ...and it is at least 30% as strong as the day's best story (Asian news has fewer outlets)
