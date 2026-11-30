@@ -27,7 +27,7 @@ log = logging.getLogger("sportnews")
 SCRIPTS = ROOT / "voiceover"
 OUT = ROOT / "output" / "voice"
 STATE = DATA / "bulletins.json"
-MAX_STORIES, MIN_STORIES = 5, 2
+MAX_STORIES, MIN_STORIES = 6, 2
 MAX_SECONDS = 60.0
 WORD_BUDGET = 128                 # spoken words, hook + stories + outro (about 2.6 words a second)
 OUTRO = "Full stories at bangsportdaily.com"
@@ -270,9 +270,20 @@ def description(sid: str, p: dict, stories: list[dict], credits: list[str], cfg:
     return "\n".join(lines) + "\n"
 
 
-def build(date: str | None = None, ids: list[str] | None = None, voice: str = "Charon") -> list:
+def build(date: str | None = None, ids: list[str] | None = None, voice: str = "Charon", replace: bool = False) -> list:
+    """replace=True (editor, 30 Nov 2026: "combine for the day"): one bulletin for the whole day. The day's earlier
+    bulletins are removed and every story published that day goes into one video (still 60 s at most)."""
     cfg = load_config()
     date = date or today(cfg)
+    if replace:
+        st = _state()
+        for k in [k for k in st if k.split("#")[0] == date]:
+            st.pop(k)
+        STATE.write_text(json.dumps(st, ensure_ascii=False, indent=1), encoding="utf-8")
+        for d in (SCRIPTS, OUT):
+            for f in d.glob(f"bulletin-{date}*"):
+                f.unlink()
+        log.info("Daily Bulletin %s: earlier bulletins of the day removed, making one for the whole day", date)
     stories = pick(date, ids)
     if len(stories) < MIN_STORIES:
         log.warning("Daily Bulletin %s: only %d published stories, no bulletin tonight", date, len(stories))

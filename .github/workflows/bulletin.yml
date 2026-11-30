@@ -15,6 +15,10 @@ on:
         description: "Story IDs, comma-separated (empty = stories published since the last bulletin)"
         required: false
         default: ""
+      replace:
+        description: "One bulletin for the whole day (replaces the day's earlier bulletins)"
+        type: boolean
+        default: false
   schedule:
     - cron: "0 16 * * *"      # 23:00 Cambodia (backup; GitHub often starts late)
 
@@ -42,11 +46,12 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           DATE: ${{ inputs.date }}
           IDS: ${{ inputs.ids }}
-        run: python -m sportnews bulletin --date "$DATE" --ids "$IDS"
+          REPLACE: ${{ inputs.replace && '--replace' || '' }}
+        run: python -m sportnews bulletin --date "$DATE" --ids "$IDS" $REPLACE
       - run: |
           git config user.name  "sportnews-bot"
           git config user.email "sportnews-bot@users.noreply.github.com"
-          git add output/voice voiceover data/bulletins.json data/last_bulletin.log
+          git add -A output/voice voiceover data/bulletins.json data/last_bulletin.log
           git diff --cached --quiet || git commit -m "Daily Bulletin ${DATE:-$(TZ=Asia/Phnom_Penh date +%F)}"
           for i in 1 2 3; do
             git pull --rebase --autostash && git push && break

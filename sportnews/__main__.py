@@ -57,6 +57,7 @@ def main(argv=None):
     bu = sub.add_parser("bulletin", help="nightly Daily Bulletin video from published stories (nothing is posted)")
     bu.add_argument("--date", default="")
     bu.add_argument("--ids", default="")
+    bu.add_argument("--replace", action="store_true", help="one bulletin for the whole day (removes the day's earlier ones)")
     rw = sub.add_parser("radar-report", help="radar watch: radar top stories vs drafts vs editor decisions")
     rw.add_argument("--days", type=int, default=7)
     sub.add_parser("headlines")
@@ -239,7 +240,8 @@ def main(argv=None):
         from .common import log_to_file
         log_to_file("last_bulletin.log")
         from .bulletin import build
-        for x in build(a.date or None, [i.strip() for i in a.ids.split(",") if i.strip()] or None):
+        for x in build(a.date or None, [i.strip() for i in a.ids.split(",") if i.strip()] or None,
+                       replace=a.replace):
             print(x)
     elif a.cmd == "radar-report":
         from .common import load_articles
