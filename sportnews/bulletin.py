@@ -102,7 +102,7 @@ def pick(date: str, ids: list[str] | None = None) -> list[dict]:
     else:
         end = datetime.fromisoformat(date + "T23:59:59+07:00")
         start = datetime.fromisoformat(date + "T00:00:00+07:00")
-        before = [datetime.fromisoformat(v["made"]) for k, v in st.items() if k < date and v.get("made")]
+        before = [datetime.fromisoformat(v["made"]) for k, v in st.items() if k.split("#")[0] <= date and v.get("made")]
         if before:
             start = min(start, max(before))
         out = [a for a in arts if a.get("status") == "published" and a["id"] not in used
@@ -223,7 +223,7 @@ def choose_style(date: str) -> dict:
     previous bulletin, and no combination repeated within 2 weeks."""
     from .clipreel import ACCENTS, HOOKS, PATTERNS
     st = _state()
-    recent = [v.get("style", {}) for k, v in sorted(st.items()) if k < date][-14:]
+    recent = [v.get("style", {}) for k, v in sorted(st.items()) if k.split("#")[0] <= date][-14:]
     last = recent[-1] if recent else {}
     rnd = random.Random("look-" + date)
     for _ in range(200):
@@ -277,7 +277,9 @@ def build(date: str | None = None, ids: list[str] | None = None, voice: str = "C
     if len(stories) < MIN_STORIES:
         log.warning("Daily Bulletin %s: only %d published stories, no bulletin tonight", date, len(stories))
         return []
-    sid = f"bulletin-{date}"
+    st0 = _state()
+    n = 1 + sum(1 for k in st0 if k.split("#")[0] == date)       # a second bulletin the same day never overwrites
+    sid, key = (f"bulletin-{date}", date) if n == 1 else (f"bulletin-{date}-{n}", f"{date}#{n}")
     p = plan(cfg, date, stories)
     from . import voiceover
     made = []
@@ -296,7 +298,7 @@ def build(date: str | None = None, ids: list[str] | None = None, voice: str = "C
     text = description(sid, p, stories, credits_for(p), cfg)
     (OUT / f"{sid}.txt").write_text(text, encoding="utf-8")
     st = _state()
-    st[date] = {"ids": [i for x in p["paragraphs"] for i in x["ids"] if x["kind"] == "story"],
+    st[key] = {"ids": [i for x in p["paragraphs"] for i in x["ids"] if x["kind"] == "story"],
                 "made": datetime.now(timezone.utc).isoformat(timespec="seconds"), "approved": False,
                 "style": p.get("style", {})}
     STATE.write_text(json.dumps(st, ensure_ascii=False, indent=1), encoding="utf-8")

@@ -3,33 +3,55 @@
  "paragraphs": [
   {
    "kind": "hook",
-   "caption": "China cruise to third straight win",
-   "spoken": "China cruise to third straight win. Your day in sport. This is Bang Sport Daily.",
+   "caption": "Italy win fourth straight Davis Cup",
+   "spoken": "Italy win fourth straight Davis Cup. Davis Cup, badminton, basketball and biathlon. This is Bang Sport Daily.",
    "ids": [
-    "2026-11-30-news-aa1a94"
+    "2026-11-30-news-f4cfe2"
    ]
   },
   {
    "kind": "story",
-   "caption": "China defeated Hong Kong, China 8-1 at the ITTF Mixed Team World Cup in Chengdu. It was their third consecutive 8-1 win, sealed by Olympic champion Sun Yingsha, who swept Su Tsz Tung 3-0, including an accidental 11-0 game.",
-   "spoken": "China defeated Hong Kong, China 8 to 1 at the ITTF Mixed Team World Cup in Chengdu. It was their third consecutive 8 to 1 win, sealed by Olympic champion Sun Yingsha, who swept Su Tsz Tung 3 to 0, including an accidental 11 to 0 game.",
-   "key": "China beat Hong Kong 8-1",
+   "caption": "Italy beat Spain 2-1 to win a fourth straight Davis Cup, becoming the first nation to do so since 1972.",
+   "spoken": "Italy beat Spain 2 to 1 to win a fourth straight Davis Cup, becoming the first nation to do so since 1972.",
+   "key": "Italy 2-1 Spain",
    "ids": [
-    "2026-11-30-news-aa1a94"
+    "2026-11-30-news-f4cfe2"
    ],
-   "sport": "table tennis",
-   "headline": "China Beat Hong Kong 8-1 for Third Straight Win at ITTF Mixed Team World Cup"
+   "sport": "tennis",
+   "headline": "Italy Win Fourth Straight Davis Cup as Musetti and Vavassori Beat Alcaraz and Granollers"
   },
   {
    "kind": "story",
-   "caption": "India's Sukant Kadam won two medals at the Thailand Para Badminton International in Bangkok. The 33-year-old captured gold in the men's singles SL4 category and claimed silver in the men's doubles SL3-SL4 alongside Paralympic champion Pramod Bhagat.",
-   "spoken": "India's Sukant Kadam won two medals at the Thailand Para Badminton International in Bangkok. The 33-year-old captured gold in the men's singles SL4 category and claimed silver in the men's doubles SL3-SL4 alongside Paralympic champion Pramod Bhagat.",
-   "key": "Gold and silver for Kadam",
+   "caption": "Malaysia threatened to boycott the 2028 Thomas and Uber Cups after the BWF cut ties from five matches to three.",
+   "spoken": "Malaysia threatened to boycott the 2028 Thomas and Uber Cups after the BWF cut ties from five matches to three.",
+   "key": "Badminton boycott threat",
    "ids": [
-    "2026-11-30-news-ddead8"
+    "2026-11-30-news-f91be5"
    ],
    "sport": "badminton",
-   "headline": "Sukant Kadam Wins SL4 Singles Gold and Doubles Silver at Thailand Para Badminton International"
+   "headline": "Malaysia Threatens 2028 Thomas and Uber Cups Boycott Over Format Change"
+  },
+  {
+   "kind": "story",
+   "caption": "Lebanon edged China 101-100 in overtime to seal a 2027 World Cup spot, leaving China fifth in Group F.",
+   "spoken": "Lebanon edged China 101 to 100 in overtime to seal a 2027 World Cup spot, leaving China fifth in Group F.",
+   "key": "Lebanon 101-100 China",
+   "ids": [
+    "2026-11-30-news-92d26a"
+   ],
+   "sport": "basketball",
+   "headline": "Lebanon Edge China 101-100 in Overtime to Seal World Cup Berth"
+  },
+  {
+   "kind": "story",
+   "caption": "Elvira Öberg swept the Kontiolahti World Cup opener by winning the sprint, while Éric Perrot took the men's race.",
+   "spoken": "Elvira Öberg swept the Kontiolahti World Cup opener by winning the sprint, while Éric Perrot took the men's race.",
+   "key": "Öberg sweeps opener",
+   "ids": [
+    "2026-11-30-news-d915f6"
+   ],
+   "sport": "olympic",
+   "headline": "Elvira Öberg Sweeps Kontiolahti Opener as Éric Perrot Takes Men's Biathlon Sprint"
   },
   {
    "kind": "outro",
@@ -37,15 +59,5 @@
    "spoken": "Full stories at bang sport daily dot com.",
    "ids": []
   }
- ],
- "style": {
-  "accent": "purple",
-  "hook": "rise",
-  "hook_bg": "dark",
-  "cap": 104,
-  "words": 2,
-  "cut": 2.8,
-  "zoom": 0.06,
-  "pattern": "grid"
- }
+ ]
 }

@@ -174,7 +174,7 @@ def story_for(arts: dict, sid: str) -> dict | None:
     story's; the facts must come from stories already published."""
     if sid in arts:
         return arts[sid]
-    if re.fullmatch(r"bulletin-\d{4}-\d{2}-\d{2}", sid):
+    if re.fullmatch(r"bulletin-\d{4}-\d{2}-\d{2}(-\d)?", sid):
         return {"id": sid, "type": "news", "sport": "", "bulletin": True,
                 "en": {"headline": "Bang Sport Daily Bulletin"}}
     return None

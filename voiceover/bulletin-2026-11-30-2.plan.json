@@ -1,0 +1,51 @@
+{
+ "date": "2026-11-30",
+ "paragraphs": [
+  {
+   "kind": "hook",
+   "caption": "China cruise to third straight win",
+   "spoken": "China cruise to third straight win. Your day in sport. This is Bang Sport Daily.",
+   "ids": [
+    "2026-11-30-news-aa1a94"
+   ]
+  },
+  {
+   "kind": "story",
+   "caption": "China defeated Hong Kong, China 8-1 at the ITTF Mixed Team World Cup in Chengdu. It was their third consecutive 8-1 win, sealed by Olympic champion Sun Yingsha, who swept Su Tsz Tung 3-0, including an accidental 11-0 game.",
+   "spoken": "China defeated Hong Kong, China 8 to 1 at the ITTF Mixed Team World Cup in Chengdu. It was their third consecutive 8 to 1 win, sealed by Olympic champion Sun Yingsha, who swept Su Tsz Tung 3 to 0, including an accidental 11 to 0 game.",
+   "key": "China beat Hong Kong 8-1",
+   "ids": [
+    "2026-11-30-news-aa1a94"
+   ],
+   "sport": "table tennis",
+   "headline": "China Beat Hong Kong 8-1 for Third Straight Win at ITTF Mixed Team World Cup"
+  },
+  {
+   "kind": "story",
+   "caption": "India's Sukant Kadam won two medals at the Thailand Para Badminton International in Bangkok. The 33-year-old captured gold in the men's singles SL4 category and claimed silver in the men's doubles SL3-SL4 alongside Paralympic champion Pramod Bhagat.",
+   "spoken": "India's Sukant Kadam won two medals at the Thailand Para Badminton International in Bangkok. The 33-year-old captured gold in the men's singles SL4 category and claimed silver in the men's doubles SL3-SL4 alongside Paralympic champion Pramod Bhagat.",
+   "key": "Gold and silver for Kadam",
+   "ids": [
+    "2026-11-30-news-ddead8"
+   ],
+   "sport": "badminton",
+   "headline": "Sukant Kadam Wins SL4 Singles Gold and Doubles Silver at Thailand Para Badminton International"
+  },
+  {
+   "kind": "outro",
+   "caption": "Full stories at bangsportdaily.com",
+   "spoken": "Full stories at bang sport daily dot com.",
+   "ids": []
+  }
+ ],
+ "style": {
+  "accent": "purple",
+  "hook": "rise",
+  "hook_bg": "dark",
+  "cap": 104,
+  "words": 2,
+  "cut": 2.8,
+  "zoom": 0.06,
+  "pattern": "grid"
+ }
+}
