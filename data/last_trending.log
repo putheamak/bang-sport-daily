@@ -1,79 +1,81 @@
-2026-11-30 01:42:08,384 INFO BBC Sport                         58 items
-2026-11-30 01:42:08,631 INFO The Guardian Sport                26 items
-2026-11-30 01:42:08,695 INFO ESPN                               0 items
-2026-11-30 01:42:09,036 INFO Sky Sports                        20 items
-2026-11-30 01:42:09,295 INFO Google News – Sports (EN)         59 items
-2026-11-30 01:42:10,100 INFO Google News – 体育 (ZH)             39 items
-2026-11-30 01:42:10,629 INFO Google News – Спорт (RU)          37 items
-2026-11-30 01:42:11,587 INFO Championat                        31 items
-2026-11-30 01:42:12,430 INFO Sports.ru                         17 items
-2026-11-30 01:42:18,174 INFO Спорт-Экспресс                   411 items
-2026-11-30 01:42:18,951 INFO РИА Новости Спорт                 20 items
-2026-11-30 01:42:22,263 INFO 中国新闻网 体育                          27 items
-2026-11-30 01:42:22,677 INFO Google News – Cambodia sport      13 items
-2026-11-30 01:42:23,261 INFO Google News – Southeast Asia sport  54 items
-2026-11-30 01:42:23,868 INFO Google News – Combat promotions   92 items
-2026-11-30 01:42:24,223 INFO Google News – Boxing              42 items
-2026-11-30 01:42:24,451 INFO Google News – Kun Khmer            1 items
-2026-11-30 01:42:24,725 INFO Google News – គុនខ្មែរ (Khmer)     0 items
-2026-11-30 01:42:25,359 INFO Google News – Единоборства (RU)   97 items
-2026-11-30 01:42:25,800 WARNING Feed unreadable Google News – 格斗 (ZH): <unknown>:2:252: not well-formed (invalid token)
-2026-11-30 01:42:26,020 INFO MMA Fighting                      10 items
-2026-11-30 01:42:26,308 INFO Google News – Khmer Times sport   14 items
-2026-11-30 01:42:26,578 INFO BBC Sport – Tennis                 7 items
-2026-11-30 01:42:26,719 INFO BBC Sport – Formula 1              7 items
-2026-11-30 01:42:26,851 INFO BBC Sport – Cricket                4 items
-2026-11-30 01:42:27,059 INFO BBC Sport – Boxing                 2 items
-2026-11-30 01:42:27,165 INFO BBC Sport – Athletics              0 items
-2026-11-30 01:42:27,241 INFO The Guardian – Tennis              1 items
-2026-11-30 01:42:27,391 INFO The Guardian – Formula 1           5 items
-2026-11-30 01:42:27,529 INFO The Guardian – Cricket             2 items
-2026-11-30 01:42:27,639 INFO Sherdog                            9 items
-2026-11-30 01:42:27,710 INFO Sky Sports – Football             20 items
-2026-11-30 01:42:28,445 INFO Чемпионат – Теннис                31 items
-2026-11-30 01:42:29,164 INFO Чемпионат – Хоккей                31 items
-2026-11-30 01:42:29,228 INFO MMA Fighting – latest             10 items
-2026-11-30 01:42:29,528 INFO BBC Sport – Football              48 items
-2026-11-30 01:42:29,690 INFO The Guardian – Football           18 items
-2026-11-30 01:42:30,170 INFO Yahoo Sports – Soccer             50 items
-2026-11-30 01:42:30,485 INFO Yahoo Sports – MMA                49 items
-2026-11-30 01:42:31,099 INFO Yahoo Sports – Tennis             48 items
-2026-11-30 01:42:31,418 INFO Yahoo Sports – NBA                45 items
-2026-11-30 01:42:31,702 INFO The Independent – Sport           38 items
-2026-11-30 01:42:32,204 INFO Google News – Tennis              97 items
-2026-11-30 01:42:32,807 INFO Google News – Basketball          98 items
-2026-11-30 01:42:33,314 INFO Google News – Motorsport          99 items
-2026-11-30 01:42:33,827 INFO Google News – Badminton, athletics, table tennis  64 items
-2026-11-30 01:42:34,301 INFO Google News – Cricket             95 items
-2026-11-30 01:42:34,806 INFO Google News – 网球与篮球 (ZH)          58 items
-2026-11-30 01:42:35,259 INFO Google News – 羽毛球与乒乓 (ZH)         72 items
-2026-11-30 01:42:35,807 INFO Google News – Теннис и баскетбол (RU) 100 items
-2026-11-30 01:42:36,280 INFO Google News – Формула-1 и биатлон (RU)  83 items
-2026-11-30 01:42:38,884 INFO Candidate stories after clustering: 1682
-2026-11-30 01:42:42,184 INFO Trending skipped (not our audience): Week 7 Fantasy Basketball Week Ahead: NBA Cup group stage concludes; Reaves and Harper ret
-2026-11-30 01:42:42,185 INFO Trending skipped (not our audience): NFL roundup: 49ers roar back to beat Seahawks without Purdy; Cousins downs former team Atl
-2026-11-30 01:42:42,185 INFO Trending skipped (politics): «Для меня подобная атмосфера была на Уимблдоне». Пушкарёва — о Кубке Кремля
-2026-11-30 01:42:42,189 INFO Trending skipped (clickbait): Скандальный гол Тимбера и «непенальти» для «Манчестер Сити»: «Арсенал» с трудом ушёл от по
-2026-11-30 01:42:42,192 INFO Trending skipped (not our audience): Chiefs give NFL return to Justin Tucker after sexual assault allegations and bench Butker
-2026-11-30 01:42:42,193 INFO Trending skipped (not our audience): Vikings' Kirk Cousins: Didn't play well enough vs. Falcons to deserve ovation
-2026-11-30 01:42:42,194 INFO Trending skipped (not our audience): Joe Burrow had ankle injury in Bengals’ win vs. Saints
-2026-11-30 01:42:43,535 INFO Trending skipped (not our audience): Week 7 Fantasy Basketball Week Ahead: NBA Cup group stage concludes; Reaves and Harper ret
-2026-11-30 01:42:43,535 INFO Trending skipped (politics): «Для меня подобная атмосфера была на Уимблдоне». Пушкарёва — о Кубке Кремля
-2026-11-30 01:42:43,923 INFO Trending skipped (not our audience): Week 7 Fantasy Basketball Week Ahead: NBA Cup group stage concludes; Reaves and Harper ret
-2026-11-30 01:42:44,307 INFO Trending skipped (not our audience): Week 7 Fantasy Basketball Week Ahead: NBA Cup group stage concludes; Reaves and Harper ret
-2026-11-30 01:42:45,167 INFO Trending skipped (politics): «Для меня подобная атмосфера была на Уимблдоне». Пушкарёва — о Кубке Кремля
-2026-11-30 01:42:46,027 INFO Trending skipped (politics): «Для меня подобная атмосфера была на Уимблдоне». Пушкарёва — о Кубке Кремля
-2026-11-30 01:42:46,563 INFO Gemini models available: 26 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
-2026-11-30 01:42:54,649 INFO Talking Points: 13 new own headlines
-2026-11-30 01:42:55,692 INFO Talking points sent to Telegram (5 stories)
-2026-11-30 01:42:55,692 INFO   1. [en 20 outlets, heat 45.5] Antonelli Wins Qatar Grand Prix for 10th Victory of 2026
-2026-11-30 01:42:55,692 INFO   2. [en 18 outlets, heat 41.4] Italy beat Spain in doubles decider to lift Davis Cup
-2026-11-30 01:42:55,692 INFO   3. [en 16 outlets, heat 38.7] Musetti leads Italy to fourth straight Davis Cup
-2026-11-30 01:42:55,692 INFO   4. [zh 12 outlets, heat 26.1] 乒乓球混团世界杯：中国8-1击败印度取得两连胜
-2026-11-30 01:42:55,692 INFO   5. [ru 11 outlets, heat 25.8] Терещенко победила в масс-старте 1 этапа Кубка Содружества в Ханты-Мансийске
-2026-11-30 01:42:55,693 INFO   C1. [en 8 outlets, heat 19.4] UFC Champion Justin Gaethje Picks Between Arman Tsarukyan and Alexander Volkanovski for Next Title F
-2026-11-30 01:42:55,693 INFO   C2. [ru 7 outlets, heat 17.4] Карина Ибрагимова вышла в финал Кубка мира по боксу
-2026-11-30 01:42:55,693 INFO   C3. [en 7 outlets, heat 16.9] Agit Kabayel retains WBC World Heavyweight title in BIZARRE finish!
-2026-11-30 01:42:55,693 INFO   C4. [en 6 outlets, heat 16.2] Baisangur Susurkaev Withdraws from UFC 335 Due to Injury
-2026-11-30 01:42:55,693 INFO   C5. [en 5 outlets, heat 14.2] Henry Cejudo vs. Arman Tsarukyan Set to Headline RAF 17 In Charlotte
-2026-11-30 01:42:55,700 INFO Gemini today (2026-11-29, Pacific): gemini-3.8-flash 61 ok / 0 failed (119,619 in / 133,286 out tokens) · estimated cost if billed: US$0.590
+2026-11-30 05:42:11,382 INFO BBC Sport                         58 items
+2026-11-30 05:42:11,470 INFO The Guardian Sport                27 items
+2026-11-30 05:42:11,515 INFO ESPN                              34 items
+2026-11-30 05:42:11,582 INFO Sky Sports                        20 items
+2026-11-30 05:42:11,774 INFO Google News – Sports (EN)         63 items
+2026-11-30 05:42:12,240 INFO Google News – 体育 (ZH)             54 items
+2026-11-30 05:42:12,742 INFO Google News – Спорт (RU)          35 items
+2026-11-30 05:42:13,418 INFO Championat                        28 items
+2026-11-30 05:42:13,882 INFO Sports.ru                         20 items
+2026-11-30 05:42:14,654 INFO Спорт-Экспресс                   361 items
+2026-11-30 05:42:15,158 INFO РИА Новости Спорт                 20 items
+2026-11-30 05:42:15,462 INFO 中国新闻网 体育                          28 items
+2026-11-30 05:42:15,781 INFO Google News – Cambodia sport      11 items
+2026-11-30 05:42:16,316 INFO Google News – Southeast Asia sport  66 items
+2026-11-30 05:42:16,808 INFO Google News – Combat promotions   95 items
+2026-11-30 05:42:17,222 INFO Google News – Boxing              50 items
+2026-11-30 05:42:17,431 INFO Google News – Kun Khmer            1 items
+2026-11-30 05:42:17,649 INFO Google News – គុនខ្មែរ (Khmer)     0 items
+2026-11-30 05:42:18,204 INFO Google News – Единоборства (RU)   97 items
+2026-11-30 05:42:18,648 INFO Google News – 格斗 (ZH)             45 items
+2026-11-30 05:42:18,720 INFO MMA Fighting                      10 items
+2026-11-30 05:42:18,977 INFO Google News – Khmer Times sport   15 items
+2026-11-30 05:42:19,034 INFO BBC Sport – Tennis                 5 items
+2026-11-30 05:42:19,069 INFO BBC Sport – Formula 1              7 items
+2026-11-30 05:42:19,204 INFO BBC Sport – Cricket                4 items
+2026-11-30 05:42:19,324 INFO BBC Sport – Boxing                 2 items
+2026-11-30 05:42:19,717 INFO BBC Sport – Athletics              0 items
+2026-11-30 05:42:19,835 INFO The Guardian – Tennis              0 items
+2026-11-30 05:42:19,957 INFO The Guardian – Formula 1           5 items
+2026-11-30 05:42:20,077 INFO The Guardian – Cricket             2 items
+2026-11-30 05:42:20,132 INFO Sherdog                           17 items
+2026-11-30 05:42:20,187 INFO Sky Sports – Football             20 items
+2026-11-30 05:42:20,757 INFO Чемпионат – Теннис                31 items
+2026-11-30 05:42:21,355 INFO Чемпионат – Хоккей                30 items
+2026-11-30 05:42:21,401 INFO MMA Fighting – latest              9 items
+2026-11-30 05:42:21,465 INFO BBC Sport – Football              48 items
+2026-11-30 05:42:21,562 INFO The Guardian – Football           16 items
+2026-11-30 05:42:21,935 INFO Yahoo Sports – Soccer             50 items
+2026-11-30 05:42:22,354 INFO Yahoo Sports – MMA                48 items
+2026-11-30 05:42:23,175 INFO Yahoo Sports – Tennis             48 items
+2026-11-30 05:42:23,848 INFO Yahoo Sports – NBA                46 items
+2026-11-30 05:42:23,934 INFO The Independent – Sport           38 items
+2026-11-30 05:42:24,397 INFO Google News – Tennis              94 items
+2026-11-30 05:42:24,870 INFO Google News – Basketball          98 items
+2026-11-30 05:42:25,381 INFO Google News – Motorsport          98 items
+2026-11-30 05:42:25,924 INFO Google News – Badminton, athletics, table tennis  72 items
+2026-11-30 05:42:26,406 WARNING Feed unreadable Google News – Cricket: <unknown>:2:252: not well-formed (invalid token)
+2026-11-30 05:42:26,893 INFO Google News – 网球与篮球 (ZH)          65 items
+2026-11-30 05:42:27,353 INFO Google News – 羽毛球与乒乓 (ZH)         84 items
+2026-11-30 05:42:27,820 INFO Google News – Теннис и баскетбол (RU) 100 items
+2026-11-30 05:42:28,357 INFO Google News – Формула-1 и биатлон (RU)  83 items
+2026-11-30 05:42:30,725 INFO Candidate stories after clustering: 1689
+2026-11-30 05:42:33,188 INFO Trending skipped (not our audience): Fall River Falcons 8U football and cheer team win Super Bowl in dominate fashion, headed t
+2026-11-30 05:42:33,191 INFO Trending skipped (not our audience): MLB offseason grades: Jays give record deal to Morejon, Rangers land Imanaga
+2026-11-30 05:42:33,191 INFO Trending skipped (not our audience): Anthony Richardson Sr. makes most of starting nod, ignites Colts' offense in loss
+2026-11-30 05:42:33,194 INFO Trending skipped (not our audience): Week 7 Fantasy Basketball Week Ahead: NBA Cup group stage concludes; Reaves and Harper ret
+2026-11-30 05:42:33,196 INFO Trending skipped (not our audience): Baltimore Ravens vs. Houston Texans Live Score and Stats - November 29, 2026 Gametracker
+2026-11-30 05:42:33,196 INFO Trending skipped (not our audience): QB Watson suffers 'significant' leg injury in closing minutes of Browns' loss
+2026-11-30 05:42:33,196 INFO Trending skipped (not our audience): Fed up with 'unnecessary talk,' Juszczyk confronts Seahawks after 49ers' win
+2026-11-30 05:42:33,197 INFO Trending skipped (not our audience): 'Took over Indy': Giants' jabs at Colts headline Week 12 NFL trolls
+2026-11-30 05:42:33,197 INFO Trending skipped (not our audience): Chiefs give NFL return to Justin Tucker after sexual assault allegations and bench Butker
+2026-11-30 05:42:34,160 INFO Trending skipped (not our audience): QB Watson suffers 'significant' leg injury in closing minutes of Browns' loss
+2026-11-30 05:42:34,160 INFO Trending skipped (not our audience): Fed up with 'unnecessary talk,' Juszczyk confronts Seahawks after 49ers' win
+2026-11-30 05:42:34,496 INFO Trending skipped (not our audience): QB Watson suffers 'significant' leg injury in closing minutes of Browns' loss
+2026-11-30 05:42:34,496 INFO Trending skipped (not our audience): Fed up with 'unnecessary talk,' Juszczyk confronts Seahawks after 49ers' win
+2026-11-30 05:42:34,830 INFO Trending skipped (not our audience): QB Watson suffers 'significant' leg injury in closing minutes of Browns' loss
+2026-11-30 05:42:34,830 INFO Trending skipped (not our audience): Fed up with 'unnecessary talk,' Juszczyk confronts Seahawks after 49ers' win
+2026-11-30 05:42:36,714 INFO Gemini models available: 26 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
+2026-11-30 05:42:44,718 INFO Talking Points: 13 new own headlines
+2026-11-30 05:42:45,247 INFO Talking points sent to Telegram (5 stories)
+2026-11-30 05:42:45,247 INFO   1. [en 17 outlets, heat 38.1] All the key moments from the 2026 Qatar Grand Prix
+2026-11-30 05:42:45,248 INFO   2. [en 16 outlets, heat 36.7] Dos Santos and Russell Crowned World Athletes of the Year After Record-Breaking 2026
+2026-11-30 05:42:45,248 INFO   3. [en 13 outlets, heat 30.5] Kimi Antonelli wins F1 Qatar GP after more bad luck dashes Russell’s hopes
+2026-11-30 05:42:45,248 INFO   4. [ru 10 outlets, heat 22.7] Терещенко победила в масс-старте 1 этапа Кубка Содружества в Ханты-Мансийске
+2026-11-30 05:42:45,248 INFO   5. [zh 7 outlets, heat 18.8] 篮球——世界杯亚洲区预选赛：中国男篮不敌黎巴嫩队
+2026-11-30 05:42:45,248 INFO   C1. [en 9 outlets, heat 22.4] UFC Champion Justin Gaethje Picks Between Arman Tsarukyan and Alexander Volkanovski for Next Title F
+2026-11-30 05:42:45,248 INFO   C2. [en 8 outlets, heat 20.2] Agit Kabayel retains WBC World Heavyweight title in BIZARRE finish!
+2026-11-30 05:42:45,248 INFO   C3. [en 5 outlets, heat 13.8] Henry Cejudo vs. Arman Tsarukyan Set to Headline RAF 17 In Charlotte
+2026-11-30 05:42:45,248 INFO   C4. [ru 5 outlets, heat 13.6] ​Карина Ибрагимова вышла в финал Кубка мира по боксу!
+2026-11-30 05:42:45,248 INFO   C5. [en 5 outlets, heat 13.5] Baisangur Susurkaev Withdraws from UFC 335 Due to Injury
+2026-11-30 05:42:45,254 INFO Gemini today (2026-11-29, Pacific): gemini-3.8-flash 62 ok / 0 failed (120,409 in / 135,645 out tokens) · estimated cost if billed: US$0.599
