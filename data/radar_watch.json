@@ -214,5 +214,113 @@
         "combat_rank": null
       }
     ]
+  },
+  {
+    "run_at": "2026-11-30T14:42:20+00:00",
+    "radar_updated": "2026-11-30T13:44:29+00:00",
+    "top": [
+      {
+        "key": "d5b47c8fad",
+        "title": "Musetti guides Italy past Alcaraz’s Spain to fourth straight Davis Cup win",
+        "lang": "en",
+        "sport": "tennis",
+        "outlets": 40,
+        "heat": 86.09
+      },
+      {
+        "key": "701f6846f2",
+        "title": "South Africa’s Marco Jansen retires from IPL with immediate effect, cites mental well-being",
+        "lang": "en",
+        "sport": "cricket",
+        "outlets": 23,
+        "heat": 50.26
+      },
+      {
+        "key": "28d2e7d9fc",
+        "title": "Antonelli Wins Qatar Grand Prix for 10th Victory of 2026",
+        "lang": "en",
+        "sport": "motorsport",
+        "outlets": 20,
+        "heat": 45.48
+      },
+      {
+        "key": "36f506c5a7",
+        "title": "What was the Arsenal vs Man City handball controversy in the Premier League?",
+        "lang": "en",
+        "sport": "football",
+        "outlets": 16,
+        "heat": 37.16
+      },
+      {
+        "key": "a7195c470f",
+        "title": "Dos Santos and Russell Crowned World Athletes of the Year After Record-Breaking 2026",
+        "lang": "en",
+        "sport": "olympic",
+        "outlets": 16,
+        "heat": 36.71
+      }
+    ],
+    "combat": [
+      {
+        "key": "e92e90d40e",
+        "title": "UFC heavyweight Tallison Teixeira asks matchmakers to ‘take it easy’ on him after UFC Qatar win",
+        "lang": "en",
+        "sport": "combat",
+        "outlets": 6,
+        "heat": 15.31
+      },
+      {
+        "key": "814de81ff1",
+        "title": "Николай Веретенников снялся с боя против Рональда Хамфри на UFC 335 из-за травмы",
+        "lang": "ru",
+        "sport": "combat",
+        "outlets": 5,
+        "heat": 13.75
+      },
+      {
+        "key": "ca944a68d4",
+        "title": "Carlos Prates On Islam Makhachev Skipping UFC 336: \"It's Bulls-t\"",
+        "lang": "en",
+        "sport": "combat",
+        "outlets": 5,
+        "heat": 13.26
+      },
+      {
+        "key": "ffa3ecbdda",
+        "title": "UFC Saudi Arabia Reportedly Loses Major Fight Less Than a Week Out From Event",
+        "lang": "en",
+        "sport": "combat",
+        "outlets": 5,
+        "heat": 13.03
+      },
+      {
+        "key": "a56159a40e",
+        "title": "Baisangur Susurkaev Withdraws from UFC 335 Due to Injury",
+        "lang": "en",
+        "sport": "combat",
+        "outlets": 5,
+        "heat": 12.88
+      }
+    ],
+    "picks": [
+      {
+        "id": "2026-11-30-news-aa1a94",
+        "type": "news",
+        "headline": "China Defeat Hong Kong 8-1 at ITTF Mixed Team World Cup for Third Straight Win",
+        "region": "china",
+        "sport": "table tennis",
+        "top_rank": null,
+        "combat_rank": null
+      },
+      {
+        "id": "2026-11-30-news-2df5a7",
+        "type": "news",
+        "headline": "Carlos Alcaraz Digested 'Painful' Davis Cup Final Defeat as Italy Clinch Fourth Straight Title",
+        "region": "global",
+        "sport": "tennis",
+        "top_rank": 1,
+        "combat_rank": null
+      }
+    ]
   }
 ]

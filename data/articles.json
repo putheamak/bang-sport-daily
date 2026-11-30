@@ -1,5 +1,481 @@
 [
   {
+    "id": "2026-11-30-news-2df5a7",
+    "slug": "carlos-alcaraz-digested-painful-davis-cup-final-defeat-as-it",
+    "date": "2026-11-30",
+    "created": "2026-11-30T21:41:22+07:00",
+    "type": "news",
+    "status": "rejected",
+    "model": "gemini-3.8-flash",
+    "sport": "tennis",
+    "tags": [
+      "Carlos Alcaraz",
+      "Davis Cup",
+      "Lorenzo Musetti",
+      "Andrea Vavassori",
+      "Spain Tennis",
+      "Italy Tennis"
+    ],
+    "athletes": [
+      "Carlos Alcaraz",
+      "Lorenzo Musetti",
+      "Andrea Vavassori",
+      "Marcel Granollers",
+      "Flavio Cobolli",
+      "Rafael Jódar"
+    ],
+    "image_subjects": [
+      "Carlos Alcaraz",
+      "Lorenzo Musetti",
+      "Andrea Vavassori",
+      "David Ferrer"
+    ],
+    "match": {
+      "competition": "Davis Cup Finals",
+      "date": "29 November 2026",
+      "home": "Italy",
+      "away": "Spain",
+      "home_score": 2,
+      "away_score": 1,
+      "home_scorers": [],
+      "away_scorers": [],
+      "note": "Italy win fourth consecutive Davis Cup title"
+    },
+    "fight": null,
+    "facts_to_verify": [],
+    "sources": [
+      {
+        "title": "Associated Press - Carlos Alcaraz digesting difficult Davis Cup defeat entering tennis' brief offseason",
+        "url": "https://apnews.com"
+      },
+      {
+        "title": "ATP Tour - Alcaraz fires Spain to title-deciding doubles in Davis Cup vs. Italy",
+        "url": "https://www.atptour.com"
+      },
+      {
+        "title": "Davis Cup Official Site - Italy v Spain: Preview",
+        "url": "https://www.daviscup.com"
+      },
+      {
+        "title": "foxsports.com",
+        "url": "https://www.foxsports.com/articles/tennis/carlos-alcaraz-digesting-difficult-davis-cup-defeat-entering-tennis-brief-offseason"
+      },
+      {
+        "title": "news4jax.com",
+        "url": "https://www.news4jax.com/sports/2026/11/30/carlos-alcaraz-digesting-difficult-davis-cup-defeat-entering-tennis-brief-offseason/"
+      },
+      {
+        "title": "rolandgarros.com",
+        "url": "https://www.rolandgarros.com/en-us/article/2026-davis-cup-italy-fourth-consecutive-title-musetti-vavassori-victory-spain"
+      },
+      {
+        "title": "sportsnet.ca",
+        "url": "https://www.sportsnet.ca/atp/article/alcaraz-remains-without-davis-cup-title-after-italy-beats-spain-for-fourth-straight-trophy/"
+      },
+      {
+        "title": "tenniswatcher.com",
+        "url": "https://www.tenniswatcher.com/en/news/carlos-alcaraz-on-davis-cup-future-after-italy-defeat-i-want-to-be-selective-with-my-schedule"
+      },
+      {
+        "title": "atptour.com",
+        "url": "https://www.atptour.com/en/news/alcaraz-cobolli-davis-cup-finals-2026-sunday"
+      },
+      {
+        "title": "daviscup.com",
+        "url": "https://www.daviscup.com/en/news/2026-italy-v-spain-preview"
+      },
+      {
+        "title": "essentiallysports.com",
+        "url": "https://www.essentiallysports.com/tennis-news-pelted-with-stones-carlos-alcaraz-gets-emotional-after-davis-cup-loss-to-italy/"
+      },
+      {
+        "title": "youtube.com",
+        "url": "https://www.youtube.com/watch?v=I_YEy2woXR0"
+      },
+      {
+        "title": "youtube.com",
+        "url": "https://www.youtube.com/watch?v=-dVuw-Aho-c"
+      },
+      {
+        "title": "Corsicana Daily Sun: Carlos Alcaraz digesting difficult Davis Cup defeat entering tennis' brief offseason",
+        "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQQlIwdkRrNU1ZSUpiQ2p1eXdjNFhpZXVIQU5TQ0V5Tml3bi1FYU9uUV84OWtRRHdBc2RmSVpFNFRNY1JaSGt2VkN1YWNUZFFsbVZ2SkZJTlIwMTBfTm9hRUE4Ui1fWE5SOF9CRDVIR1otOFY0eERBQWk5VWFYMXJyb1R3Q2NrTkZMcUQ1SDhRdTVvQlBQb0hsaWQ2RzNNWXF2OXJWMkpfNlg2TnBnenVUbGVfT1lZeHRqLXhmZ1lkRDRqSzJjS1UwVnRUdTRqVlNFa1RXMFRhNWZNRzJScjJYLXB0YTZwZDFxYXhHVks1czg4YlJfYWpBZ0Nzb2pOZy1LcjlJOGVISTFmMHVYRVJFRjZfZTc3RnFaQ1E?oc=5"
+      },
+      {
+        "title": "The Spec: Carlos Alcaraz digesting difficult Davis Cup defeat entering tennis’ brief offseason",
+        "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNYWN0Tk5tWTdXZWM2cEd3MVNETEFydkRtOVlEVmIxcnFXa0c5YnBxYlE5dVg5QkNLRzZHVXg4c1o4aHpWWTVfM2N6RDRFdWtyMGJWdzZLcVJCV1FsU1B0VFY4SmprLWYtWGZRN3RhVUZpSXRJTXFGeG5KTFlwUUlWQWdzbXRBWHhueFpYNFZqZ3J2U0RGTVI4ZWtLWUdnSENqNnpvV3djWlBIYWFiZThDb01wZ01KdUNxdGRXbVBIbFFKMHNXTGg0OExockNjM2pMMVFvSWJKQ0YwVHZGNWpSMjRIZXhCajdQTFU0UUdtQmJROFhBMlBpTC1TNUF1UHBJ?oc=5"
+      },
+      {
+        "title": "Ottumwa Courier: Carlos Alcaraz digesting difficult Davis Cup defeat entering tennis' brief offseason",
+        "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQSkQ0Z0M4dVNIazhZODVudG1WN0o2OGZSVnRWcGZqc3JWVk85SDFqaEpoSjFkREFUQTZvYm14eEpqNmNaZWp4QWlGR09saGV1SUFIYU15cDdRR3ctaG9BY3ZTQVE2U1ZrVDlnbTdhMEFRNDNJRXVkTHpmbllhUEF4ekZaYkRIMnBuRnEtcnZaaEVlUHo2ak1ldk1kczE5NDMwWTh1ajFOUS0yTGVMaER0azJnZDdxbDZGOFp2T1R1N2ZXRHVuN0VhUmE4VGVJS1dpOGVwM1JRRURMQ0VfTFNFQ0lUYlNQMDJHdHJxcFhkTnJ2UWFKcVNyNDRzbmQ4eWNRWGFIeVhvZVFESktGQnJJbV9NVUduZw?oc=5"
+      },
+      {
+        "title": "The Killeen Daily Herald: Carlos Alcaraz digesting difficult Davis Cup defeat entering tennis' brief offseason",
+        "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOMExiSkstUmJZS3Via0RtcmtqV3l4am00TkJmdjRuVmszbGFJcWJWYTcyclpQb09RQWtxTWhSclFqOXpMVkpjeEpqNjA2QXJRNkpQcmNkNGlOOEl5T29PRDhXNThxUkV6cE5DNUw4N3NEZmd0UWs3a2JQT2Iyd1FpWkloY3FDdW1hWWEyc0Q1S202ZFctNkJHazhTSmdtSHYxM3ZHX3hocy15S0tRc2Y4bkhMT0JhelBjdkI4S2JfM2F3SjF6MTU2VFVtQjN2T2U2Z1ZOcHd5TFdzeXQySkdMaGYydTB0NWRhendLYmZCOGxhazA?oc=5"
+      },
+      {
+        "title": "Eagle-Tribune: Carlos Alcaraz digesting difficult Davis Cup defeat entering tennis' brief offseason",
+        "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWWxFV2pKM0p6ems0UjI4Q2xiTUxVdHRIanUzZjRSS0w0Y2VNVWJLNFhjMDNQVktlaHk5MVNkZW9xeVUxNXkzcmhTUnBvMnNBRWxvWFFTLVNHUnd2cDRkLVM4YlpxQnVXaE96dGhEc2xtRHBHNG1QV1FwSzI4N0NNOHdwWktfbHgtbFJXTjl5TjF2dzVkT3VkMkdMTFhMbnR0bFU5RDhWVm1NU0l2UzNWdjJFODVzaFEwZkJHUFJvM2pmUThNQ3lRY3lWWFVSR1FfQjBTLUpXSzh6Ymxmem9SOXQ1Z1haaHpFS0RNamRpbk1zNVFJ?oc=5"
+      },
+      {
+        "title": "Yahoo Sports – Tennis: Carlos Alcaraz digesting difficult Davis Cup defeat entering tennis' brief offseason",
+        "url": "https://sports.yahoo.com/tennis/articles/carlos-alcaraz-digesting-difficult-davis-124602573.html"
+      },
+      {
+        "title": "WSLS: Carlos Alcaraz digesting difficult Davis Cup defeat entering tennis' brief offseason",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRFJHeXlULTZ2WU9reWFjZDNYaUVCYjB2bTBfa21QbGxYR09EamVDQVVOdjJrU3o5dzAyeTAtNFhkU3VNR0FzaXRkOS0yOXVwYWU5LUx0ZWxuRGhicF8xTHlpVXdwQ0tWLWpHV0c1VWxSU1VyUDA2X3Jqc1BJTDlKcVZDOFAwUVItbWpYbDdyQmJtRXdGdFhfaWR1QzNMOGJ3ME1WZTVlTE1GZnpTU0xoUFYtNE43ZWdlQmR1MkZ4akU?oc=5"
+      }
+    ],
+    "published_to": [],
+    "originality": {
+      "overlap": 0.0,
+      "longest": 0,
+      "phrases": []
+    },
+    "grounded": true,
+    "en": {
+      "headline": "Carlos Alcaraz Digested 'Painful' Davis Cup Final Defeat as Italy Clinch Fourth Straight Title",
+      "seo_title": "Italy 2-1 Spain: Alcaraz suffers Davis Cup final defeat",
+      "subheadline": "The 23-year-old extended his singles winning streak to 16 matches before falling in the deciding doubles alongside Marcel Granollers in Bologna.",
+      "body_markdown": "Carlos Alcaraz entered tennis's off-season on Monday carrying the disappointment of a missed opportunity after Spain lost 2-1 to host Italy in the Davis Cup final at the BolognaFiere Arena on Sunday, 29 November 2026. Despite extending his singles winning streak to 16 matches earlier in the day, the 23-year-old world No. 3 fell short of securing his maiden team championship when Spain lost the deciding doubles rubber.\n\nPartnering veteran Marcel Granollers, Alcaraz suffered a 6-2, 7-5 defeat against Lorenzo Musetti and Andrea Vavassori. The Spanish pair held a set point at 5-4 in the second set, but Musetti defended it with an unreturnable second serve before Vavassori fired an ace on match point to end the tie. “This one hurts a lot. I'm not going to lie,” Alcaraz said after the match. “We've been so close, but at the same time so far. We fought until the last ball. This is tennis. This is Davis Cup. You can feel like you're almost touching it, but they take it away from you at the end and that's painful.”\n\n## Italy's historic four-peat in Bologna\n\nThe final began on Sunday afternoon with Musetti rallying past 20-year-old Rafael Jódar 6-7 (4), 6-2, 6-1 in an opening rubber that lasted three hours. Alcaraz kept Spain alive by defeating world No. 10 Flavio Cobolli 6-2, 7-6 (4) to level the tie at 1-1, converting his third match point after Cobolli had broken back late in the second set.\n\nThe victory gave Italy their fourth consecutive Davis Cup championship and fifth overall. Filippo Volandri's team became the first nation to win four successive Davis Cup titles since the tournament abolished the challenge-round system following the 1971 edition. Italy completed the triumph without world No. 1 Jannik Sinner, who missed the knockout stage due to injury, leaving Musetti to finish a 5-0 week across singles and doubles.\n\n## An elusive title for Alcaraz\n\nThe defeat brought a sudden conclusion to an autumn run during which Alcaraz captured consecutive titles in Vienna, Paris, and the Nitto ATP Finals in Turin. Although Alcaraz holds seven Grand Slam singles titles, the Davis Cup remains missing from his trophy collection after he was forced to miss the 2025 finals with a hamstring injury. Sunday was also the final tie for Spanish captain David Ferrer, who concluded his tenure without Spain regaining the trophy they last won in 2019.\n\nLooking toward the 2027 season, Alcaraz indicated he will manage his physical commitments carefully. “I want to be selective with my schedule so I can listen to my body and mind and do what they tell me,” Alcaraz said. “If I feel ready to give my best, and if my body and mind tell me I can compete at a high level, I'll be willing to play.”",
+      "social_post": "16 consecutive singles victories were not enough to deliver Carlos Alcaraz a maiden Davis Cup title. After beating Flavio Cobolli to level the final, the 23-year-old and Marcel Granollers lost 6-2, 7-5 to Lorenzo Musetti and Andrea Vavassori in the deciding doubles. Italy secured their fourth straight Davis Cup crown, while Spain's title wait stretches to seven years. Did Spain make the right decision pairing Alcaraz with Granollers for doubles? Have your say below. #DavisCup #Alcaraz #Tennis #TeamSpain"
+    },
+    "zh": {
+      "headline": "阿尔卡拉斯吞下“苦涩”败仗：意大利戴维斯杯四连冠，西班牙决胜场饮恨",
+      "seo_title": "意大利2-1西班牙：阿尔卡拉斯决胜场告负无缘冠军",
+      "subheadline": "23岁的世界第三在博洛尼亚将单打连胜扩大至16场，却在与格拉诺勒斯搭档的决胜双打中惜败。",
+      "body_markdown": "在2026年11月29日周日于博洛尼亚展览中心竞技场（BolognaFiere Arena）落幕的戴维斯杯决赛中，西班牙以1-2惜败于东道主意大利，卡洛斯·阿尔卡拉斯在周一带着痛失良机的遗憾步入网球休赛期。尽管当天早些时候将个人单打连胜纪录扩大至16场，这位23岁的世界第三仍在决胜的双打比赛中功亏一篑，未能斩获个人职业生涯的首座团体冠军奖杯。\n\n阿尔卡拉斯与老将马塞尔·格拉诺勒斯搭档，以6-2、7-5不敌洛伦佐·穆塞蒂和安德烈亚·瓦瓦索里。西班牙组合在第二盘5-4领先时曾拿到盘点，但穆塞蒂凭借一记对手无法回击的二发化解危机，随后瓦瓦索里在赛点上轰出再见ACE球终结了悬念。“输掉这场比赛非常难受，我不想掩饰，”阿尔卡拉斯赛后坦言，“我们离奖杯曾经那么近，但同时又那么遥远。我们战斗到了最后一刻。这就是网球，这就是戴维斯杯。你感觉自己几乎已经触碰到了它，但最终他们却从你手中夺走了胜利，这种滋味真的很痛苦。”\n\n## 意大利在博洛尼亚实现历史性四连冠\n\n周日下午决赛打响，穆塞蒂在耗时三小时的首场单打对决中上演逆转，以6-7 (4)、6-2、6-1击败20岁小将拉斐尔·霍达尔（Rafael Jódar）。随后登场的阿尔卡拉斯顶住压力，以6-2、7-6 (4)力克世界排名第10位的弗拉维奥·科博利，在科博利第二盘盘末反破发后把握住第三个赛点拿下比赛，将大比分扳为1-1平。\n\n这场胜利让意大利捧起了连续第四座戴维斯杯冠军奖杯，也是队史第五冠。菲利波·沃兰德里的队伍由此成为自1971年后戴维斯杯废除挑战赛制以来，首个实现四连冠的国家。尽管世界第一扬尼克·辛纳因伤缺席了淘汰赛阶段，意大利队依然完成了这一壮举，穆塞蒂在本周单双打赛场上交出了5战全胜的完美答卷。\n\n## 阿尔卡拉斯仍与戴维斯杯缘悭一面\n\n这场失利为阿尔卡拉斯的秋季征程画上了一个戛然而止的句号，此前他接连斩获了维也纳公开赛、巴黎大师赛以及在都灵举行的Nitto ATP年终总决赛冠军。虽然手握七座大满贯单打冠军奖杯，但在因腿筋受伤缺席2025年决赛阶段后，戴维斯杯依然是他荣誉陈列室中缺失的一块拼图。周日的比赛同时也是西班牙队队长大卫·费雷尔的谢幕战，这位名宿结束了执教任期，未能率队重温2019年的夺冠辉煌。\n\n展望2027赛季，阿尔卡拉斯表示自己将谨慎规划身体负荷。“我想对赛程做出更有针对性的取舍，倾听身体和内心的声音，顺应它们的状态，”阿尔卡拉斯表示，“如果我觉得自己准备好拿出最佳水平，如果我的身心告诉我能够保持高水准竞争，我就会全力出战。”",
+      "social_post": "单打16连胜仍未能为阿尔卡拉斯带来首座戴维斯杯。在力克科博利扳平大比分后，23岁的他和格拉诺勒斯在决胜双打中以6-2、7-5不敌穆塞蒂/瓦瓦索里。意大利豪取四连冠，而西班牙的冠军荒已延续至七年。西班牙派阿尔卡拉斯出战双打的决定是否正确？欢迎在评论区留下你的看法！#戴维斯杯 #阿尔卡拉斯 #网球 #西班牙队"
+    },
+    "ru": {
+      "headline": "Карлос Алькарас пережил «болезненный» удар в финале Кубка Дэвиса: Италия берет титул четвертый год подряд",
+      "seo_title": "Италия — Испания 2:1: Алькарас уступил в финале Кубка Дэвиса",
+      "subheadline": "23-летний испанец довел победную серию в одиночке до 16 матчей, но уступил в решающей паре с Марселем Гранольерсом в Болонье.",
+      "body_markdown": "Карлос Алькарас ушел в межсезонье в понедельник с тяжелым осадком от упущенного шанса: в воскресенье, 29 ноября 2026 года, сборная Испании уступила хозяевам корта итальянцам со счетом 1:2 в финале Кубка Дэвиса на арене «БолоньяФьере» (BolognaFiere Arena). Хотя в тот же день третья ракетка мира продлил свою победную серию в одиночном разряде до 16 матчей, 23-летний теннисист так и не смог завоевать свой первый командный трофей из-за поражения в решающей парной встрече.\n\nВ тандеме с ветераном Марселем Гранольерсом Алькарас потерпел поражение от Лоренцо Музетти и Андреа Вавассори со счетом 6:2, 7:5. Во второй партии при счете 5:4 испанский дуэт заработал сетбол, однако Музетти отыграл его непринимаемой второй подачей, а на матчболе Вавассори подал навылет, поставив победную точку в матче. «Это поражение причиняет сильную боль, врать не стану, — признался Алькарас после матча. — Мы были так близки и одновременно так далеки. Мы боролись до последнего мяча. Это теннис. Это Кубок Дэвиса. Кажется, что трофей уже почти в руках, но в самый последний момент его у тебя отбирают, и это по-настоящему больно».\n\n## Исторический покер Италии в Болонье\n\nФинал стартовал в воскресенье днем: Музетти вырвал победу у 20-летнего Рафаэля Ходара (Rafael Jódar) со счетом 6:7 (4), 6:2, 6:1 в трехчасовой стартовой битве. Алькарас вернул Испанию в игру, переиграв десятую ракетку мира Флавио Коболли — 6:2, 7:6 (4), и сравнял счет в серии (1:1), реализовав третий матчбол после того, как Коболли под занавес второго сета сделал обратный брейк.\n\nЭтот триумф принес Италии четвертый подряд чемпионский титул Кубка Дэвиса и пятый в общей сложности. Команда Филиппо Воландри стала первой сборной, победившей четыре раза подряд с момента отмены раунда вызова (challenge round) после розыгрыша 1971 года. Скуадра адзурра оформила чемпионство без первой ракетки мира Янника Синнера, пропустившего стадию плей-офф из-за травмы, благодаря чему Музетти завершил неделю с безупречным балансом 5-0 в одиночных и парных встречах.\n\n## Неуловимый трофей Алькараса\n\nПоражение оборвало триумфальную осеннюю серию Алькараса, в ходе которой он завоевал титулы подряд в Вене, Париже и на Итоговом турнире Nitto ATP Finals в Турине. На счету Карлоса семь титулов турниров «Большого шлема» в одиночном разряде, однако Кубка Дэвиса в его богатой коллекции по-прежнему нет — в 2025 году он был вынужден пропустить решающую стадию из-за травмы задней поверхности бедра. Воскресный финал стал также последним матчем для капитана сборной Испании Давида Феррера: он завершил работу на этом посту, так и не вернув трофей, который испанцы в последний раз брали в 2019 году.\n\nРазмышляя о сезоне-2027, Алькарас дал понять, что намерен предельно внимательно дозировать физические нагрузки. «Я хочу избирательно подходить к своему календарю, чтобы прислушиваться к сигналам тела и разума и делать то, что они велят, — подчеркнул Алькарас. — Если я буду чувствовать готовность выкладываться на все сто, и если физическое и моральное состояние позволит соперничать на высшем уровне, я с радостью выйду на корт».",
+      "social_post": "16 побед подряд в одиночке не хватило Карлосу Алькарасу для первого в карьере титула Кубка Дэвиса. Обыграв Коболли и сравняв счет в финале, 23-летний испанец вместе с Марселем Гранольерсом уступил паре Музетти / Вавассори — 6:2, 7:5. Италия берет «Серебряную салатницу» в 4-й раз подряд, а безтитульная серия Испании длится уже 7 лет. Оправдано ли было выпускать Алькараса в паре? Делитесь мнением в комментариях! #КубокДэвиса #Алькарас #Теннис #DavisCup"
+    },
+    "region": "global",
+    "images": [
+      {
+        "url": "../photos/card-2026-11-30-news-2df5a7.png",
+        "page": "",
+        "artist": "Bang Sport Daily (graphic)",
+        "license": "Own work",
+        "license_url": "",
+        "subject": "Italy 2 - 1 Spain · Davis Cup Finals",
+        "via": "",
+        "card": true,
+        "card_v": 2,
+        "year": 2026,
+        "width": 1200,
+        "height": 675
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Carlos_Alcaraz_-_240422_192324_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File:25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Carlos_Alcaraz_-_240422_192324_(cropped).jpg",
+        "artist": "Barcex",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "Carlos Alcaraz, the rising Spanish tennis sensation, showcases his youthful charisma on the red carpet at the 25th Laureus World Sports Awards in Madrid.",
+        "width": 1200,
+        "height": 1669,
+        "year": 2024,
+        "subject": "Carlos Alcaraz",
+        "asked": "Carlos Alcaraz",
+        "page_title": "Carlos Alcaraz",
+        "check": {
+          "v": 2,
+          "key": "https://commons.wikimedia.org/wiki/file:25th_laureus_world_sports_awards_-_red_carpet_-_carlos_alcaraz_-_240422_192324_(cropped).jpg|Carlos Alcaraz",
+          "verdict": "ok",
+          "flags": [],
+          "shows": "Carlos Alcaraz in a tuxedo at an awards event",
+          "reason": "The image clearly shows Spanish tennis player Carlos Alcaraz as captioned.",
+          "by": "ai"
+        }
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Musetti_MCM23_%2811%29_%2852883593753%29.jpg/1280px-Musetti_MCM23_%2811%29_%2852883593753%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Musetti_MCM23_(11)_(52883593753).jpg",
+        "artist": "si.robi",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "description": "Musetti MCM23 (11)",
+        "width": 1200,
+        "height": 1800,
+        "year": 2023,
+        "subject": "Lorenzo Musetti",
+        "asked": "Lorenzo Musetti",
+        "page_title": "Lorenzo Musetti",
+        "check": {
+          "v": 2,
+          "key": "https://commons.wikimedia.org/wiki/file:musetti_mcm23_(11)_(52883593753).jpg|Lorenzo Musetti",
+          "verdict": "ok",
+          "flags": [],
+          "shows": "tennis player Lorenzo Musetti playing on a clay court",
+          "reason": "The image clearly shows professional tennis player Lorenzo Musetti in action, matching the caption.",
+          "by": "ai"
+        }
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Andrea_Vavassori_%282025_DC_Open%29_01_%28cropped%29.jpg/1280px-Andrea_Vavassori_%282025_DC_Open%29_01_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Andrea_Vavassori_(2025_DC_Open)_01_(cropped).jpg",
+        "artist": "Hameltion",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "Andrea Vavassori playing in the first round of qualifying at the 2025 Washington Open",
+        "width": 1200,
+        "height": 1490,
+        "year": 2025,
+        "subject": "Andrea Vavassori",
+        "asked": "Andrea Vavassori",
+        "page_title": "Andrea Vavassori",
+        "check": {
+          "v": 2,
+          "key": "https://commons.wikimedia.org/wiki/file:andrea_vavassori_(2025_dc_open)_01_(cropped).jpg|Andrea Vavassori",
+          "verdict": "ok",
+          "flags": [],
+          "shows": "Andrea Vavassori in tennis attire during a match",
+          "reason": "The photo clearly shows Italian tennis player Andrea Vavassori on a tennis court matching the caption.",
+          "by": "ai"
+        }
+      }
+    ],
+    "standards": [
+      {
+        "level": "WARN",
+        "area": "sources",
+        "msg": "3 source(s) are homepages, not articles: https://apnews.com, https://www.atptour.com, https://www.daviscup.com"
+      },
+      {
+        "level": "INFO",
+        "area": "sources",
+        "msg": "3 weaker source(s) (blog/social). Do not rely on them alone"
+      }
+    ],
+    "auto_rejected": [
+      "duplicate: we already have this story (2026-11-30-news-f4cfe2)"
+    ]
+  },
+  {
+    "id": "2026-11-30-news-aa1a94",
+    "slug": "china-defeat-hong-kong-8-1-at-ittf-mixed-team-world-cup-for-",
+    "date": "2026-11-30",
+    "created": "2026-11-30T21:40:00+07:00",
+    "type": "news",
+    "status": "draft",
+    "model": "gemini-3.8-flash",
+    "sport": "table tennis",
+    "tags": [
+      "Table Tennis",
+      "ITTF Mixed Team World Cup",
+      "China",
+      "Hong Kong",
+      "Sun Yingsha",
+      "Wang Chuqin",
+      "Lin Shidong",
+      "Chengdu"
+    ],
+    "athletes": [
+      "Sun Yingsha",
+      "Wang Chuqin",
+      "Lin Shidong",
+      "Kuai Man",
+      "Su Tsz Tung",
+      "Chan Baldwin",
+      "Doo Hoi Kem",
+      "Kwan Man Ho"
+    ],
+    "image_subjects": [
+      "Sun Yingsha",
+      "Wang Chuqin",
+      "Lin Shidong",
+      "Doo Hoi Kem"
+    ],
+    "match": {
+      "competition": "2026 ITTF Mixed Team World Cup",
+      "date": "30 November 2026",
+      "home": "China",
+      "away": "Hong Kong, China",
+      "home_score": 8,
+      "away_score": 1,
+      "home_scorers": [],
+      "away_scorers": [],
+      "note": "China win third straight group match 8-1"
+    },
+    "fight": null,
+    "facts_to_verify": [],
+    "sources": [
+      {
+        "title": "国际乒联混团世界杯：中国队8比1胜中国香港队",
+        "url": "https://www.chinanews.com.cn/ty/2026/11-30/10740317.shtml"
+      },
+      {
+        "title": "3连胜！混团世界杯-中国8-1中国香港王楚钦孙颖莎均3-0",
+        "url": "https://www.sohu.com/a/960527393_114977"
+      },
+      {
+        "title": "Drama and Dominance as Mixed Team World Cup Chengdu 2026 Gets Underway",
+        "url": "https://www.ittf.com/2026/11/29/drama-and-dominance-as-mixed-team-world-cup-chengdu-2026-gets-underway/"
+      },
+      {
+        "title": "chinanews.com.cn",
+        "url": "https://www.chinanews.com.cn/ty/2026/11-30/10740317.shtml"
+      },
+      {
+        "title": "sohu.com",
+        "url": "https://m.sohu.com/a/1108459137_114977?scm=thor.518_14-200000.0.0-0-0-0-0."
+      },
+      {
+        "title": "ittf.com",
+        "url": "https://www.ittf.com/2026/11/29/drama-and-dominance-as-mixed-team-world-cup-chengdu-2026-gets-underway/"
+      },
+      {
+        "title": "sina.cn",
+        "url": "https://www.sina.cn/news/detail/5371033290017032.html"
+      },
+      {
+        "title": "sina.cn",
+        "url": "https://sports.sina.cn/2026-11-30/detail-inkappwy7926096.d.html?vt=4"
+      },
+      {
+        "title": "163.com",
+        "url": "https://c.m.163.com/news/a/LD10FLIF05566T90.html?spss=backflow-index-hotlist"
+      },
+      {
+        "title": "weibo.com",
+        "url": "https://weibo.com/a/hot/d2566373730fa10a_0.html?type=grab"
+      },
+      {
+        "title": "中国新闻网: 国际乒联混团世界杯：中国队战胜印度队",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1FMF9BUjcybmlneVljWlZZbDRyaFd0enRkRlNPNzBTcXp1YzdVSkZxTzhGMU5lR1FpQ0VSWHdvdVVKSnZ0SmJPcl9KaFRXR2Q0RHBobDBmdkpzX2VCOVF6cEpqRHZndkNMaDJuR2dCRFM?oc=5"
+      },
+      {
+        "title": "Sohu: 乒乓球混团世界杯：中国8-1中国香港，收获三连胜；王楚钦孙颖莎多次示意闪光灯拍照干扰发球",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdE1FSVNORGhxazdzakFaa1VVZWlvZExHMVpKbW1GcjRESm9Jc0w4SU01aUgyWXpZQjNkdkxMSGxvN0ZPaFdUNEtUWkdEQ0JqZkl6Q2tTcm9kOWlhTmc0ZDVraHVGYWJvQmg4eDhtcWpEMV9RVVZYMzN2U1NPdmFhbTltQXdob0ZQOEY4?oc=5"
+      }
+    ],
+    "published_to": [],
+    "originality": {
+      "overlap": 0.0,
+      "longest": 0,
+      "phrases": []
+    },
+    "grounded": true,
+    "en": {
+      "headline": "China Defeat Hong Kong 8-1 at ITTF Mixed Team World Cup for Third Straight Win",
+      "seo_title": "China 8-1 Hong Kong: Sun Yingsha and Wang Chuqin Win",
+      "subheadline": "Sun Yingsha records an 11-0 game in women's singles as the hosts stay unbeaten in Chengdu ahead of their clash with South Korea.",
+      "body_markdown": "Defending champions China defeated Hong Kong, China 8-1 on Monday, 30 November 2026, on the second day of the ITTF Mixed Team World Cup at the Chengdu High-Tech Zone Center Gymnasium. The victory marked China's third consecutive 8-1 scoreline in Group 1, following matching results against Brazil and India over the opening two days in Chengdu, Sichuan Province.\n\n## Triple 8-1 sweep across two days\n\nThe mixed team tournament operates under a 15-game maximum format, where each individual match consists of three games and the contest concludes immediately once one nation secures eight game points. Lin Shidong and Kuai Man started the tie for China in the mixed doubles, overcoming Chan Baldwin and Doo Hoi Kem 2-1 with scores of 11-7, 7-11, and 11-5. The Hong Kong pair secured their team's sole game of the tie when Chan and Doo took the second game 11-7.\n\nWorld No. 1 Wang Chuqin pushed China's overall advantage to 5-1 by defeating Kwan Man Ho 3-0 (11-9, 11-2, 11-4) in the men's singles match. Wang emphasized the psychological demands of the cumulative scoring format following his match. \"The mixed team format particularly tests psychological strength because there is very little room for error,\" Wang said. \"If the opponent attacks with slightly higher quality and accuracy, they can easily take a game. We are a team, and every game won contributes to the collective goal.\"\n\n## An unintended 11-0 shutout on Table 1\n\nSun Yingsha sealed China's victory in the third match, sweeping 17-year-old Su Tsz Tung 3-0 in women's singles with scores of 11-7, 11-0, and 11-4. The second game ended in a rare 11-0 shutout after Sun, ahead 10-0, lifted a high return in an effort to concede a courtesy point. Su's backhand return clipped into the net, sealing the frame and drawing an apologetic smile from Sun at the table. \n\nSu acknowledged the difficulty of the assignment but welcomed the experience. \"I found many areas where I need improvement, and I am very happy to have had the opportunity to learn from Sister Sha,\" Su said. Sun praised the Hong Kong youngster's tenacity, noting that Su displayed strong fighting spirit throughout the contest.\n\n## Group decider against South Korea awaits\n\nBecause China reached the required eight game wins through three rubbers, the remaining scheduled matches—a men's doubles rubber pitting Lin Shidong and Huang Youzheng against Lam Siu Hang and Chan Baldwin, and a women's doubles rubber between Wang Manyu/Kuai Man and Doo Hoi Kem/Ng Wing Lam—were not played.\n\nChina will return to the table on Tuesday, 1 December, for two Group 1 matches. The squad meets South Korea, led by Jang Woo-jin and Shin Yu-bin, at 12:00 local time to contest top spot in the group, before facing Great Britain at 19:30.",
+      "social_post": "11-0: World No. 1 Sun Yingsha produced an unintended single-game shutout against 17-year-old Su Tsz Tung, sealing China's 8-1 win over Hong Kong, China at the ITTF Mixed Team World Cup in Chengdu. It marks China's third consecutive 8-1 scoreline following wins over Brazil and India. Lin Shidong, Kuai Man, and Wang Chuqin also delivered victories ahead of Tuesday's group showdown against South Korea. Can anyone slow China down in Chengdu? Let us know your predictions below! #TableTennis #ITTFWorldCup #SunYingsha #WangChuqin"
+    },
+    "zh": {
+      "headline": "成都混团世界杯：国乒8-1力克中国香港豪取三连胜，孙颖莎送出罕见11-0",
+      "seo_title": "中国8-1中国香港：孙颖莎单局11-0 国乒三连胜",
+      "subheadline": "孙颖莎女单演练无意打出11-0，卫冕冠军携三场8-1在成都高新体育中心保持全胜，下一轮静候强敌韩国队。",
+      "body_markdown": "2026年11月30日星期一，在成都高新技术产业开发区体育中心体育馆进行的国际乒联混合团体世界杯进入第二个比赛日，卫冕冠军中国队以8-1击败中国香港队。继前两个比赛日连续以8-1拿下巴西和印度之后，主场作战的国乒在第1组写下了连续第三个8-1的比分。\n\n## 赛会两日连续打出三场8-1\n\n本届混合团体世界杯采用15局8胜制（每场单项打满3局，先得8局积分者直接胜出）。首盘混双较量，林诗栋/蒯曼代表国乒率先登场，迎战中国香港组合陈颢桦/杜凯琹。双方激战三局，“栋曼”组合以11-7、7-11和11-5，大比分2-1拔得头筹。第二局陈颢桦和杜凯琹以11-7扳回一城，这也是中国香港队在本场比赛中拿下的唯一一局。\n\n随后进行的女男单打争夺中，世界第一王楚钦直落三局（11-9、11-2、11-4），以3-0干净利落地完胜关文皓，帮助中国队将总比分扩大到5-1。赛后王楚钦谈到了累积局分制带来的心理重压：“混合团体赛制非常考验心理素质，因为容错率极低。只要对手稍微提高质量、加一点命中率，局面上就很容易被咬下来甚至丢局。我们是一个团队，每一局的胜利都是在为整体目标做贡献。”\n\n## 1号球台上的“意外”11-0\n\n第三盘女单对决，孙颖莎为中国队锁定胜局。面对年仅17岁的中国香港小将苏籽童，孙颖莎展现出绝对统治力，以11-7、11-0和11-4连下三城，3-0横扫对手。第二局甚至出现了极为罕见的11-0：孙颖莎在10-0手握局点时特意送出一记高球试图让球，然而苏籽童反手回球不幸挂网，单局就此定格，孙颖莎也在台前露出了略带歉意的微笑。\n\n赛后苏籽童虽然输了球，但坦言收获颇丰：“我发现了自己很多需要提升的地方，能够有这样的机会向‘莎姐’学习，我感到非常开心。”孙颖莎也为这位香港后辈送上了鼓励，称赞苏籽童在整场比赛中敢打敢拼、展现出了顽强的拼搏精神。\n\n## 战意拉满：小组头名之争对决韩国\n\n凭借前三盘积满8局的优势，中国队提前打卡收工。原定排在第四盘的男双（林诗栋/黄友政对阵林兆恒/陈颢桦）以及第五盘的女双（王曼昱/蒯曼对阵杜凯琹/吴咏琳）均无需再战。\n\n12月1日星期二，中国队将迎来一日双赛的严峻考验。中午12:00，国乒将与由张禹珍、申裕斌领衔的韩国队直接对话，争夺第1组头名出线权；随后在晚间19:30，他们还将迎战大英帝国队。",
+      "social_post": "单局11-0！在成都进行的ITTF混合团体世界杯中，世界第一孙颖莎在女单对局中送出罕见单局零封，帮助中国队8-1击败中国香港队，豪取三连胜！这也是国乒继战胜巴西、印度后连续第三场打出8-1。王楚钦、林诗栋/蒯曼同样稳定建功。周二国乒将迎来与韩国队的小组榜首争夺战，大家看好谁？欢迎在评论区留下你的比分预测！🏓🔥 #乒乓球 #成都混团世界杯 #国乒 #孙颖莎 #王楚钦"
+    },
+    "ru": {
+      "headline": "Кубок мира ITTF: Китай разгромил Гонконг 8:1 и оформил третью победу подряд",
+      "seo_title": "Китай — Гонконг 8:1: Ван Чуцинь и Сунь Инша громят соперников",
+      "subheadline": "Сунь Инша оформила редкие 11:0 в женской одиночке, а хозяева площадки в Чэнду подходят к битве с Южной Кореей без единого поражения.",
+      "body_markdown": "В понедельник, 30 ноября 2026 года, действующие чемпионы мира — сборная Китая — разгромили команду Гонконга со счетом 8:1 во второй игровой день Смешанного командного Кубка мира ITTF в спорткомплексе High-Tech Zone Center в Чэнду. Хозяева площадки штампуют одинаковые результаты в группе 1: после аналогичных побед над Бразилией и Индией это уже третий подряд триумф Китая со счетом 8:1 в провинции Сычуань.\n\n## Хет-трик из побед 8:1 за два дня\n\nФормат турнира предполагает розыгрыш максимум 15 партий: каждый отдельный микроматч играется строго из трех сетов, а общая встреча немедленно завершается, как только одна из сборных набирает восемь победных очков-партий. Счет в матче открыли микст-дуэты: Линь Шидун и Куай Мань принесли Китаю стартовое очко, переиграв пару Чан Болдуин (Chan Baldwin) / Ду Хойкем со счетом 2:1 (11:7, 7:11, 11:5). Гонконгцы зацепили единственную для себя партию во всей встрече, когда Чан и Ду вырвали второй сет 11:7.\n\nПервая ракетка мира Ван Чуцинь укрепил преимущество Китая до 5:1, уверенно разобравшись в мужской одиночке с Гуань Вэньхао (Kwan Man Ho) — 3:0 (11:9, 11:2, 11:4). После матча лидер китайской сборной обратил внимание на колоссальное психологическое давление подобного регламента: «Формат смешанных команд — это настоящая проверка на прочность для нервной системы, права на ошибку здесь практически нет. Стоит сопернику чуть добавить в плотности и точности ударов, как он сразу может забрать партию. Мы выступаем единой командой, и каждый взятый сет идет в общую копилку».\n\n## Случайная «баранка» 11:0 на первом столе\n\nТочку в противостоянии поставила Сунь Инша. В третьем микроматче китаянка деклассировала 17-летнюю Су Цзытун (Su Tsz Tung) со счетом 3:0 (11:7, 11:0, 11:4). Вторая партия завершилась редчайшим разгромом 11:0: ведя со счетом 10:0, Сунь попыталась благородно подарить очко престижа сопернице и набросила удобную высокую свечу, однако представительница Гонконга ошиблась с бэкхенда в сетку. Сунь Инша лишь виновато улыбнулась у стола.\n\nСу Цзытун признала сложность испытания, но поблагодарила за урок: «Я увидела множество компонентов, в которых мне нужно прибавлять, и безумно рада возможности поучиться у сестры Ша». Сунь в ответ похвалила молодую соперницу за характер, отметив ее несгибаемый боевой дух на протяжении всей встречи.\n\n## Впереди решающий матч за лидерство с Южной Кореей\n\nПоскольку сборная Китая добыла необходимые восемь сетов уже по итогам трех микроматчей, оставшиеся встречи регламента — мужская пара Линь Шидун / Хуан Ючжэн против Лама Сиухана (Lam Siu Hang) и Чана Болдуина, а также женская пара Ван Маньюй / Куай Мань против Ду Хойкем и Ын Винлам (Ng Wing Lam) — были отменены.\n\nВо вторник, 1 декабря, сборную Китая ждет двойная смена у стола в группе 1. В 12:00 по местному времени хозяева сразятся за первое место в группе с грозной сборной Южной Кореи во главе с Чан Уджином и Син Юбин, а в 19:30 завершат групповой этап матчем против Великобритании.",
+      "social_post": "11:0 без шансов! Первая ракетка мира Сунь Инша случайно оставила с «баранкой» 17-летнюю Су Цзытун и оформила общую победу Китая над Гонконгом (8:1) на Кубке мира ITTF в Чэнду. Это уже третий подряд триумф хозяев с таким счетом после викторий над Бразилией и Индией. Свои очки также забрали Ван Чуцинь и дуэт Линь Шидун/Куай Мань. Во вторник Китай ждет супербитва за лидерство с Южной Кореей. Сможет ли хоть кто-то остановить эту машину? Делитесь прогнозами в комментариях! 🏓🔥 #НастольныйТеннис #КубокМира #ITTFWorldCup #СуньИнша #ВанЧуцинь"
+    },
+    "region": "china",
+    "images": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Sun_Yingsha.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File:Sun_Yingsha.png",
+        "artist": "China News Service",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "description": "​当地时间8月11日，孙颖莎在法国接受了中新社记者的专访。她表示，这届奥运会收获很多，非常开心能够为国而战。 “在女单方面，虽然有些可惜，但我觉得我和梦姐也都捍卫了中国女乒的荣誉，我们各自守住自己的半区，会师到决赛。我觉得我们也没有失败者。”孙颖莎谈到。",
+        "width": 1200,
+        "height": 1561,
+        "year": 2024,
+        "subject": "Sun Yingsha",
+        "asked": "Sun Yingsha",
+        "page_title": "Sun Yingsha",
+        "check": {
+          "v": 2,
+          "key": "https://commons.wikimedia.org/wiki/file:sun_yingsha.png|Sun Yingsha",
+          "verdict": "ok",
+          "flags": [],
+          "shows": "Chinese table tennis player Sun Yingsha during an interview",
+          "reason": "The photo clearly shows Chinese table tennis star Sun Yingsha in Team China Olympic kit.",
+          "by": "ai"
+        }
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Table_tennis_at_the_2018_Summer_Youth_Olympics_%E2%80%93_Men%27s_Singles_Gold_Medal_Match_068_%28cropped%29.jpg/1280px-Table_tennis_at_the_2018_Summer_Youth_Olympics_%E2%80%93_Men%27s_Singles_Gold_Medal_Match_068_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Table_tennis_at_the_2018_Summer_Youth_Olympics_%E2%80%93_Men%27s_Singles_Gold_Medal_Match_068_(cropped).jpg",
+        "artist": "Marcus Cyron",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "description": "Table tennis at the 2018 Summer Youth Olympics at 9 October 2018 – Girl's Singles Final – Tomokazu Harimoto (JPN) Vs Wang Chuqin (CHN) 1:4",
+        "width": 1200,
+        "height": 1422,
+        "year": 2018,
+        "subject": "Wang Chuqin",
+        "asked": "Wang Chuqin",
+        "page_title": "Wang Chuqin",
+        "check": {
+          "v": 2,
+          "key": "https://commons.wikimedia.org/wiki/file:table_tennis_at_the_2018_summer_youth_olympics_%e2%80%93_men%27s_singles_gold_medal_match_068_(cropped).jpg|Wang Chuqin",
+          "verdict": "ok",
+          "flags": [],
+          "shows": "Chinese table tennis player Wang Chuqin holding a paddle",
+          "reason": "The photo clearly shows Chinese table tennis player Wang Chuqin competing.",
+          "by": "ai"
+        }
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Doo_Hoi_Kem_2017ATTC_%28cropped%29.jpg/1280px-Doo_Hoi_Kem_2017ATTC_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Doo_Hoi_Kem_2017ATTC_(cropped).jpg",
+        "artist": "XIAOYU TANG",
+        "license": "CC BY-SA 2.5",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+        "description": "Doo Hoi Kem",
+        "width": 1200,
+        "height": 1698,
+        "year": 2017,
+        "subject": "Doo Hoi Kem",
+        "asked": "Doo Hoi Kem",
+        "page_title": "Doo Hoi Kem",
+        "check": {
+          "v": 2,
+          "key": "https://commons.wikimedia.org/wiki/file:doo_hoi_kem_2017attc_(cropped).jpg|Doo Hoi Kem",
+          "verdict": "ok",
+          "flags": [],
+          "shows": "Hong Kong table tennis player Doo Hoi Kem in team uniform",
+          "reason": "Accurately depicts Doo Hoi Kem wearing the Hong Kong national table tennis jersey.",
+          "by": "ai"
+        }
+      },
+      {
+        "url": "../photos/card-2026-11-30-news-aa1a94.png",
+        "page": "",
+        "artist": "Bang Sport Daily (graphic)",
+        "license": "Own work",
+        "license_url": "",
+        "subject": "China 8 - 1 Hong Kong, China · 2026 ITTF Mixed Team World Cup",
+        "via": "",
+        "card": true,
+        "card_v": 2,
+        "year": 2026,
+        "width": 1200,
+        "height": 675
+      }
+    ],
+    "standards": [
+      {
+        "level": "INFO",
+        "area": "facts",
+        "msg": "Strong claim 'unbeaten': confirm it in a source before publishing"
+      }
+    ]
+  },
+  {
     "id": "2026-11-30-news-a7cf46",
     "slug": "sabastian-sawe-wins-world-athletics-moment-of-the-year-for-s",
     "date": "2026-11-30",

@@ -1,140 +1,153 @@
-2026-11-30 11:37:41,174 INFO AI drafts allowed this run: 4 (limit 6 per Google billing day, which starts 15:00 Cambodia time)
-2026-11-30 11:37:41,405 INFO BBC Sport                         58 items
-2026-11-30 11:37:41,629 INFO The Guardian Sport                28 items
-2026-11-30 11:37:41,673 INFO ESPN                               0 items
-2026-11-30 11:37:41,738 INFO Sky Sports                        18 items
-2026-11-30 11:37:42,057 INFO Google News – Sports (EN)         57 items
-2026-11-30 11:37:42,872 INFO Google News – 体育 (ZH)             59 items
-2026-11-30 11:37:43,509 INFO Google News – Спорт (RU)          40 items
-2026-11-30 11:37:44,261 INFO Championat                        30 items
-2026-11-30 11:37:45,358 INFO Sports.ru                         19 items
-2026-11-30 11:37:47,007 INFO Спорт-Экспресс                   376 items
-2026-11-30 11:37:47,801 INFO РИА Новости Спорт                 20 items
-2026-11-30 11:37:49,011 INFO 中国新闻网 体育                          29 items
-2026-11-30 11:37:49,335 INFO Google News – Cambodia sport      10 items
-2026-11-30 11:37:50,037 INFO Google News – Southeast Asia sport  89 items
-2026-11-30 11:37:50,592 INFO Google News – Combat promotions   92 items
-2026-11-30 11:37:51,127 INFO Google News – Boxing              40 items
-2026-11-30 11:37:51,342 INFO Google News – Kun Khmer            1 items
-2026-11-30 11:37:51,529 INFO Google News – គុនខ្មែរ (Khmer)     0 items
-2026-11-30 11:37:52,131 INFO Google News – Единоборства (RU)   96 items
-2026-11-30 11:37:52,560 INFO Google News – 格斗 (ZH)             50 items
-2026-11-30 11:37:52,726 INFO MMA Fighting                      10 items
-2026-11-30 11:37:52,956 INFO Google News – Khmer Times sport   16 items
-2026-11-30 11:37:53,047 INFO BBC Sport – Tennis                 5 items
-2026-11-30 11:37:53,127 INFO BBC Sport – Formula 1              5 items
-2026-11-30 11:37:53,364 INFO BBC Sport – Cricket                5 items
-2026-11-30 11:37:53,515 INFO BBC Sport – Boxing                 1 items
-2026-11-30 11:37:53,717 INFO BBC Sport – Athletics              1 items
-2026-11-30 11:37:53,768 INFO The Guardian – Tennis              0 items
-2026-11-30 11:37:53,906 INFO The Guardian – Formula 1           3 items
-2026-11-30 11:37:53,972 INFO The Guardian – Cricket             3 items
-2026-11-30 11:37:54,099 INFO Sherdog                           17 items
-2026-11-30 11:37:54,149 INFO Sky Sports – Football             19 items
-2026-11-30 11:37:54,877 INFO Чемпионат – Теннис                31 items
-2026-11-30 11:37:55,495 INFO Чемпионат – Хоккей                27 items
-2026-11-30 11:37:55,554 INFO MMA Fighting – latest             10 items
-2026-11-30 11:37:55,711 INFO BBC Sport – Football              51 items
-2026-11-30 11:37:55,869 INFO The Guardian – Football           12 items
-2026-11-30 11:37:56,382 INFO Yahoo Sports – Soccer             49 items
-2026-11-30 11:37:57,359 INFO Yahoo Sports – MMA                38 items
-2026-11-30 11:37:57,775 INFO Yahoo Sports – Tennis             48 items
-2026-11-30 11:37:58,269 INFO Yahoo Sports – NBA                48 items
-2026-11-30 11:37:58,410 INFO The Independent – Sport           44 items
-2026-11-30 11:37:59,073 INFO Google News – Football            95 items
-2026-11-30 11:37:59,617 INFO Google News – 足球 (ZH)             94 items
-2026-11-30 11:38:00,150 INFO Google News – Футбол (RU)         93 items
-2026-11-30 11:38:00,694 INFO Google News – Tennis             100 items
-2026-11-30 11:38:01,165 INFO Google News – Basketball         100 items
-2026-11-30 11:38:01,740 INFO Google News – Motorsport          94 items
-2026-11-30 11:38:02,265 INFO Google News – Badminton, athletics, table tennis  72 items
-2026-11-30 11:38:02,843 INFO Google News – Cricket             97 items
-2026-11-30 11:38:03,252 INFO Google News – 网球与篮球 (ZH)          93 items
-2026-11-30 11:38:03,714 INFO Google News – 羽毛球与乒乓 (ZH)         93 items
-2026-11-30 11:38:04,275 INFO Google News – Теннис и баскетбол (RU) 100 items
-2026-11-30 11:38:04,777 INFO Google News – Формула-1 и биатлон (RU)  92 items
-2026-11-30 11:38:08,984 INFO Candidate stories after clustering: 2095
-2026-11-30 11:38:09,104 INFO Skipped (we already have this story): Italy beat Spain to clinch their 4th straight Davis Cup tennis title
-2026-11-30 11:38:09,131 INFO Skipped (we already have this story): Musetti guides Italy past Alcaraz’s Spain to fourth straight Davis Cup win
-2026-11-30 11:38:09,189 INFO Skipped (match still in progress, live update): Everton hold Liverpool in entertaining Merseyside derby
-2026-11-30 11:38:09,250 INFO Skipped (we already have this story): Baisangur Susurkaev Withdraws from UFC 335 Due to Injury
-2026-11-30 11:38:09,369 INFO Skipped (we already have this story): Bolaji wins silver in Thailand
-2026-11-30 11:38:09,462 INFO Skipped (we already have this story): Flavio Cobolli and Matteo Berrettini’s comments after Italy beat Spain to win the Davis Cup again
-2026-11-30 11:38:09,641 INFO Skipped (we already have this story): ITTF Mixed Team World Cup 2026
-2026-11-30 11:38:09,770 INFO Skipped (pre-match piece, no previews): Houston Rockets vs. Los Angeles Lakers game preview
-2026-11-30 11:38:09,782 INFO Skipped (we already have this story): Tennis-Italy beat Spain to win Davis Cup for fourth successive year
-2026-11-30 11:38:09,801 INFO Skipped (we already have this story): Lebanon secure spot at World Cup
-2026-11-30 11:38:09,805 INFO Skipped (pre-match piece, no previews): Deni Avdija (leg) leaves game vs. Pelicans
-2026-11-30 11:38:09,838 INFO Skipped (we already have this story): Tinubu hails Maria Wophill on historic World Athletics Woman of the Year Award
-2026-11-30 11:38:09,842 INFO Skipped (we already have this story): World Tennis backs current Davis Cup format
-2026-11-30 11:38:10,080 INFO Skipped (we already have this story): Early goals set up Football Ferns’ convincing win over Philippines
-2026-11-30 11:38:10,081 INFO Skipped (match still in progress, live update): Live: Football Ferns v Philippines women's international football friendly
-2026-11-30 11:38:10,216 INFO Skipped (pre-match piece, no previews): CAGLIARI vs. AC MILAN: MATCH PREVIEW
-2026-11-30 11:38:10,286 INFO Skipped (match still in progress, live update): Discussion: Premier League news live updates: Latest reaction and results from the weekend’s matches
-2026-11-30 11:38:10,411 INFO Skipped (pre-match piece, no previews): UFC Vegas 125 lineup grows to 12 bouts with Smilla Sundell's debut
-2026-11-30 11:38:10,428 INFO Skipped (pre-match piece, no previews): Giannis Antetokounmpo sets Heat's bench record with 36 points after late scratch (Achilles) from starting lineup
-2026-11-30 11:38:10,988 INFO Skipped (we already have this story): Malaysia badminton
-2026-11-30 11:38:11,412 INFO Skipped (pre-match piece, no previews): F1 2027 driver lineups: Who has a seat - and who's out of contract?
-2026-11-30 11:38:11,602 INFO Skipped (we already have this story): Agit Kabayel retains WBC World Heavyweight title in BIZARRE finish!
-2026-11-30 11:38:11,832 INFO Skipped (pre-match piece, no previews): Italy v Spain: Preview
-2026-11-30 11:38:12,037 INFO Skipped (pre-match piece, no previews): 潘展乐余依婷出席北京短池游泳世锦赛赛前发布会
-2026-11-30 11:38:12,073 INFO Skipped (match still in progress, live update): Arsenal vs. Man City LIVE: Premier League score, updates and commentary
-2026-11-30 11:38:12,216 INFO Skipped (pre-match piece, no previews): Match Preview South Africa vs Bangladesh, 1st ODI 2026
-2026-11-30 11:38:12,250 INFO Skipped (pre-match piece, no previews): SA vs BAN 2026/27, SA vs BAN 1st ODI Match Preview - Bangladesh look for repeat of 2022 to end winless streak
-2026-11-30 11:38:12,375 INFO Skipped (pre-match piece, no previews): «Локомотив» — «Динамо» Махачкала: стартовые составы на матч РПЛ
-2026-11-30 11:38:12,877 INFO Skipped (pre-match piece, no previews): Yishun Mariners FC vs GFA Victoria FC live score, H2H and lineups
-2026-11-30 11:38:12,961 INFO Skipped (we already have this story): Football Ferns stun Philippines with two goals in six minutes for revenge 3-0 win in Wellington
-2026-11-30 11:38:12,970 INFO Skipped (we already have this story): 'Really excited': Football Ferns gearing up for Philippines clash
-2026-11-30 11:38:13,028 INFO Skipped (we already have this story): UFC 335 took a hit with top prospect out of his fight
-2026-11-30 11:38:13,450 INFO Skipped (we already have this story): Кубок мира по биатлону: Эльвира Эберг выиграла спринт в Контиолахти
-2026-11-30 11:38:13,509 INFO Skipped (we already have this story): Шнайдер разгромила Потапову на «Трофеях Северной Пальмиры»
-2026-11-30 11:38:13,679 INFO Skipped (pre-match piece, no previews): Luis Arraez, Yankees Reportedly Agree to Contract in MLB Free Agency, Impact on Payroll and Lineup
-2026-11-30 11:38:13,799 INFO Skipped (pre-match piece, no previews): ‘Settle That Score’ – Ranma, Taiju, Sora Preview Their All-Japanese Showdowns At ONE SAMURAI 6
-2026-11-30 11:38:13,806 INFO Skipped (pre-match piece, no previews): 比沃尔预测泰森-富里Vs约书亚大战
-2026-11-30 11:38:13,894 INFO Skipped (match still in progress, live update): Transfer Centre LIVE! Wright wants Arsenal to make significant January signing
-2026-11-30 11:38:14,622 INFO Skipped (pre-match piece, no previews): Former national players join Kim Swee in FCAM leadership line-up
-2026-11-30 11:38:14,662 INFO Skipped (we already have this story): Watch Kitchee vs Phnom Penh Crown
-2026-11-30 11:38:15,142 INFO Google News search                47 items
-2026-11-30 11:38:15,143 INFO Skipped (only 1 outlet): Premier League: 10 talking points from the weekend’s action
-2026-11-30 11:38:15,397 INFO Google News search                 1 items
-2026-11-30 11:38:15,397 INFO Skipped (only 1 outlet): 中国足球年轻一代能否打破“淘汰赛全败”的魔咒
-2026-11-30 11:38:15,651 INFO Google News search                 5 items
-2026-11-30 11:38:15,651 INFO Skipped (only 1 outlet): Underdogs Wales aim to take down 'top dogs' Norway
-2026-11-30 11:38:16,000 INFO Google News search                28 items
-2026-11-30 11:38:16,000 INFO Skipped (same event as a stronger story): Supercomputer Predicts Premier League Title Race After Arsenal Draw With Man City
-2026-11-30 11:38:16,232 INFO Google News search                 1 items
-2026-11-30 11:38:16,232 INFO Skipped (only 1 outlet): 奥运会前倒数第二次练兵，国乒需要“归零”起步
-2026-11-30 11:38:16,232 INFO Confirmed by 2+ outlets: 20 of 25 candidates (5 searches)
-2026-11-30 11:38:16,245 INFO Picked [sea olympic 9.5 · 8 outlets] Malaysia Threatens to Boycott 2028 Thomas and Uber Cups in New Delhi Over Format Changes
-2026-11-30 11:38:16,245 INFO Writing news (EN) ...
-2026-11-30 11:38:17,141 INFO Gemini models available: 26 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
-2026-11-30 11:39:02,926 INFO Adapting to zh, ru ...
-2026-11-30 11:39:33,558 INFO Picked [global olympic 10.3 · 6 outlets] Sawe's sub-two-hour marathon wins moment of year
-2026-11-30 11:39:33,785 INFO Writing news (EN) ...
-2026-11-30 11:40:18,732 INFO Adapting to zh, ru ...
-2026-11-30 11:40:52,050 INFO Feature: last one on 2026-11-30; the next comes later in the week
-2026-11-30 11:40:52,102 INFO Looking up photos for 2026-11-30-news-f91be5: ['Tengku Zafrul Aziz', 'Lee Chong Wei', 'Badminton Association of Malaysia', 'Thomas Cup']
-2026-11-30 11:40:52,220 INFO Photo check Tengku_Zafrul_2022_(cropped).jpg (Wikimedia Commons, 778x1037): OK, licence 'Public domain'
-2026-11-30 11:40:52,221 INFO Photo for 'Tengku Zafrul Aziz': Tengku_Zafrul_2022_(cropped).jpg (U.S. Embassy KL, Public domain)
-2026-11-30 11:40:52,325 INFO Photo check Lee_Chong_Wei_in_the_2012_Summer_Olympics_(3to4_portrait).jpg (Wikimedia Commons, 2089x2785): OK, licence 'CC BY-SA 2.0'
-2026-11-30 11:40:52,326 INFO Photo for 'Lee Chong Wei': Lee_Chong_Wei_in_the_2012_Summer_Olympics_(3to4_portrait).jpg (Antony Stanley, CC BY-SA 2.0)
-2026-11-30 11:40:52,988 INFO Looking up photos for 2026-11-30-news-a7cf46: ['Sabastian Sawe', 'London Marathon', 'Mo Farah', 'Alison dos Santos', 'Josh Kerr', 'Masai Russell']
-2026-11-30 11:40:53,078 INFO Photo check Sabastian_Sawe_(KEN)_2025.jpg (Wikimedia Commons, 1912x2262): OK, licence 'CC0'
-2026-11-30 11:40:53,078 INFO Photo for 'Sabastian Sawe': Sabastian_Sawe_(KEN)_2025.jpg (Leonhard Lenz, CC0)
-2026-11-30 11:40:53,452 INFO Photo check 2023_London_Marathon_-_Sir_Mo_Farah_(2)_(cropped).jpg (Wikimedia Commons, 483x642): OK, licence 'CC BY-SA 4.0'
-2026-11-30 11:40:53,452 INFO Photo for 'Mo Farah': 2023_London_Marathon_-_Sir_Mo_Farah_(2)_(cropped).jpg (Katie Chan, CC BY-SA 4.0)
-2026-11-30 11:40:53,529 INFO Photo check Alison_dos_Santos_sets_a_world_record_in_the_400_meter_hurdles_at_the_Wanda_Diamond_League’s_Weltklasse_Zürich_athletics_competition._01.jpg (Wikimedia Commons, 4000x4000): OK, licence 'CC BY-SA 4.0'
-2026-11-30 11:40:53,529 INFO Photo for 'Alison dos Santos': Alison_dos_Santos_sets_a_world_record_in_the_400_meter_hurdles_at_the_Wanda_Diamond_League’s_Weltklasse_Zürich_athletics_competition._01.jpg (Quejaytee, CC BY-SA 4.0)
-2026-11-30 11:41:08,779 INFO Replaced 15 Google News links with the outlets' own links
-2026-11-30 11:41:15,419 INFO Photo check 2026-11-30-news-f91be5 #1 'Tengku Zafrul Aziz': OK
-2026-11-30 11:41:22,525 INFO Photo check 2026-11-30-news-f91be5 #2 'Lee Chong Wei': OK
-2026-11-30 11:41:29,071 INFO Photo check 2026-11-30-news-a7cf46 #1 'Sabastian Sawe': OK
-2026-11-30 11:41:35,967 INFO Photo check 2026-11-30-news-a7cf46 #2 'Mo Farah': OK
-2026-11-30 11:41:44,939 INFO Photo check 2026-11-30-news-a7cf46 #3 'Alison dos Santos': OK
-2026-11-30 11:41:45,121 INFO Drafts for review: 2 of 2 (others auto-rejected by the standards check)
-2026-11-30 11:41:45,268 INFO Wrote 2 new articles for 2026-11-30
-2026-11-30 11:41:45,549 INFO Exported 7 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-11-30
-2026-11-30 11:41:46,699 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
-2026-11-30 11:41:47,240 INFO IndexNow: 6 page(s) submitted (HTTP 200)
-2026-11-30 11:41:50,363 INFO Website built: 119 published stories, 408 pages
-2026-11-30 11:41:50,367 INFO Gemini today (2026-11-30, Pacific): gemini-3.8-flash 19 ok / 0 failed (31,967 in / 42,877 out tokens) · estimated cost if billed: US$0.185
+2026-11-30 14:37:44,135 INFO AI drafts allowed this run: 2 (limit 6 per Google billing day, which starts 15:00 Cambodia time)
+2026-11-30 14:37:44,582 INFO BBC Sport                         56 items
+2026-11-30 14:37:44,796 INFO The Guardian Sport                27 items
+2026-11-30 14:37:44,882 INFO ESPN                               0 items
+2026-11-30 14:37:45,061 INFO Sky Sports                        18 items
+2026-11-30 14:37:45,419 INFO Google News – Sports (EN)         59 items
+2026-11-30 14:37:46,768 INFO Google News – 体育 (ZH)             57 items
+2026-11-30 14:37:47,641 INFO Google News – Спорт (RU)          43 items
+2026-11-30 14:37:48,830 INFO Championat                        30 items
+2026-11-30 14:37:49,745 INFO Sports.ru                         16 items
+2026-11-30 14:37:51,384 INFO Спорт-Экспресс                   432 items
+2026-11-30 14:37:52,447 INFO РИА Новости Спорт                 20 items
+2026-11-30 14:37:53,500 INFO 中国新闻网 体育                          29 items
+2026-11-30 14:37:53,800 INFO Google News – Cambodia sport       8 items
+2026-11-30 14:37:54,399 INFO Google News – Southeast Asia sport  88 items
+2026-11-30 14:37:54,974 INFO Google News – Combat promotions   91 items
+2026-11-30 14:37:55,388 INFO Google News – Boxing              35 items
+2026-11-30 14:37:55,654 INFO Google News – Kun Khmer            1 items
+2026-11-30 14:37:55,833 INFO Google News – គុនខ្មែរ (Khmer)     0 items
+2026-11-30 14:37:56,433 INFO Google News – Единоборства (RU)   93 items
+2026-11-30 14:37:56,992 INFO Google News – 格斗 (ZH)             50 items
+2026-11-30 14:37:57,256 INFO MMA Fighting                      10 items
+2026-11-30 14:37:57,489 INFO Google News – Khmer Times sport   16 items
+2026-11-30 14:37:57,715 INFO BBC Sport – Tennis                 5 items
+2026-11-30 14:37:57,970 INFO BBC Sport – Formula 1              5 items
+2026-11-30 14:37:58,196 INFO BBC Sport – Cricket                4 items
+2026-11-30 14:37:58,449 INFO BBC Sport – Boxing                 1 items
+2026-11-30 14:37:58,653 INFO BBC Sport – Athletics              1 items
+2026-11-30 14:37:58,865 INFO The Guardian – Tennis              0 items
+2026-11-30 14:37:59,058 INFO The Guardian – Formula 1           3 items
+2026-11-30 14:37:59,248 INFO The Guardian – Cricket             3 items
+2026-11-30 14:37:59,441 INFO Sherdog                           17 items
+2026-11-30 14:37:59,640 INFO Sky Sports – Football             19 items
+2026-11-30 14:38:00,857 INFO Чемпионат – Теннис                31 items
+2026-11-30 14:38:01,699 INFO Чемпионат – Хоккей                28 items
+2026-11-30 14:38:01,803 INFO MMA Fighting – latest             10 items
+2026-11-30 14:38:01,954 INFO BBC Sport – Football              50 items
+2026-11-30 14:38:02,140 INFO The Guardian – Football           18 items
+2026-11-30 14:38:03,012 INFO Yahoo Sports – Soccer             48 items
+2026-11-30 14:38:03,843 INFO Yahoo Sports – MMA                39 items
+2026-11-30 14:38:04,647 INFO Yahoo Sports – Tennis             47 items
+2026-11-30 14:38:05,216 INFO Yahoo Sports – NBA                47 items
+2026-11-30 14:38:05,443 INFO The Independent – Sport           48 items
+2026-11-30 14:38:06,065 INFO Google News – Football            93 items
+2026-11-30 14:38:06,502 INFO Google News – 足球 (ZH)             98 items
+2026-11-30 14:38:07,139 INFO Google News – Футбол (RU)         91 items
+2026-11-30 14:38:07,691 INFO Google News – Tennis             100 items
+2026-11-30 14:38:08,275 INFO Google News – Basketball          99 items
+2026-11-30 14:38:08,816 INFO Google News – Motorsport          96 items
+2026-11-30 14:38:09,364 INFO Google News – Badminton, athletics, table tennis  81 items
+2026-11-30 14:38:09,891 INFO Google News – Cricket             98 items
+2026-11-30 14:38:10,319 INFO Google News – 网球与篮球 (ZH)          90 items
+2026-11-30 14:38:10,812 INFO Google News – 羽毛球与乒乓 (ZH)         73 items
+2026-11-30 14:38:11,865 INFO Google News – Теннис и баскетбол (RU) 100 items
+2026-11-30 14:38:12,696 INFO Google News – Формула-1 и биатлон (RU)  97 items
+2026-11-30 14:38:17,365 INFO Candidate stories after clustering: 2148
+2026-11-30 14:38:17,499 INFO Skipped (we already have this story): World Athletics names Athletes of the Year
+2026-11-30 14:38:17,522 INFO Skipped (we already have this story): This Week in Tennis: Italy Beats Spain For Fourth Straight Davis Cup
+2026-11-30 14:38:17,576 INFO Skipped (we already have this story): Musetti guides Italy past Alcaraz’s Spain to fourth straight Davis Cup win
+2026-11-30 14:38:17,654 INFO Skipped (we already have this story): Baisangur Susurkaev Withdraws from UFC 335 Due to Injury
+2026-11-30 14:38:17,730 INFO Skipped (we already have this story): Malaysia Threatens Boycott Over Badminton Format Change
+2026-11-30 14:38:17,854 INFO Skipped (we already have this story): The three defeats Carlos Alcaraz has suffered at the Davis Cup in his career as Spain lose to Italy
+2026-11-30 14:38:18,040 INFO Skipped (we already have this story): ITTF Mixed Team World Cup 2026
+2026-11-30 14:38:18,088 INFO Skipped (we already have this story): 乒乓球混合团体世界杯小组赛：中国队胜中国香港队
+2026-11-30 14:38:18,099 INFO Skipped (we already have this story): Bolaji wins silver in Thailand
+2026-11-30 14:38:18,123 INFO Skipped (we already have this story): Malaysia threaten boycott of India-hosted Thomas and Uber Cups over BWF's new format
+2026-11-30 14:38:18,220 INFO Skipped (we already have this story): Tennis-Italy beat Spain to win Davis Cup for fourth successive year
+2026-11-30 14:38:18,290 INFO Skipped (we already have this story): Lebanon secure spot at World Cup
+2026-11-30 14:38:18,296 INFO Skipped (pre-match piece, no previews): Deni Avdija (leg) leaves game vs. Pelicans
+2026-11-30 14:38:18,396 INFO Skipped (we already have this story): World Tennis backs current Davis Cup format
+2026-11-30 14:38:18,460 INFO Skipped (we already have this story): WATCH: Football Ferns coach rapt with Philippines win
+2026-11-30 14:38:18,531 INFO Skipped (we already have this story): Early goals set up Football Ferns’ convincing win over Philippines
+2026-11-30 14:38:18,586 INFO Skipped (pre-match piece, no previews): Cagliari vs AC Milan: Projected lineups for the 2026-27 Serie A match
+2026-11-30 14:38:18,590 INFO Skipped (pre-match piece, no previews): Ipswich Town predicted XI for Premier League trip to Coventry City
+2026-11-30 14:38:19,023 INFO Skipped (pre-match piece, no previews): Cruz Davis NBA Scouting Report
+2026-11-30 14:38:19,216 INFO Skipped (pre-match piece, no previews): Giannis Antetokounmpo sets Heat's bench record with 36 points after late scratch (Achilles) from starting lineup
+2026-11-30 14:38:19,216 INFO Skipped (pre-match piece, no previews): UFC Vegas 125 lineup grows to 12 bouts with Smilla Sundell's debut
+2026-11-30 14:38:19,861 INFO Skipped (pre-match piece, no previews): Houston Rockets vs. Los Angeles Lakers game preview
+2026-11-30 14:38:20,278 INFO Skipped (we already have this story): Agit Kabayel retains WBC World Heavyweight title in BIZARRE finish!
+2026-11-30 14:38:20,452 INFO Skipped (pre-match piece, no previews): Italy v Spain: Preview
+2026-11-30 14:38:20,614 INFO Skipped (match still in progress, live update): Transfer news LIVE: AC Milan & Trabzonspor want van Dijk, Choupo-Moting Bayern return?
+2026-11-30 14:38:21,508 INFO Skipped (pre-match piece, no previews): SA vs BAN 2026/27, SA vs BAN 1st ODI Match Preview - Bangladesh look for repeat of 2022 to end winless streak
+2026-11-30 14:38:21,600 INFO Skipped (pre-match piece, no previews): «Локомотив» — «Динамо» Махачкала: стартовые составы на матч РПЛ
+2026-11-30 14:38:21,687 INFO Skipped (match still in progress, live update): Everton hold Liverpool in entertaining Merseyside derby
+2026-11-30 14:38:21,759 INFO Skipped (we already have this story): Chong Wei backs Malaysia's move to boycott Thomas Cup
+2026-11-30 14:38:21,842 INFO Skipped (match still in progress, live update): Live: Football Ferns v Philippines women's international football friendly
+2026-11-30 14:38:22,028 INFO Skipped (we already have this story): Tengku Zafrul warns of possible 2028 Thomas, Uber Cups boycott over format change
+2026-11-30 14:38:22,060 INFO Skipped (pre-match piece, no previews): Yishun Mariners FC vs GFA Victoria FC live score, H2H and lineups
+2026-11-30 14:38:22,168 INFO Skipped (we already have this story): UFC 335 took a hit with top prospect out of his fight
+2026-11-30 14:38:22,176 INFO Skipped (we already have this story): BAM boss raises boycott threat, rallies Asian nations against BWF’s shorter Thomas-Uber Cup format
+2026-11-30 14:38:22,200 INFO Skipped (we already have this story): BAM threathens to boycott 2028 Thomas Cup over three-match format
+2026-11-30 14:38:22,550 INFO Skipped (we already have this story): Кубок мира по биатлону: Эльвира Эберг выиграла спринт в Контиолахти
+2026-11-30 14:38:22,581 INFO Skipped (we already have this story): Шнайдер разгромила Потапову на «Трофеях Северной Пальмиры»
+2026-11-30 14:38:22,581 INFO Skipped (match still in progress, live update): Davis Cup final LIVE: Italy v Spain - watch, live scores & results
+2026-11-30 14:38:22,658 INFO Skipped (pre-match piece, no previews): 比沃尔预测泰森-富里Vs约书亚大战
+2026-11-30 14:38:22,815 INFO Skipped (pre-match piece, no previews): Luis Arraez, Yankees Reportedly Agree to Contract in MLB Free Agency, Impact on Payroll and Lineup
+2026-11-30 14:38:23,068 INFO Skipped (match still in progress, live update): Transfer Centre LIVE! Wright wants Arsenal to make significant January signing
+2026-11-30 14:38:23,559 INFO Skipped (pre-match piece, no previews): Former national players join Kim Swee in FCAM leadership line-up
+2026-11-30 14:38:23,581 INFO Skipped (same event as a stronger story): Spain lose Davis Cup final to Italy again as doubles weakness is exposed
+2026-11-30 14:38:24,033 INFO Google News search                 9 items
+2026-11-30 14:38:24,283 INFO Google News search                 1 items
+2026-11-30 14:38:24,283 INFO Skipped (only 1 outlet): Beans on toast and tattoos - How Stanway became England's goal machine
+2026-11-30 14:38:24,530 INFO Google News search                 2 items
+2026-11-30 14:38:24,530 INFO Skipped (only 1 outlet): Cuthbert seeks golf with Murray & relishing Scotland's underdog status
+2026-11-30 14:38:24,531 INFO Skipped (same event as a stronger story): Arsenal vs Manchester City was an intense and controversial Premier League throwback. But did it mat
+2026-11-30 14:38:24,785 INFO Google News search                 2 items
+2026-11-30 14:38:24,785 INFO Skipped (only 1 outlet): 中国足球年轻一代能否打破“淘汰赛全败”的魔咒
+2026-11-30 14:38:25,060 INFO Google News search                 4 items
+2026-11-30 14:38:25,060 INFO Skipped (only 1 outlet): Underdogs Wales aim to take down 'top dogs' Norway
+2026-11-30 14:38:25,063 INFO Skipped (same event as a stronger story): Tennis-From injury setbacks to Davis Cup hero, Musetti ends year on a high
+2026-11-30 14:38:25,313 INFO Google News search                 1 items
+2026-11-30 14:38:25,313 INFO Skipped (only 1 outlet): 奥运会前倒数第二次练兵，国乒需要“归零”起步
+2026-11-30 14:38:25,314 INFO Confirmed by 2+ outlets: 17 of 25 candidates (6 searches)
+2026-11-30 14:38:25,327 INFO Picked [china olympic 5.0 · 3 outlets] 国际乒联混团世界杯：中国队8比1胜中国香港队
+2026-11-30 14:38:25,960 INFO Writing news (EN) ...
+2026-11-30 14:38:26,816 INFO Gemini models available: 26 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
+2026-11-30 14:39:17,956 INFO Adapting to zh, ru ...
+2026-11-30 14:40:00,475 INFO Picked [global tennis 8.4 · 7 outlets] Carlos Alcaraz digesting difficult Davis Cup defeat entering tennis' brief offseason
+2026-11-30 14:40:00,475 INFO Writing news (EN) ...
+2026-11-30 14:40:48,275 INFO Adapting to zh, ru ...
+2026-11-30 14:41:22,345 WARNING Draft will be auto-rejected (duplicate: we already have this story (2026-11-30-news-f4cfe2)); trying the next story
+2026-11-30 14:41:22,389 INFO Feature: last one on 2026-11-30; the next comes later in the week
+2026-11-30 14:41:22,440 INFO Looking up photos for 2026-11-30-news-aa1a94: ['Sun Yingsha', 'Wang Chuqin', 'Lin Shidong', 'Doo Hoi Kem', 'Kuai Man', 'Su Tsz Tung']
+2026-11-30 14:41:22,740 INFO Photo check Sun_Yingsha.png (Wikimedia Commons, 498x648): OK, licence 'CC BY 3.0'
+2026-11-30 14:41:22,740 INFO Photo for 'Sun Yingsha': Sun_Yingsha.png (China News Service, CC BY 3.0)
+2026-11-30 14:41:22,981 INFO Photo check Table_tennis_at_the_2018_Summer_Youth_Olympics_–_Men's_Singles_Gold_Medal_Match_068_(cropped).jpg (Wikimedia Commons, 1964x2328): OK, licence 'CC BY-SA 3.0'
+2026-11-30 14:41:22,981 INFO Photo for 'Wang Chuqin': Table_tennis_at_the_2018_Summer_Youth_Olympics_–_Men's_Singles_Gold_Medal_Match_068_(cropped).jpg (Marcus Cyron, CC BY-SA 3.0)
+2026-11-30 14:41:23,499 INFO Photo check Doo_Hoi_Kem_2017ATTC_(cropped).jpg (Wikimedia Commons, 2103x2975): OK, licence 'CC BY-SA 2.5'
+2026-11-30 14:41:23,499 INFO Photo for 'Doo Hoi Kem': Doo_Hoi_Kem_2017ATTC_(cropped).jpg (XIAOYU TANG, CC BY-SA 2.5)
+2026-11-30 14:41:23,610 INFO Match card added to 2026-11-30-news-aa1a94
+2026-11-30 14:41:23,610 INFO Looking up photos for 2026-11-30-news-2df5a7: ['Carlos Alcaraz', 'Lorenzo Musetti', 'Andrea Vavassori', 'David Ferrer', 'Marcel Granollers', 'Flavio Cobolli']
+2026-11-30 14:41:23,765 INFO Photo check 25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Carlos_Alcaraz_-_240422_192324_(cropped).jpg (Wikimedia Commons, 1000x1391): OK, licence 'CC BY-SA 4.0'
+2026-11-30 14:41:23,765 INFO Photo for 'Carlos Alcaraz': 25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Carlos_Alcaraz_-_240422_192324_(cropped).jpg (Barcex, CC BY-SA 4.0)
+2026-11-30 14:41:23,940 INFO Photo check Musetti_MCM23_(11)_(52883593753).jpg (Wikimedia Commons, 1827x2741): OK, licence 'CC BY-SA 2.0'
+2026-11-30 14:41:23,940 INFO Photo for 'Lorenzo Musetti': Musetti_MCM23_(11)_(52883593753).jpg (si.robi, CC BY-SA 2.0)
+2026-11-30 14:41:24,123 INFO Photo check Andrea_Vavassori_(2025_DC_Open)_01_(cropped).jpg (Wikimedia Commons, 1553x1928): OK, licence 'CC BY-SA 4.0'
+2026-11-30 14:41:24,124 INFO Photo for 'Andrea Vavassori': Andrea_Vavassori_(2025_DC_Open)_01_(cropped).jpg (Hameltion, CC BY-SA 4.0)
+2026-11-30 14:41:24,175 INFO Match card added to 2026-11-30-news-2df5a7
+2026-11-30 14:41:37,459 INFO Replaced 17 Google News links with the outlets' own links
+2026-11-30 14:41:37,506 INFO Cover photo of 2026-11-30-news-2df5a7 changed: another story already uses that picture
+2026-11-30 14:41:43,648 INFO Photo check 2026-11-30-news-aa1a94 #1 'Sun Yingsha': OK
+2026-11-30 14:41:50,722 INFO Photo check 2026-11-30-news-aa1a94 #2 'Wang Chuqin': OK
+2026-11-30 14:41:57,148 INFO Photo check 2026-11-30-news-aa1a94 #3 'Doo Hoi Kem': OK
+2026-11-30 14:42:03,121 INFO Photo check 2026-11-30-news-2df5a7 #2 'Carlos Alcaraz': OK
+2026-11-30 14:42:13,114 INFO Photo check 2026-11-30-news-2df5a7 #3 'Lorenzo Musetti': OK
+2026-11-30 14:42:20,391 INFO Photo check 2026-11-30-news-2df5a7 #4 'Andrea Vavassori': OK
+2026-11-30 14:42:20,570 WARNING Auto-rejected 2026-11-30-news-2df5a7 (Carlos Alcaraz Digested 'Painful' Davis Cup Final Defeat as ): duplicate: we already have this story (2026-11-30-news-f4cfe2)
+2026-11-30 14:42:20,571 INFO Drafts for review: 1 of 2 (others auto-rejected by the standards check)
+2026-11-30 14:42:20,720 INFO Wrote 2 new articles for 2026-11-30
+2026-11-30 14:42:21,026 INFO Exported 9 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-11-30
+2026-11-30 14:42:21,780 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
+2026-11-30 14:42:25,133 INFO Website built: 120 published stories, 411 pages
+2026-11-30 14:42:25,136 INFO Gemini today (2026-11-30, Pacific): gemini-3.8-flash 30 ok / 0 failed (50,928 in / 63,243 out tokens) · estimated cost if billed: US$0.275

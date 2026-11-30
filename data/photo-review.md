@@ -24,6 +24,31 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 
 ---
 
+## 📝 DRAFT · China Defeat Hong Kong 8-1 at ITTF Mixed Team World Cup for Third Straight Win
+`2026-11-30-news-aa1a94` · 2026-11-30
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/16/Sun_Yingsha.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+
+**1. 🟢 OK** · cover<br>Caption: **Sun Yingsha**<br>2024 · CC BY 3.0 · [source](https://commons.wikimedia.org/wiki/File:Sun_Yingsha.png)<br>AI sees: _Chinese table tennis player Sun Yingsha during an interview_
+<br clear="left">
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Table_tennis_at_the_2018_Summer_Youth_Olympics_%E2%80%93_Men%27s_Singles_Gold_Medal_Match_068_%28cropped%29.jpg/1280px-Table_tennis_at_the_2018_Summer_Youth_Olympics_%E2%80%93_Men%27s_Singles_Gold_Medal_Match_068_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**2. 🟢 OK**<br>Caption: **Wang Chuqin**<br>2018 · CC BY-SA 3.0 · [source](https://commons.wikimedia.org/wiki/File:Table_tennis_at_the_2018_Summer_Youth_Olympics_%E2%80%93_Men%27s_Singles_Gold_Medal_Match_068_(cropped).jpg)<br>AI sees: _Chinese table tennis player Wang Chuqin holding a paddle_
+<br clear="left">
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Doo_Hoi_Kem_2017ATTC_%28cropped%29.jpg/1280px-Doo_Hoi_Kem_2017ATTC_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**3. 🟢 OK**<br>Caption: **Doo Hoi Kem**<br>2017 · CC BY-SA 2.5 · [source](https://commons.wikimedia.org/wiki/File:Doo_Hoi_Kem_2017ATTC_(cropped).jpg)<br>AI sees: _Hong Kong table tennis player Doo Hoi Kem in team uniform_
+<br clear="left">
+
+<img src="../docs/photos/card-2026-11-30-news-aa1a94.png" width="240" align="left" hspace="10">
+
+**4. 🟢 our score card**<br>Caption: **China 8 - 1 Hong Kong, China · 2026 ITTF Mixed Team World Cup**<br>2026 · Own work
+<br clear="left">
+
+---
+
 ## ✅ live · Malaysia Threatens 2028 Thomas and Uber Cups Boycott Over Format Change
 `2026-11-30-news-f91be5` · 2026-11-30
 
