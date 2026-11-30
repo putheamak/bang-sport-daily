@@ -1732,3 +1732,12 @@ def test_radar_watch_records_picks_and_reports_decisions(repo):
     text = radarwatch.report([a1, a2])
     assert "radar #1 → **published**" in text and "not in radar → **rejected**" in text
     assert "| in radar | 1 | 0 | 0 |" in text and "Davis Cup" in text.split("Biggest radar stories")[1]
+
+
+def test_radar_top_is_one_story_per_sport_without_combat():
+    from sportnews.radarwatch import top_by_sport
+    known = {k: {"key": k, "title": k, "sport": sp, "heat": h, "latest": "2026-11-30T04:00:00+00:00"} for k, sp, h in
+             [("gp1", "motorsport", 45), ("gp2", "motorsport", 43), ("dc", "tennis", 41), ("ufc", "combat", 60),
+              ("t20", "cricket", 46), ("nba", "basketball", 19), ("ath", "olympic", 37), ("pl", "football", 30)]}
+    top = top_by_sport({"updated": "2026-11-30T05:00:00+00:00", "known": known})
+    assert [s["key"] for s in top] == ["t20", "gp1", "dc", "ath", "pl"]

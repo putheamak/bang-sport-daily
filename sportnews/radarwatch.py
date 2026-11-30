@@ -19,6 +19,21 @@ def _short(st: dict) -> dict:
     return {k: st.get(k) for k in ("key", "title", "lang", "sport", "outlets", "heat")}
 
 
+def top_by_sport(t: dict, n: int = 5, hours: int = 24) -> list[dict]:
+    """Radar top n across different sports (editor, 30 Nov 2026): the hottest story of each sport, combat left out
+    (it has its own top 5), so one big event (e.g. 3 Qatar GP items) cannot fill the whole list."""
+    pool = list((t.get("known") or {}).values()) or list(t.get("stories") or [])
+    if t.get("updated"):
+        cut = (datetime.fromisoformat(t["updated"]) - timedelta(hours=hours)).isoformat()
+        pool = [s for s in pool if (s.get("latest") or s.get("published") or "") >= cut] or pool
+    best: dict[str, dict] = {}
+    for st in sorted(pool, key=lambda x: -(x.get("heat") or 0)):
+        sport = st.get("sport") or "other"
+        if sport != "combat" and sport not in best:
+            best[sport] = st
+    return list(best.values())[:n]
+
+
 def _match(article: dict, radar: list[dict]) -> int | None:
     """Rank (1-based) of the radar story this draft is about, or None."""
     if article.get("trending_key"):
@@ -39,7 +54,7 @@ def record(new: list[dict]) -> None:
     if not picks:
         return
     t = read_json(common.DATA / "trending.json", {})
-    top, combat = (t.get("stories") or [])[:5], (t.get("combat") or [])[:5]
+    top, combat = top_by_sport(t), (t.get("combat") or [])[:5]
     data = read_json(common.DATA / "radar_watch.json", [])
     cut = (datetime.now(timezone.utc) - timedelta(days=KEEP_DAYS)).isoformat()
     data = [r for r in data if r.get("run_at", "") >= cut]
@@ -73,7 +88,7 @@ def report(articles: list[dict], days: int = 7) -> str:
         if r.get("radar_updated"):
             h = (datetime.fromisoformat(r["run_at"]) - datetime.fromisoformat(r["radar_updated"])).total_seconds() / 3600
             age = f" · radar list {h:.1f} h old"
-        out += [f"## Run {_ict(r['run_at'])} (Cambodia){age}", "", "Radar top 5:"]
+        out += [f"## Run {_ict(r['run_at'])} (Cambodia){age}", "", "Radar top 5 (one per sport):"]
         out += [f"{i}. {s['title']} ({s.get('sport')}, {s.get('outlets')} outlets)" for i, s in enumerate(r["top"], 1)]
         if r.get("combat"):
             out += ["", "Combat top 5:"]
