@@ -1741,3 +1741,28 @@ def test_radar_top_is_one_story_per_sport_without_combat():
               ("t20", "cricket", 46), ("nba", "basketball", 19), ("ath", "olympic", 37), ("pl", "football", 30)]}
     top = top_by_sport({"updated": "2026-11-30T05:00:00+00:00", "known": known})
     assert [s["key"] for s in top] == ["t20", "gp1", "dc", "ath", "pl"]
+
+
+def test_bulletin_lines_must_come_from_the_story():
+    from sportnews.bulletin import check_line, spoken
+    src = "Italy beat Spain 2-1 in Bologna. Musetti and Vavassori won 6-2, 7-5 against Alcaraz and Granollers."
+    assert check_line("Musetti and Vavassori seal it 6-2, 7-5", src) == []
+    assert set(check_line("Sinner watches Italy win 3-0", src)) == {"Sinner", "3", "0"}
+    assert spoken("Lebanon edge China 101-100 at bangsportdaily.com") == \
+        "Lebanon edge China 101 to 100 at bang sport daily dot com"
+
+
+def test_bulletin_plan_falls_back_to_subheadlines_and_keeps_within_budget():
+    from sportnews.bulletin import WORD_BUDGET, plan
+    st = [{"id": f"s{i}", "region": "global", "sport": "tennis",
+           "en": {"headline": f"Player{i} wins title {i}", "subheadline": f"Player{i} won the final {i}-0 in Rome.",
+                  "body_markdown": f"Player{i} beat Rival{i} {i}-0 in Rome on Sunday."}} for i in range(1, 6)]
+    draft = {"hook": "Player1 wins in Rome", "intro": "Five finals today. This is Bang Sport Daily.",
+             "stories": [{"id": "s1", "key": "1-0", "line": "Player1 beat Rival1 1-0 in Rome."},
+                         {"id": "s2", "key": "Paris", "line": "Player2 won in Paris 9-9."}]}
+    p = plan({}, "2026-11-30", st, draft, verify=False)
+    paras = p["paragraphs"]
+    assert paras[0]["caption"] == "Player1 wins in Rome" and paras[-1]["kind"] == "outro"
+    assert paras[1]["caption"] == "Player1 beat Rival1 1-0 in Rome." and paras[1]["key"] == "1-0"
+    assert paras[2]["caption"] == "Player2 won the final 2-0 in Rome." and paras[2]["key"] == ""   # invented facts
+    assert sum(len(x["spoken"].split()) for x in paras) <= WORD_BUDGET or len(paras) == 4

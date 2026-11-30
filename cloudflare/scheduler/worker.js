@@ -11,6 +11,7 @@ const JOBS = {
   "37 8,11,14 * * *": "daily.yml",      // 3:37 PM, 6:37 PM, 9:37 PM Cambodia time
   "41 1-17/4 * * *": "trending.yml",    // 8:41 AM, 12:41, 4:41 PM, 8:41 PM, 0:41 AM
   "11 */4 * * *": "headlines.yml",      // every 4 hours
+  "0 16 * * *": "bulletin.yml",         // 11:00 PM Cambodia time: Daily Bulletin video (editor approves before posting)
 };
 
 async function dispatch(env, workflow) {

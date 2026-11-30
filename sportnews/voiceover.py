@@ -203,7 +203,11 @@ def run(ids: list[str], voices: list[str]) -> list[Path]:
             try:                                        # the Reel with this voice (voicereel.py)
                 from .common import load_config
                 from .voicereel import make as voice_reel
-                mp4 = voice_reel(load_config(), a, voice, lead_in=LEAD_IN)
+                if a.get("bulletin") and (SCRIPTS / f"{sid}.plan.json").exists():   # nightly clipping-style bulletin
+                    from .clipreel import make as clip_reel
+                    mp4 = clip_reel(sid, voice, lead_in=LEAD_IN)
+                else:
+                    mp4 = voice_reel(load_config(), a, voice, lead_in=LEAD_IN)
                 if mp4:
                     made.append(mp4)
             except Exception as e:  # noqa: BLE001

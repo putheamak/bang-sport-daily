@@ -31,6 +31,16 @@ stop and ask the editor.** When in doubt, do not publish.
    the reviewed story), captions `<id>.en.captions.txt`, pictures `<id>.photos.yaml` (Commons CC0/PD/CC BY only, or our
    own graphics), then run `voiceover.yml` (male voice Charon preferred); find free photos with `reel-photos.yml`. Every
    take is checked by a transcript; say "AI voice" in the caption and use Meta's "AI info" label.
+   **Daily Bulletin (editor, 30 Nov 2026)**: every night at 23:00 Cambodia time `bulletin.yml` makes one
+   clipping-style vertical video (YouTube Shorts, Reels, Instagram) of the day's results, **English only, 60 seconds
+   at most**. Only stories the editor has published (never drafts, held or rejected ones), each in one bulletin
+   only. Caption lines come from the published text: every number and name must be in that story, and a second
+   Gemini check compares each line with its story; a failing line falls back to the story's subheadline. Pictures:
+   video-safe free licences only (no share-alike) with the credit on screen, or our own cards and graphics; never
+   match footage, TV screenshots, Getty or social-media images. "AI voice" on every frame and in the description.
+   **Nothing is posted automatically**: the video and its description (`output/voice/bulletin-<date>.txt`) wait
+   for the editor's approval. Vary the hook and running order (the code does); when the editor records himself in
+   the studio, his opening can replace the AI hook (repetitive AI-only videos risk YouTube monetisation).
    Facebook itself sometimes notifies the editor with a "Create event" form built from one of our posts (its own
    suggestion, with a made-up date). Nothing is created until someone clicks "Create event". Tell the editor to
    close it, and never create Facebook events from stories. Events only for real dated happenings (a watch

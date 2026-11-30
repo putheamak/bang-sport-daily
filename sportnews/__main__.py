@@ -54,6 +54,9 @@ def main(argv=None):
     r = sub.add_parser("reject"); r.add_argument("ids", nargs="+")
     b = sub.add_parser("book"); b.add_argument("month"); b.add_argument("--published-only", action="store_true"); b.add_argument("--lang", choices=["en", "zh", "ru"])
     sub.add_parser("site")
+    bu = sub.add_parser("bulletin", help="nightly Daily Bulletin video from published stories (nothing is posted)")
+    bu.add_argument("--date", default="")
+    bu.add_argument("--ids", default="")
     rw = sub.add_parser("radar-report", help="radar watch: radar top stories vs drafts vs editor decisions")
     rw.add_argument("--days", type=int, default=7)
     sub.add_parser("headlines")
@@ -232,6 +235,12 @@ def main(argv=None):
                                     post=a.mode != "reel", reel=a.mode != "post", everything=arts)
             save_articles(arts)
             print("Posted to Facebook: " + (", ".join(done) or "nothing (already posted or not published)"))
+    elif a.cmd == "bulletin":
+        from .common import log_to_file
+        log_to_file("last_bulletin.log")
+        from .bulletin import build
+        for x in build(a.date or None, [i.strip() for i in a.ids.split(",") if i.strip()] or None):
+            print(x)
     elif a.cmd == "radar-report":
         from .common import load_articles
         from .radarwatch import report
