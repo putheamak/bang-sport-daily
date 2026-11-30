@@ -24,26 +24,6 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 
 ---
 
-## 📝 DRAFT · Elvira Öberg Sweeps Kontiolahti Opener as Éric Perrot Takes Men's Biathlon Sprint
-`2026-11-30-news-d915f6` · 2026-11-30
-
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/2025-01-11_IBU_World_Cup_Biathlon_Oberhof_2025_STP_5095_%28cropped%29.jpg/1280px-2025-01-11_IBU_World_Cup_Biathlon_Oberhof_2025_STP_5095_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **Elvira Öberg**<br>2025 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:2025-01-11_IBU_World_Cup_Biathlon_Oberhof_2025_STP_5095_(cropped).jpg)<br>AI sees: _Swedish biathlete Elvira Öberg being interviewed with ski equipment_
-<br clear="left">
-
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Perrot_E._%E2%80%93_Biathlon_WCh_2024_Nove_Mesto_3018.jpg/1280px-Perrot_E._%E2%80%93_Biathlon_WCh_2024_Nove_Mesto_3018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **Éric Perrot**<br>2024 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Perrot_E._%E2%80%93_Biathlon_WCh_2024_Nove_Mesto_3018.jpg)<br>AI sees: _French biathlete Éric Perrot in competition gear_
-<br clear="left">
-
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/2025-01-09_IBU_World_Cup_Biathlon_Oberhof_2025_STP_4696_%28cropped%29.jpg/1280px-2025-01-09_IBU_World_Cup_Biathlon_Oberhof_2025_STP_4696_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
-
-**3. 🟢 OK**<br>Caption: **Justine Braisaz-Bouchet**<br>2025 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:2025-01-09_IBU_World_Cup_Biathlon_Oberhof_2025_STP_4696_(cropped).jpg)<br>AI sees: _Justine Braisaz-Bouchet holding skis at a biathlon event_
-<br clear="left">
-
----
-
 ## 📝 DRAFT · On This Day in 1872: Scotland and England Play Football's First International
 `2026-11-30-hist-1b3b6f` · 2026-11-30
 
@@ -60,6 +40,26 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 <img src="../docs/photos/card-2026-11-30-hist-1b3b6f.png" width="240" align="left" hspace="10">
 
 **3. 🟢 our score card**<br>Caption: **Scotland 0 - 0 England · International Friendly**<br>2026 · Own work
+<br clear="left">
+
+---
+
+## ✅ live · Elvira Öberg Sweeps Kontiolahti Opener as Éric Perrot Takes Men's Biathlon Sprint
+`2026-11-30-news-d915f6` · 2026-11-30
+
+<img src="../docs/photos/c/fd816424cfe0e6b9-640.jpg" width="240" align="left" hspace="10">
+
+**1. 🟢 OK** · cover<br>Caption: **Elvira Öberg**<br>2025 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:2025-01-11_IBU_World_Cup_Biathlon_Oberhof_2025_STP_5095_(cropped).jpg)<br>AI sees: _Swedish biathlete Elvira Öberg being interviewed with ski equipment_
+<br clear="left">
+
+<img src="../docs/photos/c/f3c8c00ad3b586ad-640.jpg" width="240" align="left" hspace="10">
+
+**2. 🟢 OK**<br>Caption: **Éric Perrot**<br>2024 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Perrot_E._%E2%80%93_Biathlon_WCh_2024_Nove_Mesto_3018.jpg)<br>AI sees: _French biathlete Éric Perrot in competition gear_
+<br clear="left">
+
+<img src="../docs/photos/c/83d05c55423d1e2e-640.jpg" width="240" align="left" hspace="10">
+
+**3. 🟢 OK**<br>Caption: **Justine Braisaz-Bouchet**<br>2025 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:2025-01-09_IBU_World_Cup_Biathlon_Oberhof_2025_STP_4696_(cropped).jpg)<br>AI sees: _Justine Braisaz-Bouchet holding skis at a biathlon event_
 <br clear="left">
 
 ---

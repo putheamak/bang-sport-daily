@@ -417,7 +417,7 @@
     "date": "2026-11-30",
     "created": "2026-11-30T00:11:26+07:00",
     "type": "news",
-    "status": "draft",
+    "status": "published",
     "model": "gemini-3.8-flash",
     "sport": "olympic",
     "tags": [
@@ -501,7 +501,20 @@
         "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPLU94SmRzdVdnMFpXQ3JPNkhnbWR0TDM5Q1AxUzBzN0R6SFdfWWpNenE4MC1rVUVIdy1XRXBDVU1BNEdRSVZlbGhSSkNNUGdSdmZibXZtZUJIVC1WdXYyakxPSlB0Q2FHbnFyM2oyR3ZZSXhOTmxKM3NDX1JmcU91Vm9hcUhXd253RkpsTl9yQUItNk1yeDhUN2w3WTZWc0k1cjBSb0VpdDF0ckpMTTVUWnN2aXZ4OXA4QV95ZnFNZ0otVTZwby1LY3J4elBzVWM?oc=5"
       }
     ],
-    "published_to": [],
+    "published_to": [
+      {
+        "channel": "telegram-en",
+        "at": "2026-11-30T10:52:01+07:00"
+      },
+      {
+        "channel": "telegram-zh",
+        "at": "2026-11-30T10:52:02+07:00"
+      },
+      {
+        "channel": "telegram-ru",
+        "at": "2026-11-30T10:52:03+07:00"
+      }
+    ],
     "originality": {
       "overlap": 0.0,
       "longest": 0,
@@ -601,7 +614,8 @@
         }
       }
     ],
-    "standards": []
+    "standards": [],
+    "published_at": "2026-11-30T10:52:03+07:00"
   },
   {
     "id": "2026-11-29-athl-dc6160",
