@@ -1766,3 +1766,15 @@ def test_bulletin_plan_falls_back_to_subheadlines_and_keeps_within_budget():
     assert paras[1]["caption"] == "Player1 beat Rival1 1-0 in Rome." and paras[1]["key"] == "1-0"
     assert paras[2]["caption"] == "Player2 won the final 2-0 in Rome." and paras[2]["key"] == ""   # invented facts
     assert sum(len(x["spoken"].split()) for x in paras) <= WORD_BUDGET or len(paras) == 4
+
+
+def test_same_match_other_angle_is_skipped_before_writing():
+    from sportnews.pipeline import drop_previews_and_repeats
+    ours = [{"id": "dc", "date": "2026-11-30", "status": "published", "en": {"headline": "Italy win fourth Davis Cup"},
+             "match": {"home": "Italy", "away": "Spain", "home_score": 2, "away_score": 1}}]
+    reaction = {"title": "Carlos Alcaraz digesting difficult Davis Cup defeat entering offseason", "link": "x1",
+                "also_reported_by": [{"title": "Alcaraz fires Spain to doubles decider against Italy", "link": "x2"}]}
+    rematch = {"title": "Italy beat Spain 3-0 in friendly", "link": "x3"}
+    other = {"title": "China beat South Korea 8-4 to top Group 1", "link": "x4"}
+    left = drop_previews_and_repeats([reaction, rematch, other], ours, "2026-12-01")
+    assert [i["link"] for i in left] == ["x3", "x4"]

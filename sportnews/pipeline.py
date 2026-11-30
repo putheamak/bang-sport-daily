@@ -49,9 +49,31 @@ def drop_previews_and_repeats(items: list[dict], articles: list[dict], date: str
                 ours.append(src["title"].split(": ", 1)[-1].lower())
             if src.get("url"):
                 links.add(src["url"])
+    # Same match, other angle (editor, 30 Nov 2026): "Alcaraz digesting Davis Cup defeat" was written after our
+    # Italy 2-1 Spain story and only then auto-rejected as a duplicate, a paid draft for nothing. Now an item whose
+    # headlines name both teams of a match we covered in the last 3 days is skipped BEFORE writing, unless its
+    # headlines give a different score (a new meeting of the same teams).
+    from .standards import _team
+    try:
+        recent = _D.fromordinal(_D.fromisoformat(date).toordinal() - 3).isoformat()
+    except ValueError:
+        recent = ""
+    matches = []
+    for a in articles:
+        m = a.get("match") if isinstance(a.get("match"), dict) else None
+        if m and (a.get("date") or "") >= recent and _team(m.get("home")) and _team(m.get("away")):
+            matches.append((_team(m["home"]), _team(m["away"]), {f'{m.get("home_score")}-{m.get("away_score")}',
+                            f'{m.get("away_score")}-{m.get("home_score")}'}, a["id"]))
     out = []
     for it in items:
         titles = [it["title"]] + [r.get("title", "") for r in it.get("also_reported_by", [])]
+        blob = " " + _team(" ".join(t or "" for t in titles)) + " "
+        scores = {re.sub(r"\s*[-:–]\s*", "-", x) for t in titles for x in re.findall(r"\b\d+\s*[-:–]\s*\d+\b", t or "")}
+        hit = next((mid for h, aw, sc, mid in matches if f" {h} " in blob and f" {aw} " in blob
+                    and (not scores or scores & sc)), None)
+        if hit:
+            log.info("Skipped (same match as our story %s, nothing new): %s", hit, it["title"])
+            continue
         if any(PREVIEW.search(t or "") for t in titles):
             log.info("Skipped (pre-match piece, no previews): %s", it["title"])
             continue
