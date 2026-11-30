@@ -1673,3 +1673,12 @@ def test_studio_template_and_rundown(repo):
     yt = (today / "youtube.txt").read_text()
     assert "https://bangsportdaily.com/en/spurs" in yt and "Draft" not in yt
     assert (today / "lower3.txt").read_text() == "" and "today/story4.jpg" in zipfile.ZipFile(zp).namelist()
+
+
+def test_feed_excerpt_meets_flipboard_minimum():
+    """30 Nov 2026: Flipboard wants item descriptions of at least 300 characters."""
+    from sportnews.site import _feed_excerpt
+    L = {"subheadline": "Short sub.", "body_markdown": "## Head\n\n" + "Word " * 200}
+    d = _feed_excerpt(L)
+    assert 300 <= len(d) <= 421 and d.startswith("Short sub.") and d.endswith("…") and "#" not in d
+    assert _feed_excerpt({"subheadline": "", "body_markdown": "Only a short body."}) == "Only a short body."

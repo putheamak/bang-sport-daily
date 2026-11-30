@@ -77,6 +77,17 @@ def _plain(md: str, n: int = 160) -> str:
     return t[:n] + ("…" if len(t) > n else "")
 
 
+def _feed_excerpt(L: dict, n: int = 420) -> str:
+    """Feed summary: subheadline plus the start of the story, at least 300 characters (Flipboard's RSS guideline,
+    checked 30 Nov 2026), cut at a word."""
+    sub = (L.get("subheadline") or "").strip()
+    t = _plain(L.get("body_markdown", ""), 5000).rstrip("…")
+    text = f"{sub} {t}".strip() if sub else t
+    if len(text) <= n:
+        return text
+    return text[:n].rsplit(" ", 1)[0].rstrip(",;:") + "…"
+
+
 def _base(cfg) -> str:
     from .common import site_url
     return site_url(cfg)
@@ -947,7 +958,7 @@ def _rss(cfg, lang, items):
         note = f'<p><em>{E(UI[lang]["ai"].format(author=byline_name(cfg, a, lang)))}</em></p>'
         out.append(
             f"<item><title>{E(L['headline'])}</title><link>{url}</link><guid isPermaLink=\"true\">{url}</guid>"
-            f"<description>{E(L.get('subheadline') or _plain(L.get('body_markdown', ''), 300))}</description>"
+            f"<description>{E(_feed_excerpt(L))}</description>"
             f"<content:encoded><![CDATA[{body.replace(']]>', ']]&gt;')}{note}<p><a href=\"{url}\">{E(_site_name(cfg, lang))}</a></p>]]></content:encoded>"
             f"<dc:creator>{E(byline_name(cfg, a, lang))}</dc:creator><category>{E(section_name(cfg, sport_key(cfg, a), lang))}</category>"
             f"<pubDate>{format_datetime(datetime.fromisoformat(a.get('published_at') or a['created']))}</pubDate>{media}</item>")
