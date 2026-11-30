@@ -87,6 +87,9 @@ combat_watch:
   always_include: ["kun khmer", "khmer boxing", "bokator", "cambodian fighter", "cambodian boxer", "គុនខ្មែរ"]
 
 daily_plan:
+  max_drafts_24h: 6  # editor, 30 Nov 2026: at most 6 AI-written drafts per Google billing day (starts 15:00 Cambodia
+                     # time; all runs together, trending writes included). Rejected drafts are paid for too.
+                     # Your own inbox stories are not counted.
   news: 2            # best sport stories of the last 24-36h (regionally balanced)
   history: 1         # "On this day in sport" (from Wikipedia's dated list, never from AI memory)
   athlete_story: 1   # life story of a legendary / rising athlete (rotates athletes.yaml, from Wikipedia)

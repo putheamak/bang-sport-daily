@@ -188,6 +188,28 @@ def run_inbox() -> list[dict]:
     return new
 
 
+def ai_drafts_since_billing_day(articles: list[dict], now=None) -> int:
+    """Stories the AI wrote since Google's billing day began (midnight Pacific time = 15:00 Cambodia time in
+    winter, 14:00 in summer), whatever happened to them: a rejected draft is still paid for. One count = one bar
+    on the Gemini usage chart."""
+    from datetime import datetime, timezone
+    from zoneinfo import ZoneInfo
+    pac = ZoneInfo("America/Los_Angeles")
+    now = now or datetime.now(timezone.utc)
+    start = now.astimezone(pac).replace(hour=0, minute=0, second=0, microsecond=0)
+    n = 0
+    for a in articles:
+        if a.get("model") in ("editor", "mock") or not a.get("created"):
+            continue
+        try:
+            t = datetime.fromisoformat(a["created"])
+        except ValueError:
+            continue
+        if (t if t.tzinfo else t.replace(tzinfo=timezone.utc)) >= start:
+            n += 1
+    return n
+
+
 def run_daily(publish_now: bool | None = None, once: bool = False) -> list[dict]:
     """once=True (the scheduled runs): do nothing if today's stories were already written. The daily job is
     scheduled 3 times because GitHub often starts scheduled jobs late, skips them, or a newer job in the same
@@ -205,6 +227,13 @@ def run_daily(publish_now: bool | None = None, once: bool = False) -> list[dict]
 
     from .inbox import import_inbox
     new += import_inbox(cfg, date, state)        # your own articles from inbox/
+    cap = plan.get("max_drafts_24h")             # editor, 30 Nov 2026: 5-6 AI drafts a day; rejected drafts cost too
+    budget = None if not cap else max(0, int(cap) - ai_drafts_since_billing_day(load_articles()))
+    if budget is not None:
+        log.info("AI drafts allowed this run: %d (limit %d per Google billing day, which starts 15:00 Cambodia time)", budget, cap)
+
+    def room() -> bool:
+        return budget is None or sum(1 for a in new if a.get("model") != "editor") < budget
 
     raw_memo = read_text(MEMOS / f"{date}.md")
     musts = must_cover(raw_memo)
@@ -232,6 +261,8 @@ def run_daily(publish_now: bool | None = None, once: bool = False) -> list[dict]
 
     if plan.get("news", 0) and "skip: news" not in memo:
         n_left = max(0, plan["news"] - len(new))
+        if budget is not None:
+            n_left = min(n_left, max(0, budget - sum(1 for a in new if a.get("model") != "editor")))
         items = [i for i in items if i["title"] not in done_titles]
         from .regions import counts, pick_balanced
         bal = counts(load_articles() + new, date, (cfg.get("regions") or {}).get("window_days", 7))
@@ -246,7 +277,7 @@ def run_daily(publish_now: bool | None = None, once: bool = False) -> list[dict]
         from .standards import auto_reject_reasons
         good = 0
         for it in picked:
-            if good >= n_left:
+            if good >= n_left or not room():
                 break
             log.info("Picked [%s %s %.1f · %d outlets] %s", it.get("region"), it.get("sport"), it["score"],
                      1 + len(it.get("also_reported_by", [])), it["title"])
@@ -277,7 +308,7 @@ def run_daily(publish_now: bool | None = None, once: bool = False) -> list[dict]
     done_hist = [a for a in load_articles() if a.get("type") == "history" and a.get("date") == date]
     if do_history and done_hist:
         log.info("History story for %s already written (%s): not repeated", date, done_hist[0]["id"])
-    if do_history and not done_hist and "skip: history" not in memo:
+    if do_history and not done_hist and "skip: history" not in memo and room():
         try:
             focus = next_region(cfg, counts(load_articles() + new, date, win))
             from .factsource import history_context
@@ -292,7 +323,7 @@ def run_daily(publish_now: bool | None = None, once: bool = False) -> list[dict]
             log.error("History article failed: %s", e)
 
     athletes = load_athletes()
-    if do_athlete and athletes and "skip: athlete" not in memo:
+    if do_athlete and athletes and "skip: athlete" not in memo and room():
         idx = state.get("athlete_idx", 0) % len(athletes)
         focus = next_region(cfg, counts(load_articles() + new, date, win))
         order = [(idx + k) % len(athletes) for k in range(len(athletes))]

@@ -1682,3 +1682,16 @@ def test_feed_excerpt_meets_flipboard_minimum():
     d = _feed_excerpt(L)
     assert 300 <= len(d) <= 421 and d.startswith("Short sub.") and d.endswith("…") and "#" not in d
     assert _feed_excerpt({"subheadline": "", "body_markdown": "Only a short body."}) == "Only a short body."
+
+
+def test_ai_draft_limit_counts_the_google_billing_day():
+    from datetime import datetime, timezone
+    from sportnews.pipeline import ai_drafts_since_billing_day
+    now = datetime(2026, 11, 30, 9, 0, tzinfo=timezone.utc)          # 16:00 Cambodia; billing day began 08:00 UTC
+    arts = [
+        {"created": "2026-11-30T15:39:00+07:00", "model": "gemini-3.8-flash", "status": "rejected"},  # counted
+        {"created": "2026-11-30T14:50:00+07:00", "model": "gemini-3.8-flash", "status": "published"}, # day before
+        {"created": "2026-11-29T21:39:00+07:00", "model": "gemini-3.8-flash", "status": "published"}, # day before
+        {"created": "2026-11-30T15:45:00+07:00", "model": "editor", "status": "draft"},               # own story
+    ]
+    assert ai_drafts_since_billing_day(arts, now) == 1
