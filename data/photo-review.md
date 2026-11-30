@@ -4,7 +4,7 @@ Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
-## 📝 DRAFT · Sukant Kadam Clinches Singles Gold and Doubles Silver at Thailand Para Badminton International 2026
+## 📝 DRAFT · Sukant Kadam Wins SL4 Singles Gold and Doubles Silver at Thailand Para Badminton International
 `2026-11-30-news-ddead8` · 2026-11-30
 
 <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Sukant_Kadam_IND_AS7_6216.jpg/1280px-Sukant_Kadam_IND_AS7_6216.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
