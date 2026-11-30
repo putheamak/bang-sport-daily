@@ -58,8 +58,11 @@ def _articles() -> dict:
     return {a["id"]: a for a in load_articles()}
 
 
-def visuals_for(a: dict) -> list[dict]:
-    """Pictures for one story: video-safe photos first (each with its credit), then our own card."""
+def visuals_for(a: dict, line: str = "") -> list[dict]:
+    """Pictures for one story: video-safe photos first (each with its credit), then our own card.
+    With `line` (the bulletin text for the story), a photo is used only if its subject is named in that line:
+    30 Nov 2026, the Kadam segment showed Mariam Bolaji, who is in the story but not in the bulletin line."""
+    from .bulletin import _norm
     from .reels import _local_file, video_safe
     photos, cards = [], []
     for im in a.get("images") or []:
@@ -73,6 +76,9 @@ def visuals_for(a: dict) -> list[dict]:
         else:
             if (im.get("check") or {}).get("verdict") == "wrong":
                 continue
+            subj = _norm(im.get("subject") or "")
+            if line and not (subj and any(w in _norm(line) for w in subj.split() if len(w) >= 4)):
+                continue
             credit = f'Photo: {im.get("artist", "")} · {im.get("license", "")} · Wikimedia Commons'
             photos.append({"path": p, "kind": "photo", "credit": " ".join(credit.split()),
                            "focus": im.get("focus") or [0.5, 0.35]})
@@ -85,7 +91,8 @@ def credits_for(plan: dict) -> list[str]:
     for x in plan["paragraphs"]:
         for i in x.get("ids", []):
             if x["kind"] == "story" and i in arts:
-                out += [v["credit"].replace("Photo: ", "") for v in visuals_for(arts[i]) if v["credit"]]
+                out += [v["credit"].replace("Photo: ", "") for v in visuals_for(arts[i], f'{x.get("key", "")} {x["caption"]}')
+                        if v["credit"]]
     return list(dict.fromkeys(out))
 
 
@@ -366,7 +373,7 @@ def make(sid: str, voice: str, lead_in: float = 1.3) -> Path | None:
             k_story += 1
             story_starts.append(t0)
             a = arts.get(p["ids"][0], {})
-            vis = visuals_for(a) if a else []
+            vis = visuals_for(a, f'{p.get("key", "")} {p["caption"]}') if a else []
             if len(vis) < 2:
                 vis.append({"kind": "graphic", "image": _key_graphic(_sport(cfg, a, "en") if a else "", p.get("key", ""),
                                                                       p.get("headline", ""))})
