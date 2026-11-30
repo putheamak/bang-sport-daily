@@ -24,7 +24,7 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 
 ---
 
-## 📝 DRAFT · China Defeat Hong Kong 8-1 at ITTF Mixed Team World Cup for Third Straight Win
+## 📝 DRAFT · China Beat Hong Kong 8-1 for Third Straight Win at ITTF Mixed Team World Cup
 `2026-11-30-news-aa1a94` · 2026-11-30
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/1/16/Sun_Yingsha.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
