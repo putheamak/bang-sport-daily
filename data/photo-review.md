@@ -4,7 +4,7 @@ Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
-## 📝 DRAFT · Italy Clinch Fourth Consecutive Davis Cup as Musetti and Vavassori Defeat Spain in Bologna
+## 📝 DRAFT · Italy Win Fourth Straight Davis Cup as Musetti and Vavassori Beat Alcaraz and Granollers
 `2026-11-30-news-f4cfe2` · 2026-11-30
 
 <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Andrea_Vavassori_%282025_DC_Open%29_01_%28cropped%29.jpg/1280px-Andrea_Vavassori_%282025_DC_Open%29_01_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
@@ -49,7 +49,7 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 
 ---
 
-## 📝 DRAFT · Lebanon Edge China 101-100 in Overtime Thriller to Seal World Cup Berth
+## 📝 DRAFT · Lebanon Edge China 101-100 in Overtime to Seal World Cup Berth
 `2026-11-30-news-92d26a` · 2026-11-30
 
 <img src="../docs/photos/card-2026-11-30-news-92d26a.png" width="240" align="left" hspace="10">
