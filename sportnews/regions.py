@@ -15,12 +15,14 @@ DEFAULT_TARGETS = {"global": 45, "china": 15, "russia": 15, "sea": 15, "cambodia
 
 _KW = {
     "cambodia": r"cambodia|cambodian|khmer|phnom penh|siem reap|svay rieng|visakha|boeung ket|preah khan reach|"
-                r"angkor tiger|kun khmer|bokator|morodok techo|柬埔寨|金边|камбодж|пномпень",
+                r"angkor tiger|kun khmer|bokator|morodok techo|柬埔寨|金边|камбодж|пномпень|"
+                r"កម្ពុជា|ខ្មែរ|ភ្នំពេញ|សៀមរាប|ស្វាយរៀង|វិសាខា|បឹងកេត|អង្គរ|គុនខ្មែរ|ល្បុក្កតោ|មរតកតេជោ",
     "sea": r"southeast asia|south-east asia|asean|\baff\b|mitsubishi electric cup|sea games|thailand|thai\b|bangkok|"
            r"buriram|vietnam|vietnamese|hanoi|ho chi minh|indonesia|indonesian|jakarta|persib|persija|malaysia|"
            r"malaysian|kuala lumpur|johor darul|philippines|filipino|manila|singapore|singaporean|myanmar|laos|lao\b|"
            r"brunei|timor-leste|muay thai|pacquiao|lee chong wei|ratchanok|"
-           r"东南亚|泰国|越南|印尼|马来西亚|菲律宾|新加坡|юго-восточн|таиланд|вьетнам|индонези|малайзи|филиппин|сингапур",
+           r"东南亚|泰国|越南|印尼|马来西亚|菲律宾|新加坡|юго-восточн|таиланд|вьетнам|индонези|малайзи|филиппин|сингапур|"
+           r"អាស៊ាន|អាស៊ីអាគ្នេយ៍|ស៊ីហ្គេម|ថៃ|វៀតណាម|ឥណ្ឌូណេស៊ី|ម៉ាឡេស៊ី|ហ្វីលីពីន|សិង្ហបុរី|ឡាវ|មីយ៉ាន់ម៉ា",
     "china": r"\bchina\b|chinese|beijing|shanghai|guangzhou|shenzhen|chengdu|wuhan|hangzhou|\bcsl\b|super league china|"
              r"chinese super league|\bcba\b|hong kong|macau|taipei|"
              r"中国|国足|女足|女排|中超|中甲|CBA|全运|省运|北京|上海|广州|深圳|杭州|成都|武汉|香港|台北|"

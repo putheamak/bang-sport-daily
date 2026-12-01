@@ -1,0 +1,25 @@
+name: Feed check
+
+# Tests news feeds (fresh items in the last 72 hours). Read-only: nothing is written or committed, no AI quota used.
+on:
+  workflow_dispatch:
+    inputs:
+      names:
+        description: "Only feeds whose name contains one of these words (space-separated); empty = all feeds"
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  feedcheck:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python -m sportnews feedcheck ${{ inputs.names }}

@@ -29,6 +29,8 @@ def main(argv=None):
     d = sub.add_parser("daily"); d.add_argument("--publish", action="store_true", help="publish immediately")
     d.add_argument("--once", action="store_true", help="skip if today's stories are already written (scheduled runs)")
     sub.add_parser("collect")
+    fc = sub.add_parser("feedcheck", help="test news feeds: fresh items in the last 72 hours (all feeds, or names containing a word)")
+    fc.add_argument("names", nargs="*")
     sub.add_parser("inbox")
     bs = sub.add_parser("bluesky", help="label the Bluesky account as automated (--setup) or post published stories")
     bs.add_argument("ids", nargs="*"); bs.add_argument("--setup", action="store_true")
@@ -104,6 +106,22 @@ def main(argv=None):
         from .pipeline import run_inbox
         for x in run_inbox():
             print(x["id"], "|", x["en"]["headline"])
+    elif a.cmd == "feedcheck":
+        from .collect import parse_feed
+        from .regions import classify
+        bad = 0
+        for f in cfg.get("feeds", []):
+            if a.names and not any(n.lower() in f["name"].lower() for n in a.names):
+                continue
+            items = parse_feed(f, cfg, max_age_hours=72)
+            regs = {}
+            for i in items:
+                r = classify(f"{i['title']} {i['summary']}", i["lang"]); regs[r] = regs.get(r, 0) + 1
+            bad += not items
+            print(f"{'OK ' if items else 'FAIL'} {len(items):3d}  {f['name']}  regions={regs}")
+            for i in items[:3]:
+                print(f"        - [{i.get('sport')}] {i['title'][:100]}")
+        print(f"feeds with no fresh items: {bad}")
     elif a.cmd == "collect":
         from .collect import collect
         for it in collect(cfg):
