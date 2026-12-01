@@ -4,21 +4,6 @@ Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
-## 📝 DRAFT · Sol Campbell Inducted Into Premier League Hall of Fame Following Peer Vote
-`2026-12-01-news-e08740` · 2026-12-01
-
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Sol_Campbell_%2854921202604%29_%28cropped%29.jpg/1280px-Sol_Campbell_%2854921202604%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **Sol Campbell**<br>2025 · CC BY 4.0 · [source](https://commons.wikimedia.org/wiki/File:Sol_Campbell_(54921202604)_(cropped).jpg)<br>AI sees: _portrait of former footballer Sol Campbell_
-<br clear="left">
-
-<img src="https://upload.wikimedia.org/wikipedia/commons/6/6c/Patrick_Vieira_NYCFC_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **Patrick Vieira**<br>2016 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Patrick_Vieira_NYCFC_(cropped).JPG)<br>AI sees: _Patrick Vieira smiling in a suit at a stadium_
-<br clear="left">
-
----
-
 ## 📝 DRAFT · China Beat South Korea 8-1 for Fourth Straight Mixed Team World Cup Win
 `2026-12-01-news-649263` · 2026-12-01
 
@@ -60,6 +45,21 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Thoeun_Theara.jpg/1280px-Thoeun_Theara.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
 
 **3. 🟢 OK**<br>Caption: **Thoeun Theara**<br>2021 · CC BY-SA 2.0 · [source](https://commons.wikimedia.org/wiki/File:Thoeun_Theara.jpg)<br>AI sees: _Cambodian Kun Khmer fighter Thoeun Theara in a boxing ring_
+<br clear="left">
+
+---
+
+## ✅ live · Sol Campbell Inducted Into Premier League Hall of Fame Following Peer Vote
+`2026-12-01-news-e08740` · 2026-12-01
+
+<img src="../docs/photos/c/1c4ca79f79b1be99-640.jpg" width="240" align="left" hspace="10">
+
+**1. 🟢 OK** · cover<br>Caption: **Sol Campbell**<br>2025 · CC BY 4.0 · [source](https://commons.wikimedia.org/wiki/File:Sol_Campbell_(54921202604)_(cropped).jpg)<br>AI sees: _portrait of former footballer Sol Campbell_
+<br clear="left">
+
+<img src="../docs/photos/c/65d786485b3ebea3-640.jpg" width="240" align="left" hspace="10">
+
+**2. 🟢 OK**<br>Caption: **Patrick Vieira**<br>2016 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Patrick_Vieira_NYCFC_(cropped).JPG)<br>AI sees: _Patrick Vieira smiling in a suit at a stadium_
 <br clear="left">
 
 ---

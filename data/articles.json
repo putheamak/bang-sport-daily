@@ -222,7 +222,7 @@
     "date": "2026-12-01",
     "created": "2026-12-01T18:40:17+07:00",
     "type": "news",
-    "status": "draft",
+    "status": "published",
     "model": "gemini-3.8-flash",
     "sport": "football",
     "tags": [
@@ -266,7 +266,16 @@
         "url": "https://www.lbc.co.uk/article/premier-league-sol-campbell-hall-of-fame-5Hjdnqt_2/"
       }
     ],
-    "published_to": [],
+    "published_to": [
+      {
+        "channel": "telegram-en",
+        "at": "2026-12-01T19:36:44+07:00"
+      },
+      {
+        "channel": "telegram-zh",
+        "at": "2026-12-01T19:36:45+07:00"
+      }
+    ],
     "originality": {
       "overlap": 0.0,
       "longest": 0,
@@ -342,7 +351,8 @@
       }
     ],
     "updated_at": "2026-12-01T19:34:49+07:00",
-    "translated_at": "2026-12-01T19:34:49+07:00"
+    "translated_at": "2026-12-01T19:34:49+07:00",
+    "published_at": "2026-12-01T19:36:45+07:00"
   },
   {
     "id": "2026-12-01-news-57c37a",
