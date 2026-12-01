@@ -91,12 +91,17 @@ def parse_feed(feed: dict, cfg: dict, max_age_hours: int = 36, raw: bytes | str 
         text = f"{title} {summary}".lower()
         if not title or any(b in text for b in block):
             continue
+        if len(title.split()) < feed.get("min_words", 0):        # e.g. bare player or page names from a league site
+            continue
+        sport = feed.get("sport") or detect_sport(text, cfg.get("sports", {}))
+        if feed.get("require_sport") and not sport:              # general news sites: keep only real sport stories
+            continue
         items.append({
             "id": short_hash(e.get("link", "") + title),
             "title": title, "summary": summary, "link": e.get("link", ""),
             "source": source, "feed": feed["name"], "lang": feed.get("lang", "en"),
             "published": pub.isoformat() if pub else None,
-            "sport": feed.get("sport") or detect_sport(text, cfg.get("sports", {})),
+            "sport": sport,
         })
         if feed.get("kun_khmer") and KUN_RX.search(f"{title} {summary}"):
             items[-1]["kun"] = True        # Kun Khmer search results that are really about Cambodia / Kun Khmer

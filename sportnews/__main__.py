@@ -110,8 +110,10 @@ def main(argv=None):
         from .collect import parse_feed
         from .regions import classify
         bad = 0
-        for f in cfg.get("feeds", []):
-            if a.names and not any(n.lower() in f["name"].lower() for n in a.names):
+        adhoc = [{"name": n, "url": n, "lang": "km" if "km" in n else "en"} for n in a.names if n.startswith("http")]
+        a.names = [n for n in a.names if not n.startswith("http")]
+        for f in adhoc or cfg.get("feeds", []):
+            if a.names and not adhoc and not any(n.lower() in f["name"].lower() for n in a.names):
                 continue
             items = parse_feed(f, cfg, max_age_hours=72)
             regs = {}
