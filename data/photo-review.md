@@ -19,21 +19,6 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 
 ---
 
-## 📝 DRAFT · Fraser-Pryce and Farah Appointed Ambassadors for Beijing 2027 World Championships
-`2026-12-01-news-57c37a` · 2026-12-01
-
-<img src="https://upload.wikimedia.org/wikipedia/commons/7/71/2023_London_Marathon_-_Sir_Mo_Farah_%282%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **Mo Farah**<br>2023 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:2023_London_Marathon_-_Sir_Mo_Farah_(2)_(cropped).jpg)<br>AI sees: _Sir Mo Farah running in Great Britain kit_
-<br clear="left">
-
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Beijing_China_Beijing-National-Stadium-01.jpg/1280px-Beijing_China_Beijing-National-Stadium-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **Beijing National Stadium**<br>2009 · CC BY-SA 3.0 · [source](https://commons.wikimedia.org/wiki/File:Beijing_China_Beijing-National-Stadium-01.jpg)<br>AI sees: _Beijing National Stadium, also known as the Bird's Nest_
-<br clear="left">
-
----
-
 ## 📝 DRAFT · Lorn Panha's K-1 Shot Leads a Big International Window for Kun Khmer
 `2026-12-01-news-2c3558` · 2026-12-01
 
@@ -50,6 +35,21 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Thoeun_Theara.jpg/1280px-Thoeun_Theara.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
 
 **3. 🟢 OK**<br>Caption: **Thoeun Theara**<br>2021 · CC BY-SA 2.0 · [source](https://commons.wikimedia.org/wiki/File:Thoeun_Theara.jpg)<br>AI sees: _Cambodian Kun Khmer fighter Thoeun Theara in a boxing ring_
+<br clear="left">
+
+---
+
+## ✅ live · Fraser-Pryce and Farah Appointed Ambassadors for Beijing 2027 World Championships
+`2026-12-01-news-57c37a` · 2026-12-01
+
+<img src="../docs/photos/c/7d1f6d992e5967ed.jpg" width="240" align="left" hspace="10">
+
+**1. 🟢 OK** · cover<br>Caption: **Mo Farah**<br>2023 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:2023_London_Marathon_-_Sir_Mo_Farah_(2)_(cropped).jpg)<br>AI sees: _Sir Mo Farah running in Great Britain kit_
+<br clear="left">
+
+<img src="../docs/photos/c/10950ee73cd11d44-640.jpg" width="240" align="left" hspace="10">
+
+**2. 🟢 OK**<br>Caption: **Beijing National Stadium**<br>2009 · CC BY-SA 3.0 · [source](https://commons.wikimedia.org/wiki/File:Beijing_China_Beijing-National-Stadium-01.jpg)<br>AI sees: _Beijing National Stadium, also known as the Bird's Nest_
 <br clear="left">
 
 ---

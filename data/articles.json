@@ -5,7 +5,7 @@
     "date": "2026-12-01",
     "created": "2026-12-01T15:40:19+07:00",
     "type": "news",
-    "status": "draft",
+    "status": "published",
     "model": "gemini-3.8-flash",
     "sport": "athletics",
     "tags": [
@@ -45,7 +45,16 @@
         "url": "https://www.sportfocus.com/newspub/story.cfm?ID=45146"
       }
     ],
-    "published_to": [],
+    "published_to": [
+      {
+        "channel": "telegram-en",
+        "at": "2026-12-01T16:47:15+07:00"
+      },
+      {
+        "channel": "telegram-zh",
+        "at": "2026-12-01T16:47:16+07:00"
+      }
+    ],
     "originality": {
       "overlap": 0.0,
       "longest": 0,
@@ -115,7 +124,8 @@
     ],
     "standards": [],
     "updated_at": "2026-12-01T16:46:06+07:00",
-    "translated_at": "2026-12-01T16:46:06+07:00"
+    "translated_at": "2026-12-01T16:46:06+07:00",
+    "published_at": "2026-12-01T16:47:16+07:00"
   },
   {
     "id": "2026-12-01-news-f98eae",
