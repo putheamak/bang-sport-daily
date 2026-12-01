@@ -257,3 +257,10 @@ talking_points:
   top: 10              # stories per language
   combat: 6            # Combat Watch items (Kun Khmer from any language always added)
   max_per_sport: 3
+
+seo:
+  # Editor, 1 Dec 2026: kept on the site, but out of Google search (meta robots noindex,follow). Reversible: delete
+  # a line and Google indexes the page again at its next crawl (usually days to a few weeks).
+  noindex:
+    zh: [about, author, contact, editorial, privacy, terms]
+    ru: [about, author, contact, editorial, privacy, terms]

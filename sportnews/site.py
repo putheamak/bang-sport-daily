@@ -359,6 +359,12 @@ def _css_ver() -> str:
     return hashlib.sha1((TEMPLATE_DIR / "site.css").read_bytes()).hexdigest()[:8]
 
 
+def _seo_noindex(cfg, path: str) -> bool:
+    """True for a page kept out of Google (seo.noindex in config.yaml), e.g. "zh/contact.html"."""
+    lang, _, name = path.partition("/")
+    return name.removesuffix(".html") in ((cfg.get("seo") or {}).get("noindex") or {}).get(lang, [])
+
+
 def _page(cfg, lang, title, desc, body, alternates: dict[str, str], canonical: str, extra_head: str = "",
           ticker: list | None = None, og_image: str = "", active: str = "", noindex: bool = False) -> str:
     base = _base(cfg)
@@ -366,6 +372,10 @@ def _page(cfg, lang, title, desc, body, alternates: dict[str, str], canonical: s
     if base and "en" in alternates:
         alt += f'<link rel="alternate" hreflang="x-default" href="{base}/{pretty_path(alternates["en"])}">'
     # max-image-preview:large lets Google Discover show our 1200px+ cover photos as large cards
+    # Editor, 1 Dec 2026: pages listed under seo.noindex in config.yaml stay on the site but out of Google (e.g. the
+    # Chinese and Russian about/contact/privacy pages). Reversible: remove them from the list and Google re-indexes.
+    stem = canonical.rsplit("/", 1)[-1].removesuffix(".html")
+    noindex = noindex or stem in ((cfg.get("seo") or {}).get("noindex") or {}).get(lang, [])
     robots = ('\n<meta name="robots" content="noindex,follow">' if noindex
               else '\n<meta name="robots" content="max-image-preview:large">')
     # No Google ads on pages that are mostly other outlets' headlines (AdSense "replicated content" policy):
@@ -1083,7 +1093,8 @@ def build_site(cfg: dict) -> None:
     base = _base(cfg)
     if base:
         (DOCS / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
-                                          + "".join(f"<url><loc>{base}/{pretty_path(u)}</loc></url>" for u in urls) + "</urlset>", encoding="utf-8")
+                                          + "".join(f"<url><loc>{base}/{pretty_path(u)}</loc></url>" for u in urls
+                                                    if not _seo_noindex(cfg, u)) + "</urlset>", encoding="utf-8")
         (DOCS / "news-sitemap.xml").write_text(_news_sitemap(cfg, pub, base), encoding="utf-8")
         (DOCS / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {base}/sitemap.xml\n"
                                          f"Sitemap: {base}/news-sitemap.xml\n")
