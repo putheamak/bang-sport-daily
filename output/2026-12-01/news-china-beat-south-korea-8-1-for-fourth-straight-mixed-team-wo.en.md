@@ -1,41 +1,63 @@
-# China Beat South Korea 8-1 for Fourth Straight Mixed Team World Cup Win
+# Analysis: Why China Keep Winning 8-1 in Chengdu, and Where Their Rivals Can Still Hurt Them
 
-*Wang Chuqin and Sun Yingsha spark the turnaround before Wang Manyu sweeps Shin Yu-bin to seal victory in Chengdu.*
+*Five ties, 40 games won and four lost: three of China's four lost games came in the opening mixed doubles, and none in the women's singles.*
 
 **News** · 2026-12-01
 
-Defending champion China defeated South Korea 8-1 in Group 1 at the 2026 ITTF Mixed Team World Cup on Tuesday, 1 December 2026, at the Chengdu High-Tech Zone Center Gymnasium. The result extended China's winning streak to four ties and kept them at the top of the standings with eight points.
+China's first five ties at the ITTF Mixed Team World Cup in Chengdu ended 8-1, 8-1, 8-1, 8-1 and, on Tuesday night, 8-0 against Great Britain. That is 40 games won and four lost against Brazil, India, Hong Kong, China, South Korea and Great Britain. The scores look identical, but the details show exactly how China win, and the one place their opponents have found any success.
 
-## Mixed Doubles Comeback Sparks the Sweep
+## How the format works
 
-South Korea altered their pairing by fielding Park Gang-hyeon alongside Kim Na-young against China's top combination of Wang Chuqin and Sun Yingsha. The Korean pair took an early 7-2 lead in the opening game with aggressive third-ball attacks. Wang and Sun chipped away at the deficit to claim the frame 14-12, before taking control of the match with identical 11-7 scores in the next two games. The 3-0 sweep handed China an early 3-0 lead under the tournament's 15-game system.
+In this event every match is played over three games, and each game won counts as one point for the team. The first team to reach eight points wins the tie. The mixed doubles is always played first, followed by the men's and women's singles, with the two doubles matches last. Players who appear in the mixed doubles cannot also play singles in the same tie.
 
-## Lin and Wang Close Out the Contest
+In practice, China have never needed the doubles. In all five ties, the mixed doubles and the two singles matches were enough to reach eight.
 
-In men's singles, Lin Shidong confronted 20-year-old Oh Jun-sung. Lin controlled the first two games 11-7 and 11-3 before Oh rallied with heavy topspins to capture the third 11-9. Oh's frame marked South Korea's sole point of the match, pushing China's overall cushion to 5-1.
+## Where the four lost games came from
 
-Wang Manyu stepped onto the court for women's singles against South Korea's Shin Yu-bin, against whom she held an 8-0 career head-to-head record. Wang maintained that supremacy by handling key points with greater composure, closing out an 11-8, 11-8, 11-5 victory. That gave China the eight accumulated games required to conclude the tie without needing men's or women's doubles.
+Our count of the match scores shows a clear pattern:
 
-"The big lead created by my teammates allowed me to play freely," Wang said following the match.
+| Opponent | Score | Game China lost |
+| --- | --- | --- |
+| Brazil | 8-1 | Mixed doubles, Lin Shidong/Kuai Man, second game 11-13 |
+| India | 8-1 | Mixed doubles, Wang Chuqin/Sun Yingsha, third game 10-12 |
+| Hong Kong, China | 8-1 | Mixed doubles, Lin Shidong/Kuai Man, second game 7-11 |
+| South Korea | 8-1 | Men's singles, Lin Shidong against Oh Jun-sung, third game 9-11 |
+| Great Britain | 8-0 | None |
 
-## Identical Scorelines in Chengdu
+Three of the four games China dropped came in the opening mixed doubles. The fourth was a single game in the men's singles. In the women's singles, China have not lost a game.
 
-The 8-1 outcome represents China's fourth consecutive 8-1 scoreline of the opening stage, following identical wins against Brazil, India, and Hong Kong. Through four ties, China have compiled a 32-4 record in games. South Korea dropped to second in Group 1 with seven points (three wins and one loss) after earlier victories against Croatia (8-6), Great Britain (8-1), and Sweden (8-2).
+## Why China keep winning
 
-Twenty nations are competing in Chengdu across two groups, with the top teams advancing to Stage 2. China, seeking a fourth consecutive Guoliang-Sörling Trophy after winning in 2023, 2024, and 2025, return to the arena on Tuesday evening at 19:30 local time to face Great Britain. South Korea meet India in Tuesday's evening session.
+**Depth that survives rotation.** Against Great Britain, China rested Olympic champion Sun Yingsha and gave a debut to the mixed pair Huang Youzheng and Chen Yi, who won their match 3-0. Wang Chuqin and Wang Manyu played only in the doubles slots, which were never reached. A team that can change half its line-up and still win 8-0 has no obvious weak link to target.
+
+**Singles strength on both sides.** Because mixed doubles players cannot also play singles, every team has to split its best players. China can put Wang Chuqin and Sun Yingsha in the mixed doubles and still field Lin Shidong and Wang Manyu in the singles. Few opponents have that second line: when their best pair plays the mixed doubles, their singles players face China's.
+
+**Holding their nerve when behind.** Against South Korea, Wang Chuqin and Sun Yingsha trailed 2-7 in the first game and won it 14-12. Of the three mixed doubles games China lost, none cost them the match: each time they won the other two.
+
+## Where the rivals have been weakest
+
+**The women's singles gap is the widest.** Across five ties, opponents have not taken a single game in the women's singles. South Korea's Shin Yu-bin, one of the best players outside China, lost 11-8, 11-8, 11-5 to Wang Manyu and is now 0-9 in their career meetings.
+
+**Starts they cannot finish.** South Korea led China's top pair 7-2 in the opening game and still lost the match 3-0. Hong Kong, China won a mixed doubles game against Lin and Kuai but then won nothing else. Opponents have won games in bursts, but in five ties none has taken two games in any single match.
+
+## Our observations
+
+- **The mixed doubles is the only open door.** If a team is to trouble China, it has to win the opening mixed doubles by 2-1 or 3-0 and carry that lead into the singles. So far, no team has won more than one game in it.
+- **Lin Shidong and Kuai Man are the pair to watch.** They have dropped a game in both of their outings. China's coaches will have noticed, and whichever pair they pick in the knockout stage will tell us how they read it.
+- **The 8-0 against Great Britain matters more than the score suggests.** It showed that China's reserves can carry a tie on their own, which lets the coaches rest their leaders before the semi-finals.
+- **South Korea remain the most likely threat.** They met China in the 2023 and 2024 finals, both won 8-1 by China, and they came closest to a real lead on Tuesday. But closing the women's singles gap is a bigger task than a single tournament.
+
+China have won the Guoliang-Sörling Trophy every year since the event began in 2023. On the evidence of the first stage, the question in Chengdu is less whether anyone can beat them than whether anyone can take more than one game from them in a match.
 
 ---
 **Sources**
 
-- [South Korea Falls to China's 'Great Wall,' Ending 3-Game Winning Streak at Mixed Team World Cup](https://news.sbs.co.kr/english/article.do?news_id=N1008872774)
-- [乒乓球混团世界杯王楚钦、孙颖莎先拿满3分，中国8-1韩国收获四连胜](https://m.sohu.com/a/1108845430_121218495?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334)
-- [混团世界杯国乒8比1大胜韩国，中国队收获小组赛四连胜](https://m.163.com/dy/article/LD38LEHK053469KC.html?clickfrom=subscribe)
-- [163.com](https://m.163.com/dy/article/LD365FJV0514D3UH.html?clickfrom=subscribe)
-- [ittf.com](https://www.ittf.com/2026/11/29/drama-and-dominance-as-mixed-team-world-cup-chengdu-2026-gets-underway/)
-- [163.com](https://c.m.163.com/news/a/LD327QF60556923K.html?spss=backflow-index-hotlist)
-- [163.com](https://www.163.com/dy/article/LD322KDR05568W0A.html)
-- [cgtn.com](https://news.cgtn.com/news/2026-12-01/China-builds-momentum-in-pursuit-of-4th-ITTF-Mixed-Team-title-in-a-row-1SvToii5U3K/p.html)
-- [ittf.com](https://www.ittf.com/2026/11/28/everything-you-need-to-know-ittf-mixed-team-world-cup-chengdu-2026/)
-- [ittf.com](https://xtresults.ittf.com/teamseventInfo?selectedTab=Overview&eventId=3378)
-- [手机新浪网: 乒乓球混团世界杯王楚钦、孙颖莎先拿满3分，中国8-1韩国收获四连胜](https://news.google.com/rss/articles/CBMickFVX3lxTE9YVURwX2JxeWgyamtlaS00NG8xY1ptOG1nQm5EaGo5Sm42M0U0UkFsN1Fac2QyZ0NlMWlNTmJNUElhNDZ2MVdGTVVpbTV5TFFRWXB0WkRYUWhDcXRMSGNYT0cwdDl6SENGX25KY2FmcFpudw?oc=5)
-- [中国新闻网 体育: 乒乓球混团世界杯：中国8-1韩国 收获四连胜](https://www.chinanews.com.cn/ty/2026/12-01/10740587.shtml)
+- [The Paper: China beat South Korea 8-1 for a fourth straight win (in Chinese)](https://www.thepaper.cn/newsDetail_forward_34600199)
+- [Sina Sports: China beat South Korea 8-1, match scores (in Chinese)](https://www.sina.cn/news/detail/5371324170242467.html)
+- [Sina Sports: China beat Great Britain 8-0, confirmed by Xinhua (in Chinese)](https://k.sina.com.cn/article_7879995911_1d5af3207068037xi1.html)
+- [Sina Sports: Rotation against Great Britain, Huang Youzheng and Chen Yi debut (in Chinese)](https://k.sina.com.cn/article_7879995911_1d5af3207068037xgk.html)
+- [Sina Sports: China's first two ties, the lost mixed doubles games against Brazil and India (in Chinese)](https://k.sina.cn/article_7879995911_1d5af3207068037mow.html)
+- [Sohu: Two 8-1 wins on day one, both lost games in the mixed doubles (in Chinese)](https://www.sohu.com/a/1108171189_122400210)
+- [SBS: South Korea falls to China, ending 3-game winning streak at Mixed Team World Cup](https://news.sbs.co.kr/english/article.do?news_id=N1008872774)
+- [ITTF: Everything you need to know, ITTF Mixed Team World Cup Chengdu 2026](https://www.ittf.com/2026/11/28/everything-you-need-to-know-ittf-mixed-team-world-cup-chengdu-2026/)
+- [ITTF: China make history as first ITTF Mixed Team World Cup champions (2023)](https://www.ittf.com/2023/12/10/china-makes-history-as-first-ever-ittf-mixed-team-world-cup-champions/)
