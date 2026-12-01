@@ -1815,3 +1815,29 @@ def test_same_match_in_a_chinese_headline_is_skipped_before_writing():
     other = {"title": "乒乓球混团世界杯：中国8-0横扫英国", "link": "z2"}
     left = drop_previews_and_repeats([zh, other], ours, "2026-12-01")
     assert [i["link"] for i in left] == ["z2"]
+
+
+def test_ai_repeat_filter_drops_same_topic_in_other_language(monkeypatch):
+    """Editor, 1 Dec 2026: a Chinese headline about our English China 8-1 South Korea story must not be written."""
+    from sportnews import pipeline, llm
+    monkeypatch.setattr(llm, "provider", lambda cfg: "gemini")
+    seen = {}
+    def fake(cfg, system, prompt, search=False, images=None):
+        seen["prompt"] = prompt
+        return '{"repeats": [{"n": 1, "same_as": "China crush South Korea 8-1"}]}', [], "test"
+    monkeypatch.setattr(llm, "generate", fake)
+    arts = [{"id": "a1", "type": "news", "date": "2026-12-01", "status": "published",
+             "en": {"headline": "China crush South Korea 8-1", "subheadline": "Table tennis"}}]
+    picked = [{"title": "中国队8比1韩国队"}, {"title": "Buriram United appoint Bidoglio as head coach"}]
+    out = pipeline.ai_repeat_filter({}, picked, arts, "2026-12-01")
+    assert [i["title"] for i in out] == ["Buriram United appoint Bidoglio as head coach"]
+    assert "China crush South Korea 8-1" in seen["prompt"]
+
+
+def test_ai_repeat_filter_keeps_all_when_check_fails(monkeypatch):
+    from sportnews import pipeline, llm
+    monkeypatch.setattr(llm, "provider", lambda cfg: "gemini")
+    monkeypatch.setattr(llm, "generate", lambda *a, **k: (_ for _ in ()).throw(RuntimeError("quota")))
+    arts = [{"id": "a1", "type": "news", "date": "2026-12-01", "en": {"headline": "X"}}]
+    picked = [{"title": "A"}, {"title": "B"}]
+    assert pipeline.ai_repeat_filter({}, picked, arts, "2026-12-01") == picked

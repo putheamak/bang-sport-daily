@@ -1,6 +1,7 @@
 """Daily run: collect -> rank -> write (EN) -> adapt (ZH/RU) -> save -> export -> review/publish -> website."""
 from __future__ import annotations
 
+import json
 import re
 
 from . import collect as C
@@ -37,6 +38,58 @@ TEAM_ZH = {"china": ("中国",), "south korea": ("韩国",), "korea": ("韩国",
            "germany": ("德国",), "italy": ("意大利",), "spain": ("西班牙",), "australia": ("澳大利亚",),
            "saudi arabia": ("沙特",), "lebanon": ("黎巴嫩",), "iran": ("伊朗",), "qatar": ("卡塔尔",),
            "sweden": ("瑞典",), "croatia": ("克罗地亚",), "chinese taipei": ("中国台北",), "north korea": ("朝鲜",)}
+
+
+def ai_repeat_filter(cfg: dict, picked: list[dict], articles: list[dict], date: str, days: int = 3) -> list[dict]:
+    """Editor's rule (1 Dec 2026): never write a topic we already have. The word checks in drop_previews_and_repeats
+    missed the same match told in another language ("中国队8比1韩国队" after our English China 8-1 South Korea), a
+    paid draft for nothing. So before any story is written, ONE short AI call (no web search, a tiny fraction of a
+    draft's cost) compares today's candidates, in any language, with our stories of the last `days` days (published,
+    drafts and rejected) and drops every candidate about the same event without a real new development.
+    If the check cannot run, the candidates go through unchanged (the word checks still apply)."""
+    from datetime import date as _D
+    from .llm import generate, provider
+    if not picked or provider(cfg) == "mock":
+        return picked
+    try:
+        start = _D.fromordinal(_D.fromisoformat(date).toordinal() - days).isoformat()
+    except ValueError:
+        return picked
+    ours = [a for a in articles if (a.get("date") or "") >= start and a.get("type") == "news"]
+    if not ours:
+        return picked
+    have = "\n".join(f'- {(a.get("en") or {}).get("headline", "")} | {(a.get("en") or {}).get("subheadline", "")}'
+                     for a in ours)
+    cands = "\n".join(f'{n}. ' + " / ".join([it["title"]] + [r.get("title", "") for r in it.get("also_reported_by", [])][:2])
+                      for n, it in enumerate(picked, 1))
+    system = ("You check a sports news site for repeated topics. Headlines may be in English, Chinese, Russian or "
+              "Khmer. Output JSON only.")
+    prompt = ("OUR STORIES (last %d days):\n%s\n\nCANDIDATES:\n%s\n\n" % (days, have, cands) +
+              "Which candidates are about an event or topic we already covered (same match, same result, same "
+              "transfer, same announcement, a reaction to it or another angle on it)? A candidate is NEW only if it "
+              "reports a real new development: a new match or result, a final score after our preview, a decision "
+              "after our report of a hearing, and so on.\n"
+              'Answer as JSON: {"repeats": [{"n": <candidate number>, "same_as": "<our headline>"}]}')
+    try:
+        text, _, _ = generate(cfg, system, prompt)
+        m = re.search(r"\{.*\}", text or "", re.S)
+        reps = (json.loads(m.group(0)) if m else {}).get("repeats") or []
+    except Exception as e:  # noqa: BLE001
+        log.warning("Repeat check (AI) skipped: %s", str(e)[:150])
+        return picked
+    drop = {}
+    for r in reps:
+        try:
+            drop[int(r.get("n"))] = r.get("same_as", "")
+        except (TypeError, ValueError):
+            continue
+    out = []
+    for n, it in enumerate(picked, 1):
+        if n in drop:
+            log.info("Skipped before writing (repeat topic, same as our \"%s\"): %s", drop[n], it["title"])
+        else:
+            out.append(it)
+    return out
 
 
 def drop_previews_and_repeats(items: list[dict], articles: list[dict], date: str, days: int = 7) -> list[dict]:
@@ -337,6 +390,7 @@ def run_daily(publish_now: bool | None = None, once: bool = False) -> list[dict]
         picked = pick_balanced(cfg, items, n_left + spare, bal, plan.get("max_per_sport", 1)) if n_left else []
         from .regions import ensure_asia
         picked = ensure_asia(items, picked, n_left, plan.get("min_asia_news", 1), plan.get("asia_min_share", 0.3))
+        picked = ai_repeat_filter(cfg, picked, load_articles() + new, date)
         from .standards import auto_reject_reasons
         good = 0
         for it in picked:
@@ -351,6 +405,10 @@ def run_daily(publish_now: bool | None = None, once: bool = False) -> list[dict]
                 new.append(art)
                 done_titles.append(it["title"])
                 why = auto_reject_reasons(cfg, art)
+                if any(w.startswith("duplicate") for w in why):
+                    # editor, 1 Dec 2026: a repeated topic means the checks failed; stop writing, don't spend more
+                    log.error("PAUSED: a repeated topic was written (%s). No more news stories this run.", "; ".join(why))
+                    break
                 if why:
                     log.warning("Draft will be auto-rejected (%s); trying the next story", "; ".join(why))
                 else:

@@ -47,6 +47,12 @@ same colour or hook as the night before), the BANG logo stays. Vary the hook and
    suggestion, with a made-up date). Nothing is created until someone clicks "Create event". Tell the editor to
    close it, and never create Facebook events from stories. Events only for real dated happenings (a watch
    party, a fight night), and only when the editor asks.
+   **Drafts and repeats (editor, 1 Dec 2026):** at most 6 AI drafts per Google billing day
+   (`daily_plan.max_drafts_24h`). A topic we already have (last 3 days: published, draft or rejected, in any
+   language, including reactions and other angles on the same event) is never written: word checks first, then one
+   short AI check of all candidates before any draft is paid for (`pipeline.ai_repeat_filter`). If a repeat is still
+   written, news writing PAUSES for the rest of that run (log line "PAUSED") and Claude tells the editor.
+   Regional quota (same day): Global 30, Southeast Asia 30, China 20, Cambodia 20, Russia 0.
 3. Never delete stories, photos, feeds or settings the editor made without being asked. Reject instead of delete.
 4. Report problems honestly, including your own mistakes. Never claim a check passed if you did not run it.
 
