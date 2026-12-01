@@ -120,7 +120,7 @@ sports:
 # Extra score for the biggest events
 boost: ["world cup", "champions league final", "olympics", "nba finals", "grand slam", "wimbledon", "super bowl",
         "ballon d'or", "record", "world record", "世界杯", "奥运", "чемпионат мира", "олимпиад"]
-block: ["betting tips", "odds", "casino", "fantasy picks", "live stream free", "прогноз на матч", "ставки", "博彩",
+block: ["betting tips", ") live score", ") player stats", "odds", "casino", "fantasy picks", "live stream free", "прогноз на матч", "ставки", "博彩",
         # gossip and non-sport (not news for this site)
         "net worth", "how rich", "girlfriend", "boyfriend", "is dating", "are dating", "divorce", "pregnant", "taylor swift",
         "find husband", "find a wife", "tourism", "travel route", "旅游", "消费季", "绯闻", "恋情", "роман с", "развод",
@@ -241,9 +241,9 @@ feeds:
   - {name: "Google News – Cambodianess sport", url: "https://news.google.com/rss/search?q=site%3Acambodianess.com+%28sport+OR+football+OR+boxing+OR+%22Kun+Khmer%22+OR+marathon+OR+athletes%29+when%3A4d&hl=en-US&gl=US&ceid=US:en", lang: en, max_age_hours: 96, require_sport: true}
   - {name: "Google News – Cambodian Premier League", url: "https://news.google.com/rss/search?q=site%3Acpl-cambodia.com+when%3A4d&hl=en-US&gl=US&ceid=US:en", lang: en, max_age_hours: 96, sport: football, min_words: 4}
   - {name: "Google News – Phnom Penh Post sport", url: "https://news.google.com/rss/search?q=site%3Aphnompenhpost.com+%28sport+OR+football+OR+boxing+OR+%22Kun+Khmer%22+OR+athletes%29+when%3A3d&hl=en-US&gl=US&ceid=US:en", lang: en, max_age_hours: 72, require_sport: true}
-  - {name: "DAP News (Khmer)", url: "https://dap-news.com/feed", lang: km, max_age_hours: 72, keep: "កីឡា|បាល់ទាត់|ប្រដាល់|គុនខ្មែរ|ល្បុក្កតោ|ស៊ីហ្គេម|កីឡាករ|កីឡាការិនី|ពានរង្វាន់|មេដាយ|វាយកូនបាល់|បាល់ទះ|បាល់បោះ|រត់ប្រណាំង|ម៉ារ៉ាតុង"}
-  - {name: "Kampuchea Thmey (Khmer)", url: "https://kampucheathmey.com/feed", lang: km, max_age_hours: 72, keep: "កីឡា|បាល់ទាត់|ប្រដាល់|គុនខ្មែរ|ល្បុក្កតោ|ស៊ីហ្គេម|កីឡាករ|កីឡាការិនី|ពានរង្វាន់|មេដាយ|វាយកូនបាល់|បាល់ទះ|បាល់បោះ|រត់ប្រណាំង|ម៉ារ៉ាតុង"}
-  - {name: "KBN News (Khmer)", url: "https://kbn.news/feed", lang: km, max_age_hours: 72, keep: "កីឡា|បាល់ទាត់|ប្រដាល់|គុនខ្មែរ|ល្បុក្កតោ|ស៊ីហ្គេម|កីឡាករ|កីឡាការិនី|ពានរង្វាន់|មេដាយ|វាយកូនបាល់|បាល់ទះ|បាល់បោះ|រត់ប្រណាំង|ម៉ារ៉ាតុង"}
+  - {name: "DAP News (Khmer)", url: "https://dap-news.com/feed", lang: km, max_age_hours: 72, keep: "កីឡា|បាល់ទាត់|ប្រដាល់|គុនខ្មែរ|ល្បុក្កតោ|ស៊ីហ្គេម|កីឡាករ|កីឡាការិនី|មេដាយ|វាយកូនបាល់|បាល់ទះ|បាល់បោះ|រត់ប្រណាំង|ម៉ារ៉ាតុង"}
+  - {name: "Kampuchea Thmey (Khmer)", url: "https://kampucheathmey.com/feed", lang: km, max_age_hours: 72, keep: "កីឡា|បាល់ទាត់|ប្រដាល់|គុនខ្មែរ|ល្បុក្កតោ|ស៊ីហ្គេម|កីឡាករ|កីឡាការិនី|មេដាយ|វាយកូនបាល់|បាល់ទះ|បាល់បោះ|រត់ប្រណាំង|ម៉ារ៉ាតុង"}
+  - {name: "KBN News (Khmer)", url: "https://kbn.news/feed", lang: km, max_age_hours: 72, keep: "កីឡា|បាល់ទាត់|ប្រដាល់|គុនខ្មែរ|ល្បុក្កតោ|ស៊ីហ្គេម|កីឡាករ|កីឡាការិនី|មេដាយ|វាយកូនបាល់|បាល់ទះ|បាល់បោះ|រត់ប្រណាំង|ម៉ារ៉ាតុង"}
   - {name: "ASEAN Football Federation", url: "https://www.aseanfootball.org/v3/feed/", lang: en, max_age_hours: 72, sport: football}
   - {name: "Google News – AFC ASEAN", url: "https://news.google.com/rss/search?q=site%3Athe-afc.com+%28ASEAN+OR+Cambodia+OR+Thailand+OR+Vietnam+OR+Indonesia+OR+Malaysia+OR+Philippines+OR+Singapore%29+when%3A3d&hl=en-US&gl=US&ceid=US:en", lang: en, max_age_hours: 72, keep_region: [sea, cambodia]}
   - {name: "Google News – ESPN ASEAN football", url: "https://news.google.com/rss/search?q=site%3Aespn.com+%28ASEAN+OR+%22Southeast+Asia%22+OR+Cambodia+OR+Thailand+OR+Vietnam+OR+Indonesia+OR+Malaysia+OR+Philippines+OR+Singapore%29+football+when%3A3d&hl=en-US&gl=US&ceid=US:en", lang: en, max_age_hours: 72, keep_region: [sea, cambodia]}
