@@ -165,12 +165,12 @@ standards:
 # ---------- Regional balance (share of all stories over the last 7 days) ----------
 # Each day the system writes from the region furthest behind its target, but only when that region has a
 # good story. Quality first: a weak story is never chosen just to fill a quota.
-regions:
-  global: 45       # Western, Asia and the rest of the world
-  china: 15
-  russia: 15
-  sea: 15          # Southeast Asia (Thailand, Vietnam, Indonesia, Malaysia, Philippines, Singapore, ...)
-  cambodia: 10     # Cambodian clubs, athletes and events, often in an Asian / ASEAN context
+regions:                # editor's quota, 1 Dec 2026
+  global: 30       # Western, Asia and the rest of the world (US + EU)
+  china: 20
+  russia: 0        # retired: Russian no longer drafted for quota
+  sea: 30          # Southeast Asia (Thailand, Vietnam, Indonesia, Malaysia, Philippines, Singapore, ...)
+  cambodia: 20     # Cambodian clubs, athletes and events, often in an Asian / ASEAN context
   window_days: 7
 
 # ---------- News sources (free RSS) ----------
