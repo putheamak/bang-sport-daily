@@ -96,6 +96,12 @@ def parse_feed(feed: dict, cfg: dict, max_age_hours: int = 36, raw: bytes | str 
         sport = feed.get("sport") or detect_sport(text, cfg.get("sports", {}))
         if feed.get("require_sport") and not sport:              # general news sites: keep only real sport stories
             continue
+        if feed.get("keep") and not re.search(feed["keep"], f"{title} {summary}", re.I):   # e.g. Khmer sport words
+            continue
+        if feed.get("keep_region"):                              # regional sources that also carry world news
+            from .regions import classify
+            if classify(f"{title} {summary}", feed.get("lang", "en")) not in feed["keep_region"]:
+                continue
         items.append({
             "id": short_hash(e.get("link", "") + title),
             "title": title, "summary": summary, "link": e.get("link", ""),
