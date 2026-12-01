@@ -1,5 +1,356 @@
 [
   {
+    "id": "2026-12-01-news-57c37a",
+    "slug": "fraser-pryce-and-farah-appointed-ambassadors-for-beijing-202",
+    "date": "2026-12-01",
+    "created": "2026-12-01T15:40:19+07:00",
+    "type": "news",
+    "status": "draft",
+    "model": "gemini-3.8-flash",
+    "sport": "athletics",
+    "tags": [
+      "World Athletics",
+      "World Athletics Championships",
+      "Shelly-Ann Fraser-Pryce",
+      "Mo Farah",
+      "Beijing 2027"
+    ],
+    "athletes": [
+      "Shelly-Ann Fraser-Pryce",
+      "Mo Farah"
+    ],
+    "image_subjects": [
+      "Shelly-Ann Fraser-Pryce",
+      "Mo Farah",
+      "Beijing National Stadium"
+    ],
+    "match": null,
+    "fight": null,
+    "facts_to_verify": [],
+    "sources": [
+      {
+        "title": "Back to the Bird's Nest: Fraser-Pryce and Farah announced as ambassadors for World Athletics Championships Beijing 27",
+        "url": "https://worldathletics.org/competitions/world-athletics-championships/beijing27/news/press-releases/ambassadors-shelly-ann-fraser-pryce-mo-farah"
+      },
+      {
+        "title": "Fraser-Pryce, Farah announced as ambassadors for 2027 Beijing World Athletics Championships",
+        "url": "https://english.news.cn/20261130/fraser-pryce-farah-ambassadors-beijing-2027"
+      },
+      {
+        "title": "www.olympics.com: Shelly-Ann Fraser-Pryce and Mo Farah named ambassadors for World Athletics Championships Beijing 27",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWTNpNzFIR3V0ZksxYndmZVA5U0EzS2lHaVlTZF84d3JWN2phNVVIV1JVTktCRUp5aVFoU3h1S0Q1Y0ZkemozOFJOSkh0Vm1oMGh5M3JNZDk5cHg5V1I2Z2xxejl2TDI0dFV6UVZxSVpmMWVlOTdZT05SV25FejJWcm9CclZYcWs0Vmc0UkFhU3dVQ3BCWnc?oc=5"
+      },
+      {
+        "title": "Sportzhub: Fraser-Pryce and Farah Return to Beijing as World Athletics Championships 2027 Ambassadors",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRkN0MFNQTERmS3E0V0YyM3lZRHBVZFRyZ2RoZUpjRERRRm53OS03bGlHS2tud3dNTE5vdXlISkpIam1KRXlRNk42TVNSWG5IUlZjWVBIZXVOVENfck5KQTNFYzhpZnlFVTB5UVpXR2o3QmtGN0pYMVo2SkZicmgyM0FRRWRxS3Y1cUhGN3VEaEY0SGkwbDN2ZHRybGc1V1R3SXZyUHl6Z3JkV2hwY0tGWXAzSmthR3hnRzhwQXJvVjZuM01YSG1BXw?oc=5"
+      },
+      {
+        "title": "Sports Gazette: St. Mary’s alum Mo Farah appointed ambassador for World Athletics Championships in Beijing",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb0kybVp4aEhxTGs5d0hGVFFzd1JEOEEtc3BtUzU0U3JZOUxDTVRMelU4SE9UdmU5eXFhSi1pVU1Yd3F4SGlhc3k2MUhSbS1wdzc2dHd4Z3pkT2REYjA5TV85dWJXT0FqY1QtVnd5ZDQ1UFViWDFYWGRkb1RGcE41RU5CQmpmeE5PX3NaTTdadGpFREl1MGNlRVdTM0FFWTJXY0k1a3NIak1KUWZTNGlaVUpQd05LV1d0?oc=5"
+      },
+      {
+        "title": "worldathletics.org: Back to the Bird's Nest: Fraser-Pryce and Farah announced as ambassadors for World Athletics Championships Beijing 27",
+        "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPNDhJRWVXek56c3BjWGZNdlRyT1hfZmNNOUd5RFBuZ3Vqa0lLa1U3MjA1ZmZlXy1UX2NjNFFycm9GZU5Wb2xsSUc5NjhZcGN0YlphWEdKRXo0S0lBY0E4UHVRTDRZZUtmTnNkdTg4eV84VFpKYnR1N1AtSFdLQjl6dkFCY0VhdUYzbEdNTUFlUTVBVktEVGJ1andCRDg0RkJSTUVkbWZxYU91YUVlYWNoWldJUzlyRDV5Nm1HM2ZWbHVET3prTExQZWNLdzRBeE8tUWotTmVlenRSY0oyT2w5X2pFLURiN2k3Y2FIQldDdHIzRjA?oc=5"
+      }
+    ],
+    "published_to": [],
+    "originality": {
+      "overlap": 0.0,
+      "longest": 0,
+      "phrases": []
+    },
+    "grounded": true,
+    "en": {
+      "headline": "Fraser-Pryce and Farah Appointed Ambassadors for Beijing 2027 World Championships",
+      "seo_title": "Fraser-Pryce and Mo Farah Named Beijing 2027 Ambassadors",
+      "subheadline": "The Olympic champions return to the Bird's Nest, where both began their Olympic journeys in 2008 and won titles in 2015.",
+      "body_markdown": "World Athletics announced on Monday that Shelly-Ann Fraser-Pryce and Sir Mo Farah will serve as official ambassadors for the 2027 World Athletics Championships in Beijing. The 21st edition of the global track and field showpiece will take place from September 10 to 19, 2027, at Beijing's National Stadium, widely known as the Bird's Nest.\n\n## Returning to the Bird's Nest\n\nThe appointment brings two of modern athletics' defining figures back to the venue where both made their Olympic debuts in August 2008. Fraser-Pryce was 21 years old when she won 100-meter gold in Beijing in 10.78 seconds, becoming the first Caribbean woman to win the Olympic 100m crown. Farah competed in the heats of the 5,000 meters that same summer before returning to the stadium seven years later to capture distance double gold at the 2015 World Championships.\n\nDuring those 2015 championships in Beijing, Fraser-Pryce claimed the women's 100m gold in 10.67 seconds and anchored Jamaica's 4x100m relay team to victory, while Farah won both the 5,000m and 10,000m finals.\n\n\"Beijing will always hold a special place in my heart,\" Fraser-Pryce said in a World Athletics statement. \"It is where my Olympic journey began in 2008, and where I returned years later to celebrate some of my proudest moments on the world stage. To return now as an ambassador, expanding my impact across the sport, is truly a full-circle moment.\"\n\nFarah echoed that sentiment, noting the contrast between his previous high-pressure races and his new role. \"I competed in the Bird's Nest stadium at the Olympic Games in 2008 and the World Championships in 2015, where winning two gold medals was one of the highlights of my career,\" Farah said. \"I hope it will be a lot more relaxing going back there this time as an ambassador for World Athletics.\"\n\n## A Shared Legacy of Dominance\n\nFraser-Pryce and Farah share a combined 16 World Championships gold medals and seven Olympic titles. Across individual World Championships events, both athletes hold identical medal counts: six gold medals and eight total medals.\n\nFraser-Pryce remains the only sprinter in history to win five world titles in the 100 meters, taking gold in Berlin in 2009, Moscow in 2013, Beijing in 2015, Doha in 2019, and Eugene in 2022. She also added the 200m crown in Moscow and four 4x100m relay titles, finishing her competitive career at the 2025 World Championships in Tokyo with 17 career world medals.\n\nFarah completed distance doubles across four consecutive global championships from 2012 through 2016, sweeping the 5,000m and 10,000m at the London 2012 Olympics, Moscow 2013, Beijing 2015, and the Rio 2016 Olympics before concluding his elite track career.",
+      "social_post": "16 world championship golds and seven Olympic titles between them. Shelly-Ann Fraser-Pryce and Mo Farah are heading back to the Bird's Nest as official ambassadors for the 2027 World Athletics Championships in Beijing. Both made their Olympic debuts there in 2008 and won titles in 2015. Which of their legendary Beijing races stands out most in your memory? Share your thoughts below. #WorldAthletics #Beijing2027 #TrackAndField"
+    },
+    "zh": {
+      "headline": "弗雷泽与法拉赫重返鸟巢，出任2027年北京田径世锦赛形象大使",
+      "seo_title": "弗雷泽与法拉赫出任2027北京世锦赛大使",
+      "subheadline": "两位奥运传奇曾于2008年在鸟巢开启奥运生涯，并在2015年斩获佳绩，如今他们将以全新身份重回福地。",
+      "body_markdown": "世界田联于周一正式宣布，短跑名将谢莉-安·弗雷泽-普莱斯（Shelly-Ann Fraser-Pryce）与长跑传奇莫·法拉赫爵士（Sir Mo Farah）将担任2027年北京世界田径锦标赛官方形象大使。第21届田径世锦赛将于2027年9月10日至19日在享有“鸟巢”美誉的北京国家体育场举行。\n\n## 重返福地鸟巢\n\n这项任命让当代田坛最具标志性的两位传奇重返梦开始的地方——2008年8月，两人正是从鸟巢开启了各自的奥运首秀。彼时年仅21岁的弗雷泽以10秒78摘得女子百米桂冠，成为加勒比地区首位赢得奥运百米冠军的女运动员；同一年夏天的法拉赫则止步于男子5000米预赛。7年之后的2015年北京世锦赛，法拉赫重回鸟巢，一举包揽长跑双金。\n\n在那届2015年北京世锦赛上，弗雷泽以10秒67夺得女子100米冠军，并作为最后一棒带领牙买加队夺得女子4×100米接力金牌；法拉赫则在男子5000米和10000米决赛中实现双冠霸业。\n\n“北京在我心中永远占据着特殊的位置，”弗雷泽在世界田联的声明中表示，“这里是我2008年奥运征程起航的地方，数年后我又在这里重温荣耀，迎来了自己在世界舞台上最为自豪的时刻。如今能以大使身份重返这里，进一步扩大我在田径运动中的影响力，这对我而言真正画上了一个圆满的句号。”\n\n法拉赫也深有感触，并谈及了以往紧张激烈的竞技状态与如今大使角色的对比：“我曾以运动员身份在鸟巢参加了2008年奥运会和2015年世锦赛，其中2015年斩获的两枚金牌是我职业生涯的高光时刻之一。我希望这次作为世界田联大使回到那里，心情能够轻松得多。”\n\n## 传奇联袂：统治力铸就丰碑\n\n弗雷泽与法拉赫合计斩获16枚世锦赛金牌和7枚奥运金牌。在世锦赛个人单项层面，两人的奖牌数据完全一致：均获得6枚金牌，总奖牌数各有8枚。\n\n弗雷泽至今仍是田径史上唯一一位五次斩获世锦赛百米冠军的飞人，先后在2009年柏林、2013年莫斯科、2015年北京、2019年多哈和2022年尤金夺金。此外，她还在莫斯科世锦赛赢得女子200米金牌，并手握4枚4×100米接力世锦赛金牌。2025年东京世锦赛后她正式结束竞技生涯，世锦赛奖牌总数定格在17枚。\n\n法拉赫则在2012年至2016年连续四届世界顶级大赛中蝉联长跑双冠王，在2012年伦敦奥运会、2013年莫斯科世锦赛、2015年北京世锦赛以及2016年里约奥运会上横扫男子5000米和10000米金牌，铸就了长跑史上不可磨灭的传奇。",
+      "social_post": "合计16枚世锦赛金牌、7枚奥运冠军头衔！谢莉-安·弗雷泽与莫·法拉赫正式出任2027年北京田径世锦赛官方大使，重返鸟巢福地。两人曾在2008年这里开启奥运生涯，又在2015年世锦赛双双折桂。在你的记忆中，他们在北京留下的哪场经典对决最让你难忘？欢迎在评论区畅聊！#世界田联 #2027北京世锦赛 #田径 #鸟巢"
+    },
+    "region": "china",
+    "images": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/2023_London_Marathon_-_Sir_Mo_Farah_%282%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File:2023_London_Marathon_-_Sir_Mo_Farah_(2)_(cropped).jpg",
+        "artist": "Katie Chan",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "2023 TCS London Marathon - Elite men race - Sir Mo Farah (9)",
+        "width": 1200,
+        "height": 1595,
+        "year": 2023,
+        "subject": "Mo Farah",
+        "asked": "Mo Farah",
+        "page_title": "Mo Farah",
+        "check": {
+          "v": 2,
+          "key": "https://commons.wikimedia.org/wiki/file:2023_london_marathon_-_sir_mo_farah_(2)_(cropped).jpg|Mo Farah",
+          "verdict": "ok",
+          "flags": [],
+          "shows": "Sir Mo Farah running in Great Britain kit",
+          "reason": "The photo clearly shows British distance runner Mo Farah running in team kit.",
+          "by": "ai"
+        }
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Beijing_China_Beijing-National-Stadium-01.jpg/1280px-Beijing_China_Beijing-National-Stadium-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Beijing_China_Beijing-National-Stadium-01.jpg",
+        "artist": "CEphoto, Uwe Aranas",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "description": "Beijing, China: National Stadium, also known als \"birds nest\"",
+        "width": 1200,
+        "height": 542,
+        "year": 2009,
+        "subject": "Beijing National Stadium",
+        "asked": "Beijing National Stadium",
+        "page_title": "Beijing National Stadium",
+        "check": {
+          "v": 2,
+          "key": "https://commons.wikimedia.org/wiki/file:beijing_china_beijing-national-stadium-01.jpg|Beijing National Stadium",
+          "verdict": "ok",
+          "flags": [],
+          "shows": "Beijing National Stadium, also known as the Bird's Nest",
+          "reason": "The photo clearly shows the iconic architecture of Beijing National Stadium, perfectly matching the caption.",
+          "by": "ai"
+        }
+      }
+    ],
+    "standards": []
+  },
+  {
+    "id": "2026-12-01-news-f98eae",
+    "slug": "russian-football-union-delivers-gear-to-1-000-new-schools-in",
+    "date": "2026-12-01",
+    "created": "2026-12-01T15:39:26+07:00",
+    "type": "news",
+    "status": "draft",
+    "model": "gemini-3.8-flash",
+    "sport": "football",
+    "tags": [
+      "Russian Football Union",
+      "Football at School",
+      "Grassroots Football",
+      "Youth Development",
+      "Women's Football"
+    ],
+    "athletes": [],
+    "image_subjects": [
+      "Russian Football Union",
+      "Grassroots football",
+      "Physical education"
+    ],
+    "match": null,
+    "fight": null,
+    "facts_to_verify": [],
+    "sources": [
+      {
+        "title": "Пять школ Адыгеи получат футбольный инвентарь от Российского футбольного союза",
+        "url": "https://mirkrasnogvardeiskoe.ru/news/pyat-shkol-adygei-poluchat-futbolnyy-inventar-ot-rossiyskogo-futbolnogo-soyuza"
+      },
+      {
+        "title": "Семь тысяч российских школ присоединились к проекту «Футбол в школе»",
+        "url": "https://www.menobr.ru/news/67035-sem-tysyach-rossiyskih-shkol-prisoedinilis-k-proektu-futbol-v-shkole"
+      },
+      {
+        "title": "10 школ Алтайского края получили футбольный инвентарь от РФС",
+        "url": "https://katun24.ru/news/792618"
+      },
+      {
+        "title": "Шесть школ Тувы получат инвентарь в рамках проекта РФС «Футбол в школе»",
+        "url": "https://tmgnews.ru/sport/shest-shkol-tuvy-poluchat-inventar-v-ramkah-proekta-rfs-futbol-v-shkole/"
+      },
+      {
+        "title": "kr-drugba.ru",
+        "url": "https://kr-drugba.ru/2026/12/01/%D0%BF%D1%8F%D1%82%D1%8C-%D1%88%D0%BA%D0%BE%D0%BB-%D0%B0%D0%B4%D1%8B%D0%B3%D0%B5%D0%B8-%D0%BF%D0%BE%D0%BB%D1%83%D1%87%D0%B0%D1%82-%D1%84%D1%83%D1%82%D0%B1%D0%BE%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9-%D0%B8/"
+      },
+      {
+        "title": "nta-pfo.ru",
+        "url": "https://nta-pfo.ru/news/sport/2026/news_750540/"
+      },
+      {
+        "title": "menobr.ru",
+        "url": "https://www.menobr.ru/news/76311-sem-tysyach-rossiyskih-shkol-prisoedinilis-k-proektu-futbol-v-shkole"
+      },
+      {
+        "title": "75.ru",
+        "url": "https://75.ru/news/463341"
+      },
+      {
+        "title": "kbrria.ru",
+        "url": "https://kbrria.ru/obshchestvo/28shkolKabardinoBalkariiprisoediniliskproektuRFSFutbolvshkole"
+      },
+      {
+        "title": "barnaul-altai.ru",
+        "url": "https://barnaul-altai.ru/2026/12/01/357657-10-shkol-altajskogo-kraya-poluchili-futbolnyj-inventar-ot-rfs.html"
+      },
+      {
+        "title": "vk.ru",
+        "url": "https://m.vk.ru/wall-56995888_1702307"
+      },
+      {
+        "title": "vk.ru",
+        "url": "https://m.vk.ru/wall-70475386_52344"
+      },
+      {
+        "title": "cheltoday.ru",
+        "url": "https://cheltoday.ru/articles/sobytiya/krupneyshiy-sportivnyy-proekt-rossii-okhvatil-eshche-vosem-shkol-yuzhnogo-urala/"
+      },
+      {
+        "title": "xn--80aec1d.xn--p1ai",
+        "url": "https://xn--80aec1d.xn--p1ai/2026/12/01/6b0e6e1bdae2cc0ddd06cff9.html"
+      },
+      {
+        "title": "xn--80adtqegosnyo.xn--p1ai",
+        "url": "https://xn--80adtqegosnyo.xn--p1ai/archives/97998"
+      },
+      {
+        "title": "gosuslugi.ru",
+        "url": "https://sh2-luzino-r52.gosweb.gosuslugi.ru/netcat_files/222/4338/1_O_proekte_Futbol_v_shkole_sent_2026.pdf"
+      },
+      {
+        "title": "Буряад Үнэн: 25 школ Республики Бурятия получат инвентарь проекта РФС «Футбол в школе»",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUS1XVVpnZGh4Q2FMMHE1WDRUM2QxcHpiS2tmVEhmWHpDUFVLd1Z4aktWdzBpNXlkaE80R1U2aG51b1NVRG1NLWhKYXI3TnFadWRsYkdVaHVPZlcxdGMyLWpwck83V0RIX1Bid0kwR2g5V01DQ1AtQmhXMnNjNmRoZmUyR1MzZ3VyRkdPbGtmWF9Gam9TTGhnTV9TdndFV3NKUXJ2T1BDVWNhMmwyZ1FjNHlVSGI?oc=5"
+      },
+      {
+        "title": "РИА «ТОП68: Шесть школ Тамбовской области получат инвентарь проекта РФС «Футбол в школе»",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOV9rMjJWdjVuLXhBM3UxNmZTU2tHWVk0YlUyekU3NG5iMDR1NFA1RU1MVmo4bTRrdHRvSFcxX0o1c2tXZ25WTTZMRGhRVElRUTc3OTlZd1pkam1VdUt0NHNaNE1SMFB4ZnVWMkdGbml5NlhKWURaVDUzeEU2emdaWVp1VUxISXlEaE9KY2JlX0pxNXBWSC1pbW5ueExobnVHNm9kQkhfRTdtVVFBWjFRcklIdm4wT0R3WllIUDZIdw?oc=5"
+      },
+      {
+        "title": "Марийская правда: В Марий Эл Карлыганская школа получит инвентарь проекта РФС «Футбол в школе»",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQb3hBM3pQUWZCVHFuMnAyVG80ekRxeU9SWDF0WERDTFJGbmxSUUN5V2xsWjNiWGJKZzRFRGhKMVhMYzhjeEVfZ3UwUnFTMU1vbmZqdFRIWFFzRkFIZUMzUkpRYXd5ZHJ3UndIejZ3TVIwT2VOZkZxVTlRLUhqd1N4eDRYZHpVeEpnWnlmRUd2ZF9JcUh1aE9FempRTmVYVTNZcnk1UDNzNFFGeWZfZ0hBT0tpdFQ2Zw?oc=5"
+      },
+      {
+        "title": "Сахалин-Курилы: Четыре школы Сахалинской области получат инвентарь проекта РФС «Футбол в школе",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWHA3YVRRYnRZT0FQeHhpdl9rWFVqcVc0NGVPX0U5RE51c2hBR0ZaVFh0UHRscG9ENHhJVWNoMjAtd0thOE5GN0hJU3lseTk1SUgtdHItdU55MkMwMmVpVzdaLVd1VklFa1pXWnA5TWlkZk9uWF9MLVRGRnVFQnI0MUNlSVVONXVBdmQ2NHBXWnVwWXZsY3ktcGdiYzFaWUZjUzZVZkJiT09OenhUT1dta0t2VTZCOUpjNkt1eVl0OWJpdEJI?oc=5"
+      },
+      {
+        "title": "Катунь 24: 10 школ Алтайского края получили инвентарь проекта РФС «Футбол в школе»",
+        "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBxRzQ1TmZaTnpEM0NlQnIteElOenF6Qk94R3Jpd3RTX3Z3TjJSaUxpSVJLVERRTkRlT2xfaTNVRl8za1BB?oc=5"
+      },
+      {
+        "title": "VladNews: Девять школ Приморского края получат инвентарь проекта РФС «Футбол в школе»",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBjb2RzazY4RGZqOUVJOWQ0R2NEdGE4elo3T2VYT0xVV2VsanRseDhRdkJGLU9nc01mM3A2LXpobVhGSWY5Y2liWDFvakdCZjhLcTBCYkVFWk1kbE4zQzJj0gFkQVVfeXFMTVJ1U0t4SUt4QThSb0VTdEE3QXE2UFhwejN0Y1poQTJwNjNmbGgzUFQ0S2JLZnZoeTBXSjRUNVNqTDJSdVVQOS1wWkN0dG0zOHdLREpmd2tNVUthYmVsWmQzY3dSYg?oc=5"
+      },
+      {
+        "title": "Улправда: 22 школы Ульяновской области получат инвентарь по проекту «Футбол в школе»",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMFBBNnVpODUzSmhfVlJpbktyOWxnZ0lreVlYNGJnTV9BaDlmT1VCZ0FlME5wdVRKV0RfendXa3pjaWdDTmhXT3pEd21XOXVEbVlWQ0hmb1B4U1lYdHo2RjVzVVQ5ZlQ3UDB5Nk1XSGMtbUZVNjU1a3N6UHg3dWttVWtFRFp4SlB4RVVpUXNlS0xmaUlZNXgwWXJLMW1EaFJOY1M1RmlqSk4?oc=5"
+      },
+      {
+        "title": "Тува Медиа Групп: Шесть школ Республики Тыва получат инвентарь проекта РФС «Футбол в школе». Новости от 01.12.2026 г. | AMP",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdEtBWTNMaGk0T2pQSGdPSS04YzN6QjhvNWtqM3ZoTVhxMDFScm5ZX2JqTHR6TXVoeXEyZXJPajl2N0Fnb3psN1hSMXR6V05fUHFoRkcwU2ZWNEdUNEswT0E1ZEdsa0JNekhoLWRMbkxmNHNSc3ItTGNBUkkzYjBhdENpYTU2dnlROGRWdHljSW0xdG9ZU0ljcmxjdUhrUXQ2MTNONTFHOXE?oc=5"
+      },
+      {
+        "title": "Улус Медиа | Новости Якутии: 18 школ Якутии получат инвентарь проекта «Футбол в школе»",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVEZnQ3l3QUpiSTZ3SlRQMlF2VnJTejJOOFc2NThHdGFCOHRnYWJ5d1luc0dhVFdxT21KdFNPakxCVGJZQXpiejFFNGFlX2N4ZWZWU1ZiUkdFSVpqcEtybzNxLWVXaUtiaHQzb1ozU25taGZzM0NWdGZwdl9FZERONG1Sem9ZdVNVRzZLcGUwRk9HTXM?oc=5"
+      },
+      {
+        "title": "Kolyma.ru: Три школы Магаданской области получат инвентарь проекта РФС «Футбол в школе»",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQmgtQXROQW8yS1gxbU9xdnMyMVJSdkl0YTNRaGk5R1BKYTlxaHNKNnBkVHNSbTRaTElVN1h3N01sNWZlcFFvdTRwd2JZOHlQWmNRTEQ3MkRYNFlqcEtENHJoWExxOVRwZkVLUkk4NGJzVHJMNG9WMVhHZ19xT29mVVNubUpjV25QNk9LaDF4WTlvQW5RRzBKalpuRUliRzg5NWZjcF9ENFFnNEJwYU1KNU40YVk5d1lP?oc=5"
+      },
+      {
+        "title": "Курская правда: 13 школ Курской области получат инвентарь проекта РФС «Футбол в школе»",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVENjMHExZklmM0NMVFQ1cjRhbEVNZWI1cGlqMklTc2NHTndMczhIMzF6OXNiRjRCR3ZKZGRlamRsN2haenF0N29MTGR1M0JwX3VwdlpYMndtblB3c1VxVXBrMjZQd01OT2c0UmFoNFFvY2Zjb0djQlVEYkZUUzN5Z2dJZ1R6eUUzNWp5U1JKYmRRWGNoaV9GdjVJYURSWVF6Yk1Z?oc=5"
+      }
+    ],
+    "published_to": [],
+    "originality": {
+      "overlap": 0.0,
+      "longest": 0,
+      "phrases": []
+    },
+    "grounded": true,
+    "en": {
+      "headline": "Russian Football Union Delivers Gear to 1,000 New Schools in Grassroots Push",
+      "seo_title": "RFU Expands Football at School Project to 7,000 Schools",
+      "subheadline": "Over 800,000 items distributed nationwide as participation reaches 2.5 million children across 83 regions.",
+      "body_markdown": "The Russian Football Union (RFU) commenced regional rollouts of specialized sports equipment on Tuesday, December 1, 2026, supplying 1,000 newly joined schools under its nationwide \"Football at School\" project. The program, conducted in partnership with the Russian Ministry of Education and Ministry of Sport and backed by the Russian Sports Fund, expanded its total footprint to 7,000 educational institutions for the 2026–27 academic year.\n\nEach participating school receives an equipment inventory designed to ensure that every pupil handles a ball individually during physical education classes. Standard kits include at least 30 full-size footballs, bibs, training cones, and specialized portable mini-goals. Tuesday's shipments reached regions across Siberia and the Russian Far East, including 25 schools in the Republic of Buryatia, 18 in Yakutia, 10 in Altai Krai, nine in Primorsky Krai, seven in Zabaykalsky Krai, six in Tyva, four in Sakhalin Oblast, and three in Magadan Oblast. Additional allocations were confirmed for European and Ural districts, including 22 schools in Ulyanovsk Oblast, 13 in Kursk Oblast, eight in Chelyabinsk Oblast, and six in Tambov Oblast.\n\n## Rapid Expansion from 2021 Pilot\n\nThe project originally launched in the 2021–22 school year with a pilot cohort of 150 schools across eight regions, engaging roughly 30,000 students. By the 2025–26 academic year, nationwide enrollment surged to 2.56 million schoolchildren, including 1.23 million girls. \n\nCumulative distributions have now crossed 800,000 units of sports gear since inception. That aggregate figure includes more than 342,000 footballs, 290,000 bibs, and 21,500 mini-goals delivered directly to primary and secondary school gymnasiums.\n\n## Retention and Preschool Pipelines\n\nBeyond PE curriculum integration, the RFU supplies methodological literature and coaching instruction for physical education teachers. RFU monitoring data shows that roughly 10 percent of children introduced to football in mandatory classes subsequently enroll in extracurricular school sports sections. Those players feed into competitive structures such as the \"Leather Ball – School Football League\", where nearly 500,000 participants competed in municipal and regional futsal divisions during the previous season.\n\nThe initiative has also extended into early childhood education. A complementary preschool program, which began in September 2024 with 50 kindergartens, now encompasses 950 preschool institutions across 61 regions for 2026–27. Each kindergarten receives 20 lightweight balls, soft goals, and marking cones, establishing an uninterrupted developmental pathway before children enter primary school.",
+      "social_post": "800,000 pieces of equipment and 2.5 million children: the Russian Football Union began rolling out gear to 1,000 new schools on December 1, taking the \"Football at School\" project to 7,000 campuses nationwide. From Buryatia and Yakutia to Sakhalin, every school receives 30 balls and mini-goals to put a ball at every child's feet. With 1.23 million girls participating and 10% moving into competitive teams, can school-based curricula build a lasting football foundation? Share your perspective below."
+    },
+    "zh": {
+      "headline": "深耕基层青训！俄罗斯足协向千所新加入学校配发专业足球器材",
+      "seo_title": "俄罗斯足协扩展足球进校园：覆盖达7000所学校",
+      "subheadline": "全俄累计下发超80万件装备，项目覆盖83个地区、惠及逾250万名中小学生。",
+      "body_markdown": "2026年12月1日星期二，俄罗斯足球总会（RFU）正式在全俄各地区启动新一轮专业体育装备配发工作，为全国“足球进校园”（Football at School）项目旗下新加入的1000所学校提供物资保障。该项目由俄罗斯足协携手俄罗斯教育部、俄罗斯体育部共同推进，并得到俄罗斯体育基金会的资金支持；在2026–27学年，其整体覆盖范围已扩大至7000所教育机构。\n\n每所参与学校领到的标准化装备清单均经过专门设计，旨在确保每名学生在体育课上都能做到“一人一球”。标准套件至少包含30颗标准比赛用球、分队背心、训练标志碟，以及专用便携式便携小球门。周二发出的首批物资已陆续运抵西伯利亚与远东多地，其中包括布里亚特共和国的25所学校、萨哈（雅库特）共和国18所、阿尔泰边疆区10所、滨海边疆区9所、外贝加尔边疆区7所、图瓦共和国6所、萨哈林州4所，以及马加丹州3所。欧洲部分与乌拉尔地区的配发工作也已同步敲定，涵盖乌里扬诺夫斯克州的22所学校、库尔斯克州13所、车里雅宾斯克州8所和坦波夫州6所。\n\n## 从2021年试点到跨越式发展\n\n该倡议最早于2021–22学年破土起步，当时仅在8个地区的150所学校开展试点，涉及学生约3万人。而到了2025–26学年，全俄在籍参与的中小学生规模已井喷至256万人，其中包括123万名女学生。\n\n自项目创设以来，全俄累计派发的体育装备总数已突破80万件大关。这一庞大数字的背后，是直接送达各中小学体育馆的逾34.2万颗足球、29万件训练背心以及2.15万座便携式小球门。\n\n## 人才留存与学前苗子梯队\n\n除了将足球融入正规体育教学大纲，俄罗斯足协还为一线体育教师源源不断地提供教学法文献与专业教练指导。足协的追踪监测数据显示，在必修体育课中接触并爱上足球的孩子里，约有10%随后会报名参加校内课外足球社团。这批小球员随后将输送至各类正规赛事平台，例如历史悠久的“皮球杯”（Leather Ball）学校足球联赛——仅在刚刚过去的一个赛季，就有近50万名青少年参与了该赛事的市级和地区级室内五人制分区赛。\n\n与此同时，该项目还将触角进一步延伸至幼儿学前教育。作为配套试点的学前足球计划始于2024年9月，当时仅覆盖50所幼儿园；而到了2026–27学年，该计划已扩展至61个地区的950所幼教机构。每所幼儿园均获赠20颗轻量儿童足球、安全软质球门和标志锥，力求在孩子们迈进小学校门之前，便打通一条无缝衔接的足球启蒙通道。",
+      "social_post": "80万件专业装备、250余万名孩子参与：12月1日，俄罗斯足协正式向1000所新加入学校发放体育物资，“足球进校园”项目版图由此扩展至全俄7000所中小学！从布里亚特、雅库特到萨哈林，每所学校均配发30颗足球和小球门，力争让每个孩子脚下都有球。随着123万女足小将参与、10%的学生进一步走向校队竞赛，扎根基础教育真能构筑足球强国的长远基石吗？欢迎在评论区聊聊你的看法！⚽🇷🇺 #俄罗斯足球 #校园足球 #青训基础 #体育教育"
+    },
+    "region": "global",
+    "images": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/FABD_House_2_June_2023_01.jpg/1280px-FABD_House_2_June_2023_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:FABD_House_2_June_2023_01.jpg",
+        "artist": "Pangalau",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "FABD House on 2 June 2023.",
+        "width": 1200,
+        "height": 800,
+        "year": 2023,
+        "subject": "Football Association of Brunei Darussalam",
+        "asked": "Grassroots football",
+        "page_title": "Football Association of Brunei Darussalam",
+        "check": {
+          "v": 2,
+          "key": "https://commons.wikimedia.org/wiki/file:fabd_house_2_june_2023_01.jpg|Football Association of Brunei Darussalam",
+          "verdict": "wrong",
+          "flags": [
+            "asked for 'Grassroots football' but the photo comes from the page 'Football Association of Brunei Darussalam'"
+          ],
+          "shows": "FABD House building, headquarters of the Football Association of Brunei Darussalam",
+          "reason": "The photo clearly shows FABD House with signage confirming the headquarters of the Football Association of Brunei Darussalam.",
+          "by": "ai"
+        }
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Calhan_Colorado_High_School_Physical_Education_equipment_by_David_Shankbone.jpg/1280px-Calhan_Colorado_High_School_Physical_Education_equipment_by_David_Shankbone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Calhan_Colorado_High_School_Physical_Education_equipment_by_David_Shankbone.jpg",
+        "artist": "David Shankbone",
+        "license": "CC BY-SA 3.0",
+        "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "description": "Calhan, Colorado high school physical education equipment.",
+        "width": 1200,
+        "height": 900,
+        "year": 2008,
+        "subject": "Physical education",
+        "asked": "Physical education",
+        "page_title": "Physical education",
+        "check": {
+          "v": 2,
+          "key": "https://commons.wikimedia.org/wiki/file:calhan_colorado_high_school_physical_education_equipment_by_david_shankbone.jpg|Physical education",
+          "verdict": "ok",
+          "flags": [],
+          "shows": "school storage room filled with various physical education sports equipment",
+          "reason": "The photo accurately depicts physical education equipment in a school storage room, matching the caption.",
+          "by": "ai"
+        }
+      }
+    ],
+    "standards": [
+      {
+        "level": "BLOCK",
+        "area": "photos",
+        "msg": "Photo 1 (cover) captioned 'Football Association of Brunei Darussalam' looks WRONG (shows FABD House building, headquarters of the Football Association of Brunei Darussalam; asked for 'Grassroots football' but the photo comes from the page 'Football Association of Brunei Darussalam'; The photo clearly s). Replace or remove it in photos.yaml — see data/photo-review.md"
+      },
+      {
+        "level": "BLOCK",
+        "area": "photos",
+        "msg": "Only 1 picture(s). Rule: at least 2 relevant pictures (people in the story, venue, match card). Add free photos in photos.yaml, or use publish-anyway if no free photo exists"
+      },
+      {
+        "level": "WARN",
+        "area": "sources",
+        "msg": "No major or official outlet among the sources (e.g. BBC, Reuters, AP, ESPN, the Guardian, FIFA/UEFA/AFC, the club or federation)"
+      }
+    ]
+  },
+  {
     "id": "2026-12-01-news-2c3558",
     "slug": "lorn-panha-s-k-1-shot-leads-a-big-international-window-for-k",
     "date": "2026-12-01",
