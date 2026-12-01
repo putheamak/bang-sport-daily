@@ -22,7 +22,7 @@ The match scores show a clear pattern:
 | India | 8-1 | Mixed doubles, Wang Chuqin/Sun Yingsha, third game 10-12 |
 | Hong Kong, China | 8-1 | Mixed doubles, Lin Shidong/Kuai Man, second game 7-11 |
 | South Korea | 8-1 | Men's singles, Lin Shidong against Oh Jun-sung, third game 9-11 |
-| Great Britain | 8-0 | None |
+| Great Britain | 8-0 | No game lost (a clean sweep) |
 
 Three of the four games China dropped came in the opening mixed doubles. The fourth was a single game in the men's singles. In the women's singles, China have not lost a game.
 
