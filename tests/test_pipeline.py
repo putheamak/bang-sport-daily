@@ -1805,3 +1805,13 @@ def test_story_noindex_list_and_14_day_rule():
     assert not article_noindex(cfg, dict(old, id="a", published_at="2026-12-15T10:00:00+07:00"), now)  # 5 days
     assert not article_noindex(cfg, dict(old, id="a", published_at="2026-11-12T10:00:00+07:00"), now)  # before rule
     assert not article_noindex(cfg, dict(old, id="a", type="athlete_story"), now)
+
+
+def test_same_match_in_a_chinese_headline_is_skipped_before_writing():
+    from sportnews.pipeline import drop_previews_and_repeats
+    ours = [{"id": "tt", "date": "2026-12-01", "status": "published", "en": {"headline": "China beat South Korea 8-1"},
+             "match": {"home": "China", "away": "South Korea", "home_score": 8, "away_score": 1}}]
+    zh = {"title": "乒乓球混团世界杯：中国队8比1战胜韩国队，收获4连胜", "link": "z1"}
+    other = {"title": "乒乓球混团世界杯：中国8-0横扫英国", "link": "z2"}
+    left = drop_previews_and_repeats([zh, other], ours, "2026-12-01")
+    assert [i["link"] for i in left] == ["z2"]

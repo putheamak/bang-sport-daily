@@ -27,6 +27,18 @@ LIVE = re.compile(
     r"第\d{1,3}分钟|上半场战报)", re.I)
 
 
+# Chinese names of national teams, so a Chinese headline about a match we already covered is caught before writing
+# (1 Dec 2026: "中国队8比1战胜韩国队" was written again after our China 8-1 South Korea story).
+TEAM_ZH = {"china": ("中国",), "south korea": ("韩国",), "korea": ("韩国",), "japan": ("日本",), "great britain": ("英国",),
+           "england": ("英格兰",), "united states": ("美国",), "usa": ("美国",), "brazil": ("巴西",), "india": ("印度",),
+           "hong kong": ("中国香港", "香港"), "hong kong, china": ("中国香港", "香港"), "thailand": ("泰国",),
+           "vietnam": ("越南",), "malaysia": ("马来西亚",), "singapore": ("新加坡",), "indonesia": ("印度尼西亚", "印尼"),
+           "philippines": ("菲律宾",), "cambodia": ("柬埔寨",), "russia": ("俄罗斯",), "france": ("法国",),
+           "germany": ("德国",), "italy": ("意大利",), "spain": ("西班牙",), "australia": ("澳大利亚",),
+           "saudi arabia": ("沙特",), "lebanon": ("黎巴嫩",), "iran": ("伊朗",), "qatar": ("卡塔尔",),
+           "sweden": ("瑞典",), "croatia": ("克罗地亚",), "chinese taipei": ("中国台北",), "north korea": ("朝鲜",)}
+
+
 def drop_previews_and_repeats(items: list[dict], articles: list[dict], date: str, days: int = 7) -> list[dict]:
     """Remove pre-match items and stories we already have (published, drafted, rejected or written by hand in the
     last `days` days), comparing the item's headline(s) with our headlines and the titles of the sources we used."""
@@ -67,10 +79,13 @@ def drop_previews_and_repeats(items: list[dict], articles: list[dict], date: str
     out = []
     for it in items:
         titles = [it["title"]] + [r.get("title", "") for r in it.get("also_reported_by", [])]
-        blob = " " + _team(" ".join(t or "" for t in titles)) + " "
-        scores = {re.sub(r"\s*[-:–]\s*", "-", x) for t in titles for x in re.findall(r"\b\d+\s*[-:–]\s*\d+\b", t or "")}
-        hit = next((mid for h, aw, sc, mid in matches if f" {h} " in blob and f" {aw} " in blob
-                    and (not scores or scores & sc)), None)
+        raw = " ".join(t or "" for t in titles)
+        blob = " " + _team(raw) + " "
+        scores = {f"{x}-{y}" for x, y in re.findall(r"(\d+)\s*(?:[-:–]|比)\s*(\d+)", raw)}
+
+        def named(team: str) -> bool:      # English name, or its Chinese name in a Chinese headline (1 Dec 2026)
+            return f" {team} " in blob or any(z in raw for z in TEAM_ZH.get(team, ()))
+        hit = next((mid for h, aw, sc, mid in matches if named(h) and named(aw) and (not scores or scores & sc)), None)
         if hit:
             log.info("Skipped (same match as our story %s, nothing new): %s", hit, it["title"])
             continue
