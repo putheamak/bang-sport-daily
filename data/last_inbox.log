@@ -1,8 +1,18 @@
-2026-11-30 15:24:46,717 INFO Updating story 2026-11-30-news-aa1a94 from inbox
-2026-11-30 15:24:46,717 INFO Adapting to zh, ru ...
-2026-11-30 15:24:47,344 INFO Gemini models available: 26 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
-2026-11-30 15:25:20,689 INFO Exported 9 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-11-30
-2026-11-30 15:25:21,407 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
-2026-11-30 15:25:24,149 INFO Website built: 120 published stories, 411 pages
-2026-11-30 15:25:24,149 INFO Imported 1 editor's article(s): 2026-11-30-news-aa1a94
-2026-11-30 15:25:24,151 INFO Gemini today (2026-11-30, Pacific): gemini-3.8-flash 31 ok / 0 failed (51,980 in / 66,930 out tokens) · estimated cost if billed: US$0.290
+2026-12-01 04:40:44,235 INFO Importing editor's article: 2026-12-01-kun-khmer-k1-final8-san-marino.md
+2026-12-01 04:40:44,235 INFO Adapting to zh ...
+2026-12-01 04:40:45,037 INFO Gemini models available: 26 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
+2026-12-01 04:41:19,676 INFO Looking up photos for 2026-12-01-news-2c3558: ['Lorn Panha', 'Eh Amarin Phouthong', 'Thoeun Theara', 'Terrace of the Elephants Angkor Thom']
+2026-12-01 04:41:19,945 INFO Photo check Lorn_Panh.jpg (Wikimedia Commons, 1366x2048): OK, licence 'CC BY-SA 4.0'
+2026-12-01 04:41:19,946 INFO Photo for 'Lorn Panha': Lorn_Panh.jpg (Mao Piseth, CC BY-SA 4.0)
+2026-12-01 04:41:20,123 INFO Photo check Amarin_pradalserey.png (Wikimedia Commons, 780x668): OK, licence 'CC0'
+2026-12-01 04:41:20,123 INFO Photo for 'Eh Amarin Phouthong': Amarin_pradalserey.png (Movefastbreakthings, CC0)
+2026-12-01 04:41:20,340 INFO Photo check Thoeun_Theara.jpg (Wikimedia Commons, 2880x4032): OK, licence 'CC BY-SA 2.0'
+2026-12-01 04:41:20,341 INFO Photo for 'Thoeun Theara': Thoeun_Theara.jpg (Piseth Mao, CC BY-SA 2.0)
+2026-12-01 04:41:28,384 INFO Photo check 2026-12-01-news-2c3558 #1 'Lorn Panha': OK
+2026-12-01 04:41:36,303 INFO Photo check 2026-12-01-news-2c3558 #2 'Eh Amarin Phouthong': OK
+2026-12-01 04:41:43,943 INFO Photo check 2026-12-01-news-2c3558 #3 'Thoeun Theara': OK
+2026-12-01 04:41:44,118 INFO Exported 1 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-01
+2026-12-01 04:41:45,356 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
+2026-12-01 04:41:47,846 INFO Website built: 122 published stories, 417 pages
+2026-12-01 04:41:47,846 INFO Imported 1 editor's article(s): 2026-12-01-news-2c3558
+2026-12-01 04:41:47,849 INFO Gemini today (2026-11-30, Pacific): gemini-3.8-flash 35 ok / 0 failed (58,072 in / 71,159 out tokens) · estimated cost if billed: US$0.310

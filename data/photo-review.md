@@ -4,6 +4,26 @@ Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
+## 📝 DRAFT · Lorn Panha's K-1 Shot Leads a Big International Window for Kun Khmer
+`2026-12-01-news-2c3558` · 2026-12-01
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Lorn_Panh.jpg/1280px-Lorn_Panh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**1. 🟢 OK** · cover<br>Caption: **Lorn Panha**<br>2023 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Lorn_Panh.jpg)<br>AI sees: _Kun Khmer fighter posing in a ring with a Krud championship belt_
+<br clear="left">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/f4/Amarin_pradalserey.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+
+**2. 🟢 OK**<br>Caption: **Eh Amarin Phouthong**<br>2024 · CC0 · [source](https://commons.wikimedia.org/wiki/File:Amarin_pradalserey.png)<br>AI sees: _Cambodian Kun Khmer fighter Eh Amarin Phouthong smiling in a sports jersey_
+<br clear="left">
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Thoeun_Theara.jpg/1280px-Thoeun_Theara.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**3. 🟢 OK**<br>Caption: **Thoeun Theara**<br>2021 · CC BY-SA 2.0 · [source](https://commons.wikimedia.org/wiki/File:Thoeun_Theara.jpg)<br>AI sees: _Cambodian Kun Khmer fighter Thoeun Theara in a boxing ring_
+<br clear="left">
+
+---
+
 ## ✅ live · Malaysia Threatens 2028 Thomas and Uber Cups Boycott Over Format Change
 `2026-11-30-news-f91be5` · 2026-11-30
 
