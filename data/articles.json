@@ -1,5 +1,390 @@
 [
   {
+    "id": "2026-12-01-news-a1f436",
+    "slug": "china-beats-south-korea-8-1-at-mixed-team-world-cup-before-s",
+    "date": "2026-12-01",
+    "created": "2026-12-01T21:40:09+07:00",
+    "type": "news",
+    "status": "rejected",
+    "model": "gemini-3.8-flash",
+    "sport": "table tennis",
+    "tags": [
+      "Table Tennis",
+      "ITTF Mixed Team World Cup",
+      "China",
+      "South Korea",
+      "Sun Yingsha",
+      "Wang Chuqin",
+      "Wang Manyu"
+    ],
+    "athletes": [
+      "Wang Chuqin",
+      "Sun Yingsha",
+      "Wang Manyu",
+      "Lin Shidong",
+      "Shin Yu-bin",
+      "Oh Jun-sung"
+    ],
+    "image_subjects": [
+      "Wang Chuqin",
+      "Sun Yingsha",
+      "Wang Manyu",
+      "Lin Shidong"
+    ],
+    "match": {
+      "competition": "ITTF Mixed Team World Cup",
+      "date": "1 December 2026",
+      "home": "China",
+      "away": "South Korea",
+      "home_score": 8,
+      "away_score": 1,
+      "home_scorers": [],
+      "away_scorers": [],
+      "note": "China win 8-1 in Group 1"
+    },
+    "fight": null,
+    "facts_to_verify": [],
+    "sources": [
+      {
+        "title": "China sweeps S. Korea, Britain to stay unbeaten at ITTF Mixed Team World Cup",
+        "url": "https://english.news.cn/20261201/298818274d82481e9f45688ab4d3aa54/c.html"
+      },
+      {
+        "title": "South Korea Falls to China's 'Great Wall,' Ending 3-Game Winning Streak at Mixed Team World Cup",
+        "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008331165"
+      },
+      {
+        "title": "news.cn",
+        "url": "https://english.news.cn/20261201/55266a94532746539ea4a03b6d6e5f04/c.html"
+      },
+      {
+        "title": "imago-images.com",
+        "url": "https://www.imago-images.com/en/collections/sport/815779/table-tennis-ittf-mixed-team-world-cup-in-chengdu"
+      },
+      {
+        "title": "sbs.co.kr",
+        "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008872774"
+      },
+      {
+        "title": "163.com",
+        "url": "https://m.163.com/dy/article/LD2PKHKJ0514R9KQ.html?clickfrom=subscribe"
+      },
+      {
+        "title": "ittf.com",
+        "url": "https://www.ittf.com/2026/11/29/drama-and-dominance-as-mixed-team-world-cup-chengdu-2026-gets-underway/"
+      },
+      {
+        "title": "yardbarker.com",
+        "url": "https://www.yardbarker.com/cricket/articles/china_takes_third_straight_win_at_ittf_mixed_team_world_cup/s1_17725_44642203"
+      },
+      {
+        "title": "ittf.com",
+        "url": "https://www.ittf.com/tournament/3263/MixedTeamWorldCup2025/"
+      },
+      {
+        "title": "wikipedia.org",
+        "url": "https://en.wikipedia.org/wiki/ITTF_Mixed_Team_World_Cup"
+      },
+      {
+        "title": "Sohu: 乒乓球混团世界杯：中国队8比1战胜韩国队，收获4连胜",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBNd0pfZy0zT1BwZVBtX0JSaTE0cXpFSTBjd2lDZDlhdTVuN0NPLUZVUlN4QTdEb05ubDhpeloyUkYzTFJyWU9RNEdETDJMTHhzVkE?oc=5"
+      },
+      {
+        "title": "中国新闻网 体育: 乒乓球混团世界杯：中国8-1韩国 收获四连胜",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-01/10740587.shtml"
+      },
+      {
+        "title": "新浪财经: 乒乓球混团世界杯：中国8-1中国香港 收获三连胜",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE56Z19vLXhORWRVSXFzT0JHRklEQV9USlliTDJkMU43bkZES21qM1gzOVU5OFdVYnZoeU9VYmxXNHd0VjNvQlFSQ18tY2VoV2t1eDBvU1hjRFZpYnVXS2NpVzc0WUZYOHhWVk93My1HYjlBYy1PUUZsTw?oc=5"
+      }
+    ],
+    "published_to": [],
+    "originality": {
+      "overlap": 0.0,
+      "longest": 0,
+      "phrases": []
+    },
+    "grounded": true,
+    "en": {
+      "headline": "China Beats South Korea 8-1 at Mixed Team World Cup Before Sweeping Britain",
+      "seo_title": "China 8-1 South Korea: ITTF Mixed Team World Cup",
+      "subheadline": "Wang Chuqin, Sun Yingsha, and Wang Manyu maintain China's unbeaten run on a double-fixture Tuesday in Chengdu.",
+      "body_markdown": "Defending champion China defeated South Korea 8-1 on Tuesday at the Chengdu High-Tech Zone Center Gymnasium, maintaining an undefeated start in Group 1 at the 2026 ITTF Mixed Team World Cup before returning hours later to sweep Britain 8-0.\n\n## Sun and Wang rally from 7-2 deficit\n\nChina opened the South Korea tie with Olympic mixed doubles champions Wang Chuqin and Sun Yingsha facing Park Gang-hyeon and Kim Na-young. The Chinese pair trailed 7-2 in the opening game and faced two game points at 10-8 down before rallying to take it 14-12. They then completed a 3-0 sweep with consecutive 11-7, 11-7 wins.\n\n\"It looked like a 3-0, but we were far behind in the first game and ground it out. There is still a lot to review,\" Wang told Xinhua. Sun added: \"We were probing at the start. Their personal ability was higher than I expected. In the first game we kept talking to each other, stayed patient and got back one point at a time.\"\n\n## Wang Manyu extends flawless record over Shin\n\nIn the second rubber, men's singles world competitor Lin Shidong opened an 11-7, 11-3 lead over Oh Jun-sung before the 20-year-old South Korean won the third game 11-9. That third game proved to be South Korea's only game won in the entire match.\n\nWang Manyu secured the victory in women's singles by overcoming Shin Yu-bin 11-8, 11-8, 11-5. Under the tournament's best-of-15 format, Wang's 3-0 clean sweep carried China past the required eight-game mark at 8-1, while extending her personal head-to-head record against Shin to 9-0 in international play.\n\n## Evening sweep over Britain seals five-match streak\n\nChina rotated its squad for Tuesday's evening session against Britain, resting Sun while giving tournament debuts to Huang Youzheng and Chen Yi. The new pairing won their mixed doubles encounter 11-3, 11-3, 11-5 against Samuel Walker and Charlotte Carey. Lin followed by defeating Tom Jarvis 11-5, 11-2, 11-6 in men's singles, before Kuai Man took the first two games against Tin-Tin Ho 11-7, 12-10 to hit the eight-game target and seal an 8-0 sweep.\n\nTuesday's two wins elevated China to five consecutive victories in Group 1, following earlier 8-1 scorelines against Brazil, India, and Hong Kong. South Korea ended the afternoon at 3-1 having previously beaten Croatia 8-6, Britain 8-1, and Sweden 8-2. Chengdu is hosting the Mixed Team World Cup through 2027, serving as the benchmark event ahead of the discipline's Olympic debut at Los Angeles 2028.",
+      "social_post": "9-0: Wang Manyu extended her unblemished career record against South Korea’s Shin Yu-bin to seal an 8-1 victory for China at the 2026 ITTF Mixed Team World Cup in Chengdu. Wang Chuqin and Sun Yingsha rallied from 7-2 down in mixed doubles, before China returned in the evening to shut out Britain 8-0. Can anyone catch China before the format makes its Olympic debut at Los Angeles 2028? Share your thoughts below. #TableTennis #ITTF #Chengdu2026 #WangManyu"
+    },
+    "zh": {
+      "headline": "成都混合团体世界杯：国乒8-1力克韩国，随后8-0横扫英国迎五连胜",
+      "seo_title": "中国8-1韩国：成都混合团体世界杯王曼昱横扫锁定胜局",
+      "subheadline": "一日双赛未尝败绩，王楚钦、孙颖莎与王曼昱助卫冕冠军高歌猛进",
+      "body_markdown": "周二，在成都高新体育中心体育馆进行的2026年国际乒联混合团体世界杯第1阶段第1组比赛中，卫冕冠军中国队先是以8-1力克老对手韩国队，延续不败战绩，随后在数小时后的晚场较量中又以8-0完胜英国队。\n\n## 莎头组合上演大逆转：从2-7落后到强势翻盘\n\n在中韩焦点对决的首场混双比赛中，巴黎奥运会混双冠军王楚钦/孙颖莎率先披挂上阵，迎战韩国组合朴康贤（Park Gang-hyeon）与金娜英（Kim Na-young）。首局比赛国乒组合开局慢热，一度以2-7落后，并在8-10时送出两个局点。绝境之下，两人顽强反扑，以14-12逆转拿下首局。随后，“莎头组合”渐入佳境，以两个11-7连下两城，直落三局锁定3-0。\n\n“看似大比分是3-0，但第一局我们大比分落后，最后艰难咬了下来，后面还有很多需要总结的地方，”王楚钦在接受新华社采访时表示。孙颖莎补充道：“开局我们还在试探，对方的个人能力比我想象中要更强。第一局我们在场上一直在沟通，保持耐心，一分一分往回追。”\n\n## 王曼昱完胜申裕斌，将交手战绩改写为9-0\n\n第二场男单对决中，国乒主力林诗栋出战吴晙诚（Oh Jun-sung）。林诗栋迅速以11-7、11-3确立优势，但这位年仅20岁的韩国新星在第三局以11-9扳回一城。事实证明，这也是韩国队在整场比赛中拿下的唯一一局。\n\n第三场女单交锋，王曼昱顶住压力，以11-8、11-8、11-5直落三局战胜韩国名将申裕斌（Shin Yu-bin）。根据本届赛事15局8胜制的规则，王曼昱的3-0横扫助中国队积分率先达到8分，以总比分8-1锁定整场胜利。与此同时，王曼昱也将个人在国际赛场面对申裕斌的交手战绩改写为傲人的9胜0负。\n\n## 晚间零封英国队，豪取小组赛五连胜\n\n在周二晚间的比赛中，中国队对阵容进行了轮换，孙颖莎轮休，小将黄友政与陈熠迎来本届赛事的首秀。这对全新搭档在混双比赛中以11-3、11-3、11-5轻取萨缪尔·沃克（Samuel Walker）与夏洛特·凯里（Charlotte Carey）。随后林诗栋在男单比赛中以11-5、11-2、11-6横扫汤姆·贾维斯（Tom Jarvis）。第三场女单，蒯曼以11-7、12-10连胜丁丁·何（Tin-Tin Ho）两局，帮助中国队提前凑满8局，以8-0零封英国队。\n\n周二的一日双胜让中国队在第1组豪取五连胜。此前，国乒曾先后以三个8-1战胜巴西队、印度队和中国香港队。韩国队在输给中国队后战绩变为3胜1负，此前他们曾以8-6险胜克罗地亚队、8-1轻取英国队、8-2大胜瑞典队。成都将连续举办混合团体世界杯至2027年，这项赛事也是该项目在2028年洛杉矶奥运会正式亮相前最重要的试金石与风向标。",
+      "social_post": "9胜0负！王曼昱在成都混合团体世界杯横扫申裕斌，延续全胜交手纪录，助中国队8-1力克韩国队。王楚钦/孙颖莎混双在2-7落后下完成逆转。晚场中国队变阵8-0零封英国队豪取五连胜！在2028洛杉矶奥运会混团正式亮相前，谁能撼动国乒的霸主地位？来聊聊你的看法！#乒乓球 #国际乒联 #成都混合团体世界杯 #王曼昱 #国乒"
+    },
+    "region": "china",
+    "images": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Wang_Manyu_ATTC2017_2.jpeg/1280px-Wang_Manyu_ATTC2017_2.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Wang_Manyu_ATTC2017_2.jpeg",
+        "artist": "XIAOYU TANG",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "description": "_K0K6710",
+        "width": 1200,
+        "height": 800,
+        "year": 2017,
+        "subject": "Wang Manyu",
+        "asked": "Wang Manyu",
+        "page_title": "Wang Manyu",
+        "check": {
+          "v": 2,
+          "key": "https://commons.wikimedia.org/wiki/file:wang_manyu_attc2017_2.jpeg|Wang Manyu",
+          "verdict": "ok",
+          "flags": [],
+          "shows": "Wang Manyu playing table tennis",
+          "reason": "The image clearly shows Chinese table tennis player Wang Manyu in action at a tournament.",
+          "by": "ai"
+        }
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Table_tennis_at_the_2018_Summer_Youth_Olympics_%E2%80%93_Men%27s_Singles_Gold_Medal_Match_068_%28cropped%29.jpg/1280px-Table_tennis_at_the_2018_Summer_Youth_Olympics_%E2%80%93_Men%27s_Singles_Gold_Medal_Match_068_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Table_tennis_at_the_2018_Summer_Youth_Olympics_%E2%80%93_Men%27s_Singles_Gold_Medal_Match_068_(cropped).jpg",
+        "artist": "Marcus Cyron",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "description": "Table tennis at the 2018 Summer Youth Olympics at 9 October 2018 – Girl's Singles Final – Tomokazu Harimoto (JPN) Vs Wang Chuqin (CHN) 1:4",
+        "width": 1200,
+        "height": 1422,
+        "year": 2018,
+        "subject": "Wang Chuqin",
+        "asked": "Wang Chuqin",
+        "page_title": "Wang Chuqin",
+        "check": {
+          "v": 2,
+          "key": "https://commons.wikimedia.org/wiki/file:table_tennis_at_the_2018_summer_youth_olympics_%e2%80%93_men%27s_singles_gold_medal_match_068_(cropped).jpg|Wang Chuqin",
+          "verdict": "ok",
+          "flags": [],
+          "shows": "Wang Chuqin playing table tennis in a red China national team kit",
+          "reason": "The photo clearly shows Chinese table tennis player Wang Chuqin at an international competition.",
+          "by": "ai"
+        }
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Sun_Yingsha.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File:Sun_Yingsha.png",
+        "artist": "China News Service",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "description": "​当地时间8月11日，孙颖莎在法国接受了中新社记者的专访。她表示，这届奥运会收获很多，非常开心能够为国而战。 “在女单方面，虽然有些可惜，但我觉得我和梦姐也都捍卫了中国女乒的荣誉，我们各自守住自己的半区，会师到决赛。我觉得我们也没有失败者。”孙颖莎谈到。",
+        "width": 1200,
+        "height": 1561,
+        "year": 2024,
+        "subject": "Sun Yingsha",
+        "asked": "Sun Yingsha",
+        "page_title": "Sun Yingsha",
+        "check": {
+          "v": 2,
+          "key": "https://commons.wikimedia.org/wiki/file:sun_yingsha.png|Sun Yingsha",
+          "verdict": "ok",
+          "flags": [],
+          "shows": "Sun Yingsha wearing Chinese Olympic team attire during an interview",
+          "reason": "The photo clearly shows Chinese table tennis star Sun Yingsha holding a microphone.",
+          "by": "ai"
+        }
+      },
+      {
+        "url": "../photos/card-2026-12-01-news-a1f436.png",
+        "page": "",
+        "artist": "Bang Sport Daily (graphic)",
+        "license": "Own work",
+        "license_url": "",
+        "subject": "China 8 - 1 South Korea · ITTF Mixed Team World Cup",
+        "via": "",
+        "card": true,
+        "card_v": 2,
+        "year": 2026,
+        "width": 1200,
+        "height": 675
+      }
+    ],
+    "standards": [
+      {
+        "level": "WARN",
+        "area": "photos",
+        "msg": "Cover photo is from 2017. Use the most recent free photo available (for example the latest title celebration), even if it is not from this event"
+      },
+      {
+        "level": "INFO",
+        "area": "facts",
+        "msg": "Strong claim 'unbeaten': confirm it in a source before publishing"
+      },
+      {
+        "level": "WARN",
+        "area": "sources",
+        "msg": "No major or official outlet among the sources (e.g. BBC, Reuters, AP, ESPN, the Guardian, FIFA/UEFA/AFC, the club or federation)"
+      }
+    ],
+    "auto_rejected": [
+      "duplicate: we already have this story (2026-12-01-news-649263)"
+    ]
+  },
+  {
+    "id": "2026-12-01-news-ecfb08",
+    "slug": "jason-wilcox-leaves-manchester-united-with-club-19th-in-prem",
+    "date": "2026-12-01",
+    "created": "2026-12-01T21:38:57+07:00",
+    "type": "news",
+    "status": "draft",
+    "model": "gemini-3.8-flash",
+    "sport": "football",
+    "tags": [
+      "Manchester United",
+      "Jason Wilcox",
+      "Mauricio Pochettino",
+      "Premier League",
+      "Paul Mitchell"
+    ],
+    "athletes": [
+      "Jason Wilcox",
+      "Mauricio Pochettino",
+      "Michael Carrick",
+      "Carlos Baleba",
+      "Andrey Santos",
+      "Youri Tielemans"
+    ],
+    "image_subjects": [
+      "Jason Wilcox",
+      "Mauricio Pochettino",
+      "Manchester United F.C.",
+      "Old Trafford"
+    ],
+    "match": null,
+    "fight": null,
+    "facts_to_verify": [],
+    "sources": [
+      {
+        "title": "Man Utd director of football Wilcox leaves club",
+        "url": "https://sports.yahoo.com/soccer/articles/man-utd-director-football-wilcox-142721948.html"
+      },
+      {
+        "title": "Wilcox leaves Man Utd director of football role",
+        "url": "https://www.skysports.com/football"
+      },
+      {
+        "title": "BBC Sport: Man Utd director of football Wilcox leaves club",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c920xkmdz55no?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "title": "The Independent – Sport: Man United director of football Jason Wilcox set to leave club amid horror season",
+        "url": "https://www.independent.co.uk/sport/football/man-united-jason-wilcox-leaves-director-football-berrada-b3094574.html"
+      },
+      {
+        "title": "Yahoo Sports: Jason Wilcox GONE! Man Utd director of football leaves Old Trafford following fan revolt with club in relegation zone",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSXR2VDRxUGUyNlM1Z3dnTzlCcFA2TUwwMm5iNzRKVHlXanRCblNodFVGcVMzUDZ5dUlhTzhXdzRKOURaaFloQ3FieTRzNEprR0FSb09yUmcyTnNpcU1iQ0xvQmV6VHBlM0dPazZiOVpvVkgxWEljN0N1VzVYV29wR0Y3TmRTNjRk?oc=5"
+      },
+      {
+        "title": "Sky Sports: Wilcox leaves Man Utd director of football role",
+        "url": "https://www.skysports.com/football/news/12040/13618716/jason-wilcox-leaves-manchester-united-director-of-football-role-with-the-club-in-the-premier-league-relegation-zone"
+      },
+      {
+        "title": "Sky Sports – Football: Wilcox leaves Man Utd director of football role",
+        "url": "https://www.skysports.com/football/news/11095/13618716/jason-wilcox-leaves-manchester-united-director-of-football-role-with-the-club-in-the-premier-league-relegation-zone"
+      }
+    ],
+    "published_to": [],
+    "originality": {
+      "overlap": 0.0,
+      "longest": 0,
+      "phrases": []
+    },
+    "grounded": true,
+    "en": {
+      "headline": "Jason Wilcox Leaves Manchester United with Club 19th in Premier League",
+      "seo_title": "Jason Wilcox leaves Manchester United director role",
+      "subheadline": "The director of football departs Old Trafford following mounting fan frustration and a disastrous start under Mauricio Pochettino.",
+      "body_markdown": "Manchester United parted company with director of football Jason Wilcox on Tuesday, ending his two-and-a-half-year spell at Old Trafford with the club sitting 19th in the Premier League.\n\nThe 55-year-old former Blackburn Rovers winger leaves with United having secured just one league victory this season. The decision follows a toxic atmosphere at Old Trafford, where Wilcox was verbally abused by a supporter in the directors' box during Saturday's 4-0 home defeat to Brentford while sitting with his wife and son. Wilcox had already required private security at his home in recent weeks amid escalating anger over the club's recruitment and trajectory.\n\nUnited dismissed head coach Michael Carrick in November after a dismal opening run, but results have worsened under his successor, Mauricio Pochettino. The Argentine manager has overseen consecutive 4-0 losses away at Liverpool and at home against Brentford in his first two league games in charge.\n\n## Tumultuous Reign Behind the Scenes\n\nWilcox arrived at Manchester United from Southampton in April 2024, initially serving as technical director under sporting director Dan Ashworth and chief executive Omar Berrada, with whom he had previously worked at Manchester City's academy. When Ashworth was dismissed in December 2024 over a dispute regarding Erik ten Hag's replacement, Wilcox assumed wider responsibilities as director of football.\n\nHe survived further internal friction 13 months later when former manager Ruben Amorim departed after publicly clashing with Wilcox over tactical formations and transfer influence. However, Wilcox's position eroded rapidly over the summer of 2026. Despite an outlay exceeding £150 million on midfielders Carlos Baleba (£70m from Brighton), Andrey Santos (£48m from Chelsea), and Youri Tielemans (£35m from Aston Villa), alongside goalkeeper Karl Darlow on a free transfer, the squad failed to stabilize.\n\n## Shifts in Power at Old Trafford\n\nWhile club sources indicated that Wilcox had to operate within strict budgets set above him and maintained a functional relationship with Pochettino, the hierarchy determined a clean break was necessary ahead of Wednesday's trip to Newcastle United.\n\nPochettino publicly emphasized before the Newcastle fixture that head coaches must wield significant authority over recruitment. Former Tottenham Hotspur and Newcastle sporting director Paul Mitchell, who worked alongside Pochettino at both Southampton and Spurs, is among the early contenders to succeed Wilcox.\n\nWilcox's exit marks United's third major leadership casualty within two years, leaving Pochettino with greater operational influence as the club battles to escape the relegation zone.",
+      "social_post": "19th in the Premier League with just one win all season: Manchester United director of football Jason Wilcox has officially left the club. After back-to-back 4-0 defeats under new boss Mauricio Pochettino and heavy criticism over a £150m summer spend, Old Trafford's hierarchy has moved again. Is Wilcox taking the fall for wider boardroom failings, or was a change long overdue? Share your thoughts below. #MUFC #PremierLeague #ManUnited"
+    },
+    "zh": {
+      "headline": "曼联深陷降级区排英超倒数第二，足球总监威尔考克斯正式离职",
+      "seo_title": "曼联总监威尔考克斯下课：球队仅列英超第19位",
+      "subheadline": "在球迷怒火持续蔓延以及波切蒂诺灾难性开局的重压之下，这位红魔足球总监告别老特拉福德。",
+      "body_markdown": "周二，曼联官方宣布与足球总监杰森·威尔考克斯（Jason Wilcox）分道扬镳。随着这位55岁高管长达两年半的红魔生涯画上句号，老特拉福德留下的却是一副烂摊子——球队目前仅排在英超积分榜第19位。\n\n这位曾效力于布莱克本的昔日边锋离任时，曼联本赛季在联赛中仅仅收获了一场胜利。这一决定的导火索是老特拉福德球场日益恶化的对立氛围。在上周六主场0-4惨败给布伦特福德的比赛中，正与妻子和儿子坐在董事包厢里的威尔考克斯遭到了主场球迷的当面辱骂。由于外界对俱乐部的引援质量和发展走向极度不满、怒火持续升级，近几周威尔考克斯甚至不得不自掏腰包为住所雇佣私人安保人员。\n\n在经历了灾难般的开局后，曼联于去年11月解雇了主教练迈克尔·卡里克，但继任者毛里西奥·波切蒂诺并未能止住颓势。阿根廷教头执教的前两场英超比赛，分别在客场0-4遭利物浦横扫、主场0-4遭布伦特福德屠杀，交出了一份耻辱性的连败答卷。\n\n## 幕后权力斗争与引援溃败\n\n威尔考克斯于2024年4月从南安普顿转投曼联，最初在体育总监丹·阿什沃斯（Dan Ashworth）和首席执行官奥马尔·贝拉达（Omar Berrada）手下担任技术总监，此前他曾在曼城青训营与贝拉达有过共事经历。2024年12月，阿什沃斯因在埃里克·滕哈赫接任人选问题上产生分歧而遭解雇，威尔考克斯随后接手了更为宽泛的职权，升任足球总监。\n\n13个月后，曼联内部再次爆发内耗，前主帅鲁本·阿莫林因在战术阵型和转会话语权上与威尔考克斯公开发生冲突而离队，威尔考克斯当时虽然得以留任，但其威信已大打折扣。而在2026年夏季转会窗，他的处境更是急转直下。尽管曼联豪掷超过1.5亿英镑签下多名中场——包括从布莱顿斥资7000万英镑引进的卡洛斯·巴莱巴（Carlos Baleba）、从切尔西花费4800万英镑买入的安德雷·桑托斯（Andrey Santos）、3500万英镑从阿斯顿维拉签下的尤里·蒂勒曼斯（Youri Tielemans），以及免签门将卡尔·达洛（Karl Darlow）——但这套昂贵的中后场配置却始终未能让球队走上正轨。\n\n## 老特拉福德权力重新洗牌\n\n据俱乐部内部人士透露，威尔考克斯此前一直受限于上层设定的严苛预算，且他与波切蒂诺之间维持着正常的业务合作关系。然而，在周三客场挑战纽卡斯尔联前夕，管理层最终认定必须快刀斩乱麻，彻底完成切割。\n\n在出征纽卡斯尔的赛前发布会上，波切蒂诺就曾公开强调，主教练必须在球员引援方面掌握重要话语权。目前，曾先后在南安普顿和托特纳姆热刺与波切蒂诺搭档过的热刺及纽卡前体育总监保罗·米切尔（Paul Mitchell），已被视为接替威尔考克斯的热门候选人之一。\n\n威尔考克斯的黯然出局，意味着曼联在短短两年内已经折损了三位核心管理层人物。在这场严峻的英超保级生死战中，权力天平正进一步向波切蒂诺倾斜。",
+      "social_post": "英超排第19、整个赛季仅赢1场！曼联官方宣布足球总监威尔考克斯正式离职。在波切蒂诺带队吞下两连4-0惨败、夏窗砸下1.5亿镑却难阻颓势的背景下，老特拉福德高层再次动刀。你认为威尔考克斯是管理层混乱的“背锅侠”，还是曼联早该迎来的刮骨疗毒？欢迎在评论区聊聊！#曼联 #英超 #MUFC"
+    },
+    "region": "global",
+    "images": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Mauricio_Pochettino_USMNT_v_Belgium_Mar_28_2026-3_%28cropped%29.jpg/1280px-Mauricio_Pochettino_USMNT_v_Belgium_Mar_28_2026-3_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Mauricio_Pochettino_USMNT_v_Belgium_Mar_28_2026-3_(cropped).jpg",
+        "artist": "Bryan Berlin",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "Mauricio Pochettino during USMNT v Belgium on March 28 2026 at Mercedes-Benz Stadium in Atlanta, Georgia",
+        "width": 1200,
+        "height": 1600,
+        "year": 2026,
+        "subject": "Mauricio Pochettino",
+        "asked": "Mauricio Pochettino",
+        "page_title": "Mauricio Pochettino",
+        "check": {
+          "v": 2,
+          "key": "https://commons.wikimedia.org/wiki/file:mauricio_pochettino_usmnt_v_belgium_mar_28_2026-3_(cropped).jpg|Mauricio Pochettino",
+          "verdict": "ok",
+          "flags": [],
+          "shows": "Mauricio Pochettino wearing a suit with a US Soccer pin",
+          "reason": "The image clearly shows football manager Mauricio Pochettino.",
+          "by": "ai"
+        }
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/2023_07_31_arne_mueseler_00060-Verbessert-RR_%2853106651455%29.jpg/1280px-2023_07_31_arne_mueseler_00060-Verbessert-RR_%2853106651455%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:2023_07_31_arne_mueseler_00060-Verbessert-RR_(53106651455).jpg",
+        "artist": "Arne Müseler from Salzburg, AT",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "description": "Photo: Arne Müseler",
+        "width": 1200,
+        "height": 899,
+        "year": 2023,
+        "subject": "Old Trafford",
+        "asked": "Old Trafford",
+        "page_title": "Old Trafford",
+        "check": {
+          "v": 2,
+          "key": "https://commons.wikimedia.org/wiki/file:2023_07_31_arne_mueseler_00060-verbessert-rr_(53106651455).jpg|Old Trafford",
+          "verdict": "ok",
+          "flags": [],
+          "shows": "an aerial view of Old Trafford stadium in Manchester",
+          "reason": "The image clearly shows Old Trafford football stadium, complete with visible stadium signage.",
+          "by": "ai"
+        }
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Michael_Carrick_12042025_%285%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File:Michael_Carrick_12042025_(5)_(cropped).jpg",
+        "artist": "Timmy96",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "description": "Michael Carrick pictured after the Millwall and Middlesbrough match.",
+        "width": 1200,
+        "height": 1634,
+        "year": 2025,
+        "subject": "Michael Carrick",
+        "asked": "Michael Carrick",
+        "page_title": "Michael Carrick",
+        "check": {
+          "v": 2,
+          "key": "https://commons.wikimedia.org/wiki/file:michael_carrick_12042025_(5)_(cropped).jpg|Michael Carrick",
+          "verdict": "ok",
+          "flags": [],
+          "shows": "Michael Carrick wearing Middlesbrough apparel",
+          "reason": "The photo clearly shows football manager and former player Michael Carrick.",
+          "by": "ai"
+        }
+      }
+    ],
+    "standards": []
+  },
+  {
     "id": "2026-12-01-news-649263",
     "slug": "china-beat-south-korea-8-1-for-fourth-straight-mixed-team-wo",
     "date": "2026-12-01",

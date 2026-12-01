@@ -538,5 +538,113 @@
         "combat_rank": null
       }
     ]
+  },
+  {
+    "run_at": "2026-12-01T14:41:05+00:00",
+    "radar_updated": "2026-12-01T13:42:44+00:00",
+    "top": [
+      {
+        "key": "4204186bd6",
+        "title": "Lorenzo Musetti Leads Italy to a Fourth Straight Davis Cup Title",
+        "lang": "en",
+        "sport": "tennis",
+        "outlets": 30,
+        "heat": 66.07
+      },
+      {
+        "key": "5fb08fecf9",
+        "title": "Dos Santos and Russell Named 2026 World Athletics Athletes of the Year",
+        "lang": "en",
+        "sport": "olympic",
+        "outlets": 23,
+        "heat": 52.86
+      },
+      {
+        "key": "7e34caf646",
+        "title": "NBA names Miami as site of 2028 All-Star weekend for the first time since 1990",
+        "lang": "en",
+        "sport": "basketball",
+        "outlets": 18,
+        "heat": 44.9
+      },
+      {
+        "key": "0b11fc26be",
+        "title": "Malaysia Threatens Thomas And Uber Cup Boycott Over Major BWF Rule Change",
+        "lang": "en",
+        "sport": null,
+        "outlets": 17,
+        "heat": 37.95
+      },
+      {
+        "key": "f8d500df0b",
+        "title": "Marco Jansen retires from IPL to prioritise international cricket | The Daily Guardian - newspaper",
+        "lang": "en",
+        "sport": "cricket",
+        "outlets": 17,
+        "heat": 37.94
+      }
+    ],
+    "combat": [
+      {
+        "key": "33616e6d55",
+        "title": "Онер Сейилхан завоевал бронзу на этапе Кубка мира по боксу в Ташкенте",
+        "lang": "ru",
+        "sport": "combat",
+        "outlets": 11,
+        "heat": 26.67
+      },
+      {
+        "key": "59363a206f",
+        "title": "Даулет Толемисов вышел в финал Кубка мира по боксу",
+        "lang": "ru",
+        "sport": "combat",
+        "outlets": 6,
+        "heat": 16.68
+      },
+      {
+        "key": "ad930153de",
+        "title": "Morning Report | Daniel Cormier cautions Justin Gaethje about risking his ‘fairytale ending’",
+        "lang": "en",
+        "sport": "combat",
+        "outlets": 6,
+        "heat": 15.28
+      },
+      {
+        "key": "ca2419cfa1",
+        "title": "Damian Pinas Receives Short-Notice Opponent for 335",
+        "lang": "en",
+        "sport": "combat",
+        "outlets": 6,
+        "heat": 14.75
+      },
+      {
+        "key": "c2eab59859",
+        "title": "Andrei Arlovski slams BKFC over unpaid purse, praises Dana White",
+        "lang": "en",
+        "sport": "combat",
+        "outlets": 6,
+        "heat": 14.4
+      }
+    ],
+    "picks": [
+      {
+        "id": "2026-12-01-news-ecfb08",
+        "type": "news",
+        "headline": "Jason Wilcox Leaves Manchester United with Club 19th in Premier League",
+        "region": "global",
+        "sport": "football",
+        "top_rank": null,
+        "combat_rank": null
+      },
+      {
+        "id": "2026-12-01-news-a1f436",
+        "type": "news",
+        "headline": "China Beats South Korea 8-1 at Mixed Team World Cup Before Sweeping Britain",
+        "region": "china",
+        "sport": "table tennis",
+        "top_rank": null,
+        "combat_rank": null
+      }
+    ]
   }
 ]
