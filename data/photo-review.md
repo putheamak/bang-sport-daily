@@ -1,23 +1,8 @@
 # Photo review — 2026-12-01
 
-Drafts and stories published in the last 3 days. **🔴 wrong: 1 · 🟠 to look at: 0**
+Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look at: 0**
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
-
-## 📝 DRAFT · Russian Football Union Delivers Gear to 1,000 New Schools in Grassroots Push
-`2026-12-01-news-f98eae` · 2026-12-01
-
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/FABD_House_2_June_2023_01.jpg/1280px-FABD_House_2_June_2023_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
-
-**1. 🔴 WRONG** · cover<br>Caption: **Football Association of Brunei Darussalam**<br>Asked for: Grassroots football → got page: Football Association of Brunei Darussalam<br>2023 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:FABD_House_2_June_2023_01.jpg)<br>AI sees: _FABD House building, headquarters of the Football Association of Brunei Darussalam_<br>Why: The photo clearly shows FABD House with signage confirming the headquarters of the Football Association of Brunei Darussalam.<br>⚑ asked for 'Grassroots football' but the photo comes from the page 'Football Association of Brunei Darussalam'
-<br clear="left">
-
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Calhan_Colorado_High_School_Physical_Education_equipment_by_David_Shankbone.jpg/1280px-Calhan_Colorado_High_School_Physical_Education_equipment_by_David_Shankbone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **Physical education**<br>2008 · CC BY-SA 3.0 · [source](https://commons.wikimedia.org/wiki/File:Calhan_Colorado_High_School_Physical_Education_equipment_by_David_Shankbone.jpg)<br>AI sees: _school storage room filled with various physical education sports equipment_
-<br clear="left">
-
----
 
 ## 📝 DRAFT · Lorn Panha's K-1 Shot Leads a Big International Window for Kun Khmer
 `2026-12-01-news-2c3558` · 2026-12-01
