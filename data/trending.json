@@ -1,691 +1,283 @@
 {
-  "updated": "2026-12-01T13:42:44+00:00",
+  "updated": "2026-12-01T17:43:11+00:00",
   "stories": [
     {
-      "key": "5143b1d9bf",
-      "title": "Malaysia’s badminton chief threatens boycott of 2028 Thomas, Uber Cups",
-      "summary": "Malaysia’s badminton chief threatens boycott of 2028 Thomas, Uber Cups A News",
+      "key": "0b11fc26be",
+      "title": "Malaysia Threatens Thomas And Uber Cup Boycott Over Major BWF Rule Change",
+      "summary": "Malaysia Threatens Thomas And Uber Cup Boycott Over Major BWF Rule Change NDTV Sports",
       "lang": "en",
-      "sport": "olympic",
+      "sport": null,
       "outlets": 17,
       "growth": 0,
-      "heat": 38.53,
-      "published": "2026-12-01T12:08:52+00:00",
-      "latest": "2026-12-01T12:08:52+00:00",
+      "heat": 37.22,
+      "published": "2026-12-01T07:59:44+00:00",
+      "latest": "2026-12-01T15:36:25+00:00",
       "refs": [
-        {
-          "source": "A News",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMWkyeWlHS29GX2JIeG5Yb0dQZUltT1VaU21CRXkzUXJHQUFzXzNKVktlQ2tGdDhMMzlMNVM4cnJFOUFzS0haTHAxVW5YR09ydGNKb294LWFoLW1HbmFkOW10bUQtVmY3VExSUUczUjh5dEZYVjZLSV9OZGJ0ZVVLMk9VSVR3NGdPWGQwTkw0WmZ0eW00Xzh1dU9BOUxyaUh6VjV3YzZuampCRVYtcV8w?oc=5",
-          "title": "Malaysia’s badminton chief threatens boycott of 2028 Thomas, Uber Cups"
-        },
-        {
-          "source": "Wisevoter",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQazZvSmctTjVqVVJjMERNR0xBWVRTcXVDQ2lkSEJrR3dXcHJwMUdfRWo2c01PQ2g1dFF2NnJydXAyckhLWEIxTzFINUdDLWZLb3pLRGNaLTFaVzFLUXhfaGZrdXFlX2phcTVPM3lvOHVZUngyLXZSamVwMjV2OU9vNURvcHROc3lNWV9zX0IzNnJaRVZSbnBSMFpNNzRKcDQ?oc=5",
-          "title": "Malaysia Threatens Boycott Over Badminton Format Change"
-        },
-        {
-          "source": "Free Malaysia Today",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRkRUZmlycnNSNkJzVy1JR241MDR4aUlXVXJCVVdnOGNyRktSdjhEMlVpR1dVZEFkN3d2Q2NyQUZZMGh2VFd3S3diMDlOT05QNjRrbV9rNGwyUlBDOHhDVjVrUGtVdVh2QVJtS0QtVlRoMExGanpiMGFHQTMxWWxla2hCMUN1YkQxaHh4UjhMOE5vSlUyMmltZnMwY0thQkVMQ2R4U3NSQnZEZHhGUkxENV9NNDlGcERBeDU2RjR5WWtMOHBDT0F0VVR3?oc=5",
-          "title": "BAM threatens to boycott 2028 Thomas, Uber Cups over format change"
-        },
-        {
-          "source": "BusinessToday Malaysia",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdjEyQlc4Qm9yb095QkFIZ0lIUHlXd04xNmFhQ1dGSUhIVU54MG5PUllfODVPQVFubWhqS01Zc0IxZkFORkV3WjdyMWtNTlU5elhVMzBnMlBBUk9XbFFVY2NMU0VmT2tZNnpkd3JUOTRDbzZWb01XVGQ5dGp0ZU80VXQtdnpBRjZwMm1jMFBKWGcxYmJiT054YXBtUWNyMjNPOFVzR2w4OGRPU2F1Z1o0?oc=5",
-          "title": "Malaysia Threatens Thomas, Uber Cup Boycott Over BWF Format Change"
-        },
-        {
-          "source": "Newswav",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRkF6ZlFXQ2VEUEVCN29FdEZzRFQxYjl0bVJxUGtSNEdIc0o5b0gzblJ5ZG9TeWJzejFrTDZVTmJHeUkxd1RDNXFaaGhUVHRjQjRnbVFPX1kzSVdGQlcwM2pJZGpvZ3F6djR6Z3g5Sy1JdDJ5ZmRIdHpIWmZwZ1p1VTlBT3E3Zm9vRWw5SGY4X2M5VnZMdWExdVhseF9iWTZlUVU3XzlUUTh1UTJfUlpQcFZYNF9KZWs?oc=5",
-          "title": "BAM chief warns Malaysia could boycott 2028 Thomas and Uber Cups over format change"
-        },
         {
           "source": "NDTV Sports",
           "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSkMzNlZmYXFUTnB3Yk9BQjhMcHRjZXR1alBTY2dqMzExampNeWV2Vk41TDhiUXFIR08yZUVBTTlRTFRRR2RJTEhaUlZLVTl3TmRSOFdyUVdKQ1gtSlhsX1JpTXhjem5ic1cwRGtvcUhqQkxwVlZENUhmQlhibE9vbkk5TkRQV3MyckRGSnNZRWp1ZzFuUE1mREZFWDdJVjFBenVFYVFlcVFMYktuYmRBY3laT1NlRGc?oc=5",
           "title": "Malaysia Threatens Thomas And Uber Cup Boycott Over Major BWF Rule Change"
         },
         {
-          "source": "ANI News",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNU2tOVHo0T290M1FIOTN0bkFSWW9pVWk4MkVoMkZtcE5WejVYbmNSMGdFUVV3UGJaTVVlSW52Wlc2ZWs2YmZrYV80dTFCT1Vfa2FjeGZKMENBN29Tdm9WWXlLS2F0T09NUHp1ZWU1VWZQdGZOUXRSTjlNcF9yTVVxdE01SEs0alFiWmg2S1RxN01nMnFQanhJRzZmSFpFVnVPdnp6cEFVc0VCclhWRUltZm9BSU92QlNISEZzVVowUllueUIwZkhGbnVrN1h2dlYxYkpLckZESWJvYTItSUpCcg?oc=5",
-          "title": "Malaysia threatens boycott of 2028 Thomas and Uber Cup over BWF's decision to reduce matches"
-        },
-        {
           "source": "India Today",
           "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaUFfdC15d1YyODRhWkpjTzlfRmotek1IdkJlZzAwRVFUNEFuUUtham5VNnpBVWhVLVVUV1JUTWpkeG1NOUQ3aWhJQURTdWZraWZGa3Z1T1hCUTRwRzg0cVVGdHkzS1oyT19JYUR4NkVVVjBIZ2R5YU13aWJCa3VJNVNCM3RnV1duS0IxTTFaMGZGSnZKdnQ2NGtzOGhpNGRJeGJIaUs1NlBYR1FJWk1HQndkRkVmLXprUUhEQzVqWS3SAcYBQVVfeXFMUF90RzR6bXRQcTlCcW9raUxEQWhBNkN3dDI3QXJkdkQ2bVhOcVVTUmROTmdkM0ZuRG1tMU11bHNzQXZ4eVFxaUdjYXYzTzdhU2pNOHZxWUJFbS1uMW9RTUxheExkb2ZUSzM4QUNLUGZzcE5HdFhObnJ1ZjJCQ21Dc1lFM1R3eTRncndLVHgtUGNNTmdNNXRpUTgzcEJZTUpTRDBXWVJoU0FYeUtkelZ1azlTVFVxa2VDUTREcW1DZmx4N0dENXpn?oc=5",
           "title": "Malaysia threaten boycott of India-hosted Thomas and Uber Cups over BWF's new format"
-        }
-      ],
-      "first_seen": "2026-12-01T13:42:44+00:00"
-    },
-    {
-      "key": "95a72e36bc",
-      "title": "Tinubu Hails Maria Wophill On Winning World Athletics Woman Of The Year Award",
-      "summary": "Tinubu Hails Maria Wophill On Winning World Athletics Woman Of The Year Award Arise News",
-      "lang": "en",
-      "sport": "olympic",
-      "outlets": 17,
-      "growth": 0,
-      "heat": 37.86,
-      "published": "2026-12-01T03:56:03+00:00",
-      "latest": "2026-12-01T10:05:22+00:00",
-      "refs": [
-        {
-          "source": "Arise News",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPODFBcHVzMkEydi1hdmp3OS0xdjlkbFJZc3dGV2w0ZWtEX01oSmRkNXVTNXBibkwzMFM3dGpjZVhLT2p4c2w0MFg3NEtvaGplclRDSjZJNzBPTzRNM1M2eFhqVS0zR1ZrUTFIZG9oMGYwYVg1bkt5eG1yNlFhdU1wdm84UFM5ZjVvXzBSWFR2Smd6Z1ViNHBVakh3UUV1ekhJ?oc=5",
-          "title": "Tinubu Hails Maria Wophill On Winning World Athletics Woman Of The Year Award"
         },
         {
-          "source": "Punch Newspapers",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9yWFVDWkZkQmhMV2EwbGhNaWtabEhHdGZzLWU4Qm13THVKbjdkV242TGVjTG9zRnU3Rk94UG5tQ2IyT1hPTDVaaUpuX2xCT1U1T3h1dTdwVkFyNU00LUVHUXVaYmtxdGNrTWw4TWNiOUFDRkFHaXp3bUtkeTY?oc=5",
-          "title": "Tinubu felicitates Wophill on World Athletics award"
+          "source": "The Times of India",
+          "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNSUY0ZWgxV0x0NHF5cmVZS3A1SVdkS2NFdGliVy1kUW1Yc0pzUFB0QWp1aHBSb0Jna0cyRWhQTTRQdmtwY2xhWkhha1RsanZWMlBwaVJnSy05U2NaVTEwU2RwRHFWcHo5Z0xGa3V6ZFpTaVBWb1pFcmhVcVJBc3Z0Y3pNVXBhTldIRVExcTVxQmJPR0R4TFUzVFA2Ul8zekg1WFFwUV9Bemp6WW5MTXhBaWZTVFJ3U3o3bFV0bTFOZmdMVXAxSklndVJVcHJBNVczcko2R1hYcEdBaEFEdzdhNm0yMllTZllDV1dYWEE0a3kyQmZQenhuT1FfQ2Q4d2dyb1o3eHZIVXlSamhXandFVTdHM2x1Q29p0gGeAkFVX3lxTE04dDFMQUExSEhSb2x0NGdmOERKZG5xQUFDZHJyMjBTMTdXdGN1VHU3WjVhb2ZwOHRBSzR5TDZWQWZnWDg2Z2JoSWRVWUlBNEpvOHptbWphbFdQQnFIMldRUjVPNlN4eHNMdlNKMkJXSERxTjZVd2VtS2Nld2hsU3lkQTNpTEYzT2ZRY1FQVUtNeHdFTnl6QzdhM2kyc1JuYnc4cmp5SUV3c1RCNXRoajAxRnFlLVZ5cFJuRVktaTlrVnFxMVFqSTZCQlQ3d0FEeFNDSkhzTHQxaXQ5SjZUZTl6N3ktcG5lM1YxWHVfY1E2ZkRYak1vS1M3b05yc3gxSHplTU5JOVlpTHQyaGxKZkJpbHIxbmVYRWZNYUpJQ2c?oc=5",
+          "title": "'Prepared to boycott': Malaysia threatens to pull out of 2028 Thomas and Uber Cup in India over BWF forma"
         },
         {
-          "source": "Peoples Gazette Nigeria",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRnVycTVUUllRaF91UTNPWjNjVTlMWmU3ZDl6ZVhfTFJDQk5rSTBiVk10U0xLSlUyVHJPR2FpVEt2bHRxVUhLdnVwdkozYno0UU14OTdrOXFicUlrT3JxcUswSXRFNVppdXV3djIwaE9RVkFHd2xqa2tHaTJXdVpWOEdrZ0RZQ1Q0b3g1b1hB?oc=5",
-          "title": "Tinubu congratulates Wophill on winning World Athletics award"
+          "source": "TRP | The Rakyat Post",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTW5WeTFWVFBxakl5WDVMbldfWWwxcVFac3Q1WC1OVWlwUE0yNEVJeDBRV09pVmJDSXBhQjQ0QkN0RXpXMkMwcnVzc0M3UlZCd1NpRURhUFJZMXZoNW9haEJUMEc4SUpQWXpELXgxNE5rSmJxbzYxd3N2a2FKMkVGWVFMbTNnOUVJMF8tc0FYX1BpbjMtRVY2TGdhdXgwZjN1ZjIwVEFIc3JDTE5rNlhnNDdn?oc=5",
+          "title": "BAM Ready To Boycott 2028 Thomas And Uber Cups Over Format Change"
         },
         {
-          "source": "https://thefact.ng/",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9SbWIwSzhIeXcwTUxaOWE1eWM3SjdpbURVS2lhZ2d1cTZ0M0Q3RUlOZS1jYXlVYjA3V3ZzcnM5VE1FZk85bl9sdFh0UUFGY1QtY01CbFNBYjhRbDc2b3BENlFBOXlINVBVVllXNEZuTWw?oc=5",
-          "title": "Tinubu Hails Wophill’s World Athletics Award"
+          "source": "A News",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMWkyeWlHS29GX2JIeG5Yb0dQZUltT1VaU21CRXkzUXJHQUFzXzNKVktlQ2tGdDhMMzlMNVM4cnJFOUFzS0haTHAxVW5YR09ydGNKb294LWFoLW1HbmFkOW10bUQtVmY3VExSUUczUjh5dEZYVjZLSV9OZGJ0ZVVLMk9VSVR3NGdPWGQwTkw0WmZ0eW00Xzh1dU9BOUxyaUh6VjV3YzZuampCRVYtcV8w?oc=5",
+          "title": "Malaysia’s badminton chief threatens boycott of 2028 Thomas, Uber Cups"
         },
         {
-          "source": "Real Broadcasting Network",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdVJldGVIQXJNei11RlRIeUFVUnRDUG5KYm9CUU1UXzZRMEdMY0pUYkZYOUJjMWRKWnl1RVlkQkdvaExXVlBqQUVnQ1gweHRPN1FLeWNkdUdWcDhEWVRBbXRtUkpSRHYxS3Q0NG5oS0Roakx0TUtBNnp3ZjByU2cyeTh2R1plcmNRa3BWNWNVTGY1YVYzTHB2a1RlaC02cnpoR3c?oc=5",
-          "title": "Tinubu Congratulates Wophill on Winning 2026 World Athletics Award"
+          "source": "Malay Mail – Sports",
+          "link": "https://www.malaymail.com/news/sports/2026/12/01/bam-has-a-point-sports-minister-backs-stance-on-thomas-and-uber-cup-format-changes/245511",
+          "title": "BAM has a point: Sports minister backs stance on Thomas and Uber Cup format changes"
         },
         {
-          "source": "GBC Ghana Online",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQX1h4X09Vdjh6M2I3YUlWRzFpOE4xRDdSNjhjTy1WZF9QTGMwN3doLVEtYk9ZR3VnUGRkdGh1TXJDOEFkNXhhZ0tHOTJHZTFwRGJJX0lLR2xsa0ZZMHJGVko4My1RUjVBRUpkVzJOekFfTGlHVDBaRkpZdC1uQzlCWHdsR1VEMG94VGpyQkFZTDhST2tPcUdfdGFpRmV4WXR3bUtmczNBbWhqRGFrSC1WSjVn?oc=5",
-          "title": "Masai Russell Named World Athletics Women’s Athlete of the Year"
-        },
-        {
-          "source": "조선일보",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNb1pWMkRqSEVmX1F6V3VxakRndzVNTHJGX0pBUzhwZnQtWFJueWx5ZmVzZVQ0RmljbDZSM1JZMHBWTm5hYTVLZGtqcmpEWVozNjQwMzNWbXNPX0NPZ0FBM1p1VDJtMS1GQzF0RWtNeGNjSjVlRUpLckVrTjJYbktyal9KTWNGQQ?oc=5",
-          "title": "Dos Santos and Russell Named 2026 World Athletics Athletes of the Year"
-        },
-        {
-          "source": "Canadian Running Magazine",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNLVlpY3VqaXlUMDRORlV3WEFiZjlTNF8xZGRIZld2ckd6VW5sQUFjeGRtN0JyejJzeWZCS0VKYVJ6MWYwQlU2NUw2UFVJZGFGY0dwcFgzbFJ0SkVuVlVUR1A4YlkzSGVpOFJpbkREUnRmN25aLWp0alJPLXM0QVpZS2N2RUN0aU5OYWprYW1KcjdsSmM?oc=5",
-          "title": "Hurdlers sweep World Athletics Athletes of the Year"
-        }
-      ],
-      "first_seen": "2026-12-01T13:42:44+00:00"
-    },
-    {
-      "key": "9c74a91b24",
-      "title": "Musetti beats Alcaraz in Davis Cup final doubles as Italy win fourth straight title",
-      "summary": "Musetti beats Alcaraz in Davis Cup final doubles as Italy win fourth straight title 懂球帝",
-      "lang": "en",
-      "sport": "tennis",
-      "outlets": 15,
-      "growth": -9,
-      "heat": 33.82,
-      "published": "2026-12-01T02:17:00+00:00",
-      "latest": "2026-12-01T10:03:17+00:00",
-      "refs": [
-        {
-          "source": "懂球帝",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9acHJSVENLN2ZwUkRzWndNRGFtbGxDVzdQbTg4Zl9SUk1kaVNwUlNpYmc0U3dWV0lmMkdFQ2NUVG9OM2lJZ2VreFA3NFNZTTA?oc=5",
-          "title": "Musetti beats Alcaraz in Davis Cup final doubles as Italy win fourth straight title"
-        },
-        {
-          "source": "Yahoo Sports – Tennis",
-          "link": "https://sports.yahoo.com/tennis/articles/lorenzo-musetti-leads-italy-fourth-172407676.html",
-          "title": "Lorenzo Musetti Leads Italy to a Fourth Straight Davis Cup Title"
-        },
-        {
-          "source": "Sports Illustrated",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNUpjcHN0N2EweXFjd0hlYkpIYkx2alJZb01ERFZOLV9SNTVaZ1AzWVdidk0zdW5mV05OT3ZOajRzNnpMcHRQWUswakZYajB5M1pzZm1yQ3N5RUkyYzZ2ZmxBWEpQQndUWE85MG14d2xET0VPTFdON2xWN3Btc3kySV9WX3hBNFVILW9nVGtEZ2ZFcUZZVWIzVWxTN2dOd0R0WHF3WjZkMjVVOU1ObVpB?oc=5",
-          "title": "Lorenzo Musetti Leads Italy to a Fourth Straight Davis Cup Title"
-        },
-        {
-          "source": "National Bank Open",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQ2IyRThSLWNaQlhWRW5taWNEWjZkUGVmY1VERmFfejVtUGxrTkZoN1dvbWlHc1RHMGlocTNTVERNQnFfa3ZhT3lTUUNMV0VzWDE2VkNpYlIzdXU5dFA1WDd4QURWUi1oRk9VSFl6OEN1Tkd1M21qcTdUdk1xaDlmaEVGNUJQMGpwcnRLUUtkZVZsR1FmcjZzdHJBdmFndmFaMV8yUXlONl9xWkFSUHh6Zg?oc=5",
-          "title": "This Week in Tennis: Italy Beats Spain For Fourth Straight Davis Cup"
-        },
-        {
-          "source": "Wanted in Rome",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcnBqbzRDbkVOeU5oQWgxSF9nVzUtLVlXRmUzSjVYWXFnZGZnV29OSFdxRUNUbUlwaklTLTJmbXFHS0FxVWNYejdDaDR4X1BXLWtIWkd0dTIwZXhROV9wR05WTFdTOGRaMWV4Z2dvd1M3NHVFNTQ2V1FtUzRIX2VEYzBRVEF6N1RBbHg3RHNpOEp2cnVfRUk0c3hlSTRBUl9kVkFRcV96MA?oc=5",
-          "title": "Italy makes tennis history with fourth straight Davis Cup win"
-        },
-        {
-          "source": "Jagran Josh",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUmQ2N0M0MXRla3BDN0l0UFhWNDVVck1TdFFjd2hRMGI2dnNTWG1iOXoxQ25KT0htZTJLdW85aG5KcXRaNkNBb1BNQWhxbXRIZkNCa0VweG9lSm1sWWoxZVcxMDN6V250d3c1bkxWMWpranhlMjNNNkhHZmNFc2hCLV9oMEF3OEZ1WnVNekgzR1FPR3BaWU13TEpXQTRzOURTcC1Ra2x0a2hrdHRfa1NORmJHVF9iQjFXaDhFLUdRU05LZklfck5obkhMOE9CQdIB1AFBVV95cUxOcDB5LWFETkxGR1JTS3Z3U1pIajZKSGNPeUgwelVIMEttRG9JcmtWd2huN0VhbW1QdU1VNDhVWnJCalJ1dzQyMmlzX29xNWY0cWVIWTJrd0dPUWQ0NVkxdWxENUh3YkFISnpQUkZxNWtGSjlzaGx4UkxUWnFFVkFkellSdHhRMVRaWVp6UEc1M3V4TElMVFl3U016aXppRnUzYW9kSzJFMWdPYTR1WTNZV09mT0ZkXzZmWXdJWUVYazZlMTRqVFJwaXZBS1NwTTd5VGcycg?oc=5",
-          "title": "Davis Cup Tennis 2026: Italy Wins Fourth Consecutive Title and Fifth Overall"
-        },
-        {
-          "source": "Tennishead",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOOUY1QjZHck9wSW5jS3JBclNoZGpEMDVBNkJsLXV6Vmtmbk92elNVWko1Zk5NRWh4clRuZVhBUzNmdEFQMUtwUXBwUWNUeGcyNTE2WmMwdll2RnRZVWs1dmlXdGZTYWhrazhyZE8zandBTmM2TUJNNHhjVHY1akRlTEU0STlBVW5VY2ZTWFZScFJYY05laC1xX082bjNXSldpMG1tdDZhVEZsT3RSNDlLQnJsMkFfX3YwSzlHdmtPRzlpR3dKVFd5R1BjYw?oc=5",
-          "title": "Carlos Alcaraz should aim to match Jannik Sinner’s historic feat in 2027 after losing in the Davis Cup final"
+          "source": "Tempo.co English",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQ0pPLWxWOWlUZVhxQnBTNXVadHBCSWtrVF9GZjFYbzQxbE9uNDJ0RXhELU9fQVZiT3F6bjZtWmtkUG50RGllUDV5LWNEVlVYVlFqNGhBV3ZDNURaeFVTcXRWYkJFS3hsV3NEWEZBN3NvNWY5Z0o0X3FTamRXUFc0X3NDLVVQb19PZHJudEdUODktazltUlRwWg?oc=5",
+          "title": "Malaysia Asks Indonesia to Join 2028 Thomas, Uber Cup Boycott"
         },
         {
           "source": "Yahoo Sports",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNTkzNk1WNk5JQ0k0cFZmRXluQmxkUmJwa05aWkYxUUR6V21TSlFSdlRJdy1jQ2JBVzRpQ3hsOTBCT0JuRzVwaGJNa2ZsZmV6NF94SjB1OGNrNGV3cHhmQ01pREd0ckJGVk54VGgxS0tLVjBfRmp1V0pSNkRXTm1WUGlTVVRhdTFmRDBZYmZfSDZqZDltSU10ZDM4NUU1dw?oc=5",
-          "title": "Carlos Alcaraz Consoles Partner After Emotional Message About Decisive Doubles Loss to Italy in Davis Cup Final Amid Backlash"
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPLTY0OHRFanhjUENxTFZfQ3F2R25JZlQ2UjNWaWpvYkJ6eWtPZjVEanI1eF9aMEJpeWZQT2RrTzJmaE9XQXhXdWJFRFEwZUR0Q0YxdGlIY1FrXzVzMkNFZjJla2x0blBjdEU0WjdKMzE3ZmJuNmNid0lWR0FLX2lzZlFhc3dSY2RZZlI4?oc=5",
+          "title": "Conor McGregor Open To Adding One Rule Change in MMA"
         }
       ],
-      "first_seen": "2026-12-01T04:15:00+00:00"
+      "first_seen": "2026-12-01T09:42:37+00:00"
     },
     {
-      "key": "933c2b3e3f",
-      "title": "6 школ Тульской области получат инвентарь проекта РФС «Футбол в школе»",
-      "summary": "6 школ Тульской области получат инвентарь проекта РФС «Футбол в школе» Донская газета",
-      "lang": "ru",
+      "key": "7b26eb50db",
+      "title": "Arteta defends Arsenal amid fallout from City handball row",
+      "summary": "Dec 1 - Arsenal manager Mikel Arteta rejected suggestions that his side have benefited from favourable refereeing decisions after controversy over a handball incident involving Viktor Gyokeres in Sunday's 2-2 Premier League draw with Manchester City.",
+      "lang": "en",
       "sport": "football",
-      "outlets": 10,
+      "outlets": 14,
       "growth": 0,
-      "heat": 27.59,
-      "published": "2026-12-01T12:21:46+00:00",
-      "latest": "2026-12-01T12:21:46+00:00",
+      "heat": 32.1,
+      "published": "2026-12-01T15:27:42+00:00",
+      "latest": "2026-12-01T16:53:23+00:00",
       "refs": [
         {
-          "source": "Донская газета",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8wLXlUeVpybUNmYzZEUENJWFNzQkhScmZEVlZLcGJkajZUbUZER2NkdkNaNjhZZTNCVFlNMDByaENHTzloa2p6akxkdw?oc=5",
-          "title": "6 школ Тульской области получат инвентарь проекта РФС «Футбол в школе»"
+          "source": "The Straits Times – Sport",
+          "link": "https://www.straitstimes.com/sport/football/arteta-defends-arsenal-amid-fallout-from-city-handball-row",
+          "title": "Arteta defends Arsenal amid fallout from City handball row"
         },
         {
-          "source": "Рыбинские известия",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA2MHJuLTVWV05hYkwyd3VJcnc3Y2w4ODhlQ1ZaX1JNazNNWmI1eWM1OXRKRnhiTnhacTdKZDFlbTVjRWlIbnQ2S2pTaExudlRqa2N2am53?oc=5",
-          "title": "Школы Ярославской области получат инвентарь проекта РФС «Футбол в школе»"
-        },
-        {
-          "source": "www.vest-news.ru",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KOHVPVnc5eVdCcUNobmJyNzk4Zl9QVk1ReC1JMk5Bc3I3Ry1zWGVuRnNEUjJ2YmNHWENfYVBYTlQ5TmVjQjJReE5rSU5oUWVnbHc?oc=5",
-          "title": "17 школ Калужской области получат инвентарь проекта РФС «Футбол в школе»"
-        },
-        {
-          "source": "Metronews.ru",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNV3NkZlFpRldfbTU0enBwR0sycW9SaEt3TlJUY0UzWElKS1E2cmt2UHFLMG5IaFktNkh6TjBuMU5QT29yN3lsU3JBMGpNdlFLUC1nNTB3eXAxN210U19fUDVndzlEQk1pUGdhdFYwQjJ4RjVFX2FJczVOdjZwVHFCTE5MU0ZraDhkb3lNVnBDRmg1ZFNPTFFmX1V3TDYzeW1wSjU3SlJONVMzY2xEMFkwZWpyQnp5TTBiOXh3WTl3?oc=5",
-          "title": "37 школ Санкт-Петербурга получат инвентарь проекта РФС «Футбол в школе»"
-        },
-        {
-          "source": "lipetsktime.ru",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPV1VPb1NyZERrMW1PdENRSlRhZFpwT2NkSjMzT3M5ZTVTR0lfZXRhWWNrUV9IYThEUFoxMTVhUnRHX21pbVJhbXY1b2JkX1ZOTExmc1A3TXkyYTNhaTdNSkljRjhkY3ZxSmJCZXBMUlBEc2hPUUVwSGJvQXMwZlh1OUNWSmZucF9rZms3MzRKS3BTUlBSYXJDWURPTzAxR3gtRjVLOVYxNVbSAagBQVVfeXFMT1dVT29TcmREazFtT3RDUUpUYWRacE9jZEozM09zOWU1U0dJX2V0YVlja1FfSGE4RFBaMTE1YVJ0R19taW1SYW12NW9iZF9WTkxMZnNQN015MmEzYWk3TUpJY0Y4ZGN2cUpiQmVwTFJQRHNoT1FFcEhib0FzMGZYdTlDVkpmbnBfa2ZrNzM0SktwU1JQUmFyQ1lET08wMUd4LUY1SzlWMTVW?oc=5",
-          "title": "9 школ Липецкой области получат инвентарь проекта РФС «Футбол в школе»"
-        },
-        {
-          "source": "новости Пскова и Псковской области сегодня",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9zOVBEOHRTWUE1VUtWeXlycWh1MU44QVNVTG1zZWFKbmlqNHFUMThkN0xEMDE0RmF6dWVyZGdqdnp5a3E4MDRnbGhacllzYjln?oc=5",
-          "title": "Шесть школ в Псковской области получат инвентарь от РФС"
-        },
-        {
-          "source": "Бердские новости",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWHZ2cHlpbzk3d1J4TGNGb2doN3BMVnBNbFR6WGlJZWRuQUpMM095TjVqVmI3OEZleWZXd2FSbVJMU2NLMmxIMV9ScklHOEFuLVZHOFF0dUlHY0tTYkZEWjJscmFKa3NMaVpHODVwY3h5YmZIdmQtTndKMENCY0g5eGlhOER4ZVJXb2pYdWpUQUJ5OEQ5QlhjTWVUNm5rbUXSAaQBQVVfeXFMUDRjcmVXa09jcUZrb0pGcE9PZHpsWGJaczhmbUs2bWlWUWlaYVdwTGRDMVRWUnRIZ2tDamJwZ2xvUW8wWVo2SW93QWNTcmdzbWJUNTcxZUVxTFZpd2I1eWtvYlRxM1F2UEsyMmhVd0Z4VzdPcGxfWHJMSlhZbHBYbXdkLXlVNF9LQVQ1VnNGdGN6SWJoamRycTNHRWdpV2dqZlR5cnA?oc=5",
-          "title": "14 школ Новосибирской области получат инвентарь проекта РФС «Футбол в школе»"
-        },
-        {
-          "source": "Пензенская правда",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeW13YWc5QlRuY1FaOXVjekFEV3RjOEhaenlkVGxnYmpKd2lIdU1FalJpXzkwUy1fc1E4YXRqc2pTRmpkem9JTjdTaFdZdVNhV3ZxdnVZSy04ZW5qTEVUcVVwZ29xVWtaUDluRXlxZ0lNdjl6M29RRnVkU1cwRlprakxtSGFkN093Y2l2VTdPdUJFRHBXc3Z6NGE2SjlZSGh1LVg2RWdxaTF3MkJEc2VSUUZxc3o?oc=5",
-          "title": "18 школ Пензенской области получат инвентарь проекта РФС «Футбол в школе»"
-        }
-      ],
-      "first_seen": "2026-12-01T13:42:44+00:00"
-    },
-    {
-      "key": "33616e6d55",
-      "title": "Онер Сейилхан завоевал бронзу на этапе Кубка мира по боксу в Ташкенте",
-      "summary": "Онер Сейилхан завоевал бронзу на этапе Кубка мира по боксу в Ташкенте Sportinfo.kz",
-      "lang": "ru",
-      "sport": "combat",
-      "outlets": 11,
-      "growth": 0,
-      "heat": 27.39,
-      "published": "2026-12-01T12:00:00+00:00",
-      "latest": "2026-12-01T12:00:00+00:00",
-      "refs": [
-        {
-          "source": "Sportinfo.kz",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZFlPREVGSEdYZWFIRlR0X3dfNUtZT0ZJbTlRMFlyTjBqUzdFSUlLMDRpSEk1TTdFeWFYM1FMcVJKS1ZDLWZ1cjh6U0QxWVRxV0Q0R3JBY3VNdmN5RXhYTm9QWTFBQUVFb2h5a3JlaVliNXRHX0RVV2RGdUJrSGVWMzZDN0hKalhvNDh6c0FqcV9VeTRpcE0teGQ3blk5ZEVvRGdqN3dlSW5DYXd5WFV5RGxVWU5xV1ZSQm9FTWctZw?oc=5",
-          "title": "Онер Сейилхан завоевал бронзу на этапе Кубка мира по боксу в Ташкенте"
-        },
-        {
-          "source": "Спорт-Экспресс",
-          "link": "https://www.sport-express.ru/martial/boxing/amateurs/news/avetyan-zavoeval-bronzu-kubka-mira-po-boksu-v-tashkente-2481109/",
-          "title": "Аветян завоевал бронзу Кубка мира по боксу в Ташкенте"
-        },
-        {
-          "source": "Матч ТВ",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOXzhmRkVWbVh4eWxFVzFfd2MyUEtyZTQzcGdoaHdXUzluWjhzd3VaVVFWdnBvYTViZGRTQ2dTd2hJUUNJMGgyRDluMTdiVGVTckkwblJ2S2F5WFotVVdaTllyTGNFek9NdFVWdEtNQ2s5TFk1UkpVc2tXbHZmZmNNMVhCeWE2WjRUQUNIb2hVVkJwdk9lejRVS0pDQWVXWTVPUDh3cGM4VUhIM3MwV3VYcw?oc=5",
-          "title": "Россиянин Аветян завоевал бронзу в финале Кубка мира по боксу"
-        },
-        {
-          "source": "Sportbox",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUDlGUmdsMlN2VEFrTll6RThMN2pWd1I3Yjd6clNSQTNJaXNCR0J6SFcwOXlieEI4Y1RraS1NMXFFZTFLMTRBN0dtNW5xUHRGZDRLSmlYNkFKZlpQQ3p1ZDAwdjAzRlZKeWtrRmJMdnJuUGN4OXVOMlJFNi1rNENzRF95MFpZVEotUHp3RWMwd0FYd0Z2RzRTYy15Q2pzajdPWVVUOU5zZnFSOWxEZndpa1JWblNHdjFVS3BscFBVbEE?oc=5",
-          "title": "Россиянин Аветян завоевал бронзу в финале Кубка мира по боксу"
-        },
-        {
-          "source": "Day.Az",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9OWmxYRWN5d0Q2a0dpS2g0U0lKYXlLUG1oTk9waHhmdUo1QUluSmtEM204S0NxVTNpRDVncWVVY2ZqY29XakhhOUg5QnVUYmc?oc=5",
-          "title": "Азербайджанский боксер завоевал бронзу Кубка мира по боксу"
-        },
-        {
-          "source": "Советский спорт",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaXY2Szh3MGduanA0VS1kOG0tOFlLLW54ZkM0Z2VZaU1fOTg2U2pxUGVTbHFVeXZaakVPSFNFNWVjWXNZbEJIb1poS0VTcjlHWVg1ZENmdkx3VWo0Z1lWcklxNlJ6ZGk5c2ZEcXFscm5TeHhUYkhobTh4T0JwLW01czhFS2JCLUlKUG50UVJiWFo1WVQ5R2drRDRR?oc=5",
-          "title": "Чумгалакова завоевала бронзу в Финале Кубка мира по боксу"
-        },
-        {
-          "source": "Kursiv Media",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTFhYRnN3YXdkYW9DbmZEQU1MUFRGenZWZEQyTVN5dXo0NUZtZDNiMUw5Y25DZ01xamFVUDg4MS1OSy0zNmtNcjBLYm9RTmkxZFNsU3ZuMG9Hb2N3MG9DOWNGVXhCSDhXYm11U3FKZzBwOFNZZTdHZXpKLXRSZnZma0dhMmNOWmxhRnk2ci1xZmpXXzBEdlBsbWJnMm9KdTdGMktKekFKVHV3MXhWMFNPaHQ2Zw?oc=5",
-          "title": "Дина Исламбекова завоевала бронзу финала Кубка мира по боксу в Ташкенте"
-        },
-        {
-          "source": "Ұлттық олимпиадалық комитет",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOa1VqVUYtbThIVUdnZ1RURy0zdVBPQVZnOUc1bHduOGZOdFFwLVk5Nm4zLXBkZUYyQnlCcl9JTlM3SVpjSGxWR2RwN0Fac0ppeUstd0NIVDhaZng5amNtaGdNaDdQRHRqV2F6RDBSZTZISFZnSlU2dml3dFNhX1Q4UUtNcl9UZWdLRENjZ2FDTUhLSjU4WWtBOVJzOV9wQ2hYeDlXUi1DOVl3QUJyRl9nN2wxQmg5dw?oc=5",
-          "title": "Дина Исламбекова стала бронзовым призёром этапа Кубка мира по боксу в Ташкенте"
-        }
-      ],
-      "first_seen": "2026-12-01T13:42:44+00:00"
-    }
-  ],
-  "known": {
-    "8fbd6ff2c7": {
-      "key": "8fbd6ff2c7",
-      "title": "Antonelli wins in Qatar after offering victory to Russell",
-      "summary": "Kimi Antonelli beats George Russell in a private Mercedes battle for victory in the Qatar after the Briton was delayed by car damage.",
-      "lang": "en",
-      "sport": "motorsport",
-      "outlets": 19,
-      "growth": 0,
-      "heat": 43.35,
-      "published": "2026-11-29T18:14:15+00:00",
-      "latest": "2026-11-29T18:14:15+00:00",
-      "refs": [
-        {
-          "source": "BBC Sport",
-          "link": "https://www.bbc.co.uk/sport/formula1/articles/c3pw4v8z9p2yo?at_medium=RSS&at_campaign=rss",
-          "title": "Antonelli wins in Qatar after offering victory to Russell"
-        },
-        {
-          "source": "News-Press NOW",
-          "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxObzE0M1NybWJvZmNKSFl3T1JCaGFBOHAxMUV5alZ3Wm05aV9QZjI2TU83UkEwVWNBdkw4MGpxMm45QnZBclZrZWxKUXBITGdrQWJxdTR3aU1Cd3FWZE9nUHFWZkZGQm02NDJJUDBrOVNZOUlvMjl5UjJQc1YzcmxvUGczbUkzNmhWLURveXRQamxfV0FZQk8yLTdRRmQ1cEQ5c2JBSWY3TzJveVBiSjFuMXpWR0FzdlNYVWszODFyRnRHaVFaVTdUZjdWOEsxbTdaUXEyY00wc19IZE0zT05xcjNPSV9Val94WUhNbmlnYVh6NktkcERfdko5eldCam5lNHg4VlI0UDRlcEJZUGZzUnRCYw?oc=5",
-          "title": "Kimi Antonelli takes F1 win in Qatar after offering it to Mercedes teammate George Russell"
-        },
-        {
-          "source": "The Killeen Daily Herald",
-          "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOMzdhWHd2eHhqWXp2VjBQcDVOUi1LNG1CU1U4YU5oNU5BRHBpR252TGlELWNnYVBiY1dqWW9mZG1LVFp2Sl9XVlR3dy1yY1dPMm5QdDRENzJVTGt6VHRqdUYyMEVzQlNELWJ4bGsxMldnak5kOXh3Tkp6ZkJ3Ynh0aXZjVWlsUGRISy0tdnc3eW5QbVFmY2lRbGVITEo4R3lFT3FPcDZRZHZEM1FtQU85YUw0OWRMMWxqUnBmek5CbWFDSXV5SGc4Rzc2MVFHd1pEV0RKQU13ZF9DUnRCQ2hmeHo0cjc1aExjT19xUy1YQVJzQ1ZVNGczMElSVm11bEpjLVoyTWdpMkZ1X1V6aTBCTldVQQ?oc=5",
-          "title": "Kimi Antonelli takes F1 win in Qatar after offering it to Mercedes teammate George Russell"
-        },
-        {
-          "source": "WFTV",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5mb1Nrd2JNQlk0TGlaSWVkR0FjRllhTlZxZmxOVkEzOTZmcU0zYjFtUXNwRUlZQV96NE5ndzFoVm10R3FGS1Z5ZjZyaXZ5YVFEc20zNUFXajQ3TEx4VnQ5d0NUUWExMXZHcG1TV1A3c2VGUzVZV25yOWtKNXR1WVnSAZMBQVVfeXFMUGE3bU01TUQ3ZXhQTjZGR1lmdkpaNW15R0RVcmwwelVPNVJiZG83Ni1VdlNaeTFGNzY4UFhxV2hyUjhwYlpTdTNDWTJCY0tlMGxrOHhsMk1EcUtSNlY3Z25Ya2xrcmFQTDh4aGxHLWRVanlRTkRGVmpGc0VsZHYybU5WUmd6S2h6R3k0OTFvQnRrT0lZ?oc=5",
-          "title": "Kimi Antonelli takes F1 win in Qatar after offering it to Mercedes teammate George Russell"
-        },
-        {
-          "source": "Sky Sports",
-          "link": "https://www.skysports.com/f1/news/12040/13617913/qatar-gp-kimi-antonelli-wins-after-george-russell-slowed-by-debris-and-damage-on-mercedes-car-by-polystyrene-block-at-lusail",
-          "title": "Antonelli wins Qatar GP after polystyrene scuppers Russell"
-        },
-        {
-          "source": "Boston 25 News",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZ1VKa2FOd2lwVFNzbGpNZVE2THBXUlZFY2duNHRQeTg2OG1UbWlIOVNXS3YteHpINTg5Q3U1MV9mdTlyWWhOQ2NkdlJXY29EWXhqZkd2VmZOaEdHNjNRU3F3MWJRY1hYa19CSlR4WkVfTnprOERtSHVzcWIyZ1ZISmtHMjZCQzZ5N1HSAZ4BQVVfeXFMTng1YWJCQXI5Y3VZSTdLZTcyQnd6b2ZvWlFmX2h2Qi1LRVQ2UjNHRjZhVlZPLU1tSTBZYmRUQkVOWmhqcDlSZVhWeUM5TC1BUnZJRU1yVzkyanJSMmlWSVdCU3NFSGc4TlN2UGZnUnlCWE1JR29VUDZ2SlZLWUo5SG1UeFBGM3A0UDhNbkRVejVuRjFQeGhTa3NhUkJtX3c?oc=5",
-          "title": "Antonelli takes F1 win in Qatar after offering it to Russell"
-        },
-        {
-          "source": "WJBF",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbV9rbmlza0NKMGRrYUR5TEt5N3VrYmpGa1V5VFltRHYtQnI3ZmZyU1Q0R1FlR1hzblRoQUlVVUl5aE51U2VORnh4ZUQ4eUExbklxd004ZHR6c2UwR3pUdUNfeGJJb0k4eExNRXlyRVE0d2h0S2FrZ1RDUjRGTG9LVkd0QTRqU09NaTY1MTBTQkxVV195TXNObzZYOXc3Q3JhNklGatIBqgFBVV95cUxOeWk2S1dzM0ZWektpNUZrUzZlY1JZNXJlSmdrSXVKUm1pVERiWUtYV202T2RBdHBtdzJWWThrTTg4c1ZTRVF3NjE0ZGlwLXI1TzNPTVQ5NkUyZ2FGUmdBbWJLcm15cFdMZm9DRGxXWWFEU3dPTFdRbVBwVzVVemllbjhRa2s4OE9kZG1LWjNTSXRuNTNZNng1cjh5ZzE5ZHh1NWhTX1VFODlfdw?oc=5",
-          "title": "Antonelli takes F1 win in Qatar after offering it to Russell"
-        },
-        {
-          "source": "Al Jazeera",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNEp4em13UjEyMjQtZGZZb0k5RGx1dGlhS3B3cnd5NXpzOWpCbV9wRU41dDA2RHVRSFlBdUpRR1pkN1B4X1Zva3RtV3NCWlktbEx0OEJGVzhleHVNQVN0QVQzVXpTeVoyNC11RXprbGpwekI0enZGUjNhNHdjWW5wRVNsckhLLWUydy1ENFg0SG5wR0NFak5tMDVSQjI5aWNXQkRDU0FKbm9Rc0ttS0JEX0JHYUtTaEZQ0gG-AUFVX3lxTE0zbTFkWWJ6QVRIWVA1dWxLd2R5X2MtYTh3dWgwM0t3aWpyVGVseU5yQWxRQVlGS2tLSVc3NjExcEN3b1dzNHdrUFQxWFR0ZjdRdTJpVXBINjBaclhyejNzNFlNRWk5OGpVclRrSEROTUMxNmFmbzVXOGM4cXJWQm5OYVIzdWhia3JGSWxqWFZ0eGdLYXUxZjFRc0pJQmJ3NjZyQm1HQ1gzWmhFRTMzd29HTkgzQWtZTjllLXVzSUE?oc=5",
-          "title": "F1 champ Antonelli wins dramatic Qatar GP as debris dashes Russell’s hopes"
-        }
-      ],
-      "first_seen": "2026-11-29T18:18:56+00:00"
-    },
-    "bd246c4a69": {
-      "key": "bd246c4a69",
-      "title": "Антонелли стал победителем Гран-при Катара «Формулы-1», Расселл — второй",
-      "summary": "Антонелли стал победителем Гран-при Катара «Формулы-1», Расселл — второй Metaratings",
-      "lang": "ru",
-      "sport": null,
-      "outlets": 10,
-      "growth": 0,
-      "heat": 24.01,
-      "published": "2026-11-29T18:03:00+00:00",
-      "latest": "2026-11-29T18:11:00+00:00",
-      "refs": [
-        {
-          "source": "Metaratings",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWGtVOWNNUGlIT05VNTloaTkta3JLQTJDMW5sci1DTEVYdVo5NWtrMEZJTVZ0NkhjSzN3WTR6Z0JjbS1mdjY3bkdIN0VOdnlkRzJVXy15UTJYejlRVmRMNkR3ZlpiV1FCV1M3bzBwc0Z6MkJzdS1zZUVjQ2lGbzFmaHY2dkJYUkdLMnV4N1dzYk1VbU9weHZNQ3BIN3pNUmtDblVGRXR3?oc=5",
-          "title": "Антонелли стал победителем Гран-при Катара «Формулы-1», Расселл — второй"
-        },
-        {
-          "source": "Спорт-Экспресс",
-          "link": "https://www.sport-express.ru/autosport/formula1/news/formula-1-gran-pri-katara-rezultaty-gonki-29-noyabrya-2026-2480499/",
-          "title": "Антонелли стал победителем Гран-при Катара"
-        },
-        {
-          "source": "Sport24.ru",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaUlnVEpYQmtBeFdVQkpqaDFoeFI0VnlkX0pfbmlTNGR4aGFWdVk4bE9sN2FCdTZfSGhSUFdWMDFlS1pNRTE0RW9hVTdPeUZ3MWJVNUVyTE9Cd3drRk1COWtfVFlFVC0yOGRnN0FuMmlWcEVGV3J3TmRpSnlydkhTdlFFSDdPci1XY1JiTXRzUmZNZ9IBlwFBVV95cUxQaHV1aDJfcW5pMUZKSU9RU040Uzcza3dVby1uQS1zdXZrY2V5bWltcW45UFppMWtwUUVfSjlxbnpsb0taeGU2N3hKV1M0Yk5BVTJyc3J4aThmSVlPNXlEZmVJUzgySVZTSXE5N2Y3ZmsyOEFHT3l1anI5OUNtU1hYMWx0U1FkR280WWExSHNPY1JJemd5bm0w?oc=5",
-          "title": "Антонелли стал победителем Гран-при Катара Формулы-1"
-        },
-        {
-          "source": "Championat",
-          "link": "https://www.championat.com/auto/news-6719456-rassell-poteryal-poul-antonelli-pervyj-v-gran-pri-katara.html",
-          "title": "Антонелли выиграл гонку Гран-при Катара, Расселл — второй"
-        },
-        {
-          "source": "РИА Новости Спорт",
-          "link": "https://ria.ru/20261129/f1-2134756567.html",
-          "title": "Кими Антонелли стал победителем Гран-при Катара \"Формулы-1\""
-        },
-        {
-          "source": "Sportbox",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOY1A2TEhsS1p5YV82dUk0cGdlSHZUMlM1MGNpTXZ3UmgxNFpvT1hDUHRqS0NjVVRYU0RuMTlLZ2ZhcWZRc0hoREozSXZOS1pOVTBXYm5iRmdpQlRia3pFZEo5ODlGMmVSbFl4a3Nva0pvSVUxUy1fSVlUdFNCOTRpU1VXY1BVWDBHV3Q4TWNuTXVmMnVsUFlsUlVMQ3cwUnJZZUQyU2pGUERlcjRpUmxaSFFTSkU2TzlfcC1ZdnM5LUdMWjBVanZxS2tKTHpmTUs5UTJjeHFn?oc=5",
-          "title": "Антонелли выиграл Гран‑при Катара, Расселл — второй, Пиастри — третий"
-        },
-        {
-          "source": "Sports.ru",
-          "link": "https://www.sports.ru/automoto/1117452993-eto-poxozhe-na-proklyatie-volff-obratilsya-k-rassellu-po-radio-posle-g.html",
-          "title": "«Это похоже на проклятие». Вольфф обратился к Расселлу по радио после Гран-при Катара"
-        },
-        {
-          "source": "Autosport.com.ru",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeVczVzlPRUdzcDlrWVl1Z3dkWlpqMldJYWo3a2V4VmlnRFRpVFdjMVRMZ2tEZXFOT2VpVGVYNHh5ekZobmhYU0JsVTQxbDRYczd6YlotZVowdWxSdE1LQ3EwMmJkTlBILTdxdmVVRUpRMXdzSTYwVXhTcVFCUEtGSWpuLUxkbmxXTFVUWDRqaUItR3R2Z1dPN0VPZU0?oc=5",
-          "title": "Положение в чемпионате Формулы 1 2026 после Гран При Катара"
-        }
-      ],
-      "first_seen": "2026-11-29T18:18:56+00:00"
-    },
-    "9bf8b45a8b": {
-      "key": "9bf8b45a8b",
-      "title": "Карина Ибрагимова стала первой финалисткой Кубка мира по боксу от сборной Казахстана",
-      "summary": "Карина Ибрагимова стала первой финалисткой Кубка мира по боксу от сборной Казахстана Kursiv Media",
-      "lang": "ru",
-      "sport": "combat",
-      "outlets": 7,
-      "growth": 0,
-      "heat": 17.84,
-      "kun_khmer": false,
-      "needs_source": false,
-      "published": "2026-11-29T14:16:50+00:00",
-      "refs": [
-        {
-          "source": "Kursiv Media",
-          "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxPLTBkaS1PYTBCQm1YOUpHTWc0WGkwU0tRSXdTbWNCX0ZVb1pfaDItakx1UGRRZDd4bFRFczFYZl9LRjE3LU9WbUFqVFBCY3NrejNsVHc5dmNrOU81eUZaVFl5eUZ0V1BaWjUyMEY0MnBYMjFJZnFiNVJOYnFkOHYwZ3FQMnAySk5jaVZOeXpzTlFqNUk0QmpJalZPdlUxVW9ndnNIa2JrRTVJVl81dlFuU3NKQmhhTkh2UXdldV9aZlhKODBpQmF3WEFnVVd4TnlZMjVHbHgtNF94YmcxM0RkakYtanZTQ09HTEl4OFpMV29nREczOFI5czExV3cyOTJ3aDY2T2pPQU16MkttbXZmMVUtS3dIUXVpTnRBUTFLMVNtcF9QeWQxVWxWNUlDLU81dTE1emRMZkRtNzYwRmhDQVlFSE5nYmoyMDRoRm1MMXRuV1g4Z0JfWmV4cjNKWElqTUlZNUdsX08xX1FmNGtLLS03ZEo?oc=5",
-          "title": "Карина Ибрагимова стала первой финалисткой Кубка мира по боксу от сборной Казахстана"
-        },
-        {
-          "source": "Check-point.kz",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8wbVV5OWdoTmRaNGVtZG1Cb2RyemppSzN6SWRaOFhzc2dvVFgzVzBxVU5WS1F2akMtWWJ5YXB0Q0o0X1gwanlVRmwtdE5OSWE5YlpUZ3Bn?oc=5",
-          "title": "Карина Ибрагимова вышла в финал Кубка мира по боксу"
-        },
-        {
-          "source": "DKNews.kz",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTVlKNVRsRmRjRTVFTG95SFBlMWxnZm5PbWxTc25DNWtlQlVNV1FFbUhmQlVVSkVfU3RlMUNRS1NhRTgyVXBsX0dybFJBWW84Wkg2bHo1b3RfVFZadklsX3p0d24tTnhsVFJYNWt6ZFFrTHZUTjllR1dKaDBINkhRN09jOUtPajdwZHluWWdjcw?oc=5",
-          "title": "Карина Ибрагимова поборется за золото Кубка мира по боксу"
-        },
-        {
-          "source": "vRINGe.com",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbVpsYUVNMDB3OXFWSXh1TE85V3ZfZnRKYVEyR08wRVpDTUY5ZlFUenAtVUg2cHJHNmpVeFJLd25GbW1SdFZhVmpEX21OejB1YjlYa1duWE5oQkdub1Q2R2Zna3p6SkhUbzFfaVhxYXR0eHFNZmtONzllNUtVX1BmcThudGc?oc=5",
-          "title": "Карина Ибрагимова вышла в финал Кубка мира по боксу в Ташкенте"
-        },
-        {
-          "source": "КАРАВАН",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUV82MnhZUTNUYjdvcWJsMHpEOEgyTnpwVjZUUmJxTm5URmxfUjJMVF9NN0FNM1hMaDZhdHBUZlBqeTl6QnhyMHI0cThOdlFnVjRkbm1TNUtuMkJSTzVHSVVCWE9oaHN5WHNpVFhLdnJNVUlUc2RRdVR0N1k3TWhybTRzM25uSklza3BPTWZGaXNLUHFoaC13QQ?oc=5",
-          "title": "Карина Ибрагимова вышла в финал Кубка мира по боксу в Ташкенте"
-        },
-        {
-          "source": "Ұлттық олимпиадалық комитет",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPS1F3eF9pbVo1RUk1SnN3U2lObmtLeGNVUnZnSTJXRDhkSWtEX0dieXNac0FmN2ItR1RGMWVFZHBGN1VFVFlHS1FNcVAwelNRdnhOZE1US3RMUHRFRngyX1g2eGJhYThiSnk2cFZJWUV6eDVYN0RCRk1TdHUzZjZRQ3ZEaWxoWF8xZ2p2Y3pKSFZmOHYyaV9abDlyTUVMSUw2ZkE?oc=5",
-          "title": "Карина Ибрагимова вышла в финал Кубка мира по боксу в Ташкенте"
-        },
-        {
-          "source": "Sportarena.kz",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVk12QUd3d0t2WlVSZDJ6SVFIQkNaeXR1eXVyTU90ZHJ0TXRINGtBeUlwVml1Z2J5d2Z4eVhUaEY5WTBjbENKSTJRMnZDcS1RVUh1MExFVkpYQ19jMzlaOGNDWFc0MWFJanA0TU9raEIxc1kxVXFfSmZoRWdhNWlKbkhrZzF1VHFsN2dVRElCZVozcDdXZ09LNmIyQ0NrQ05zcHBocUxQMHNkUWU5ZVhIVnpB0gG3AUFVX3lxTE1BVW1kdmJCQmZnRllFYTdIZHRZeE9DTjQ1UUNLMWllY1RFSExPdGQ4ejRIY20xZjJVck5iV2ZvSVVFVjhjc1ZTWDdfbDF3d3psSWx1TjlWZUw4Y2d6WV9QdlNZd0laR2JHU2EwdGo2b09DWW9FU3Qyd2Z6eVkzT2xJVnMzMTBKWHBHcktNVmFzbHY5bEk5TkNLSk5kaFBqVTZmVHBZOUlUMXZfb0lLV184LWFqQTlYMA?oc=5",
-          "title": "Карина Ибрагимова вышла в финал этапа Кубка мира по боксу в Ташкенте"
-        }
-      ],
-      "first_seen": "2026-11-29T18:18:56+00:00"
-    },
-    "e31bda6820": {
-      "key": "e31bda6820",
-      "title": "Kabayel makes quick work of Hysa to retain WBC heavyweight belt",
-      "summary": "Kabayel makes quick work of Hysa to retain WBC heavyweight belt Sportstar",
-      "lang": "en",
-      "sport": "combat",
-      "outlets": 5,
-      "growth": 0,
-      "heat": 13.04,
-      "kun_khmer": false,
-      "needs_source": false,
-      "published": "2026-11-29T06:24:17+00:00",
-      "refs": [
-        {
-          "source": "Sportstar",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQQ2I5YzJNdnROU1h6MVhLeVpFV2QxTXphVDN3WkVkc1NMdzF1YUk5Nlc1QjNSWGlWM09Yb1N1eE1iRGZPU0M0emZESlo1OVJhWDZiR3RxLWpZMEc2MmpmN21ZYUd6MVNYOUFXYk9YdFFvUkhRa25VbzFwb1F5ZnhNOW5zZ0oyZENobS02Z25teGwyclhGX3ZWdFJzdHNzelBuM2tLdEVNX3UwY1AyczJqQWdXUENIUUJqQUpqVVBMWVRsRTlPdmhCTE5ET2ZwaWtlbHQwZnFVV2_SAd8BQVVfeXFMTlM4aUcxMUlOdHFPMkh3NGdNYnNkam8xYVNWVjZBMGlfTkJxUVJJY28zUm9vMlNQYUV0U3hpYWIxQ0xrcUVrbEtXNUt6clpMUjZmYlFxTnV2d0Z6RmpwVVJyMjVSOXRJV2kwRzh4dkhsYVo3RmYzV0lqTHdwNlZHbEw5TWlMQUdaM1EwUF9xZ1JpSDJtMTIxZ1lKaThYOHUtbDZwRDZHOElJVXMteENONm8wQktIMXUtWjZPZGhXNWYtSzBtYXhybTNwRHJWbkp1R0lsVnZyYlU2bm5JaFR1SQ?oc=5",
-          "title": "Kabayel makes quick work of Hysa to retain WBC heavyweight belt"
-        },
-        {
-          "source": "BBC Sport",
-          "link": "https://www.bbc.co.uk/sport/boxing/articles/c60md4xz4r0eo?at_medium=RSS&at_campaign=rss",
-          "title": "Kabayel stops injured Hysa to retain heavyweight title"
-        },
-        {
-          "source": "ESPN",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdUVDeWtBZXNyQzE3ODFicnA1dlBqbEhNZkNrZ1c2aGRNZEYyUWgxekRqS3hzbDdLZ0pWSlM4VXRjNjVtUUFkM2pPN05SNG5CMEFSdlhjQ1BseUh1THJPM19EdzdkTGp0RTYxTEcxSjBMWHRwQ3pRaXN1eGVKS1JZRjIyeFJWVVc2MnBjWVZqeGxMRU50SkZGU19zbkxhQXhBdzZYMQ?oc=5",
-          "title": "Agit Kabayel makes light work of Nelson Hysa to defend WBC heavyweight title"
-        },
-        {
-          "source": "boxingnews.com",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1aRTRWbEV3TmRWam5KYlNYaWxOZ2tMOHNyTXFFYWVzTVhYZ1cxZDN3TDJEOUVNLTNVUnQ4X3ZDeUFQb1ZmRTV2NWxPOWRUcG81MDdwQlVfV3ZieGV6NGwwenJtWXpkTE1INHp2YVpuNDRwUnhtVkhN?oc=5",
-          "title": "Kabayel Stops Hysa In Two To Retain WBC Belt"
-        },
-        {
-          "source": "Devdiscourse",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQV2JST2lPamJUc3BnX293TjNWTnB5Y1JCbWxuLXR6Rm5IVGJsWmxvTjZqTWsyODZId3pXRTVmeERicDFkZWdrQWxyRjJEUjlTQ0tkOVM3M3FPcnNJcHpibWo5aGcxd1AtMnl3eWtJalY2Mk1vQ1RkemlkQzU0SDRPa1ozT1I1VEFJLU9zR09SRGctMlp6TWhHeEJLazZmWFhtcWRmX1V1NWU1cjY2V0RSeGhQZFlzcEtRZjhORjNhdEpmbHVYREkyatIBzgFBVV95cUxNd0ZnWFkyWEtuM3NqaU9icm03QXlNTEd4V2xsUjZBT1FGYWZTMVN5Ty1XNjd5NVRqbUlwQldSRkhvMFc2U09OOVlhTVhwN3V0ZlJMazRQVG9BQkdlaVMwdG9FMHVJZERMZ1Vrd21PLVJSQVpmLTJWVEY1a3VuQ255S1E4M3VBYWVfdV9ndEc3ZDVmVDhtcWI4WnZMei0yN181WmtlLW1CTVhEcDczTUpvOG5WRWFnNXhpV0ZYelZYc0Y5bEdHMlFmaXl3WHpxUQ?oc=5",
-          "title": "Boxing-Kabayel stops injured Hysa in two to retain WBC heavyweight belt"
-        }
-      ],
-      "first_seen": "2026-11-29T18:18:56+00:00"
-    },
-    "e9e5423829": {
-      "key": "e9e5423829",
-      "title": "Matt Brown offers advice to Navajo Stirling amid calls for him to fight Carlos Ulberg next",
-      "summary": "Matt Brown offers advice to Navajo Stirling amid calls for him to fight Carlos Ulberg next MMA Fighting",
-      "lang": "en",
-      "sport": "combat",
-      "outlets": 5,
-      "growth": 0,
-      "heat": 12.92,
-      "kun_khmer": false,
-      "needs_source": false,
-      "published": "2026-11-29T17:00:00+00:00",
-      "refs": [
-        {
-          "source": "MMA Fighting",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSUt1YzFCYlhTZFJ6V0pRaE9tS2h6NmwwUF9zenhsSUNrcFhVVEtoZGdBLXlOcDZCX1E2b0NJalRvLTRlaDUzNnRlUWFseVlxVEJUbGkxMzdhZXc5SDBoT2ZxYmk1WkxGaU9Eb1c2R0dxQU1oa1NmeUFWN1ktRHppVl9Yb0FaMUI5Qk9qVEtYYjd0SEpOaGU1dVlvRm1nSy1oQkJPR0dIVlgtQjRMaUNER3pBajBQNDhZRjloMVhHMmV4ZUNoVzM3SQ?oc=5",
-          "title": "Matt Brown offers advice to Navajo Stirling amid calls for him to fight Carlos Ulberg next"
-        },
-        {
-          "source": "MMA Fighting – latest",
-          "link": "https://www.mmafighting.com/ufc/523365/matt-brown-offers-advice-to-navajo-stirling-amid-calls-for-him-to-fight-carlos-ulberg-next",
-          "title": "Matt Brown offers advice to Navajo Stirling amid calls for him to fight Carlos Ulberg next"
-        },
-        {
-          "source": "Yahoo Sports",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbHk0TUUzZE1mN1lTTzZqcjdMMkx1UTBUUjZ6VHJGQVh6Yk5PSklRMDZDTDlFcjBYZEFxTS1raEFQbjNSWUk0YjRIZXJkVFR4U3A5LXV3M3FkZFNyd3N2NDNRaVVmMVNyN0swcm9SeDltRUFST3ZQd2xNcXYzRlFvTGRsV1c1cVBVa2xqNVBJcw?oc=5",
-          "title": "Navajo Stirling Faces A UFC Dilemma As City Kickboxing's Rule Opens The Door For Josh Hokit"
-        },
-        {
-          "source": "Yahoo Sports – MMA",
-          "link": "https://sports.yahoo.com/mma/articles/navajo-stirling-faces-ufc-dilemma-211835692.html",
-          "title": "Navajo Stirling Faces A UFC Dilemma As City Kickboxing's Rule Opens The Door For Josh Hokit"
-        },
-        {
-          "source": "MMA Sucka",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUW5aY1RyR0M0X3NwOW9PWEdPSXIyd0VvcFBieWdiX0xUNUJkMUJuOVA1Zlp5MXpxSHJvVHkzM1RFTFhDcHFkVXdSYzdCTmxRR2hnT2ZWdy14N2xKZW05SHlqeWExS2hIZ2pnREI4TG03Q3pMbkg3eENPQTMxZUZobmJBdUVuR0tMTnpNUVdVc3FlVWVfeXJUcVp2WGdyRmY4aFZXc2cyeEJCRGlvZEw4MXR2YUFsbjRDWnhFbmtR?oc=5",
-          "title": "Navajo Stirling Addresses Potential Paulo Costa showdown after Jiri Prochazka Win at UFC Qatar"
-        }
-      ],
-      "first_seen": "2026-11-29T18:18:56+00:00"
-    },
-    "28d2e7d9fc": {
-      "key": "28d2e7d9fc",
-      "title": "Antonelli Wins Qatar Grand Prix for 10th Victory of 2026",
-      "summary": "Antonelli Wins Qatar Grand Prix for 10th Victory of 2026 La Voce di New York",
-      "lang": "en",
-      "sport": "motorsport",
-      "outlets": 20,
-      "growth": 0,
-      "heat": 45.48,
-      "published": "2026-11-30T01:13:10+00:00",
-      "latest": "2026-11-30T01:13:10+00:00",
-      "refs": [
-        {
-          "source": "La Voce di New York",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLW1qSEZ5Y0Nid1hrWFdHUm5NUUZtYkkxUW9UU0pSeGFLMlljdjBCU2xyZTk4NEpHSGtNc2hwbDd5am0yWDB4NElXZ0hUWTVoVnpEdXJOV0JLVzN2Z1N4cXN0RzZRaE1ldXdDc3NSR1A2Qk1IYmwza0ZRUTNBSGpwZWhIcWg2VlNWMnRPT1ZxaEFHQTVPWnlfQi05VmlVdlpHcTR0eTByZXhPdw?oc=5",
-          "title": "Antonelli Wins Qatar Grand Prix for 10th Victory of 2026"
-        },
-        {
-          "source": "Sky Sports",
-          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPejlvY0pyR0pQNXRWdGtCZmJDdHNHNFJvOVhjWTFBN3JkWmIta3FoMXJDN2FhcXR5T3ExeFF6SDZyNVlld05NV2E2RV9EcVJ2eVdyT1k2UDdSMFZXSVRBTDhkVHJyM0hoaHR3RzdJVHJ6ZGYtamItaHhodGU1dk5LUHp5cG14Z2ZwclFfSTVDUUFabl9ETFhUT3BjdDYyS2tYbjBWampHTWUwRUtLcEhsTkx4b1ZUcG1fd2dudnhOYTVrYUZYa25fbzhoTWpQanE5djl0QmVjNUZqWS1GNWl2TFRFM1hHLTBvV0o0MDM1QXdBMG9laVQ5bGhucy0?oc=5",
-          "title": "George Russell says he did not want to be 'gifted' Qatar Grand Prix victory from Kimi Antonelli after sustaining 'massive damage'"
-        },
-        {
-          "source": "Formula 1",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdTVsM20tS1hOQkZtcXQ0T3NHcU9mRkhjb2JoTDd0aTBiLXhZSV9KS1VtVkNfeEZZRUtXdUFMcExpemRiNGJyNXM4bnIyVVltaWlWZEszb1F5TnNMTEprSHdrdnIzV1Y3V2NjTHV2ejZuSGdHbl9KMEgycm15RVhheVhvSVV6U3oyeVlUQktydlRfZEZGNzdfbF80REM4R2JjWEQzdWNmWXVGcmExYktUUmg0d2IzcDhVVTI3bGE0enNRc1F1YnZramc2WDNnX3poLXJTeA?oc=5",
-          "title": "2026 Qatar Grand Prix: Antonelli asks if Mercedes want him to hand victory to Russell"
-        },
-        {
-          "source": "McLaren.com",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQOTNHUmpwNGd0UFp2ZVgwY0h1T1h3NUR1Y2NYZFBqZlNvV2MxbGQ5cHVDd0MtdlYyb3hzSkJ1V2I5dzVqZDB2WGU1Z3dhNDVaTzNscHdSajdjbF9rajhaQVY4T2dQTUVMRU1SUjJXX09TMGtEc3UxRkZKa0U0QzZVSQ?oc=5",
-          "title": "2026 QATAR GRAND PRIX - RACE REPORT"
-        },
-        {
-          "source": "The Guardian Sport",
-          "link": "https://www.theguardian.com/sport/live/2026/nov/29/qatar-grand-prix-formula-one-race-updates-live",
-          "title": "Qatar Grand Prix: F1 world champion Kimi Antonelli wins 10th race of season – as it happened"
-        },
-        {
-          "source": "The Race",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQlNGVk10Mi12dzR6cFNkWUQ1d0pGQUlYQVZkTFVRZWt1emZNX2UxSmRxQzIwQjdQT1R6YlJseXhIQm5MMnVWUlNnMHJSa2NuNkhWY3Nzdk5mUmpYRW16bzVqY2ZOYWtzV0JMemZJX1haaHNxQXY3VUpuejhNMi1WOFpmeV92dTg2enhRYkd3XzYyaC01SlJJakFIUTkwUQ?oc=5",
-          "title": "F1 2026 Qatar Grand Prix race result"
-        },
-        {
-          "source": "ESPN",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdVRYMFNxN19WSC1Gbk9jMmVLSThTZFhiZXExYVZWcVI1ckNnLXNqNXRrQ0Q2SEhUaUEwN2U0SmUzQXRfTmp3M2RyVVlYRTFmalRQXzdxUU80VXFfZ3FhM2ZCek9CdU16SzEtWjhSMks0NWdQdEVwajk3X25iRHhkRjlXMzE2MGprVHVzRXBRRGFrYnQ0dFlHQ2t3ZHNQc1RxcnR6RTdabWtrak9aMUE?oc=5",
-          "title": "Kimi Antonelli takes Qatar Grand Prix victory as George Russell suffers damage"
-        },
-        {
-          "source": "RacingNews365",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9SNFB2b0hxWkJXMmlSSFhFM2MzSjZSZWNmOTA0dkZsTTdYMUhVYUxoNmtkM0J0ME1tZ3ExUi1aQ0p5SGxzQmRQVy1NZUdjdFR2bTZIVkpRbFRvOXpWcnN1Q3RocVdGTHgwaWc?oc=5",
-          "title": "2026 F1 Qatar Grand Prix - results"
-        }
-      ],
-      "first_seen": "2026-11-30T01:42:42+00:00"
-    },
-    "0f345a22ea": {
-      "key": "0f345a22ea",
-      "title": "Italy beat Spain in doubles decider to lift Davis Cup",
-      "summary": "Italy's Lorenzo Musetti and Andrea Vavassori defeat Spain's Carlos Alcaraz and Marcel Granollers in the doubles decider of the Davis Cup, earning Italy's fourth successive title in the competition.",
-      "lang": "en",
-      "sport": "tennis",
-      "outlets": 18,
-      "growth": 0,
-      "heat": 41.38,
-      "published": "2026-11-29T23:31:33+00:00",
-      "latest": "2026-11-30T00:01:00+00:00",
-      "refs": [
-        {
-          "source": "BBC Sport",
-          "link": "https://www.bbc.co.uk/sport/tennis/videos/cxyvd83gr2lpo?at_medium=RSS&at_campaign=rss",
-          "title": "Italy beat Spain in doubles decider to lift Davis Cup"
-        },
-        {
-          "source": "Tennisnerd",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPY0lZdkFmTmxlS1V5WnlYRG1mVDJWam5BbmZTOWJSemt3aTh3cXJCTS1aZ3drQXUtNFlIdDV3LWxHczFUT2toMFhmZjBJeEVYVVRJTkhXc2dXMzByYnNMMkxZcUVnV1R4NkQ2YzVQZGwxMWptNWMwRTlkYXhla3BCZU9yRjFGaS1TV2xDLWdJYTJpb0M3WUFvQkFR?oc=5",
-          "title": "Four in a Row: Italy Beat Spain to Win the 2026 Davis Cup"
-        },
-        {
-          "source": "Oskaloosa Herald",
-          "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOaU9scE03dmttNHBlUDZfS1FoSW1yXzVtTWwyYTdxcnpZYUFKWG5VM29Ycy0temxXTC1aVXRwWjhCLW83R20yandFQVhYc2xsbFhYU1pGVmxiYzBCTGZJZ0k5b0lxRk5BajZpeUNwLXFJRlAzQnViM3lkWm1lVTRCMjBIVEN2SjdHU0RzeTdqTWI3MmpPb1d6UTRId2xfWDlnTS1PcjFwMlRoQTBra1hmNHB2anc3cVI2TDNnX2FoMnNBWDZGaE5ZLXU1UTZaQVpoZXE2bG9rVHdWUG15R1NCcHh5aWktNUt6ejhydWlEdjRBeTBfeHlMNkY3U2h2ZGdCWWUwN1FR?oc=5",
-          "title": "Alcaraz beats Cobolli to even Davis Cup final between Spain and Italy at 1-1. Decisive doubles next"
-        },
-        {
-          "source": "News-Press NOW",
-          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOTjJmUXZSZlRTZFA5eXUwMDl1cGdtcVBnc0dxNkdqSzlLM2NMdUkwU182OXBxX2hhZE81d1JCYW9KSkNYUDlwaFZUaFBFcTFfYkpRZUNpdmxlekdkVTJORlgtUVpOR3RIR0RrTi1UTUcxWW13amVxZDk5OEdhdkliTlVlLVBaSWMtVmIwdTc4bjJDS2w3MURXWjd3Z2JvYVNVbFBoOVVkSG5ZWVE5cElmRF8yR0NRV3NTWGtFazdpSG1nVGl4ekVWNS1NMG9lT1VXNmRkajlCQk5qaVR2MlFkdjd4MnFXUWFTUjUyUjZzQ0lCWjI5T0M5SFRvejV2U25V?oc=5",
-          "title": "Alcaraz beats Cobolli to even Davis Cup final between Spain and Italy at 1-1. Decisive doubles next"
-        },
-        {
-          "source": "Mankato Free Press",
-          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOdXJxUmRsdXNxZl9RMVo4VERTUWlFSDlQVGxEVkhHNHp2bVp6eUY1ZmJUSG1YRnVyYU5pUUZFbzJDTGszelRkb3QyQkZiSzlGWXlReU91Q1o1SlR6SzRsVXRHUkg1VFVRT1B3WUR6UUtpRlhoOW1RXzl4OGY4S002MkRMQm9pYjVkMDBJYWlDLW1wNnBVVE5mZFRKTGZWY25UWGRlR3BkVU1hXzBhemt6Tjl5VXFIWXFwVFRFSWxtTTdRalhheThwN19TRW1YZFNBeHBMQXA4MXNRTVdrdVNYbERpd3oxRmdjOHljbU1RZ1g5Vkx5WjRKX3o1RzI0QQ?oc=5",
-          "title": "Alcaraz beats Cobolli to even Davis Cup final between Spain and Italy at 1-1. Decisive doubles next"
-        },
-        {
-          "source": "ATP Tour",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTHJDbWdCNl9sRjhYR3hZY0tpNFpFZUFXVlAwdEh3elhBZ3NkZ1FxYnUzNU9XUVRuMGp2NDhNd05zajdERjRkVFIzSFF5TXVIeU12cDZfdlZERHZCblE2LWNXbFJocms3MHp4MXpMUG1KaTZhRHIyZWY2QmNjOTBNNGtB?oc=5",
-          "title": "Alcaraz fires Spain to title-deciding doubles in Davis Cup vs. Italy"
-        },
-        {
-          "source": "Gulf Times",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOd2N2UjlTRHU2SjFObEdLZ3Nhd29pdGJSbkhackN4OHNGUTVNdV94MW5MWXl4R2xJNk9reWxoOEtlWUVyTTBuVjdRWHUyaWpFZ3VmaDBRcHhTSU84S2xtTDRzeUs3TFhZc1Y5NWlZVEtJUkdWS2dnTDAzcFVyc1d4eUVHSl9xRjhKMVpqbEl1UWRSSXlwX0RCX3NCQTZOTlFYNktjTzNER3ZsOGI1ZVRnM3BmbVpvVDhxcFh6YmJDc9IBxAFBVV95cUxOc2gtQWpNbWZ2Mjc5VzhvRFV0ZWEwZFRlSmhfc210WEhsZm1pamwwd25TT0NXSTRhQkhzclJiTzJtVDBKa2h5Q1dDRUFLLWtBWU1OTko1bnJUZ0FaSFZjYlBQZkRjVmNReVpXblJKeml4cUV5a05sdzJyaGkyM2hnb2dwWThNWGcySVdsbnQ5Y0xUdWpVczVtVWpROG11c3BZbm01Znh3LXhxMFk4UERNYkFvX1dYWnhaS3o5eHB5NnZnV1At?oc=5",
-          "title": "Alcaraz fires Spain to title-deciding doubles in Davis Cup vs Italy | Gulf Times"
-        },
-        {
-          "source": "Yahoo Sports – Tennis",
-          "link": "https://sports.yahoo.com/tennis/articles/carlos-alcaraz-reacts-spain-lose-000100911.html",
-          "title": "Carlos Alcaraz reacts after Spain lose the Davis Cup final to Italy, ‘that hurts’"
-        }
-      ],
-      "first_seen": "2026-11-30T01:42:42+00:00"
-    },
-    "6a29c50bfa": {
-      "key": "6a29c50bfa",
-      "title": "Musetti leads Italy to fourth straight Davis Cup",
-      "summary": "Italy extend their extraordinary recent Davis Cup dominance by beating Carlos Alcaraz's Spain in a deciding doubles match to win a fourth successive title.",
-      "lang": "en",
-      "sport": "tennis",
-      "outlets": 16,
-      "growth": 0,
-      "heat": 38.72,
-      "published": "2026-11-29T23:59:42+00:00",
-      "latest": "2026-11-30T00:31:00+00:00",
-      "refs": [
-        {
-          "source": "Yahoo Sports – Tennis",
-          "link": "https://sports.yahoo.com/tennis/articles/musetti-leads-italy-fourth-straight-235942844.html",
-          "title": "Musetti leads Italy to fourth straight Davis Cup"
-        },
-        {
-          "source": "BBC Sport",
-          "link": "https://www.bbc.co.uk/sport/tennis/articles/c6174941dke1o?at_medium=RSS&at_campaign=rss",
-          "title": "'For my nation and my friends' - Musetti leads Italy to fourth straight Davis Cup"
-        },
-        {
-          "source": "BBC",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE84SDFud1pUck5ZN1V0bURpdFZKak55c0JKZ1pCNVU0MU5fRkhpaFRfVE52eThnWHBmU0RnWWdtaE1kYmJPYmswU3RSUzBBNEZSbkp6VjNOcWJvdHFvc0tJQXpzbzZ4dw?oc=5",
-          "title": "Davis Cup: Lorenzo Musetti leads Italy to fourth straight title with victory over Spain"
-        },
-        {
-          "source": "Goal.com",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdV8wT2dQQ2RvZmtXWEEyVGdvWnRidU5odlI4eHlPckVWWDBQZEFZT3N0enFMNS1JbXFjeGI2bmRqcXRFNUJEcEdFY3JsdEtycG55Tzg4S05xSV90SmV1N3hfcFdRbi1laWxUX0RxdFNHVk16M2VFa0doSTJCdVdhOGkzdFZENTlqaGZFTE54SWtSc2ZSbzBLaU0yWmZaVEpaMVZCMnV3RTdDbU1VLVBDbGFIakt5THAyR19FTHNlWWFSWEJkYXRYbUU0VjlfMVpOQmRMam5R?oc=5",
-          "title": "Italy make tennis history! Fourth straight Davis Cup title after beating Alcaraz's Spain"
-        },
-        {
-          "source": "The New York Times",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUDBuQWNaTU5WQk1obDN2dV9LR2g5VWpNVlZ4czNCZmlhQk05ZlhsV2VKRUdYZlpLOGdyY2paOFVMZUozSnlORzVsQUFMbzU0dUY1UGhvZEo4WHYxWTgxdEp2WF9EcFQzNWtSMGVJZlVjaVZuclE0cXJJRXY4eGo1NHRPUXlRUjd4ZDJSZGNXYS1oaExzeWVR?oc=5",
-          "title": "Liquid tennis from Lorenzo Musetti helps Italy to remarkable fourth Davis Cup in a row - The Athletic"
-        },
-        {
-          "source": "Tennis Now",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPY1JpWldmRjZhai1yWDJWNzROamh1YTE3c3c4b1ZldXBBTlR5aFRMbEIzSkE1bXNxdmM4eHFBaVBDTVhicW1TSHpiTy1zeTdTdi1mTmpqa0VueTY4NnFEMUNzWTFqcWhRejFObGFYZnNKRVNxb0pqVmpjeXBoV2FMY3V0Zlo0cDYxYmJBSi1faVdwMEZ5NlJCQnZnZVhQd2w5UmNFQm94dw?oc=5",
-          "title": "Masterful Musetti and Vavassori Lift Italy to 4th Straight Davis Cup Championship"
-        },
-        {
-          "source": "KELO-AM",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeHU4M3NYSFBwbFBXRlNsN196NjhpTnhmb01BWFA1TGlkcmM1VHVxXzRhdkFvTnAzeUo2YVM5UGJTU3hEUEtjSDZtNExiaFFyYmZzYWt5eWtqeS1Oam9hQ1BsQjhQZzNYYk1tNWxMem9oT1BxYXctUVlkSFJIN0IyQklDNVNPcC1XTXlRQUtGZWZOejBnU3NXazhhMVBzajlIczIxenJ2R2hXckVyTU8tXw?oc=5",
-          "title": "Tennis-Magical Musetti leads Italy to fourth successive Davis Cup crown"
+          "source": "Reuters",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNd0puMldVaElhN0EteER1ZkwyMEhIcDNCdk54MFFpLTZWQmJoQWkxOEgyNVBIZ0VOYUhNZ1c1RGFUZWJDVC1lMnNFellSZks3NWN1ZHB4RzVHSTFCcVh2T1FwT2llU2dhNHNleU9XWGZmLVRoRVJ5OENrZEZVcHhmY0FLYlVScDZVaXJGd0k1Ymw2aGphcGpyUEw5a1ZScC1EQUZ0MmVR?oc=5",
+          "title": "Arteta defends Arsenal amid fallout from City handball row"
         },
         {
           "source": "The Independent – Sport",
-          "link": "https://www.independent.co.uk/sport/tennis/davis-cup-italy-spain-alcaraz-musetti-b3093601.html",
-          "title": "Pain for Spain and Carlos Alcaraz as Italy claim fourth straight Davis Cup title"
+          "link": "https://www.independent.co.uk/tv/acfc/arsenal-man-city-premier-league-adam-clery-b3094609.html",
+          "title": "Why Arsenal vs Man City was the Premier League’s best game in years"
+        },
+        {
+          "source": "Yahoo Sports",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNN29NWE1XUWpCWk43VnBQWlRYazF6elZqTU02TXVzeTU1UkRaUlVwbUhJQS0zd0xKMXhvNm5kUU5CbVNiQXVTQ0YwTEpUd2JKeXRnSkZidzdfQm9FXzM1UzVQVkU1ajB0Ym1nTkpON1E5UzNtUE1XMVZBOExjNU5STWdIQUhHdw?oc=5",
+          "title": "Why Arsenal vs Man City was the Premier League’s best game in years"
+        },
+        {
+          "source": "Sky Sports – Football",
+          "link": "https://www.skysports.com/football/news/11095/13618539/man-city-complain-to-pro-ref-about-five-separate-incidents-in-controversial-arsenal-draw",
+          "title": "Man City yet to receive apology after complaints over five incidents in Arsenal draw"
+        },
+        {
+          "source": "BBC Sport – Football",
+          "link": "https://www.bbc.co.uk/sport/football/articles/c68x019reje4o?at_medium=RSS&at_campaign=rss",
+          "title": "Man City contact Pro Ref over five incidents in Arsenal draw"
+        },
+        {
+          "source": "Yahoo Sports – Soccer",
+          "link": "https://sports.yahoo.com/soccer/articles/mikel-arteta-says-arsenal-owed-165323655.html",
+          "title": "Mikel Arteta says Arsenal ‘owed more’ by referees after Man City VAR controversy"
+        },
+        {
+          "source": "Football London",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUDlORm5ZUjVYTFVKZWVTS3BmQkJVTWhtMzRBQzNQQml5Tm1hRjdITWVjY2lDUEpDZTZjdUVvQW1ncWN2aDZ5SWhhR0I2cm4tbkxIQlQ1Y25ZRWlwMEpYOHZXRUtwcTU5bm9ORURCb1ZHSkpsUC1sVXR1Wmt2QmhaYWNDaHhUc3pGdTJ2aA?oc=5",
+          "title": "Mikel Arteta hits back at the Premier League over Arsenal and Man City VAR saga"
         }
       ],
-      "first_seen": "2026-11-30T01:42:42+00:00"
+      "first_seen": "2026-12-01T17:43:11+00:00"
     },
+    {
+      "key": "73cd9d8cfd",
+      "title": "Marc Marquez to make surprise MotoGP return alongside Pedro Acosta at Valencia test",
+      "summary": "Marc Marquez to make surprise MotoGP return alongside Pedro Acosta at Valencia test news.gp",
+      "lang": "en",
+      "sport": "motorsport",
+      "outlets": 13,
+      "growth": 0,
+      "heat": 29.77,
+      "published": "2026-12-01T10:35:00+00:00",
+      "latest": "2026-12-01T16:38:19+00:00",
+      "refs": [
+        {
+          "source": "news.gp",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZW45UlV5OWRBUy00LUttQmYxVjZ0VVZfVk8tY3c3UzkwTEVHSnJMUWx6S3lkWXNWWXBRLW9qZHVlNjRSLU5DQlROZ2ZHeXdfeU9xTUUtRzBVYlBkQUVfOGExeFNGQXV1SEFlMUY1N0hiZnhpTWlJZE1oMk5vRWdJa0ZDUVZMcjJsLWd2d1ZyYm5yMmZ6dEdBQXVMMWp4TVNkT3pRTHVDb08yZw?oc=5",
+          "title": "Marc Marquez to make surprise MotoGP return alongside Pedro Acosta at Valencia test"
+        },
+        {
+          "source": "motogp.com",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOd2R2cnBWMDdaQ1JDVTN6Q3piMTBkeTBwT2pSZ3FNQXhyaEpLX2xXWVVvZTVmZ05LSGNoVmo2VnlDRDFJR1pwTDY0WVkyWkpoLVRUQ3ZXU0VwcnR2TmJtMmNMVGlNNF92d0xRcXhZNEFrVC1CQWE3OGlXcW9qY1liRjhGbEhnUTcxYTlZdVBSYmxhWDRH?oc=5",
+          "title": "Marc Marquez confirmed for Valencia Test"
+        },
+        {
+          "source": "Motorsport.com",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSWFfQ1ZRWEJJTUpUSXNBMHhJd2RhTjhtc1JvMkVSTkNMZnJNVkx6LUI3Tk5HWDFLSGdYUEowZkNQRnBwbV9rWWJIejl5RXBLLWlzS3djRWcyUWxpNzBxTG5aN3g2dGFXMnkxdlc4YVdiMjh4TDZRVGdPVjFrQ1lCeVA2b1dteEZ6MlZLeFg0dUwwaDJac21HV1NpOTJqSTVSZ2RsZndYdmlrd3ZzWGZN?oc=5",
+          "title": "Marc Marquez confirmed to take part in Valencia MotoGP test"
+        },
+        {
+          "source": "Roadracing World",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZkIwa090MHBYWGN4ZGVseWdXc0JkNjZWZWpreW1ua2hPTUR0bWU2aFE5WWJ1cVV6MDIxQ1NNMmdWUXZvZGdUU3NlZDlZbms2SUxQV09zUjBKZFp5ZWQtdU1vRzJia0FFWWhZcFpDUkNjYndIVkRmOXBpelpBb3BaSDhxQW9EVVRNSjJFYmNDdXBLX2I1M3NhNEdXRQ?oc=5",
+          "title": "MotoGP Valencia Test LIVE: Follow The Start Of The 2027 Era"
+        },
+        {
+          "source": "The Race",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbldMWUhnVzBmLW0tM1BKbDEtaGlhQ0g0THEwSDduSHhibkpsaFpEZ25XVXRJQmJKQTJOSDJpRlRIX0pHNW1OYmd5MWRoVjdWcVRsOUlLV01UUXJpOFVzS3ZWV3FFdXVKRmk0bHhHdFllRkt4N2FhYkpLemk2ZHJoSk5fYmphXy1HSzZ2Yg?oc=5",
+          "title": "Quartararo tops MotoGP 2027 test on his Honda debut"
+        },
+        {
+          "source": "Visordown",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOd1p3N0VkMTVhU0ZXd2VGOV9FMkVlS2NKNWY4NkpiUWRRaDBSbmFtbHZNNjl1ZUVyekhPOHB2TkN4Nk5sN3dzWk1MX1loN3BGb2RfMDQ0TlB4Y1NYUHNpaFdWbHgxSWloMXI3Z1d2V3VJNWNOMC1Jb2JKLTY4UHBxVFBiRHNZZDZEbWJ1VDctVnVEVENXbk93?oc=5",
+          "title": "New Honda rider tops first official 850cc MotoGP test at Valencia"
+        },
+        {
+          "source": "Crash.net",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdGJEWE94alVKN1FBX01yQWhLQzRGMzNTSTI0NzlJSUxTZ1lJZ0ZLTEVfVDdkdVFsVE9pVmZYUzZnZENKQ3pXa2F6ajJCbXgyU2RfX1pPemhqSXZEam5tRzFUNHQxLUM5Q0g1ZUtKNkMzeUZNMXVNNTVCbTZvNnctZE5ncVk0NHJ3dFNmenNCVmRJM2pSam1mOUdoRHNqZXdqQWtNYmJUVU1hQUhOUXk5M084OVBtYmNwSDJv?oc=5",
+          "title": "2026 Valencia MotoGP Test Results: First official 850cc lap times"
+        },
+        {
+          "source": "GPblog",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRVBfMUVYQkFSY0F0dTRFMTBidFdXRzlLZmFXSmMxX19LSDMxc3dUZUFtcTBIOG1vRHZrVWtsdGdVZEVfRHZqYmU2X1B5UEtnSnpEMXZvLUVHTzl2V0RTMDJybXJpOHU2TGpxbGowY010SmNaNkUyRGcyMjBNM19EWUptSHktVDBSV2FOQXFzbWdfeGp5QjNoZlQ1dW5fVUN2TlIwbTRfRQ?oc=5",
+          "title": "MotoGP Test Results | Quartararo on top as Marquez says goodbye to MotoGP"
+        }
+      ],
+      "first_seen": "2026-12-01T17:43:11+00:00"
+    },
+    {
+      "key": "ec2e604034",
+      "title": "乒乓球混合团体世界杯小组赛：中国队胜韩国队",
+      "summary": "乒乓球混合团体世界杯小组赛：中国队胜韩国队 Sohu",
+      "lang": "zh",
+      "sport": "olympic",
+      "outlets": 10,
+      "growth": 0,
+      "heat": 24.09,
+      "published": "2026-12-01T12:15:00+00:00",
+      "latest": "2026-12-01T15:18:06+00:00",
+      "refs": [
+        {
+          "source": "Sohu",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOEg5MHplQlBkSDNFbjNPVVJHaV9FS1Nsd2VfenVJbDRJRU9fZnJrR1hWNktyMWhoUTFYSDNVRWx4VGZDdEhaZ1MzTklFa1pPYnFWX2tvWjRvSnVmb3RlTThrdWN4VnloVmZvUHJMTUxVOFJVc19ocHM4VjEzMzZwalFvYTZYNTBw?oc=5",
+          "title": "乒乓球混合团体世界杯小组赛：中国队胜韩国队"
+        },
+        {
+          "source": "新华网",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOOUEwUGNtXy1FbVdodEhQUk12cldmdVh2MGhjNnAzdWN6cVpMQTlVTEtTZUhqcHBUbGdmaVhiVXE3NGNqZTJGTTIyQTAycmJqb2U2azJtNXJDbnJoRDNhX3d4N0puMmdUYmJvSlR1THdtNFF4RVFWblB4aDdlR3dGcw?oc=5",
+          "title": "乒乓球——混合团体世界杯小组赛：中国队胜中国香港队"
+        },
+        {
+          "source": "华龙网",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE14VHRHSFpuVUJERlZDS2t4eV9XcVZkeVJsNXVDS3ZHXy0ySFBkM0pSNFk2VDNMbEZFaV9DcGc4a243OV9zWlpXLUFwYlQwNkdVY0xKSTZyX1pVRDcwamRPOXdCMW9qMFFkNnE4?oc=5",
+          "title": "乒乓球混合团体世界杯小组赛：中国队胜中国香港队"
+        },
+        {
+          "source": "www.olympics.com",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbEYwb2JGX3JuMTM5V0RhMkFIUUFoeVplT2t6TF9jWExZc3p2QjFQRVV4SEpCTU8yanhUc2ZCdjd3WXFXWEJQOTMzX2pYUTRTUmt6ajFvTU8zbExlanNHTjh0VlpITFgzcVNxYm9KUlVpLWFlY2ZVRUNYZFQ3NWJycVh5d3Q5ZWpkSE5rODl0NVlueFpKeFZqcnJkdw?oc=5",
+          "title": "2026年成都乒乓球混合团体世界杯每日比赛结果：中国队逐场战报与赛程"
+        },
+        {
+          "source": "中国新闻网 体育",
+          "link": "https://www.chinanews.com.cn/ty/2026/12-01/10740587.shtml",
+          "title": "乒乓球混团世界杯：中国8-1韩国 收获四连胜"
+        },
+        {
+          "source": "中国新闻网",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE92ZjUzWDExNGJQMl9Rd1RWZVlNSFFLR0FjTnh2V1RTbGtfNVlQNXZaZjdqMjNZSWdkMWtxZjRQZDV6ZFZDZVFKMUkyU3ZqR215NVRwV3FLQ2k3dEU1dUdBbTFFemgwT05T?oc=5",
+          "title": "乒乓球混团世界杯：中国8-1韩国 收获四连胜"
+        },
+        {
+          "source": "联合早报",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB6bDN4YjB6VVZfQmhGVFlpXzFpUkJLWW9WVFZKbjU4VEN5T3h0TUM2SXdUQTk4b2RzQURkamxGN0VNYS14MndSQ3IxZGoxdjRqeFNhR2hmM3pteXY3QVJhRkhmNmdpaWYwY2hvcA?oc=5",
+          "title": "乒乓球混团世界杯 新加坡胜英国摘首胜后不敌香港"
+        },
+        {
+          "source": "央视网体育",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5UdUJRaFF0a1JFb0x6QzdFZWNsbW5iVmg2QjJ2MERsMDJDemttaGNkLVM0Q2RKb0FTX085QnZCRTNzOXVrR0lMM1I2TUxuc0F2UHBmUWlkcnMzMTVwWF9sS2VDRzliYlNEMVRLMFNHeDhDR25GRHlEdHl2MA?oc=5",
+          "title": "[乒乓球]国际乒联混合团体世界杯第一阶段：中国VS英国"
+        }
+      ],
+      "first_seen": "2026-12-01T01:42:49+00:00"
+    },
+    {
+      "key": "2159c44744",
+      "title": "现场｜短池游泳世锦赛第一天，世界纪录有点不够用了",
+      "summary": "现场｜短池游泳世锦赛第一天，世界纪录有点不够用了 ThePaper.cn",
+      "lang": "zh",
+      "sport": null,
+      "outlets": 10,
+      "growth": 0,
+      "heat": 23.22,
+      "published": "2026-12-01T15:18:22+00:00",
+      "latest": "2026-12-01T15:59:52+00:00",
+      "refs": [
+        {
+          "source": "ThePaper.cn",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8zbmhObnVnRTVwdWdKZlJNOXd5TXdyVnJDTXl3Qnk2UEpBd255dmhBZXJNSDA5MFhiSVNZR19fdEdxOUV6bHc5NmFIeFdvb1JNWlczTG4wLW9wVDR4Vk9UNw?oc=5",
+          "title": "现场｜短池游泳世锦赛第一天，世界纪录有点不够用了"
+        },
+        {
+          "source": "Sohu",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1iZ2FXU1NpMjhZTy1tbWpDWnNJRXBmRlNjTjBXeE9OUVk3Zl9XczFJYm9vdG00dUNDN203cFVBbGtrOWg2ZVNESDRmSFVCNWNFYXc?oc=5",
+          "title": "现场｜短池游泳世锦赛第一天，世界纪录有点不够用了"
+        },
+        {
+          "source": "凤凰网",
+          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1BQV9NYzR6WXU2ejFORnJPZXozMHFHcTNJcTZJMks2NTY2QVhPOTVtTlRnWHpwUDJsX2ZEdHNsdzhiN2hiNVlSMQ?oc=5",
+          "title": "游泳——短池世锦赛：女子4x100米自由泳接力赛况(2)"
+        },
+        {
+          "source": "京报网",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1tMkVfVXNXMGt5SXU0TWEyTVNQNGZERTZzcmdkbEdqNDRRcXdMdzNIUVdmbFg1VFplSXYtNEtzRmQ5U3dwWFZfRmRTZHZyNGt0VDAtLTU1T25UajBGdVE?oc=5",
+          "title": "北京2026年世界泳联短池游泳锦标赛开幕式，在国家游泳中心“水立方”举行"
+        },
+        {
+          "source": "手机新浪网",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4tbDFBWEw1a2dlTXlHYVdmNncxQ0NIX1JfdzVmX1hVX2JnMHhUZ0xmOWpfdjUxUno4c19WZTRkampnVDdsTFp5ZVB3NUJiYUN4UDRNMjllckN2ZDZNR3lPSXpkRHJzZnRSckFCY1FmRDNmUQ?oc=5",
+          "title": "2026世界短池游泳锦标赛在京启幕，潘展乐为何主动“示弱”？"
+        },
+        {
+          "source": "上观新闻",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lckNVVGtLY2wwWGU1Y25mTXZKWnVLY1hnWXdNMXFUcHJ5U3YzcVRHY3lRakZUNTVMajl5dkpoMHp4bUoxa290TUFTZERTTFB4TnI4WjFqajNPdw?oc=5",
+          "title": "2026世界短池游泳锦标赛在京启幕，潘展乐为何主动“示弱”？"
+        },
+        {
+          "source": "新华网",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdGd4c1FLNi1yalpsV1NSaVdlR3p1QXVJUlJCMlZGUV96S3FaQ016RUdvbVl1bV95TW9xd1hzVGZJUkxjNGY3eTNfeVdfX2tPcUpvQnAzMVduNDNPUGZWV0RDVVhtWFk1ZUoteEx6WEcwUGk3cDBpSFNmZFlnakhqeg?oc=5",
+          "title": "短池游泳世锦赛：首日刷新6项世界纪录 中国队收获1银1铜"
+        },
+        {
+          "source": "中国新闻网 体育",
+          "link": "https://www.chinanews.com.cn/ty/2026/12-01/10741032.shtml",
+          "title": "北京短池世锦赛首日诞生六项世界纪录 中国女队摘一银一铜"
+        }
+      ],
+      "first_seen": "2026-12-01T17:43:11+00:00"
+    }
+  ],
+  "known": {
     "e69702b13f": {
       "key": "e69702b13f",
       "title": "UFC Champion Justin Gaethje Picks Between Arman Tsarukyan and Alexander Volkanovski for Next Title Fight",
@@ -2896,16 +2488,21 @@
     },
     "ec2e604034": {
       "key": "ec2e604034",
-      "title": "乒乓球——混合团体世界杯小组赛：中国队胜中国香港队",
-      "summary": "乒乓球——混合团体世界杯小组赛：中国队胜中国香港队 新华网",
+      "title": "乒乓球混合团体世界杯小组赛：中国队胜韩国队",
+      "summary": "乒乓球混合团体世界杯小组赛：中国队胜韩国队 Sohu",
       "lang": "zh",
       "sport": "olympic",
       "outlets": 10,
-      "growth": -1,
-      "heat": 24.28,
-      "published": "2026-12-01T01:45:08+00:00",
-      "latest": "2026-12-01T02:21:44+00:00",
+      "growth": 0,
+      "heat": 24.09,
+      "published": "2026-12-01T12:15:00+00:00",
+      "latest": "2026-12-01T15:18:06+00:00",
       "refs": [
+        {
+          "source": "Sohu",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOEg5MHplQlBkSDNFbjNPVVJHaV9FS1Nsd2VfenVJbDRJRU9fZnJrR1hWNktyMWhoUTFYSDNVRWx4VGZDdEhaZ1MzTklFa1pPYnFWX2tvWjRvSnVmb3RlTThrdWN4VnloVmZvUHJMTUxVOFJVc19ocHM4VjEzMzZwalFvYTZYNTBw?oc=5",
+          "title": "乒乓球混合团体世界杯小组赛：中国队胜韩国队"
+        },
         {
           "source": "新华网",
           "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOOUEwUGNtXy1FbVdodEhQUk12cldmdVh2MGhjNnAzdWN6cVpMQTlVTEtTZUhqcHBUbGdmaVhiVXE3NGNqZTJGTTIyQTAycmJqb2U2azJtNXJDbnJoRDNhX3d4N0puMmdUYmJvSlR1THdtNFF4RVFWblB4aDdlR3dGcw?oc=5",
@@ -2917,34 +2514,29 @@
           "title": "乒乓球混合团体世界杯小组赛：中国队胜中国香港队"
         },
         {
-          "source": "Sohu",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYTVONUZXYk1XTm1jZ2YzS2lnVzRVSDBxd0ltMFptWUVjZ3JWZkg0VXR1MjNEUEpNVlowN0Z5Z3JyNGlabUxDaF9HU1A5WGxkczdaZDJOZF9nbWlSdVh0cTNBTDBpTGJRODBZM2xVdUhveU4tWU1jNmJBMlA0cHMxd2JiMWNldDFzbWw4?oc=5",
-          "title": "乒乓球混合团体世界杯小组赛：中国队胜中国香港队"
-        },
-        {
-          "source": "新浪财经",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE56Z19vLXhORWRVSXFzT0JHRklEQV9USlliTDJkMU43bkZES21qM1gzOVU5OFdVYnZoeU9VYmxXNHd0VjNvQlFSQ18tY2VoV2t1eDBvU1hjRFZpYnVXS2NpVzc0WUZYOHhWVk93My1HYjlBYy1PUUZsTw?oc=5",
-          "title": "乒乓球混团世界杯：中国8-1中国香港 收获三连胜"
+          "source": "www.olympics.com",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbEYwb2JGX3JuMTM5V0RhMkFIUUFoeVplT2t6TF9jWExZc3p2QjFQRVV4SEpCTU8yanhUc2ZCdjd3WXFXWEJQOTMzX2pYUTRTUmt6ajFvTU8zbExlanNHTjh0VlpITFgzcVNxYm9KUlVpLWFlY2ZVRUNYZFQ3NWJycVh5d3Q5ZWpkSE5rODl0NVlueFpKeFZqcnJkdw?oc=5",
+          "title": "2026年成都乒乓球混合团体世界杯每日比赛结果：中国队逐场战报与赛程"
         },
         {
           "source": "中国新闻网 体育",
-          "link": "https://www.chinanews.com.cn/ty/2026/12-01/10740409.shtml",
-          "title": "世界杯预选赛：中国男篮重蹈覆辙遭连败"
+          "link": "https://www.chinanews.com.cn/ty/2026/12-01/10740587.shtml",
+          "title": "乒乓球混团世界杯：中国8-1韩国 收获四连胜"
+        },
+        {
+          "source": "中国新闻网",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE92ZjUzWDExNGJQMl9Rd1RWZVlNSFFLR0FjTnh2V1RTbGtfNVlQNXZaZjdqMjNZSWdkMWtxZjRQZDV6ZFZDZVFKMUkyU3ZqR215NVRwV3FLQ2k3dEU1dUdBbTFFemgwT05T?oc=5",
+          "title": "乒乓球混团世界杯：中国8-1韩国 收获四连胜"
         },
         {
           "source": "联合早报",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VaXRZN2pqNGtaYmpRM2FaYVdGa1FubGNGdnBGVFVZT1NYLXM3ZDE2dno0RjU5MGV4eTlENkNPcWRpcFh5NXVQOWR5MWwzSnNSMnRIRGlTVndFbVZDRENrbjRHRFNSRFhxSWpCNg?oc=5",
-          "title": "黎明映和郭勇抢分 新加坡乒乓球队混团世界杯吞三连败"
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB6bDN4YjB6VVZfQmhGVFlpXzFpUkJLWW9WVFZKbjU4VEN5T3h0TUM2SXdUQTk4b2RzQURkamxGN0VNYS14MndSQ3IxZGoxdjRqeFNhR2hmM3pteXY3QVJhRkhmNmdpaWYwY2hvcA?oc=5",
+          "title": "乒乓球混团世界杯 新加坡胜英国摘首胜后不敌香港"
         },
         {
-          "source": "国家体育总局",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBtaWdQVVdPR2dxbkRPOGFFMkdfT3V6czZjUXJXWms5NjVybHBjR0hLVlQ3RVBMakppVUdIVlhxSUlVRHNYRi1rZ3ZBT0gzcWVYcEdMN0pzWWJUU0dPOEV5OF9SSEVodGxWZFNNYk54cV94c1hhclE?oc=5",
-          "title": "今晚挑战塞尔维亚 中国队盼U17世界杯再突破"
-        },
-        {
-          "source": "紫牛新闻",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE45NURIWTNNNU5FVzk0Rk5xaFg5bFVSVFlFc3AzOVB1Q2NCUHRqR0w0dHVYaFFQcnE5U2lwOWl5LWZoUWVKaWpTaFRZUVFZNnNzVGN3ZUlqNHFzWEV1X2hfNXJVMi1mMmtz?oc=5",
-          "title": "成都混团世界杯|国乒战胜中国香港队实现三连胜，孙颖莎单局打出11:0，赛后肯定对手潜力"
+          "source": "央视网体育",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5UdUJRaFF0a1JFb0x6QzdFZWNsbW5iVmg2QjJ2MERsMDJDemttaGNkLVM0Q2RKb0FTX085QnZCRTNzOXVrR0lMM1I2TUxuc0F2UHBmUWlkcnMzMTVwWF9sS2VDRzliYlNEMVRLMFNHeDhDR25GRHlEdHl2MA?oc=5",
+          "title": "[乒乓球]国际乒联混合团体世界杯第一阶段：中国VS英国"
         }
       ],
       "first_seen": "2026-12-01T01:42:49+00:00"
@@ -3646,9 +3238,9 @@
       "sport": null,
       "outlets": 17,
       "growth": 0,
-      "heat": 37.95,
+      "heat": 37.22,
       "published": "2026-12-01T07:59:44+00:00",
-      "latest": "2026-12-01T07:59:44+00:00",
+      "latest": "2026-12-01T15:36:25+00:00",
       "refs": [
         {
           "source": "NDTV Sports",
@@ -3671,24 +3263,24 @@
           "title": "BAM Ready To Boycott 2028 Thomas And Uber Cups Over Format Change"
         },
         {
-          "source": "The Vibes",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaXNiX0NKalp3cmJzRDFmb29pSG1DMk1RSGRjTjN4VFAtSUdZRzhuTkJCcV80RXhGZWFiUEUxZ3dsSk14TmZSbjdIZmVrdS1Nc0pzOURfckJNd0pnZzFmX2NYVWxUZkV3QXN6WEU5dHBVZ3FyR1oxT2VzRENoQmIwdDhLXzdhNGQzejlzNVdSdDQxSVAwbm9DaVdhMGJuQXVlcE41d1dTOGxKMndpck56aGNpZ0lOeG9xZkE?oc=5",
-          "title": "BAM threatens Thomas and Uber Cup boycott over BWF’s three-match format"
+          "source": "A News",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMWkyeWlHS29GX2JIeG5Yb0dQZUltT1VaU21CRXkzUXJHQUFzXzNKVktlQ2tGdDhMMzlMNVM4cnJFOUFzS0haTHAxVW5YR09ydGNKb294LWFoLW1HbmFkOW10bUQtVmY3VExSUUczUjh5dEZYVjZLSV9OZGJ0ZVVLMk9VSVR3NGdPWGQwTkw0WmZ0eW00Xzh1dU9BOUxyaUh6VjV3YzZuampCRVYtcV8w?oc=5",
+          "title": "Malaysia’s badminton chief threatens boycott of 2028 Thomas, Uber Cups"
         },
         {
-          "source": "Malaysia-China Insight",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYXBhQlNmZnotM2NQZXVLVDNxWFpXUzgwY3FFVGpybE9OeHBfamZWUi1rWGZPMHJaQnh6b0JBTjVSeS1oM1Z2TEgwMGtCSHhscjNmYjZxQXV3bjF2QkNWcjQ2RVppQmJHbTBEeGRiSzV3ZFRWNkFNOWRSbWVHNjdTWXpmbWE0b3NDamtPSFN0clJBSGlTZFV4RE53VVhMSXIyWWdJN0FUVUc2MmRUYzZjUUp1OA?oc=5",
-          "title": "BAM Chief Warns Malaysia Could Boycott 2028 Thomas and Uber Cups Over Format Change"
+          "source": "Malay Mail – Sports",
+          "link": "https://www.malaymail.com/news/sports/2026/12/01/bam-has-a-point-sports-minister-backs-stance-on-thomas-and-uber-cup-format-changes/245511",
+          "title": "BAM has a point: Sports minister backs stance on Thomas and Uber Cup format changes"
         },
         {
-          "source": "Free Malaysia Today",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRkRUZmlycnNSNkJzVy1JR241MDR4aUlXVXJCVVdnOGNyRktSdjhEMlVpR1dVZEFkN3d2Q2NyQUZZMGh2VFd3S3diMDlOT05QNjRrbV9rNGwyUlBDOHhDVjVrUGtVdVh2QVJtS0QtVlRoMExGanpiMGFHQTMxWWxla2hCMUN1YkQxaHh4UjhMOE5vSlUyMmltZnMwY0thQkVMQ2R4U3NSQnZEZHhGUkxENV9NNDlGcERBeDU2RjR5WWtMOHBDT0F0VVR3?oc=5",
-          "title": "BAM threatens to boycott 2028 Thomas, Uber Cups over format change"
+          "source": "Tempo.co English",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQ0pPLWxWOWlUZVhxQnBTNXVadHBCSWtrVF9GZjFYbzQxbE9uNDJ0RXhELU9fQVZiT3F6bjZtWmtkUG50RGllUDV5LWNEVlVYVlFqNGhBV3ZDNURaeFVTcXRWYkJFS3hsV3NEWEZBN3NvNWY5Z0o0X3FTamRXUFc0X3NDLVVQb19PZHJudEdUODktazltUlRwWg?oc=5",
+          "title": "Malaysia Asks Indonesia to Join 2028 Thomas, Uber Cup Boycott"
         },
         {
-          "source": "BusinessToday Malaysia",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdjEyQlc4Qm9yb095QkFIZ0lIUHlXd04xNmFhQ1dGSUhIVU54MG5PUllfODVPQVFubWhqS01Zc0IxZkFORkV3WjdyMWtNTlU5elhVMzBnMlBBUk9XbFFVY2NMU0VmT2tZNnpkd3JUOTRDbzZWb01XVGQ5dGp0ZU80VXQtdnpBRjZwMm1jMFBKWGcxYmJiT054YXBtUWNyMjNPOFVzR2w4OGRPU2F1Z1o0?oc=5",
-          "title": "Malaysia Threatens Thomas, Uber Cup Boycott Over BWF Format Change"
+          "source": "Yahoo Sports",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPLTY0OHRFanhjUENxTFZfQ3F2R25JZlQ2UjNWaWpvYkJ6eWtPZjVEanI1eF9aMEJpeWZQT2RrTzJmaE9XQXhXdWJFRFEwZUR0Q0YxdGlIY1FrXzVzMkNFZjJla2x0blBjdEU0WjdKMzE3ZmJuNmNid0lWR0FLX2lzZlFhc3dSY2RZZlI4?oc=5",
+          "title": "Conor McGregor Open To Adding One Rule Change in MMA"
         }
       ],
       "first_seen": "2026-12-01T09:42:37+00:00"
@@ -4248,6 +3840,396 @@
         }
       ],
       "first_seen": "2026-12-01T13:42:44+00:00"
+    },
+    "7b26eb50db": {
+      "key": "7b26eb50db",
+      "title": "Arteta defends Arsenal amid fallout from City handball row",
+      "summary": "Dec 1 - Arsenal manager Mikel Arteta rejected suggestions that his side have benefited from favourable refereeing decisions after controversy over a handball incident involving Viktor Gyokeres in Sunday's 2-2 Premier League draw with Manchester City.",
+      "lang": "en",
+      "sport": "football",
+      "outlets": 14,
+      "growth": 0,
+      "heat": 32.1,
+      "published": "2026-12-01T15:27:42+00:00",
+      "latest": "2026-12-01T16:53:23+00:00",
+      "refs": [
+        {
+          "source": "The Straits Times – Sport",
+          "link": "https://www.straitstimes.com/sport/football/arteta-defends-arsenal-amid-fallout-from-city-handball-row",
+          "title": "Arteta defends Arsenal amid fallout from City handball row"
+        },
+        {
+          "source": "Reuters",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNd0puMldVaElhN0EteER1ZkwyMEhIcDNCdk54MFFpLTZWQmJoQWkxOEgyNVBIZ0VOYUhNZ1c1RGFUZWJDVC1lMnNFellSZks3NWN1ZHB4RzVHSTFCcVh2T1FwT2llU2dhNHNleU9XWGZmLVRoRVJ5OENrZEZVcHhmY0FLYlVScDZVaXJGd0k1Ymw2aGphcGpyUEw5a1ZScC1EQUZ0MmVR?oc=5",
+          "title": "Arteta defends Arsenal amid fallout from City handball row"
+        },
+        {
+          "source": "The Independent – Sport",
+          "link": "https://www.independent.co.uk/tv/acfc/arsenal-man-city-premier-league-adam-clery-b3094609.html",
+          "title": "Why Arsenal vs Man City was the Premier League’s best game in years"
+        },
+        {
+          "source": "Yahoo Sports",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNN29NWE1XUWpCWk43VnBQWlRYazF6elZqTU02TXVzeTU1UkRaUlVwbUhJQS0zd0xKMXhvNm5kUU5CbVNiQXVTQ0YwTEpUd2JKeXRnSkZidzdfQm9FXzM1UzVQVkU1ajB0Ym1nTkpON1E5UzNtUE1XMVZBOExjNU5STWdIQUhHdw?oc=5",
+          "title": "Why Arsenal vs Man City was the Premier League’s best game in years"
+        },
+        {
+          "source": "Sky Sports – Football",
+          "link": "https://www.skysports.com/football/news/11095/13618539/man-city-complain-to-pro-ref-about-five-separate-incidents-in-controversial-arsenal-draw",
+          "title": "Man City yet to receive apology after complaints over five incidents in Arsenal draw"
+        },
+        {
+          "source": "BBC Sport – Football",
+          "link": "https://www.bbc.co.uk/sport/football/articles/c68x019reje4o?at_medium=RSS&at_campaign=rss",
+          "title": "Man City contact Pro Ref over five incidents in Arsenal draw"
+        },
+        {
+          "source": "Yahoo Sports – Soccer",
+          "link": "https://sports.yahoo.com/soccer/articles/mikel-arteta-says-arsenal-owed-165323655.html",
+          "title": "Mikel Arteta says Arsenal ‘owed more’ by referees after Man City VAR controversy"
+        },
+        {
+          "source": "Football London",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUDlORm5ZUjVYTFVKZWVTS3BmQkJVTWhtMzRBQzNQQml5Tm1hRjdITWVjY2lDUEpDZTZjdUVvQW1ncWN2aDZ5SWhhR0I2cm4tbkxIQlQ1Y25ZRWlwMEpYOHZXRUtwcTU5bm9ORURCb1ZHSkpsUC1sVXR1Wmt2QmhaYWNDaHhUc3pGdTJ2aA?oc=5",
+          "title": "Mikel Arteta hits back at the Premier League over Arsenal and Man City VAR saga"
+        }
+      ],
+      "first_seen": "2026-12-01T17:43:11+00:00"
+    },
+    "73cd9d8cfd": {
+      "key": "73cd9d8cfd",
+      "title": "Marc Marquez to make surprise MotoGP return alongside Pedro Acosta at Valencia test",
+      "summary": "Marc Marquez to make surprise MotoGP return alongside Pedro Acosta at Valencia test news.gp",
+      "lang": "en",
+      "sport": "motorsport",
+      "outlets": 13,
+      "growth": 0,
+      "heat": 29.77,
+      "published": "2026-12-01T10:35:00+00:00",
+      "latest": "2026-12-01T16:38:19+00:00",
+      "refs": [
+        {
+          "source": "news.gp",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZW45UlV5OWRBUy00LUttQmYxVjZ0VVZfVk8tY3c3UzkwTEVHSnJMUWx6S3lkWXNWWXBRLW9qZHVlNjRSLU5DQlROZ2ZHeXdfeU9xTUUtRzBVYlBkQUVfOGExeFNGQXV1SEFlMUY1N0hiZnhpTWlJZE1oMk5vRWdJa0ZDUVZMcjJsLWd2d1ZyYm5yMmZ6dEdBQXVMMWp4TVNkT3pRTHVDb08yZw?oc=5",
+          "title": "Marc Marquez to make surprise MotoGP return alongside Pedro Acosta at Valencia test"
+        },
+        {
+          "source": "motogp.com",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOd2R2cnBWMDdaQ1JDVTN6Q3piMTBkeTBwT2pSZ3FNQXhyaEpLX2xXWVVvZTVmZ05LSGNoVmo2VnlDRDFJR1pwTDY0WVkyWkpoLVRUQ3ZXU0VwcnR2TmJtMmNMVGlNNF92d0xRcXhZNEFrVC1CQWE3OGlXcW9qY1liRjhGbEhnUTcxYTlZdVBSYmxhWDRH?oc=5",
+          "title": "Marc Marquez confirmed for Valencia Test"
+        },
+        {
+          "source": "Motorsport.com",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSWFfQ1ZRWEJJTUpUSXNBMHhJd2RhTjhtc1JvMkVSTkNMZnJNVkx6LUI3Tk5HWDFLSGdYUEowZkNQRnBwbV9rWWJIejl5RXBLLWlzS3djRWcyUWxpNzBxTG5aN3g2dGFXMnkxdlc4YVdiMjh4TDZRVGdPVjFrQ1lCeVA2b1dteEZ6MlZLeFg0dUwwaDJac21HV1NpOTJqSTVSZ2RsZndYdmlrd3ZzWGZN?oc=5",
+          "title": "Marc Marquez confirmed to take part in Valencia MotoGP test"
+        },
+        {
+          "source": "Roadracing World",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZkIwa090MHBYWGN4ZGVseWdXc0JkNjZWZWpreW1ua2hPTUR0bWU2aFE5WWJ1cVV6MDIxQ1NNMmdWUXZvZGdUU3NlZDlZbms2SUxQV09zUjBKZFp5ZWQtdU1vRzJia0FFWWhZcFpDUkNjYndIVkRmOXBpelpBb3BaSDhxQW9EVVRNSjJFYmNDdXBLX2I1M3NhNEdXRQ?oc=5",
+          "title": "MotoGP Valencia Test LIVE: Follow The Start Of The 2027 Era"
+        },
+        {
+          "source": "The Race",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbldMWUhnVzBmLW0tM1BKbDEtaGlhQ0g0THEwSDduSHhibkpsaFpEZ25XVXRJQmJKQTJOSDJpRlRIX0pHNW1OYmd5MWRoVjdWcVRsOUlLV01UUXJpOFVzS3ZWV3FFdXVKRmk0bHhHdFllRkt4N2FhYkpLemk2ZHJoSk5fYmphXy1HSzZ2Yg?oc=5",
+          "title": "Quartararo tops MotoGP 2027 test on his Honda debut"
+        },
+        {
+          "source": "Visordown",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOd1p3N0VkMTVhU0ZXd2VGOV9FMkVlS2NKNWY4NkpiUWRRaDBSbmFtbHZNNjl1ZUVyekhPOHB2TkN4Nk5sN3dzWk1MX1loN3BGb2RfMDQ0TlB4Y1NYUHNpaFdWbHgxSWloMXI3Z1d2V3VJNWNOMC1Jb2JKLTY4UHBxVFBiRHNZZDZEbWJ1VDctVnVEVENXbk93?oc=5",
+          "title": "New Honda rider tops first official 850cc MotoGP test at Valencia"
+        },
+        {
+          "source": "Crash.net",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdGJEWE94alVKN1FBX01yQWhLQzRGMzNTSTI0NzlJSUxTZ1lJZ0ZLTEVfVDdkdVFsVE9pVmZYUzZnZENKQ3pXa2F6ajJCbXgyU2RfX1pPemhqSXZEam5tRzFUNHQxLUM5Q0g1ZUtKNkMzeUZNMXVNNTVCbTZvNnctZE5ncVk0NHJ3dFNmenNCVmRJM2pSam1mOUdoRHNqZXdqQWtNYmJUVU1hQUhOUXk5M084OVBtYmNwSDJv?oc=5",
+          "title": "2026 Valencia MotoGP Test Results: First official 850cc lap times"
+        },
+        {
+          "source": "GPblog",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRVBfMUVYQkFSY0F0dTRFMTBidFdXRzlLZmFXSmMxX19LSDMxc3dUZUFtcTBIOG1vRHZrVWtsdGdVZEVfRHZqYmU2X1B5UEtnSnpEMXZvLUVHTzl2V0RTMDJybXJpOHU2TGpxbGowY010SmNaNkUyRGcyMjBNM19EWUptSHktVDBSV2FOQXFzbWdfeGp5QjNoZlQ1dW5fVUN2TlIwbTRfRQ?oc=5",
+          "title": "MotoGP Test Results | Quartararo on top as Marquez says goodbye to MotoGP"
+        }
+      ],
+      "first_seen": "2026-12-01T17:43:11+00:00"
+    },
+    "2159c44744": {
+      "key": "2159c44744",
+      "title": "现场｜短池游泳世锦赛第一天，世界纪录有点不够用了",
+      "summary": "现场｜短池游泳世锦赛第一天，世界纪录有点不够用了 ThePaper.cn",
+      "lang": "zh",
+      "sport": null,
+      "outlets": 10,
+      "growth": 0,
+      "heat": 23.22,
+      "published": "2026-12-01T15:18:22+00:00",
+      "latest": "2026-12-01T15:59:52+00:00",
+      "refs": [
+        {
+          "source": "ThePaper.cn",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8zbmhObnVnRTVwdWdKZlJNOXd5TXdyVnJDTXl3Qnk2UEpBd255dmhBZXJNSDA5MFhiSVNZR19fdEdxOUV6bHc5NmFIeFdvb1JNWlczTG4wLW9wVDR4Vk9UNw?oc=5",
+          "title": "现场｜短池游泳世锦赛第一天，世界纪录有点不够用了"
+        },
+        {
+          "source": "Sohu",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1iZ2FXU1NpMjhZTy1tbWpDWnNJRXBmRlNjTjBXeE9OUVk3Zl9XczFJYm9vdG00dUNDN203cFVBbGtrOWg2ZVNESDRmSFVCNWNFYXc?oc=5",
+          "title": "现场｜短池游泳世锦赛第一天，世界纪录有点不够用了"
+        },
+        {
+          "source": "凤凰网",
+          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1BQV9NYzR6WXU2ejFORnJPZXozMHFHcTNJcTZJMks2NTY2QVhPOTVtTlRnWHpwUDJsX2ZEdHNsdzhiN2hiNVlSMQ?oc=5",
+          "title": "游泳——短池世锦赛：女子4x100米自由泳接力赛况(2)"
+        },
+        {
+          "source": "京报网",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1tMkVfVXNXMGt5SXU0TWEyTVNQNGZERTZzcmdkbEdqNDRRcXdMdzNIUVdmbFg1VFplSXYtNEtzRmQ5U3dwWFZfRmRTZHZyNGt0VDAtLTU1T25UajBGdVE?oc=5",
+          "title": "北京2026年世界泳联短池游泳锦标赛开幕式，在国家游泳中心“水立方”举行"
+        },
+        {
+          "source": "手机新浪网",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4tbDFBWEw1a2dlTXlHYVdmNncxQ0NIX1JfdzVmX1hVX2JnMHhUZ0xmOWpfdjUxUno4c19WZTRkampnVDdsTFp5ZVB3NUJiYUN4UDRNMjllckN2ZDZNR3lPSXpkRHJzZnRSckFCY1FmRDNmUQ?oc=5",
+          "title": "2026世界短池游泳锦标赛在京启幕，潘展乐为何主动“示弱”？"
+        },
+        {
+          "source": "上观新闻",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lckNVVGtLY2wwWGU1Y25mTXZKWnVLY1hnWXdNMXFUcHJ5U3YzcVRHY3lRakZUNTVMajl5dkpoMHp4bUoxa290TUFTZERTTFB4TnI4WjFqajNPdw?oc=5",
+          "title": "2026世界短池游泳锦标赛在京启幕，潘展乐为何主动“示弱”？"
+        },
+        {
+          "source": "新华网",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdGd4c1FLNi1yalpsV1NSaVdlR3p1QXVJUlJCMlZGUV96S3FaQ016RUdvbVl1bV95TW9xd1hzVGZJUkxjNGY3eTNfeVdfX2tPcUpvQnAzMVduNDNPUGZWV0RDVVhtWFk1ZUoteEx6WEcwUGk3cDBpSFNmZFlnakhqeg?oc=5",
+          "title": "短池游泳世锦赛：首日刷新6项世界纪录 中国队收获1银1铜"
+        },
+        {
+          "source": "中国新闻网 体育",
+          "link": "https://www.chinanews.com.cn/ty/2026/12-01/10741032.shtml",
+          "title": "北京短池世锦赛首日诞生六项世界纪录 中国女队摘一银一铜"
+        }
+      ],
+      "first_seen": "2026-12-01T17:43:11+00:00"
+    },
+    "935fb3d0bf": {
+      "key": "935fb3d0bf",
+      "title": "RIZIN fighter Sho Sekihara dies at 35 due to fight-related injuries after slam knockout",
+      "summary": "Sekihara fell into a coma and underwent two brain surgeries following a third-round slam knockout loss to Takumi Hamada.",
+      "lang": "en",
+      "sport": "combat",
+      "outlets": 7,
+      "growth": 0,
+      "heat": 17.94,
+      "kun_khmer": false,
+      "needs_source": false,
+      "published": "2026-12-01T17:36:57+00:00",
+      "refs": [
+        {
+          "source": "Yahoo Sports – MMA",
+          "link": "https://sports.yahoo.com/mma/article/rizin-fighter-sho-sekihara-dies-at-35-due-to-fight-related-injuries-after-slam-knockout-173657230.html",
+          "title": "RIZIN fighter Sho Sekihara dies at 35 due to fight-related injuries after slam knockout"
+        },
+        {
+          "source": "BBC Sport",
+          "link": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c962p34yymg6o?at_medium=RSS&at_campaign=rss",
+          "title": "MMA fighter dies after slam knockout"
+        },
+        {
+          "source": "MMA Fighting",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVHhJVWoyQkNHdXV5NEFNcjRWU2JzWDNYeVkxU0doUERCQlptT19mVnBwU1hqUGFJcTZWYnliakJ4SXU3dFh1YjRyakJ6ckdibmc0TlJqc19HWUxwMlROVFRjTldoRzBzQUwzTTFqanFTTjJBcnRRY1lIR1g1blV3T0ZVa0h1TENWaFY4YTUwNFh1cXhvQW44ajN5U0F6a0lWOUNSc3pLb09XODVMQTNIbzU1NGp2Zw?oc=5",
+          "title": "Sho Sekihara dies from injuries suffered in slam knockout loss at RIZIN 55"
+        },
+        {
+          "source": "MMA Fighting – latest",
+          "link": "https://www.mmafighting.com/rizin/524057/sho-sekihara-dies-from-injuries-suffered-in-slam-knockout-loss-at-rizin-55",
+          "title": "Sho Sekihara dies from injuries suffered in slam knockout loss at RIZIN 55"
+        },
+        {
+          "source": "MMA Junkie",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcDI1WVNLVlk0MlM0NUhzU2VTUmV1SmMyYlhEVVNQSFUwbUdWejJZQTVrQ2F2OUVhdHV1aDc2Qi1DXzloWmttck5pN3Q3S2RNU2RENWJENEhieEx5ZEhkTjZQc0FHTXFHRE1LaHE2VVNLWVpKSTJxOHN1YXZkWGhKLUhiQ2tPRmFTU21Ec0NqT29KOTJGUFNPSmhWbzM4dkY4aWZSal83NmU2aVRnOWk3QVkybTZ3SF9OMjI3OXVhVmVUOXpqMzVJSW5Md0NQNHFxeVc3NmpB?oc=5",
+          "title": "Sho Sekihara dead at 35 after slam on head at Rizin 55"
+        },
+        {
+          "source": "Cageside Press",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTlRPT3UwXzdBWlVVNjMxU1pIaW1iNlJDRC1fdU9CMkdEeXdtb3UwN1piaU5SS09xSVM0YjhCLS16NTg3cVJJZFhzT2RPWVg1ZGJyT1dmVWgtWlFrWWFkWmxMRkhWR19jNFhMT1lJU3hhNmx1SDB1NzQxLTF4U3J0dnJ5cnhpREM3S0xZV25QUVpsVy1DR1dnXw?oc=5",
+          "title": "RIZIN’s Sho Sekihara Passes Away Following Slam Knockout"
+        },
+        {
+          "source": "Yahoo Sports",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWUNXdjcyN3hRdENQdFY0MzJRb3FQTU9QSFFFTE1qMmZ6Y0toQS0yQ05fV3JZbk9LX0NNVnotYlhXVUZ2SnZuOEdUY2Z5TTFxa01PQ1N0U3BLSDYybUpScWRuSkJvUk1FUUVOTFBnX2dvZUF2X0hZUTYzVmkxQUVVWkRweW1YMHdzWEtCaXoxOA?oc=5",
+          "title": "Japanese MMA fighter Sho Sekihara has died following bad RIZIN 55 slam KO"
+        }
+      ],
+      "first_seen": "2026-12-01T17:43:11+00:00"
+    },
+    "2f96c8f561": {
+      "key": "2f96c8f561",
+      "title": "Меденова вышла в финал Кубка мира по боксу в Ташкенте",
+      "summary": "Российская спортсменка Салтанат Меденова вышла в финал Кубка мира по боксу, который проходит в Ташкенте (Узбекистан).",
+      "lang": "ru",
+      "sport": "combat",
+      "outlets": 6,
+      "growth": 0,
+      "heat": 15.9,
+      "kun_khmer": false,
+      "needs_source": false,
+      "published": "2026-12-01T14:17:00+00:00",
+      "refs": [
+        {
+          "source": "Спорт-Экспресс",
+          "link": "https://www.sport-express.ru/martial/boxing/amateurs/news/medenova-vyshla-v-final-kubka-mira-po-boksu-v-tashkente-2481173/",
+          "title": "Меденова вышла в финал Кубка мира по боксу в Ташкенте"
+        },
+        {
+          "source": "РИА Новости Спорт",
+          "link": "https://ria.ru/20261201/boks-2135236651.html",
+          "title": "Россиянка Меденова поборется за золото в финале Кубка мира по боксу"
+        },
+        {
+          "source": "Ұлттық олимпиадалық комитет",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVVozMHF5SklZcUc1ZkR6a1dlYU9VcWNIbWxJeGtBa3M0UUw2UnQxb3EzcWVTejg2QlNNWkZ4QUhDcmoxZXdwZGtJbFluNGl4ckxoTkw5aUNfeEVGUWdVUlhNaVlGZnhCeTA0TEVCcFUyc1I3YmRUUndMX2Y0X2VULVNheDFXRFdQUVc2cVZsbG8?oc=5",
+          "title": "Даулет Толемисов вышел в финал Кубка мира по боксу"
+        },
+        {
+          "source": "Meta MMA",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQb1R4cXk4c2YtWDRTaEZEVUlTdE05MUlCc3R6aEx1MENZbnk1OEF6enlFYTlCN2ZtVVdDbmFlZzhWb0xCT2h3OUl1UlFLQTQ2c1J0N0o1VmZaNVJ2ZzZZUlZ3Mm5VUW9hSHFpTGxvRm1HWHNxdjIxNGdwUGpaeXRBaWc5bXNWSUY3VHhpUjZhbzNZa1pQcl9GMEc3YUhyTzVmN0x2aW5vN0VLWmFGeWZWX2ZhVkpGQ0VPdUEzRA?oc=5",
+          "title": "Россиянка Чумгалакова стала бронзовым призером Кубка мира по боксу в Ташкенте"
+        },
+        {
+          "source": "Kursiv Media",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVjBMTkVtRC1aa1RMMmkyQXZzMGtoVm4xMEI2Yi1tQXJsWW1JLTA1aWRmVVRhVHlta2FwcDhBVXBDZDBrRy1pSVZGMjFZZXVSenBKdzNqRGRwLXUzT2h2d2JjSlJKcG8wX2FudkVmaWJqbUJoWTdYYUJ1aUppWUtRXzlkTTd3VXprQkhab0NnbWJlVE5zamQ4LTNzekRDU0F1RVN5dW1xcEdDczZRSlF6ZG5heUF5dFBE?oc=5",
+          "title": "Казахстанец Фарух Токтасынов вышел в финал Кубка мира по боксу в Ташкенте"
+        },
+        {
+          "source": "Sport24.ru",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRFQxNVhyS2M0dGtNTjhWNGM5UkgzSDcxc0R4eGtjNkJiQm5yS0J3anVrMkdCYXB6Sm1OVlg3YWlhd0Y2d0pZVkwwX0Vuak9WdkxoVndYNENEbDU3VGx4a1V1SGs5Yk00TGs2WUl1dzRIaUZhck5HdkFzamFQb3E0UjNUZ3N3UmQ5Ny1jTTZWNHp2UFp0NmxpUm42OVU3b3labUdYWHh0OHljRTJoWjEzWGR0TUFFYS1pQkQxNDk2MEJDWTjSAcgBQVVfeXFMTUdYZ1FGM05oMVp0TFV3V1NrVVpBYUExek40VGxSNzUzdkZDRHlVWmFTOTFMc3Jubmt3NHVya3lITWpFS1hhVVhDRmRuYWdKay1vUHE2dWZ6N0Q1MGd6TmhqcGIxcHh2X3ZMbEdyR2QwYTBDS2hLZkNuVjBuelJmVWlDWENuNEpXNkJGN1F1eVNsYmhSTUhKVXRLUnlhRUs4aDlYNVI4d2F6aGY2aldTLTNxdHBjOUNKa2hIZXhwZ3M2TGphcHdCVDM?oc=5",
+          "title": "Россиянка Чумгалакова стала бронзовым призером финала Кубка мира по боксу в Ташкенте"
+        }
+      ],
+      "first_seen": "2026-12-01T17:43:11+00:00"
+    },
+    "0d3d617f36": {
+      "key": "0d3d617f36",
+      "title": "Morning Report | Daniel Cormier cautions Justin Gaethje about risking his ‘fairytale ending’",
+      "summary": "Morning Report | Daniel Cormier cautions Justin Gaethje about risking his ‘fairytale ending’ MMA Fighting",
+      "lang": "en",
+      "sport": "combat",
+      "outlets": 6,
+      "growth": 0,
+      "heat": 14.57,
+      "kun_khmer": false,
+      "needs_source": false,
+      "published": "2026-12-01T13:00:00+00:00",
+      "refs": [
+        {
+          "source": "MMA Fighting",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcjNROGVWSWYzQWI2V3NVNFdTa01MRzc5NmxYRWE1TmYyeEJ1UmtVdUxnX19lUktpelo1Z1I1YU82SVdaUVU0QXFhNTJYNThFR2pubDBCTHhHdGlxQzUyb2dFWTNEVHYwSWNyWms5eXFINk5PMjhfU2JBdnpDZ2gyelFPa2p0b3BId0JwaTNJV05fMG1mUGtLZkM3WjBWbnVLeXRoZHlqNDBiNU5FT2pRdlpfU1ZZYmFVbk96V0tEQUNNUXg5eWc?oc=5",
+          "title": "Morning Report | Daniel Cormier cautions Justin Gaethje about risking his ‘fairytale ending’"
+        },
+        {
+          "source": "MMA Fighting – latest",
+          "link": "https://www.mmafighting.com/ufc/523085/morning-report-daniel-cormier-cautions-justin-gaethje-about-risking-his-fairytale-ending",
+          "title": "Morning Report | Daniel Cormier cautions Justin Gaethje about risking his ‘fairytale ending’"
+        },
+        {
+          "source": "MMA Junkie",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZmhmQkpzZXRGRGt2a3p3ckZRZVRnNXg3TVByQmhqQ1hNYjNfOWlqZ2N1V0ZNenM0R25VTnZGUEp0dERYcW1GaWE1V0lwNXlDckkyMDJXVHRMRHE2TG5leWY0VF9CTkJRTE5ncmhRMWFfQmRLVU52b3ZMUGhhMDQzMkZOb3I5eTUzOGxyQU5yZl9aV0twYk14Vl9TcDhrcGxETG1xenhLLXpCb0ltRURybzlvRXd5amtUSEJoOFBTaGVzOFV0NEFSVjQtTjlNUU9nbDY0?oc=5",
+          "title": "Daniel Cormier: Justin Gaethje 'very smart' to say no chance of Ilia Topuria rematch"
+        },
+        {
+          "source": "MMA Sucka",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQd29kMVNTUnlFSWxHNndxV2xSVjZQZXdHVGRWazRsaHFRZ0hCVTlCRHRFaVpqblpWM3RGUVdvT0dfTC0xOXYxQ01NYXlTYnBwM3d1WElST29IZVktN3M0THdkME9XMjNMM0JTQkxpemUxWE55NkcwX3RQX1B0T1VRV2pnWERYTW54aXBDMzZLQUl2VmJlUmZIRW12Q0dJUlpIRkc5VVdzOFVmdk5fOG0tSmFwSUJhQQ?oc=5",
+          "title": "Daniel Cormier Reveals His Take on Justin Gaethje's Distaste Towards Ilia Topuria Rematch"
+        },
+        {
+          "source": "Sherdog",
+          "link": "https://www.sherdog.com/news/news/Justin-Gaethje-backs-Arman-Tsarukyans-title-claim-but-favors-Alexander-Volkanovski-203795",
+          "title": "Justin Gaethje backs Arman Tsarukyan's title claim but favors Alexander Volkanovski"
+        },
+        {
+          "source": "Yahoo Sports – MMA",
+          "link": "https://sports.yahoo.com/mma/articles/daniel-cormier-teammate-reveals-earned-171016669.html",
+          "title": "Daniel Cormier’s teammate reveals how he earned ten times his expected pay for Jon Jones fight"
+        }
+      ],
+      "first_seen": "2026-12-01T17:43:11+00:00"
+    },
+    "27b009449c": {
+      "key": "27b009449c",
+      "title": "UFC Saudi Arabia Star Ian Machado Garry Torches UFC 336 Interim Title Fight",
+      "summary": "UFC Saudi Arabia Star Ian Machado Garry Torches UFC 336 Interim Title Fight Sports Illustrated",
+      "lang": "en",
+      "sport": "combat",
+      "outlets": 5,
+      "growth": 0,
+      "heat": 13.29,
+      "kun_khmer": false,
+      "needs_source": false,
+      "published": "2026-12-01T14:09:41+00:00",
+      "refs": [
+        {
+          "source": "Sports Illustrated",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRzRRdVoza3FraGdzV2V4UjJQZ2RYNy0yZlRGR3VNQlVNWFFFMTRqZi1yTjhUVVdjNG01TGI3VnkwWHVxN3NKREZ3eVFGQzRVZm81UWJISG00bWN2cWlEOU8xQkxkdmlIbWVhLVBRTnYwTmlmaUJvcE1Bc2ZsSFdOXzZDQkY5VmhWVGVWR2g5NFlEOFAwdnNCdEs1eUZlLW5KR1E0LUVpQlFCQzVaQUVpZnUtUQ?oc=5",
+          "title": "UFC Saudi Arabia Star Ian Machado Garry Torches UFC 336 Interim Title Fight"
+        },
+        {
+          "source": "MMA Fighting",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPdm14WlotQjU2RnNtNDVXVlAxbXFDRzc0bWt1Ri1XelM1MzF3SGNteS1RMG9pemxTLTRmQWNQSGdwSXBTeFpmeTVXMkFWODFpdHd3Ri1TQnVmUE5QM09tTFBiY0xnLWtSY1lndFVPY1R2MFVBaGdpYU44elpCelFuYUd5TlpHNlhTWlZMZWlpN092SHpvLW1HczcycUpIR0tJNFE5bGlKTmloYjdLeVRtZmNBN1ZhMW1LSjR2SU1jMkdGd3A2Qzc1TGdiSGpzdm1vMmlaVDhZMzhaWGtKQk1TeWVTdkNKSU9kc3Uw?oc=5",
+          "title": "Matt Brown admits ‘it’s definitely a possibility’ UFC is punishing Ian Machado Garry with his fight at UFC Saudi Arabia"
+        },
+        {
+          "source": "MMA Fighting – latest",
+          "link": "https://www.mmafighting.com/ufc/524017/matt-brown-admits-its-definitely-a-possibility-ufc-is-punishing-ian-machado-garry-with-his-fight-at-ufc-saudi-arabia",
+          "title": "Matt Brown admits ‘it’s definitely a possibility’ UFC is punishing Ian Machado Garry with his fight at UFC Saudi Arabia"
+        },
+        {
+          "source": "Yahoo Sports – MMA",
+          "link": "https://sports.yahoo.com/mma/articles/matt-brown-admits-definitely-possibility-140000221.html",
+          "title": "Matt Brown admits ‘it’s definitely a possibility’ UFC is punishing Ian Machado Garry with his fight at UFC Saudi Arabia"
+        },
+        {
+          "source": "MMA Junkie",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOR0dkNXBoV2RVMXIyLThnMzdnOVU4Mzd0RzhoWlQ4V3JBZFNCc0x3REVNd2JLcmJacFNUMmlkMVpGamI0TlVHUHRWRDJfZ2NrZjhWSEZKUkNtM1F3VUxVNXVZZ1NEN3pYdUxjSnQwWm1uZWp2NFFuc19ocE93UXBocEpEUFVKMVBJVktZUllZNkN0MzllZlVkaWt6d3FCdXNzaVRlMGloc2M5VkpJTlgtdDF2c3c4N1hNWHJaQkJ1U0hwV2lzTkd0dWRocWVUckNPMmt3NS1lUTNXVzJFQW94X21lYzJFRFVIQVE?oc=5",
+          "title": "Ian Machado Garry rubbishes narrative that he's being punished by UFC"
+        }
+      ],
+      "first_seen": "2026-12-01T17:43:11+00:00"
+    },
+    "5340cfe20e": {
+      "key": "5340cfe20e",
+      "title": "Navajo Stirling would fight Carlos Ulberg for UFC belt, but he's loyal to Eugene Bareman",
+      "summary": "Navajo Stirling would fight Carlos Ulberg for UFC belt, but he's loyal to Eugene Bareman Yahoo",
+      "lang": "en",
+      "sport": "combat",
+      "outlets": 5,
+      "growth": 0,
+      "heat": 12.95,
+      "kun_khmer": false,
+      "needs_source": false,
+      "published": "2026-12-01T13:50:27+00:00",
+      "refs": [
+        {
+          "source": "Yahoo",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeWg2M2dfcjhnRUNQWm1QSVJHdzJRZkdVWDRQNXc0WkVNM21RMTJ4U3FZRmFSMy1vdWw5a0o0a3F2bGpKTkhhNkJWTTJMMVFCOXdpczRLRWZXT0w1TTRSRXZYX2ZPdUhqSnRLUjhHRkpZb05Fb0ZoSHgzbUh1RDZZM2UxR2dpblA1b09j?oc=5",
+          "title": "Navajo Stirling would fight Carlos Ulberg for UFC belt, but he's loyal to Eugene Bareman"
+        },
+        {
+          "source": "Yahoo Sports – MMA",
+          "link": "https://sports.yahoo.com/mma/articles/navajo-stirling-fight-carlos-ulberg-135027268.html",
+          "title": "Navajo Stirling would fight Carlos Ulberg for UFC belt, but he's loyal to Eugene Bareman"
+        },
+        {
+          "source": "Yahoo Sports",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQQTJzRWxSMkFvQmlsVkZZOWxOQWlWcTNRUFFUSXFDLU9TSVN4U1phNmRNVGZQdUxpMzJWS2lMZUIwdER4SFJ3U1ozVllycXJvM2lWYmVUSVNrYnRmZ2x2TXlsa1JOWFpZM1F4dU9WMldYeThlVXZCLS1ka3cxQkxuUDc2ZWJGQllHd21NdFZZZnlYTFdEdUJvSFR1cWpxc1g2ZnhRQnZuRnBJRFlrT1l5Z2tRa1BuczYxeEl3dnFUcmtNbHpIQjFKdVhISFdUZGQwVUtycm0xTTBPeldYT3JjSUhfeXlQbll3?oc=5",
+          "title": "Navajo Stirling admits he'd fight Carlos Ulberg for UFC title, but loyalty lies with coach Eugene Bareman"
+        },
+        {
+          "source": "MMA Sucka",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZ0xUcjBPX2JFOFNsSU5uclNYcjZXdDlkZHIzWUtfbzh3bzhyNVh2eGlyTlU2SzVCaV9sd3JwbmFKUVZ4VnQzMWVmQWp4bHhhZFpYOXQwcXVWRnlaa0c3LWVBb25tb2lXUmUxZWg0X0pIdTRPZXlnWUxMMllheTZFcjNkRjlBQ1M5ZzU1RXE4QlhMWlN6RmI4SC1nUlIyaWQ1dzVPU2p6Yk1hSHY1T2NlSTNQYw?oc=5",
+          "title": "Navajo Stirling Targets Former UFC Champion Magomed Ankalaev for a Massive Career Leap"
+        },
+        {
+          "source": "Sherdog",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMUpCNDd3VGxRTjVuQTZ0VHR2Zi1fbVNnVWhhZDBOa1VvRWI4eEZSTF9wMnRYckg5U1pON2NZTlFBZkpDc0FfR1BOWEduSm1wdVpZN01uSDNVbDR5Nm8ybUdDQnNfcUQzNFRKUllEYVMxS1N2Zno0clpUR2FJY0tZODhONmhPblVuQjFwa25EdW5ad2N6akFvb2syaFB5MTdUeFE?oc=5",
+          "title": "Navajo Stirling trusts coach's plan to get him UFC gold soon"
+        }
+      ],
+      "first_seen": "2026-12-01T17:43:11+00:00"
     }
   },
   "sent": [
@@ -4531,93 +4513,88 @@
   "tg_offset": 360028013,
   "combat": [
     {
-      "key": "33616e6d55",
-      "title": "Онер Сейилхан завоевал бронзу на этапе Кубка мира по боксу в Ташкенте",
-      "summary": "Онер Сейилхан завоевал бронзу на этапе Кубка мира по боксу в Ташкенте Sportinfo.kz",
-      "lang": "ru",
+      "key": "935fb3d0bf",
+      "title": "RIZIN fighter Sho Sekihara dies at 35 due to fight-related injuries after slam knockout",
+      "summary": "Sekihara fell into a coma and underwent two brain surgeries following a third-round slam knockout loss to Takumi Hamada.",
+      "lang": "en",
       "sport": "combat",
-      "outlets": 11,
+      "outlets": 7,
       "growth": 0,
-      "heat": 26.67,
+      "heat": 17.94,
       "kun_khmer": false,
       "needs_source": false,
-      "published": "2026-12-01T12:00:00+00:00",
+      "published": "2026-12-01T17:36:57+00:00",
       "refs": [
         {
-          "source": "Sportinfo.kz",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZFlPREVGSEdYZWFIRlR0X3dfNUtZT0ZJbTlRMFlyTjBqUzdFSUlLMDRpSEk1TTdFeWFYM1FMcVJKS1ZDLWZ1cjh6U0QxWVRxV0Q0R3JBY3VNdmN5RXhYTm9QWTFBQUVFb2h5a3JlaVliNXRHX0RVV2RGdUJrSGVWMzZDN0hKalhvNDh6c0FqcV9VeTRpcE0teGQ3blk5ZEVvRGdqN3dlSW5DYXd5WFV5RGxVWU5xV1ZSQm9FTWctZw?oc=5",
-          "title": "Онер Сейилхан завоевал бронзу на этапе Кубка мира по боксу в Ташкенте"
+          "source": "Yahoo Sports – MMA",
+          "link": "https://sports.yahoo.com/mma/article/rizin-fighter-sho-sekihara-dies-at-35-due-to-fight-related-injuries-after-slam-knockout-173657230.html",
+          "title": "RIZIN fighter Sho Sekihara dies at 35 due to fight-related injuries after slam knockout"
         },
         {
-          "source": "Спорт-Экспресс",
-          "link": "https://www.sport-express.ru/martial/boxing/amateurs/news/avetyan-zavoeval-bronzu-kubka-mira-po-boksu-v-tashkente-2481109/",
-          "title": "Аветян завоевал бронзу Кубка мира по боксу в Ташкенте"
+          "source": "BBC Sport",
+          "link": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c962p34yymg6o?at_medium=RSS&at_campaign=rss",
+          "title": "MMA fighter dies after slam knockout"
         },
         {
-          "source": "Матч ТВ",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOXzhmRkVWbVh4eWxFVzFfd2MyUEtyZTQzcGdoaHdXUzluWjhzd3VaVVFWdnBvYTViZGRTQ2dTd2hJUUNJMGgyRDluMTdiVGVTckkwblJ2S2F5WFotVVdaTllyTGNFek9NdFVWdEtNQ2s5TFk1UkpVc2tXbHZmZmNNMVhCeWE2WjRUQUNIb2hVVkJwdk9lejRVS0pDQWVXWTVPUDh3cGM4VUhIM3MwV3VYcw?oc=5",
-          "title": "Россиянин Аветян завоевал бронзу в финале Кубка мира по боксу"
+          "source": "MMA Fighting",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVHhJVWoyQkNHdXV5NEFNcjRWU2JzWDNYeVkxU0doUERCQlptT19mVnBwU1hqUGFJcTZWYnliakJ4SXU3dFh1YjRyakJ6ckdibmc0TlJqc19HWUxwMlROVFRjTldoRzBzQUwzTTFqanFTTjJBcnRRY1lIR1g1blV3T0ZVa0h1TENWaFY4YTUwNFh1cXhvQW44ajN5U0F6a0lWOUNSc3pLb09XODVMQTNIbzU1NGp2Zw?oc=5",
+          "title": "Sho Sekihara dies from injuries suffered in slam knockout loss at RIZIN 55"
         },
         {
-          "source": "Sportbox",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUDlGUmdsMlN2VEFrTll6RThMN2pWd1I3Yjd6clNSQTNJaXNCR0J6SFcwOXlieEI4Y1RraS1NMXFFZTFLMTRBN0dtNW5xUHRGZDRLSmlYNkFKZlpQQ3p1ZDAwdjAzRlZKeWtrRmJMdnJuUGN4OXVOMlJFNi1rNENzRF95MFpZVEotUHp3RWMwd0FYd0Z2RzRTYy15Q2pzajdPWVVUOU5zZnFSOWxEZndpa1JWblNHdjFVS3BscFBVbEE?oc=5",
-          "title": "Россиянин Аветян завоевал бронзу в финале Кубка мира по боксу"
+          "source": "MMA Fighting – latest",
+          "link": "https://www.mmafighting.com/rizin/524057/sho-sekihara-dies-from-injuries-suffered-in-slam-knockout-loss-at-rizin-55",
+          "title": "Sho Sekihara dies from injuries suffered in slam knockout loss at RIZIN 55"
         },
         {
-          "source": "Day.Az",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9OWmxYRWN5d0Q2a0dpS2g0U0lKYXlLUG1oTk9waHhmdUo1QUluSmtEM204S0NxVTNpRDVncWVVY2ZqY29XakhhOUg5QnVUYmc?oc=5",
-          "title": "Азербайджанский боксер завоевал бронзу Кубка мира по боксу"
+          "source": "MMA Junkie",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcDI1WVNLVlk0MlM0NUhzU2VTUmV1SmMyYlhEVVNQSFUwbUdWejJZQTVrQ2F2OUVhdHV1aDc2Qi1DXzloWmttck5pN3Q3S2RNU2RENWJENEhieEx5ZEhkTjZQc0FHTXFHRE1LaHE2VVNLWVpKSTJxOHN1YXZkWGhKLUhiQ2tPRmFTU21Ec0NqT29KOTJGUFNPSmhWbzM4dkY4aWZSal83NmU2aVRnOWk3QVkybTZ3SF9OMjI3OXVhVmVUOXpqMzVJSW5Md0NQNHFxeVc3NmpB?oc=5",
+          "title": "Sho Sekihara dead at 35 after slam on head at Rizin 55"
         },
         {
-          "source": "Советский спорт",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaXY2Szh3MGduanA0VS1kOG0tOFlLLW54ZkM0Z2VZaU1fOTg2U2pxUGVTbHFVeXZaakVPSFNFNWVjWXNZbEJIb1poS0VTcjlHWVg1ZENmdkx3VWo0Z1lWcklxNlJ6ZGk5c2ZEcXFscm5TeHhUYkhobTh4T0JwLW01czhFS2JCLUlKUG50UVJiWFo1WVQ5R2drRDRR?oc=5",
-          "title": "Чумгалакова завоевала бронзу в Финале Кубка мира по боксу"
+          "source": "Cageside Press",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTlRPT3UwXzdBWlVVNjMxU1pIaW1iNlJDRC1fdU9CMkdEeXdtb3UwN1piaU5SS09xSVM0YjhCLS16NTg3cVJJZFhzT2RPWVg1ZGJyT1dmVWgtWlFrWWFkWmxMRkhWR19jNFhMT1lJU3hhNmx1SDB1NzQxLTF4U3J0dnJ5cnhpREM3S0xZV25QUVpsVy1DR1dnXw?oc=5",
+          "title": "RIZIN’s Sho Sekihara Passes Away Following Slam Knockout"
         },
         {
-          "source": "Kursiv Media",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTFhYRnN3YXdkYW9DbmZEQU1MUFRGenZWZEQyTVN5dXo0NUZtZDNiMUw5Y25DZ01xamFVUDg4MS1OSy0zNmtNcjBLYm9RTmkxZFNsU3ZuMG9Hb2N3MG9DOWNGVXhCSDhXYm11U3FKZzBwOFNZZTdHZXpKLXRSZnZma0dhMmNOWmxhRnk2ci1xZmpXXzBEdlBsbWJnMm9KdTdGMktKekFKVHV3MXhWMFNPaHQ2Zw?oc=5",
-          "title": "Дина Исламбекова завоевала бронзу финала Кубка мира по боксу в Ташкенте"
-        },
-        {
-          "source": "Ұлттық олимпиадалық комитет",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOa1VqVUYtbThIVUdnZ1RURy0zdVBPQVZnOUc1bHduOGZOdFFwLVk5Nm4zLXBkZUYyQnlCcl9JTlM3SVpjSGxWR2RwN0Fac0ppeUstd0NIVDhaZng5amNtaGdNaDdQRHRqV2F6RDBSZTZISFZnSlU2dml3dFNhX1Q4UUtNcl9UZWdLRENjZ2FDTUhLSjU4WWtBOVJzOV9wQ2hYeDlXUi1DOVl3QUJyRl9nN2wxQmg5dw?oc=5",
-          "title": "Дина Исламбекова стала бронзовым призёром этапа Кубка мира по боксу в Ташкенте"
+          "source": "Yahoo Sports",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWUNXdjcyN3hRdENQdFY0MzJRb3FQTU9QSFFFTE1qMmZ6Y0toQS0yQ05fV3JZbk9LX0NNVnotYlhXVUZ2SnZuOEdUY2Z5TTFxa01PQ1N0U3BLSDYybUpScWRuSkJvUk1FUUVOTFBnX2dvZUF2X0hZUTYzVmkxQUVVWkRweW1YMHdzWEtCaXoxOA?oc=5",
+          "title": "Japanese MMA fighter Sho Sekihara has died following bad RIZIN 55 slam KO"
         }
       ],
-      "first_seen": "2026-12-01T13:42:44+00:00"
+      "first_seen": "2026-12-01T17:43:11+00:00"
     },
     {
-      "key": "59363a206f",
-      "title": "Даулет Толемисов вышел в финал Кубка мира по боксу",
-      "summary": "Даулет Толемисов вышел в финал Кубка мира по боксу Ұлттық олимпиадалық комитет",
+      "key": "2f96c8f561",
+      "title": "Меденова вышла в финал Кубка мира по боксу в Ташкенте",
+      "summary": "Российская спортсменка Салтанат Меденова вышла в финал Кубка мира по боксу, который проходит в Ташкенте (Узбекистан).",
       "lang": "ru",
       "sport": "combat",
       "outlets": 6,
       "growth": 0,
-      "heat": 16.68,
+      "heat": 15.9,
       "kun_khmer": false,
       "needs_source": false,
-      "published": "2026-12-01T13:29:00+00:00",
+      "published": "2026-12-01T14:17:00+00:00",
       "refs": [
+        {
+          "source": "Спорт-Экспресс",
+          "link": "https://www.sport-express.ru/martial/boxing/amateurs/news/medenova-vyshla-v-final-kubka-mira-po-boksu-v-tashkente-2481173/",
+          "title": "Меденова вышла в финал Кубка мира по боксу в Ташкенте"
+        },
+        {
+          "source": "РИА Новости Спорт",
+          "link": "https://ria.ru/20261201/boks-2135236651.html",
+          "title": "Россиянка Меденова поборется за золото в финале Кубка мира по боксу"
+        },
         {
           "source": "Ұлттық олимпиадалық комитет",
           "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVVozMHF5SklZcUc1ZkR6a1dlYU9VcWNIbWxJeGtBa3M0UUw2UnQxb3EzcWVTejg2QlNNWkZ4QUhDcmoxZXdwZGtJbFluNGl4ckxoTkw5aUNfeEVGUWdVUlhNaVlGZnhCeTA0TEVCcFUyc1I3YmRUUndMX2Y0X2VULVNheDFXRFdQUVc2cVZsbG8?oc=5",
           "title": "Даулет Толемисов вышел в финал Кубка мира по боксу"
         },
         {
-          "source": "airpress.kz",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1jRFh2N2d3NW1aeVgxTk1DTlNTSnVBWnpOeEVUMk1weFR3U21kMjAycDFpbldvVG04Z0JlUnc1R1NTSTVhODJRNEtXaGtaeC1fSi1vUzZqY2VOemN1bDRmdlNfbHRLLXlidnBjSDRyWW5jX3NmQTg4?oc=5",
-          "title": "Токтасынов с камбэком вышел в финал Кубка мира по боксу в Ташкенте"
-        },
-        {
-          "source": "vRINGe.com",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1CazY0QldvTVgwdndYVEdtY0czeWhLZGVhTTFZYUJ5SkpNdjh3ZTZabWp1LWxURHNzMFNSNm50djVRX296SGtnRnlSMkJ3aWM5Y1NneWVLc0NtZmk1QjdPWnI5VFRuQVdPd0lFcFNCYk5VcWNSVGRZQ1dvaw?oc=5",
-          "title": "Токтасынов вышел в финал Кубка мира по боксу, Исламбекова — бронза"
-        },
-        {
-          "source": "DKNews.kz",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNc250UFdiM2tXUzVFMmFub1pRaG53UWtRdmg5ekllTHNNeXRWc2NaWTJwZWROcU5CVlhfRnBQdVN0NmRWQ0dNdkJpbzNvSjNBMnBuemYtTjZFNTF2RGdZQUhVQ3pCNnA5YTFnN3RySlQyb2oySE80LS1JcTdxLW44U0d1TWxaLWtySnlHX1lKWk0?oc=5",
-          "title": "Фарух Токтасынов вышел в финал Кубка мира по боксу в Ташкенте"
+          "source": "Meta MMA",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQb1R4cXk4c2YtWDRTaEZEVUlTdE05MUlCc3R6aEx1MENZbnk1OEF6enlFYTlCN2ZtVVdDbmFlZzhWb0xCT2h3OUl1UlFLQTQ2c1J0N0o1VmZaNVJ2ZzZZUlZ3Mm5VUW9hSHFpTGxvRm1HWHNxdjIxNGdwUGpaeXRBaWc5bXNWSUY3VHhpUjZhbzNZa1pQcl9GMEc3YUhyTzVmN0x2aW5vN0VLWmFGeWZWX2ZhVkpGQ0VPdUEzRA?oc=5",
+          "title": "Россиянка Чумгалакова стала бронзовым призером Кубка мира по боксу в Ташкенте"
         },
         {
           "source": "Kursiv Media",
@@ -4625,45 +4602,45 @@
           "title": "Казахстанец Фарух Токтасынов вышел в финал Кубка мира по боксу в Ташкенте"
         },
         {
-          "source": "Sportarena.kz",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUXE3b2R5ZGF3Q0R0dXAxOFJ5cHktakVGLVFTaWVwNWxLbDlidk50N056M3BMWU5FZzhZRzFjV2lmT05MNlJWR1ZnV19Ob3lVRVJmZERaTjY2TzJVSTlqNGpjQTZWdFBwQ2NnN0R0cEJnNXhXdU5GY01RSDBveVFXSmVBMmN1NklEVFJoMlVwQjFlUnBCd2hVTWRjZFd5ZDVreGwyZ01xdzVIX18wT0xXUkRjVXNPRnBjMkJXeNIBwgFBVV95cUxQZ201cldEejhJZm9PblVVeTlLZmx2d2FFSE1VYXBUcUdvUmpSbHB3SDF2UWlPTWFoTE0zcVhBTHo2Tjg1dEw3cVNhS0kyTWZoVXB4SEE1emxYSFBseGVmSnQtSUJzeVRDUFBsdXVNY01UOUpsNGpfenF0MG0weWRqWVFtVXoxa1pyZU9vS2tHN3JsSURtRUFhcktvaHhwZjBJRmZLUm8yNUF3QzdsX2NDMUVuaDFhaDRWd0dRSlFMbGJCQQ?oc=5",
-          "title": "Чемпион Казахстана Тохтасынов с камбэком вышел в финал Кубка мира по боксу"
+          "source": "Sport24.ru",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRFQxNVhyS2M0dGtNTjhWNGM5UkgzSDcxc0R4eGtjNkJiQm5yS0J3anVrMkdCYXB6Sm1OVlg3YWlhd0Y2d0pZVkwwX0Vuak9WdkxoVndYNENEbDU3VGx4a1V1SGs5Yk00TGs2WUl1dzRIaUZhck5HdkFzamFQb3E0UjNUZ3N3UmQ5Ny1jTTZWNHp2UFp0NmxpUm42OVU3b3labUdYWHh0OHljRTJoWjEzWGR0TUFFYS1pQkQxNDk2MEJDWTjSAcgBQVVfeXFMTUdYZ1FGM05oMVp0TFV3V1NrVVpBYUExek40VGxSNzUzdkZDRHlVWmFTOTFMc3Jubmt3NHVya3lITWpFS1hhVVhDRmRuYWdKay1vUHE2dWZ6N0Q1MGd6TmhqcGIxcHh2X3ZMbEdyR2QwYTBDS2hLZkNuVjBuelJmVWlDWENuNEpXNkJGN1F1eVNsYmhSTUhKVXRLUnlhRUs4aDlYNVI4d2F6aGY2aldTLTNxdHBjOUNKa2hIZXhwZ3M2TGphcHdCVDM?oc=5",
+          "title": "Россиянка Чумгалакова стала бронзовым призером финала Кубка мира по боксу в Ташкенте"
         }
       ],
-      "first_seen": "2026-12-01T13:42:44+00:00"
+      "first_seen": "2026-12-01T17:43:11+00:00"
     },
     {
-      "key": "ad930153de",
+      "key": "0d3d617f36",
       "title": "Morning Report | Daniel Cormier cautions Justin Gaethje about risking his ‘fairytale ending’",
-      "summary": "Morning Report | Daniel Cormier cautions Justin Gaethje about risking his ‘fairytale ending’ Yahoo Sports",
+      "summary": "Morning Report | Daniel Cormier cautions Justin Gaethje about risking his ‘fairytale ending’ MMA Fighting",
       "lang": "en",
       "sport": "combat",
       "outlets": 6,
       "growth": 0,
-      "heat": 15.28,
+      "heat": 14.57,
       "kun_khmer": false,
       "needs_source": false,
       "published": "2026-12-01T13:00:00+00:00",
       "refs": [
         {
-          "source": "Yahoo Sports",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYlBMQmNJVC1nZnQteDZaTUpJeEZ1OXR0ZlRyTzhEcFRYdXRuaWJLRlZIdk9MUW9TaTduY01WWEJuTUx6T1FzVzVyZWNocTAtVDduVW9NRGt6U0g4ajdsLVJ3LXJwazFHc05DdmZfQWd1Um9QajFNcTlzY0dxYkFVa2gtaGFpckFfbGFFZHZ0VzJPTE5rcmc?oc=5",
+          "source": "MMA Fighting",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcjNROGVWSWYzQWI2V3NVNFdTa01MRzc5NmxYRWE1TmYyeEJ1UmtVdUxnX19lUktpelo1Z1I1YU82SVdaUVU0QXFhNTJYNThFR2pubDBCTHhHdGlxQzUyb2dFWTNEVHYwSWNyWms5eXFINk5PMjhfU2JBdnpDZ2gyelFPa2p0b3BId0JwaTNJV05fMG1mUGtLZkM3WjBWbnVLeXRoZHlqNDBiNU5FT2pRdlpfU1ZZYmFVbk96V0tEQUNNUXg5eWc?oc=5",
           "title": "Morning Report | Daniel Cormier cautions Justin Gaethje about risking his ‘fairytale ending’"
         },
         {
-          "source": "MMA Fighting",
+          "source": "MMA Fighting – latest",
           "link": "https://www.mmafighting.com/ufc/523085/morning-report-daniel-cormier-cautions-justin-gaethje-about-risking-his-fairytale-ending",
           "title": "Morning Report | Daniel Cormier cautions Justin Gaethje about risking his ‘fairytale ending’"
+        },
+        {
+          "source": "MMA Junkie",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZmhmQkpzZXRGRGt2a3p3ckZRZVRnNXg3TVByQmhqQ1hNYjNfOWlqZ2N1V0ZNenM0R25VTnZGUEp0dERYcW1GaWE1V0lwNXlDckkyMDJXVHRMRHE2TG5leWY0VF9CTkJRTE5ncmhRMWFfQmRLVU52b3ZMUGhhMDQzMkZOb3I5eTUzOGxyQU5yZl9aV0twYk14Vl9TcDhrcGxETG1xenhLLXpCb0ltRURybzlvRXd5amtUSEJoOFBTaGVzOFV0NEFSVjQtTjlNUU9nbDY0?oc=5",
+          "title": "Daniel Cormier: Justin Gaethje 'very smart' to say no chance of Ilia Topuria rematch"
         },
         {
           "source": "MMA Sucka",
           "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQd29kMVNTUnlFSWxHNndxV2xSVjZQZXdHVGRWazRsaHFRZ0hCVTlCRHRFaVpqblpWM3RGUVdvT0dfTC0xOXYxQ01NYXlTYnBwM3d1WElST29IZVktN3M0THdkME9XMjNMM0JTQkxpemUxWE55NkcwX3RQX1B0T1VRV2pnWERYTW54aXBDMzZLQUl2VmJlUmZIRW12Q0dJUlpIRkc5VVdzOFVmdk5fOG0tSmFwSUJhQQ?oc=5",
           "title": "Daniel Cormier Reveals His Take on Justin Gaethje's Distaste Towards Ilia Topuria Rematch"
-        },
-        {
-          "source": "talkSPORT",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSDYyYlVqTlpWaXA1dTNBV0ZhdFp1TU5vTTQ2NlBYMWh5TGFNSG5vTWNVeVRsempDZXFwQ0VVQ0NRRjFub2stenlGUWN6X2I0Y0drdWw1REpaVURfcUh6aHVITktuNGRiM0lzSUI4dEhHY0ZDanZzblJrMkpTb1M2bkNhRmlCLWZVc19GMlRR?oc=5",
-          "title": "Justin Gaethje snubs Ilia Topuria rematch again as UFC champion makes decision on next fight"
         },
         {
           "source": "Sherdog",
@@ -4676,99 +4653,89 @@
           "title": "Daniel Cormier’s teammate reveals how he earned ten times his expected pay for Jon Jones fight"
         }
       ],
-      "first_seen": "2026-12-01T13:42:44+00:00"
+      "first_seen": "2026-12-01T17:43:11+00:00"
     },
     {
-      "key": "ca2419cfa1",
-      "title": "Damian Pinas Receives Short-Notice Opponent for 335",
-      "summary": "Damian Pinas Receives Short-Notice Opponent for 335 MMA Sucka",
+      "key": "27b009449c",
+      "title": "UFC Saudi Arabia Star Ian Machado Garry Torches UFC 336 Interim Title Fight",
+      "summary": "UFC Saudi Arabia Star Ian Machado Garry Torches UFC 336 Interim Title Fight Sports Illustrated",
       "lang": "en",
       "sport": "combat",
-      "outlets": 6,
+      "outlets": 5,
       "growth": 0,
-      "heat": 14.75,
+      "heat": 13.29,
       "kun_khmer": false,
       "needs_source": false,
-      "published": "2026-12-01T01:58:27+00:00",
+      "published": "2026-12-01T14:09:41+00:00",
       "refs": [
         {
-          "source": "MMA Sucka",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMVpjSkZySU5tc2NGN1hyOXlKUTBmbUdySF9uQkVMT2hSS21lV3hraTl4TVJrb1FCWHc0NkZPbHVEZ2w3TTFMNzVpcDl0Sl8yVzllNU9pR0UzT3dIVnl6R2swbi05WWJIU0VjTkNlRko1NHgyS3p6ZXNUZE9iMlN4Y0wxaVgyY0RGbFg3V2hhZTkyZjRXMGZ3SjByUl9ud3QxZEh4UnRzTU5idw?oc=5",
-          "title": "Damian Pinas Receives Short-Notice Opponent for 335"
-        },
-        {
-          "source": "Yahoo Sports – MMA",
-          "link": "https://sports.yahoo.com/mma/articles/damian-pinas-gets-opponent-ufc-214410955.html",
-          "title": "Damian Pinas Gets New Opponent for UFC 335"
-        },
-        {
-          "source": "MMA Junkie",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaERCc1J6SU1uNldKek1rRi1Sa1VzVHZuSHNYZldwVm8wZXVOelNJYmNTQ2s4dU94UXBOek93UlRvTDNSMmdUSjhDZThXcndXWDYzYlBNLUJoNmhEdTJubXVVY3oxQmV4eXJjZEdDLW45VkpJaXdmSmhWMHRnbUJXa1kxTTQwb24yaTFYMXVhVU1FQlpIX05uWUxaODFOMUpaN1l0aFU2czNnS1A4OEdleUZyb1FMRUdjX01oQQ?oc=5",
-          "title": "Damian Pinas gets new UFC 335 opponent"
+          "source": "Sports Illustrated",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRzRRdVoza3FraGdzV2V4UjJQZ2RYNy0yZlRGR3VNQlVNWFFFMTRqZi1yTjhUVVdjNG01TGI3VnkwWHVxN3NKREZ3eVFGQzRVZm81UWJISG00bWN2cWlEOU8xQkxkdmlIbWVhLVBRTnYwTmlmaUJvcE1Bc2ZsSFdOXzZDQkY5VmhWVGVWR2g5NFlEOFAwdnNCdEs1eUZlLW5KR1E0LUVpQlFCQzVaQUVpZnUtUQ?oc=5",
+          "title": "UFC Saudi Arabia Star Ian Machado Garry Torches UFC 336 Interim Title Fight"
         },
         {
           "source": "MMA Fighting",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOFJEUG5QbFMyVDlfME0tTkFGM3g4QVpmY1hQV0puX1UyZURmbE5fWVhkNG93aHJKbXBEMmtnc3NIcTNkQkFCNTgxMXJ0U0h2ZGtsc2daQ0g1MTNJQTBMMmRvVFBiaXQ0dFFMZkVjR1gxM3dEV1Q1RnQxVFVqN3E2aS1vcEZQTlp4NldLS292TmFUMUk?oc=5",
-          "title": "Damian Pinas gets replacement opponent for UFC 335"
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPdm14WlotQjU2RnNtNDVXVlAxbXFDRzc0bWt1Ri1XelM1MzF3SGNteS1RMG9pemxTLTRmQWNQSGdwSXBTeFpmeTVXMkFWODFpdHd3Ri1TQnVmUE5QM09tTFBiY0xnLWtSY1lndFVPY1R2MFVBaGdpYU44elpCelFuYUd5TlpHNlhTWlZMZWlpN092SHpvLW1HczcycUpIR0tJNFE5bGlKTmloYjdLeVRtZmNBN1ZhMW1LSjR2SU1jMkdGd3A2Qzc1TGdiSGpzdm1vMmlaVDhZMzhaWGtKQk1TeWVTdkNKSU9kc3Uw?oc=5",
+          "title": "Matt Brown admits ‘it’s definitely a possibility’ UFC is punishing Ian Machado Garry with his fight at UFC Saudi Arabia"
         },
         {
           "source": "MMA Fighting – latest",
-          "link": "https://www.mmafighting.com/ufc/523986/damian-pinas-gets-replacement-opponent-for-ufc-335",
-          "title": "Damian Pinas gets replacement opponent for UFC 335"
-        },
-        {
-          "source": "Sherdog",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQejVhbzlCeXpiZUM5QTV0QWdCMHJxR0J1VE1ycmZjYVJvbnBYdDl0OE1mM2dGdFRqazc2SGx0Y3JwQWFwVC1yMzlhXzlkLUtUX2FZTHpjUjhmYmE4STNrbDBpMW5pUWtaUDFUT2ZTR2IwUGwtZ1M4dkIxeEZBSndHUmkzNmRGb3dpVzVmQ1dZNUUzeHJSSUdObl9MVFpKblByaldqY1FzdXNBRk1sNlprT1RWTktIUnZPRXBsM9IBwgFBVV95cUxObl90UUg4Ul85S19zOXFxRXQ2MEFtRTBEZ1ZKNnUzR3BRb0dWY1JrdEtBOWUzOXAzejFJSjZpdTlfVV8zMjNJWFJFVm5zVGxRQl9KMTc4UHVxa1F5TktLbllsMDRGR0h1UEs2OVFodlJDNHNPbURrWXhmeG1ZLURGNkNlY09BWjdoZTQwOTdvc0ZNWTJSUmFDaVFzT0J0U291X1haU3k5TkN4QXJwVElLaUdxWWZlQ2hBMk4wMXBhQ2s5UQ?oc=5",
-          "title": "Damian Pinas draws DWCS alum after Baisangur Susurkaev’s withdrawal from UFC 335"
-        }
-      ],
-      "first_seen": "2026-12-01T01:42:49+00:00"
-    },
-    {
-      "key": "c2eab59859",
-      "title": "Andrei Arlovski slams BKFC over unpaid purse, praises Dana White",
-      "summary": "Andrei Arlovski slams BKFC over unpaid purse, praises Dana White Sherdog",
-      "lang": "en",
-      "sport": "combat",
-      "outlets": 6,
-      "growth": 0,
-      "heat": 14.4,
-      "kun_khmer": false,
-      "needs_source": false,
-      "published": "2026-12-01T04:22:09+00:00",
-      "refs": [
-        {
-          "source": "Sherdog",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMmVGU2NDWm5Zb2pSWThIa2tUU19ZWlFKMHRKU2Y3Y1M3OU1nM0pMYUJwUzU5SG0xbHBXcXY4XzhTX0dZVXlla3FPVDZMU01iWXo0Uzl5bkxqek50SnZwMFBJUUlQMzVaTXoyemxqdF9vV3NYTTdxRDNwTGtXeXQ0c2VvVHpNNmlqR24zMUVSUUlRQ2E0ZFgtT0F5MnBCQ0pVdDg3N2M5TdIBrAFBVV95cUxQUkxiRDFNTE9WX3UxMGhZbXFzLWVsWkJyeFo4LTVveXFyQW1pXzFkV3BjRjFBMHFuLUozVWlNbXlYampSNHZGNjVwNDIzQTJ1LXNGMEN2TDNzVWRYTnRtOTJrX2NfNHQtNFhpd3BuUmsxT2gtbEl6aUtVZFNtb1VXT0xtZExTM1NsU3d4dmdQMHJTZzRidm16QThyWnM0UHFjUEp6aVExUlZtLTdn?oc=5",
-          "title": "Andrei Arlovski slams BKFC over unpaid purse, praises Dana White"
+          "link": "https://www.mmafighting.com/ufc/524017/matt-brown-admits-its-definitely-a-possibility-ufc-is-punishing-ian-machado-garry-with-his-fight-at-ufc-saudi-arabia",
+          "title": "Matt Brown admits ‘it’s definitely a possibility’ UFC is punishing Ian Machado Garry with his fight at UFC Saudi Arabia"
         },
         {
           "source": "Yahoo Sports – MMA",
-          "link": "https://sports.yahoo.com/mma/articles/andrei-arlovski-slams-bkfc-over-040051109.html",
-          "title": "Andrei Arlovski slams BKFC over unpaid purse, praises Dana White"
+          "link": "https://sports.yahoo.com/mma/articles/matt-brown-admits-definitely-possibility-140000221.html",
+          "title": "Matt Brown admits ‘it’s definitely a possibility’ UFC is punishing Ian Machado Garry with his fight at UFC Saudi Arabia"
+        },
+        {
+          "source": "MMA Junkie",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOR0dkNXBoV2RVMXIyLThnMzdnOVU4Mzd0RzhoWlQ4V3JBZFNCc0x3REVNd2JLcmJacFNUMmlkMVpGamI0TlVHUHRWRDJfZ2NrZjhWSEZKUkNtM1F3VUxVNXVZZ1NEN3pYdUxjSnQwWm1uZWp2NFFuc19ocE93UXBocEpEUFVKMVBJVktZUllZNkN0MzllZlVkaWt6d3FCdXNzaVRlMGloc2M5VkpJTlgtdDF2c3c4N1hNWHJaQkJ1U0hwV2lzTkd0dWRocWVUckNPMmt3NS1lUTNXVzJFQW94X21lYzJFRFVIQVE?oc=5",
+          "title": "Ian Machado Garry rubbishes narrative that he's being punished by UFC"
+        }
+      ],
+      "first_seen": "2026-12-01T17:43:11+00:00"
+    },
+    {
+      "key": "5340cfe20e",
+      "title": "Navajo Stirling would fight Carlos Ulberg for UFC belt, but he's loyal to Eugene Bareman",
+      "summary": "Navajo Stirling would fight Carlos Ulberg for UFC belt, but he's loyal to Eugene Bareman Yahoo",
+      "lang": "en",
+      "sport": "combat",
+      "outlets": 5,
+      "growth": 0,
+      "heat": 12.95,
+      "kun_khmer": false,
+      "needs_source": false,
+      "published": "2026-12-01T13:50:27+00:00",
+      "refs": [
+        {
+          "source": "Yahoo",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeWg2M2dfcjhnRUNQWm1QSVJHdzJRZkdVWDRQNXc0WkVNM21RMTJ4U3FZRmFSMy1vdWw5a0o0a3F2bGpKTkhhNkJWTTJMMVFCOXdpczRLRWZXT0w1TTRSRXZYX2ZPdUhqSnRLUjhHRkpZb05Fb0ZoSHgzbUh1RDZZM2UxR2dpblA1b09j?oc=5",
+          "title": "Navajo Stirling would fight Carlos Ulberg for UFC belt, but he's loyal to Eugene Bareman"
+        },
+        {
+          "source": "Yahoo Sports – MMA",
+          "link": "https://sports.yahoo.com/mma/articles/navajo-stirling-fight-carlos-ulberg-135027268.html",
+          "title": "Navajo Stirling would fight Carlos Ulberg for UFC belt, but he's loyal to Eugene Bareman"
         },
         {
           "source": "Yahoo Sports",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSHpNR0kxX1Jua1RUQkczQXF3VjYzRnlmc0VncW1ONGMxME94WFNJZnBtNmk3SktwcFprR3ZnUFItdDdSV3RYUlEwb0Y4czRVN1Y0dE5aemdxcXBRUnUzeVlwUEF3SXdQaEk3UlUta0RaaUNPLXh2Zkg0bWF0MkxMYVh0bWh6amo1ZnFkSg?oc=5",
-          "title": "Andrei Arlovski slams BKFC over unpaid purse, praises Dana White"
-        },
-        {
-          "source": "RG.org",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9QQUswQjBDVVgtX1E5ODlYMDBLSU4tQW5mcEUxM0Iwa2dMclhqZzMwQ2Z2SWFPUXhjM3pTZmpteU9mR0IxdGhURHAzNVNrVy1nQzRkaFZ1NVBGTEpYajBXdmZ2a2tpaW0tUmdVVC1qUkhjd19paE9VMEcwWXY?oc=5",
-          "title": "Andrei Arlovski Says BKFC Paid Only Half His Purse for Rothwell Fight"
-        },
-        {
-          "source": "MMA Fighting",
-          "link": "https://www.mmafighting.com/boxing/523899/andrei-arlovski-brought-to-tears-after-inspiring-people-to-find-hope-following-his-own-battle-with-cancer",
-          "title": "Andrei Arlovski brought to tears after inspiring people to find hope following his own battle with cancer"
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQQTJzRWxSMkFvQmlsVkZZOWxOQWlWcTNRUFFUSXFDLU9TSVN4U1phNmRNVGZQdUxpMzJWS2lMZUIwdER4SFJ3U1ozVllycXJvM2lWYmVUSVNrYnRmZ2x2TXlsa1JOWFpZM1F4dU9WMldYeThlVXZCLS1ka3cxQkxuUDc2ZWJGQllHd21NdFZZZnlYTFdEdUJvSFR1cWpxc1g2ZnhRQnZuRnBJRFlrT1l5Z2tRa1BuczYxeEl3dnFUcmtNbHpIQjFKdVhISFdUZGQwVUtycm0xTTBPeldYT3JjSUhfeXlQbll3?oc=5",
+          "title": "Navajo Stirling admits he'd fight Carlos Ulberg for UFC title, but loyalty lies with coach Eugene Bareman"
         },
         {
           "source": "MMA Sucka",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUjR2Uk9LbE4zTTBDTmRtY3RfdFlCUHU2VWFUY1lMeGFBTFRHZlozLWY2R19LWDh1XzJMTGhwUHdNNkdib1FNeUNIU0JsOXhCLVBSZUtzTy0zMk82QkxnVzM3Z0l0QURvSTI5Zk5VX0VxWkJIbmlJa0k1NGJDUk4zVkJlUXNvS2otSUpFRGhB?oc=5",
-          "title": "Kurt Angle Discusses Why He Rejected Offer from Dana White"
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZ0xUcjBPX2JFOFNsSU5uclNYcjZXdDlkZHIzWUtfbzh3bzhyNVh2eGlyTlU2SzVCaV9sd3JwbmFKUVZ4VnQzMWVmQWp4bHhhZFpYOXQwcXVWRnlaa0c3LWVBb25tb2lXUmUxZWg0X0pIdTRPZXlnWUxMMllheTZFcjNkRjlBQ1M5ZzU1RXE4QlhMWlN6RmI4SC1nUlIyaWQ1dzVPU2p6Yk1hSHY1T2NlSTNQYw?oc=5",
+          "title": "Navajo Stirling Targets Former UFC Champion Magomed Ankalaev for a Massive Career Leap"
+        },
+        {
+          "source": "Sherdog",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMUpCNDd3VGxRTjVuQTZ0VHR2Zi1fbVNnVWhhZDBOa1VvRWI4eEZSTF9wMnRYckg5U1pON2NZTlFBZkpDc0FfR1BOWEduSm1wdVpZN01uSDNVbDR5Nm8ybUdDQnNfcUQzNFRKUllEYVMxS1N2Zno0clpUR2FJY0tZODhONmhPblVuQjFwa25EdW5ad2N6akFvb2syaFB5MTdUeFE?oc=5",
+          "title": "Navajo Stirling trusts coach's plan to get him UFC gold soon"
         }
       ],
-      "first_seen": "2026-12-01T04:15:00+00:00"
+      "first_seen": "2026-12-01T17:43:11+00:00"
     }
   ],
   "combat_sent": [
@@ -5014,31 +4981,6 @@
     }
   ],
   "first_seen": {
-    "f879473740": "2026-11-29T09:42:35+00:00",
-    "02fb010501": "2026-11-29T09:42:35+00:00",
-    "7c52beec9b": "2026-11-29T09:42:35+00:00",
-    "f2430e6eba": "2026-11-29T09:42:35+00:00",
-    "936dcb5eca": "2026-11-29T13:42:38+00:00",
-    "65cc75a361": "2026-11-29T13:42:38+00:00",
-    "8a6936de1b": "2026-11-29T13:42:38+00:00",
-    "c0b1daaa4e": "2026-11-29T13:42:38+00:00",
-    "ed44067f2f": "2026-11-29T13:42:38+00:00",
-    "1e9c1123c6": "2026-11-29T13:42:38+00:00",
-    "a2c2f48151": "2026-11-29T13:42:38+00:00",
-    "22a8258022": "2026-11-29T13:42:38+00:00",
-    "4bd3a81844": "2026-11-29T13:42:38+00:00",
-    "6d6c6f34f3": "2026-11-29T13:42:38+00:00",
-    "1c0c2fb012": "2026-11-29T13:42:38+00:00",
-    "589ee11501": "2026-11-29T13:42:38+00:00",
-    "415c6f5d0e": "2026-11-29T13:42:38+00:00",
-    "b6fee4fcca": "2026-11-29T13:42:38+00:00",
-    "b47c4ac8ca": "2026-11-29T13:42:38+00:00",
-    "b33c5f32fc": "2026-11-29T13:42:38+00:00",
-    "eec867b6fe": "2026-11-29T13:42:38+00:00",
-    "dfb4ce1f03": "2026-11-29T13:42:38+00:00",
-    "ce0f8535ef": "2026-11-29T13:42:38+00:00",
-    "f677f4f4a2": "2026-11-29T13:42:38+00:00",
-    "a75fff5a41": "2026-11-29T13:42:38+00:00",
     "b2f618ed20": "2026-11-29T13:42:38+00:00",
     "219d623bb8": "2026-11-29T13:42:38+00:00",
     "e3590e6c66": "2026-11-29T13:42:38+00:00",
@@ -5313,339 +5255,579 @@
     "acd615d286": "2026-12-01T13:42:44+00:00",
     "d3de449cb5": "2026-12-01T13:42:44+00:00",
     "844c27cdc2": "2026-12-01T13:42:44+00:00",
-    "e9d4d2ae8c": "2026-12-01T13:42:44+00:00"
+    "e9d4d2ae8c": "2026-12-01T13:42:44+00:00",
+    "7b26eb50db": "2026-12-01T17:43:11+00:00",
+    "73cd9d8cfd": "2026-12-01T17:43:11+00:00",
+    "2159c44744": "2026-12-01T17:43:11+00:00",
+    "935fb3d0bf": "2026-12-01T17:43:11+00:00",
+    "2f96c8f561": "2026-12-01T17:43:11+00:00",
+    "0d3d617f36": "2026-12-01T17:43:11+00:00",
+    "27b009449c": "2026-12-01T17:43:11+00:00",
+    "5340cfe20e": "2026-12-01T17:43:11+00:00",
+    "7e2e6b29dc": "2026-12-01T17:43:11+00:00",
+    "6b5a3b480f": "2026-12-01T17:43:11+00:00",
+    "5934fbddfb": "2026-12-01T17:43:11+00:00",
+    "abf4d6ed04": "2026-12-01T17:43:11+00:00",
+    "d8ae75b1d5": "2026-12-01T17:43:11+00:00",
+    "1cc419d83b": "2026-12-01T17:43:11+00:00",
+    "539bbc899a": "2026-12-01T17:43:11+00:00",
+    "5647c9891b": "2026-12-01T17:43:11+00:00",
+    "030622d037": "2026-12-01T17:43:11+00:00",
+    "62108fc3cc": "2026-12-01T17:43:11+00:00",
+    "aa54b02b2f": "2026-12-01T17:43:11+00:00",
+    "f5bf5708de": "2026-12-01T17:43:11+00:00",
+    "a635f2db3d": "2026-12-01T17:43:11+00:00",
+    "53b396c8bc": "2026-12-01T17:43:11+00:00",
+    "23077cb174": "2026-12-01T17:43:11+00:00",
+    "b16bc21fdb": "2026-12-01T17:43:11+00:00",
+    "40297f8859": "2026-12-01T17:43:11+00:00"
   },
   "board": {
     "en": [
       {
-        "key": "23b2b26a70",
-        "title": "Man United director of football Jason Wilcox set to leave club amid horror season",
-        "summary": "The much-maligned Wilcox was criticised for United’s poor summer recruitment and is now expected to leave Old Trafford after little more than a year as director of football",
-        "lang": "en",
-        "sport": "football",
-        "outlets": 3,
-        "growth": 0,
-        "heat": 11.03,
-        "published": "2026-12-01T12:54:14+00:00",
-        "latest": "2026-12-01T12:54:14+00:00",
-        "refs": [
-          {
-            "source": "Yahoo Sports – Soccer",
-            "link": "https://sports.yahoo.com/soccer/articles/man-united-director-football-jason-125414347.html",
-            "title": "Man United director of football Jason Wilcox set to leave club amid horror season"
-          },
-          {
-            "source": "The Independent – Sport",
-            "link": "https://www.independent.co.uk/sport/football/man-united-jason-wilcox-leaves-director-football-berrada-b3094574.html",
-            "title": "Man United director of football Jason Wilcox set to leave club amid horror season"
-          },
-          {
-            "source": "Sky Sports",
-            "link": "https://www.skysports.com/football/news/12040/13618716/jason-wilcox-leaves-manchester-united-director-of-football-role-with-the-club-in-the-premier-league-relegation-zone",
-            "title": "Wilcox leaves Man Utd director of football role"
-          }
-        ],
-        "first_seen": "2026-12-01T13:42:44+00:00",
-        "headline_own": "Jason Wilcox departs as Manchester United football director"
-      },
-      {
-        "key": "8b95461118",
-        "title": "What are the rules on red-card suspensions?",
-        "summary": "For players receiving red cards in football, the nature of their offence determines how long the suspension they serve will be",
-        "lang": "en",
-        "sport": "football",
-        "outlets": 2,
-        "growth": 0,
-        "heat": 10.34,
-        "published": "2026-12-01T11:59:47+00:00",
-        "latest": "2026-12-01T11:59:47+00:00",
-        "refs": [
-          {
-            "source": "Yahoo Sports – Soccer",
-            "link": "https://sports.yahoo.com/soccer/articles/rules-red-card-suspensions-115947742.html",
-            "title": "What are the rules on red-card suspensions?"
-          },
-          {
-            "source": "BBC Sport – Football",
-            "link": "https://www.bbc.co.uk/sport/articles/c64gnpek0ljdo?at_medium=RSS&at_campaign=rss",
-            "title": "What are the rules on red-card suspensions?"
-          }
-        ],
-        "first_seen": "2026-12-01T13:42:44+00:00",
-        "headline_own": "Regulations governing red card bans explained"
-      },
-      {
-        "key": "64aabcd363",
-        "title": "'Entire world' needs to see answers from VAR - Maresca",
-        "summary": "Manchester City manager Enzo Maresca says the \"entire world\" needs to see an explanation following his side's controversial draw at Arsenal on Sunday but the Italian says the club still \"trust\" the video assistant referee (VAR).",
+        "key": "7e2e6b29dc",
+        "title": "Chelsea fans 'entitled' to boo Fofana, says boss Alonso",
+        "summary": "Chelsea manager Xabi Alonso says their fans are \"entitled to those reactions\" after booing Wesley Fofana during Friday's loss at Nottingham Forest.",
         "lang": "en",
         "sport": null,
-        "outlets": 2,
+        "outlets": 5,
         "growth": 0,
-        "heat": 9.4,
-        "published": "2026-12-01T11:43:13+00:00",
-        "latest": "2026-12-01T11:43:13+00:00",
+        "heat": 15.7,
+        "published": "2026-12-01T17:19:15+00:00",
+        "latest": "2026-12-01T17:19:15+00:00",
         "refs": [
           {
             "source": "Yahoo Sports – Soccer",
-            "link": "https://sports.yahoo.com/soccer/articles/entire-world-needs-see-answers-104853765.html",
-            "title": "'Entire world' needs to see answers from VAR - Maresca"
+            "link": "https://sports.yahoo.com/soccer/articles/chelsea-fans-entitled-boo-fofana-171915625.html",
+            "title": "Chelsea fans 'entitled' to boo Fofana, says boss Alonso"
           },
           {
             "source": "BBC Sport",
-            "link": "https://www.bbc.co.uk/sport/football/videos/c63eg0jq2x24o?at_medium=RSS&at_campaign=rss",
-            "title": "Entire world needs VAR explanation - Maresca"
-          }
-        ],
-        "first_seen": "2026-12-01T13:42:44+00:00",
-        "headline_own": "Maresca calls for public explanations of VAR rulings"
-      },
-      {
-        "key": "d7c62fe0f5",
-        "title": "Why Xabi Alonso’s Chelsea isn’t working",
-        "summary": "Chelsea started the season fast, scoring 7 in their opening two matches. We may or may not have made a video labelling them \"serious contenders\"...",
-        "lang": "en",
-        "sport": null,
-        "outlets": 3,
-        "growth": 0,
-        "heat": 9.39,
-        "published": "2026-12-01T13:02:12+00:00",
-        "latest": "2026-12-01T13:02:12+00:00",
-        "refs": [
+            "link": "https://www.bbc.co.uk/sport/football/articles/c6gm3ny71ydxo?at_medium=RSS&at_campaign=rss",
+            "title": "Chelsea fans 'entitled' to boo Fofana, says boss Alonso"
+          },
           {
             "source": "The Independent – Sport",
-            "link": "https://www.independent.co.uk/tv/acfc/xabi-alonso-chelsea-adam-clery-b3094602.html",
-            "title": "Why Xabi Alonso’s Chelsea isn’t working"
+            "link": "https://www.independent.co.uk/sport/football/xabi-alonso-wesley-fofana-chelsea-fans-boos-b3094785.html",
+            "title": "Xabi Alonso vows to stand by Wesley Fofana after Chelsea fans told defender ‘you’re not welcome here’"
+          },
+          {
+            "source": "The Straits Times – Sport",
+            "link": "https://www.straitstimes.com/sport/football/alonso-backs-under-fire-fofana-says-chelsea-must-stick-together",
+            "title": "Alonso backs under-fire Fofana, says Chelsea must stick together"
           },
           {
             "source": "Sky Sports – Football",
             "link": "https://www.skysports.com/football/live-blog/11095/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
             "title": "Chelsea latest: Owners backing Alonso and no indications job at risk"
+          }
+        ],
+        "first_seen": "2026-12-01T17:43:11+00:00",
+        "headline_own": "Alonso defends Fofana while acknowledging supporters have a right to jeer"
+      },
+      {
+        "key": "935fb3d0bf",
+        "title": "RIZIN fighter Sho Sekihara dies at 35 due to fight-related injuries after slam knockout",
+        "summary": "Sekihara fell into a coma and underwent two brain surgeries following a third-round slam knockout loss to Takumi Hamada.",
+        "lang": "en",
+        "sport": "combat",
+        "outlets": 3,
+        "growth": 0,
+        "heat": 14.92,
+        "published": "2026-12-01T17:36:57+00:00",
+        "latest": "2026-12-01T17:36:57+00:00",
+        "refs": [
+          {
+            "source": "Yahoo Sports – MMA",
+            "link": "https://sports.yahoo.com/mma/article/rizin-fighter-sho-sekihara-dies-at-35-due-to-fight-related-injuries-after-slam-knockout-173657230.html",
+            "title": "RIZIN fighter Sho Sekihara dies at 35 due to fight-related injuries after slam knockout"
           },
           {
             "source": "BBC Sport",
-            "link": "https://www.bbc.co.uk/sport/football/articles/cv0l37ke4k7do?at_medium=RSS&at_campaign=rss",
-            "title": "Why Chelsea are backing Alonso despite another difficult run"
+            "link": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c962p34yymg6o?at_medium=RSS&at_campaign=rss",
+            "title": "MMA fighter dies after slam knockout"
+          },
+          {
+            "source": "MMA Fighting – latest",
+            "link": "https://www.mmafighting.com/rizin/524057/sho-sekihara-dies-from-injuries-suffered-in-slam-knockout-loss-at-rizin-55",
+            "title": "Sho Sekihara dies from injuries suffered in slam knockout loss at RIZIN 55"
           }
         ],
-        "first_seen": "2026-12-01T13:42:44+00:00",
-        "headline_own": "Chelsea board continues to support Alonso despite struggles"
+        "first_seen": "2026-12-01T17:43:11+00:00",
+        "headline_own": "Sho Sekihara dies at 35 following injuries sustained in RIZIN 55 bout"
       },
       {
-        "key": "a2dc695a2a",
-        "title": "McIlroy 'energised' before Australian Open tilt",
-        "summary": "Rory McIlroy says he is feeling energised before this week's Australian Open as he returns to action for the first time since capturing a record-equalling eighth Race to Dubai title.",
+        "key": "6b5a3b480f",
+        "title": "Mikel Arteta says Arsenal ‘owed more’ by referees after Man City VAR controversy",
+        "summary": "Man City were furious with a number of refereeing decisions in their 2-2 draw with Arsenal on Sunday",
         "lang": "en",
-        "sport": "tennis",
-        "outlets": 2,
+        "sport": null,
+        "outlets": 4,
         "growth": 0,
-        "heat": 7.8,
-        "published": "2026-12-01T12:12:32+00:00",
-        "latest": "2026-12-01T12:12:32+00:00",
+        "heat": 11.71,
+        "published": "2026-12-01T16:53:23+00:00",
+        "latest": "2026-12-01T16:53:23+00:00",
         "refs": [
           {
+            "source": "Yahoo Sports – Soccer",
+            "link": "https://sports.yahoo.com/soccer/articles/mikel-arteta-says-arsenal-owed-165323655.html",
+            "title": "Mikel Arteta says Arsenal ‘owed more’ by referees after Man City VAR controversy"
+          },
+          {
+            "source": "The Independent – Sport",
+            "link": "https://www.independent.co.uk/sport/football/mikel-arteta-arsenal-man-city-var-referee-decisions-b3094834.html",
+            "title": "Mikel Arteta says Arsenal ‘owed more’ by referees after Man City VAR controversy"
+          },
+          {
             "source": "BBC Sport",
-            "link": "https://www.bbc.co.uk/sport/golf/articles/cw23jel1jx50o?at_medium=RSS&at_campaign=rss",
-            "title": "McIlroy 'energised' before Australian Open tilt"
+            "link": "https://www.bbc.co.uk/sport/football/articles/cj1dvzpd63zlo?at_medium=RSS&at_campaign=rss",
+            "title": "Arsenal 'owed a lot' by VAR - Arteta"
+          },
+          {
+            "source": "The Straits Times – Sport",
+            "link": "https://www.straitstimes.com/sport/football/arsenals-ezri-konsa-unfazed-by-mikel-arteta-ban-ahead-of-brentford-epl-clash",
+            "title": "Arsenal’s Ezri Konsa unfazed by Mikel Arteta ban ahead of Brentford EPL clash"
+          }
+        ],
+        "first_seen": "2026-12-01T17:43:11+00:00",
+        "headline_own": "Arteta claims Arsenal deserve better treatment from officials after Man City clash"
+      },
+      {
+        "key": "5934fbddfb",
+        "title": "Why will Arteta not be on touchline for Brentford v Arsenal?",
+        "summary": "Our Ask Me Anything team explain how manager touchline bans work.",
+        "lang": "en",
+        "sport": null,
+        "outlets": 3,
+        "growth": 0,
+        "heat": 11.4,
+        "published": "2026-12-01T16:12:06+00:00",
+        "latest": "2026-12-01T16:12:06+00:00",
+        "refs": [
+          {
+            "source": "Yahoo Sports – Soccer",
+            "link": "https://sports.yahoo.com/soccer/articles/why-arteta-not-touchline-brentford-161206734.html",
+            "title": "Why will Arteta not be on touchline for Brentford v Arsenal?"
+          },
+          {
+            "source": "BBC Sport – Football",
+            "link": "https://www.bbc.co.uk/sport/football/articles/cq808xl41kzgo?at_medium=RSS&at_campaign=rss",
+            "title": "Why will Arteta not be on touchline for Brentford v Arsenal?"
+          },
+          {
+            "source": "Malay Mail – Sports",
+            "link": "https://www.malaymail.com/news/sports/2026/12/01/konsa-shrugs-off-artetas-touchline-ban-and-warns-arsenal-are-ready-for-brentford/245451",
+            "title": "Konsa shrugs off Arteta’s touchline ban and warns Arsenal are ready for Brentford"
+          }
+        ],
+        "first_seen": "2026-12-01T17:43:11+00:00",
+        "headline_own": "Konsa remains confident for Brentford match despite Arteta touchline suspension"
+      },
+      {
+        "key": "abf4d6ed04",
+        "title": "Ukraine v England: Women’s World Cup playoff first leg – live",
+        "summary": "Live updates from the tie in Spain; kick-off 5pm GMT Read today’s Moving the Goalposts | Email Niall here 4 mins: Walsh’s through ball almost connects with Russo but Ukraine clear away for a throw-in. From that, Stanway gets space to shoot but her effort is held by Boklach. 2 mins: England have started in confident fashion, moving the ball around without threatening the Ukrainian back line. Contin",
+        "lang": "en",
+        "sport": "football",
+        "outlets": 3,
+        "growth": 0,
+        "heat": 10.79,
+        "published": "2026-12-01T17:31:58+00:00",
+        "latest": "2026-12-01T17:42:02+00:00",
+        "refs": [
+          {
+            "source": "The Guardian Sport",
+            "link": "https://www.theguardian.com/football/live/2026/dec/01/ukraine-v-england-womens-world-cup-playoff-first-leg-live",
+            "title": "Ukraine v England: Women’s World Cup playoff first leg – live"
+          },
+          {
+            "source": "The Independent – Sport",
+            "link": "https://www.independent.co.uk/sport/football/england-ukraine-lionesses-live-score-world-cup-result-b3094643.html",
+            "title": "Ukraine v England LIVE: Russo finally gives dominant Lionesses breakthrough in World Cup play-off"
           },
           {
             "source": "Sky Sports",
-            "link": "https://www.skysports.com/watch/video/13618653/rory-mcilroy-speaks-of-excitement-for-where-international-golf-is-going-ahead-of-season-opener",
-            "title": "McIlroy 'excited for where international golf is going' ahead of Australian Open"
+            "link": "https://www.skysports.com/football/ukraine-women-vs-england-women/live/578866",
+            "title": "England being frustrated by Ukraine LIVE!"
           }
         ],
-        "first_seen": "2026-12-01T13:42:44+00:00",
-        "headline_own": "Rory McIlroy upbeat ahead of Australian Open campaign"
+        "first_seen": "2026-12-01T17:43:11+00:00",
+        "headline_own": "Russo scores for England against Ukraine in Women's World Cup playoff"
+      },
+      {
+        "key": "d8ae75b1d5",
+        "title": "Man United confirm Jason Wilcox departure with 58-word statement",
+        "summary": "The club thanked Wilcox and said they are ‘appreciative’ of his work as director of football",
+        "lang": "en",
+        "sport": "football",
+        "outlets": 3,
+        "growth": 0,
+        "heat": 9.96,
+        "published": "2026-12-01T16:14:59+00:00",
+        "latest": "2026-12-01T16:14:59+00:00",
+        "refs": [
+          {
+            "source": "Yahoo Sports – Soccer",
+            "link": "https://sports.yahoo.com/soccer/articles/man-united-confirm-jason-wilcox-154212432.html",
+            "title": "Man United confirm Jason Wilcox departure with 58-word statement"
+          },
+          {
+            "source": "The Independent – Sport",
+            "link": "https://www.independent.co.uk/sport/football/jason-wilcox-man-utd-latest-news-b3094751.html",
+            "title": "Man United confirm Jason Wilcox departure with 58-word statement"
+          },
+          {
+            "source": "The Guardian Sport",
+            "link": "https://www.theguardian.com/football/2026/dec/01/jason-wilcox-leaves-manchester-united-director-of-football-criticism",
+            "title": "Jason Wilcox leaves Manchester United after heavy criticism from fans"
+          }
+        ],
+        "first_seen": "2026-12-01T17:43:11+00:00",
+        "headline_own": "Manchester United announce exit of Jason Wilcox following fan backlash"
+      },
+      {
+        "key": "34439193cf",
+        "title": "Fury vs Joshua records: How many wins, losses and knockouts does each boxer have?",
+        "summary": "Tyson Fury and Anthony Joshua will finally square off after years of waiting, in arguably the biggest fight in British boxing history",
+        "lang": "en",
+        "sport": "combat",
+        "outlets": 3,
+        "growth": 0,
+        "heat": 9.78,
+        "published": "2026-12-01T13:58:58+00:00",
+        "latest": "2026-12-01T16:19:27+00:00",
+        "refs": [
+          {
+            "source": "The Independent – Sport",
+            "link": "https://www.independent.co.uk/sport/boxing/fury-joshua-record-kos-wins-losses-boxrec-b3092778.html",
+            "title": "Fury vs Joshua records: How many wins, losses and knockouts does each boxer have?"
+          },
+          {
+            "source": "VnExpress – Sports",
+            "link": "https://e.vnexpress.net/news/sports/boxing/six-years-in-the-making-tyson-fury-and-anthony-joshua-set-for-200m-showdown-5150948.html",
+            "title": "Six years in the making: Tyson Fury and Anthony Joshua set for $200M showdown"
+          },
+          {
+            "source": "Sherdog",
+            "link": "https://www.sherdog.com/news/news/Tyson-Fury-vs-Anthony-Joshua-Full-12fight-card-Netflix-details-203798",
+            "title": "Tyson Fury vs. Anthony Joshua: Full 12-fight card & Netflix details"
+          }
+        ],
+        "first_seen": "2026-11-30T09:42:46+00:00",
+        "headline_own": "Full fight card revealed for Tyson Fury clash with Anthony Joshua"
+      },
+      {
+        "key": "1cc419d83b",
+        "title": "Rodgers fostered division at Celtic for own ends, claims Desmond",
+        "summary": "Ross Desmond claims Brendan Rodgers was in talks over a move to Saudi Arabia before resigning as Celtic manager and deliberately sowing division between fans and the board to hasten his departure last year.",
+        "lang": "en",
+        "sport": null,
+        "outlets": 3,
+        "growth": 0,
+        "heat": 9.61,
+        "published": "2026-12-01T17:12:18+00:00",
+        "latest": "2026-12-01T17:26:13+00:00",
+        "refs": [
+          {
+            "source": "Yahoo Sports – Soccer",
+            "link": "https://sports.yahoo.com/general/articles/rodgers-fostered-division-celtic-own-171218108.html",
+            "title": "Rodgers fostered division at Celtic for own ends, claims Desmond"
+          },
+          {
+            "source": "BBC Sport – Football",
+            "link": "https://www.bbc.co.uk/sport/football/articles/ck4gn424qr3jo?at_medium=RSS&at_campaign=rss",
+            "title": "Rodgers fostered division at Celtic for own ends, claims Desmond"
+          },
+          {
+            "source": "The Guardian Sport",
+            "link": "https://www.theguardian.com/football/2026/dec/01/son-of-celtics-main-shareholder-uses-agm-to-launch-stinging-attack-on-rodgers",
+            "title": "Son of Celtic’s main shareholder uses AGM to launch stinging attack on Rodgers"
+          }
+        ],
+        "first_seen": "2026-12-01T17:43:11+00:00",
+        "headline_own": "Celtic shareholder's son criticizes Rodgers for creating club divisions"
+      },
+      {
+        "key": "539bbc899a",
+        "title": "PVL: Creamline sweeps Farm Fresh for Siklab crown, 12th championship",
+        "summary": "MANILA, Philippines—Creamline’s championship pedigree once again proved difficult to match as the Cool Smashers navigated another PVL League format and powered past Farm Fresh to capture the 2026 All-Filipino Conference Siklab Series title. Creamline outclassed first-time finalist Farm Fresh in Game 2 of the Siklab Series Finals, 25-17, 25-22, 25-22 on Tuesday at the Philsports",
+        "lang": "en",
+        "sport": "olympic",
+        "outlets": 2,
+        "growth": 0,
+        "heat": 9.52,
+        "published": "2026-12-01T20:26:36+00:00",
+        "latest": "2026-12-01T23:24:59+00:00",
+        "refs": [
+          {
+            "source": "Inquirer Sports",
+            "link": "https://sports.inquirer.net/709558/pvl-creamline-sweeps-farm-fresh-for-siklab-crown-12th-title",
+            "title": "PVL: Creamline sweeps Farm Fresh for Siklab crown, 12th championship"
+          },
+          {
+            "source": "Tiebreaker Times",
+            "link": "https://tiebreakertimes.com.ph/tbt/creamline-turns-season-around-sweeps-farm-fresh-for-12th-pvl-crown/391542",
+            "title": "Creamline turns season around, sweeps Farm Fresh for 12th PVL crown"
+          }
+        ],
+        "first_seen": "2026-12-01T17:43:11+00:00",
+        "headline_own": "Creamline defeats Farm Fresh in sweep to claim 12th PVL title"
       }
     ],
     "zh": [],
     "ru": [
       {
-        "key": "bdb51c0d26",
-        "title": "Хорхе Масвидаль объяснил, что нужно сделать Адесанье для победы над Шарой Буллетом",
-        "summary": "Двукратный претендент на титул UFC американец Хорхе Масвидаль высказался о предстоящем поединке в среднем весе (до 84 кг) между нигерийцем Исраэлем Адесаньей и россиянином Шарабутдином Магомедовым, который состоится 5 декабря на турнире UFC Fight Night 295 в Эр-Рияде, Саудовская Аравия.",
+        "key": "2f96c8f561",
+        "title": "Меденова вышла в финал Кубка мира по боксу в Ташкенте",
+        "summary": "Российская спортсменка Салтанат Меденова вышла в финал Кубка мира по боксу, который проходит в Ташкенте (Узбекистан).",
         "lang": "ru",
         "sport": "combat",
         "outlets": 2,
         "growth": 0,
-        "heat": 9.88,
-        "published": "2026-12-01T13:05:10+00:00",
-        "latest": "2026-12-01T13:05:10+00:00",
+        "heat": 16.33,
+        "published": "2026-12-01T14:17:00+00:00",
+        "latest": "2026-12-01T14:17:00+00:00",
+        "refs": [
+          {
+            "source": "Спорт-Экспресс",
+            "link": "https://www.sport-express.ru/martial/boxing/amateurs/news/medenova-vyshla-v-final-kubka-mira-po-boksu-v-tashkente-2481173/",
+            "title": "Меденова вышла в финал Кубка мира по боксу в Ташкенте"
+          },
+          {
+            "source": "РИА Новости Спорт",
+            "link": "https://ria.ru/20261201/boks-2135236651.html",
+            "title": "Россиянка Меденова поборется за золото в финале Кубка мира по боксу"
+          }
+        ],
+        "first_seen": "2026-12-01T17:43:11+00:00"
+      },
+      {
+        "key": "5647c9891b",
+        "title": "Главный тренер «Вашингтона» Карбери пропустит матч с «Ванкувером» из-за болезни",
+        "summary": "Главный тренер «Вашингтон Кэпиталз» Спенсер Карбери пропустит с «Ванкувер Кэнакс» из-за болезни, сообщает пресс-служба столичного клуба.",
+        "lang": "ru",
+        "sport": "hockey",
+        "outlets": 3,
+        "growth": 0,
+        "heat": 9.95,
+        "published": "2026-12-01T16:55:04+00:00",
+        "latest": "2026-12-01T16:55:04+00:00",
         "refs": [
           {
             "source": "Championat",
-            "link": "https://www.championat.com/boxing/news-6721836-horhe-masvidal-obyasnil-chto-nuzhno-sdelat-adesane-dlya-pobedy-nad-sharoj-bulletom.html",
-            "title": "Хорхе Масвидаль объяснил, что нужно сделать Адесанье для победы над Шарой Буллетом"
+            "link": "https://www.championat.com/hockey/news-6722188-glavnyj-trener-vashingtona-karberi-propustit-match-s-vankuverom-iz-za-bolezni.html",
+            "title": "Главный тренер «Вашингтона» Карбери пропустит матч с «Ванкувером» из-за болезни"
           },
           {
             "source": "Спорт-Экспресс",
-            "link": "https://www.sport-express.ru/martial/mma/ufc/news/adesanya-o-problemah-shary-bulleta-so-zreniem-u-nego-obostreny-drugie-organy-chuvstv-2481090/",
-            "title": "Адесанья — о проблемах Шары Буллета со зрением: «У него обострены другие органы чувств»"
+            "link": "https://www.sport-express.ru/hockey/nhl/news/istochnik-trener-vashingtona-karberi-propustit-match-s-vankuverom-iz-za-bolezni-2481220/",
+            "title": "Тренер «Вашингтона» Карбери пропустит матч с «Ванкувером» из-за болезни"
+          },
+          {
+            "source": "РИА Новости Спорт",
+            "link": "https://ria.ru/20261201/karberi-2135302318.html",
+            "title": "\"Вашингтон\" Овечкина сыграет против \"Ванкувера\" без главного тренера"
           }
         ],
-        "first_seen": "2026-12-01T13:42:44+00:00",
-        "headline_own": "Масвидаль и Адесанья высказались о бое с Шарой Буллетом"
+        "first_seen": "2026-12-01T17:43:11+00:00",
+        "headline_own": "Наставник «Вашингтона» Карбери пропустит встречу с «Ванкувером» из-за болезни"
       },
       {
-        "key": "cca27e8c28",
-        "title": "СКА досрочно расторг контракт с нападающим Игорем Ларионовым - младшим",
+        "key": "030622d037",
+        "title": "Форвард \"Тампы\" Кучеров пропустит матч НХЛ с \"Монреалем\" из-за травмы",
         "summary": "",
         "lang": "ru",
-        "sport": null,
+        "sport": "hockey",
         "outlets": 3,
         "growth": 0,
-        "heat": 9.86,
-        "published": "2026-12-01T13:27:42+00:00",
-        "latest": "2026-12-01T13:27:42+00:00",
+        "heat": 9.84,
+        "published": "2026-12-01T17:22:53+00:00",
+        "latest": "2026-12-01T17:22:53+00:00",
         "refs": [
           {
             "source": "РИА Новости Спорт",
-            "link": "https://ria.ru/20261201/larionov-2135224220.html",
-            "title": "СКА досрочно расторг контракт с нападающим Игорем Ларионовым - младшим"
+            "link": "https://ria.ru/20261201/kuper-2135317634.html",
+            "title": "Форвард \"Тампы\" Кучеров пропустит матч НХЛ с \"Монреалем\" из-за травмы"
           },
           {
             "source": "Спорт-Экспресс",
-            "link": "https://www.sport-express.ru/hockey/khl/news/ska-rastorg-kontrakt-s-napadayuschim-larionovym-mladshim-2481131/",
-            "title": "СКА расторг контракт с нападающим Ларионовым-младшим"
-          },
-          {
-            "source": "Championat",
-            "link": "https://www.championat.com/hockey/news-6721852-ska-rastorg-kontrakt-s-napadayuschim-igorem-larionovym.html",
-            "title": "СКА расторг контракт с нападающим Игорем Ларионовым"
-          }
-        ],
-        "first_seen": "2026-12-01T13:42:44+00:00",
-        "headline_own": "СКА прекратил сотрудничество с форвардом Ларионовым-младшим"
-      },
-      {
-        "key": "aae8e2bd31",
-        "title": "Безуглова выпишут из больницы на этой неделе. Глава меддепартамента ЦСКА перенес инфаркт",
-        "summary": "Стало известно, когда Эдуарда Безуглова выпишут из больницы. Ранее ЦСКА сообщил , что глава медицинского департамента перенес инфаркт и находится под наблюдением врачей в Национальном исследовательском центре кардиологии. В настоящий момент его жизни ничего не угрожает. «Эдуард Николаевич переведен в палату и хорошо себя чувствует. Он будет выписан уже на этой неделе», – заявил директор по коммуни",
-        "lang": "ru",
-        "sport": null,
-        "outlets": 3,
-        "growth": 0,
-        "heat": 9.68,
-        "published": "2026-12-01T13:13:00+00:00",
-        "latest": "2026-12-01T13:13:00+00:00",
-        "refs": [
-          {
-            "source": "Sports.ru",
-            "link": "https://www.sports.ru/football/1117454636-bezuglova-vypishut-iz-bolniczy-na-etoj-nedele-glava-meddepartamenta-cz.html",
-            "title": "Безуглова выпишут из больницы на этой неделе. Глава меддепартамента ЦСКА перенес инфаркт"
-          },
-          {
-            "source": "Спорт-Экспресс",
-            "link": "https://www.sport-express.ru/football/rfpl/news/glavnogo-vracha-cska-bezuglova-vypishut-iz-bolnicy-na-etoy-nedele-posle-perenesennogo-infarkta-2481128/",
-            "title": "Главного врача ЦСКА Безуглова выпишут из больницы на этой неделе после перенесенного инфаркта"
-          },
-          {
-            "source": "РИА Новости Спорт",
-            "link": "https://ria.ru/20261201/bezuglov-2135208391.html",
-            "title": "Врача ЦСКА Безуглова выпишут из больницы до конца недели"
-          }
-        ],
-        "first_seen": "2026-12-01T13:42:44+00:00",
-        "headline_own": "Перенесший инфаркт главный врач ЦСКА Безуглов покинет больницу"
-      },
-      {
-        "key": "57adf3798d",
-        "title": "Фил Кессел: «Макдэвид невероятен, но именно Овечкин и Кросби сделали хоккей таким, каким мы его видим сегодня. Не знаю, появятся ли в будущем игроки такого уровня»",
-        "summary": "Трехкратный обладатель Кубка Стэнли Фил Кессел высказался о вкладе Александра Овечкина и Сидни Кросби в мировой хоккей. «Не знаю, появятся ли в будущем игроки такого уровня. Конечно, есть Коннор Макдэвид , который просто невероятен. То, что он делает, – это что-то за гранью. Но именно такие люди, как Овечкин и Кросби, сделали хоккей таким, какой мы видим его сегодня», – сказал Фил Кессел. 39-летни",
-        "lang": "ru",
-        "sport": "olympic",
-        "outlets": 3,
-        "growth": 0,
-        "heat": 9.64,
-        "published": "2026-12-01T13:18:00+00:00",
-        "latest": "2026-12-01T13:18:00+00:00",
-        "refs": [
-          {
-            "source": "Sports.ru",
-            "link": "https://www.sports.ru/hockey/1117454651-fil-kessel-makdevid-neveroyaten-no-imenno-ovechkin-i-krosbi-sdelali-xo.html",
-            "title": "Фил Кессел: «Макдэвид невероятен, но именно Овечкин и Кросби сделали хоккей таким, каким мы его видим сегодня. Не знаю, появятся ли в будущем игроки такого уровня»"
-          },
-          {
-            "source": "Спорт-Экспресс",
-            "link": "https://www.sport-express.ru/hockey/nhl/news/kessel-ocenil-vliyanie-ovechkina-i-krosbi-na-razvitie-hokkeya-2481053/",
-            "title": "Кессел оценил влияние Овечкина и Кросби на развитие хоккея"
+            "link": "https://www.sport-express.ru/hockey/nhl/news/napadayuschiy-chikago-patrik-keyn-propustit-match-nhl-s-vinnipegom-iz-za-travmy-3-dekabrya-2026-2480736/",
+            "title": "Кейн пропустит матч с «Виннипегом» из-за травмы"
           },
           {
             "source": "Чемпионат – Хоккей",
-            "link": "https://www.championat.com/hockey/news-6721380-ne-znayu-poyavyatsya-li-v-buduschem-eschyo-takie-igroki-kessel-ob-ovechkine-i-krosbi.html",
-            "title": "«Не знаю, появятся ли в будущем ещё такие игроки». Кессел — об Овечкине и Кросби"
+            "link": "https://www.championat.com/hockey/news-6722162-nikita-kucherov-s-bolshoj-dolej-veroyatnosti-propustit-match-s-monrealem-iz-za-travmy.html",
+            "title": "Никита Кучеров с большой долей вероятности пропустит матч с «Монреалем» из-за травмы"
           }
         ],
-        "first_seen": "2026-12-01T13:42:44+00:00",
-        "headline_own": "Кессел подчеркнул историческую роль Овечкина и Кросби в хоккее"
+        "first_seen": "2026-12-01T17:43:11+00:00",
+        "headline_own": "Нападающий «Тампы» Кучеров не сыграет против «Монреаля» из-за травмы"
       },
       {
-        "key": "2a081b9f69",
-        "title": "Симеоне отказался сравнивать вингера «Барселоны» Ямаля с Месси: «Пусть остается самим собой»",
-        "summary": "Главный тренер «Атлетико» Диего Симеоне отказался сравнивать нападающего «Барселоны» Ламина Ямаля с Лионелем Месси и Криштиану Роналду.",
+        "key": "62108fc3cc",
+        "title": "«Барыс» на выезде обыграл «Автомобилист»",
+        "summary": "«Барыс» на выезде обыграл «Автомобилист» в матче FONBET Чемпионата КХЛ — 2:1.",
         "lang": "ru",
-        "sport": null,
+        "sport": "hockey",
         "outlets": 3,
         "growth": 0,
-        "heat": 9.56,
-        "published": "2026-12-01T13:41:00+00:00",
-        "latest": "2026-12-01T13:41:00+00:00",
+        "heat": 9.77,
+        "published": "2026-12-01T16:12:00+00:00",
+        "latest": "2026-12-01T17:10:09+00:00",
         "refs": [
           {
             "source": "Спорт-Экспресс",
-            "link": "https://www.sport-express.ru/football/spain/news/simeone-otkazalsya-sravnivat-vingera-barselony-yamalya-s-messi-pust-ostaetsya-samim-soboy-2481158/",
-            "title": "Симеоне отказался сравнивать вингера «Барселоны» Ямаля с Месси: «Пусть остается самим собой»"
-          },
-          {
-            "source": "Championat",
-            "link": "https://www.championat.com/football/news-6721876-simeone-uklonilsya-ot-sravneniya-yamalya-s-messi-i-ronaldu-pered-matchem-s-barselonoj.html",
-            "title": "Симеоне уклонился от сравнения Ямаля с Месси и Роналду перед матчем с «Барселоной»"
-          },
-          {
-            "source": "Sports.ru",
-            "link": "https://www.sports.ru/football/1117454658-simeone-ne-stal-sravnivat-yamalya-s-messi-i-ronaldu-pust-lamin-igraet-.html",
-            "title": "Симеоне не стал сравнивать Ямаля с Месси и Роналду: «Пусть Ламин играет, он молод, ему есть куда развиваться. Пусть он остается самим собой – он выдающийся, замечательный игрок»"
-          }
-        ],
-        "first_seen": "2026-12-01T13:42:44+00:00",
-        "headline_own": "Симеоне предпочел не сопоставлять Ямаля с Месси и Роналду"
-      },
-      {
-        "key": "f783aa650e",
-        "title": "«Северсталь» подписала контракт с защитником Барберио",
-        "summary": "«Северсталь» объявила о подписании контракта с канадским защитником Марком Барберио.",
-        "lang": "ru",
-        "sport": null,
-        "outlets": 3,
-        "growth": 0,
-        "heat": 9.37,
-        "published": "2026-12-01T11:34:00+00:00",
-        "latest": "2026-12-01T12:34:51+00:00",
-        "refs": [
-          {
-            "source": "Спорт-Экспресс",
-            "link": "https://www.sport-express.ru/hockey/khl/news/severstal-podpisala-kontrakt-s-zaschitnikom-barberio-2481098/",
-            "title": "«Северсталь» подписала контракт с защитником Барберио"
+            "link": "https://www.sport-express.ru/hockey/khl/news/avtomobilist-barys-1-2-schet-i-rezultat-matcha-khl-1-dekabrya-2026-goda-2481211/",
+            "title": "«Барыс» на выезде обыграл «Автомобилист»"
           },
           {
             "source": "Чемпионат – Хоккей",
-            "link": "https://www.championat.com/hockey/news-6721710-zaschitnik-mark-barberio-podpisal-kontrakt-s-severstalyu.html",
-            "title": "Защитник Марк Барберио подписал контракт с «Северсталью»"
+            "link": "https://www.championat.com/hockey/news-6722078-avtomobilist-barys-rezultat-matcha-1-dekabrya-2026-goda-schet-1-2-regulyarnyj-chempionat-khl-2026-2027.html",
+            "title": "«Автомобилист» проиграл «Барысу» в домашнем матче КХЛ"
           },
           {
             "source": "РИА Новости Спорт",
-            "link": "https://ria.ru/20261201/severstal-2135197543.html",
-            "title": "Канадец Барберио вернулся в \"Северсталь\""
+            "link": "https://ria.ru/20261201/barys-2135302631.html",
+            "title": "\"Барыс\" обыграл \"Автомобилист\" в матче КХЛ благодаря голу Бэйли"
           }
         ],
-        "first_seen": "2026-12-01T13:42:44+00:00",
-        "headline_own": "Канадский защитник Марк Барберио пополнил состав «Северстали»"
+        "first_seen": "2026-12-01T17:43:11+00:00",
+        "headline_own": "«Барыс» в гостях победил «Автомобилист» в поединке регулярного чемпионата КХЛ"
+      },
+      {
+        "key": "aa54b02b2f",
+        "title": "«Команда выложилась на все 100». Ходар — о поражении в финале Кубка Дэвиса — 2026",
+        "summary": "10-я ракетка мира испанский теннисист Рафаэль Ходар опубликовал пост после поражения в финале Кубка Дэвиса – 2026 от сборной Италии.",
+        "lang": "ru",
+        "sport": "tennis",
+        "outlets": 2,
+        "growth": 0,
+        "heat": 9.53,
+        "published": "2026-12-01T15:46:19+00:00",
+        "latest": "2026-12-01T15:46:19+00:00",
+        "refs": [
+          {
+            "source": "Чемпионат – Теннис",
+            "link": "https://www.championat.com/tennis/news-6722116-komanda-vylozhilas-na-vse-sto-hodar-o-porazhenii-v-finale-kubka-devisa-2026.html",
+            "title": "«Команда выложилась на все 100». Ходар — о поражении в финале Кубка Дэвиса — 2026"
+          },
+          {
+            "source": "Спорт-Экспресс",
+            "link": "https://www.sport-express.ru/tennis/davis-cup/news/rafael-hodar-podvel-itogi-kubka-devisa-dlya-ispanii-polozhitelnyh-momentov-gorazdo-bolshe-chem-otricatelnyh-2480864/",
+            "title": "Ходар подвел итоги Кубка Дэвиса: «Положительных моментов гораздо больше, чем отрицательных»"
+          }
+        ],
+        "first_seen": "2026-12-01T17:43:11+00:00",
+        "headline_own": "Ходар подвел итоги выступления сборной в финале Кубка Дэвиса 2026 года"
+      },
+      {
+        "key": "f5bf5708de",
+        "title": "Сразу четыре представителя России вышли в финал Кубка мира по боксу в Узбекистане",
+        "summary": "Во вторник, 1 декабря, в Ташкенте, Узбекистан, завершились полуфиналы Кубка мира по боксу среди мужчин и женщин под эгидой World Boxing.",
+        "lang": "ru",
+        "sport": "combat",
+        "outlets": 2,
+        "growth": 0,
+        "heat": 7.99,
+        "published": "2026-12-01T17:30:27+00:00",
+        "latest": "2026-12-01T17:30:27+00:00",
+        "refs": [
+          {
+            "source": "Championat",
+            "link": "https://www.championat.com/boxing/news-6722196-srazu-chetyre-predstavitelya-rossii-vyshli-v-final-kubka-mira-po-boksu-v-uzbekistane.html",
+            "title": "Сразу четыре представителя России вышли в финал Кубка мира по боксу в Узбекистане"
+          },
+          {
+            "source": "Спорт-Экспресс",
+            "link": "https://www.sport-express.ru/martial/boxing/amateurs/news/rossiyskie-boksery-volodya-mnacakanyan-i-sergey-sergeev-vyshli-v-final-kubka-mira-po-boksu-30-noyabrya-2026-2481132/",
+            "title": "Мнацаканян и Сергеев вышли в финал Кубка мира по боксу"
+          }
+        ],
+        "first_seen": "2026-12-01T17:43:11+00:00",
+        "headline_own": "Четверо российских боксеров пробились в финал Кубка мира в Узбекистане"
+      },
+      {
+        "key": "a635f2db3d",
+        "title": "Стивен Эй Смит: «Дончич ведет «Лейкерс» за собой. Команда не выглядела так хорошо уже несколько лет, даже при Леброне»",
+        "summary": "Стивен Эй Смит поделился впечатлениями от выступлений « Лейкерс » в нынешнем сезоне и отметил вклад Луки Дончича в игру команды. «Он вновь напомнил нам о своем величии. Он ведет за собой «Лейкерс». Команда выглядит лучше, чем за последние годы, даже по сравнению с тем периодом, когда в ней играл Леброн Джеймс . Лука делает свое дело, демонстрирует весь свой арсенал, а остальные ребята вокруг него ",
+        "lang": "ru",
+        "sport": "basketball",
+        "outlets": 2,
+        "growth": 0,
+        "heat": 7.78,
+        "published": "2026-12-01T17:29:00+00:00",
+        "latest": "2026-12-01T17:29:00+00:00",
+        "refs": [
+          {
+            "source": "Sports.ru",
+            "link": "https://www.sports.ru/basketball/1117454902-stiven-ej-smit-donchich-vedet-lejkers-za-soboj-komanda-ne-vyglyadela-t.html",
+            "title": "Стивен Эй Смит: «Дончич ведет «Лейкерс» за собой. Команда не выглядела так хорошо уже несколько лет, даже при Леброне»"
+          },
+          {
+            "source": "Championat",
+            "link": "https://www.championat.com/basketball/news-6722224-luka-napomnil-nam-o-svoyom-velichii-stiven-ej-smit-o-vystupleniyah-lejkers.html",
+            "title": "«Лука напомнил нам о своём величии». Стивен Эй Смит — о выступлениях «Лейкерс»"
+          }
+        ],
+        "first_seen": "2026-12-01T17:43:11+00:00",
+        "headline_own": "Стивен Эй Смит высоко оценил игру Дончича и форму «Лейкерс»"
+      },
+      {
+        "key": "53b396c8bc",
+        "title": "«Доказывает, что он клоун в обороне! Комик!» Бубнов — о Круговом в матче ЦСКА — «Зенит»",
+        "summary": "Футбольный эксперт Александр Бубнов высказался об игре футболиста ЦСКА Данила Кругового в моменте со вторым голом нападающего «Зенита» Максима Глушенкова в матче 16-го тура Альфа-Банк РПЛ между командами (1:4).",
+        "lang": "ru",
+        "sport": "football",
+        "outlets": 2,
+        "growth": 0,
+        "heat": 7.75,
+        "published": "2026-12-01T17:09:24+00:00",
+        "latest": "2026-12-01T17:09:24+00:00",
+        "refs": [
+          {
+            "source": "Championat",
+            "link": "https://www.championat.com/football/news-6722216-dokazyvaet-chto-on-kloun-v-oborone-komik-bubnov-o-krugovom-v-matche-cska-zenit.html",
+            "title": "«Доказывает, что он клоун в обороне! Комик!» Бубнов — о Круговом в матче ЦСКА — «Зенит»"
+          },
+          {
+            "source": "Спорт-Экспресс",
+            "link": "https://www.sport-express.ru/football/rfpl/news/kechinov-o-rolike-cska-krugovoy-smotiviroval-zenit-razorvat-armeyskuyu-komandu-2480876/",
+            "title": "Кечинов о ролике ЦСКА: «Круговой смотивировал «Зенит» разорвать армейскую команду»"
+          }
+        ],
+        "first_seen": "2026-12-01T17:43:11+00:00",
+        "headline_own": "Эксперты раскритиковали Кругового после поединка между ЦСКА и «Зенитом»"
+      },
+      {
+        "key": "23077cb174",
+        "title": "Алонсо о трех поражениях «Челси» подряд в АПЛ: «Опыт подсказывает мне, что мы выправим ситуацию, это произойдет скоро. Сделанного оказалось недостаточно, чтобы набирать очки»",
+        "summary": "Главный тренер « Челси » Хаби Алонсо высказался о текущем состоянии команды. В пятницу лондонцы проиграли «Ноттингему» (2:3) в 12-м туре АПЛ . О том, как команда должна отреагировать на три поражения подряд в АПЛ «Следующий матч – это лучшая возможность. Нас ждет сложная игра, и нам нужно многое сделать, чтобы заслужить победу. Я критически оцениваю многие вещи – и себя, и команду. То, что мы дела",
+        "lang": "ru",
+        "sport": "football",
+        "outlets": 2,
+        "growth": 0,
+        "heat": 7.73,
+        "published": "2026-12-01T17:06:00+00:00",
+        "latest": "2026-12-01T17:06:00+00:00",
+        "refs": [
+          {
+            "source": "Sports.ru",
+            "link": "https://www.sports.ru/football/1117454894-alonso-o-trex-porazheniyax-podryad-chelsi-v-apl-opyt-podskazyvaet-mne-.html",
+            "title": "Алонсо о трех поражениях «Челси» подряд в АПЛ: «Опыт подсказывает мне, что мы выправим ситуацию, это произойдет скоро. Сделанного оказалось недостаточно, чтобы набирать очки»"
+          },
+          {
+            "source": "Спорт-Экспресс",
+            "link": "https://www.sport-express.ru/football/england/news/the-touchline-chelsi-mozhet-naznachit-farioli-iz-portu-glavnym-trenerom-komandy-v-sluchae-uvolneniya-alonso-2481060/",
+            "title": "The Touchline: «Челси» может назначить Фариоли из «Порту» главным тренером команды в случае увольнения Алонсо"
+          }
+        ],
+        "first_seen": "2026-12-01T17:43:11+00:00",
+        "headline_own": "Алонсо уверен в скором преодолении неудачной серии «Челси» в чемпионате"
       }
     ]
   },
   "spotlight_history": {
     "en": [
-      "football",
       "combat",
       "tennis",
       "football",
@@ -5654,10 +5836,10 @@
       "football",
       "combat",
       "tennis",
-      "football"
+      "football",
+      "combat"
     ],
     "ru": [
-      "tennis",
       "hockey",
       "football",
       "tennis",
@@ -5666,7 +5848,8 @@
       "tennis",
       "hockey",
       "olympic",
-      "football"
+      "football",
+      "combat"
     ],
     "zh": [
       "olympic",
@@ -5675,226 +5858,127 @@
   },
   "spotlight": {
     "en": {
-      "sport": "football",
-      "total": 9,
+      "sport": "combat",
+      "total": 10,
       "items": [
         {
-          "key": "512887c0dc",
-          "title": "Littler would pick Man Utd staying up over third world title",
-          "summary": "Luke Littler says he would prefer Manchester United avoiding Premier League relegation to winning a third world darts title in a row.",
+          "key": "b16bc21fdb",
+          "title": "Damian Pinas Gets New Opponent for UFC 335",
+          "summary": "Rising UFC middleweight contender Damian Pinas has gotten a new opponent for UFC 335 after Baisangur Susurkaev fell off the card. The post Damian Pinas Gets New Opponent for UFC 335 appeared first on HEAVY.",
           "lang": "en",
-          "sport": "football",
+          "sport": "combat",
           "outlets": 2,
           "growth": 0,
-          "heat": 8.72,
-          "published": "2026-12-01T13:26:13+00:00",
-          "latest": "2026-12-01T13:26:13+00:00",
+          "heat": 6.97,
+          "published": "2026-11-30T21:44:10+00:00",
+          "latest": "2026-11-30T21:44:10+00:00",
           "refs": [
             {
-              "source": "Yahoo Sports – Soccer",
-              "link": "https://sports.yahoo.com/soccer/articles/littler-pick-man-utd-staying-132133496.html",
-              "title": "Littler would pick Man Utd staying up over third world title"
+              "source": "Yahoo Sports – MMA",
+              "link": "https://sports.yahoo.com/mma/articles/damian-pinas-gets-opponent-ufc-214410955.html",
+              "title": "Damian Pinas Gets New Opponent for UFC 335"
             },
             {
-              "source": "BBC Sport",
-              "link": "https://www.bbc.co.uk/sport/darts/articles/cwp9dk587v43o?at_medium=RSS&at_campaign=rss",
-              "title": "Littler would pick Man Utd staying up over third world title"
+              "source": "MMA Fighting – latest",
+              "link": "https://www.mmafighting.com/ufc/523986/damian-pinas-gets-replacement-opponent-for-ufc-335",
+              "title": "Damian Pinas gets replacement opponent for UFC 335"
             }
           ],
-          "first_seen": "2026-12-01T13:42:44+00:00",
-          "headline_own": "Littler prefers Manchester United survival to third world darts crown"
+          "first_seen": "2026-12-01T17:43:11+00:00",
+          "headline_own": "Damian Pinas receives replacement challenger for UFC 335"
         },
         {
-          "key": "a341346458",
-          "title": "Luke Littler would sacrifice world darts title for Man United avoiding relegation",
-          "summary": "Two-time darts world champion Littler is eyeing a hat-trick at Alexandra Palace this month but would give up the trophy and the £1m first prize to save his beloved Man United from Premier League relegation",
+          "key": "40297f8859",
+          "title": "Israel Adesanya doesn’t ‘feel any kind of pressure of needing to prove anything to anyone’ ahead of UFC Saudi Arabia",
+          "summary": "Israel Adesanya is in a strange position ahead of his return to action at UFC Saudi Arabia on Saturday. He enters his fight against Shara “Bullet” Magomedov off four straight losses while also training with a new team after splitting from his longtime coaches and training partners at City Kickboxing in New Zealand. But Adesanya […]",
           "lang": "en",
-          "sport": "football",
-          "outlets": 2,
+          "sport": "combat",
+          "outlets": 3,
           "growth": 0,
-          "heat": 8.13,
-          "published": "2026-12-01T12:52:56+00:00",
-          "latest": "2026-12-01T12:52:56+00:00",
+          "heat": 6.68,
+          "published": "2026-11-30T22:00:00+00:00",
+          "latest": "2026-11-30T23:00:37+00:00",
           "refs": [
             {
-              "source": "Yahoo Sports – Soccer",
-              "link": "https://sports.yahoo.com/soccer/articles/luke-littler-sacrifice-world-darts-125256752.html",
-              "title": "Luke Littler would sacrifice world darts title for Man United avoiding relegation"
+              "source": "MMA Fighting",
+              "link": "https://www.mmafighting.com/ufc/523999/israel-adesanya-doesnt-feel-any-kind-of-pressure-of-needing-to-prove-anything-to-anyone-ahead-of-ufc-saudi-arabia",
+              "title": "Israel Adesanya doesn’t ‘feel any kind of pressure of needing to prove anything to anyone’ ahead of UFC Saudi Arabia"
             },
             {
-              "source": "The Independent – Sport",
-              "link": "https://www.independent.co.uk/sport/football/luke-littler-man-united-relegation-premier-league-darts-world-championship-b3094582.html",
-              "title": "Luke Littler would sacrifice world darts title for Man United avoiding relegation"
+              "source": "Sherdog",
+              "link": "https://www.sherdog.com/news/news/Unbeaten-heavyweights-fight-disappears-from-UFC-Saudi-Arabia-lineup-203794",
+              "title": "Unbeaten heavyweight's fight disappears from UFC Saudi Arabia lineup"
+            },
+            {
+              "source": "Yahoo Sports – MMA",
+              "link": "https://sports.yahoo.com/mma/articles/unbeaten-heavyweights-fight-disappears-ufc-193527195.html",
+              "title": "Unbeaten heavyweight's fight disappears from UFC Saudi Arabia lineup"
             }
           ],
-          "first_seen": "2026-12-01T13:42:44+00:00",
-          "headline_own": "Luke Littler values Manchester United top-flight safety above world title"
+          "first_seen": "2026-12-01T17:43:11+00:00",
+          "headline_own": "Adesanya feels no need to prove himself ahead of UFC card in Saudi Arabia"
         },
         {
-          "key": "4ac6f0d8e3",
-          "title": "Managers to be allowed VAR-style challenges to refereeing decisions in EFL Trophy",
-          "summary": "Each manager allowed at least two challenges per tie Football Video Support system to be used from January A VAR-style system which allows managers to challenge referees’ decisions will be piloted in an English Football League competition from January. Football Video Support (FVS) will be used for all 15 ties of the Jersey Mike’s Trophy from the last 16 until the final at Wembley in April. The imp",
+          "key": "68053b975b",
+          "title": "Santiago Luna calls ‘bullsh*t’ on Ilia Topuria claiming his brother was injured in their fight: ‘You’re just lying’",
+          "summary": "Santiago Luna barely got to celebrate his win over Aleksandre Topuria at UFC Qatar before he saw a post from his brother claiming that the bantamweight prospect suffered a shoulder injury during the fight that completely altered his performance. Coming off a short notice loss to Bryce Mitchell in his last outing, Luna was obviously […]",
           "lang": "en",
-          "sport": "football",
-          "outlets": 2,
+          "sport": "combat",
+          "outlets": 3,
           "growth": 0,
-          "heat": 7.95,
-          "published": "2026-12-01T10:32:09+00:00",
-          "latest": "2026-12-01T10:32:09+00:00",
+          "heat": 6.6,
+          "published": "2026-11-30T15:00:00+00:00",
+          "latest": "2026-11-30T18:01:14+00:00",
           "refs": [
             {
-              "source": "The Guardian Sport",
-              "link": "https://www.theguardian.com/football/2026/dec/01/managers-var-style-challenges-referee-decisions-efl-trophy-football-video-support-fvs",
-              "title": "Managers to be allowed VAR-style challenges to refereeing decisions in EFL Trophy"
+              "source": "MMA Fighting",
+              "link": "https://www.mmafighting.com/ufc/523902/santiago-luna-calls-bullsht-on-ilia-topuria-claiming-his-brother-was-injured-in-their-fight-youre-just-lying",
+              "title": "Santiago Luna calls ‘bullsh*t’ on Ilia Topuria claiming his brother was injured in their fight: ‘You’re just lying’"
             },
             {
-              "source": "BBC Sport – Football",
-              "link": "https://www.bbc.co.uk/sport/football/articles/cqj6lnnlj0w2o?at_medium=RSS&at_campaign=rss",
-              "title": "VAR-style manager challenges set for EFL Trophy trial"
+              "source": "Sherdog",
+              "link": "https://www.sherdog.com/news/news/Santiago-Luna-accuses-Ilia-Topuria-of-making-excuses-for-brothers-loss-203799",
+              "title": "Santiago Luna accuses Ilia Topuria of making excuses for brother's loss"
+            },
+            {
+              "source": "Yahoo Sports – MMA",
+              "link": "https://sports.yahoo.com/mma/articles/justin-gaethje-lays-familiar-dire-180114055.html",
+              "title": "Justin Gaethje lays out familiar dire situation facing Ilia Topuria"
             }
           ],
-          "first_seen": "2026-12-01T13:42:44+00:00",
-          "headline_own": "EFL Trophy to test manager reviews on referee calls"
+          "first_seen": "2026-12-01T05:42:38+00:00",
+          "headline_own": "Santiago Luna refutes Ilia Topuria's injury claims about his brother"
         },
         {
-          "key": "acd615d286",
-          "title": "A World Cup walkover? Five big questions before England’s playoff against Ukraine",
-          "summary": "The Lionesses are firm favourites but Sarina Wiegman has much to ponder as injuries have opened the door for less experienced players Without wanting to be disrespectful to Ukraine, how have we ended up in a position where the 2023 World Cup runners-up and reigning European champions are playing such a mismatched tie to determine their 2027 World Cup fate? It is not as if England did terribly to l",
+          "key": "6dd3c158cc",
+          "title": "MMA Junkie's Knockout of the Month for November: Navajo Stirling breaks through",
+          "summary": "With another action-packed month of MMA in the books, MMA Junkie looks at the best knockouts from November 2026.",
           "lang": "en",
-          "sport": "football",
+          "sport": "combat",
           "outlets": 2,
           "growth": 0,
-          "heat": 6.87,
-          "published": "2026-11-30T19:20:01+00:00",
-          "latest": "2026-12-01T07:21:39+00:00",
+          "heat": 4.46,
+          "published": "2026-12-01T02:20:20+00:00",
+          "latest": "2026-12-01T02:20:20+00:00",
           "refs": [
             {
-              "source": "The Guardian Sport",
-              "link": "https://www.theguardian.com/football/2026/nov/30/england-women-world-cup-playoff-ukraine-qualifiers-sarina-wiegman-lionesses",
-              "title": "A World Cup walkover? Five big questions before England’s playoff against Ukraine"
+              "source": "Yahoo Sports – MMA",
+              "link": "https://sports.yahoo.com/mma/articles/mma-junkies-knockout-month-november-022020815.html",
+              "title": "MMA Junkie's Knockout of the Month for November: Navajo Stirling breaks through"
             },
             {
-              "source": "The Independent – Sport",
-              "link": "https://www.independent.co.uk/sport/rugby/rugby-union/england-rugby-steve-borthwick-maro-itoje-b3093994.html",
-              "title": "Five key questions for England after Nations Championship"
+              "source": "Sherdog",
+              "link": "https://www.sherdog.com/news/news/Drama-queens-Navajo-Stirling-is-staying-out-of-the-AdesanyaUlberg-feud-203802",
+              "title": "'Drama queens': Navajo Stirling is staying out of the Adesanya-Ulberg feud"
             }
           ],
-          "first_seen": "2026-12-01T13:42:44+00:00",
-          "headline_own": "Key talking points for England heading into Ukraine playoff"
-        },
-        {
-          "key": "48ceceb4e3",
-          "title": "Man City yet to receive apology after complaints over five incidents in Arsenal draw",
-          "summary": "Manchester City have complained about five separate incidents from their 2-2 draw at Arsenal in a formal letter written to Pro Ref on Monday, Sky Sports News understands.",
-          "lang": "en",
-          "sport": "football",
-          "outlets": 2,
-          "growth": 0,
-          "heat": 5.45,
-          "published": "2026-11-30T18:51:00+00:00",
-          "latest": "2026-11-30T18:51:00+00:00",
-          "refs": [
-            {
-              "source": "Sky Sports – Football",
-              "link": "https://www.skysports.com/football/news/11095/13618539/man-city-complain-to-pro-ref-about-five-separate-incidents-in-controversial-arsenal-draw",
-              "title": "Man City yet to receive apology after complaints over five incidents in Arsenal draw"
-            },
-            {
-              "source": "BBC Sport",
-              "link": "https://www.bbc.co.uk/sport/football/articles/c68x019reje4o?at_medium=RSS&at_campaign=rss",
-              "title": "Man City contact Pro Ref over five incidents in Arsenal draw"
-            }
-          ],
-          "first_seen": "2026-11-29T09:28:42+00:00",
-          "headline_own": "Arsenal host Manchester City in potential Premier League title decider"
+          "first_seen": "2026-12-01T04:15:00+00:00",
+          "headline_own": "Navajo Stirling stays clear of the dispute between Adesanya and Ulberg"
         }
       ]
     },
     "zh": {},
-    "ru": {
-      "sport": "football",
-      "total": 8,
-      "items": [
-        {
-          "key": "d3de449cb5",
-          "title": "Орнштейн: Уилкокс покинул пост футбольного директора «Манчестер Юнайтед»",
-          "summary": "Футбольный директор «Манчестер Юнайтед» Джейсон Уилкокс покинул клуб.",
-          "lang": "ru",
-          "sport": "football",
-          "outlets": 2,
-          "growth": 0,
-          "heat": 7.8,
-          "published": "2026-12-01T12:19:00+00:00",
-          "latest": "2026-12-01T13:25:04+00:00",
-          "refs": [
-            {
-              "source": "Спорт-Экспресс",
-              "link": "https://www.sport-express.ru/football/england/news/ornshteyn-uilkoks-pokinul-post-futbolnogo-direktora-manchester-yunayted-2481116/",
-              "title": "Орнштейн: Уилкокс покинул пост футбольного директора «Манчестер Юнайтед»"
-            },
-            {
-              "source": "Championat",
-              "link": "https://www.championat.com/football/news-6721796-mareska-prokommentiroval-predstoyaschij-match-manchester-siti-s-lids-yunajted.html",
-              "title": "Мареска прокомментировал предстоящий матч «Манчестер Сити» с «Лидс Юнайтед»"
-            }
-          ],
-          "first_seen": "2026-12-01T13:42:44+00:00",
-          "headline_own": "Джейсон Уилкокс ушел из руководства «Манчестер Юнайтед»"
-        },
-        {
-          "key": "844c27cdc2",
-          "title": "На пост главного тренера женской команды «Локомотив» назначен Николай Ковардаев",
-          "summary": "Женский футбольный клуб «Локомотив» объявил на официальном сайте о назначении Николая Ковардаева на пост главного тренера команды, контракт рассчитан до конца 2028 года.",
-          "lang": "ru",
-          "sport": "football",
-          "outlets": 2,
-          "growth": 0,
-          "heat": 7.73,
-          "published": "2026-12-01T13:05:04+00:00",
-          "latest": "2026-12-01T13:05:04+00:00",
-          "refs": [
-            {
-              "source": "Championat",
-              "link": "https://www.championat.com/football/news-6721814-na-post-glavnogo-trenera-zhenskoj-komandy-lokomotiv-naznachen-nikolaj-kovardaev.html",
-              "title": "На пост главного тренера женской команды «Локомотив» назначен Николай Ковардаев"
-            },
-            {
-              "source": "Спорт-Экспресс",
-              "link": "https://www.sport-express.ru/football/women/news/kovardaev-vozglavil-zhenskiy-lokomotiv-kontrakt-rasschitan-do-konca-2028-goda-2481110/",
-              "title": "Ковардаев возглавил женский «Локомотив». Контракт рассчитан до конца 2028 года"
-            }
-          ],
-          "first_seen": "2026-12-01T13:42:44+00:00",
-          "headline_own": "Николай Ковардаев стал главным тренером женского «Локомотива»"
-        },
-        {
-          "key": "e9d4d2ae8c",
-          "title": "Андрей Мостовой оценил стендап Данила Кругового про «Зенит»",
-          "summary": "Полузащитник «Локомотива» Андрей Мостовой отреагировал на медийное противостояние ЦСКА и «Зенита» перед матчем 16-го тура Альфа-Банк РПЛ.",
-          "lang": "ru",
-          "sport": "football",
-          "outlets": 2,
-          "growth": 0,
-          "heat": 7.72,
-          "published": "2026-12-01T13:02:33+00:00",
-          "latest": "2026-12-01T13:02:33+00:00",
-          "refs": [
-            {
-              "source": "Championat",
-              "link": "https://www.championat.com/football/news-6721834-andrej-mostovoj-ocenil-stendap-danila-krugovogo-pro-zenit.html",
-              "title": "Андрей Мостовой оценил стендап Данила Кругового про «Зенит»"
-            },
-            {
-              "source": "Спорт-Экспресс",
-              "link": "https://www.sport-express.ru/football/rfpl/news/kechinov-o-rolike-cska-krugovoy-smotiviroval-zenit-razorvat-armeyskuyu-komandu-2480876/",
-              "title": "Кечинов о ролике ЦСКА: «Круговой смотивировал «Зенит» разорвать армейскую команду»"
-            }
-          ],
-          "first_seen": "2026-12-01T13:42:44+00:00",
-          "headline_own": "В российском футболе обсудили юмористический ролик Кругового"
-        }
-      ]
-    }
+    "ru": {}
   },
   "local": {
     "en": [],
@@ -5902,24 +5986,6 @@
     "ru": []
   },
   "own_headlines": {
-    "ru:aa873aa5da": "Дикиджи набрал 85,46 балла в коротком прокате на токийском этапе Гран-при",
-    "ru:5c1ea8a7b4": "«Сибирь» и «Северсталь» провели обмен форвардами Воробьевым и Попугаевым",
-    "ru:a95629b486": "ЭСК РФС сочла неверным одиннадцатиметровый удар против ЦСКА в игре с «Ахматом»",
-    "ru:0e30680b6e": "Норвежка Йохауг выразила восхищение Терентьевой, вышедшей на Кубок мира после родов",
-    "ru:9fc3c058d0": "Роман Павленко назначен тренером по физической подготовке в «Локомотив»",
-    "ru:70eb2e062c": "Супруга боксера Фьюри опровергла собственное заявление о его шизофрении",
-    "en:6a85c493d0": "Manchester United secure Bruno Fernandes on new deal through 2028",
-    "en:bc55516315": "Tyson Fury approved to face Anthony Joshua following medical clarification",
-    "en:f881dae5c6": "Arsenal head coach Slegers departs club by mutual consent",
-    "en:af2151c6a2": "Bayern Munich's Jamal Musiala sidelined with a hamstring injury",
-    "en:493c9e4851": "Antonelli finishes ahead of Russell in Qatar Grand Prix practice",
-    "en:a36e91e5cd": "Spurs player Savio sidelined for holiday schedule due to injury",
-    "en:7bad5a58b8": "Thomas Ramos returns for France against Springboks in Nations final",
-    "en:c22c1b5f60": "Embiid doubtful and Brown ruled out ahead of Sixers game against Pacers",
-    "en:d459b603d8": "England prepare for All Blacks rematch as Itoje demands ruthless display",
-    "en:991160dbf5": "Renee Slegers departs Arsenal after poor start to the WSL campaign",
-    "en:758c8575ba": "Arsenal eye bid for Nico Paz while player rules out Real Madrid return",
-    "en:f520b956de": "Enzo Maresca questions referee calls and defends Erling Haaland",
     "en:71a025f5a7": "Former Iceland international goalkeeper Ingvar Jonsson dies at 37",
     "en:0f9f0b7556": "Fans injured in clashes between Levski Sofia and Marseille supporters",
     "ru:b481264e53": "Эльвира Эберг победила в индивидуальной гонке на этапе в Финляндии",
@@ -6301,6 +6367,24 @@
     "ru:f783aa650e": "Канадский защитник Марк Барберио пополнил состав «Северстали»",
     "ru:d3de449cb5": "Джейсон Уилкокс ушел из руководства «Манчестер Юнайтед»",
     "ru:844c27cdc2": "Николай Ковардаев стал главным тренером женского «Локомотива»",
-    "ru:e9d4d2ae8c": "В российском футболе обсудили юмористический ролик Кругового"
+    "ru:e9d4d2ae8c": "В российском футболе обсудили юмористический ролик Кругового",
+    "en:7e2e6b29dc": "Alonso defends Fofana while acknowledging supporters have a right to jeer",
+    "en:935fb3d0bf": "Sho Sekihara dies at 35 following injuries sustained in RIZIN 55 bout",
+    "en:6b5a3b480f": "Arteta claims Arsenal deserve better treatment from officials after Man City clash",
+    "en:5934fbddfb": "Konsa remains confident for Brentford match despite Arteta touchline suspension",
+    "en:abf4d6ed04": "Russo scores for England against Ukraine in Women's World Cup playoff",
+    "en:d8ae75b1d5": "Manchester United announce exit of Jason Wilcox following fan backlash",
+    "en:1cc419d83b": "Celtic shareholder's son criticizes Rodgers for creating club divisions",
+    "en:539bbc899a": "Creamline defeats Farm Fresh in sweep to claim 12th PVL title",
+    "en:b16bc21fdb": "Damian Pinas receives replacement challenger for UFC 335",
+    "en:40297f8859": "Adesanya feels no need to prove himself ahead of UFC card in Saudi Arabia",
+    "ru:5647c9891b": "Наставник «Вашингтона» Карбери пропустит встречу с «Ванкувером» из-за болезни",
+    "ru:030622d037": "Нападающий «Тампы» Кучеров не сыграет против «Монреаля» из-за травмы",
+    "ru:62108fc3cc": "«Барыс» в гостях победил «Автомобилист» в поединке регулярного чемпионата КХЛ",
+    "ru:aa54b02b2f": "Ходар подвел итоги выступления сборной в финале Кубка Дэвиса 2026 года",
+    "ru:f5bf5708de": "Четверо российских боксеров пробились в финал Кубка мира в Узбекистане",
+    "ru:a635f2db3d": "Стивен Эй Смит высоко оценил игру Дончича и форму «Лейкерс»",
+    "ru:53b396c8bc": "Эксперты раскритиковали Кругового после поединка между ЦСКА и «Зенитом»",
+    "ru:23077cb174": "Алонсо уверен в скором преодолении неудачной серии «Челси» в чемпионате"
   }
 }

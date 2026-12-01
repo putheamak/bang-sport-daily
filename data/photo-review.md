@@ -1,4 +1,4 @@
-# Photo review — 2026-12-01
+# Photo review — 2026-12-02
 
 Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look at: 0**
 
@@ -265,96 +265,6 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 <img src="../docs/photos/card-2026-11-29-news-017517.png" width="240" align="left" hspace="10">
 
 **2. 🟢 our score card**<br>Caption: **Agit Kabayel def. Nelson Hysa · TKO (corner stoppage) · Round 2 · 2:42 · Queensberry: Kabayel vs Hysa**<br>2026 · Own work
-<br clear="left">
-
----
-
-## ✅ live · Sotto and Debutant Boatwright Dominate as Gilas Pilipinas Rout Syria 97-58
-`2026-11-28-news-c2986b` · 2026-11-28
-
-<img src="../docs/photos/c/0d3fa0b9b925f047.jpg" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **Kai Sotto**<br>2024 · CC0 · [source](https://commons.wikimedia.org/wiki/File:Kai_sotto_yokohama_b_corsairs_b_league.jpg)<br>AI sees: _Kai Sotto in a Yokohama B-Corsairs basketball uniform_
-<br clear="left">
-
-<img src="../docs/photos/c/862a54e34c16fc9d-640.jpg" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **Bennie Boatwright**<br>2026 · CC BY 4.0 · [source](https://commons.wikimedia.org/wiki/File:Bennie_Boatwright_2026.jpg)<br>AI sees: _Bennie Boatwright wearing a San Miguel Beermen warm-up shirt during a basketball game_
-<br clear="left">
-
-<img src="../docs/photos/c/b1e0247dd5f1d5d8-640.jpg" width="240" align="left" hspace="10">
-
-**3. 🟢 OK**<br>Caption: **Tim Cone**<br>2018 · Public domain · [source](https://commons.wikimedia.org/wiki/File:Barangay_Ginebra_PBA_champions_victory_party_Tim_Cone(cropped).jpg)<br>AI sees: _Basketball coach Tim Cone speaking into a microphone_
-<br clear="left">
-
-<img src="../docs/photos/card-2026-11-28-news-c2986b.png" width="240" align="left" hspace="10">
-
-**4. 🟢 our score card**<br>Caption: **Syria 58 - 97 Philippines · FIBA Basketball World Cup 2027 Asian Qualifiers**<br>2026 · Own work
-<br clear="left">
-
----
-
-## ✅ live · Ashley Sanchez Hat-Trick as USWNT Beat El Salvador 8-0 to Reach 2027 World Cup
-`2026-11-28-news-80638d` · 2026-11-28
-
-<img src="../docs/photos/c/2c810560232dc0e3-640.jpg" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **Ashley Sanchez**<br>2026 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Ashley_Sanchez_Gotham_NC_Courage_Mar_21_2026-63_(cropped).jpg)<br>AI sees: _Ashley Sanchez in a North Carolina Courage soccer kit_
-<br clear="left">
-
-<img src="../docs/photos/c/11cf8a58f7f8a30b-640.jpg" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **Emma Hayes**<br>2026 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Emma_Hayes_USWNT_v_Colombia_Mar_7_2026-68_(cropped).jpg)<br>AI sees: _Emma Hayes smiling in US team jacket_
-<br clear="left">
-
-<img src="../docs/photos/c/80dab16fc63243ce-640.jpg" width="240" align="left" hspace="10">
-
-**3. 🟢 OK**<br>Caption: **Mallory Swanson**<br>2026 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Mallory_Swanson_Gotham_v_Chicago_25_September_2026-056_(cropped).jpg)<br>AI sees: _Mallory Swanson in a Chicago Stars FC soccer kit_
-<br clear="left">
-
-<img src="../docs/photos/card-2026-11-28-news-80638d.png" width="240" align="left" hspace="10">
-
-**4. 🟢 our score card**<br>Caption: **United States 8 - 0 El Salvador · Concacaf W Championship**<br>2026 · Own work
-<br clear="left">
-
----
-
-## ✅ live · Musetti Stars in Singles and Doubles as Italy Edge Czech Republic to Reach Davis Cup Final
-`2026-11-28-news-5e9885` · 2026-11-28
-
-<img src="../docs/photos/c/99e17154966392ce-640.jpg" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **Lorenzo Musetti**<br>2023 · CC BY-SA 2.0 · [source](https://commons.wikimedia.org/wiki/File:Musetti_MCM23_(11)_(52883593753).jpg)<br>AI sees: _Lorenzo Musetti playing tennis_
-<br clear="left">
-
-<img src="../docs/photos/c/bf07be268070a54b-640.jpg" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **Andrea Vavassori**<br>2025 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Andrea_Vavassori_(2025_DC_Open)_01_(cropped).jpg)<br>AI sees: _Andrea Vavassori on a tennis court_
-<br clear="left">
-
-<img src="../docs/photos/c/69fadbac68cd054b-640.jpg" width="240" align="left" hspace="10">
-
-**3. 🟢 OK**<br>Caption: **Jiří Lehečka**<br>2023 · CC BY-SA 2.0 · [source](https://commons.wikimedia.org/wiki/File:Lehecka_MCM23_(5)_(52883527310).jpg)<br>AI sees: _tennis player Jiří Lehečka on a clay court_
-<br clear="left">
-
-<img src="../docs/photos/card-2026-11-28-news-5e9885.png" width="240" align="left" hspace="10">
-
-**4. 🟢 our score card**<br>Caption: **Italy 2 - 1 Czech Republic · Davis Cup Finals**<br>2026 · Own work
-<br clear="left">
-
----
-
-## ✅ live · Pitchamon Opatniputh Banned Three Months by BWF After Positive Doping Test
-`2026-11-28-news-435fbd` · 2026-11-28
-
-<img src="../docs/photos/c/18154954ebcc390d-640.jpg" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **Pitchamon Opatniputh**<br>2024 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:%E7%A2%A7%E6%9F%A5%E5%A4%A2%C2%B7%E6%AD%90%E5%B8%95%E5%A6%AE%E6%99%AE.jpg)<br>AI sees: _Pitchamon Opatniputh playing badminton_
-<br clear="left">
-
-<img src="../docs/photos/c/c12bff287001d785-640.jpg" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **Nagoya**<br>2022 · Public domain · [source](https://commons.wikimedia.org/wiki/File:Nagoya_Station_-_View_from_the_Main_Building_in_Nagoya_Campus_of_Aichi_University_2022-6-29.jpg)<br>AI sees: _cityscape of Nagoya with railway tracks and skyscrapers_
 <br clear="left">
 
 ---
