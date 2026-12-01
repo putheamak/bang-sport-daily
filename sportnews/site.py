@@ -362,20 +362,22 @@ def _css_ver() -> str:
 def _seo_noindex(cfg, path: str) -> bool:
     """True for a page kept out of Google (seo.noindex in config.yaml), e.g. "zh/contact.html"."""
     lang, _, name = path.partition("/")
-    return name.removesuffix(".html") in ((cfg.get("seo") or {}).get("noindex") or {}).get(lang, [])
+    seo = cfg.get("seo") or {}
+    return lang in (seo.get("noindex_langs") or []) or name.removesuffix(".html") in (seo.get("noindex") or {}).get(lang, [])
 
 
 def _page(cfg, lang, title, desc, body, alternates: dict[str, str], canonical: str, extra_head: str = "",
           ticker: list | None = None, og_image: str = "", active: str = "", noindex: bool = False) -> str:
     base = _base(cfg)
-    alt = "".join(f'<link rel="alternate" hreflang="{HTML_LANG[l]}" href="{base}/{pretty_path(p)}">' for l, p in alternates.items()) if base else ""
+    hidden = (cfg.get("seo") or {}).get("noindex_langs") or []
+    alt = "".join(f'<link rel="alternate" hreflang="{HTML_LANG[l]}" href="{base}/{pretty_path(p)}">'
+                  for l, p in alternates.items() if l not in hidden) if base else ""      # no hreflang to no-index pages
     if base and "en" in alternates:
         alt += f'<link rel="alternate" hreflang="x-default" href="{base}/{pretty_path(alternates["en"])}">'
     # max-image-preview:large lets Google Discover show our 1200px+ cover photos as large cards
     # Editor, 1 Dec 2026: pages listed under seo.noindex in config.yaml stay on the site but out of Google (e.g. the
     # Chinese and Russian about/contact/privacy pages). Reversible: remove them from the list and Google re-indexes.
-    stem = canonical.rsplit("/", 1)[-1].removesuffix(".html")
-    noindex = noindex or stem in ((cfg.get("seo") or {}).get("noindex") or {}).get(lang, [])
+    noindex = noindex or _seo_noindex(cfg, f'{lang}/{canonical.rsplit("/", 1)[-1]}')
     robots = ('\n<meta name="robots" content="noindex,follow">' if noindex
               else '\n<meta name="robots" content="max-image-preview:large">')
     # No Google ads on pages that are mostly other outlets' headlines (AdSense "replicated content" policy):
@@ -1134,7 +1136,7 @@ def _news_sitemap(cfg, pub: list[dict], base: str, hours: int = 48) -> str:
         if now - when > timedelta(hours=hours):
             continue
         for lang in LANGS:
-            if not a.get(lang) or stale(a, lang):
+            if not a.get(lang) or stale(a, lang) or _seo_noindex(cfg, f"{lang}/{a['slug']}.html"):
                 continue
             rows.append(f"<url><loc>{base}/{lang}/{a['slug']}</loc><news:news><news:publication>"
                         f"<news:name>{E(_site_name(cfg, lang))}</news:name><news:language>{NEWS_LANG[lang]}</news:language>"

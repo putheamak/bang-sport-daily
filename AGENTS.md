@@ -132,3 +132,12 @@ same colour or hook as the night before), the BANG logo stays. Vary the hook and
 4. Start workflows **one at a time** (publish, then reject, then others) and wait for each to finish: parallel
    runs overwrite each other's saved data.
 5. Keep `COMPLIANCE.md` and this file up to date when a rule changes, with the date and the reason.
+
+## Languages and Google (editor, 1 Dec 2026)
+- New stories are written in English and Chinese only (`languages.others: [zh]`); Russian is retired (Google shows no
+  ads in Russia, and the site was not reliably reachable there). Existing Russian pages stay online.
+- Chinese and Russian pages stay on the site and on Telegram but are kept out of Google and Bing
+  (`seo.noindex_langs`: no-index, not in sitemaps or IndexNow, no hreflang to them), so search engines judge the
+  English site. Reversible by emptying the list. A Spanish version is planned only after AdSense approval, with
+  Spanish-specific story choices and a human check, not as bulk machine translation.
+

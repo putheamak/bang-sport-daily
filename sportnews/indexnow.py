@@ -47,7 +47,7 @@ def run(cfg: dict, articles: list[dict], now: datetime | None = None, post=_post
             continue
         stamp = a.get("republished_at") or a.get("published_at") or ""
         for lang in LANGS:
-            if not a.get(lang):
+            if not a.get(lang) or lang in ((cfg.get("seo") or {}).get("noindex_langs") or []):
                 continue
             url = f"{base}/{lang}/{a['slug']}"
             if sent.get(url) != stamp and url not in pending:
@@ -56,7 +56,8 @@ def run(cfg: dict, articles: list[dict], now: datetime | None = None, post=_post
     done: list[str] = []
     live = os.environ.get("GITHUB_ACTIONS") == "true" and os.environ.get("SPORTNEWS_MOCK") != "1"
     if ready and (live or post is not _post):
-        urls = ready + [f"{base}/{lang}/" for lang in LANGS]      # home pages changed too
+        urls = ready + [f"{base}/{lang}/" for lang in LANGS                 # home pages changed too
+                        if lang not in ((cfg.get("seo") or {}).get("noindex_langs") or [])]
         host = base.split("://", 1)[-1].strip("/")
         try:
             code = post({"host": host, "key": key, "keyLocation": f"{base}/{key}.txt", "urlList": urls[:10000]})

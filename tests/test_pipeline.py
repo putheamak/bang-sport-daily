@@ -21,6 +21,10 @@ def _raw():
 def repo(tmp_path, monkeypatch):
     for name in ["config.yaml", "athletes.yaml"]:
         shutil.copy(SRC / name, tmp_path / name)
+    # The tests cover all three languages; the live site writes no new Russian (1 Dec 2026) and keeps zh/ru out of
+    # Google, which test_seo_noindex_languages_and_pages covers.
+    cp = tmp_path / "config.yaml"
+    cp.write_text(cp.read_text().replace("others: [zh]", "others: [zh, ru]").replace("noindex_langs: [zh, ru]", "noindex_langs: []"))
     shutil.copytree(SRC / "memos", tmp_path / "memos")
     shutil.copytree(SRC / "voice", tmp_path / "voice")
     monkeypatch.setenv("SPORTNEWS_ROOT", str(tmp_path))
@@ -87,7 +91,7 @@ def test_daily_publish_site(repo, monkeypatch):
         "sources": "EVENT: 1994 Foreman", "source_links": [{"title": "Wikipedia: Foreman", "url": "https://en.wikipedia.org/wiki/George_Foreman"}]})
     monkeypatch.setattr(factsource, "athlete_context", lambda name: ("WIKIPEDIA: " + name, [{"title": name, "url": "https://en.wikipedia.org/wiki/X"}]))
     cfgp = repo / "config.yaml"
-    cfgp.write_text(cfgp.read_text().replace("news: 2 ", "news: 3 ").replace("alternate_features: true", "alternate_features: false").replace("features_per_week: 2", "features_per_week: 0").replace("max_drafts_24h: 6", "max_drafts_24h: 0"))
+    cfgp.write_text(cfgp.read_text().replace("news: 2 ", "news: 3 ").replace("alternate_features: true", "alternate_features: false").replace("features_per_week: 2", "features_per_week: 0").replace("max_drafts_24h: 6", "max_drafts_24h: 0").replace("others: [zh]", "others: [zh, ru]").replace("noindex_langs: [zh, ru]", "noindex_langs: []"))
     new = pipeline.run_daily(publish_now=False)
     assert [a["type"] for a in new] == ["news", "news", "news", "history", "athlete_story"]
     assert all(a.get("zh") and a.get("ru") for a in new)
@@ -777,7 +781,7 @@ def test_history_not_repeated_same_day(repo, monkeypatch):
     calls = []
     monkeypatch.setattr(factsource, "history_context", lambda md, focus: calls.append(md) or None)
     cfgp = repo / "config.yaml"
-    cfgp.write_text(cfgp.read_text().replace("alternate_features: true", "alternate_features: false").replace("features_per_week: 2", "features_per_week: 0").replace("max_drafts_24h: 6", "max_drafts_24h: 0")
+    cfgp.write_text(cfgp.read_text().replace("alternate_features: true", "alternate_features: false").replace("features_per_week: 2", "features_per_week: 0").replace("max_drafts_24h: 6", "max_drafts_24h: 0").replace("others: [zh]", "others: [zh, ru]").replace("noindex_langs: [zh, ru]", "noindex_langs: []")
                     .replace("athlete_story: 1 ", "athlete_story: 0 "))
     common.save_articles([{"id": "2026-11-05-hist-aaaaaa", "type": "history", "status": "published", "date": "2026-11-05",
                            "slug": "wada", "created": "2026-11-05T10:00:00+07:00", "sources": [], "tags": [],
@@ -1778,3 +1782,10 @@ def test_same_match_other_angle_is_skipped_before_writing():
     other = {"title": "China beat South Korea 8-4 to top Group 1", "link": "x4"}
     left = drop_previews_and_repeats([reaction, rematch, other], ours, "2026-12-01")
     assert [i["link"] for i in left] == ["x3", "x4"]
+
+
+def test_seo_noindex_languages_and_pages():
+    from sportnews.site import _seo_noindex
+    cfg = {"seo": {"noindex_langs": ["ru"], "noindex": {"zh": ["contact", "privacy"]}}}
+    assert _seo_noindex(cfg, "ru/any-story.html") and _seo_noindex(cfg, "zh/contact.html")
+    assert not _seo_noindex(cfg, "zh/any-story.html") and not _seo_noindex(cfg, "en/contact.html")

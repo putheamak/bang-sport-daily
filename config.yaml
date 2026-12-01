@@ -45,7 +45,8 @@ writing:
 # English is written first (in your voice); then adapted — not word-for-word translated — to the others.
 languages:
   master: en
-  others: [zh, ru]
+  others: [zh]                   # editor, 1 Dec 2026: Russian retired for new stories (Google shows no ads in Russia;
+                                 # the site was not reliably reachable there). Was [zh, ru]. Old Russian pages stay.
   chinese_script: simplified     # simplified (Mainland/SEA/Malaysia/Singapore) | traditional (Taiwan/HK)
 
 # ---------- AI ----------
@@ -259,6 +260,9 @@ talking_points:
   max_per_sport: 3
 
 seo:
+  # Editor, 1 Dec 2026: whole languages kept on the site (and on Telegram) but out of Google and Bing: no-index on
+  # every page, not in the sitemaps or IndexNow, no hreflang links to them. Reversible: empty the list.
+  noindex_langs: [zh, ru]
   # Editor, 1 Dec 2026: kept on the site, but out of Google search (meta robots noindex,follow). Reversible: delete
   # a line and Google indexes the page again at its next crawl (usually days to a few weeks).
   noindex:
