@@ -1789,3 +1789,19 @@ def test_seo_noindex_languages_and_pages():
     cfg = {"seo": {"noindex_langs": ["ru"], "noindex": {"zh": ["contact", "privacy"]}}}
     assert _seo_noindex(cfg, "ru/any-story.html") and _seo_noindex(cfg, "zh/contact.html")
     assert not _seo_noindex(cfg, "zh/any-story.html") and not _seo_noindex(cfg, "en/contact.html")
+
+
+def test_story_noindex_list_and_14_day_rule():
+    from datetime import datetime, timezone
+    from sportnews.site import article_noindex
+    cfg = {"seo": {"noindex_articles": ["listed"], "keep_indexed": ["kept"],
+                   "old_news": {"after_days": 14, "regions": ["global", "russia"], "from": "2026-12-01"}}}
+    now = datetime(2026, 12, 20, tzinfo=timezone.utc)
+    old = {"type": "news", "region": "global", "published_at": "2026-12-02T10:00:00+07:00"}
+    assert article_noindex(cfg, {"id": "listed"}, now)
+    assert article_noindex(cfg, dict(old, id="a"), now)                       # global, 18 days old
+    assert not article_noindex(cfg, dict(old, id="a", region="cambodia"), now)
+    assert not article_noindex(cfg, dict(old, id="kept"), now)
+    assert not article_noindex(cfg, dict(old, id="a", published_at="2026-12-15T10:00:00+07:00"), now)  # 5 days
+    assert not article_noindex(cfg, dict(old, id="a", published_at="2026-11-12T10:00:00+07:00"), now)  # before rule
+    assert not article_noindex(cfg, dict(old, id="a", type="athlete_story"), now)

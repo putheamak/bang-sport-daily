@@ -263,6 +263,44 @@ seo:
   # Editor, 1 Dec 2026: whole languages kept on the site (and on Telegram) but out of Google and Bing: no-index on
   # every page, not in the sitemaps or IndexNow, no hreflang links to them. Reversible: empty the list.
   noindex_langs: [zh, ru]
+  # Editor, 1 Dec 2026: single stories kept on the site but out of Google (A = life stories / history of world-famous
+  # names found everywhere online; B = previews and rumours overtaken by events). Delete a line to index it again.
+  noindex_articles:
+    - 2026-11-05-athl-26b539   # A: The Great Wall with a Heart: The Life and Burden of Yao Ming
+    - 2026-11-07-athl-97c291   # A: From the Red Hills of Sherwood Content to the Pinnacle of Wo
+    - 2026-11-07-athl-e0c0a0   # A: The Rebel Who Remade Asian Tennis: The Defining Journey of L
+    - 2026-11-09-athl-045bf1   # A: Maria Sharapova: From a Cold Start to Tennis Immortality
+    - 2026-11-15-athl-27025b   # A: Ma Long: From Anshan Prodigy to Six Olympic Gold Medals
+    - 2026-11-17-athl-2a2b3f   # A: Lin Dan: How 'Super Dan' Won Every Major Title in Badminton
+    - 2026-11-21-athl-4ed038   # A: Khabib Nurmagomedov's Path From the Dagestan Mountains to 29
+    - 2026-11-21-athl-6d2c08   # A: The Boy from Madeira Who Rewrote Football: The Life and Lega
+    - 2026-11-23-athl-db5356   # A: From Middle-School Backup to 9.83 Seconds: The Life and Scie
+    - 2026-11-23-athl-a5664c   # A: Manny Pacquiao: The Street Fighter Who Conquered Eight Divis
+    - 2026-11-27-athl-9e7b9b   # A: From a Paper Napkin to 47 Trophies: The Life and Legacy of L
+    - 2026-11-27-athl-c4b783   # A: Alexander Ovechkin: The Moscow Prodigy Who Broke Wayne Gretz
+    - 2026-11-05-hist-52bd88   # A: The Preacher's Punch: When 45-Year-Old George Foreman Reclai
+    - 2026-11-10-hist-e31f76   # A: A Turning Point for Fair Play: The Birth of the World Anti-D
+    - 2026-11-12-hist-4f230f   # A: The $500 Gamble: How Pudge Heffelfinger Became Football’s Fi
+    - 2026-11-14-hist-fa32a8   # A: On This Day in 2010: Sebastian Vettel wins first F1 title to
+    - 2026-11-16-hist-6ea114   # A: On This Day in 2005: Australia Ends 31-Year Wait to Qualify 
+    - 2026-11-20-hist-924465   # A: On This Day in 2022: Qatar Kicks Off First Middle East World
+    - 2026-11-22-hist-478ccb   # A: On This Day in 2013: Magnus Carlsen Dethrones Viswanathan An
+    - 2026-11-26-hist-9bf47d   # A: On This Day in 1917: How an Owner Feud Birthed the National 
+    - 2026-11-11-news-d82427   # B: Manchester United Pursue Mauricio Pochettino as Michael Carr
+    - 2026-11-21-news-14e91f   # B: Jiří Procházka and Navajo Stirling Make Weight Ahead of UFC 
+    - 2026-11-21-news-d01c57   # B: Kevin Vallejos Targets Title Shot Ahead of Aljamain Sterling
+    - 2026-11-09-news-17c236   # B: Brazil Arrive in Singapore to Face Japan and the Lions in Th
+    - 2026-11-13-news-da03de   # B: Ovechkin's Goal Drought Reaches 12 Games as Devils Beat Capi
+    - 2026-11-12-news-416d11   # B: Aleksandr Golovin and Nail Umyarov Sidelined for Russia’s No
+    - 2026-11-11-news-7ff971   # B: Formula 1 confirms Middle East season finale as Imola standb
+  # Standing rule (editor, 1 Dec 2026): global and Russian news leaves Google 14 days after publishing (stays on the
+  # site). Cambodian, Southeast Asian and Chinese stories, features and analysis stay indexed. Stories published
+  # before `from` are not touched by this rule (the editor decides on those separately).
+  old_news:
+    after_days: 14
+    regions: [global, russia]
+    from: "2026-12-01"
+  keep_indexed: []          # story ids the 14-day rule must never touch (e.g. an analysis piece)
   # Editor, 1 Dec 2026: kept on the site, but out of Google search (meta robots noindex,follow). Reversible: delete
   # a line and Google indexes the page again at its next crawl (usually days to a few weeks).
   noindex:

@@ -140,4 +140,8 @@ same colour or hook as the night before), the BANG logo stays. Vary the hook and
   (`seo.noindex_langs`: no-index, not in sitemaps or IndexNow, no hreflang to them), so search engines judge the
   English site. Reversible by emptying the list. A Spanish version is planned only after AdSense approval, with
   Spanish-specific story choices and a human check, not as bulk machine translation.
+- Single stories out of Google (`seo.noindex_articles`): 27 widely-available life stories, history pieces and
+  overtaken previews (editor, 1 Dec 2026). Standing rule `seo.old_news`: global and Russian news published from
+  1 Dec 2026 leaves Google 14 days after publishing; Cambodian, Southeast Asian and Chinese stories, features and
+  analysis stay indexed (`seo.keep_indexed` for exceptions). All stay on the site.
 

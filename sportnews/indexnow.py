@@ -47,7 +47,8 @@ def run(cfg: dict, articles: list[dict], now: datetime | None = None, post=_post
             continue
         stamp = a.get("republished_at") or a.get("published_at") or ""
         for lang in LANGS:
-            if not a.get(lang) or lang in ((cfg.get("seo") or {}).get("noindex_langs") or []):
+            from .site import article_noindex
+            if not a.get(lang) or lang in ((cfg.get("seo") or {}).get("noindex_langs") or []) or article_noindex(cfg, a):
                 continue
             url = f"{base}/{lang}/{a['slug']}"
             if sent.get(url) != stamp and url not in pending:

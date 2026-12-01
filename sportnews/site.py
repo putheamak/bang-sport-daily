@@ -359,11 +359,35 @@ def _css_ver() -> str:
     return hashlib.sha1((TEMPLATE_DIR / "site.css").read_bytes()).hexdigest()[:8]
 
 
+def article_noindex(cfg, a: dict, now=None) -> bool:
+    """A story kept on the site but out of Google (editor, 1 Dec 2026): listed in seo.noindex_articles, or global /
+    Russian news older than seo.old_news.after_days (published on or after old_news.from), unless in keep_indexed."""
+    from datetime import datetime, timedelta, timezone
+    seo = cfg.get("seo") or {}
+    if a.get("id") in (seo.get("noindex_articles") or []):
+        return True
+    rule = seo.get("old_news") or {}
+    if not rule or a.get("id") in (seo.get("keep_indexed") or []) or a.get("type") != "news":
+        return False
+    if a.get("region") not in (rule.get("regions") or []):
+        return False
+    try:
+        pub = datetime.fromisoformat(a.get("published_at") or "")
+    except ValueError:
+        return False
+    if pub.date().isoformat() < str(rule.get("from", "")):
+        return False
+    now = now or datetime.now(timezone.utc)
+    return now - pub > timedelta(days=int(rule.get("after_days", 14)))
+
+
 def _seo_noindex(cfg, path: str) -> bool:
-    """True for a page kept out of Google (seo.noindex in config.yaml), e.g. "zh/contact.html"."""
+    """True for a page kept out of Google (seo.* in config.yaml), e.g. "zh/contact.html" or a story's page."""
     lang, _, name = path.partition("/")
     seo = cfg.get("seo") or {}
-    return lang in (seo.get("noindex_langs") or []) or name.removesuffix(".html") in (seo.get("noindex") or {}).get(lang, [])
+    name = name.removesuffix(".html")
+    return (lang in (seo.get("noindex_langs") or []) or name in (seo.get("noindex") or {}).get(lang, [])
+            or name in cfg.get("_noindex_slugs", ()))
 
 
 def _page(cfg, lang, title, desc, body, alternates: dict[str, str], canonical: str, extra_head: str = "",
@@ -1036,6 +1060,8 @@ def build_site(cfg: dict) -> None:
     else:
         (DOCS / "ads.txt").unlink(missing_ok=True)
     all_articles = load_articles()
+    cfg["_noindex_slugs"] = {a["slug"] for a in all_articles if a.get("slug") and article_noindex(cfg, a)}
+    log.info("Stories kept out of Google: %d", len(cfg["_noindex_slugs"]))
     try:
         from .indexnow import run as indexnow
         indexnow(cfg, all_articles)                 # tell Bing about stories published in an earlier run
