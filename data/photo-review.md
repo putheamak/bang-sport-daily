@@ -4,6 +4,46 @@ Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
+## 📝 DRAFT · Sol Campbell Inducted Into Premier League Hall of Fame Following Peer Vote
+`2026-12-01-news-e08740` · 2026-12-01
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Sol_Campbell_%2854921202604%29_%28cropped%29.jpg/1280px-Sol_Campbell_%2854921202604%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**1. 🟢 OK** · cover<br>Caption: **Sol Campbell**<br>2025 · CC BY 4.0 · [source](https://commons.wikimedia.org/wiki/File:Sol_Campbell_(54921202604)_(cropped).jpg)<br>AI sees: _portrait of former footballer Sol Campbell_
+<br clear="left">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/6c/Patrick_Vieira_NYCFC_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+
+**2. 🟢 OK**<br>Caption: **Patrick Vieira**<br>2016 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Patrick_Vieira_NYCFC_(cropped).JPG)<br>AI sees: _Patrick Vieira smiling in a suit at a stadium_
+<br clear="left">
+
+---
+
+## 📝 DRAFT · China Beat South Korea 8-1 for Fourth Straight Mixed Team World Cup Win
+`2026-12-01-news-649263` · 2026-12-01
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Table_tennis_at_the_2018_Summer_Youth_Olympics_%E2%80%93_Men%27s_Singles_Gold_Medal_Match_068_%28cropped%29.jpg/1280px-Table_tennis_at_the_2018_Summer_Youth_Olympics_%E2%80%93_Men%27s_Singles_Gold_Medal_Match_068_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**1. 🟢 OK** · cover<br>Caption: **Wang Chuqin**<br>2018 · CC BY-SA 3.0 · [source](https://commons.wikimedia.org/wiki/File:Table_tennis_at_the_2018_Summer_Youth_Olympics_%E2%80%93_Men%27s_Singles_Gold_Medal_Match_068_(cropped).jpg)<br>AI sees: _Wang Chuqin playing table tennis in China kit_
+<br clear="left">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/16/Sun_Yingsha.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+
+**2. 🟢 OK**<br>Caption: **Sun Yingsha**<br>2024 · CC BY 3.0 · [source](https://commons.wikimedia.org/wiki/File:Sun_Yingsha.png)<br>AI sees: _Sun Yingsha in Chinese Olympic kit speaking into a microphone_
+<br clear="left">
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Wang_Manyu_ATTC2017_2.jpeg/1280px-Wang_Manyu_ATTC2017_2.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**3. 🟢 OK**<br>Caption: **Wang Manyu**<br>2017 · CC BY-SA 2.0 · [source](https://commons.wikimedia.org/wiki/File:Wang_Manyu_ATTC2017_2.jpeg)<br>AI sees: _Chinese table tennis player Wang Manyu competing_
+<br clear="left">
+
+<img src="../docs/photos/card-2026-12-01-news-649263.png" width="240" align="left" hspace="10">
+
+**4. 🟢 our score card**<br>Caption: **China 8 - 1 South Korea · ITTF Mixed Team World Cup 2026**<br>2026 · Own work
+<br clear="left">
+
+---
+
 ## 📝 DRAFT · Lorn Panha's K-1 Shot Leads a Big International Window for Kun Khmer
 `2026-12-01-news-2c3558` · 2026-12-01
 

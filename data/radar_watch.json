@@ -430,5 +430,113 @@
         "combat_rank": null
       }
     ]
+  },
+  {
+    "run_at": "2026-12-01T11:42:51+00:00",
+    "radar_updated": "2026-12-01T09:42:37+00:00",
+    "top": [
+      {
+        "key": "d5b47c8fad",
+        "title": "Musetti guides Italy past Alcaraz’s Spain to fourth straight Davis Cup win",
+        "lang": "en",
+        "sport": "tennis",
+        "outlets": 40,
+        "heat": 86.09
+      },
+      {
+        "key": "5fb08fecf9",
+        "title": "Dos Santos and Russell Named 2026 World Athletics Athletes of the Year",
+        "lang": "en",
+        "sport": "olympic",
+        "outlets": 23,
+        "heat": 52.86
+      },
+      {
+        "key": "701f6846f2",
+        "title": "South Africa’s Marco Jansen retires from IPL with immediate effect, cites mental well-being",
+        "lang": "en",
+        "sport": "cricket",
+        "outlets": 23,
+        "heat": 50.26
+      },
+      {
+        "key": "7e34caf646",
+        "title": "NBA names Miami as site of 2028 All-Star weekend for the first time since 1990",
+        "lang": "en",
+        "sport": "basketball",
+        "outlets": 18,
+        "heat": 44.9
+      },
+      {
+        "key": "0b11fc26be",
+        "title": "Malaysia Threatens Thomas And Uber Cup Boycott Over Major BWF Rule Change",
+        "lang": "en",
+        "sport": null,
+        "outlets": 17,
+        "heat": 37.95
+      }
+    ],
+    "combat": [
+      {
+        "key": "89b9b20d68",
+        "title": "Чумгалакова завоевала бронзу Финала Кубка мира по боксу",
+        "lang": "ru",
+        "sport": "combat",
+        "outlets": 7,
+        "heat": 18.53
+      },
+      {
+        "key": "ca2419cfa1",
+        "title": "Damian Pinas Receives Short-Notice Opponent for 335",
+        "lang": "en",
+        "sport": "combat",
+        "outlets": 6,
+        "heat": 16.66
+      },
+      {
+        "key": "d7cf385f4e",
+        "title": "Andrei Arlovski slams BKFC over unpaid purse, praises Dana White",
+        "lang": "en",
+        "sport": "combat",
+        "outlets": 6,
+        "heat": 14.77
+      },
+      {
+        "key": "fc48e31ab8",
+        "title": "Калужанин победил на чемпионате России по кикбоксингу",
+        "lang": "ru",
+        "sport": "combat",
+        "outlets": 4,
+        "heat": 11.59
+      },
+      {
+        "key": "cb6bb21a1d",
+        "title": "Anthony Smith targets UFC broadcast return after charges dismissed",
+        "lang": "en",
+        "sport": "combat",
+        "outlets": 4,
+        "heat": 10.15
+      }
+    ],
+    "picks": [
+      {
+        "id": "2026-12-01-news-e08740",
+        "type": "news",
+        "headline": "Sol Campbell Inducted Into Premier League Hall of Fame Following Peer Vote",
+        "region": "global",
+        "sport": "football",
+        "top_rank": null,
+        "combat_rank": null
+      },
+      {
+        "id": "2026-12-01-news-649263",
+        "type": "news",
+        "headline": "China Beat South Korea 8-1 for Fourth Straight Mixed Team World Cup Win",
+        "region": "china",
+        "sport": "Table tennis",
+        "top_rank": null,
+        "combat_rank": null
+      }
+    ]
   }
 ]
