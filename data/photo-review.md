@@ -1,8 +1,35 @@
 # Photo review — 2026-12-02
 
-Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look at: 0**
+Drafts and stories published in the last 3 days. **🔴 wrong: 1 · 🟠 to look at: 0**
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
+
+## 📝 DRAFT · Chinese Basketball Association Rejects Rumors of Team Rift Following FIBA Qualifying Slump
+`2026-12-02-news-f7a190` · 2026-12-02
+
+_No photos._
+
+---
+
+## 📝 DRAFT · Yuri Semin Names Maksim Glushenkov Best Player of RPL First Half
+`2026-12-02-news-d93822` · 2026-12-02
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/a9/1354872_sPICT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+
+**1. 🟢 OK** · cover<br>Caption: **Maksim Glushenkov**<br>2025 · CC BY-SA 3.0 · [source](https://commons.wikimedia.org/wiki/File:1354872_sPICT.jpg)<br>AI sees: _Maksim Glushenkov in a Zenit Saint Petersburg kit_
+<br clear="left">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/09/Yuri_Semin_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+
+**2. 🔴 WRONG**<br>Caption: **Yury Syomin**<br>Asked for: Yuri Semin → got page: Yury Syomin<br>2021 · CC BY-SA 3.0 · [source](https://commons.wikimedia.org/wiki/File:Yuri_Semin_2021.jpg)<br>AI sees: _Football manager Yuri Semin at a stadium_<br>Why: The photo clearly shows Russian football manager Yuri Semin, matching the caption and story.<br>⚑ asked for 'Yuri Semin' but the photo comes from the page 'Yury Syomin'
+<br clear="left">
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Spb_06-2017_img40_Krestovsky_Stadium_%28cropped%29.jpg/1280px-Spb_06-2017_img40_Krestovsky_Stadium_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**3. 🟢 OK**<br>Caption: **Krestovsky Stadium**<br>2017 · FAL · [source](https://commons.wikimedia.org/wiki/File:Spb_06-2017_img40_Krestovsky_Stadium_(cropped).jpg)<br>AI sees: _aerial view of Krestovsky Stadium in Saint Petersburg_
+<br clear="left">
+
+---
 
 ## 📝 DRAFT · South Korea Edges Singapore 8-6 to Take Top Spot at ITTF Mixed Team World Cup
 `2026-12-02-news-11bd57` · 2026-12-02

@@ -754,5 +754,113 @@
         "combat_rank": null
       }
     ]
+  },
+  {
+    "run_at": "2026-12-02T11:43:09+00:00",
+    "radar_updated": "2026-12-02T09:43:02+00:00",
+    "top": [
+      {
+        "key": "95a72e36bc",
+        "title": "Tinubu Hails Maria Wophill On Winning World Athletics Woman Of The Year Award",
+        "lang": "en",
+        "sport": "olympic",
+        "outlets": 17,
+        "heat": 37.86
+      },
+      {
+        "key": "e9288aeab0",
+        "title": "北京短池游泳世锦赛：中国队打破4×50米混合泳接力亚洲纪录晋级决赛",
+        "lang": "zh",
+        "sport": null,
+        "outlets": 17,
+        "heat": 37.6
+      },
+      {
+        "key": "bb41f3c699",
+        "title": "Brandon Thomas-Asante fires Frank Lampard's Coventry six points clear of Premier League drop as Ipswich winless run hits seven",
+        "lang": "en",
+        "sport": "football",
+        "outlets": 15,
+        "heat": 35.38
+      },
+      {
+        "key": "9c74a91b24",
+        "title": "Musetti beats Alcaraz in Davis Cup final doubles as Italy win fourth straight title",
+        "lang": "en",
+        "sport": "tennis",
+        "outlets": 15,
+        "heat": 33.82
+      },
+      {
+        "key": "73cd9d8cfd",
+        "title": "Marc Marquez to make surprise MotoGP return alongside Pedro Acosta at Valencia test",
+        "lang": "en",
+        "sport": "motorsport",
+        "outlets": 13,
+        "heat": 29.77
+      }
+    ],
+    "combat": [
+      {
+        "key": "7e88ca5f1f",
+        "title": "Japanese MMA fighter dies after suffering injuries from slam knockout in Rizin bout",
+        "lang": "en",
+        "sport": "combat",
+        "outlets": 7,
+        "heat": 17.22
+      },
+      {
+        "key": "27b009449c",
+        "title": "UFC Saudi Arabia Star Ian Machado Garry Torches UFC 336 Interim Title Fight",
+        "lang": "en",
+        "sport": "combat",
+        "outlets": 7,
+        "heat": 15.65
+      },
+      {
+        "key": "62d9b68019",
+        "title": "Ian Machado Garry hits back at Dana White for criticizing his performance against Islam Makhachev",
+        "lang": "en",
+        "sport": "combat",
+        "outlets": 6,
+        "heat": 14.0
+      },
+      {
+        "key": "d029e8e401",
+        "title": "Японский боец ММА умер в 35 лет в результате травм, полученных в поединке",
+        "lang": "ru",
+        "sport": "combat",
+        "outlets": 4,
+        "heat": 10.21
+      },
+      {
+        "key": "ff1ab57ef8",
+        "title": "UFC 335’s Alex Pereira reveals why he approached Josh Hokit after ugly mom trash talk — ‘I just want peace’",
+        "lang": "en",
+        "sport": "combat",
+        "outlets": 4,
+        "heat": 10.1
+      }
+    ],
+    "picks": [
+      {
+        "id": "2026-12-02-news-f7a190",
+        "type": "news",
+        "headline": "Chinese Basketball Association Rejects Rumors of Team Rift Following FIBA Qualifying Slump",
+        "region": "china",
+        "sport": "basketball",
+        "top_rank": null,
+        "combat_rank": null
+      },
+      {
+        "id": "2026-12-02-news-d93822",
+        "type": "news",
+        "headline": "Yuri Semin Names Maksim Glushenkov Best Player of RPL First Half",
+        "region": "russia",
+        "sport": "football",
+        "top_rank": null,
+        "combat_rank": null
+      }
+    ]
   }
 ]
