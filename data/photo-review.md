@@ -1,4 +1,4 @@
-# Photo review — 2026-12-02
+# Photo review — 2026-12-03
 
 Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look at: 0**
 
@@ -250,76 +250,6 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 <img src="../docs/photos/c/93c221dc0f5bc065-640.jpg" width="240" align="left" hspace="10">
 
 **2. 🟢 OK**<br>Caption: **Zhou Qi**<br>2017 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:ZhouQi2017.png)<br>AI sees: _Chinese basketball player Zhou Qi_
-<br clear="left">
-
----
-
-## ✅ live · Baisangur Susurkaev Out of UFC 335 Fight With Damian Pinas After Breaking Foot
-`2026-11-29-news-f7e5e6` · 2026-11-29
-
-<img src="../docs/photos/c/ce383b737675d5e4-640.jpg" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **T-Mobile Arena**<br>2016 · CC BY-SA 2.0 · [source](https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg)<br>AI sees: _exterior of T-Mobile Arena in Las Vegas_
-<br clear="left">
-
-<img src="../docs/photos/c/7f6f9ef5b60d446c-640.jpg" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **Dana White**<br>2025 · CC BY 4.0 · [source](https://commons.wikimedia.org/wiki/File:Ilham_Aliyev_received_Dana_White,_June_2025_(3x4_cropped_and_rotated_on_White).jpg)<br>AI sees: _Dana White smiling in a black jacket_<br>⚑ file looks like a non-sport scene (received)
-<br clear="left">
-
----
-
-## ✅ live · Spurs Overturn 20-Point Deficit to Beat Lakers 99-96 and Reach NBA Cup Quarter-Finals
-`2026-11-29-news-d42b7a` · 2026-11-29
-
-<img src="../docs/photos/c/8fe9da1d5712abd4-640.jpg" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **Victor Wembanyama of the San Antonio Spurs**<br>2024 · CC BY 4.0 · [source](https://commons.wikimedia.org/wiki/File:Victor_Wembanyama_San_Antonio_Spurs_2024.jpg)
-<br clear="left">
-
-<img src="../docs/photos/c/18205e7d55238e64.jpg" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **Luka Dončić of the Los Angeles Lakers**<br>2026 · Public domain · [source](https://commons.wikimedia.org/wiki/File:Luka_Don%C4%8Di%C4%87_and_Marines,_2026_(cropped).jpg)
-<br clear="left">
-
-<img src="../docs/photos/card-2026-11-29-news-d42b7a.png" width="240" align="left" hspace="10">
-
-**3. 🟢 our score card**<br>Caption: **San Antonio Spurs 99 - 96 Los Angeles Lakers · NBA Cup**<br>2026 · Own work
-<br clear="left">
-
----
-
-## ✅ live · Diana Shnaider Names Wins Over Pegula, Sabalenka and Chwalinska as Highlights of Her 2026 Season
-`2026-11-29-news-d41980` · 2026-11-29
-
-<img src="../docs/photos/c/f0192ab80d19db62-640.jpg" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **Diana Shnaider**<br>2023 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Diana_Shnaider_(2023_US_Open)_05_(cropped).jpg)<br>AI sees: _Diana Shnaider playing tennis_
-<br clear="left">
-
-<img src="../docs/photos/c/acc5ba0d947fa67d-640.jpg" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **Jessica Pegula**<br>2025 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Jessica_Pegula_(2025_DC_Open)_01_(cropped).jpg)<br>AI sees: _Jessica Pegula in tennis attire wearing a white visor_
-<br clear="left">
-
-<img src="../docs/photos/c/2c1c5f4082d4dc39-640.jpg" width="240" align="left" hspace="10">
-
-**3. 🟢 OK**<br>Caption: **Aryna Sabalenka**<br>2026 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Aryna_Sabalenka_Miami_Open_Final.jpg)<br>AI sees: _tennis player Aryna Sabalenka sitting courtside in a pink top_
-<br clear="left">
-
----
-
-## ✅ live · Agit Kabayel Keeps WBC Heavyweight Title as Injured Hysa's Corner Throws in the Towel
-`2026-11-29-news-017517` · 2026-11-29
-
-<img src="../docs/photos/c/6675ed3ac5f7d75b-640.jpg" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **Merkur Spiel-Arena**<br>2021 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Merkur-Spiel-Arena.jpg)<br>AI sees: _aerial view of the Merkur Spiel-Arena stadium_
-<br clear="left">
-
-<img src="../docs/photos/card-2026-11-29-news-017517.png" width="240" align="left" hspace="10">
-
-**2. 🟢 our score card**<br>Caption: **Agit Kabayel def. Nelson Hysa · TKO (corner stoppage) · Round 2 · 2:42 · Queensberry: Kabayel vs Hysa**<br>2026 · Own work
 <br clear="left">
 
 ---
