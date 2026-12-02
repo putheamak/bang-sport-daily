@@ -1,4 +1,4 @@
-# China Turns Away From 'Gold Medals Above All' and Sets 2029 Deadline to Rebuild Football, Basketball and Volleyball
+# China Drops 'Gold Medals Above All', Sets 2029 Deadline to Rebuild Football, Basketball and Volleyball
 
 *A State Council-approved directive opens elite sport to universities, clubs and private money, tightens control of transfers and wages, and targets match-fixing and toxic fan culture.*
 
