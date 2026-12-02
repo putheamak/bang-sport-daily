@@ -59,12 +59,16 @@ def article_region(a: dict) -> str:
     return classify(" ".join([en.get("headline", ""), en.get("subheadline", ""), " ".join(a.get("tags") or [])]))
 
 
-def counts(articles: list[dict], today: str, days: int = 7) -> dict:
-    """Stories per region in the last `days` days (published + drafts waiting; rejected ones don't count)."""
-    start = (Date.fromisoformat(today) - timedelta(days=days - 1)).isoformat()
+def counts(articles: list[dict], today: str, days: int = 7, since: str = "", news_only: bool = False) -> dict:
+    """Stories per region in the last `days` days (published + drafts waiting; rejected ones don't count).
+    `since`: ignore stories before this date (editor, 2 Dec 2026: the new quota starts clean, stories written under
+    the old 45% global quota must not make global look 'over quota'). `news_only`: features have their own plan."""
+    start = max((Date.fromisoformat(today) - timedelta(days=days - 1)).isoformat(), since or "")
     c = {k: 0 for k in DEFAULT_TARGETS}
     for a in articles:
         if a.get("status") == "rejected" or str(a.get("date", "")) < start:
+            continue
+        if news_only and a.get("type") != "news":
             continue
         c[article_region(a)] += 1
     return c
@@ -78,16 +82,23 @@ def deficits(cfg: dict, c: dict, extra: int = 1) -> list[tuple[str, float]]:
 
 
 def pick_balanced(cfg: dict, items: list[dict], n: int, c: dict, max_per_sport: int = 1,
-                  min_share: float = 0.6) -> list[dict]:
+                  min_share: float = 0.6, today: dict | None = None) -> list[dict]:
     """Choose n news items, each time from the region furthest behind its target that has a good candidate.
     'Good' = score at least `min_share` (60%) of the best score available (quality first)."""
     c = dict(c)
     pool = sorted(items, key=lambda x: -x["score"])
     for it in pool:
         it.setdefault("region", classify(f"{it.get('title', '')} {it.get('summary', '')}", it.get("lang", "en")))
+    # editor, 2 Dec 2026: a region with a 0% quota is never written (no fallback), and a daily cap per region
+    # (daily_region_cap, e.g. china: 1) stops one region filling every slot when the others are thin
+    t = targets(cfg)
+    caps = dict((cfg.get("regions") or {}).get("daily_cap") or {})
+    used = dict(today or {})
+    pool = [i for i in pool if t.get(i["region"], 0) > 0]
     picked, per_sport = [], {}
     while len(picked) < n:
-        avail = [i for i in pool if i not in picked and per_sport.get(i.get("sport") or "other", 0) < max_per_sport]
+        avail = [i for i in pool if i not in picked and per_sport.get(i.get("sport") or "other", 0) < max_per_sport
+                 and (i["region"] not in caps or used.get(i["region"], 0) < caps[i["region"]])]
         if not avail:
             break
         bar = avail[0]["score"] * min_share
@@ -101,25 +112,31 @@ def pick_balanced(cfg: dict, items: list[dict], n: int, c: dict, max_per_sport: 
         picked.append(choice)
         per_sport[choice.get("sport") or "other"] = per_sport.get(choice.get("sport") or "other", 0) + 1
         c[choice["region"]] = c.get(choice["region"], 0) + 1
+        used[choice["region"]] = used.get(choice["region"], 0) + 1
     return picked
 
 
 ASIA = ("cambodia", "sea", "china")
 
 
-def ensure_asia(items: list[dict], picked: list[dict], n: int, min_asia: int = 1, share: float = 0.3) -> list[dict]:
+def ensure_asia(items: list[dict], picked: list[dict], n: int, min_asia: int = 1, share: float = 0.3,
+                today: dict | None = None, caps: dict | None = None) -> list[dict]:
     """Editor's rule (13 Nov 2026): every day at least `min_asia` of the n news stories come from Asia
     (Cambodia, Southeast Asia or China), as long as a confirmed Asian story is at least `share` (30%) as strong as the
     day's best. Asian stories have fewer English outlets, so the bar is lower than for the normal balance."""
     if min_asia <= 0 or not picked:
         return picked
     head, tail = list(picked[:n]), list(picked[n:])
-    have = sum(1 for i in head if i.get("region") in ASIA)
+    # 2 Dec 2026: once a DAY, not once a run (3 runs a day each forced an Asian story, mostly Chinese)
+    have = sum(1 for i in head if i.get("region") in ASIA) + sum((today or {}).get(r, 0) for r in ASIA)
+    caps = caps or {}
     if have >= min_asia:
         return picked
     best = max(i.get("score", 0) for i in items) if items else 0
     pool = [i for i in sorted(items, key=lambda x: -x.get("score", 0))
-            if i.get("region") in ASIA and i not in head and i.get("score", 0) >= best * share]
+            if i.get("region") in ASIA and i not in head and i.get("score", 0) >= best * share
+            and (i.get("region") not in caps or (today or {}).get(i["region"], 0)
+                 + sum(1 for h in head if h.get("region") == i["region"]) < caps[i["region"]])]
     for cand in pool:
         if have >= min_asia:
             break

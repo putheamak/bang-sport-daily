@@ -1841,3 +1841,31 @@ def test_ai_repeat_filter_keeps_all_when_check_fails(monkeypatch):
     arts = [{"id": "a1", "type": "news", "date": "2026-12-01", "en": {"headline": "X"}}]
     picked = [{"title": "A"}, {"title": "B"}]
     assert pipeline.ai_repeat_filter({}, picked, arts, "2026-12-01") == picked
+
+
+def test_pick_balanced_skips_zero_quota_and_caps_china():
+    """Editor, 2 Dec 2026: Russia at 0% is never written; at most 1 Chinese news story a day; US/EU gets its turn."""
+    from sportnews import regions
+    cfg = {"regions": {"global": 30, "china": 20, "russia": 0, "sea": 30, "cambodia": 20, "daily_cap": {"china": 1}}}
+    items = [
+        {"title": "CBA denies rift", "region": "china", "sport": "basketball", "score": 9},
+        {"title": "China swimming record", "region": "china", "sport": "swimming", "score": 8},
+        {"title": "Semin names best RPL player", "region": "russia", "sport": "football", "score": 8.5},
+        {"title": "Coventry go six points clear", "region": "global", "sport": "football", "score": 8},
+    ]
+    zero = {k: 0 for k in ("global", "china", "russia", "sea", "cambodia")}
+    got = [i["title"] for i in regions.pick_balanced(cfg, items, 3, dict(zero), today={"china": 0})]
+    assert "Semin names best RPL player" not in got
+    assert sum(1 for t in got if t.startswith(("CBA", "China"))) == 1
+    assert "Coventry go six points clear" in got
+    got = [i["title"] for i in regions.pick_balanced(cfg, items, 3, dict(zero), today={"china": 1})]
+    assert not any(t.startswith(("CBA", "China")) for t in got)
+
+
+def test_ensure_asia_is_once_a_day():
+    from sportnews import regions
+    items = [{"title": "Global A", "region": "global", "score": 9}, {"title": "China B", "region": "china", "score": 8}]
+    picked = [items[0]]
+    assert regions.ensure_asia(items, picked, 1, 1, 0.3, today={"sea": 1})[0]["title"] == "Global A"
+    assert regions.ensure_asia(items, picked, 1, 1, 0.3, today={})[0]["title"] == "China B"
+    assert regions.ensure_asia(items, picked, 1, 1, 0.3, today={"china": 1}, caps={"china": 1})[0]["title"] == "Global A"

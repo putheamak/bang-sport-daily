@@ -53,6 +53,8 @@ same colour or hook as the night before), the BANG logo stays. Vary the hook and
    short AI check of all candidates before any draft is paid for (`pipeline.ai_repeat_filter`). If a repeat is still
    written, news writing PAUSES for the rest of that run (log line "PAUSED") and Claude tells the editor.
    Regional quota (same day): Global 30, Southeast Asia 30, China 20, Cambodia 20, Russia 0.
+   Since 2 Dec 2026: the quota is counted from 2 Dec (news only), a 0% region is never written, at most 1 Chinese
+   news story a day (`regions.daily_cap`), and the "at least 1 Asian story" rule applies once a day, not once a run.
 3. Never delete stories, photos, feeds or settings the editor made without being asked. Reject instead of delete.
 4. Report problems honestly, including your own mistakes. Never claim a check passed if you did not run it.
 

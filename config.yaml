@@ -172,6 +172,8 @@ regions:                # editor's quota, 1 Dec 2026
   sea: 30          # Southeast Asia (Thailand, Vietnam, Indonesia, Malaysia, Philippines, Singapore, ...)
   cambodia: 20     # Cambodian clubs, athletes and events, often in an Asian / ASEAN context
   window_days: 7
+  counted_from: "2026-12-02"   # editor, 2 Dec 2026: the new quota starts clean (old 45%-global stories don't count)
+  daily_cap: {china: 1}         # editor, 2 Dec 2026: "so many Chinese many days" - at most 1 Chinese news story a day
 
 # ---------- News sources (free RSS) ----------
 # These feeds are used as SOURCES OF FACTS only. The AI writes original stories and credits them.

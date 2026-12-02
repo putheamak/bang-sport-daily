@@ -381,15 +381,18 @@ def run_daily(publish_now: bool | None = None, once: bool = False) -> list[dict]
             n_left = min(n_left, max(0, budget - sum(1 for a in new if a.get("model") != "editor")))
         items = [i for i in items if i["title"] not in done_titles]
         from .regions import counts, pick_balanced
-        bal = counts(load_articles() + new, date, (cfg.get("regions") or {}).get("window_days", 7))
+        rcfg = cfg.get("regions") or {}
+        bal = counts(load_articles() + new, date, rcfg.get("window_days", 7), rcfg.get("counted_from", ""), news_only=True)
+        today_news = counts(load_articles() + new, date, 1, news_only=True)       # for the daily cap per region
         items = drop_previews_and_repeats(items, load_articles() + new, date)
         if n_left:
             from .corroborate import confirm
             items = confirm(items, cfg)            # 2+ independent outlets, no politics: before any AI is spent
         spare = (cfg.get("corroborate") or {}).get("spare_attempts", 2)
-        picked = pick_balanced(cfg, items, n_left + spare, bal, plan.get("max_per_sport", 1)) if n_left else []
+        picked = pick_balanced(cfg, items, n_left + spare, bal, plan.get("max_per_sport", 1), today=today_news) if n_left else []
         from .regions import ensure_asia
-        picked = ensure_asia(items, picked, n_left, plan.get("min_asia_news", 1), plan.get("asia_min_share", 0.3))
+        picked = ensure_asia(items, picked, n_left, plan.get("min_asia_news", 1), plan.get("asia_min_share", 0.3),
+                             today=today_news, caps=rcfg.get("daily_cap"))
         picked = ai_repeat_filter(cfg, picked, load_articles() + new, date)
         from .standards import auto_reject_reasons
         good = 0
