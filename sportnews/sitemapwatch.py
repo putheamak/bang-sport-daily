@@ -48,9 +48,7 @@ def check(now: datetime | None = None, send=_telegram) -> dict:
     st = read_json(state_file, {})
     prev = set(st.get("urls") or [])
     if not prev:                                   # first run: remember, nothing to compare
-        if (len(removed) >= BIG_REMOVED or len(added) >= BIG_ADDED) and not out["alert"] and live:
-        return out          # no Telegram in this workflow: keep the old list, so a run that can send it alerts
-    write_json(state_file, {"urls": sorted(cur), "checked": now.isoformat(timespec="seconds")})
+        write_json(state_file, {"urls": sorted(cur), "checked": now.isoformat(timespec="seconds")})
         return {"added": 0, "removed": 0, "total": len(cur), "alert": False}
     added, removed = cur - prev, prev - cur
     out = {"added": len(added), "removed": len(removed), "total": len(cur), "alert": False}
@@ -73,6 +71,8 @@ def check(now: datetime | None = None, send=_telegram) -> dict:
         except Exception as e:  # noqa: BLE001
             log.warning("Sitemap alert not sent: %s", str(e)[:200])
         log.warning("Sitemap changed a lot: %s", msg.splitlines()[0])
+        if not out["alert"] and live:
+            return out      # no Telegram in this workflow: keep the old list, so a run that can send it alerts
     write_json(state_file, {"urls": sorted(cur), "checked": now.isoformat(timespec="seconds"),
                             "last_change": {"added": len(added), "removed": len(removed)} if (added or removed)
                             else st.get("last_change")})
