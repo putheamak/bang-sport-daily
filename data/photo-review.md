@@ -4,6 +4,36 @@ Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
+## 📝 DRAFT · China Sets 2029 Target to Overhaul Football, Basketball and Volleyball
+`2026-12-02-news-c28a00` · 2026-12-02
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/General_Administration_of_Sport_of_China_%2820221028162400%29.jpg/1280px-General_Administration_of_Sport_of_China_%2820221028162400%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**1. 🟢 OK** · cover<br>Caption: **General Administration of Sport of China**<br>2022 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:General_Administration_of_Sport_of_China_(20221028162400).jpg)<br>AI sees: _Headquarters of the General Administration of Sport of China in Beijing_
+<br clear="left">
+
+---
+
+## 📝 DRAFT · South Korea Edges Singapore 8-6 to Take Top Spot at ITTF Mixed Team World Cup
+`2026-12-02-news-11bd57` · 2026-12-02
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/3d/%EC%9E%84%EC%A2%85%ED%9B%88_%EC%84%A0%EC%88%98.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+
+**1. 🟢 OK** · cover<br>Caption: **Lim Jong-hoon**<br>2023 · CC BY 3.0 · [source](https://commons.wikimedia.org/wiki/File:%EC%9E%84%EC%A2%85%ED%9B%88_%EC%84%A0%EC%88%98.jpg)<br>AI sees: _South Korean table tennis player Lim Jong-hoon_
+<br clear="left">
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/%E9%9B%AA%E5%B1%B1%E4%B8%8B%E7%9A%84%E6%88%90%E9%83%BD%E5%B8%82%E5%A4%A9%E9%99%85%E7%BA%BF_Chengdu_skyline_with_snow_capped_mountains.jpg/1280px-%E9%9B%AA%E5%B1%B1%E4%B8%8B%E7%9A%84%E6%88%90%E9%83%BD%E5%B8%82%E5%A4%A9%E9%99%85%E7%BA%BF_Chengdu_skyline_with_snow_capped_mountains.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**2. 🟢 OK**<br>Caption: **Chengdu**<br>2021 · CC BY 3.0 · [source](https://commons.wikimedia.org/wiki/File:%E9%9B%AA%E5%B1%B1%E4%B8%8B%E7%9A%84%E6%88%90%E9%83%BD%E5%B8%82%E5%A4%A9%E9%99%85%E7%BA%BF_Chengdu_skyline_with_snow_capped_mountains.jpg)<br>AI sees: _Chengdu skyline with Tianfu Panda Tower and distant mountains_
+<br clear="left">
+
+<img src="../docs/photos/card-2026-12-02-news-11bd57.png" width="240" align="left" hspace="10">
+
+**3. 🟢 our score card**<br>Caption: **South Korea 8 - 6 Singapore · ITTF Mixed Team World Cup 2026**<br>2026 · Own work
+<br clear="left">
+
+---
+
 ## 📝 DRAFT · Lorn Panha's K-1 Shot Leads a Big International Window for Kun Khmer
 `2026-12-01-news-2c3558` · 2026-12-01
 
