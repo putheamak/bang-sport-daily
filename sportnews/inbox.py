@@ -187,6 +187,18 @@ def _add_translations(cfg: dict, meta: dict, body: str) -> dict | None:
 
 
 def _apply_details(a: dict, meta: dict) -> None:
+    if meta.get("photos"):     # 2 Dec 2026: a fix can add photos too (appended, same checks; no duplicates)
+        from .images import resolve_entry
+        have = {i.get("page") for i in a.get("images") or []}
+        for e in meta["photos"]:
+            try:
+                im = resolve_entry(e) if isinstance(e, dict) else None
+            except Exception as ex:  # noqa: BLE001
+                log.warning("Photo %s skipped: %s", e, str(ex)[:200])
+                continue
+            if im and im.get("page") not in have:
+                a.setdefault("images", []).append(im)
+                have.add(im.get("page"))
     if isinstance(meta.get("match"), dict):          # add a result card to an existing story
         from .images import ensure_match_card
         a["match"] = meta["match"]
