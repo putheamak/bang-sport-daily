@@ -1,63 +1,8 @@
 # Photo review — 2026-12-02
 
-Drafts and stories published in the last 3 days. **🔴 wrong: 1 · 🟠 to look at: 0**
+Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look at: 0**
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
-
-## 📝 DRAFT · Chinese Basketball Association Denies 'Team Rift' Rumours After Back-to-Back World Cup Qualifier Defeats
-`2026-12-02-news-f7a190` · 2026-12-02
-
-<img src="../docs/photos/card-2026-12-02-news-f7a190.png" width="240" align="left" hspace="10">
-
-**1. 🟢 our score card** · cover<br>Caption: **Lebanon 101 - 100 China · FIBA Basketball World Cup 2027 Asian Qualifiers, Group F**<br>2026 · Own work
-<br clear="left">
-
-<img src="https://upload.wikimedia.org/wikipedia/commons/8/83/ZhouQi2017.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **Zhou Qi, who had 21 points, 15 rebounds and four blocks against Lebanon**<br>2017 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:ZhouQi2017.png)<br>AI sees: _Chinese basketball player Zhou Qi_
-<br clear="left">
-
----
-
-## 📝 DRAFT · Yuri Semin Names Maksim Glushenkov Best Player of RPL First Half
-`2026-12-02-news-d93822` · 2026-12-02
-
-<img src="https://upload.wikimedia.org/wikipedia/commons/a/a9/1354872_sPICT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **Maksim Glushenkov**<br>2025 · CC BY-SA 3.0 · [source](https://commons.wikimedia.org/wiki/File:1354872_sPICT.jpg)<br>AI sees: _Maksim Glushenkov in a Zenit Saint Petersburg kit_
-<br clear="left">
-
-<img src="https://upload.wikimedia.org/wikipedia/commons/0/09/Yuri_Semin_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
-
-**2. 🔴 WRONG**<br>Caption: **Yury Syomin**<br>Asked for: Yuri Semin → got page: Yury Syomin<br>2021 · CC BY-SA 3.0 · [source](https://commons.wikimedia.org/wiki/File:Yuri_Semin_2021.jpg)<br>AI sees: _Football manager Yuri Semin at a stadium_<br>Why: The photo clearly shows Russian football manager Yuri Semin, matching the caption and story.<br>⚑ asked for 'Yuri Semin' but the photo comes from the page 'Yury Syomin'
-<br clear="left">
-
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Spb_06-2017_img40_Krestovsky_Stadium_%28cropped%29.jpg/1280px-Spb_06-2017_img40_Krestovsky_Stadium_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
-
-**3. 🟢 OK**<br>Caption: **Krestovsky Stadium**<br>2017 · FAL · [source](https://commons.wikimedia.org/wiki/File:Spb_06-2017_img40_Krestovsky_Stadium_(cropped).jpg)<br>AI sees: _aerial view of Krestovsky Stadium in Saint Petersburg_
-<br clear="left">
-
----
-
-## 📝 DRAFT · South Korea Edges Singapore 8-6 to Take Top Spot at ITTF Mixed Team World Cup
-`2026-12-02-news-11bd57` · 2026-12-02
-
-<img src="https://upload.wikimedia.org/wikipedia/commons/3/3d/%EC%9E%84%EC%A2%85%ED%9B%88_%EC%84%A0%EC%88%98.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **Lim Jong-hoon**<br>2023 · CC BY 3.0 · [source](https://commons.wikimedia.org/wiki/File:%EC%9E%84%EC%A2%85%ED%9B%88_%EC%84%A0%EC%88%98.jpg)<br>AI sees: _South Korean table tennis player Lim Jong-hoon_
-<br clear="left">
-
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/%E9%9B%AA%E5%B1%B1%E4%B8%8B%E7%9A%84%E6%88%90%E9%83%BD%E5%B8%82%E5%A4%A9%E9%99%85%E7%BA%BF_Chengdu_skyline_with_snow_capped_mountains.jpg/1280px-%E9%9B%AA%E5%B1%B1%E4%B8%8B%E7%9A%84%E6%88%90%E9%83%BD%E5%B8%82%E5%A4%A9%E9%99%85%E7%BA%BF_Chengdu_skyline_with_snow_capped_mountains.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **Chengdu**<br>2021 · CC BY 3.0 · [source](https://commons.wikimedia.org/wiki/File:%E9%9B%AA%E5%B1%B1%E4%B8%8B%E7%9A%84%E6%88%90%E9%83%BD%E5%B8%82%E5%A4%A9%E9%99%85%E7%BA%BF_Chengdu_skyline_with_snow_capped_mountains.jpg)<br>AI sees: _Chengdu skyline with Tianfu Panda Tower and distant mountains_
-<br clear="left">
-
-<img src="../docs/photos/card-2026-12-02-news-11bd57.png" width="240" align="left" hspace="10">
-
-**3. 🟢 our score card**<br>Caption: **South Korea 8 - 6 Singapore · ITTF Mixed Team World Cup 2026**<br>2026 · Own work
-<br clear="left">
-
----
 
 ## 📝 DRAFT · Lorn Panha's K-1 Shot Leads a Big International Window for Kun Khmer
 `2026-12-01-news-2c3558` · 2026-12-01
