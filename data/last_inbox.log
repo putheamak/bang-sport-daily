@@ -1,9 +1,13 @@
-2026-12-02 09:31:26,655 INFO Updating story 2026-12-02-news-c28a00 from inbox
-2026-12-02 09:31:26,655 INFO Adapting to zh ...
-2026-12-02 09:31:27,319 INFO Gemini models available: 26 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
-2026-12-02 09:31:55,502 INFO Exported 2 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-02
-2026-12-02 09:31:56,617 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
-2026-12-02 09:31:56,710 INFO Stories kept out of Google: 27
-2026-12-02 09:32:00,739 INFO Website built: 125 published stories, 423 pages
-2026-12-02 09:32:00,739 INFO Imported 1 editor's article(s): 2026-12-02-news-c28a00
-2026-12-02 09:32:00,742 INFO Gemini today (2026-12-02, Pacific): gemini-3.8-flash 16 ok / 0 failed (24,692 in / 31,397 out tokens) · estimated cost if billed: US$0.136
+2026-12-02 11:55:16,791 INFO Updating story 2026-12-02-news-f7a190 from inbox
+2026-12-02 11:55:16,792 INFO Adapting to zh ...
+2026-12-02 11:55:17,474 INFO Gemini models available: 26 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
+2026-12-02 11:55:43,757 INFO Photo check ZhouQi2017.png (Wikimedia Commons, 1125x2001): OK, licence 'CC BY-SA 4.0'
+2026-12-02 11:55:44,007 WARNING No free-licence lead photo for Wikipedia article 'Guo Shiqiang'
+2026-12-02 11:55:44,317 WARNING No free-licence lead photo for Wikipedia article 'Li Hongquan'
+2026-12-02 11:55:52,425 INFO Photo check 2026-12-02-news-f7a190 #1 'Zhou Qi, who had 21 points, 15 rebounds ': OK
+2026-12-02 11:55:52,763 INFO Exported 4 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-02
+2026-12-02 11:55:54,009 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
+2026-12-02 11:55:54,099 INFO Stories kept out of Google: 27
+2026-12-02 11:55:58,002 INFO Website built: 126 published stories, 425 pages
+2026-12-02 11:55:58,003 INFO Imported 1 editor's article(s): 2026-12-02-news-f7a190
+2026-12-02 11:55:58,005 INFO Gemini today (2026-12-02, Pacific): gemini-3.8-flash 26 ok / 0 failed (41,601 in / 49,260 out tokens) · estimated cost if billed: US$0.216

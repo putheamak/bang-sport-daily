@@ -4,10 +4,13 @@ Drafts and stories published in the last 3 days. **🔴 wrong: 1 · 🟠 to look
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
-## 📝 DRAFT · Chinese Basketball Association Rejects Rumors of Team Rift Following FIBA Qualifying Slump
+## 📝 DRAFT · Chinese Basketball Association Denies 'Team Rift' Rumours After Back-to-Back World Cup Qualifier Defeats
 `2026-12-02-news-f7a190` · 2026-12-02
 
-_No photos._
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/83/ZhouQi2017.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+
+**1. 🟢 OK** · cover<br>Caption: **Zhou Qi, who had 21 points, 15 rebounds and four blocks against Lebanon**<br>2017 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:ZhouQi2017.png)<br>AI sees: _Chinese basketball player Zhou Qi_
+<br clear="left">
 
 ---
 
