@@ -7,9 +7,14 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 ## 📝 DRAFT · Chinese Basketball Association Denies 'Team Rift' Rumours After Back-to-Back World Cup Qualifier Defeats
 `2026-12-02-news-f7a190` · 2026-12-02
 
+<img src="../docs/photos/card-2026-12-02-news-f7a190.png" width="240" align="left" hspace="10">
+
+**1. 🟢 our score card** · cover<br>Caption: **Lebanon 101 - 100 China · FIBA Basketball World Cup 2027 Asian Qualifiers, Group F**<br>2026 · Own work
+<br clear="left">
+
 <img src="https://upload.wikimedia.org/wikipedia/commons/8/83/ZhouQi2017.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
 
-**1. 🟢 OK** · cover<br>Caption: **Zhou Qi, who had 21 points, 15 rebounds and four blocks against Lebanon**<br>2017 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:ZhouQi2017.png)<br>AI sees: _Chinese basketball player Zhou Qi_
+**2. 🟢 OK**<br>Caption: **Zhou Qi, who had 21 points, 15 rebounds and four blocks against Lebanon**<br>2017 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:ZhouQi2017.png)<br>AI sees: _Chinese basketball player Zhou Qi_
 <br clear="left">
 
 ---

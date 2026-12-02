@@ -1,13 +1,15 @@
-2026-12-02 11:57:28,434 INFO Updating story 2026-12-02-news-f7a190 from inbox
-2026-12-02 11:57:28,434 INFO Adapting to zh ...
-2026-12-02 11:57:29,125 INFO Gemini models available: 26 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
-2026-12-02 11:57:57,312 INFO Photo check ZhouQi2017.png (Wikimedia Commons, 1125x2001): OK, licence 'CC BY-SA 4.0'
-2026-12-02 11:57:57,629 WARNING No free-licence lead photo for Wikipedia article 'Nouhad Nawfal Sports Complex'
-2026-12-02 11:57:57,901 WARNING No free-licence lead photo for Wikipedia article 'Zhao Jiwei'
-2026-12-02 11:57:58,182 WARNING No free-licence lead photo for Wikipedia article 'Hu Jinqiu'
-2026-12-02 11:57:58,582 INFO Exported 4 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-02
-2026-12-02 11:57:59,816 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
-2026-12-02 11:57:59,912 INFO Stories kept out of Google: 27
-2026-12-02 11:58:03,922 INFO Website built: 126 published stories, 425 pages
-2026-12-02 11:58:03,922 INFO Imported 1 editor's article(s): 2026-12-02-news-f7a190
-2026-12-02 11:58:03,924 INFO Gemini today (2026-12-02, Pacific): gemini-3.8-flash 27 ok / 0 failed (42,824 in / 52,056 out tokens) · estimated cost if billed: US$0.227
+2026-12-02 11:59:32,734 INFO Updating story 2026-12-02-news-f7a190 from inbox
+2026-12-02 11:59:32,734 INFO Adapting to zh ...
+2026-12-02 11:59:33,306 INFO Gemini models available: 26 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
+2026-12-02 12:00:01,551 INFO Photo check ZhouQi2017.png (Wikimedia Commons, 1125x2001): OK, licence 'CC BY-SA 4.0'
+2026-12-02 12:00:01,954 WARNING No free-licence lead photo for Wikipedia article 'Nouhad Nawfal Sports Complex'
+2026-12-02 12:00:02,340 WARNING No free-licence lead photo for Wikipedia article 'Zhao Jiwei'
+2026-12-02 12:00:02,671 WARNING No free-licence lead photo for Wikipedia article 'Hu Jinqiu'
+2026-12-02 12:00:02,722 INFO Match card added to 2026-12-02-news-f7a190
+2026-12-02 12:00:02,770 INFO Cover photo of 2026-12-02-news-f7a190 changed: another story already uses that picture
+2026-12-02 12:00:03,015 INFO Exported 4 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-02
+2026-12-02 12:00:03,788 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
+2026-12-02 12:00:03,895 INFO Stories kept out of Google: 27
+2026-12-02 12:00:06,654 INFO Website built: 126 published stories, 425 pages
+2026-12-02 12:00:06,654 INFO Imported 1 editor's article(s): 2026-12-02-news-f7a190
+2026-12-02 12:00:06,656 INFO Gemini today (2026-12-02, Pacific): gemini-3.8-flash 28 ok / 0 failed (44,047 in / 54,918 out tokens) · estimated cost if billed: US$0.239
