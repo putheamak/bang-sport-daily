@@ -37,16 +37,6 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 **2. 🟢 OK**<br>Caption: **Nobuyuki Sakakibara**<br>2019 · CC BY 3.0 · [source](https://commons.wikimedia.org/wiki/File:%E6%A6%8A%E5%8E%9F%E4%BF%A1%E8%A1%8C_Nobuyuki_Sakakibara_Rizin14%EF%BC%882019.01.02%EF%BC%89.png)<br>AI sees: _Nobuyuki Sakakibara speaking at a Rizin press conference_
 <br clear="left">
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/%E5%B9%B3%E6%9C%AC%E8%93%AE_%E8%B6%85RIZIN3.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
-
-**3. 🟢 OK**<br>Caption: **Ren Hiramoto**<br>2024 · CC BY 4.0 · [source](https://commons.wikimedia.org/wiki/File:%E5%B9%B3%E6%9C%AC%E8%93%AE_%E8%B6%85RIZIN3.png)<br>AI sees: _Ren Hiramoto celebrating in the ring after winning a Rizin championship_
-<br clear="left">
-
-<img src="../docs/photos/card-2026-12-02-news-3b6319.png" width="240" align="left" hspace="10">
-
-**4. 🟢 our score card**<br>Caption: **Takumi Hamada def. Sho Sekihara · TKO (slam and punches) · Round 3 · 4:56 · RIZIN 55**<br>2026 · Own work
-<br clear="left">
-
 ---
 
 ## 📝 DRAFT · Lorn Panha's K-1 Shot Leads a Big International Window for Kun Khmer
