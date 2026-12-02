@@ -32,49 +32,27 @@
     ],
     "match": null,
     "fight": null,
-    "facts_to_verify": [
-      "None; all vote counts, dates, and incident details match confirmed official KMI Panel and FA Regulatory Commission records reported on 2 December 2026."
-    ],
+    "facts_to_verify": [],
     "sources": [
       {
-        "title": "Premier League panel backs Yoro red card",
-        "url": "https://sports.yahoo.com/soccer/articles/yoro-red-card-unanimously-backed-101556135.html"
+        "title": "Sky Sports: Leny Yoro red card - KMI Panel supports referee Sam Barrott's decision despite FA overturning red card",
+        "url": "https://www.skysports.com/football/news/13619108/leny-yoro-red-card-key-match-incidents-panel-supports-referee-sam-barrotts-decision-to-send-yoro-off-at-liverpool-despite-fa-overturning-red-card"
       },
       {
-        "title": "Premier League panel backs Yoro red despite FA overturning ban",
-        "url": "https://www.bbc.com/sport/football"
+        "title": "The Independent via Yahoo Sports: Premier League panel backs controversial Leny Yoro red card against Liverpool",
+        "url": "https://sports.yahoo.com/soccer/articles/premier-league-panel-backs-controversial-125821715.html"
       },
       {
-        "title": "BBC Sport: Premier League panel backs Yoro red despite FA overturning ban",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cqm2jv435g2po?at_medium=RSS&at_campaign=rss"
+        "title": "Evening Standard via Yahoo Sports: Red card twist as panel support Leny Yoro punishment",
+        "url": "https://sports.yahoo.com/articles/man-united-red-card-twist-105655302.html"
       },
       {
-        "title": "Modern Ghana: Leny Yoro red card: Premier League Key Match Incidents Panel backs decision",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMlc2clp0b0ZaRTZYMVpDblpydzJkSW1XNm1fVVhRNVBaLVlxUlZISFZaeWZUckJ5N2wzYThpUVBBUzZXUHhZanV2dnpheTBaX2V3MXcwQ01qWFlsakpFeFNSeXV4UjVPTXZ4alBkZEYxYi1HY1VKZmM4VGMteVJaRXZlZEoybl95cWNfNkNVbGtmWUF2M2U1d2NUa1JBUdIBnAFBVV95cUxOaGtJR1dtZkxRT281cWp4OEVRdlpYM3FVSDhyXy1YVDZ0cGF6NUFEZ1JsNDNGckZuSHd4RmhMWU1SNjNnWDVkYW00ejZwdExhaDlIY2phSHFRT2NuZjM1TFR1Z3c4VnE5blZrTzhyUGE0WkNYQmE3clo3YTVyeHdsLTJBVnZWRlBkVnlzUXBLSV9nVVZHSzZpV2pHeGs?oc=5"
+        "title": "Liverpool.com: Leny Yoro red card vs Liverpool ruled correct by panel despite FA overturning ban",
+        "url": "https://www.liverpool.com/liverpool-fc-news/features/leny-yoro-red-card-vs-34998755"
       },
       {
-        "title": "The Independent – Sport: Premier League panel backs controversial Leny Yoro red card against Liverpool",
-        "url": "https://www.independent.co.uk/sport/football/leny-yoro-red-card-kmi-panel-manchester-united-liverpool-b3095398.html"
-      },
-      {
-        "title": "The Independent: Expert panel backs referee over Leny Yoro red card despite ban being overturned",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeWF0Y1dDNmVCTXVidDBDVkRadDFlZ3JCNWYyQnUwb3pnbURrWFRyZjVBeWo1cjEyNVBHOU85a2Ftd05ab0p0dFNBQmp6MVZyV0hRQ05uMWh4SzcwbFlxMjNHbXIxVEo2MGRGc1lPOFBRaGI2eVRsSWdjX2RxRzlqQy1PRDhLcFNKdGpKWGxqZUZNbW13VTBod0xKWU1kUG9JbkNiUXRvTFdlSjdRckJOUFEwTDZtZw?oc=5"
-      },
-      {
-        "title": "talkSPORT: Premier League farce reignited with independent panel verdict on Yoro red card",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWkxrZjk2aU5yUzUyRkFpOUVGTlE1LU5HcWdTVWNCbnFLSFZyTTg3akc0MXY3bWExcUx5MzJsSGxmSTVPU0RUV2ZOWHpvdUhkUnlGM01RQVdXRm9GT0NrQW4xNUQxZFpXcG9wcUpLSUhhajdZa0J3SkUyNFNmOFBsdllWc3BwQzVvSWdBdVE5VFI?oc=5"
-      },
-      {
-        "title": "The New York Times: Premier League panel backs Leny Yoro red card after FA overturn ban",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQb2dqVDkwMjdVdTNzZmY0NF9NcXJlMzFJMnVob1FyUndhMjE0NjFBNEpYUGFONkNjU1RJNjN1d202QXhRc2c1QXVvejVpNmZfZlRsU0xsSFQtMkZHOXZJbDN3NDZUUzBXVUxHSGlkWm5kSkhDa3ViUXV1M2U3ZHVRcXl1WktHVjNGZTlORXIzbXp0QzR1LVNjWGhfWnF0THRu?oc=5"
-      },
-      {
-        "title": "BBC: Leny Yoro red card: Premier League Key Match Incidents Panel backs decision",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5VNGk1SGRRWV9vWE5hZEY4MldoSUZfeTRhSXNubnN5UHBnRnRhZ3RYdjVUOHhoRVgzVVJvQ1JDTXhxQzZoRHlmY3FCN2xBSmgxRmdYOVhZMDhmeFRUVzVGVnhqS3NDMjdGZGZr?oc=5"
-      },
-      {
-        "title": "Yahoo Sports: Premier League panel unanimously backs Leny Yoro red card despite successful appeal",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdzQxYTN4ZzJwSElYZU5pMzZQbExMNFZVVWtVQVFrTERNelZ0Nk9nOERlNHhDNk9rZ2RGQS1oWEJsTkh6dW43Y1loSXdDRnFpWXNZRi1MczV4bDg2Y2NoczJET0Z0TmR3bnluZC1VbjAwNVB6Tk9FbkN3aW0tdGhYRV9iQ0l0NTluLXlfTUdJSXdCMS04VFZmWFVB?oc=5"
+        "title": "Vanguard: Premier League panel backs Yoro red card despite FA reversal",
+        "url": "https://vanguardngr.com/2026/12/premier-league-panel-backs-yoro-red-card-despite-fa-reversal"
       }
     ],
     "published_to": [],
@@ -87,18 +65,16 @@
     },
     "grounded": true,
     "en": {
-      "headline": "Premier League Panel Unanimously Backs Yoro Red Card Despite Overturned Ban",
-      "seo_title": "Leny Yoro Red Card: Premier League Panel Backs Referee",
-      "subheadline": "A 5-0 vote by the Key Match Incidents Panel creates an unusual standoff after the FA previously rescinded the Manchester United defender's suspension.",
-      "body_markdown": "The Premier League's Key Match Incidents Panel has unanimously endorsed referee Sam Barrott's decision to dismiss Manchester United center-back Leny Yoro during their 4-0 defeat against Liverpool at Anfield on 22 November.\n\nAll five members of the independent review body concluded that the French defender was rightfully shown a straight red card in the eighth minute for halting Liverpool forward Alexander Isak. The ruling creates a stark institutional split: the Football Association's regulatory commission had already upheld United's appeal last week and rescinded Yoro's three-match ban.\n\nAccording to the KMI Panel's assessment released on 2 December, the foul occurred outside the penalty area, and Isak was more likely than approaching goalkeeper Senne Lammens to collect the loose ball. The panel also returned a 5-0 vote confirming that video assistant referee John Brooks was right not to intervene.\n\n## Contrasting Systems, Opposite Outcomes\n\nThe contradiction stems from how English football's two disciplinary authorities operate. An FA regulatory commission evaluates appeals based on dossiers submitted directly by clubs. In this dispute, Manchester United submitted speed tracking data arguing that Isak, even at maximum sprint speed, would have remained at least 1.8 meters away from the ball when Lammens arrived.\n\nWhile the FA commission admitted it could not independently verify that mathematical model, it gave the submission enough weight to overturn the dismissal.\n\nBy contrast, the Premier League's five-member panel—comprising three former players alongside one delegate each from the league and refereeing body Pro Ref—does not accept submissions from clubs. Instead, it reviews raw pitch footage and referee-to-VAR communication recordings to evaluate decisions against league officiating instructions. Howard Webb, the chief refereeing officer at Pro Ref, had publicly supported Barrott's call days earlier, stating the red card was not an obvious blunder.\n\n## Other Contested Incidents Upheld\n\nUnited manager Mauricio Pochettino had publicly questioned the competence of Brooks following the Anfield fixture, citing multiple officiating grievances. The panel reviewed those incidents and dismissed United's complaints in both instances.\n\nA seventh-minute penalty appeal regarding Jeremy Jacquet's tangle with Bryan Mbeumo was deemed mutual movement where neither player committed a clear infraction, falling beneath the penalty threshold. The panel also backed Dominik Szoboszlai's subsequent free-kick goal, noting that Bradley Barcola's stance near the defensive wall was prompted by Bruno Fernandes pushing him and did not illegally obstruct United's vision.\n\nContradictions between the two bodies remain rare but documented. In October, the FA rescinded Brighton defender Pascal Struijk's red card against Sunderland despite the KMI panel later endorsing it. In May 2025, the KMI panel ruled that Bournemouth midfielder Lewis Cook should not have been sent off against Manchester City, even after the FA had rejected the club's appeal.",
-      "social_post": "5-0: an independent review panel has unanimously endorsed the red card shown to Manchester United's Leny Yoro at Anfield, directly contradicting the Football Association's verdict to overturn his ban. With two separate panels examining the same eighth-minute incident against Liverpool and reaching completely opposite conclusions, English officiating finds itself under fresh scrutiny. How should the Premier League resolve conflicting disciplinary panels? Have your say in the comments."
+      "headline": "Premier League Panel Unanimously Backs Yoro Red Card the FA Had Already Overturned",
+      "subheadline": "Two English football bodies looked at the same eighth-minute foul on Alexander Isak and reached opposite verdicts. Here is why.",
+      "body_markdown": "The Premier League's Key Match Incidents (KMI) Panel has ruled unanimously that referee Sam Barrott was right to send off Manchester United defender Leny Yoro against Liverpool, even though the Football Association had already overturned the red card on appeal.\n\nYoro was shown a straight red card in the eighth minute of United's 4-0 defeat at Anfield on Saturday, 22 November, for bringing down Liverpool striker Alexander Isak and denying him an obvious goalscoring opportunity. It was Mauricio Pochettino's first match as United manager. United appealed, and an independent FA regulatory commission cancelled Yoro's one-match suspension.\n\nOn Wednesday, 2 December, the KMI Panel published its verdict on the same incident: 5-0 in favour of the red card, and 5-0 in favour of the video assistant referee, John Brooks, not intervening. The foul was outside the penalty area, the panel said, and Isak was judged more likely than United goalkeeper Senne Lammens to gain control of the ball.\n\n## Same foul, two verdicts\n\nThe two bodies reached opposite answers because they do different jobs and look at different evidence.\n\nThe FA commission rules on appeals. United sent it three camera angles of the incident, clips of an earlier overturned red card for Pascal Struijk, and their own analysis claiming Isak was \"at best 1.8m short of reaching the ball\". The commission said it could not verify that analysis and treated it with caution. But its three members, former Blackburn winger Stuart Ripley, former goalkeeper Mick Kearns and former striker Tony Agana, agreed unanimously that Isak's heavy touch had passed control of the ball towards Lammens, that Isak would not have had an obvious goalscoring opportunity without the foul, and that the referee had made an \"obvious error\".\n\nThe KMI Panel does not hear appeals and its verdict changes no result or suspension. Its five members, three former players or coaches, one Premier League representative and one representative of the referees' body Pro Ref, judge whether the officials applied the Laws correctly, using the standard of a \"clear and obvious error\". On that test, all five found no error.\n\n## What the officials said\n\nPro Ref's chief refereeing officer Howard Webb had already backed the decision on the Match Officials Mic'd Up programme. He said most people would see it as correct, with Isak moving quickly towards the ball, and that the alternative view, that Lammens might get there first, was debatable but \"not clearly wrong\". The released VAR audio showed Brooks backing Barrott's call and judging that Isak would \"likely\" reach the ball first, with assistant VAR Paul Howard agreeing.\n\nPochettino had questioned VAR's role in the dismissal after the game.\n\n## Why it matters\n\nYoro keeps his clean record: the KMI verdict cannot bring back a suspension the FA has cancelled. But the split leaves referees, clubs and fans with two official answers to one question. The same thing happened with Struijk's red card, the precedent United used in their own appeal, which the FA also overturned. For United, the panel's ruling changes nothing on the pitch. For the referees, it is backing from the league's own review body at a time when decisions are under scrutiny across the Premier League.",
+      "social_post": "Two English football bodies looked at the same eighth-minute foul on Alexander Isak and reached opposite verdicts. Here is why."
     },
     "zh": {
-      "headline": "英超评议小组5比0全票力挺约罗红牌，公开叫板英足总撤销禁赛决议",
-      "seo_title": "约罗红牌：英超评议小组全票力挺裁判 叫板英足总",
-      "subheadline": "英足总此前刚刚推翻曼联中卫的停赛处罚，英超独立评议小组却给出全票支持原判的结论，引发罕见的机构立场对立。",
-      "body_markdown": "英超关键比赛事件独立评议小组（KMI Panel）已全票通过决议，正式支持主裁判萨姆·巴罗特（Sam Barrott）在11月22日安菲尔德一役中罚下曼联中卫莱尼·约罗（Leny Yoro）的判决。在那场双红会中，曼联客场0-4惨败于利物浦。\n\n该独立评议小组的全部五名成员一致认定，这位法国中卫在第8分钟因破坏利物浦前锋亚历山大·伊萨克（Alexander Isak）的进攻而被直接出示红牌，完全符合规则。这一裁定随即引发了英格兰足坛罕见的机构对立局面——就在上周，英足总监管委员会才刚刚批准曼联的上诉，正式撤销了对约罗追加的3场禁赛处罚。\n\n根据评议小组于12月2日公布的评估报告，犯规地点发生在禁区之外；当时相比出击的曼联门将塞纳·拉门斯（Senne Lammens），伊萨克显然更有可能先一步控下皮球。评议小组同时以5-0的投票结果确认，视频助理裁判（VAR）约翰·布鲁克斯（John Brooks）当时不介入介入比赛的决定是正确的。\n\n## 机制各异，判定南辕北辙\n\n这场针锋相对的分歧，根源在于英格兰足球两大纪律仲裁机制截然不同的运作流程。英足总监管委员会负责审理上诉时，依据的是俱乐部单方面提交的技术陈述材料。在此次申诉中，曼联提交了一份跑动速度追踪数据，力证即便伊萨克全速冲刺，在拉门斯赶到皮球位置时，伊萨克距离皮球也至少还有1.8米之遥。\n\n英足总委员会虽坦言自身无法独立核验这套数学模型的真实性，但仍采信了曼联的材料，并据此推翻了巴罗特的红牌裁决。\n\n相比之下，英超的五人独立评议小组——由三名退役球员、一名英超联盟代表以及一名裁判管理机构Pro Ref的代表组成——根本不接受任何俱乐部递交的材料。他们的评估纯粹建立在转播原始画面、主裁与VAR现场实时通话录音的基础上，严格依照联赛官方的执裁指南进行复核。此前几天，Pro Ref的首席裁判官霍华德·韦伯（Howard Webb）就曾公开声援巴罗特，强调这张红牌绝非“清晰且明显的误判”。\n\n## 曼联其余两项抗议均被驳回\n\n在安菲尔德遭遇溃败后，曼联主帅毛里西奥·波切蒂诺曾公开质疑视频助理裁判布鲁克斯的业务能力，并抛出了比赛中的多处争议。评议小组对这几起判罚同样进行了复核，最终全面驳回了曼联的诉求。\n\n第7分钟，杰里米·雅凯（Jeremy Jacquet）与布赖恩·姆贝莫（Bryan Mbeumo）在禁区内发生肢体接触，曼联借此索要点球；评议小组判定这是双方防守中的互有动作，均未构成清晰的犯规，达不到判罚点球的标准。随后，多米尼克·索博斯洛伊（Dominik Szoboszlai）通过直接任意球破门，评议小组同样认定进球有效——布拉德利·巴尔科拉（Bradley Barcola）在人墙旁的站位是由于布鲁诺·费尔南德斯对其推搡所致，并没有非法干扰曼联门将的视线。\n\n两家官方机构做出截然相反的认定实属罕见，但在英格兰足坛并非没有先例。今年10月，布莱顿后卫帕斯卡尔·斯特鲁伊克（Pascal Struijk）在对阵桑德兰时被出示红牌，英足总随后撤销了该判罚，但英超KMI评议小组此后依然认定红牌无误；2025年5月，伯恩茅斯中场刘易斯·库克（Lewis Cook）在对阵曼城时被罚下，英足总驳回了俱乐部的上诉维持原判，KMI评议小组却在赛后复盘中认定那张红牌本不该出示。",
-      "social_post": "5比0！英超独立评议小组全票支持主裁在安菲尔德罚下约罗的判罚，与英足总此前取消停赛的决定彻底“唱起对台戏”。针对同一场比赛第8分钟的同一次犯规，两套权威机构竟给出完全相反的结论，英格兰裁判体系再次被推上风口浪尖。你认为英超该如何化解这种纪律判罚的机构内耗？欢迎在评论区留下你的看法！#英超 #曼联 #约罗红牌 #利物浦 #足球裁判"
+      "headline": "英足总刚撤销红牌，英超独立评议小组却全票力挺当值主裁",
+      "subheadline": "针对第8分钟对伊萨克的同一次犯规，英格兰足坛两大机构给出了完全相反的结论。背后玄机何在？",
+      "body_markdown": "英超联赛关键比赛事件（KMI）独立评议小组一致裁定，主裁判萨姆·巴罗特（Sam Barrott）在曼联对阵利物浦的比赛中罚下后卫莱尼·约罗（Leny Yoro）的决定完全正确——即便英足总此前已通过上诉撤销了这张红牌。\n\n11月22日星期六，在曼联安菲尔德客场0比4惨败利物浦的比赛中，约罗在第8分钟因放倒利物浦前锋亚历山大·伊萨克（Alexander Isak），被认定破坏了绝对得分机会而直接吃到红牌。那是毛里西奥·波切蒂诺（Mauricio Pochettino）执教曼联的首秀。赛后曼联提出上诉，英足总独立监管委员会随即撤销了约罗停赛一场的处罚。\n\n12月2日星期三，KMI评议小组公布了针对该事件的独立评定：5比0全票支持出示红牌，同时5比0全票支持视频助理裁判（VAR）约翰·布鲁克斯（John Brooks）不介入的决定。小组指出，犯规地点在禁区外，且认定伊萨克比曼联门将森内·拉门斯（Senne Lammens）更有可能先控制住球权。\n\n## 同一犯规，截然相反的结论\n\n两个机构之所以得出完全相反的结论，在于职责分工不同，审视的证据也有所区别。\n\n英足总委员会专门负责上诉仲裁。曼联当时提交了该事件的三个机位镜头、此前帕斯卡尔·斯特鲁伊克（Pascal Struijk）被成功撤销红牌的录像片段，以及俱乐部自己的数据分析——声称伊萨克“距离追上皮球至少还有1.8米”。委员会表示无法核实该分析，因而对此持审慎态度。但由布莱克本旧将斯图尔特·里普利（Stuart Ripley）、前门将米克·卡恩斯（Mick Kearns）和前锋托尼·阿加纳（Tony Agana）组成的三人委员会一致认定，伊萨克触球力量过大，已将球权拱手让给拉门斯，若没有那次犯规，伊萨克原本并无绝佳进球机会，因此主裁判犯下了“明显错误”。\n\n而KMI独立评议小组并不受理上诉，其结论也不会改变任何比赛结果或停赛决定。该小组由五名成员组成，包括三名前球员或教练、一名英超联赛代表以及一名职业裁判机构（Pro Ref）代表。他们的任务是按照“清晰且明显的错误”这一标准，审查当值裁判团队是否正确执行了竞赛规则。在这项测试下，五人均认定当值裁判未犯错。\n\n## 裁判界作何解释\n\n职业裁判机构裁判长霍华德·韦伯（Howard Webb）此前已在《裁判麦克风》（Match Officials Mic'd Up）节目中公开支持主裁的判罚。他表示，大多数人都会认为该判决是正确的，因为伊萨克正全速扑向皮球；至于拉门斯可能抢先拿球的另一种观点虽可探讨，但“绝非明显错误”。公开的VAR音频也显示，VAR布鲁克斯支持巴罗特的决定，认为伊萨克“很可能”先拿到球，AVAR保罗·霍华德（Paul Howard）也对此表示赞同。\n\n波切蒂诺赛后曾公开质疑VAR在那次红牌判罚中扮演的角色。\n\n## 为何这一分歧至关重要\n\n对约罗而言，他的清白身得以保全：KMI的结论无法推翻英足总已经取消的停赛。然而，这种制度层面的“各执一词”，让裁判、俱乐部和球迷在同一个问题上得到了两个完全相悖的官方答复。在斯特鲁伊克红牌案上就发生过同样的一幕——而那正是曼联本次上诉援引的先例。对曼联来说，评议小组的裁决不会改变场上现状；但对处在舆论风口浪尖的英超裁判而言，这无疑是联赛官方独立审查机制在争议时刻给他们送上的一剂强心针。",
+      "social_post": "针对第8分钟对伊萨克的同一次犯规，英格兰足坛两大权威机构给出了完全相反的结论。英足总刚撤销红牌，英超独立评议小组却全票力挺主裁——这背后的制度冲突究竟因何而起？"
     },
     "region": "global",
     "images": [
@@ -172,13 +148,9 @@
         }
       }
     ],
-    "standards": [
-      {
-        "level": "INFO",
-        "area": "facts",
-        "msg": "Verify: None; all vote counts, dates, and incident details match confirmed official KMI Panel and FA Regulatory Commission records reported on 2 December 2026."
-      }
-    ]
+    "standards": [],
+    "updated_at": "2026-12-02T21:46:20+07:00",
+    "translated_at": "2026-12-02T21:46:20+07:00"
   },
   {
     "id": "2026-12-02-news-3b6319",
@@ -224,64 +196,40 @@
     "facts_to_verify": [],
     "sources": [
       {
-        "title": "RIZIN Official Announcement: Passing of Sho Sekihara",
+        "title": "RIZIN official: 関原翔選手の訃報について",
         "url": "https://jp.rizinff.com/_ct/17879487"
       },
       {
-        "title": "The Japan Times: Rizin fighter Sho Sekihara dies after bout",
+        "title": "The Japan Times: Japan MMA promotion Rizin to review safety after fighter's death",
         "url": "https://www.japantimes.co.jp/sports/2026/12/02/more-sports/rizin-mma-fighter-death/"
       },
       {
-        "title": "Associated Press: Two Japanese boxers die from brain injuries in separate bouts",
-        "url": "https://apnews.com/sports"
-      },
-      {
-        "title": "reddit.com",
-        "url": "https://www.reddit.com/r/MMA/comments/1mj5xh3/super_rizin_4_postfight_thoughtsdiscussion/"
-      },
-      {
-        "title": "reddit.com",
-        "url": "https://www.reddit.com/r/MMA/comments/1ya1ezm/sho_sekihara_passed_away_after_being_in_critical/"
-      },
-      {
-        "title": "forbes.com",
-        "url": "https://www.forbes.com/sites/anthonystitt/2025/08/10/two-japanese-boxers-on-the-same-card-die-from-brain-injuries/"
-      },
-      {
-        "title": "apnews.com",
-        "url": "https://apnews.com/article/boxing-deaths-kotari-urakawa-japan-a9ac599b5ee1cb584f738085bc71c107"
-      },
-      {
-        "title": "The New York Times: Japanese MMA fighter dies after suffering injuries from slam knockout in Rizin bout",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUE53cWt0cG1NTEZ1QnRBdlNqTUg5VnNNVUJjenNBOWtGUkkzaHNDYlFiZUZ4UE9PSkR5OWJ5clJDeFFGNWdTM0RrcDA0Sm1wNkdaV0haT0toQ1ZvdkJ2clg0OXBvbG9MMlhvdzVqbVJod2JONHdMZ1VSX1NUVjlBZVI1ampqb0ZpOVFncm5sbjNlX0E?oc=5"
-      },
-      {
-        "title": "Malay Mail – Sports: Japan MMA organiser vows stronger safety measures after fighter dies following head slam in bout",
-        "url": "https://www.malaymail.com/news/sports/2026/12/02/japan-mma-organiser-vows-stronger-safety-measures-after-fighter-dies-following-head-slam-in-bout/245623"
-      },
-      {
-        "title": "RG.org: Rizin Says Sho Sekihara Has Died at 33",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOVEtVGg5VEZZTl9DT2xiZGZsaFFLaWpodXo4TUNtcXNJNTJzeV9QVU1YdEc4bl9WcDNlVjVyUndaUTVTMHpjZG1YZnRjTVdiYW5FbEFwdmZqRXpTaXdaZ1lxVmMyeWZJYmZUazdiMW5jOHNmMTdCVE5IZ0w3RTA1cy1wQm9scTZmSnZRcHVB?oc=5"
-      },
-      {
-        "title": "Digg: Sho Sekihara dies after RIZIN 55 injuries; promotion announces review",
-        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9lTHhkOURpTjUwVEFOUElCdHdVb3VVUVNfQnZDTUFhaXF1QkR6RXBwY19icGFvR1c0b2s4dnFDNzk1c0NIYWh3?oc=5"
-      },
-      {
-        "title": "sports.yahoo.com",
+        "title": "Yahoo Sports (Uncrowned): RIZIN fighter Sho Sekihara dies at 33 due to fight-related injuries",
         "url": "https://sports.yahoo.com/mma/article/rizin-fighter-sho-sekihara-dies-at-33-due-to-fight-related-injuries-after-slam-knockout-180241095.html"
       },
       {
-        "title": "news.yahoo.co.jp",
+        "title": "Malay Mail: Japan MMA organiser vows stronger safety measures",
+        "url": "https://www.malaymail.com/news/sports/2026/12/02/japan-mma-organiser-vows-stronger-safety-measures-a"
+      },
+      {
+        "title": "Oricon via Yahoo Japan: 格闘家・関原翔さん死去 33歳",
         "url": "https://news.yahoo.co.jp/articles/c70bc7c4902d3493d631aedc66df7ef1a0d5da8c"
       },
       {
-        "title": "coki.jp",
+        "title": "Tokyo Sports via Yahoo Japan: セコンドの青木真也は沈痛",
+        "url": "https://news.yahoo.co.jp/articles/68a3976da554edf8ac2e4f31eb991e761c36371e"
+      },
+      {
+        "title": "coki: RIZIN関原翔33歳死去",
         "url": "https://coki.jp/article/column/99212/"
       },
       {
-        "title": "news.yahoo.co.jp",
-        "url": "https://news.yahoo.co.jp/articles/68a3976da554edf8ac2e4f31eb991e761c36371e"
+        "title": "Korea Herald: Sekihara Sho rushed to hospital after TKO loss at RIZIN 55",
+        "url": "https://biz.heraldcorp.com/article/10935941"
+      },
+      {
+        "title": "AP: Japanese boxers Kotari and Urakawa deaths (August 2025)",
+        "url": "https://apnews.com/article/boxing-deaths-kotari-urakawa-japan-a9ac599b5ee1cb584f738085bc71c107"
       }
     ],
     "published_to": [],
@@ -294,18 +242,16 @@
     },
     "grounded": true,
     "en": {
-      "headline": "Japanese Flyweight Sho Sekihara Dies at 33 Following Rizin 55 Bout",
-      "seo_title": "Sho Sekihara dies at 33 after Rizin 55 slam knockout",
-      "subheadline": "Rizin launches independent safety review after Sekihara succumbs to brain trauma sustained in third-round knockout against Takumi Hamada.",
-      "body_markdown": "Japanese mixed martial arts fighter Sho Sekihara died on Sunday, 29 November 2026, three weeks after sustaining severe brain trauma in a bout at RIZIN 55. He was 33. \n\nEvent organizer Dream Factory Worldwide officially announced Sekihara's death on Tuesday, 1 December. The flyweight passed away at 12:31 p.m. at the Chiba Prefectural General Emergency Medical Center, where he had remained in an induced coma for more than 20 days. Sekihara had competed on 8 November at LaLa arena TOKYO-BAY in Funabashi, facing former Pancrase flyweight champion Takumi Hamada in the card's second bout.\n\nLate in the third round, Hamada lifted Sekihara and slammed him backward onto the mat, where the back of Sekihara's head struck the canvas. Following subsequent punches, the referee halted the contest at 4:56 of round three, awarding Hamada a technical knockout. Sekihara was unable to stand, left the arena on a stretcher, and was diagnosed at the hospital with an acute subdural hematoma. Surgeons performed an emergency craniotomy that evening, followed by a second procedure the next morning when his condition deteriorated.\n\n## Medical History and Rules Under Scrutiny\n\nSekihara, a RESURGO MMA fighter who built much of his 14-6 career in the DEEP promotion, had previously survived major head trauma. In May 2022, following a bout against Yuki Ito in DEEP, Sekihara suffered an acute subdural hematoma that temporarily left him with walking difficulties. He underwent conservative rehabilitation without surgery and returned to action two years later in May 2024, winning his way back onto the RIZIN stage. He is survived by a five-year-old daughter.\n\nThe stoppage has ignited debate across Japanese combat sports regarding fighter eligibility and techniques. The backward slam used in the bout is legal under RIZIN rules, which also permit soccer kicks and stomps to a grounded opponent. Under the Unified Rules of Mixed Martial Arts utilized by the Ultimate Fighting Championship, spiking an opponent directly onto the head or neck is prohibited. Observers in Japan have questioned clearance protocols for athletes returning from prior intracranial hemorrhages, while officials emphasized that Hamada broke no existing rules.\n\n## Investigation and Industry Reactions\n\nRIZIN chief executive Nobuyuki Sakakibara offered an apology for \"not being able to protect the life\" of Sekihara, pledging to form an accident investigation committee featuring third-party medical experts. Sakakibara stated the promotion will implement immediate safety and screening upgrades ahead of its New Year's Eve event on 31 December without waiting for the committee's final report.\n\nSekihara's corner was staffed by veteran fighter Shinya Aoki, who stated, \"The fact is that I could not throw in the towel, and I will carry that forward.\" DEEP president Shigeru Saeki pledged to apply the lessons to his promotion's medical policies, while Sekihara's father, Masamichi, called for safer competition while urging that the sport not become paralyzed. Fighters including Ren Hiramoto announced charitable pledges, with Hiramoto directing proceeds from a January apparel pop-up to Sekihara's family.\n\n## Combat Sports Precautions\n\nThe fatality marks another blow to combat sports safety in Japan, coming 16 months after professional boxers Shigetoshi Kotari and Hiromasa Urakawa both died from subdural hematomas suffered on the same Tokyo card in August 2025. Across Southeast Asia, where regional promotions in Muay Thai and Kun Khmer stage frequent bouts, the incident underscores mounting regulatory questions surrounding routine pre-fight neurological imaging and strict clearance thresholds for fighters with documented brain injuries.",
-      "social_post": "Twenty-one days in an induced coma and two emergency brain surgeries could not save 33-year-old Japanese flyweight Sho Sekihara, who died on 29 November following injuries suffered at RIZIN 55. The tragedy has prompted RIZIN to form a third-party safety committee and fast-track protocol changes ahead of its New Year's Eve card. With debates intensifying over slam rules and brain trauma clearance across Asian combat sports, what reforms should promotions prioritize? Share your views below. #RIZIN #MMA #ShoSekihara"
+      "headline": "Japanese Fighter Sho Sekihara Dies at 33 After RIZIN 55 Bout; Promotion Orders Safety Review",
+      "subheadline": "The flyweight never regained consciousness after a third-round slam on 8 November. He had returned to fighting after surviving a similar brain injury in 2022.",
+      "body_markdown": "Japanese mixed martial arts fighter Sho Sekihara died on Sunday, 29 November 2026, three weeks after suffering a brain injury in a bout at RIZIN 55. He was 33.\n\nRIZIN, Japan's biggest MMA promotion, announced his death on Tuesday, 1 December. Sekihara died at 12:31 p.m. at the Chiba Prefectural General Emergency Medical Center, where he had been in a coma for more than 20 days.\n\n## The fight\n\nSekihara, a flyweight from the RESURGO MMA gym, faced former Pancrase flyweight champion Takumi Hamada in the second bout of RIZIN 55 at LaLa arena TOKYO-BAY in Funabashi, Chiba, on Sunday, 8 November. Near the end of the third round, Hamada lifted him and slammed him backwards, and the back of his head struck the canvas. Hamada followed with punches and the referee stopped the fight at 4:56 of the third round.\n\nSekihara could not get up and was carried out on a stretcher. At hospital he was diagnosed with an acute subdural hematoma, bleeding between the brain and its outer covering. He had emergency surgery that night, and a second operation the next morning when his condition worsened. He did not regain consciousness.\n\n## A second brain injury\n\nIt was not the first time Sekihara had fought for his life. In May 2022, after a bout in the Japanese promotion DEEP, he suffered an acute subdural hematoma and for a time had difficulty walking. He was treated without surgery, went through two years of rehabilitation and returned to competition in May 2024, going on to win again and earn his place at RIZIN. He leaves a five-year-old daughter.\n\nThat history is now at the centre of a debate in Japan. Critics are asking whether fighters who have suffered a brain bleed should be cleared to compete again, and how far head-first slams and strikes to a grounded fighter should be allowed. The Japan Times reports that the slam is legal under RIZIN rules but would not be allowed in the UFC, where the Unified Rules ban \"spiking\" an opponent onto the head or neck. RIZIN's rules also allow some soccer kicks and stomps to a grounded opponent. Others point out that no rule was broken in the bout.\n\n## RIZIN's response\n\nRIZIN chief executive Nobuyuki Sakakibara apologised for \"not being able to protect the life\" of a fighter who, he said, gave everything on the RIZIN stage. The promotion will set up an accident investigation committee that includes outside experts to examine what happened and review its medical and safety procedures. Sakakibara said RIZIN will strengthen its medical and safety measures from its New Year's Eve event on 31 December, without waiting for the committee's report.\n\n## Tributes\n\nSekihara's father, Masamichi, said his son fought \"to the very last\" and thanked the hospital staff and the fans who prayed for him. DEEP president Shigeru Saeki said what happened must be used to improve competition and medical care. Veteran fighter Shinya Aoki, who was in Sekihara's corner, said it was a fact that he had not been able to throw in the towel. Fighter Ren Hiramoto said he will give part of the sales from a January pop-up shop to the family.\n\n## A wider question for combat sports\n\nThe death comes 16 months after Japanese boxers Shigetoshi Kotari and Hiromasa Urakawa both died from brain injuries suffered on the same Tokyo card in August 2025. For fans of Kun Khmer and Muay Thai in Cambodia and across Southeast Asia, where fighters often compete many times a year, the questions RIZIN's review will face are familiar ones: how fighters are scanned before bouts, and who decides when a fighter with a past brain injury is fit to fight again.",
+      "social_post": "The flyweight never regained consciousness after a third-round slam on 8 November. He had returned to fighting after surviving a similar brain injury in 2022."
     },
     "zh": {
-      "headline": "日本蝇量级选手关原翔RIZIN 55赛后脑创伤不治身亡 终年33岁",
-      "seo_title": "关原翔RIZIN赛后伤重去世 年仅33岁",
-      "subheadline": "关原翔在第三回合遭滨田巧抱摔KO后引发严重脑创伤，昏迷三周后不幸离世；RIZIN紧急启动独立安全审查。",
-      "body_markdown": "2026年11月29日，星期日，日本综合格斗名将关原翔（Sho Sekihara）因在RIZIN 55擂台上遭遇严重脑创伤，在与死神搏斗三周后遗憾离世，终年33岁。\n\n赛事主办方Dream Factory Worldwide于12月1日（星期二）正式公布了关原翔的死讯。这位蝇量级拳手于当天中午12时31分在千叶县综合急救医疗中心去世。此前，他已在深度药物诱导昏迷状态中度过了20多天。11月8日，关原翔在千叶县船桥市LaLa arena TOKYO-BAY竞技场出战，在当晚赛卡的第二场比赛中迎战前Pancrase蝇量级冠军滨田巧（Takumi Hamada）。\n\n战至第三回合行将结束之际，滨田巧将关原翔高高举起并向后重重砸摔在地，关原翔的后脑猛烈撞击在拳台帆布上。滨田巧随即跟进地面砸拳，裁判在第三回合4分56秒叫停比赛，判罚滨田巧以技术性击倒（TKO）获胜。关原翔赛后已无法自行站立，随即被担架抬离赛场并紧急送医，确诊为急性硬膜下血肿。当晚外科医生为他进行了紧急开颅手术，次日早晨因伤情恶化，他又接受了第二次手术。\n\n## 既往病史与规则争议\n\n关原翔来自RESURGO拳馆，职业战绩14胜6负，其职业生涯大部分高光时刻都在日本DEEP赛事中铸就。然而，这并非他首次遭遇重度脑创伤。早在2022年5月与伊藤裕树（Yuki Ito）的DEEP比赛后，关原翔就曾遭遇急性硬膜下血肿，一度出现行走功能障碍。当时他选择了未进行手术的保守康复疗法，并在两年后的2024年5月重返赛场，一路连胜重新杀回RIZIN擂台。关原翔离世后，留下了一个年仅五岁的女儿。\n\n这起致命伤情在日本格斗界引发了针对选手参赛资格审查以及技术动作规范的激烈争论。本场比赛中滨田巧所使用的后向摔法在RIZIN现行规则下完全合法——该赛事甚至允许对倒地对手使用足球踢和践踏。而在终极格斗冠军赛（UFC）所采用的《综合格斗统一规则》中，将对手头部或颈部垂直砸向地面的打桩式摔法（Spiking）是被严格禁止的。日本业内多方人士已对曾经发生过颅内出血选手的复出审查程序提出严重质疑；赛事官方则强调，滨田巧在比赛中并未违反任何现行规则。\n\n## 调查展开与业界震动\n\nRIZIN首席执行官榊原信行（Nobuyuki Sakakibara）就“未能守护住关原翔选手的生命”公开致歉，并承诺成立由第三方医学专家组成的事故调查委员会。榊原信行表示，赛事方无需等待调查委员会的最终报告出炉，便会在12月31日举行的除夕年终大战前，立即升级赛前体检与安全准入审查标准。\n\n当时担任关原翔场边边角助理的格斗老将青木真也（Shinya Aoki）沉痛地表示：“事实就是我当时没能及时扔出白毛巾，我将背负着这份沉重的现实继续走下去。”DEEP赛事总裁佐伯繁（Shigeru Saeki）誓言将吸取血的教训，重塑旗下赛事的医疗保障机制。关原翔的父亲关原正道（Masamichi Sekihara）在呼吁提高比赛安全性的同时，也恳请外界不要让这项运动因此停滞不前。平本莲（Ren Hiramoto）等多位日本拳手纷纷发起慈善援助，平本莲已宣布将把明年1月服饰快闪店的全部收益捐赠给关原翔的遗属。\n\n## 格斗运动的安全防线\n\n这起悲剧对日本搏击运动的安全体系造成了又一记沉重打击。就在16个月前的2025年8月，职业拳手科塔里（Shigetoshi Kotari）与浦川（Hiromasa Urakawa）才刚刚在东京同日同一场拳击赛事中因硬膜下血肿双双殒命。在如今泰拳和高棉拳赛事频繁举行的整个东南亚及亚洲地区，关原翔的离世再次敲响警钟：对于具有脑外伤病史的格斗选手，是否必须强制推行赛前例行神经影像学检查？重返擂台的健康准入门槛又该如何严密把关？这些生死攸关的监管拷问已迫在眉睫。",
-      "social_post": "在长达21天的诱导昏迷与两次紧急开颅手术后，33岁的日本蝇量级名将关原翔（Sho Sekihara）最终因在RIZIN 55遭受的脑创伤不治身亡。这起擂台惨剧促使RIZIN火速成立第三方安全委员会，并计划在除夕大赛前紧急升级医疗审查。面对亚洲格斗界对抱摔规则与脑伤复出标准的空前拷问，各大赛事究竟该如何筑牢安全防线？欢迎在评论区分享你的看法。#RIZIN #MMA #关原翔 #综合格斗"
+      "headline": "33岁日本名将关原翔RIZIN赛后伤重不治 赛事方紧急启动安全审查",
+      "subheadline": "这位蝇量级拳手在11月8日遭抱摔重创后陷入昏迷再未醒来。2022年他曾从同类脑部重伤中奇迹生还并重返擂台。",
+      "body_markdown": "2026年11月29日（周日），在RIZIN 55比赛中遭遇严重脑部损伤三周后，日本综合格斗选手关原翔（Sho Sekihara）不幸离世，年仅33岁。\n\n日本顶级MMA赛事组织RIZIN于12月1日（周二）正式公布了这一令人心碎的噩耗。关原翔于千叶县综合急救医学中心不治身亡，终年33岁，死亡时间为中午12时31分。在此之前，他已处于重度昏迷状态超过20天。\n\n## 致命的擂台瞬间\n\n关原翔来自RESURGO拳馆，是一名蝇量级名将。11月8日（周日），在千叶县船桥市LaLa arena TOKYO-BAY举行的RIZIN 55中，他在第二场对决中迎战前Pancrase蝇量级冠军滨田巧（Takumi Hamada）。第三回合临近尾声时，滨田将他高高抱起后向后猛摔，关原翔的后脑重重砸在擂台帆布上。滨田随即展开地面砸拳，当值裁判在第三回合4分56秒叫停了比赛。\n\n倒地后的关原翔已无法起身，随即被担架固定抬离现场。送医后，他被确诊为急性硬膜下血肿（即脑组织与硬脑膜之间发生急性出血）。当晚医院立即为他进行了紧急开颅手术；次日清晨由于病情恶化，医生不得不实施了第二次手术。然而，他始终未能恢复意识。\n\n## 擂台上的二次创伤\n\n这并非关原翔第一次在生死边缘徘徊。早在2022年5月，在参加日本赛事DEEP的一场比赛后，他就曾遭遇急性硬膜下血肿，一度连正常行走都极为困难。当时他选择了保守治疗，在经历长达两年的艰苦康复后，于2024年5月重返赛场，并接连取胜，最终拼得登上RIZIN大舞台的机会。他的离去，留下了一个年仅五岁的女儿。\n\n这段过往伤病史如今在日本格斗界掀起轩然大波。外界舆论与批评人士纷纷质疑：曾发生过脑出血的格斗选手是否应该重新获准参赛？头颈先着地的强力抱摔以及对倒地选手的攻击边界究竟应如何划定？据《日本时报》（The Japan Times）报道，滨田的这记抱摔在RIZIN现行规则下完全合规，但在执行统一规则（Unified Rules）的UFC擂台上则属于违规动作——UFC明令禁止将对手以头颈部垂直触地的方式进行插地摔（spiking）。此外，RIZIN规则甚至还允许对倒地对手使用部分足球踢和踩踏攻击。不过也有业内人士强调，本场比赛中双方并未违反任何现有规则。\n\n## RIZIN官方表态\n\n面对质疑，RIZIN首席执行官榊原信行（Nobuyuki Sakakibara）公开致歉，对“未能保护好一位在RIZIN擂台上倾尽所有的战士的生命”深表痛心。赛事方宣布将组建包含外部独立专家在内的事故调查委员会，彻底调查事件全过程，并对现行的医疗与安全流程展开全面复核。榊原信行表示，RIZIN无需等到调查报告出炉，将从12月31日举办的跨年大战起，立刻升级并强化各项医疗安全保障措施。\n\n## 各界悼念\n\n关原翔的父亲正道（Masamichi）悲痛表示，儿子“战斗到了最后一刻”，并向医护人员以及为儿子祈祷的广大拳迷致以谢意。DEEP赛事总裁佐伯繁（Shigeru Saeki）指出，必须从这起悲剧中吸取血的教训，全力改进赛事竞技与医疗保障水平。当天在关原翔边角担任助理的格斗名宿青木真也（Shinya Aoki）坦言，自己当时未能及时扔进白毛巾叫停比赛，这是无可回避的客观事实。知名选手平本莲（Ren Hiramoto）则宣布，将把自己明年1月快闪店的部分销售收入捐赠给关原翔的家属。\n\n## 格斗运动必须直面的沉重拷问\n\n这起悲剧的发生，距离2025年8月东京同一场拳击赛事中两名日本拳手小樽繁利（Shigetoshi Kotari）和浦川大将（Hiromasa Urakawa）因脑部重伤相继离世，仅仅过去了16个月。对于在柬埔寨斗兽拳（Kun Khmer）以及遍布东南亚的泰拳界中那些一年多次高频登台的格斗拳迷而言，RIZIN此次审查所面临的问题早已屡见不鲜：选手赛前的脑部医学筛查究竟该如何执行？而当一名曾遭受严重脑创伤的选手再度申请参赛时，究竟该由谁来决定他是否真的做好了重返擂台的准备？",
+      "social_post": "11月8日遭重摔后陷入昏迷的日本蝇量级拳手关原翔不幸去世，年仅33岁。2022年他曾从脑部重伤中奇迹康复并重返赛场，却最终没能挺过这一劫。愿逝者安息。"
     },
     "images": [
       {
@@ -396,13 +342,10 @@
         "level": "WARN",
         "area": "ethics",
         "msg": "Private-life or legal topic ('diagnosed'). Only include it if it is the news itself, confirmed by a major outlet, and stated neutrally"
-      },
-      {
-        "level": "INFO",
-        "area": "sources",
-        "msg": "2 weaker source(s) (blog/social). Do not rely on them alone"
       }
-    ]
+    ],
+    "updated_at": "2026-12-02T21:45:54+07:00",
+    "translated_at": "2026-12-02T21:45:54+07:00"
   },
   {
     "id": "2026-12-02-news-d93822",

@@ -1,15 +1,11 @@
-2026-12-02 11:59:32,734 INFO Updating story 2026-12-02-news-f7a190 from inbox
-2026-12-02 11:59:32,734 INFO Adapting to zh ...
-2026-12-02 11:59:33,306 INFO Gemini models available: 26 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
-2026-12-02 12:00:01,551 INFO Photo check ZhouQi2017.png (Wikimedia Commons, 1125x2001): OK, licence 'CC BY-SA 4.0'
-2026-12-02 12:00:01,954 WARNING No free-licence lead photo for Wikipedia article 'Nouhad Nawfal Sports Complex'
-2026-12-02 12:00:02,340 WARNING No free-licence lead photo for Wikipedia article 'Zhao Jiwei'
-2026-12-02 12:00:02,671 WARNING No free-licence lead photo for Wikipedia article 'Hu Jinqiu'
-2026-12-02 12:00:02,722 INFO Match card added to 2026-12-02-news-f7a190
-2026-12-02 12:00:02,770 INFO Cover photo of 2026-12-02-news-f7a190 changed: another story already uses that picture
-2026-12-02 12:00:03,015 INFO Exported 4 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-02
-2026-12-02 12:00:03,788 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
-2026-12-02 12:00:03,895 INFO Stories kept out of Google: 27
-2026-12-02 12:00:06,654 INFO Website built: 126 published stories, 425 pages
-2026-12-02 12:00:06,654 INFO Imported 1 editor's article(s): 2026-12-02-news-f7a190
-2026-12-02 12:00:06,656 INFO Gemini today (2026-12-02, Pacific): gemini-3.8-flash 28 ok / 0 failed (44,047 in / 54,918 out tokens) · estimated cost if billed: US$0.239
+2026-12-02 14:45:31,811 INFO Updating story 2026-12-02-news-3b6319 from inbox
+2026-12-02 14:45:31,811 INFO Adapting to zh ...
+2026-12-02 14:45:32,695 INFO Gemini models available: 26 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
+2026-12-02 14:45:54,786 INFO Updating story 2026-12-02-news-95e544 from inbox
+2026-12-02 14:45:54,786 INFO Adapting to zh ...
+2026-12-02 14:46:20,927 INFO Exported 6 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-02
+2026-12-02 14:46:22,794 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
+2026-12-02 14:46:22,914 INFO Stories kept out of Google: 27
+2026-12-02 14:46:26,558 INFO Website built: 126 published stories, 425 pages
+2026-12-02 14:46:26,558 INFO Imported 2 editor's article(s): 2026-12-02-news-3b6319, 2026-12-02-news-95e544
+2026-12-02 14:46:26,560 INFO Gemini today (2026-12-02, Pacific): gemini-3.8-flash 42 ok / 0 failed (76,947 in / 77,241 out tokens) · estimated cost if billed: US$0.347

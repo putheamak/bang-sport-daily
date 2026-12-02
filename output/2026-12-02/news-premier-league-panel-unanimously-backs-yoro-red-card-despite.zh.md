@@ -1,41 +1,38 @@
-# 英超评议小组5比0全票力挺约罗红牌，公开叫板英足总撤销禁赛决议
+# 英足总刚撤销红牌，英超独立评议小组却全票力挺当值主裁
 
-*英足总此前刚刚推翻曼联中卫的停赛处罚，英超独立评议小组却给出全票支持原判的结论，引发罕见的机构立场对立。*
+*针对第8分钟对伊萨克的同一次犯规，英格兰足坛两大机构给出了完全相反的结论。背后玄机何在？*
 
 **新闻** · 2026-12-02
 
-英超关键比赛事件独立评议小组（KMI Panel）已全票通过决议，正式支持主裁判萨姆·巴罗特（Sam Barrott）在11月22日安菲尔德一役中罚下曼联中卫莱尼·约罗（Leny Yoro）的判决。在那场双红会中，曼联客场0-4惨败于利物浦。
+英超联赛关键比赛事件（KMI）独立评议小组一致裁定，主裁判萨姆·巴罗特（Sam Barrott）在曼联对阵利物浦的比赛中罚下后卫莱尼·约罗（Leny Yoro）的决定完全正确——即便英足总此前已通过上诉撤销了这张红牌。
 
-该独立评议小组的全部五名成员一致认定，这位法国中卫在第8分钟因破坏利物浦前锋亚历山大·伊萨克（Alexander Isak）的进攻而被直接出示红牌，完全符合规则。这一裁定随即引发了英格兰足坛罕见的机构对立局面——就在上周，英足总监管委员会才刚刚批准曼联的上诉，正式撤销了对约罗追加的3场禁赛处罚。
+11月22日星期六，在曼联安菲尔德客场0比4惨败利物浦的比赛中，约罗在第8分钟因放倒利物浦前锋亚历山大·伊萨克（Alexander Isak），被认定破坏了绝对得分机会而直接吃到红牌。那是毛里西奥·波切蒂诺（Mauricio Pochettino）执教曼联的首秀。赛后曼联提出上诉，英足总独立监管委员会随即撤销了约罗停赛一场的处罚。
 
-根据评议小组于12月2日公布的评估报告，犯规地点发生在禁区之外；当时相比出击的曼联门将塞纳·拉门斯（Senne Lammens），伊萨克显然更有可能先一步控下皮球。评议小组同时以5-0的投票结果确认，视频助理裁判（VAR）约翰·布鲁克斯（John Brooks）当时不介入介入比赛的决定是正确的。
+12月2日星期三，KMI评议小组公布了针对该事件的独立评定：5比0全票支持出示红牌，同时5比0全票支持视频助理裁判（VAR）约翰·布鲁克斯（John Brooks）不介入的决定。小组指出，犯规地点在禁区外，且认定伊萨克比曼联门将森内·拉门斯（Senne Lammens）更有可能先控制住球权。
 
-## 机制各异，判定南辕北辙
+## 同一犯规，截然相反的结论
 
-这场针锋相对的分歧，根源在于英格兰足球两大纪律仲裁机制截然不同的运作流程。英足总监管委员会负责审理上诉时，依据的是俱乐部单方面提交的技术陈述材料。在此次申诉中，曼联提交了一份跑动速度追踪数据，力证即便伊萨克全速冲刺，在拉门斯赶到皮球位置时，伊萨克距离皮球也至少还有1.8米之遥。
+两个机构之所以得出完全相反的结论，在于职责分工不同，审视的证据也有所区别。
 
-英足总委员会虽坦言自身无法独立核验这套数学模型的真实性，但仍采信了曼联的材料，并据此推翻了巴罗特的红牌裁决。
+英足总委员会专门负责上诉仲裁。曼联当时提交了该事件的三个机位镜头、此前帕斯卡尔·斯特鲁伊克（Pascal Struijk）被成功撤销红牌的录像片段，以及俱乐部自己的数据分析——声称伊萨克“距离追上皮球至少还有1.8米”。委员会表示无法核实该分析，因而对此持审慎态度。但由布莱克本旧将斯图尔特·里普利（Stuart Ripley）、前门将米克·卡恩斯（Mick Kearns）和前锋托尼·阿加纳（Tony Agana）组成的三人委员会一致认定，伊萨克触球力量过大，已将球权拱手让给拉门斯，若没有那次犯规，伊萨克原本并无绝佳进球机会，因此主裁判犯下了“明显错误”。
 
-相比之下，英超的五人独立评议小组——由三名退役球员、一名英超联盟代表以及一名裁判管理机构Pro Ref的代表组成——根本不接受任何俱乐部递交的材料。他们的评估纯粹建立在转播原始画面、主裁与VAR现场实时通话录音的基础上，严格依照联赛官方的执裁指南进行复核。此前几天，Pro Ref的首席裁判官霍华德·韦伯（Howard Webb）就曾公开声援巴罗特，强调这张红牌绝非“清晰且明显的误判”。
+而KMI独立评议小组并不受理上诉，其结论也不会改变任何比赛结果或停赛决定。该小组由五名成员组成，包括三名前球员或教练、一名英超联赛代表以及一名职业裁判机构（Pro Ref）代表。他们的任务是按照“清晰且明显的错误”这一标准，审查当值裁判团队是否正确执行了竞赛规则。在这项测试下，五人均认定当值裁判未犯错。
 
-## 曼联其余两项抗议均被驳回
+## 裁判界作何解释
 
-在安菲尔德遭遇溃败后，曼联主帅毛里西奥·波切蒂诺曾公开质疑视频助理裁判布鲁克斯的业务能力，并抛出了比赛中的多处争议。评议小组对这几起判罚同样进行了复核，最终全面驳回了曼联的诉求。
+职业裁判机构裁判长霍华德·韦伯（Howard Webb）此前已在《裁判麦克风》（Match Officials Mic'd Up）节目中公开支持主裁的判罚。他表示，大多数人都会认为该判决是正确的，因为伊萨克正全速扑向皮球；至于拉门斯可能抢先拿球的另一种观点虽可探讨，但“绝非明显错误”。公开的VAR音频也显示，VAR布鲁克斯支持巴罗特的决定，认为伊萨克“很可能”先拿到球，AVAR保罗·霍华德（Paul Howard）也对此表示赞同。
 
-第7分钟，杰里米·雅凯（Jeremy Jacquet）与布赖恩·姆贝莫（Bryan Mbeumo）在禁区内发生肢体接触，曼联借此索要点球；评议小组判定这是双方防守中的互有动作，均未构成清晰的犯规，达不到判罚点球的标准。随后，多米尼克·索博斯洛伊（Dominik Szoboszlai）通过直接任意球破门，评议小组同样认定进球有效——布拉德利·巴尔科拉（Bradley Barcola）在人墙旁的站位是由于布鲁诺·费尔南德斯对其推搡所致，并没有非法干扰曼联门将的视线。
+波切蒂诺赛后曾公开质疑VAR在那次红牌判罚中扮演的角色。
 
-两家官方机构做出截然相反的认定实属罕见，但在英格兰足坛并非没有先例。今年10月，布莱顿后卫帕斯卡尔·斯特鲁伊克（Pascal Struijk）在对阵桑德兰时被出示红牌，英足总随后撤销了该判罚，但英超KMI评议小组此后依然认定红牌无误；2025年5月，伯恩茅斯中场刘易斯·库克（Lewis Cook）在对阵曼城时被罚下，英足总驳回了俱乐部的上诉维持原判，KMI评议小组却在赛后复盘中认定那张红牌本不该出示。
+## 为何这一分歧至关重要
+
+对约罗而言，他的清白身得以保全：KMI的结论无法推翻英足总已经取消的停赛。然而，这种制度层面的“各执一词”，让裁判、俱乐部和球迷在同一个问题上得到了两个完全相悖的官方答复。在斯特鲁伊克红牌案上就发生过同样的一幕——而那正是曼联本次上诉援引的先例。对曼联来说，评议小组的裁决不会改变场上现状；但对处在舆论风口浪尖的英超裁判而言，这无疑是联赛官方独立审查机制在争议时刻给他们送上的一剂强心针。
 
 ---
 **来源**
 
-- [Premier League panel backs Yoro red card](https://sports.yahoo.com/soccer/articles/yoro-red-card-unanimously-backed-101556135.html)
-- [Premier League panel backs Yoro red despite FA overturning ban](https://www.bbc.com/sport/football)
-- [BBC Sport: Premier League panel backs Yoro red despite FA overturning ban](https://www.bbc.co.uk/sport/football/articles/cqm2jv435g2po?at_medium=RSS&at_campaign=rss)
-- [Modern Ghana: Leny Yoro red card: Premier League Key Match Incidents Panel backs decision](https://news.google.com/rss/articles/CBMingFBVV95cUxPMlc2clp0b0ZaRTZYMVpDblpydzJkSW1XNm1fVVhRNVBaLVlxUlZISFZaeWZUckJ5N2wzYThpUVBBUzZXUHhZanV2dnpheTBaX2V3MXcwQ01qWFlsakpFeFNSeXV4UjVPTXZ4alBkZEYxYi1HY1VKZmM4VGMteVJaRXZlZEoybl95cWNfNkNVbGtmWUF2M2U1d2NUa1JBUdIBnAFBVV95cUxOaGtJR1dtZkxRT281cWp4OEVRdlpYM3FVSDhyXy1YVDZ0cGF6NUFEZ1JsNDNGckZuSHd4RmhMWU1SNjNnWDVkYW00ejZwdExhaDlIY2phSHFRT2NuZjM1TFR1Z3c4VnE5blZrTzhyUGE0WkNYQmE3clo3YTVyeHdsLTJBVnZWRlBkVnlzUXBLSV9nVVZHSzZpV2pHeGs?oc=5)
-- [The Independent – Sport: Premier League panel backs controversial Leny Yoro red card against Liverpool](https://www.independent.co.uk/sport/football/leny-yoro-red-card-kmi-panel-manchester-united-liverpool-b3095398.html)
-- [The Independent: Expert panel backs referee over Leny Yoro red card despite ban being overturned](https://news.google.com/rss/articles/CBMitgFBVV95cUxPeWF0Y1dDNmVCTXVidDBDVkRadDFlZ3JCNWYyQnUwb3pnbURrWFRyZjVBeWo1cjEyNVBHOU85a2Ftd05ab0p0dFNBQmp6MVZyV0hRQ05uMWh4SzcwbFlxMjNHbXIxVEo2MGRGc1lPOFBRaGI2eVRsSWdjX2RxRzlqQy1PRDhLcFNKdGpKWGxqZUZNbW13VTBod0xKWU1kUG9JbkNiUXRvTFdlSjdRckJOUFEwTDZtZw?oc=5)
-- [talkSPORT: Premier League farce reignited with independent panel verdict on Yoro red card](https://news.google.com/rss/articles/CBMikAFBVV95cUxQWkxrZjk2aU5yUzUyRkFpOUVGTlE1LU5HcWdTVWNCbnFLSFZyTTg3akc0MXY3bWExcUx5MzJsSGxmSTVPU0RUV2ZOWHpvdUhkUnlGM01RQVdXRm9GT0NrQW4xNUQxZFpXcG9wcUpLSUhhajdZa0J3SkUyNFNmOFBsdllWc3BwQzVvSWdBdVE5VFI?oc=5)
-- [The New York Times: Premier League panel backs Leny Yoro red card after FA overturn ban](https://news.google.com/rss/articles/CBMioAFBVV95cUxQb2dqVDkwMjdVdTNzZmY0NF9NcXJlMzFJMnVob1FyUndhMjE0NjFBNEpYUGFONkNjU1RJNjN1d202QXhRc2c1QXVvejVpNmZfZlRsU0xsSFQtMkZHOXZJbDN3NDZUUzBXVUxHSGlkWm5kSkhDa3ViUXV1M2U3ZHVRcXl1WktHVjNGZTlORXIzbXp0QzR1LVNjWGhfWnF0THRu?oc=5)
-- [BBC: Leny Yoro red card: Premier League Key Match Incidents Panel backs decision](https://news.google.com/rss/articles/CBMia0FVX3lxTE5VNGk1SGRRWV9vWE5hZEY4MldoSUZfeTRhSXNubnN5UHBnRnRhZ3RYdjVUOHhoRVgzVVJvQ1JDTXhxQzZoRHlmY3FCN2xBSmgxRmdYOVhZMDhmeFRUVzVGVnhqS3NDMjdGZGZr?oc=5)
-- [Yahoo Sports: Premier League panel unanimously backs Leny Yoro red card despite successful appeal](https://news.google.com/rss/articles/CBMimgFBVV95cUxPdzQxYTN4ZzJwSElYZU5pMzZQbExMNFZVVWtVQVFrTERNelZ0Nk9nOERlNHhDNk9rZ2RGQS1oWEJsTkh6dW43Y1loSXdDRnFpWXNZRi1MczV4bDg2Y2NoczJET0Z0TmR3bnluZC1VbjAwNVB6Tk9FbkN3aW0tdGhYRV9iQ0l0NTluLXlfTUdJSXdCMS04VFZmWFVB?oc=5)
+- [Sky Sports: Leny Yoro red card - KMI Panel supports referee Sam Barrott's decision despite FA overturning red card](https://www.skysports.com/football/news/13619108/leny-yoro-red-card-key-match-incidents-panel-supports-referee-sam-barrotts-decision-to-send-yoro-off-at-liverpool-despite-fa-overturning-red-card)
+- [The Independent via Yahoo Sports: Premier League panel backs controversial Leny Yoro red card against Liverpool](https://sports.yahoo.com/soccer/articles/premier-league-panel-backs-controversial-125821715.html)
+- [Evening Standard via Yahoo Sports: Red card twist as panel support Leny Yoro punishment](https://sports.yahoo.com/articles/man-united-red-card-twist-105655302.html)
+- [Liverpool.com: Leny Yoro red card vs Liverpool ruled correct by panel despite FA overturning ban](https://www.liverpool.com/liverpool-fc-news/features/leny-yoro-red-card-vs-34998755)
+- [Vanguard: Premier League panel backs Yoro red card despite FA reversal](https://vanguardngr.com/2026/12/premier-league-panel-backs-yoro-red-card-despite-fa-reversal)

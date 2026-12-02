@@ -1,41 +1,38 @@
-# Premier League Panel Unanimously Backs Yoro Red Card Despite Overturned Ban
+# Premier League Panel Unanimously Backs Yoro Red Card the FA Had Already Overturned
 
-*A 5-0 vote by the Key Match Incidents Panel creates an unusual standoff after the FA previously rescinded the Manchester United defender's suspension.*
+*Two English football bodies looked at the same eighth-minute foul on Alexander Isak and reached opposite verdicts. Here is why.*
 
 **News** · 2026-12-02
 
-The Premier League's Key Match Incidents Panel has unanimously endorsed referee Sam Barrott's decision to dismiss Manchester United center-back Leny Yoro during their 4-0 defeat against Liverpool at Anfield on 22 November.
+The Premier League's Key Match Incidents (KMI) Panel has ruled unanimously that referee Sam Barrott was right to send off Manchester United defender Leny Yoro against Liverpool, even though the Football Association had already overturned the red card on appeal.
 
-All five members of the independent review body concluded that the French defender was rightfully shown a straight red card in the eighth minute for halting Liverpool forward Alexander Isak. The ruling creates a stark institutional split: the Football Association's regulatory commission had already upheld United's appeal last week and rescinded Yoro's three-match ban.
+Yoro was shown a straight red card in the eighth minute of United's 4-0 defeat at Anfield on Saturday, 22 November, for bringing down Liverpool striker Alexander Isak and denying him an obvious goalscoring opportunity. It was Mauricio Pochettino's first match as United manager. United appealed, and an independent FA regulatory commission cancelled Yoro's one-match suspension.
 
-According to the KMI Panel's assessment released on 2 December, the foul occurred outside the penalty area, and Isak was more likely than approaching goalkeeper Senne Lammens to collect the loose ball. The panel also returned a 5-0 vote confirming that video assistant referee John Brooks was right not to intervene.
+On Wednesday, 2 December, the KMI Panel published its verdict on the same incident: 5-0 in favour of the red card, and 5-0 in favour of the video assistant referee, John Brooks, not intervening. The foul was outside the penalty area, the panel said, and Isak was judged more likely than United goalkeeper Senne Lammens to gain control of the ball.
 
-## Contrasting Systems, Opposite Outcomes
+## Same foul, two verdicts
 
-The contradiction stems from how English football's two disciplinary authorities operate. An FA regulatory commission evaluates appeals based on dossiers submitted directly by clubs. In this dispute, Manchester United submitted speed tracking data arguing that Isak, even at maximum sprint speed, would have remained at least 1.8 meters away from the ball when Lammens arrived.
+The two bodies reached opposite answers because they do different jobs and look at different evidence.
 
-While the FA commission admitted it could not independently verify that mathematical model, it gave the submission enough weight to overturn the dismissal.
+The FA commission rules on appeals. United sent it three camera angles of the incident, clips of an earlier overturned red card for Pascal Struijk, and their own analysis claiming Isak was "at best 1.8m short of reaching the ball". The commission said it could not verify that analysis and treated it with caution. But its three members, former Blackburn winger Stuart Ripley, former goalkeeper Mick Kearns and former striker Tony Agana, agreed unanimously that Isak's heavy touch had passed control of the ball towards Lammens, that Isak would not have had an obvious goalscoring opportunity without the foul, and that the referee had made an "obvious error".
 
-By contrast, the Premier League's five-member panel—comprising three former players alongside one delegate each from the league and refereeing body Pro Ref—does not accept submissions from clubs. Instead, it reviews raw pitch footage and referee-to-VAR communication recordings to evaluate decisions against league officiating instructions. Howard Webb, the chief refereeing officer at Pro Ref, had publicly supported Barrott's call days earlier, stating the red card was not an obvious blunder.
+The KMI Panel does not hear appeals and its verdict changes no result or suspension. Its five members, three former players or coaches, one Premier League representative and one representative of the referees' body Pro Ref, judge whether the officials applied the Laws correctly, using the standard of a "clear and obvious error". On that test, all five found no error.
 
-## Other Contested Incidents Upheld
+## What the officials said
 
-United manager Mauricio Pochettino had publicly questioned the competence of Brooks following the Anfield fixture, citing multiple officiating grievances. The panel reviewed those incidents and dismissed United's complaints in both instances.
+Pro Ref's chief refereeing officer Howard Webb had already backed the decision on the Match Officials Mic'd Up programme. He said most people would see it as correct, with Isak moving quickly towards the ball, and that the alternative view, that Lammens might get there first, was debatable but "not clearly wrong". The released VAR audio showed Brooks backing Barrott's call and judging that Isak would "likely" reach the ball first, with assistant VAR Paul Howard agreeing.
 
-A seventh-minute penalty appeal regarding Jeremy Jacquet's tangle with Bryan Mbeumo was deemed mutual movement where neither player committed a clear infraction, falling beneath the penalty threshold. The panel also backed Dominik Szoboszlai's subsequent free-kick goal, noting that Bradley Barcola's stance near the defensive wall was prompted by Bruno Fernandes pushing him and did not illegally obstruct United's vision.
+Pochettino had questioned VAR's role in the dismissal after the game.
 
-Contradictions between the two bodies remain rare but documented. In October, the FA rescinded Brighton defender Pascal Struijk's red card against Sunderland despite the KMI panel later endorsing it. In May 2025, the KMI panel ruled that Bournemouth midfielder Lewis Cook should not have been sent off against Manchester City, even after the FA had rejected the club's appeal.
+## Why it matters
+
+Yoro keeps his clean record: the KMI verdict cannot bring back a suspension the FA has cancelled. But the split leaves referees, clubs and fans with two official answers to one question. The same thing happened with Struijk's red card, the precedent United used in their own appeal, which the FA also overturned. For United, the panel's ruling changes nothing on the pitch. For the referees, it is backing from the league's own review body at a time when decisions are under scrutiny across the Premier League.
 
 ---
 **Sources**
 
-- [Premier League panel backs Yoro red card](https://sports.yahoo.com/soccer/articles/yoro-red-card-unanimously-backed-101556135.html)
-- [Premier League panel backs Yoro red despite FA overturning ban](https://www.bbc.com/sport/football)
-- [BBC Sport: Premier League panel backs Yoro red despite FA overturning ban](https://www.bbc.co.uk/sport/football/articles/cqm2jv435g2po?at_medium=RSS&at_campaign=rss)
-- [Modern Ghana: Leny Yoro red card: Premier League Key Match Incidents Panel backs decision](https://news.google.com/rss/articles/CBMingFBVV95cUxPMlc2clp0b0ZaRTZYMVpDblpydzJkSW1XNm1fVVhRNVBaLVlxUlZISFZaeWZUckJ5N2wzYThpUVBBUzZXUHhZanV2dnpheTBaX2V3MXcwQ01qWFlsakpFeFNSeXV4UjVPTXZ4alBkZEYxYi1HY1VKZmM4VGMteVJaRXZlZEoybl95cWNfNkNVbGtmWUF2M2U1d2NUa1JBUdIBnAFBVV95cUxOaGtJR1dtZkxRT281cWp4OEVRdlpYM3FVSDhyXy1YVDZ0cGF6NUFEZ1JsNDNGckZuSHd4RmhMWU1SNjNnWDVkYW00ejZwdExhaDlIY2phSHFRT2NuZjM1TFR1Z3c4VnE5blZrTzhyUGE0WkNYQmE3clo3YTVyeHdsLTJBVnZWRlBkVnlzUXBLSV9nVVZHSzZpV2pHeGs?oc=5)
-- [The Independent – Sport: Premier League panel backs controversial Leny Yoro red card against Liverpool](https://www.independent.co.uk/sport/football/leny-yoro-red-card-kmi-panel-manchester-united-liverpool-b3095398.html)
-- [The Independent: Expert panel backs referee over Leny Yoro red card despite ban being overturned](https://news.google.com/rss/articles/CBMitgFBVV95cUxPeWF0Y1dDNmVCTXVidDBDVkRadDFlZ3JCNWYyQnUwb3pnbURrWFRyZjVBeWo1cjEyNVBHOU85a2Ftd05ab0p0dFNBQmp6MVZyV0hRQ05uMWh4SzcwbFlxMjNHbXIxVEo2MGRGc1lPOFBRaGI2eVRsSWdjX2RxRzlqQy1PRDhLcFNKdGpKWGxqZUZNbW13VTBod0xKWU1kUG9JbkNiUXRvTFdlSjdRckJOUFEwTDZtZw?oc=5)
-- [talkSPORT: Premier League farce reignited with independent panel verdict on Yoro red card](https://news.google.com/rss/articles/CBMikAFBVV95cUxQWkxrZjk2aU5yUzUyRkFpOUVGTlE1LU5HcWdTVWNCbnFLSFZyTTg3akc0MXY3bWExcUx5MzJsSGxmSTVPU0RUV2ZOWHpvdUhkUnlGM01RQVdXRm9GT0NrQW4xNUQxZFpXcG9wcUpLSUhhajdZa0J3SkUyNFNmOFBsdllWc3BwQzVvSWdBdVE5VFI?oc=5)
-- [The New York Times: Premier League panel backs Leny Yoro red card after FA overturn ban](https://news.google.com/rss/articles/CBMioAFBVV95cUxQb2dqVDkwMjdVdTNzZmY0NF9NcXJlMzFJMnVob1FyUndhMjE0NjFBNEpYUGFONkNjU1RJNjN1d202QXhRc2c1QXVvejVpNmZfZlRsU0xsSFQtMkZHOXZJbDN3NDZUUzBXVUxHSGlkWm5kSkhDa3ViUXV1M2U3ZHVRcXl1WktHVjNGZTlORXIzbXp0QzR1LVNjWGhfWnF0THRu?oc=5)
-- [BBC: Leny Yoro red card: Premier League Key Match Incidents Panel backs decision](https://news.google.com/rss/articles/CBMia0FVX3lxTE5VNGk1SGRRWV9vWE5hZEY4MldoSUZfeTRhSXNubnN5UHBnRnRhZ3RYdjVUOHhoRVgzVVJvQ1JDTXhxQzZoRHlmY3FCN2xBSmgxRmdYOVhZMDhmeFRUVzVGVnhqS3NDMjdGZGZr?oc=5)
-- [Yahoo Sports: Premier League panel unanimously backs Leny Yoro red card despite successful appeal](https://news.google.com/rss/articles/CBMimgFBVV95cUxPdzQxYTN4ZzJwSElYZU5pMzZQbExMNFZVVWtVQVFrTERNelZ0Nk9nOERlNHhDNk9rZ2RGQS1oWEJsTkh6dW43Y1loSXdDRnFpWXNZRi1MczV4bDg2Y2NoczJET0Z0TmR3bnluZC1VbjAwNVB6Tk9FbkN3aW0tdGhYRV9iQ0l0NTluLXlfTUdJSXdCMS04VFZmWFVB?oc=5)
+- [Sky Sports: Leny Yoro red card - KMI Panel supports referee Sam Barrott's decision despite FA overturning red card](https://www.skysports.com/football/news/13619108/leny-yoro-red-card-key-match-incidents-panel-supports-referee-sam-barrotts-decision-to-send-yoro-off-at-liverpool-despite-fa-overturning-red-card)
+- [The Independent via Yahoo Sports: Premier League panel backs controversial Leny Yoro red card against Liverpool](https://sports.yahoo.com/soccer/articles/premier-league-panel-backs-controversial-125821715.html)
+- [Evening Standard via Yahoo Sports: Red card twist as panel support Leny Yoro punishment](https://sports.yahoo.com/articles/man-united-red-card-twist-105655302.html)
+- [Liverpool.com: Leny Yoro red card vs Liverpool ruled correct by panel despite FA overturning ban](https://www.liverpool.com/liverpool-fc-news/features/leny-yoro-red-card-vs-34998755)
+- [Vanguard: Premier League panel backs Yoro red card despite FA reversal](https://vanguardngr.com/2026/12/premier-league-panel-backs-yoro-red-card-despite-fa-reversal)
