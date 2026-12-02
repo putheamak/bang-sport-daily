@@ -426,6 +426,10 @@ def _page(cfg, lang, title, desc, body, alternates: dict[str, str], canonical: s
     cols = cfg.get("columnists") or {}
     foot_sections = "".join(f'<li><a href="{section_file(k)}">{E(section_name(cfg, k, lang))}</a></li>' for k in NAV_ORDER if k in cols)
     og = f'<meta property="og:image" content="{E(_abs(cfg, og_image))}">' if og_image else ""
+    # 2 Dec 2026: Flipboard/Facebook show og:title as the card headline; the " — Bang Sport Daily" suffix only
+    # belongs in the browser tab (og:site_name names the site on the card instead)
+    suffix = f" — {_site_name(cfg, lang)}"
+    og_title = title[:-len(suffix)] if title.endswith(suffix) and len(title) > len(suffix) else title
     return f"""<!doctype html>
 <html lang="{HTML_LANG[lang]}">
 <head>
@@ -433,7 +437,7 @@ def _page(cfg, lang, title, desc, body, alternates: dict[str, str], canonical: s
 <title>{E(title)}</title>
 <meta name="description" content="{E(desc)}">
 {f'<link rel="canonical" href="{base}/{pretty_path(canonical)}">' if base else ''}{alt}
-<meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}"><meta property="og:type" content="article">{og}
+<meta property="og:title" content="{E(og_title)}"><meta property="og:site_name" content="{E(_site_name(cfg, lang))}"><meta property="og:description" content="{E(desc)}"><meta property="og:type" content="article">{og}
 <meta name="twitter:card" content="summary_large_image">
 <link rel="alternate" type="application/rss+xml" href="feed.xml" title="RSS">
 <link rel="preload" href="../fonts/oswald-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
