@@ -1,12 +1,14 @@
-2026-12-02 09:13:08,194 INFO Updating story 2026-12-02-news-c28a00 from inbox
-2026-12-02 09:13:08,194 INFO Adapting to zh ...
-2026-12-02 09:13:08,881 INFO Gemini models available: 26 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
-2026-12-02 09:13:35,227 WARNING No free-licence lead photo for Wikipedia article "China women's national volleyball team"
-2026-12-02 09:13:35,919 WARNING No free-licence lead photo for Wikipedia article 'China national basketball team'
-2026-12-02 09:13:36,558 WARNING No free-licence lead photo for Wikipedia article 'Chinese Super League'
-2026-12-02 09:13:36,938 INFO Exported 2 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-02
-2026-12-02 09:13:38,507 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
-2026-12-02 09:13:38,604 INFO Stories kept out of Google: 27
-2026-12-02 09:13:42,500 INFO Website built: 125 published stories, 423 pages
-2026-12-02 09:13:42,500 INFO Imported 1 editor's article(s): 2026-12-02-news-c28a00
-2026-12-02 09:13:42,503 INFO Gemini today (2026-12-02, Pacific): gemini-3.8-flash 11 ok / 0 failed (17,797 in / 23,326 out tokens) · estimated cost if billed: US$0.101
+2026-12-02 09:15:03,754 INFO Updating story 2026-12-02-news-c28a00 from inbox
+2026-12-02 09:15:03,755 INFO Adapting to zh ...
+2026-12-02 09:15:04,432 INFO Gemini models available: 26 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
+2026-12-02 09:15:32,414 INFO Photo check Workers'_Stadium_from_the_Western_Stands.jpg (Wikimedia Commons, 4032x3024): OK, licence 'CC BY-SA 4.0'
+2026-12-02 09:15:32,670 WARNING No free-licence lead photo for Wikipedia article 'Zhu Ting'
+2026-12-02 09:15:32,798 INFO Photo check Li_Yueru_2025_(cropped).jpg (Wikimedia Commons, 1837x2691): OK, licence 'CC BY-SA 2.0'
+2026-12-02 09:15:44,611 INFO Photo check 2026-12-02-news-c28a00 #2 "Workers' Stadium in Beijing, home of Chi": OK
+2026-12-02 09:15:55,275 INFO Photo check 2026-12-02-news-c28a00 #3 "Li Yueru of China's women's basketball t": OK
+2026-12-02 09:15:55,537 INFO Exported 2 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-02
+2026-12-02 09:15:57,839 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
+2026-12-02 09:15:57,923 INFO Stories kept out of Google: 27
+2026-12-02 09:16:01,825 INFO Website built: 125 published stories, 423 pages
+2026-12-02 09:16:01,825 INFO Imported 1 editor's article(s): 2026-12-02-news-c28a00
+2026-12-02 09:16:01,827 INFO Gemini today (2026-12-02, Pacific): gemini-3.8-flash 14 ok / 0 failed (21,955 in / 26,665 out tokens) · estimated cost if billed: US$0.116

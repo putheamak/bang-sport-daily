@@ -12,6 +12,16 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 **1. 🟢 OK** · cover<br>Caption: **General Administration of Sport of China**<br>2022 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:General_Administration_of_Sport_of_China_(20221028162400).jpg)<br>AI sees: _Headquarters of the General Administration of Sport of China in Beijing_
 <br clear="left">
 
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Workers%27_Stadium_from_the_Western_Stands.jpg/1280px-Workers%27_Stadium_from_the_Western_Stands.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**2. 🟢 OK**<br>Caption: **Workers' Stadium in Beijing, home of Chinese Super League club Beijing Guoan**<br>2023 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Workers%27_Stadium_from_the_Western_Stands.jpg)<br>AI sees: _interior view of Workers' Stadium with Beijing FC seating_
+<br clear="left">
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Li_Yueru_2025_%28cropped%29.jpg/1280px-Li_Yueru_2025_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**3. 🟢 OK**<br>Caption: **Li Yueru of China's women's basketball team**<br>2025 · CC BY-SA 2.0 · [source](https://commons.wikimedia.org/wiki/File:Li_Yueru_2025_(cropped).jpg)<br>AI sees: _Chinese basketball player Li Yueru playing for the Seattle Storm_
+<br clear="left">
+
 ---
 
 ## 📝 DRAFT · South Korea Edges Singapore 8-6 to Take Top Spot at ITTF Mixed Team World Cup
