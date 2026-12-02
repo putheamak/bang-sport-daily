@@ -1,43 +1,41 @@
-# China Sets 2029 Target to Overhaul Football, Basketball and Volleyball
+# China Sets 2029 Deadline to Overhaul Elite Sport, Putting Football, Basketball and Volleyball First
 
-*The General Administration of Sport issues a 22-point directive enforcing mixed club ownership, salary caps, and an end to bureaucratic micromanagement.*
+*A State Council-approved directive calls for broader club ownership, tighter control of transfers and wages, and an end to 'gold medals above all' thinking.*
 
 **News** · 2026-12-02
 
-On Wednesday, 2 December 2026, China's General Administration of Sport, acting with the approval of the State Council, published a national directive titled "Opinions on Reforming and Improving the Competitive Sports Management System and Operating Mechanism". The document establishes a 2029 deadline to construct a modernized nationwide system for competitive athletics, ordering tailored overhauls for China's "Big Three" team sports: football, basketball, and volleyball.
+China's General Administration of Sport on Wednesday, 2 December 2026, published a directive titled "Opinions on Reforming and Improving the Competitive Sports Management System and Operating Mechanism". The document, dated 30 November and issued with the approval of the State Council, sets 2029 as the deadline for a new national system for elite sport and orders separate reforms for China's "three big ball sports": football, basketball and volleyball.
 
-## Overhauling the 'Big Three' Ball Sports
+## A new system by 2029
 
-The 22-measure plan requires sports governing bodies to transition away from direct bureaucratic intervention toward an operational framework that combines legal, administrative, economic, and technological instruments. Sports management centers and national associations must clarify their jurisdictional boundaries, transferring operational authority to individual sports associations while ministry offices focus strictly on regulatory policy.
+By 2029, the directive says, China should have a "new whole-nation system" for elite sport that is still led by the government but open to many more players: universities, companies, clubs, associations and even families. The operating model is meant to become more open, more dynamic and more sustainable.
 
-For football, basketball, and volleyball, the policy orders the creation of international training pathways to place top domestic athletes in overseas environments. The directive also mandates the integration of higher education institutions into the national squad pipeline, instructing universities and local governments to assemble and support representative teams alongside traditional state training institutes.
+The 22 measures in the document shift the way sport is run. Sports authorities are told to move away from relying mainly on administrative orders and to combine legal, administrative, economic and technological tools instead. Government offices are to concentrate on research and policy, while day-to-day work passes to the sports management centres and the individual sports associations. Restrictions on forming teams, staging events and entering competitions are to be eased step by step, so that market money and expertise flow into elite sport.
 
-## Mixed Ownership and Salary Caps for Clubs
+## Football, basketball and volleyball
 
-Across professional competitions, including the Chinese Super League and the Chinese Basketball Association, the directive mandates modern enterprise governance and diversified equity restructuring. Authorities must establish strict market admission and exit criteria, while bringing in independent commercial operators to run club operations and league tournaments.
+The "three big ball sports" get their own measure. Reforms of their management are to proceed sport by sport, national teams at every level are to be strengthened, and the best players are to be developed through an internationalised training system. Universities are named as a key part of the revival, and the document allows national teams to be formed together with universities.
 
-The policy introduces tighter regulatory oversight on sports agents, player transfers, and player wages. The directive explicitly repudiates the "gold medals at all costs" and "money-fueled preparation" philosophies, targeting the heavy corporate debt and sudden club dissolutions that impacted Chinese professional sports over the preceding decade.
+At the grassroots, local governments are encouraged to build connected primary-to-high-school pathways for young footballers, basketball and volleyball players, and to set up youth training centres in sports schools, ordinary schools and community organisations, with private clubs paid to help through government purchase of services.
 
-## Integrity, Fan Culture, and the 2029 Horizon
+## Clubs, transfers and wages
 
-Beyond corporate structures, the guidelines outline an inter-agency crackdown alongside public security departments against match manipulation, ethical misconduct, and commercialized celebrity fan culture known as *fanquan*. The state sports body stated that maintaining discipline and sporting integrity is necessary to preserve long-term competitive sustainability.
+For professional sport, the directive calls for a modern company structure at clubs, equity diversification reform to broaden ownership, and clearer rules on which clubs may enter and leave leagues. It asks for stronger management of player transfers and salaries, and for rules on the conduct of sports agents. The document does not set a salary cap.
 
-The policy builds upon recent grassroots reforms, including the Chinese Football Association's 23 November 2026 "Red Print" blueprint, which established standardized youth competition structures across nine age categories. With national squads targeting qualification for the 2028 Los Angeles Olympics and the 2029 structural deadline, the new measures aim to replace centralized administrative commands with commercial and institutional stability.
+These measures come after a decade in which several Chinese Super League clubs, including the 2020 champions Jiangsu, folded when their owners ran into financial trouble.
+
+## 'Gold medals above all' and fan culture
+
+Measure 19 tells the sector to correct the thinking of "gold medals above all" and "money-driven preparation". The same measure calls for a standing cooperation mechanism between sports authorities, the police and other departments to fight match-fixing, illegal gambling and other misconduct in competitive sport, and for a firm clean-up of chaotic "fan circle" behaviour, the celebrity-style fan culture known in China as *fanquan*.
+
+The directive also keeps the old priorities in place. Winning honour for the country remains the "highest goal" of elite sport, and the whole-nation system's strength in concentrating resources is to be retained, now alongside the market, universities and clubs.
 
 ---
 **Sources**
 
-- [中国官方：分类推进足球、篮球、排球管理体制机制改革](https://www.chinanews.com.cn/ty/2026/12-02/10741317.shtml)
-- [体育总局印发关于改革完善竞技体育管理体制和运行机制的意见，推动“三大球”改革振兴](https://www.sohu.com/a/961162121_121106875)
-- [China to reform governance of football, basketball and volleyball](https://www.zaobao.com.sg/realtime/china/story20261202-7901170)
-- [sohu.com](https://www.sohu.com/a/1109279320_362042?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334)
-- [sohu.com](https://m.sohu.com/a/1109274170_121019331?scm=10001.198_14-198_14_exp.0.0-0-0-0-0.)
-- [ifeng.com](https://finance.ifeng.com/c/8yWd4TJd29p)
-- [zaobao.com.sg](https://www.zaobao.com.sg/en/news/china/china-reform-governance-football-basketball-and-volleyball)
-- [legal500.com](https://www.legal500.com/guides/chapter/china-sports-law/)
-- [sixthtone.com](https://www.sixthtone.com/news/1019339)
-- [globaltimes.cn](https://www.globaltimes.cn/page/202512/1349740.shtml)
-- [中国新闻网: 中国官方：分类推进足球、篮球、排球管理体制机制改革](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5nTk5BNkZla09CdmVvX1lEYlpFQWJIbDNmR2hKUHlkZndmTXJvNlpyOEJvX1ZtWlVlV0dwUVA4dnZxbGFNOVpYM29rU2N4c2FfSENCRm5ZdWVvbkVGcFpTVFBxamlRb3Iz?oc=5)
-- [Sohu: 国家体育总局：分类推进足球、篮球、排球管理体制机制改革](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOERiUlJBdXl3Q0c1NkxpRVhzU2prY1ZVSkhWYVpBQVZjTHh1OUhuUWhvSUdYRUlGeXRERFkxMXExRkdRZGtockl4dHJ6cllfUnRaTmlqV2kzcUN5OEJsd1VGcU5jVDJnNDc1X181MFB2UFo3TTR0emhhelhSczhaY2tWOVRGYkY3?oc=5)
-- [新京报: 国家体育总局：分类推进足球、篮球、排球管理体制机制改革](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Ed3hncUpZRjBVWDl6R0w3R0poOFVJT0kzR3EwRWVWaXY1Sk9aUnllVzUxQ2xfOVhOUXU0R2RNQVlReDVxWXVLaTRyM2xkS0JhazRCamt2aWtnWDBIbVZVQXNPLUg?oc=5)
-- [新浪网: 国家体育总局：分类推进足球、篮球、排球管理体制机制改革](https://news.google.com/rss/articles/CBMiS0FVX3lxTE00enZFdXdBVnpTaXhETVVGMUk5b1dxSHJNVkUtY1VydVdTTFdad25FWnphZEVzVjhPajViV1pNbDZVc0hTbXpaYXhRUQ?oc=5)
+- [China News Service: 中国官方：分类推进足球、篮球、排球管理体制机制改革](https://www.chinanews.com.cn/ty/2026/12-02/10741317.shtml)
+- [The Paper: 国家体育总局印发通知：分类推进足球、篮球、排球管理体制机制改革 (full text)](https://www.thepaper.cn/newsDetail_forward_34606924)
+- [Beijing News via Sina: 国家体育总局：分类推进足球、篮球、排球管理体制机制改革 (full text)](https://finance.sina.com.cn/tech/roll/2026-12-02/doc-inkatmfe6904936.shtml)
+- [on.cc: 內地擬3年內改革體育管理體制　振興三大球打擊假賭黑](https://hk.on.cc/hk/bkn/cnt/news/20261202/bkn-20261202154535105-1202_00822_001.html)
+- [Lianhe Zaobao](https://www.zaobao.com.sg/realtime/china/story20261202-7901170)
+- [Wikipedia: Jiangsu F.C. (2020 Chinese Super League champions, dissolved February 2021)](https://en.wikipedia.org/wiki/Jiangsu_F.C.)
