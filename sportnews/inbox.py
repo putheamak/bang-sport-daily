@@ -143,8 +143,9 @@ def _update_existing(cfg: dict, meta: dict, body: str, social: str) -> dict | No
     a["updated_at"] = now_iso(cfg)
     if all(isinstance(loc.get(l), dict) and loc[l].get("headline") for l in cfg["languages"].get("others", ["zh", "ru"])):
         a["translated_at"] = a["updated_at"]
-    if meta.get("photos"):                           # 2 Dec 2026: a fix can add photos
-        _apply_details(a, {"photos": meta["photos"]})
+    extra = {k: meta[k] for k in ("photos", "match") if meta.get(k)}   # 2 Dec 2026: a fix can add photos / a result card
+    if extra:
+        _apply_details(a, extra)
     a["_update"] = True
     return a
 
