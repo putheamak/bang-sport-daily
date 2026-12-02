@@ -1,0 +1,73 @@
+{
+ "date": "2026-12-02",
+ "paragraphs": [
+  {
+   "kind": "hook",
+   "caption": "Sol Campbell enters Hall of Fame",
+   "spoken": "Sol Campbell enters Hall of Fame. Your day in sport. This is Bang Sport Daily.",
+   "ids": [
+    "2026-12-01-news-e08740"
+   ]
+  },
+  {
+   "kind": "story",
+   "caption": "Sol Campbell has been inducted into the Premier League Hall of Fame after a vote by its 26 existing members.",
+   "spoken": "Sol Campbell has been inducted into the Premier League Hall of Fame after a vote by its 26 existing members.",
+   "key": "Sol Campbell honoured",
+   "ids": [
+    "2026-12-01-news-e08740"
+   ],
+   "sport": "football",
+   "headline": "Sol Campbell Inducted Into Premier League Hall of Fame Following Peer Vote"
+  },
+  {
+   "kind": "story",
+   "caption": "China is dropping its gold medals above all mindset, setting a 2029 deadline to rebuild football, basketball and volleyball.",
+   "spoken": "China is dropping its gold medals above all mindset, setting a 2029 deadline to rebuild football, basketball and volleyball.",
+   "key": "China sports reform",
+   "ids": [
+    "2026-12-02-news-c28a00"
+   ],
+   "sport": "football",
+   "headline": "China Drops 'Gold Medals Above All', Sets 2029 Deadline to Rebuild Football, Basketball and Volleyball"
+  },
+  {
+   "kind": "story",
+   "caption": "Five ties, 40 games won and four lost: three of China's four lost games came in the opening mixed doubles, and none in the women's singles.",
+   "spoken": "Five ties, 40 games won and four lost: three of China's four lost games came in the opening mixed doubles, and none in the women's singles.",
+   "key": "40 games won",
+   "ids": [
+    "2026-12-01-news-649263"
+   ],
+   "sport": "Table tennis",
+   "headline": "Analysis: Why China Keep Winning 8-1 in Chengdu, and Where Their Rivals Can Still Hurt Them"
+  },
+  {
+   "kind": "story",
+   "caption": "Shelly-Ann Fraser-Pryce and Sir Mo Farah have been named official ambassadors for the 2027 World Athletics Championships in Beijing.",
+   "spoken": "Shelly-Ann Fraser-Pryce and Sir Mo Farah have been named official ambassadors for the 2027 World Athletics Championships in Beijing.",
+   "key": "Beijing 2027 ambassadors",
+   "ids": [
+    "2026-12-01-news-57c37a"
+   ],
+   "sport": "athletics",
+   "headline": "Fraser-Pryce and Farah Appointed Ambassadors for Beijing 2027 World Championships"
+  },
+  {
+   "kind": "outro",
+   "caption": "Full stories at bangsportdaily.com",
+   "spoken": "Full stories at bang sport daily dot com.",
+   "ids": []
+  }
+ ],
+ "style": {
+  "accent": "blue",
+  "hook": "flash",
+  "hook_bg": "dark",
+  "cap": 88,
+  "words": 4,
+  "cut": 2.4,
+  "zoom": 0.04,
+  "pattern": "grid"
+ }
+}

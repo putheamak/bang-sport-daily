@@ -20,5 +20,25 @@
    "zoom": 0.06,
    "pattern": "grid"
   }
+ },
+ "2026-12-02": {
+  "ids": [
+   "2026-12-01-news-e08740",
+   "2026-12-02-news-c28a00",
+   "2026-12-01-news-649263",
+   "2026-12-01-news-57c37a"
+  ],
+  "made": "2026-12-02T13:51:43+00:00",
+  "approved": false,
+  "style": {
+   "accent": "blue",
+   "hook": "flash",
+   "hook_bg": "dark",
+   "cap": 88,
+   "words": 4,
+   "cut": 2.4,
+   "zoom": 0.04,
+   "pattern": "grid"
+  }
  }
 }
