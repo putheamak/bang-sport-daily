@@ -1130,6 +1130,11 @@ def build_site(cfg: dict) -> None:
         (DOCS / "news-sitemap.xml").write_text(_news_sitemap(cfg, pub, base), encoding="utf-8")
         (DOCS / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {base}/sitemap.xml\n"
                                          f"Sitemap: {base}/news-sitemap.xml\n")
+        try:                                      # editor, 2 Dec 2026: alert on big sitemap changes
+            from .sitemapwatch import check as sitemap_check
+            sitemap_check()
+        except Exception as e:  # noqa: BLE001
+            log.warning("Sitemap watch skipped: %s", str(e)[:200])
     # Review page with drafts — OFF by default because a GitHub Pages site is public.
     if cfg["publish"].get("drafts_on_site", False):
         shutil.copy(TEMPLATE_DIR / "dashboard.html", DOCS / "review.html")

@@ -1869,3 +1869,18 @@ def test_ensure_asia_is_once_a_day():
     assert regions.ensure_asia(items, picked, 1, 1, 0.3, today={"sea": 1})[0]["title"] == "Global A"
     assert regions.ensure_asia(items, picked, 1, 1, 0.3, today={})[0]["title"] == "China B"
     assert regions.ensure_asia(items, picked, 1, 1, 0.3, today={"china": 1}, caps={"china": 1})[0]["title"] == "Global A"
+
+
+def test_sitemap_watch_alerts_only_on_big_change(tmp_path, monkeypatch):
+    from sportnews import common, sitemapwatch
+    monkeypatch.setattr(common, "DOCS", tmp_path / "docs"); monkeypatch.setattr(common, "DATA", tmp_path / "data")
+    (tmp_path / "docs").mkdir(); (tmp_path / "data").mkdir()
+    def write(n): (tmp_path / "docs" / "sitemap.xml").write_text("".join(f"<loc>https://x.com/en/s{i}</loc>" for i in range(n)))
+    sent = []
+    write(100); assert sitemapwatch.check(send=lambda m: sent.append(m) or True)["alert"] is False   # first run
+    write(103); assert sitemapwatch.check(send=lambda m: sent.append(m) or True)["alert"] is False   # a normal day
+    write(60);  r = sitemapwatch.check(send=lambda m: sent.append(m) or True)
+    assert r["alert"] and r["removed"] == 43 and "103 -> 60" in sent[-1]
+    import json
+    pend = json.loads((tmp_path / "data" / "indexnow.json").read_text())["pending"]
+    assert len(pend) == 43                                     # Bing is told about the removed pages
