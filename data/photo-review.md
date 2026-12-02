@@ -4,26 +4,6 @@ Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
-## 📝 DRAFT · China Drops 'Gold Medals Above All', Sets 2029 Deadline to Rebuild Football, Basketball and Volleyball
-`2026-12-02-news-c28a00` · 2026-12-02
-
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/General_Administration_of_Sport_of_China_%2820221028162400%29.jpg/1280px-General_Administration_of_Sport_of_China_%2820221028162400%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **General Administration of Sport of China**<br>2022 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:General_Administration_of_Sport_of_China_(20221028162400).jpg)<br>AI sees: _Headquarters of the General Administration of Sport of China in Beijing_
-<br clear="left">
-
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Workers%27_Stadium_from_the_Western_Stands.jpg/1280px-Workers%27_Stadium_from_the_Western_Stands.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **Workers' Stadium in Beijing, home of Chinese Super League club Beijing Guoan**<br>2023 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Workers%27_Stadium_from_the_Western_Stands.jpg)<br>AI sees: _interior view of Workers' Stadium with Beijing FC seating_
-<br clear="left">
-
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Li_Yueru_2025_%28cropped%29.jpg/1280px-Li_Yueru_2025_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
-
-**3. 🟢 OK**<br>Caption: **Li Yueru of China's women's basketball team**<br>2025 · CC BY-SA 2.0 · [source](https://commons.wikimedia.org/wiki/File:Li_Yueru_2025_(cropped).jpg)<br>AI sees: _Chinese basketball player Li Yueru playing for the Seattle Storm_
-<br clear="left">
-
----
-
 ## 📝 DRAFT · South Korea Edges Singapore 8-6 to Take Top Spot at ITTF Mixed Team World Cup
 `2026-12-02-news-11bd57` · 2026-12-02
 
@@ -60,6 +40,26 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Thoeun_Theara.jpg/1280px-Thoeun_Theara.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
 
 **3. 🟢 OK**<br>Caption: **Thoeun Theara**<br>2021 · CC BY-SA 2.0 · [source](https://commons.wikimedia.org/wiki/File:Thoeun_Theara.jpg)<br>AI sees: _Cambodian Kun Khmer fighter Thoeun Theara in a boxing ring_
+<br clear="left">
+
+---
+
+## ✅ live · China Drops 'Gold Medals Above All', Sets 2029 Deadline to Rebuild Football, Basketball and Volleyball
+`2026-12-02-news-c28a00` · 2026-12-02
+
+<img src="../docs/photos/c/494a16161470987a-640.jpg" width="240" align="left" hspace="10">
+
+**1. 🟢 OK** · cover<br>Caption: **General Administration of Sport of China**<br>2022 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:General_Administration_of_Sport_of_China_(20221028162400).jpg)<br>AI sees: _Headquarters of the General Administration of Sport of China in Beijing_
+<br clear="left">
+
+<img src="../docs/photos/c/3e4121de87193094-640.jpg" width="240" align="left" hspace="10">
+
+**2. 🟢 OK**<br>Caption: **Workers' Stadium in Beijing, home of Chinese Super League club Beijing Guoan**<br>2023 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Workers%27_Stadium_from_the_Western_Stands.jpg)<br>AI sees: _interior view of Workers' Stadium with Beijing FC seating_
+<br clear="left">
+
+<img src="../docs/photos/c/95e5fc6a6f68a670-640.jpg" width="240" align="left" hspace="10">
+
+**3. 🟢 OK**<br>Caption: **Li Yueru of China's women's basketball team**<br>2025 · CC BY-SA 2.0 · [source](https://commons.wikimedia.org/wiki/File:Li_Yueru_2025_(cropped).jpg)<br>AI sees: _Chinese basketball player Li Yueru playing for the Seattle Storm_
 <br clear="left">
 
 ---
