@@ -605,7 +605,7 @@ def ensure_match_card(a: dict) -> bool:
     """Add the match card after the photos (a photo stays the cover) if the story is about one finished match,
     or the fight card if it is about one finished fight (editor: the card leads when there is no photo of the winner)."""
     imgs = a.get("images") or []
-    if any(i.get("card") for i in imgs):
+    if a.get("no_card") or any(i.get("card") for i in imgs):     # editor can turn the card off (e.g. a death)
         return False
     if valid_fight(a.get("fight")) and not valid_match(a.get("match")):
         try:

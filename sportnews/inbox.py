@@ -143,9 +143,23 @@ def _update_existing(cfg: dict, meta: dict, body: str, social: str) -> dict | No
     a["updated_at"] = now_iso(cfg)
     if all(isinstance(loc.get(l), dict) and loc[l].get("headline") for l in cfg["languages"].get("others", ["zh", "ru"])):
         a["translated_at"] = a["updated_at"]
-    extra = {k: meta[k] for k in ("photos", "match") if meta.get(k)}   # 2 Dec 2026: a fix can add photos / a result card
+    # 2 Dec 2026 (editor): a fix can add photos / a result card, remove photos or the card, and choose the cover
+    rm = [str(x).lower() for x in meta.get("remove_photos") or []]
+    if rm:
+        a["images"] = [i for i in a.get("images") or []
+                       if not any(r in f'{i.get("subject", "")} {i.get("page", "")}'.lower() for r in rm)]
+    if meta.get("no_card"):
+        a["images"] = [i for i in a.get("images") or [] if not i.get("card")]
+        a.pop("match", None); a.pop("fight", None)
+        a["no_card"] = True
+    extra = {k: meta[k] for k in ("photos", "match") if meta.get(k)}
     if extra:
         _apply_details(a, extra)
+    if meta.get("cover"):
+        imgs = a.get("images") or []
+        hit = [i for i in imgs if str(meta["cover"]).lower() in f'{i.get("subject", "")} {i.get("page", "")}'.lower()]
+        if hit:
+            a["images"] = [hit[0]] + [i for i in imgs if i is not hit[0]]
     a["_update"] = True
     return a
 
