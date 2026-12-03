@@ -1,5 +1,386 @@
 [
   {
+    "id": "2026-12-03-news-dbb9b2",
+    "slug": "karina-ibragimova-edges-punrawee-ruenros-to-win-world-boxing",
+    "date": "2026-12-03",
+    "created": "2026-12-03T18:41:23+07:00",
+    "type": "news",
+    "status": "draft",
+    "model": "gemini-3.8-flash",
+    "sport": "combat",
+    "tags": [
+      "Boxing",
+      "World Boxing Cup",
+      "Karina Ibragimova",
+      "Kazakhstan Boxing",
+      "Tashkent"
+    ],
+    "athletes": [
+      "Karina Ibragimova",
+      "Punrawee Ruenros"
+    ],
+    "image_subjects": [
+      "Karina Ibragimova",
+      "Tashkent",
+      "Wu Shih-yi"
+    ],
+    "match": null,
+    "fight": {
+      "event": "World Boxing Cup Finals 2026",
+      "date": "3 December 2026",
+      "winner": "Karina Ibragimova",
+      "loser": "Punrawee Ruenros",
+      "method": "Split decision (3:2)",
+      "round": 3,
+      "time": "3:00",
+      "note": "Ibragimova wins women's 57kg gold"
+    },
+    "facts_to_verify": [],
+    "sources": [
+      {
+        "title": "World Boxing: 132 Boxers from 30 National Federations to Compete at the World Boxing Cup Finals 2026 in Tashkent",
+        "url": "https://worldboxing.org"
+      },
+      {
+        "title": "Qazinform: Kazakhstan's Karina Ibragimova earns World Boxing Cup gold in Tashkent",
+        "url": "https://en.inform.kz"
+      },
+      {
+        "title": "Kursiv Media: Карина Ибрагимова принесла Казахстану второе золото финала Кубка мира по боксу",
+        "url": "https://kursiv.media"
+      },
+      {
+        "title": "Vesti.kz: Решением судей обернулся бой Казахстана за золото Кубка мира по боксу",
+        "url": "https://vesti.kz"
+      },
+      {
+        "title": "vringe.com",
+        "url": "https://vringe.com/news/205556-dva-zolota-kazakhstana-v-tashkente.htm"
+      },
+      {
+        "title": "kursiv.media",
+        "url": "https://kz.kursiv.media/2026-12-03/mgpz-karina-ibragimova-prinesla-kazahstanu-vtoroe-zoloto-finala-kubka-mira-po-boksu/"
+      },
+      {
+        "title": "vesti.kz",
+        "url": "https://vesti.kz/amateur/resheniem-sudey-obernulsya-boy-kazahstana-zoloto-kubka-mira-391916/"
+      },
+      {
+        "title": "wikipedia.org",
+        "url": "https://ru.wikipedia.org/wiki/%D0%98%D0%B1%D1%80%D0%B0%D0%B3%D0%B8%D0%BC%D0%BE%D0%B2%D0%B0,_%D0%9A%D0%B0%D1%80%D0%B8%D0%BD%D0%B0_%D0%A5%D0%B0%D0%B1%D0%B8%D1%80%D0%BE%D0%B2%D0%B0"
+      },
+      {
+        "title": "worldboxing.org",
+        "url": "https://worldboxing.org/132-boxers-from-30-national-federations-to-compete-at-the-world-boxing-cup-finals-2026-in-tashkent/"
+      },
+      {
+        "title": "sportilinet.kz",
+        "url": "https://sportilinet.kz/boxing/karina-ibragimova-vyirvala-pobedu-napryajennom-finale-stala-chempionkoy-kubka-mira-tashkente-17356/"
+      },
+      {
+        "title": "worldboxing.org",
+        "url": "https://worldboxing.org/world-boxing-cup-finals-2026/"
+      },
+      {
+        "title": "vrknews.kz",
+        "url": "https://vrknews.kz/en/37492-20261129-152800"
+      },
+      {
+        "title": "boxrec.com",
+        "url": "https://boxrec.com/en/box-am/899637"
+      },
+      {
+        "title": "NUR.KZ: Казахстанка Карина Ибрагимова стала чемпионкой Кубка мира по боксу",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPd1ZmRGUybC1YbV9mMXJKNFhXUUZIcG9EZ1FGX2hOc2ZNUUVaMHo0VDdTVmx2MUx4WnZkRGpLcERtUWhCWDI0Y2syQjF2d3pWSkFsQjhwZ1l2ZDlmcnFhWDlIcUdiMVhWbDRNY2VmMXJpZWdoSV82NXJzTXZFZTBZQWxWMmRjX09OOGlxdFhweTU2YkVxQl9kN2Iwd1QtUUlfenhhdmJTX1EzdG9L?oc=5"
+      },
+      {
+        "title": "Inbusiness.kz: Казахстанка Карина Ибрагимова завоевала золото Кубка мира по боксу",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMndoUVlpWThEYUhQaHMxWnRvLTNLbFpvYzJsT3hGdU1oQ0JTWGE0c190UUVnemdZQTU5d2FvV2c2bGIwZG9Ha2hvTUFPWTlxWmc2QjU4WnhXcnBUTzVvWkhlekJHN0U4LXdYVDRaZ0FDT0Fra254dDlpTHNVWTU0a2RwOE9XVnc3aU5SRk9ZelNTVWNUMHlYbWlheWQ?oc=5"
+      },
+      {
+        "title": "Sportinfo.kz: Карина Ибрагимова стала победительницей этапа Кубка мира по боксу",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYkp4ZFhhNkZvYjVkdmYzX0JfWUhyVkpBdVREQ1B3T2R1LUZDSV90OWk5UV9QZ08tUXRocWVDWWszdUZDbnlVcVY1OHZkb0VRVVNhV1pHbllYOGJxMU1MUUoyWmFsV3dNSDQ4ODNVVzdqLTREalJfS2Fvd3lUWUVfOTZOVXlKNUFMak12OHlrdVAxSEFBcFVSZmdZelJNZzFIakpyREE5NHA4dnc4bXJxTmFtTjlCUlp5?oc=5"
+      },
+      {
+        "title": "Qaz365.kz: Карина Ибрагимова принесла Казахстану золото Кубка мира по боксу",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUXhIUWMzSzgwSGMtSlB4MG9GYzBua0FRVmJYcWZnaWNLSzhaYkkxSHR6LThXUHpsX2hxLWFxeVRFZHNaMnItU3FoNGpCeFRNZGZxMVhDczBnRmRvb1FsMGR5aTNyQ2EzMVlfZlRFdW5IQUFwM2drdlQ5ZUVqWlpMMjNFT0xqandrb2pSOURKMTZYcXZxOThCOUFzaXVmT1Rw0gGmAUFVX3lxTFBUREJTRFVCU2FKSlBYMWpSbEdCc1N0TjNYME9CR1VlMTZNOFd1NDh4OFN1S2RpcFhGdHZCNEtDaTB1c3UtYnVsOWJRMkJ2ZUJuWi1NRkhmYkwtSGtJLV92cU5ub3RYOV9hZmlEV0l5Qi1fODlyd1hQbDNsX3U3bmplRmdzdC1XOEg5Qy0zOTh4Z0pFanlmMXJoSkRmZ2l1ekZTWGlnU3c?oc=5"
+      },
+      {
+        "title": "Казинформ: Карина Ибрагимова завоевала золото Кубка мира по боксу в Ташкенте",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdG10R3g2UUNxZXVERFFfOEEzdTdUZVdJdFdoWnU1MFRYeGNabDgyM2lQaVpDUTZpSDd1emZPZUtaRnVuMURUZnlrMThOT0gyUjV3TVZyWmMyS3I5OTVtNHAyNTd0VXZNaUprSnJxSzBhWGhNTWRUbjJQZWFyYlBwd05JV2ZVV1duelB2LWVLQ1o2THJteHNXNUxOaGZqZ0NKa0HSAaMBQVVfeXFMUHJFZzhUcjdHdWhFd19YSXRXTlRMX21TUFhWcDVSV1pUS0E2cVNKR0N0X29jRUN1N2E2T2tvQV9LZmxlSExoRXo2MU9kS3Q0dzNkNkNRNDAyZ3R1WGF6TkhIb25KZzJuN1NraF9JSlFRUmpQZHNnY0dLWVh1ZU41ZHJ2Z1RUWkllUXhlcnhpc05KekZRUFI0eDU4Q3VScklJUWs5aw?oc=5"
+      },
+      {
+        "title": "Kursiv Media: Карина Ибрагимова принесла Казахстану второе золото финала Кубка мира по боксу",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdWNER2NXdWE1VThQZ3ZobU1rVTB2TlVac3V1WFl6Q3dmU0VxZ3VkdDJKRks5d3BYaTJJNlJLNWtGdkR1SFRIbzc3akM4aVlETHAwYWhSTEpLZ1M5XzVHcFR2c0pWTDBRWDRpTzMweDYxd0ExU0dvUTRTSzBJdGk3eHVNQ3NaNkNvYjdMX2Q2c0VGcDUzdHNnbFJsZWkyWUtNRmM2VVZ5MEdFTjhFS1k0U0t1MkYzZl9hZmJN?oc=5"
+      },
+      {
+        "title": "Ұлттық олимпиадалық комитет: Карина Ибрагимова завоевала \"золото\" Кубка мира по боксу",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUUdRaEU3TXBDXzZuSW95dC0xYUtkbE1fc051REY3c0t2QUs5REJyUlhfd042amNuVUpmbExjSGNrV3M2U2lLX3NKOXFFMkJoSGNwNmFONjl6YXZhd0RTRVYyc09BNHU2ZHlUVjRKMk5ENjVaX0NkaXhCem9qRUxZWHQzZVF2Rm5MNG9EZUZqLTJfUjZF?oc=5"
+      },
+      {
+        "title": "Новости Zakon.kz: Карина Ибрагимова принесла Казахстану второе \"золото\" Кубка мира по боксу",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdmF1NE01ZnpJX0s0VXAzZHZaNzg2Wnl0Y1BEQ04waVlJOVplaWp2TDlWdEFrNllmTU1OdnFRXzNJWTZDaURrc2padXljR0dadnp2MTNvTXdDSHJHdWotWVpicEd1eEE1NkJULXpLSEFobHJibEtHc3BWTVhUMEVBbHN3UHl3UWhjTm12eUlMUEZHVE9BRUtweUVaVGVUZ3d1a3NkSEl1VFZ3UmZVQ2xDb1AtbnRiZWPSAbcBQVVfeXFMUHZhdTRNNWZ6SV9LNFVwM2R2Wjc4Nlp5dGNQRENOMGlZSTlaZWlqdkw5VnRBazZZZk1NTnZxUV8zSVk2Q2lEa3NqWnV5Y0dHWnZ6djEzb013Q0hyR3VqLVlaYnBHdXhBNTZCVC16S0hBaGxyYmxLR3NwVk1YVDBFQWxzd1B5d1FoY05tdnlJTFBGR1RPQUVLcHlFWlRlVGd3dWtzZEhJdVRWd1JmVUNsQ29QLW50YmVj?oc=5"
+      }
+    ],
+    "published_to": [],
+    "originality": {
+      "overlap": 0.0,
+      "longest": 0,
+      "phrases": []
+    },
+    "grounded": true,
+    "en": {
+      "headline": "Karina Ibragimova Edges Punrawee Ruenros to Win World Boxing Cup Gold in Tashkent",
+      "seo_title": "Karina Ibragimova wins World Boxing Cup gold in Tashkent",
+      "subheadline": "The Kazakh featherweight edged Thailand's Punrawee Ruenros 3:2 on the scorecards to claim Kazakhstan's second gold in Uzbekistan.",
+      "body_markdown": "Kazakhstan’s Karina Ibragimova captured the women’s featherweight (57 kg) title at the World Boxing Cup Finals in Tashkent on Thursday, 3 December 2026, defeating Thailand’s Punrawee Ruenros by split decision.\n\nThree judges scored the bout for Ibragimova (30:27, 29:28, 29:28), while two favored Ruenros (29:28, 29:28). The 30-year-old Kazakh southpaw earned a 3:2 nod on the judges' cards in the opening round before establishing control in the second frame with a 4:1 advantage. Although Ruenros took the final round 3:2, Ibragimova protected her combined lead through the final bell at the Martial Arts Arena in Tashkent’s Olympic City.\n\n## Three consecutive victories to featherweight gold\n\nThursday’s final concluded an undefeated three-bout campaign in Tashkent for Ibragimova. She opened the tournament on 28 November with a unanimous points win over Chinese Taipei's Wu Shih-yi, an Olympic bronze medallist from Paris 2024. In the semifinals on 29 November, Ibragimova advanced with a 4:1 split decision against Serbia’s Natalia Shadrina.\n\nIbragimova, who represented Kazakhstan at the Paris 2024 Olympic Games, entered the competition with three career World Championship medals: bronze at 60 kg in New Delhi in 2018, bronze at 57 kg in Istanbul in 2022, and silver at 57 kg in New Delhi in 2023. She also earned an Asian Championship gold medal in Amman in 2022 and silver at the Hangzhou Asian Games in 2023.\n\n## Kazakhstan's podium haul in the finals\n\nIbragimova's victory secured Kazakhstan’s second gold medal of the afternoon session in Tashkent. Earlier on Thursday, Farukh Tokhtasynov won the men’s 70 kg title after Uzbekistan’s Asian champion Abdulloh Madaminov withdrew before the bout because of injury.\n\nThe World Boxing Cup Finals featured 132 boxers from 30 national federations across 20 weight divisions, serving as the season finale following earlier stages in Brazil and China. Kazakhstan concluded the tournament with at least five medals, adding Ibragimova's and Tokhtasynov's golds to bronze finishes by Oner Seilkhan (80 kg), Sultanbek Aibaruly (85 kg), and Dina Islambekova (+80 kg), with light heavyweight Daulet Tolemisov scheduled to face Uzbekistan's Akmaljon Isroilov in the evening session.",
+      "social_post": "30 to 27 on the decisive scorecard sealed a hard-fought world title in Uzbekistan. Kazakhstan’s Karina Ibragimova claimed the 57 kg gold medal at the World Boxing Cup Finals in Tashkent on Thursday, edging Thailand’s Punrawee Ruenros in a 3:2 split decision after three demanding rounds. The victory caps a tournament run that included wins over Olympic medallist Wu Shih-yi and Serbia’s Natalia Shadrina. How high does this rank among Kazakhstan's boxing achievements this season? Share your thoughts below. #Boxing #Kazakhstan #WorldBoxing"
+    },
+    "zh": {
+      "headline": "险胜泰国好手鲁恩罗斯，伊布拉吉莫娃问鼎拳击世界杯塔什干站金牌",
+      "seo_title": "伊布拉吉莫娃3-2险胜夺金：哈萨克斯坦问鼎世界杯",
+      "subheadline": "哈萨克斯坦羽量级名将在乌兹别克斯坦打满三回合，以3比2的分歧判定险胜泰国选手鲁恩罗斯，为哈萨克斯坦代表队斩获当日第二金。",
+      "body_markdown": "2026年12月3日星期四，在塔什干举行的世界拳击杯总决赛（World Boxing Cup Finals）女子羽量级（57公斤级）决战中，哈萨克斯坦名将卡琳娜·伊布拉吉莫娃（Karina Ibragimova）通过分歧判定击败泰国选手潘拉维·鲁恩罗斯（Punrawee Ruenros），强势夺冠。\n\n五位裁判中有三位打出支持伊布拉吉莫娃的比分（30:27、29:28、29:28），另外两位则判定鲁恩罗斯获胜（29:28、29:28）。现年30岁的哈萨克斯坦左势好手在首回合以3比2微弱优势占得先机，次首局更是以4比1确立明显主动权。尽管鲁恩罗斯在最后一个回合以3比2发起反扑，但伊布拉吉莫娃在塔什干奥林匹克城武道竞技场顶住了攻势，将领先优势牢牢保持到了全场终场铃声响起。\n\n## 三连胜强势加冕羽量级桂冠\n\n这场胜利为伊布拉吉莫娃在塔什干的不败之旅画上了圆满句号。她在11月28日打响揭幕战，以一致判定完胜2024年巴黎奥运会铜牌得主、中国台北选手吴诗仪；随后在11月29日的半决赛中，她以4比1的分歧判定淘汰了塞尔维亚选手娜塔莉亚·沙德里娜（Natalia Shadrina），昂首挺进决赛。\n\n曾代表哈萨克斯坦出战巴黎奥运会的伊布拉吉莫娃此前已三度斩获世锦赛奖牌：包括2018年新德里世锦赛60公斤级铜牌、2022年伊斯坦布尔世锦赛57公斤级铜牌，以及2023年新德里世锦赛57公斤级银牌。此外，她还在2022年安曼亚锦赛上夺金，并在2023年杭州亚运会上收获一枚银牌。\n\n## 哈萨克斯坦健儿总决赛捷报频传\n\n伊布拉吉莫娃的登顶为哈萨克斯坦代表团锁定了当天下午赛事的第二枚金牌。在早些时候进行的男子70公斤级决赛中，乌兹别克斯坦的亚锦赛冠军阿卜杜拉·马达米诺夫（Abdulloh Madaminov）因伤弃权，法鲁赫·托赫塔西诺夫（Farukh Tokhtasynov）不战而胜夺冠。\n\n本次世界拳击杯总决赛作为继巴西站和中国站之后的全年收官之战，共吸引了来自30个国家和地区拳协的132名拳手出战20个级别的争夺。哈萨克斯坦队在本届赛事中至少进账五枚奖牌：除伊布拉吉莫娃与托赫塔西诺夫夺金外，奥内尔·塞勒汗（Oner Seilkhan，80公斤级）、苏丹别克·艾巴鲁利（Sultanbek Aibaruly，85公斤级）和迪娜·伊斯兰别科娃（Dina Islambekova，80公斤以上级）均摘得铜牌；轻重量级选手达乌列特·托列米索夫（Daulet Tolemisov）则将在晚场对阵东道主乌兹别克斯坦名将阿克马尔忠·伊斯罗伊洛夫（Akmaljon Isroilov）。",
+      "social_post": "三回合鏖战，关键记分卡30比27锁定胜局！哈萨克斯坦名将卡琳娜·伊布拉吉莫娃在世界拳击杯总决赛塔什干站57公斤级决战中，以3比2分歧判定险胜泰国好手鲁恩罗斯，强势斩获金牌。从击败奥运铜牌得主吴诗仪到力挫塞尔维亚强敌沙德里娜，伊布拉吉莫娃用无可挑剔的发挥统治赛场。你如何评价哈萨克斯坦拳击队本赛季的表现？欢迎在评论区分享你的看法！#拳击 #哈萨克斯坦 #世界拳击杯"
+    },
+    "region": "global",
+    "images": [
+      {
+        "url": "../photos/card-2026-12-03-news-dbb9b2.png",
+        "page": "",
+        "artist": "Bang Sport Daily (graphic)",
+        "license": "Own work",
+        "license_url": "",
+        "subject": "Karina Ibragimova def. Punrawee Ruenros · Split decision (3:2) · Round 3 · 3:00 · World Boxing Cup Finals 2026",
+        "via": "",
+        "card": true,
+        "year": 2026,
+        "width": 1200,
+        "height": 675
+      }
+    ],
+    "standards": [
+      {
+        "level": "BLOCK",
+        "area": "photos",
+        "msg": "Only 1 picture(s). Rule: at least 2 relevant pictures (people in the story, venue, match card). Add free photos in photos.yaml, or use publish-anyway if no free photo exists"
+      },
+      {
+        "level": "INFO",
+        "area": "facts",
+        "msg": "Strong claim 'undefeated': confirm it in a source before publishing"
+      },
+      {
+        "level": "WARN",
+        "area": "sources",
+        "msg": "4 source(s) are homepages, not articles: https://worldboxing.org, https://en.inform.kz, https://kursiv.media"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-03-news-c8dcde",
+    "slug": "phoenix-suns-acquire-dejounte-murray-in-trade-sending-jalen-",
+    "date": "2026-12-03",
+    "created": "2026-12-03T18:40:18+07:00",
+    "type": "news",
+    "status": "draft",
+    "model": "gemini-3.8-flash",
+    "sport": "basketball",
+    "tags": [
+      "NBA",
+      "Phoenix Suns",
+      "New Orleans Pelicans",
+      "Jalen Green",
+      "Dejounte Murray"
+    ],
+    "athletes": [
+      "Jalen Green",
+      "Dejounte Murray",
+      "Devin Booker"
+    ],
+    "image_subjects": [
+      "Dejounte Murray",
+      "Jalen Green",
+      "Devin Booker",
+      "Phoenix Suns"
+    ],
+    "match": null,
+    "fight": null,
+    "facts_to_verify": [],
+    "sources": [
+      {
+        "title": "Suns Trading Jalen Green To Pelicans For Dejounte Murray, Draft Picks",
+        "url": "https://www.hoopsrumors.com/2026/12/suns-trading-jalen-green-to-pelicans-for-dejounte-murray-draft-picks.html"
+      },
+      {
+        "title": "Report: Suns trading Jalen Green to Pelicans for Dejounte Murray",
+        "url": "https://www.sportsnet.ca/nba/article/report-suns-trading-jalen-green-to-pelicans-for-dejounte-murray/"
+      },
+      {
+        "title": "Phoenix Suns Trade Jalen Green to Pelicans, Per Report",
+        "url": "https://www.si.com/nba/suns/news/phoenix-suns-trade-jalen-green-new-orleans-pelicans-dejounte-murray"
+      },
+      {
+        "title": "si.com",
+        "url": "https://www.si.com/nba/suns/onsi/phoenix-suns-trade-jalen-green-new-orleans-pelicans"
+      },
+      {
+        "title": "sportsnet.ca",
+        "url": "https://www.sportsnet.ca/nba/article/report-suns-trading-jalen-green-to-pelicans-for-dejounte-murray/"
+      },
+      {
+        "title": "clutchpoints.com",
+        "url": "https://clutchpoints.com/nba/phoenix-suns/suns-news-jalen-green-trade-pelicans-dejounte-murray-package"
+      },
+      {
+        "title": "arizonasports.com",
+        "url": "https://arizonasports.com/nba/phoenix-suns/suns-trade-jalen-green-to-pelicans-for-dejounte-murray-pick-swap"
+      },
+      {
+        "title": "crescentcitysports.com",
+        "url": "https://crescentcitysports.com/pelicans-finally-trade-dejounte-murray-acquire-jalen-green-from-suns/"
+      },
+      {
+        "title": "hoopsrumors.com",
+        "url": "https://www.hoopsrumors.com/2026/12/suns-trading-jalen-green-to-pelicans-for-dejounte-murray-draft-picks.html"
+      },
+      {
+        "title": "Inquirer Sports: NBA: Suns trade Jalen Green to Pelicans, acquire Dejounte Murray",
+        "url": "https://sports.inquirer.net/709821/nba-suns-trade-jalen-green-to-pelicans-acquires-dejounte-murray"
+      },
+      {
+        "title": "Bleacher Report: Dejounte Murray, Draft Pick Traded to Suns & Jalen Green Goes to Pelicans, NBA Rumors Reveal Details",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUTk2VjBqeEpIYXBhR0pMbDBoU1hKMF92RVZFeThLS3hHbWtwOVFJUEx0c003Y1MzcDlpa2UwaGdIT2hIQXd0cnBXMWd1NHN6OFhLVDZabnIxXzRLdTRTMG41UlR4QXp1by1oN0ZIbDAyWDRocXEyOFdNc3FZSmhYWTNYQkljTmNsZVhNdnpxNnFPWG8tNWY5RFdSX1N4T0Y3cG02RjZ3enVRLXc2Y2pTaldkaTNTc3g1T0xIX3BCNHNuMlJidnFleFZIa05YcHRL?oc=5"
+      },
+      {
+        "title": "Yahoo Sports – NBA: Suns-Pelicans trade grades for Jalen Green, Dejounte Murray swap",
+        "url": "https://sports.yahoo.com/nba/articles/suns-pelicans-trade-grades-jalen-054039898.html"
+      },
+      {
+        "title": "NBA.com: Reports: Suns trade Jalen Green to Pelicans for Dejounte Murray and pick",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE14b1lZUjY1SnN2RGtGZ2FnVDYzLXNnV0JKVS1JeXB3ODhaN21IOW1kYVBUc3d5UURLV29zNmhRT2NCMW1ab29SUnV4RE8wOGV5a2V6NW1aSHNYdk82THVSX0ZiM2dpUXRmSHc1ZGNaU1JaY1B3LV9QWHE2eWQ?oc=5"
+      },
+      {
+        "title": "ESPN: Sources: Suns trading Jalen Green to Pelicans for Dejounte Murray",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUlNWN0E4YmRtSFJGenBId0EzSENfbUhmUGNTN2s5SXo2c2czc0lOb1B6ZU5RQVc0b0JqUUtfVTJLc3Y2dzJyeGhxOFdTbFZrRExoWFJWcFdXY3BldjFub1A5dldRNmJ6S0Z5ems5WEh4dEpDeFJqejhxM2lSWXh0eXNNRTZnNzIwMFJJcWlTRjY1SlBIVlVjX3dtSDZfNTQ?oc=5"
+      },
+      {
+        "title": "CBS Sports: NBA rumors: Pelicans, Suns making progress on potential Dejounte Murray for Jalen Green trade",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZUxrbWZnNkd4YjZwZmg5TTVYOVdYQW03ckdEU252QmpsVUwtMU9TQW9IMjRnTEo2dlFYcXo5b0hSSWpNQlAtVWdyVEN6RGRhNG1HbFpud2FBVnhpZThsQm5paWFMRnJDWXBGWm1kQzloM253VmF5THZ0dnlGTnA1UDd0R2ZjT0RlbUtHX2c1N0NnLXBack1fNVlR?oc=5"
+      }
+    ],
+    "published_to": [],
+    "originality": {
+      "overlap": 0.0,
+      "longest": 0,
+      "phrases": []
+    },
+    "grounded": true,
+    "en": {
+      "headline": "Phoenix Suns Acquire Dejounte Murray in Trade Sending Jalen Green to New Orleans Pelicans",
+      "seo_title": "Suns trade Jalen Green to Pelicans for Dejounte Murray",
+      "subheadline": "The Western Conference swap sends the former All-Star to Phoenix alongside future draft capital and $3 million in cash.",
+      "body_markdown": "The Phoenix Suns agreed late Wednesday night to trade guard Jalen Green to the New Orleans Pelicans in exchange for guard Dejounte Murray, a 2033 second-round draft pick, and a 2032 second-round pick swap, according to ESPN. Phoenix is also sending $3 million in cash to New Orleans as part of the transaction.\n\n## A backcourt experiment cut short\n\nThe trade ends Green’s tenure in Phoenix less than two seasons after he arrived from the Houston Rockets in the blockbuster deal for Kevin Durant. Asked to take on lead playmaker duties alongside Devin Booker, Green found his scoring rhythm hindered. Through 20 appearances this season, the 24-year-old averaged 13.1 points, 3.6 rebounds, and 3.0 assists while shooting 41.8 percent from the floor and 30.0 percent from three-point range. Phoenix entered Wednesday with a 10-11 record and held the league's lowest plus-minus rating among starting lineups.\n\nGreen was held out of Phoenix's 116-101 win against the Sacramento Kings on Wednesday due to illness as trade talks reached a conclusion.\n\n\"It's the hardest part of the league,\" Booker told reporters following Wednesday's victory. \"You develop relationships with these guys, and I always said Jalen came in, his intention was right. He wanted to learn, he wanted to make it work. We simply, you know, just couldn't and we kept trying. I wish them the best moving forward. That's a brother of mine that I'll remain in contact with, and you pray for a better opportunity for him to show his talent off.\"\n\n## Murray ends New Orleans standoff\n\nFor New Orleans, the deal resolves a tense situation that escalated on Nov. 13 when Murray formally requested a trade. The 30-year-old guard had expressed dissatisfaction with his role on a Pelicans squad that sits at 7-16 under head coach Jamahl Mosley. Murray arrived in New Orleans in the summer of 2024 from the Atlanta Hawks, but a torn Achilles tendon severely limited his availability over the prior season.\n\nIn nine appearances this season, Murray averaged 13.4 points, 4.6 rebounds, 4.4 assists, and 1.6 steals on 43.1 percent shooting. He is under contract for $32.8 million this season and holds a $30.8 million player option for 2027–28.\n\n## Fresh start for Green and a new floor general in Phoenix\n\nMurray is scheduled to arrive in Phoenix on Thursday and could make his team debut as early as Sunday, according to Arizona Sports. His arrival provides Phoenix with a natural distributor to ease Booker's ball-handling load.\n\nNew Orleans acquires an explosive 24-year-old guard who fits into a younger core alongside sophomores Jeremiah Fears and Derik Queen. The trade also offers a crucial reset for Green, whose maternal Filipino roots have made him one of the NBA's most followed athletes across Southeast Asia. In New Orleans, Green will have the opportunity to return to his primary scoring role before deciding on a $36 million player option for the 2027–28 season.",
+      "social_post": "9 games, 13.4 points, and a trade request granted: the Phoenix Suns have acquired Dejounte Murray from the New Orleans Pelicans in exchange for Jalen Green, a 2033 second-round pick, a 2032 pick swap, and $3 million in cash. Green leaves Phoenix after averaging 13.1 points in 20 games, giving the 24-year-old a clean slate in New Orleans while Murray joins Devin Booker in Phoenix. Who won this Western Conference swap? Share your thoughts below! #NBA #Suns #Pelicans"
+    },
+    "zh": {
+      "headline": "太阳鹈鹕达成重磅交易：德章泰·默里空降菲尼克斯，杰伦·格林转投新奥尔良",
+      "seo_title": "太阳鹈鹕交易：杰伦·格林换德章泰·默里",
+      "subheadline": "西部后场大换血：前全明星控卫驰援太阳，鹈鹕收获未来选秀资产及300万美元现金。",
+      "body_markdown": "据ESPN报道，菲尼克斯太阳队于周三深夜与新奥尔良鹈鹕队达成协议，送出后卫杰伦·格林（Jalen Green），换来后卫德章泰·默里（Dejounte Murray）、一个2033年次轮选秀权以及2032年的次轮签互换权。作为交易的一部分，太阳还将向鹈鹕送出300万美元现金。\n\n## 匆匆收场的后场实验\n\n这笔交易宣告了格林太阳生涯的终结——从他作为凯文·杜兰特重磅交易的核心筹码从休斯敦火箭加盟至今，还不足两个赛季。在被要求与德文·布克搭档并承担主要组织核心重任后，格林的个人得分节奏大受影响。本赛季出战的20场比赛中，这位24岁的后卫场均仅得到13.1分、3.6个篮板和3.0次助攻，投篮命中率和三分命中率分别跌至41.8%和30.0%。截至周三，太阳战绩仅为10胜11负，首发阵容的正负值更是位列全联盟垫底。\n\n在周三太阳116-101击败萨克拉门托国王的比赛中，格林因病缺席，而彼时双方的交易谈判已进入尾声。\n\n「这是联盟中最残酷的一部分，」布克在周三赛后接受采访时坦言，「你和这些家伙建立了深厚的感情。我一直都说，杰伦来到这里时初衷是好的，他渴望学习，想尽一切办法让搭档奏效。但现实就是，我们试了一次又一次，却始终没能打出来。我祝他未来一切顺利，他永远是我的好兄弟，我们会一直保持联系，我也祈祷他能迎来更好的机会去尽情展现自己的天赋。」\n\n## 默里终结新奥尔良僵局\n\n对鹈鹕而言，这笔交易彻底化解了一场不断升级的更衣室危机。11月13日，默里正式提出交易申请，这位30岁的后卫对自己在主教练贾马尔·莫斯利（Jamahl Mosley）麾下所扮演的角色公开表达了不满，而鹈鹕当时的战绩也仅为惨淡的7胜16负。默里于2024年夏天从亚特兰大老鹰转投新奥尔良，但跟腱撕裂的重伤严重限制了他上赛季的出勤率。\n\n本赛季至今，默里出战9场，场均贡献13.4分、4.6个篮板、4.4次助攻和1.6次抢断，投篮命中率为43.1%。他本赛季的薪水为3280万美元，并持有2027-28赛季价值3080万美元的球员选项。\n\n## 格林迎崭新篇章，太阳喜迎正印指挥官\n\n据《亚利桑那体育》（Arizona Sports）报道，默里预计将于周四抵达菲尼克斯，最早可能在周日迎来太阳首秀。他的到来为太阳注入了一位真正的球场指挥官，能够极大分担布克的控球与组织重担。\n\n而鹈鹕则得到了一位运动能力炸裂的24岁新星，格林将完美融入球队由二年级生杰里迈亚·菲尔斯（Jeremiah Fears）和德里克·奎因（Derik Queen）组成的年轻核心群。此外，由于母系拥有菲律宾血统，格林在整个东南亚都拥有极高的人气，此番转会对他而言也是一次至关重要的重启契机。在新奥尔良，格林将重回自己最得心应手的第一得分手角色，随后再去权衡自己在2027-28赛季那份价值3600万美元的球员选项。",
+      "social_post": "9场比赛，场均13.4分，正式交易申请获批！菲尼克斯太阳与新奥尔良鹈鹕达成重磅互换：太阳送出杰伦·格林及300万美元现金，换来德章泰·默里、2033年次轮签和2032年次轮签互换权！格林在太阳场均仅得13.1分后迎来新生，而默里则空降菲尼克斯联手布克。这笔西部大交易，你觉得谁赚了？快来聊聊你的看法！#NBA #太阳 #鹈鹕 #杰伦格林 #德章泰默里"
+    },
+    "region": "global",
+    "images": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Dejounte_Murray_2022.jpg/1280px-Dejounte_Murray_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Dejounte_Murray_2022.jpg",
+        "artist": "Erik Drost",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "description": "Steph Curry, LaMelo Ball, and Dejonte Murray",
+        "width": 1200,
+        "height": 1530,
+        "year": 2022,
+        "subject": "Dejounte Murray",
+        "asked": "Dejounte Murray",
+        "page_title": "Dejounte Murray",
+        "check": {
+          "v": 2,
+          "key": "https://commons.wikimedia.org/wiki/file:dejounte_murray_2022.jpg|Dejounte Murray",
+          "verdict": "ok",
+          "flags": [],
+          "shows": "Dejounte Murray running on court during the 2022 NBA All-Star Game",
+          "reason": "The photo clearly shows NBA player Dejounte Murray wearing his 2022 All-Star uniform.",
+          "by": "ai"
+        }
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Jalen_Green_2022_%28cropped%29.jpg/1280px-Jalen_Green_2022_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Jalen_Green_2022_(cropped).jpg",
+        "artist": "All-Pro Reels",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "description": "Jalen Green before the game, 2022",
+        "width": 1200,
+        "height": 2029,
+        "year": 2022,
+        "subject": "Jalen Green",
+        "asked": "Jalen Green",
+        "page_title": "Jalen Green",
+        "check": {
+          "v": 2,
+          "key": "https://commons.wikimedia.org/wiki/file:jalen_green_2022_(cropped).jpg|Jalen Green",
+          "verdict": "ok",
+          "flags": [],
+          "shows": "Jalen Green in Houston Rockets warm-up gear",
+          "reason": "Clearly shows NBA player Jalen Green in basketball attire matching the caption and description.",
+          "by": "ai"
+        }
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Devin_Booker%2C_Olympic_Games_2024_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File:Devin_Booker,_Olympic_Games_2024_(cropped).jpg",
+        "artist": "Clément Bardot",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "Devin Booker during Olympic Games 2024",
+        "width": 1200,
+        "height": 1553,
+        "year": 2024,
+        "subject": "Devin Booker",
+        "asked": "Devin Booker",
+        "page_title": "Devin Booker",
+        "check": {
+          "v": 2,
+          "key": "https://commons.wikimedia.org/wiki/file:devin_booker,_olympic_games_2024_(cropped).jpg|Devin Booker",
+          "verdict": "ok",
+          "flags": [],
+          "shows": "Devin Booker in Team USA basketball gear",
+          "reason": "The photo clearly shows basketball player Devin Booker in Team USA apparel holding a basketball.",
+          "by": "ai"
+        }
+      }
+    ],
+    "standards": [
+      {
+        "level": "WARN",
+        "area": "photos",
+        "msg": "Cover photo is from 2022. Use the most recent free photo available (for example the latest title celebration), even if it is not from this event"
+      },
+      {
+        "level": "INFO",
+        "area": "facts",
+        "msg": "Strong claim 'debut': confirm it in a source before publishing"
+      },
+      {
+        "level": "WARN",
+        "area": "sources",
+        "msg": "No major or official outlet among the sources (e.g. BBC, Reuters, AP, ESPN, the Guardian, FIFA/UEFA/AFC, the club or federation)"
+      }
+    ]
+  },
+  {
     "id": "2026-12-03-athl-e1ebcc",
     "slug": "from-stevenage-karts-to-seven-world-titles-the-journey-of-le",
     "date": "2026-12-03",

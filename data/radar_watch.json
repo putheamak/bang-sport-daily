@@ -1079,5 +1079,105 @@
         "combat_rank": null
       }
     ]
+  },
+  {
+    "run_at": "2026-12-03T11:42:10+00:00",
+    "radar_updated": "2026-12-03T09:43:24+00:00",
+    "top": [
+      {
+        "key": "e1b9c7c353",
+        "title": "Bradley Barcola scores landmark Premier League goal as Liverpool snatch late win over Sunderland",
+        "lang": "en",
+        "sport": "football",
+        "outlets": 20,
+        "heat": 47.47
+      },
+      {
+        "key": "0ba99b573f",
+        "title": "Max Verstappen to race Daytona 24 Hours after wrapping up F1 season",
+        "lang": "en",
+        "sport": "motorsport",
+        "outlets": 17,
+        "heat": 38.66
+      },
+      {
+        "key": "9b57802af6",
+        "title": "短池游泳世锦赛：李冰洁摘女子800米自由泳银牌",
+        "lang": "zh",
+        "sport": null,
+        "outlets": 16,
+        "heat": 35.67
+      },
+      {
+        "key": "7f93f0231b",
+        "title": "2026年成都乒乓球混合团体世界杯每日比赛结果：中国队逐场战报与赛程",
+        "lang": "zh",
+        "sport": "olympic",
+        "outlets": 11,
+        "heat": 25.76
+      }
+    ],
+    "combat": [
+      {
+        "key": "55f90161db",
+        "title": "Yaroslav Amosov ‘surprised’ by Ian Machado Garry booking, but not buying UFC punishing recent title challenger",
+        "lang": "en",
+        "sport": "combat",
+        "outlets": 8,
+        "heat": 17.64
+      },
+      {
+        "key": "634d2404c0",
+        "title": "Карина Ибрагимова стала победительницей этапа Кубка мира по боксу",
+        "lang": "ru",
+        "sport": "combat",
+        "outlets": 6,
+        "heat": 16.09
+      },
+      {
+        "key": "2e13d0416d",
+        "title": "Сергеев и Олифиренко выиграли финалы Кубка мира по боксу в Ташкенте",
+        "lang": "ru",
+        "sport": "combat",
+        "outlets": 5,
+        "heat": 14.23
+      },
+      {
+        "key": "f857129354",
+        "title": "Ибрагимова и Токтасынов завоевали «золото» Кубка мира по боксу",
+        "lang": "ru",
+        "sport": "combat",
+        "outlets": 5,
+        "heat": 13.85
+      },
+      {
+        "key": "c44e21b3d4",
+        "title": "UFC Riyadh Reportedly Books Israel Adesanya vs. Roman Kopylov to Save Main Event After Shara Bullet’s Unexpected Pullout",
+        "lang": "en",
+        "sport": "combat",
+        "outlets": 5,
+        "heat": 12.55
+      }
+    ],
+    "picks": [
+      {
+        "id": "2026-12-03-news-c8dcde",
+        "type": "news",
+        "headline": "Phoenix Suns Acquire Dejounte Murray in Trade Sending Jalen Green to New Orleans Pelicans",
+        "region": "global",
+        "sport": "basketball",
+        "top_rank": null,
+        "combat_rank": null
+      },
+      {
+        "id": "2026-12-03-news-dbb9b2",
+        "type": "news",
+        "headline": "Karina Ibragimova Edges Punrawee Ruenros to Win World Boxing Cup Gold in Tashkent",
+        "region": "global",
+        "sport": "combat",
+        "top_rank": null,
+        "combat_rank": null
+      }
+    ]
   }
 ]
