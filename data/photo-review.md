@@ -4,21 +4,6 @@ Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
-## 📝 DRAFT · From Stevenage Karts to Seven World Titles: The Journey of Lewis Hamilton
-`2026-12-03-athl-e1ebcc` · 2026-12-03
-
-<img src="https://upload.wikimedia.org/wikipedia/commons/1/1b/Nico_Rosberg_obtuvo_el_segundo_lugar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **Nico Rosberg**<br>2015 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Nico_Rosberg_obtuvo_el_segundo_lugar.jpg)<br>AI sees: _Formula 1 driver Nico Rosberg celebrating on a podium_
-<br clear="left">
-
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Alonso-68_%2824710447098%29.jpg/1280px-Alonso-68_%2824710447098%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **Fernando Alonso**<br>2017 · CC BY-SA 2.0 · [source](https://commons.wikimedia.org/wiki/File:Alonso-68_(24710447098).jpg)<br>AI sees: _Fernando Alonso in a United Autosports racing suit_
-<br clear="left">
-
----
-
 ## 📝 DRAFT · Lorn Panha's K-1 Shot Leads a Big International Window for Kun Khmer
 `2026-12-01-news-2c3558` · 2026-12-01
 
