@@ -4,16 +4,6 @@ Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
-## 📝 DRAFT · Asian Champion Punrawee Ruenros Loses World Boxing Cup Final on a 3:2 Split
-`2026-12-03-news-dbb9b2` · 2026-12-03
-
-<img src="../docs/photos/card-2026-12-03-news-dbb9b2.png" width="240" align="left" hspace="10">
-
-**1. 🟢 our score card** · cover<br>Caption: **Karina Ibragimova def. Punrawee Ruenros · Split decision (3:2) · Round 3 · 3:00 · World Boxing Cup Finals 2026**<br>2026 · Own work
-<br clear="left">
-
----
-
 ## 📝 DRAFT · Lorn Panha's K-1 Shot Leads a Big International Window for Kun Khmer
 `2026-12-01-news-2c3558` · 2026-12-01
 
@@ -30,6 +20,16 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Thoeun_Theara.jpg/1280px-Thoeun_Theara.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
 
 **3. 🟢 OK**<br>Caption: **Thoeun Theara**<br>2021 · CC BY-SA 2.0 · [source](https://commons.wikimedia.org/wiki/File:Thoeun_Theara.jpg)<br>AI sees: _Cambodian Kun Khmer fighter Thoeun Theara in a boxing ring_
+<br clear="left">
+
+---
+
+## ✅ live · Asian Champion Punrawee Ruenros Loses World Boxing Cup Final on a 3:2 Split
+`2026-12-03-news-dbb9b2` · 2026-12-03
+
+<img src="../docs/photos/card-2026-12-03-news-dbb9b2.png" width="240" align="left" hspace="10">
+
+**1. 🟢 our score card** · cover<br>Caption: **Karina Ibragimova def. Punrawee Ruenros · Split decision (3:2) · Round 3 · 3:00 · World Boxing Cup Finals 2026**<br>2026 · Own work
 <br clear="left">
 
 ---
