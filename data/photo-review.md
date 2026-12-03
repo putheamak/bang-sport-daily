@@ -4,7 +4,7 @@ Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
-## 📝 DRAFT · Karina Ibragimova Edges Punrawee Ruenros to Win World Boxing Cup Gold in Tashkent
+## 📝 DRAFT · Asian Champion Punrawee Ruenros Loses World Boxing Cup Final on a 3:2 Split
 `2026-12-03-news-dbb9b2` · 2026-12-03
 
 <img src="../docs/photos/card-2026-12-03-news-dbb9b2.png" width="240" align="left" hspace="10">

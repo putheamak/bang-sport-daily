@@ -1,15 +1,13 @@
-2026-12-03 09:02:20,336 INFO Updating story 2026-12-03-news-4b8332 from inbox
-2026-12-03 09:02:20,337 INFO Adapting to zh ...
-2026-12-03 09:02:21,018 INFO Gemini models available: 26 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
-2026-12-03 09:02:43,638 INFO Photo check FIFA-Headquarter.jpg (Wikimedia Commons, 1701x732): OK, licence 'CC BY-SA 3.0'
-2026-12-03 09:02:44,178 WARNING No free-licence lead photo for Wikipedia article 'Vietnam Football Federation'
-2026-12-03 09:02:44,218 INFO Updating story 2026-12-03-news-d09b65 from inbox
-2026-12-03 09:02:44,218 INFO Adapting to zh ...
-2026-12-03 09:03:22,579 INFO Photo check 2026-12-03-news-4b8332 #2 "Home of FIFA, the governing body's headq": OK
-2026-12-03 09:03:22,850 INFO Exported 3 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-03
-2026-12-03 09:03:23,521 ERROR Review message failed: <urlopen error [Errno 104] Connection reset by peer>
-2026-12-03 09:03:24,205 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
-2026-12-03 09:03:24,305 INFO Stories kept out of Google: 27
-2026-12-03 09:03:27,298 INFO Website built: 128 published stories, 429 pages
-2026-12-03 09:03:27,298 INFO Imported 2 editor's article(s): 2026-12-03-news-4b8332, 2026-12-03-news-d09b65
-2026-12-03 09:03:27,300 INFO Gemini today (2026-12-03, Pacific): gemini-3.8-flash 17 ok / 0 failed (34,170 in / 31,765 out tokens) · estimated cost if billed: US$0.145
+2026-12-03 13:06:02,648 INFO Updating story 2026-12-03-news-dbb9b2 from inbox
+2026-12-03 13:06:02,648 INFO Adapting to zh ...
+2026-12-03 13:06:03,503 INFO Gemini models available: 26 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
+2026-12-03 13:06:25,442 WARNING No free-licence lead photo for Wikipedia article 'Karina Ibragimova'
+2026-12-03 13:06:25,998 WARNING No free-licence lead photo for Wikipedia article 'Punrawee Ruenros'
+2026-12-03 13:06:26,507 INFO Photo check Nest_One_Tashkent.jpg (English Wikipedia only, 1916x1079): REFUSED, licence 'CC-BY-SA-4.0' (a file kept only on Wikipedia must be public domain)
+2026-12-03 13:06:26,507 WARNING No free-licence lead photo for Wikipedia article 'Tashkent'
+2026-12-03 13:06:26,943 INFO Exported 5 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-03
+2026-12-03 13:06:27,646 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
+2026-12-03 13:06:27,737 INFO Stories kept out of Google: 27
+2026-12-03 13:06:31,677 INFO Website built: 130 published stories, 433 pages
+2026-12-03 13:06:31,677 INFO Imported 1 editor's article(s): 2026-12-03-news-dbb9b2
+2026-12-03 13:06:31,680 INFO Gemini today (2026-12-03, Pacific): gemini-3.8-flash 26 ok / 0 failed (48,935 in / 49,522 out tokens) · estimated cost if billed: US$0.222
