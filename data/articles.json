@@ -136,7 +136,7 @@
     "date": "2026-12-03",
     "created": "2026-12-03T15:41:25+07:00",
     "type": "news",
-    "status": "draft",
+    "status": "published",
     "model": "gemini-3.8-flash",
     "sport": "football",
     "tags": [
@@ -181,7 +181,16 @@
         "url": "https://vietnamnet.vn/en/vietnam-makes-world-cup-history-with-two-goals-against-belgium-2577417.html"
       }
     ],
-    "published_to": [],
+    "published_to": [
+      {
+        "channel": "telegram-en",
+        "at": "2026-12-03T16:05:05+07:00"
+      },
+      {
+        "channel": "telegram-zh",
+        "at": "2026-12-03T16:05:06+07:00"
+      }
+    ],
     "originality": {
       "overlap": 0.0,
       "longest": 0,
@@ -262,7 +271,8 @@
       }
     ],
     "updated_at": "2026-12-03T16:02:43+07:00",
-    "translated_at": "2026-12-03T16:02:43+07:00"
+    "translated_at": "2026-12-03T16:02:43+07:00",
+    "published_at": "2026-12-03T16:05:06+07:00"
   },
   {
     "id": "2026-12-03-news-d09b65",
@@ -270,7 +280,7 @@
     "date": "2026-12-03",
     "created": "2026-12-03T15:40:01+07:00",
     "type": "news",
-    "status": "draft",
+    "status": "published",
     "model": "gemini-3.8-flash",
     "sport": "Football",
     "tags": [
@@ -335,7 +345,16 @@
         "url": "https://www.vanguardngr.com/2026/12/arsenal-have-suffered-more-refereeing-errors-arteta-insists/"
       }
     ],
-    "published_to": [],
+    "published_to": [
+      {
+        "channel": "telegram-en",
+        "at": "2026-12-03T16:05:04+07:00"
+      },
+      {
+        "channel": "telegram-zh",
+        "at": "2026-12-03T16:05:05+07:00"
+      }
+    ],
     "originality": {
       "overlap": 0.007,
       "longest": 10,
@@ -450,7 +469,8 @@
     ],
     "region": "global",
     "updated_at": "2026-12-03T16:03:13+07:00",
-    "translated_at": "2026-12-03T16:03:13+07:00"
+    "translated_at": "2026-12-03T16:03:13+07:00",
+    "published_at": "2026-12-03T16:05:05+07:00"
   },
   {
     "id": "2026-12-02-news-95e544",

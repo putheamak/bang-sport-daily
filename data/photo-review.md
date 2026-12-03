@@ -4,46 +4,6 @@ Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
-## 📝 DRAFT · Late Ouattara Equaliser Holds Arsenal at Brentford as Arteta Watches From the Stands
-`2026-12-03-news-d09b65` · 2026-12-03
-
-<img src="https://upload.wikimedia.org/wikipedia/commons/b/b2/Dango_Ouattara_29112025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
-
-**1. 🟠 CHECK** · cover<br>Caption: **Dango Ouattara**<br>2025 · CC0 · [source](https://commons.wikimedia.org/wiki/File:Dango_Ouattara_29112025_(1).jpg)<br>AI sees: _A football player arriving at a stadium wearing a durag and pullover_<br>Why: While it shows a contemporary footballer arriving at Brentford Community Stadium, it cannot be confirmed whether the individual is Dango Ouattara.
-<br clear="left">
-
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Eberechi_Eze_England_v_Ghana_23_June_2026-039.jpg/1280px-Eberechi_Eze_England_v_Ghana_23_June_2026-039.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **Eberechi Eze**<br>2026 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Eberechi_Eze_England_v_Ghana_23_June_2026-039.jpg)<br>AI sees: _footballer Eberechi Eze in an England training shirt_
-<br clear="left">
-
-<img src="https://upload.wikimedia.org/wikipedia/commons/4/49/Arsenal_v_Everton_-_52223142689_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
-
-**3. 🟢 OK**<br>Caption: **Mikel Arteta**<br>2022 · CC BY 2.0 · [source](https://commons.wikimedia.org/wiki/File:Arsenal_v_Everton_-_52223142689_(cropped).jpg)<br>AI sees: _Mikel Arteta in Arsenal training gear at a stadium_
-<br clear="left">
-
-<img src="../docs/photos/card-2026-12-03-news-d09b65.png" width="240" align="left" hspace="10">
-
-**4. 🟢 our score card**<br>Caption: **Brentford 1 - 1 Arsenal · Premier League**<br>2026 · Own work
-<br clear="left">
-
----
-
-## 📝 DRAFT · FIFA to Study Support for a Youth Football Academy in Southern Vietnam
-`2026-12-03-news-4b8332` · 2026-12-03
-
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Gianni_Infantino_Argentina_v_Spain_19_July_2026-279_%28cropped%29.jpg/1280px-Gianni_Infantino_Argentina_v_Spain_19_July_2026-279_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **Gianni Infantino**<br>2026 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Gianni_Infantino_Argentina_v_Spain_19_July_2026-279_(cropped).jpg)<br>AI sees: _Gianni Infantino in a suit with a FIFA badge_
-<br clear="left">
-
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/FIFA-Headquarter.jpg/1280px-FIFA-Headquarter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **Home of FIFA, the governing body's headquarters in Zurich, where Infantino met VFF president Tran Quoc Tuan**<br>Asked for: Home of FIFA → got page: FIFA headquarters<br>2009 · CC BY-SA 3.0 · [source](https://commons.wikimedia.org/wiki/File:FIFA-Headquarter.jpg)<br>AI sees: _FIFA headquarters building in Zurich_
-<br clear="left">
-
----
-
 ## 📝 DRAFT · From Stevenage Karts to Seven World Titles: The Journey of Lewis Hamilton
 `2026-12-03-athl-e1ebcc` · 2026-12-03
 
@@ -75,6 +35,46 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Thoeun_Theara.jpg/1280px-Thoeun_Theara.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
 
 **3. 🟢 OK**<br>Caption: **Thoeun Theara**<br>2021 · CC BY-SA 2.0 · [source](https://commons.wikimedia.org/wiki/File:Thoeun_Theara.jpg)<br>AI sees: _Cambodian Kun Khmer fighter Thoeun Theara in a boxing ring_
+<br clear="left">
+
+---
+
+## ✅ live · Late Ouattara Equaliser Holds Arsenal at Brentford as Arteta Watches From the Stands
+`2026-12-03-news-d09b65` · 2026-12-03
+
+<img src="../docs/photos/c/1d2923744c5aa8fa-640.jpg" width="240" align="left" hspace="10">
+
+**1. 🟠 CHECK** · cover<br>Caption: **Dango Ouattara**<br>2025 · CC0 · [source](https://commons.wikimedia.org/wiki/File:Dango_Ouattara_29112025_(1).jpg)<br>AI sees: _A football player arriving at a stadium wearing a durag and pullover_<br>Why: While it shows a contemporary footballer arriving at Brentford Community Stadium, it cannot be confirmed whether the individual is Dango Ouattara.
+<br clear="left">
+
+<img src="../docs/photos/c/85d746c97c6fce3c-640.jpg" width="240" align="left" hspace="10">
+
+**2. 🟢 OK**<br>Caption: **Eberechi Eze**<br>2026 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Eberechi_Eze_England_v_Ghana_23_June_2026-039.jpg)<br>AI sees: _footballer Eberechi Eze in an England training shirt_
+<br clear="left">
+
+<img src="../docs/photos/c/704045bb010c5cc0-640.jpg" width="240" align="left" hspace="10">
+
+**3. 🟢 OK**<br>Caption: **Mikel Arteta**<br>2022 · CC BY 2.0 · [source](https://commons.wikimedia.org/wiki/File:Arsenal_v_Everton_-_52223142689_(cropped).jpg)<br>AI sees: _Mikel Arteta in Arsenal training gear at a stadium_
+<br clear="left">
+
+<img src="../docs/photos/card-2026-12-03-news-d09b65.png" width="240" align="left" hspace="10">
+
+**4. 🟢 our score card**<br>Caption: **Brentford 1 - 1 Arsenal · Premier League**<br>2026 · Own work
+<br clear="left">
+
+---
+
+## ✅ live · FIFA to Study Support for a Youth Football Academy in Southern Vietnam
+`2026-12-03-news-4b8332` · 2026-12-03
+
+<img src="../docs/photos/c/94b13fbd49f324d0-640.jpg" width="240" align="left" hspace="10">
+
+**1. 🟢 OK** · cover<br>Caption: **Gianni Infantino**<br>2026 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Gianni_Infantino_Argentina_v_Spain_19_July_2026-279_(cropped).jpg)<br>AI sees: _Gianni Infantino in a suit with a FIFA badge_
+<br clear="left">
+
+<img src="../docs/photos/c/b28975191e188d35-640.jpg" width="240" align="left" hspace="10">
+
+**2. 🟢 OK**<br>Caption: **Home of FIFA, the governing body's headquarters in Zurich, where Infantino met VFF president Tran Quoc Tuan**<br>Asked for: Home of FIFA → got page: FIFA headquarters<br>2009 · CC BY-SA 3.0 · [source](https://commons.wikimedia.org/wiki/File:FIFA-Headquarter.jpg)<br>AI sees: _FIFA headquarters building in Zurich_
 <br clear="left">
 
 ---
