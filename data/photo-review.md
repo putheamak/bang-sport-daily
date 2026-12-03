@@ -14,26 +14,6 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 
 ---
 
-## 📝 DRAFT · Phoenix Suns Acquire Dejounte Murray in Trade Sending Jalen Green to New Orleans Pelicans
-`2026-12-03-news-c8dcde` · 2026-12-03
-
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Dejounte_Murray_2022.jpg/1280px-Dejounte_Murray_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **Dejounte Murray**<br>2022 · CC BY 2.0 · [source](https://commons.wikimedia.org/wiki/File:Dejounte_Murray_2022.jpg)<br>AI sees: _Dejounte Murray running on court during the 2022 NBA All-Star Game_
-<br clear="left">
-
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Jalen_Green_2022_%28cropped%29.jpg/1280px-Jalen_Green_2022_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **Jalen Green**<br>2022 · CC BY-SA 2.0 · [source](https://commons.wikimedia.org/wiki/File:Jalen_Green_2022_(cropped).jpg)<br>AI sees: _Jalen Green in Houston Rockets warm-up gear_
-<br clear="left">
-
-<img src="https://upload.wikimedia.org/wikipedia/commons/2/22/Devin_Booker%2C_Olympic_Games_2024_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
-
-**3. 🟢 OK**<br>Caption: **Devin Booker**<br>2024 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Devin_Booker,_Olympic_Games_2024_(cropped).jpg)<br>AI sees: _Devin Booker in Team USA basketball gear_
-<br clear="left">
-
----
-
 ## 📝 DRAFT · Lorn Panha's K-1 Shot Leads a Big International Window for Kun Khmer
 `2026-12-01-news-2c3558` · 2026-12-01
 
