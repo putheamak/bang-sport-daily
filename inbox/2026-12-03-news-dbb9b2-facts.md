@@ -14,12 +14,10 @@ sources:
   - {title: "IBA: Kyzaibay and Surmeneli become triple gold medallists at IBA Women's World Boxing Championships finals (Niš 2025)", url: "https://www.iba.sport/news/kyzaibay-and-surmeneli-become-triple-gold-medallists-at-iba-womens-world-boxing-championships-finals"}
   - {title: "World Boxing: World Boxing Cup category (Tashkent 2026 finals)", url: "https://worldboxing.org/category/world-boxing-cup/"}
 photos:
-  - wikipedia: "Karina Ibragimova"
-    caption: "Karina Ibragimova of Kazakhstan"
-  - wikipedia: "Punrawee Ruenros"
-    caption: "Punrawee Ruenros of Thailand"
-  - wikipedia: "Tashkent"
-    caption: "Tashkent, Uzbekistan, host city of the World Boxing Cup Finals 2026"
+  - wikipedia: "Jutamas Jitpong"
+    caption: "Punrawee Ruenros of Thailand (competing earlier in her career as Jutamas Jitpong)"
+  - wikipedia: "Uzbekistan Boxing Federation"
+    caption: "Uzbekistan, host of the World Boxing Cup Finals 2026"
 social_post: "So close for Thailand. Reigning Asian champion Punrawee Ruenros took silver at the World Boxing Cup Finals in Tashkent after losing the 57 kg final 3:2 on a split decision to Kazakhstan's Karina Ibragimova. #Boxing #Thailand #WorldBoxing"
 ---
 Thailand's Punrawee Ruenros came within one judge of a World Boxing Cup title on Thursday, losing the women's 57 kg final at the World Boxing Cup Finals in Tashkent to Kazakhstan's Karina Ibragimova on a 3:2 split decision.
