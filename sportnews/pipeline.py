@@ -92,6 +92,53 @@ def ai_repeat_filter(cfg: dict, picked: list[dict], articles: list[dict], date: 
     return out
 
 
+def value_test_text() -> str:
+    """The editor's value test (memos/general.md, section '## Value test ...'), or '' if it is not there."""
+    m = re.search(r"^## Value test.*?(?=^## |\Z)", read_text(MEMOS / "general.md"), re.S | re.M)
+    return m.group(0).strip() if m else ""
+
+
+def ai_value_filter(cfg: dict, picked: list[dict]) -> list[dict]:
+    """Editor's rule (3 Dec 2026): no stories that only retell what ESPN, BBC or Sky already covered in full (the
+    Suns-Pelicans trade and a Premier League award shortlist were drafted and rejected for this). The writer saw the
+    value test, but the picker did not, so it kept choosing such stories. ONE short AI call (no web search) applies
+    the test in memos/general.md to the candidates before any draft is paid for. If the test is missing or the check
+    cannot run, the candidates go through unchanged."""
+    from .llm import generate, provider
+    test = value_test_text()
+    if not picked or not test or provider(cfg) == "mock":
+        return picked
+    cands = "\n".join(f'{n}. [{it.get("region") or "?"} · {1 + len(it.get("also_reported_by", []))} outlets] ' +
+                      " / ".join([it["title"]] + [r.get("title", "") for r in it.get("also_reported_by", [])][:2])
+                      for n, it in enumerate(picked, 1))
+    system = ("You are the editor of a sports news site for readers in Cambodia and Southeast Asia. "
+              "Headlines may be in English, Chinese, Russian, Thai, Vietnamese or Khmer. Output JSON only.")
+    prompt = (f"THE EDITOR'S VALUE TEST:\n{test}\n\nCANDIDATES:\n{cands}\n\n"
+              "Which candidates fail the test, i.e. a story with none of the listed values, that the big English "
+              "outlets already covered in full?\n"
+              'Answer as JSON: {"fail": [{"n": <candidate number>, "why": "<a few words>"}]}')
+    try:
+        text, _, _ = generate(cfg, system, prompt)
+        m = re.search(r"\{.*\}", text or "", re.S)
+        fails = (json.loads(m.group(0)) if m else {}).get("fail") or []
+    except Exception as e:  # noqa: BLE001
+        log.warning("Value test (AI) skipped: %s", str(e)[:150])
+        return picked
+    drop = {}
+    for f in fails:
+        try:
+            drop[int(f.get("n"))] = f.get("why", "")
+        except (TypeError, ValueError):
+            continue
+    out = []
+    for n, it in enumerate(picked, 1):
+        if n in drop:
+            log.info("Skipped before writing (fails the value test: %s): %s", drop[n], it["title"])
+        else:
+            out.append(it)
+    return out
+
+
 def drop_previews_and_repeats(items: list[dict], articles: list[dict], date: str, days: int = 7) -> list[dict]:
     """Remove pre-match items and stories we already have (published, drafted, rejected or written by hand in the
     last `days` days), comparing the item's headline(s) with our headlines and the titles of the sources we used."""
@@ -394,6 +441,7 @@ def run_daily(publish_now: bool | None = None, once: bool = False) -> list[dict]
         picked = ensure_asia(items, picked, n_left, plan.get("min_asia_news", 1), plan.get("asia_min_share", 0.3),
                              today=today_news, caps=rcfg.get("daily_cap"))
         picked = ai_repeat_filter(cfg, picked, load_articles() + new, date)
+        picked = ai_value_filter(cfg, picked)
         from .standards import auto_reject_reasons
         good = 0
         for it in picked:

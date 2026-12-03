@@ -1884,3 +1884,36 @@ def test_sitemap_watch_alerts_only_on_big_change(tmp_path, monkeypatch):
     import json
     pend = json.loads((tmp_path / "data" / "indexnow.json").read_text())["pending"]
     assert len(pend) == 43                                     # Bing is told about the removed pages
+
+
+def test_ai_value_filter_drops_stories_that_fail_the_editors_test(monkeypatch):
+    """Editor, 3 Dec 2026: a story the big outlets already covered in full, with no SEA angle, is not written."""
+    from sportnews import pipeline, llm
+    monkeypatch.setattr(llm, "provider", lambda cfg: "gemini")
+    monkeypatch.setattr(pipeline, "value_test_text", lambda: "## Value test\n- a Southeast Asian angle")
+    seen = {}
+    def fake(cfg, system, prompt, search=False, images=None):
+        seen["prompt"] = prompt
+        return '{"fail": [{"n": 1, "why": "covered in full by ESPN"}]}', [], "test"
+    monkeypatch.setattr(llm, "generate", fake)
+    picked = [{"title": "Suns trade Green for Murray", "region": "global"},
+              {"title": "Thai champion loses World Boxing Cup final", "region": "sea"}]
+    out = pipeline.ai_value_filter({}, picked)
+    assert [i["title"] for i in out] == ["Thai champion loses World Boxing Cup final"]
+    assert "Southeast Asian angle" in seen["prompt"]
+
+
+def test_ai_value_filter_keeps_all_without_test_or_when_check_fails(monkeypatch):
+    from sportnews import pipeline, llm
+    monkeypatch.setattr(llm, "provider", lambda cfg: "gemini")
+    picked = [{"title": "A"}, {"title": "B"}]
+    monkeypatch.setattr(pipeline, "value_test_text", lambda: "")
+    assert pipeline.ai_value_filter({}, picked) == picked
+    monkeypatch.setattr(pipeline, "value_test_text", lambda: "## Value test")
+    monkeypatch.setattr(llm, "generate", lambda *a, **k: (_ for _ in ()).throw(RuntimeError("quota")))
+    assert pipeline.ai_value_filter({}, picked) == picked
+
+
+def test_value_test_is_in_the_standing_memo():
+    from sportnews import pipeline
+    assert "Southeast Asian or Cambodian angle" in pipeline.value_test_text()
