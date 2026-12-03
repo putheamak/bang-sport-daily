@@ -1,12 +1,15 @@
-2026-12-02 14:55:12,813 INFO Updating story 2026-12-02-news-3b6319 from inbox
-2026-12-02 14:55:12,813 INFO Adapting to zh ...
-2026-12-02 14:55:13,290 INFO Gemini models available: 26 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
-2026-12-02 14:55:44,880 WARNING No free-licence lead photo for Wikipedia article 'LaLa arena TOKYO-BAY'
-2026-12-02 14:55:44,912 INFO Updating story 2026-12-02-news-95e544 from inbox
-2026-12-02 14:55:44,912 INFO Adapting to zh ...
-2026-12-02 14:56:19,125 INFO Exported 6 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-02
-2026-12-02 14:56:21,560 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
-2026-12-02 14:56:21,648 INFO Stories kept out of Google: 27
-2026-12-02 14:56:23,889 INFO Website built: 126 published stories, 425 pages
-2026-12-02 14:56:23,889 INFO Imported 2 editor's article(s): 2026-12-02-news-3b6319, 2026-12-02-news-95e544
-2026-12-02 14:56:23,892 INFO Gemini today (2026-12-02, Pacific): gemini-3.8-flash 44 ok / 0 failed (79,815 in / 83,145 out tokens) · estimated cost if billed: US$0.372
+2026-12-03 09:02:20,336 INFO Updating story 2026-12-03-news-4b8332 from inbox
+2026-12-03 09:02:20,337 INFO Adapting to zh ...
+2026-12-03 09:02:21,018 INFO Gemini models available: 26 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
+2026-12-03 09:02:43,638 INFO Photo check FIFA-Headquarter.jpg (Wikimedia Commons, 1701x732): OK, licence 'CC BY-SA 3.0'
+2026-12-03 09:02:44,178 WARNING No free-licence lead photo for Wikipedia article 'Vietnam Football Federation'
+2026-12-03 09:02:44,218 INFO Updating story 2026-12-03-news-d09b65 from inbox
+2026-12-03 09:02:44,218 INFO Adapting to zh ...
+2026-12-03 09:03:22,579 INFO Photo check 2026-12-03-news-4b8332 #2 "Home of FIFA, the governing body's headq": OK
+2026-12-03 09:03:22,850 INFO Exported 3 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-03
+2026-12-03 09:03:23,521 ERROR Review message failed: <urlopen error [Errno 104] Connection reset by peer>
+2026-12-03 09:03:24,205 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
+2026-12-03 09:03:24,305 INFO Stories kept out of Google: 27
+2026-12-03 09:03:27,298 INFO Website built: 128 published stories, 429 pages
+2026-12-03 09:03:27,298 INFO Imported 2 editor's article(s): 2026-12-03-news-4b8332, 2026-12-03-news-d09b65
+2026-12-03 09:03:27,300 INFO Gemini today (2026-12-03, Pacific): gemini-3.8-flash 17 ok / 0 failed (34,170 in / 31,765 out tokens) · estimated cost if billed: US$0.145

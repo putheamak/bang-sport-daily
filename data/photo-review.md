@@ -4,7 +4,7 @@ Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
-## 📝 DRAFT · Late Ouattara Equaliser Stuns Arsenal as Arteta's Referee Grievances Loom Over Title Race
+## 📝 DRAFT · Late Ouattara Equaliser Holds Arsenal at Brentford as Arteta Watches From the Stands
 `2026-12-03-news-d09b65` · 2026-12-03
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/b/b2/Dango_Ouattara_29112025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
@@ -29,12 +29,17 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 
 ---
 
-## 📝 DRAFT · FIFA President Gianni Infantino Praises Vietnam U17 World Cup Wonder Goal and Backs Southern Academy
+## 📝 DRAFT · FIFA to Study Support for a Youth Football Academy in Southern Vietnam
 `2026-12-03-news-4b8332` · 2026-12-03
 
 <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Gianni_Infantino_Argentina_v_Spain_19_July_2026-279_%28cropped%29.jpg/1280px-Gianni_Infantino_Argentina_v_Spain_19_July_2026-279_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
 
 **1. 🟢 OK** · cover<br>Caption: **Gianni Infantino**<br>2026 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Gianni_Infantino_Argentina_v_Spain_19_July_2026-279_(cropped).jpg)<br>AI sees: _Gianni Infantino in a suit with a FIFA badge_
+<br clear="left">
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/FIFA-Headquarter.jpg/1280px-FIFA-Headquarter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**2. 🟢 OK**<br>Caption: **Home of FIFA, the governing body's headquarters in Zurich, where Infantino met VFF president Tran Quoc Tuan**<br>Asked for: Home of FIFA → got page: FIFA headquarters<br>2009 · CC BY-SA 3.0 · [source](https://commons.wikimedia.org/wiki/File:FIFA-Headquarter.jpg)<br>AI sees: _FIFA headquarters building in Zurich_
 <br clear="left">
 
 ---

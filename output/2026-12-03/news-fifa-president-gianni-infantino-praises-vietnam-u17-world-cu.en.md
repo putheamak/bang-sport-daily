@@ -1,32 +1,30 @@
-# FIFA President Gianni Infantino Praises Vietnam U17 World Cup Wonder Goal and Backs Southern Academy
+# FIFA to Study Support for a Youth Football Academy in Southern Vietnam
 
-*Meeting VFF President Tran Quoc Tuan in Zurich, Infantino highlights Le Sy Bach's strike against Belgium and supports infrastructure expansion.*
+*Gianni Infantino met Vietnam Football Federation president Tran Quoc Tuan in Zurich and praised Le Sy Bach's backheel goal against Belgium at the U-17 World Cup.*
 
 **News** · 2026-12-03
 
-FIFA President Gianni Infantino commended Vietnam’s debut performance at the 2026 FIFA U-17 World Cup and praised forward Le Sy Bach’s backheel goal against Belgium during an official meeting at FIFA headquarters in Zurich, Switzerland, on December 1, 2026.
+FIFA will study whether to support investment in a new youth football academy in southern Vietnam, after president Gianni Infantino met Vietnam Football Federation (VFF) president Tran Quoc Tuan at FIFA's headquarters in Zurich on Tuesday, 1 December.
 
-Infantino welcomed Vietnam Football Federation (VFF) President Tran Quoc Tuan ahead of a FIFA Men's National Teams Competitions Committee session. Following a proposal submitted by Tuan, Infantino confirmed that FIFA agreed to explore supporting investment in a new youth football academy in southern Vietnam to expand the country’s player development infrastructure.
+The academy idea came from Tuan. According to Vietnamese reports of the meeting, FIFA agreed to look into the proposal, which would add a new training base to the country's network for developing young players.
 
-## Backheel Brilliance on the World Stage
+## Praise for the U-17 debut
 
-Vietnam competed in their first FIFA U-17 World Cup in Qatar as the tournament expanded to 48 nations. Head coach Cristiano Roland’s squad finished their group stage fixtures at the Aspire Zone in Al Rayyan with one point and five goals, including a 3-3 draw against New Zealand.
+The meeting took place before a session of the FIFA Competitions Committee, which Tuan attends as a member. Infantino used it to praise Vietnam's first appearance at the FIFA U-17 World Cup in Qatar, and in particular Le Sy Bach's goal against Belgium, the reigning European U-17 runners-up. Sy Bach met a corner with a backheel that beat the Belgian goalkeeper. Vietnam lost that opening match 3-2, with Chu Ngoc Nguyen Luc scoring their second goal directly from a corner.
 
-The tournament's individual highlight came against European runners-up Belgium, where Sy Bach scored with an improvised backheel finish. FIFA included the effort in its official top 10 goals of the group stage. Vietnam converted 31.25% of their total shots into goals across three matches, recording the highest shot-conversion rate among all 48 participating teams. Midfielder Chu Ngoc Nguyen Luc added two goals from set pieces while averaging 3.7 successful dribbles per game, ranking among the top five players in the tournament for dribbling volume.
+Infantino also pointed to Vietnam's recent youth record: a bronze medal for the under-23 side at the 2026 AFC U23 Asian Cup, three Southeast Asian U-23 titles in a row, and four regional U-17 titles.
 
-## Expanding Youth Infrastructure to the South
+## Building on the August visit
 
-During the meeting in Zurich, Infantino reviewed football infrastructure progress across Vietnam following his official tour of the country in August 2026. The FIFA president commended the standard of existing facilities at the Vietnam Youth Football Training Centre in Hanoi and the PVF Football Academy in Hung Yen Province.
+The FIFA president recalled his visit to Vietnam in August 2026. He spoke well of the facilities he saw then at the Vietnam Youth Football Training Centre and the PVF Football Academy, and said steady work on youth development could bring Vietnam even greater success.
 
-Infantino highlighted Vietnam's consistent youth achievements across Asian competitions. The men’s U23 squad claimed a bronze medal at the 2026 AFC U23 Asian Cup and won three consecutive Southeast Asian U23 championship titles, while the U17 squad has won four regional championships.
-
-Tuan, serving as a member of FIFA's Competitions Committee for the 2025–2029 term, also participated in sessions addressing preparations for the 2030 World Cup centenary fixtures across Uruguay, Argentina, and Paraguay. The proposed southern training academy will now be evaluated by FIFA technical programs to strengthen grassroots talent pipelines across Vietnam's southern provinces.
+No timetable or budget for the southern academy was announced. For now, it is a proposal FIFA has agreed to study, not a confirmed project.
 
 ---
 **Sources**
 
-- [FIFA president praises Vietnam U17 player's stunning World Cup goal](https://vietnamnet.vn/en/fifa-president-praises-vietnam-u17-player-s-stunning-world-cup-goal-2348102.html)
-- [FIFA weighs investment in youth football academy in southern Vietnam](https://tuoitrenews.vn/news/sports/20261202/fifa-weighs-investment-in-youth-football-academy-in-southern-vietnam/83210.html)
-- [FIFA President praises U17 Vietnam in their first participation in the U17 World Cup](https://laodong.vn/bong-da/chu-tich-fifa-khen-ngoi-u17-viet-nam-trong-lan-dau-du-u17-world-cup-1430030.ldo)
-- [Báo VietNamNet: FIFA president praises Vietnam U17 player's stunning World Cup goal](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOXg0YVBrVS1OY251aFgtWmkta0RWTUNKZXpkT2VNbVRDQl84WTZNdl8zbWpmWU9MZUpWS0dZaVFIM0Y4S0k0MFBjTDVLQTBzMmZUUlY4Z21qNDh0N2FJVHFxUXV3ekNOUFRSYWl5U21CVEZKbXVnbFViMFJEZERTT09xY3R0Q1k1N3lpOGRqd01CWTFmWmJLSk56WDg2ZHllT0kyeEFVQ1g?oc=5)
-- [Laodong.vn: FIFA President praises U17 Vietnam in their first participation in the U17 World Cup](https://news.google.com/rss/articles/CBMisAFBVV95cUxOWWZFTFExZGN0ZEZFaUZPclg2RXFPYjYxbmY2ek55bUMwbWxQdkFSSEtaZkEwQWpPcTI0RzRPV0hybXZTT3RSUFhJb2FNbXdJN2lsSUVfeFgtRmlMVE02WFNUNzRXSVN1X0RNM1V3c2VUemhBc0l1dmx5Z1VHRlYzWjFSYXNFa1U3anFKTnZYcm9WQnhsdVM4M1F4WkllYnJYWS1Sc0dvRWpfVUhTdU45Ug?oc=5)
+- [Tuoi Tre News: FIFA weighs investment in youth football academy in southern Vietnam](https://news.tuoitre.vn/fifa-weighs-investment-in-youth-football-academy-in-southern-vietnam-103261202192831929.htm)
+- [VietNamNet: FIFA president praises Vietnam U17 player's stunning World Cup goal](https://vietnamnet.vn/en/fifa-president-praises-vietnam-u17-player-s-stunning-world-cup-goal-2581303.html)
+- [Lao Dong: FIFA President praises U17 Vietnam in their first participation in the U17 World Cup](https://news.laodong.vn/bong-da/chu-tich-fifa-khen-u17-viet-nam-trong-lan-dau-tham-du-u17-world-cup-1810184.ldo)
+- [Vietnam Football Federation (VFF): Chủ tịch FIFA Gianni Infantino tiếp đón chính thức Chủ tịch VFF Trần Quốc Tuấn](https://vff.org.vn/chu-tich-fifa-gianni-infantino-tiep-don-chinh-thuc-chu-tich-vff-tran-quoc-tuan/)
+- [VietNamNet: Vietnam makes World Cup history with two goals against Belgium](https://vietnamnet.vn/en/vietnam-makes-world-cup-history-with-two-goals-against-belgium-2577417.html)
