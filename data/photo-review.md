@@ -1,8 +1,58 @@
 # Photo review — 2026-12-03
 
-Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look at: 0**
+Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look at: 1**
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
+
+## 📝 DRAFT · Late Ouattara Equaliser Stuns Arsenal as Arteta's Referee Grievances Loom Over Title Race
+`2026-12-03-news-d09b65` · 2026-12-03
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b2/Dango_Ouattara_29112025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+
+**1. 🟠 CHECK** · cover<br>Caption: **Dango Ouattara**<br>2025 · CC0 · [source](https://commons.wikimedia.org/wiki/File:Dango_Ouattara_29112025_(1).jpg)<br>AI sees: _A football player arriving at a stadium wearing a durag and pullover_<br>Why: While it shows a contemporary footballer arriving at Brentford Community Stadium, it cannot be confirmed whether the individual is Dango Ouattara.
+<br clear="left">
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Eberechi_Eze_England_v_Ghana_23_June_2026-039.jpg/1280px-Eberechi_Eze_England_v_Ghana_23_June_2026-039.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**2. 🟢 OK**<br>Caption: **Eberechi Eze**<br>2026 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Eberechi_Eze_England_v_Ghana_23_June_2026-039.jpg)<br>AI sees: _footballer Eberechi Eze in an England training shirt_
+<br clear="left">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/4/49/Arsenal_v_Everton_-_52223142689_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+
+**3. 🟢 OK**<br>Caption: **Mikel Arteta**<br>2022 · CC BY 2.0 · [source](https://commons.wikimedia.org/wiki/File:Arsenal_v_Everton_-_52223142689_(cropped).jpg)<br>AI sees: _Mikel Arteta in Arsenal training gear at a stadium_
+<br clear="left">
+
+<img src="../docs/photos/card-2026-12-03-news-d09b65.png" width="240" align="left" hspace="10">
+
+**4. 🟢 our score card**<br>Caption: **Brentford 1 - 1 Arsenal · Premier League**<br>2026 · Own work
+<br clear="left">
+
+---
+
+## 📝 DRAFT · FIFA President Gianni Infantino Praises Vietnam U17 World Cup Wonder Goal and Backs Southern Academy
+`2026-12-03-news-4b8332` · 2026-12-03
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Gianni_Infantino_Argentina_v_Spain_19_July_2026-279_%28cropped%29.jpg/1280px-Gianni_Infantino_Argentina_v_Spain_19_July_2026-279_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**1. 🟢 OK** · cover<br>Caption: **Gianni Infantino**<br>2026 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Gianni_Infantino_Argentina_v_Spain_19_July_2026-279_(cropped).jpg)<br>AI sees: _Gianni Infantino in a suit with a FIFA badge_
+<br clear="left">
+
+---
+
+## 📝 DRAFT · From Stevenage Karts to Seven World Titles: The Journey of Lewis Hamilton
+`2026-12-03-athl-e1ebcc` · 2026-12-03
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/1b/Nico_Rosberg_obtuvo_el_segundo_lugar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+
+**1. 🟢 OK** · cover<br>Caption: **Nico Rosberg**<br>2015 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Nico_Rosberg_obtuvo_el_segundo_lugar.jpg)<br>AI sees: _Formula 1 driver Nico Rosberg celebrating on a podium_
+<br clear="left">
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Alonso-68_%2824710447098%29.jpg/1280px-Alonso-68_%2824710447098%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**2. 🟢 OK**<br>Caption: **Fernando Alonso**<br>2017 · CC BY-SA 2.0 · [source](https://commons.wikimedia.org/wiki/File:Alonso-68_(24710447098).jpg)<br>AI sees: _Fernando Alonso in a United Autosports racing suit_
+<br clear="left">
+
+---
 
 ## 📝 DRAFT · Lorn Panha's K-1 Shot Leads a Big International Window for Kun Khmer
 `2026-12-01-news-2c3558` · 2026-12-01

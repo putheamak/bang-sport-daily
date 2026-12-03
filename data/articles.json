@@ -1,5 +1,456 @@
 [
   {
+    "id": "2026-12-03-athl-e1ebcc",
+    "slug": "from-stevenage-karts-to-seven-world-titles-the-journey-of-le",
+    "date": "2026-12-03",
+    "created": "2026-12-03T15:43:21+07:00",
+    "type": "athlete_story",
+    "status": "draft",
+    "model": "gemini-3.8-flash",
+    "sport": "Formula 1",
+    "tags": [
+      "Lewis Hamilton",
+      "Formula 1",
+      "Mercedes F1",
+      "Ferrari",
+      "McLaren",
+      "Motorsport"
+    ],
+    "athletes": [
+      "Lewis Hamilton",
+      "Nico Rosberg",
+      "Fernando Alonso",
+      "Michael Schumacher",
+      "Sebastian Vettel",
+      "Max Verstappen"
+    ],
+    "image_subjects": [
+      "Lewis Hamilton",
+      "Mercedes-AMG Petronas F1 Team",
+      "Scuderia Ferrari",
+      "Silverstone Circuit"
+    ],
+    "match": null,
+    "fight": null,
+    "facts_to_verify": [],
+    "sources": [
+      {
+        "title": "Lewis Hamilton - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lewis_Hamilton"
+      }
+    ],
+    "published_to": [],
+    "originality": {
+      "overlap": 0.002,
+      "longest": 8,
+      "phrases": [
+        "born on 7 january 1985 in stevenage hertfordshire",
+        "his father anthony hamilton is of afro grenadian"
+      ]
+    },
+    "grounded": true,
+    "en": {
+      "headline": "From Stevenage Karts to Seven World Titles: The Journey of Lewis Hamilton",
+      "seo_title": "Lewis Hamilton: Career, Records and F1 Rise to Ferrari",
+      "subheadline": "How family sacrifice and relentless drive took Sir Lewis Hamilton from local tracks to 106 Grand Prix victories and a seat at Ferrari.",
+      "body_markdown": "Before he equalled Michael Schumacher with seven Formula One world titles and amassed a record 106 race victories, Lewis Hamilton began his journey on modest asphalt in southern England, backed by a father who juggled multiple manual jobs to keep four wheels turning.\n\nBorn on 7 January 1985 in Stevenage, Hertfordshire, Hamilton grew up in a mixed-race household. His mother, Carmen Larbalestier, is White British, and his father, Anthony Hamilton, is of Afro-Grenadian heritage. Following his parents' divorce when he was two years old, Hamilton spent his early childhood residing with his mother and two older half-sisters, Samantha and Nicola. At twelve, he relocated to live with his father, stepmother Linda, and half-brother Nicolas, who later forged his own career in touring car racing.\n\nFacing racial abuse as the solitary Black racer at early competitions, and taking up karate lessons at age five to counter school bullying, Hamilton found his focus through machinery. His father gifted him a second-hand radio-controlled car at five, leading to a runner-up finish against adult hobbyists in a national championship. A go-kart arrived for Christmas when he was six, accompanied by a strict pact: his father would fund the racing as long as academic work remained solid. Anthony Hamilton resigned from his position as an IT manager, taking on contracting duties, washing dishes, selling double glazing, and erecting real-estate boards to finance tires and fuel while acting as his son's mechanic and manager.\n\n## Stevenage roots and a father's four jobs\n\nThat family sacrifice accelerated Hamilton's rapid ascent. In 1995, at ten years old, he secured the national cadet karting crown. At the Autosport Awards ceremony that December, wearing a borrowed dinner suit, the boy walked over to McLaren team principal Ron Dennis, presented an autograph book, announced his title, and stated his intention to pilot McLaren racing cars. Dennis signed the page and told the ten-year-old to call him back nine years later.\n\nDennis did not wait that long. In 1998, after Hamilton secured another pair of national karting trophies, McLaren contracted the 13-year-old to their Young Driver Programme. The agreement included financial backing and an option for a future grand prix cockpit. By 2000, Hamilton had become European karting champion alongside teammate Nico Rosberg at TeamMBM.com.\n\nStepping into single-seater car racing with Manor Motorsport in 2002, Hamilton captured the 2003 Formula Renault UK championship with ten race victories. In 2005, he swept the Formula 3 Euro Series, taking 15 wins from 20 rounds, before dominating the 2006 GP2 Series with ART Grand Prix. That second-tier title convinced Dennis to award Hamilton a Formula One race seat for 2007.\n\n## From the McLaren breakthrough to hybrid dominance\n\nAt the 2007 Australian Grand Prix in Melbourne, Hamilton made history as the first Black driver to start a Formula One World Championship race. Partnered with defending double world champion Fernando Alonso, the 22-year-old rookie finished on the podium in his first nine races, took four victories, and tied Alonso on 109 points, missing the championship by a solitary point to Ferrari's Kimi Räikkönen.\n\nRedemption arrived in 2008. In torrential rain at Interlagos during the Brazilian Grand Prix season finale, Hamilton executed a pass on Timo Glock at the final corner of the final lap. Crossing the line in fifth place, he secured the world drivers' crown by one point over Felipe Massa, becoming the youngest champion in series history at that time.\n\nAfter four subsequent seasons at McLaren yielded twelve further wins but no second title against Red Bull's Sebastian Vettel, Hamilton made a controversial move to Mercedes for the 2013 season. The gamble paid off with the introduction of 1.6-litre V6 turbo-hybrid engines in 2014. Mercedes produced the dominant car, and Hamilton claimed back-to-back world championships in 2014 and 2015 after intense title battles against his childhood friend Rosberg.\n\nAlthough Rosberg snatched the 2016 title before retiring, Hamilton's absolute peak followed. Overturning mid-season deficits against Ferrari and Vettel, he captured the 2017 and 2018 crowns, followed by a dominant campaign in 2019. In 2020, amidst a pandemic-shortened calendar, Hamilton matched Schumacher's record of seven world drivers' titles and surpassed the German's mark of 91 Grand Prix wins at Portimão, Portugal.\n\n## The century of victories and a new chapter in red\n\nIn 2021, Hamilton became the first driver in Formula One history to reach triple digits in both pole positions (105) and victories (106). That season's titanic title fight concluded in controversial fashion at the Abu Dhabi Grand Prix, where Max Verstappen secured the championship on the final lap following an irregular safety car restart procedure.\n\nTechnical rule changes in 2022 plunged Mercedes down the competitive order, resulting in consecutive winless campaigns for Hamilton in 2022 and 2023. Yet he ended the drought in July 2024 at Silverstone, claiming a record ninth British Grand Prix victory in front of his home crowd.\n\nOff the circuit, Hamilton was knighted in late 2021 by Queen Elizabeth II. He established Mission 44 and the Hamilton Commission to improve minority representation across STEM disciplines and the motorsport industry. In early 2024, Hamilton confirmed an agreement to join Scuderia Ferrari beginning in 2025 on a multi-year deal running through at least 2027, concluding a 12-season tenure with Mercedes and opening the next chapter of an extraordinary racing life.",
+      "social_post": "106 Grand Prix victories, 105 pole positions, and seven world championship titles. Sir Lewis Hamilton's path from a Stevenage council estate to the summit of Formula One was built on a father working four jobs and an unyielding self-belief. With a blockbuster switch to Ferrari starting in 2025, can the 40-year-old secure an unprecedented eighth world crown in red? Share your thoughts below."
+    },
+    "zh": {
+      "headline": "从斯蒂夫尼奇的卡丁车少年到F1七冠王：刘易斯·汉密尔顿的传奇之路",
+      "seo_title": "汉密尔顿F1生涯纪录：从七冠王到加盟法拉利",
+      "subheadline": "父亲身兼四职的奉献与骨子里的执着，成就了汉密尔顿爵士106场分站冠军与奔赴法拉利的荣耀篇章。",
+      "body_markdown": "在追平迈克尔·舒马赫的七夺F1世界冠军纪录、斩获前无古人的106个分站赛冠军之前，刘易斯·汉密尔顿的传奇旅程，始于英格兰南部一段毫不起眼的沥青跑道。而在身后托起这四颗飞驰车轮的，是一位为了赚取赛车开销而不停打多份零工的父亲。\n\n1985年1月7日，汉密尔顿出生于赫特福德郡的斯蒂夫尼奇（Stevenage），成长在一个混血家庭。母亲卡门·拉尔巴莱斯蒂尔（Carmen Larbalestier）是英国白人，父亲安东尼·汉密尔顿（Anthony Hamilton）则是格林纳达黑人后裔。两岁那年父母离异后，汉密尔顿童年早期一直与母亲以及两位同母异父的姐姐萨曼莎（Samantha）、妮可拉（Nicola）生活在一起。直到十二岁，他搬去与父亲、继母琳达（Linda）以及同父异母的弟弟尼古拉斯（Nicolas）同住——后者日后也闯入了房车赛场，开辟了自己的职业赛车之路。\n\n在早期的赛事中，作为赛场上唯一的黑人车手，汉密尔顿饱受种族歧视之苦；为了应对校园霸凌，他五岁便开始学习空手道。而冰冷的机械，成了他寄托专注与野心的天地。五岁那年，父亲送给他一辆二手遥控车，汉密尔顿随后在与成年爱好者的国家级锦标赛对决中斩获亚军。六岁那年的圣诞节，他收到了人生第一台卡丁车，伴随而来的还有一份严格的父子约定：只要学业不落下，父亲就会全力支持他的赛车梦。为此，安东尼·汉密尔顿辞去了IT经理的稳定职位，开始承揽零工、洗盘子、推销双层玻璃窗，甚至在街头竖立地产广告牌，以此筹措轮胎和燃油的昂贵开销，并兼任儿子的机械师和经纪人。\n\n## 斯蒂夫尼奇的起点与父亲的四份工作\n\n家庭的不计代价，让汉密尔顿的天赋迅速变现。1995年，年仅十岁的他夺得全英少年卡丁车锦标赛桂冠。当年12月的《汽车运动》（Autosport）年度颁奖典礼上，这个身穿借来礼服的小男孩径直走向迈凯伦车队领队罗恩·丹尼斯，递上签名本，不仅介绍了自己的冠军头衔，还当面直言未来要驾驶迈凯伦的赛车。丹尼斯在纸上留下签名，并告诉这个十岁男孩九年后再打给他。\n\n丹尼斯根本没等那么久。1998年，在汉密尔顿又将两座全国卡丁车锦标赛奖杯收入囊中后，迈凯伦便将这位13岁的少年招入旗下青年车手培养计划。这份合约不仅提供了资金支持，还包含未来进入F1座舱的优先权。到了2000年，汉密尔顿与TeamMBM.com车队的队友尼科·罗斯伯格并肩作战，双双加冕欧洲卡丁车冠军。\n\n2002年，汉密尔顿代表马诺车队（Manor Motorsport）迈入单座方程式赛场，并在2003年凭借十场胜利强势夺得英国雷诺方程式锦标赛总冠军。2005赛季，他席卷F3欧洲系列赛，在20回合比赛中狂揽15胜；紧接着在2006年代表ART车队（ART Grand Prix）统治GP2系列赛。正是这座次级方程式的总冠军奖杯，彻底说服丹尼斯将2007赛季迈凯伦的F1正式席位交到了他的手中。\n\n## 从迈凯伦一鸣惊人到混动时代的独领风骚\n\n2007年墨尔本的澳大利亚大奖赛上，汉密尔顿成为F1世界锦标赛历史上首位首发出战的黑人车手。搭档两届卫冕世界冠军费尔南多·阿隆索，这位22岁的车坛新秀在前九场大奖赛中场场登上领奖台，豪取四胜，最终以109分与阿隆索积分持平，仅以一分之差惜败于法拉利车队的基米·莱科宁，屈居年度亚军。\n\n救赎并未让人等待太久。2008年巴西大奖赛收官战，在英特拉格斯的大雨瓢泼中，汉密尔顿在最后一圈的最后一个弯道超越蒂莫·格洛克，以第五名冲过终点线，最终以一分的微弱优势绝杀主场作战的菲利佩·马萨，加冕个人首个车手世界冠军，成为当时F1历史上最年轻的年度总冠军。\n\n此后四个赛季，汉密尔顿虽在迈凯伦又斩获12个分站冠军，却始终未能在与红牛车队塞巴斯蒂安·维特尔的对抗中重返巅峰。2013赛季，他做出了一个饱受外界质疑的抉择——转投梅赛德斯车队。这一场豪赌在2014年F1步入1.6升V6涡轮增压混动时代后得到了极致回报。梅赛德斯打造出了无解的战车，汉密尔顿在与儿时挚友罗斯伯格的胶着内战中脱颖而出，接连捧得2014与2015赛季的世界冠军。\n\n尽管罗斯伯格在2016年夺冠后火线退役，汉密尔顿却迎来了职业生涯的绝对巅峰。他在赛季中期逆风翻盘，力压法拉利与维特尔，连夺2017与2018年桂冠，并在2019赛季展现出无懈可击的统治力。2020年，在赛历因疫情大幅缩减的特殊赛季中，汉密尔顿在葡萄牙波尔蒂芒打破了舒马赫保持的91场分站赛胜利纪录，并最终追平了德国车王七夺世界冠军的丰碑。\n\n## 百胜伟业与跃马新篇\n\n进入2021年，汉密尔顿成为F1历史上首位杆位（105个）与分站冠军（106胜）均突破百场大关的传奇车手。那一年跌宕起伏的巅峰对决在阿布扎比大奖赛以极具争议的方式收场：由于非规程的安全车重启程序，马克斯·维斯塔潘在最后一圈完成绝杀，夺得车手世界冠军。\n\n2022年技术规则的大改让梅赛德斯车队跌出争冠第一梯队，也让汉密尔顿在2022和2023赛季经历了罕见的连续无胜荒。然而，在2024年7月的银石主场，他打破冠军荒，在山呼海啸的家乡车迷面前破纪录地第九次登顶英国大奖赛最高领奖台。\n\n赛道之外，汉密尔顿于2021年底获英国女王伊丽莎白二世册封为爵士。他先后发起Mission 44慈善基金会并设立汉密尔顿委员会（The Hamilton Commission），全力推动少数族裔在理工科（STEM）及赛车领域的代表性。2024年初，汉密尔顿重磅确认将在2025年加盟法拉利车队，签下一份至少涵盖至2027年的多年合同，就此终结在梅赛德斯长达12个赛季的征程，为自己辉煌璀璨的赛车人生翻开震撼的跃马新章。",
+      "social_post": "106座大奖赛冠军、105个杆位、七座世界冠军金杯。从斯蒂夫尼奇的廉租公屋，到F1这项运动的最高殿堂，刘易斯·汉密尔顿爵士的每一步，都浸透着父亲身兼四职的汗水与不可动摇的信念。2025年他将正式身披法拉利战袍，40岁的汉密尔顿能否在红魔跃马圆梦第八冠？在评论区留下你的看法！"
+    },
+    "region": "global",
+    "images": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Nico_Rosberg_obtuvo_el_segundo_lugar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File:Nico_Rosberg_obtuvo_el_segundo_lugar.jpg",
+        "artist": "Joaquin.ignacio.mc",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "Nico Rosberg obtuvo el segundo lugar",
+        "width": 1200,
+        "height": 1800,
+        "year": 2015,
+        "subject": "Nico Rosberg",
+        "asked": "Nico Rosberg",
+        "page_title": "Nico Rosberg",
+        "check": {
+          "v": 2,
+          "key": "https://commons.wikimedia.org/wiki/file:nico_rosberg_obtuvo_el_segundo_lugar.jpg|Nico Rosberg",
+          "verdict": "ok",
+          "flags": [],
+          "shows": "Formula 1 driver Nico Rosberg celebrating on a podium",
+          "reason": "The photo clearly shows German F1 driver Nico Rosberg in Mercedes racing gear holding a trophy.",
+          "by": "ai"
+        }
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Alonso-68_%2824710447098%29.jpg/1280px-Alonso-68_%2824710447098%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Alonso-68_(24710447098).jpg",
+        "artist": "United Autosports",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "description": "Alonso-68",
+        "width": 1200,
+        "height": 1800,
+        "year": 2017,
+        "subject": "Fernando Alonso",
+        "asked": "Fernando Alonso",
+        "page_title": "Fernando Alonso",
+        "check": {
+          "v": 2,
+          "key": "https://commons.wikimedia.org/wiki/file:alonso-68_(24710447098).jpg|Fernando Alonso",
+          "verdict": "ok",
+          "flags": [],
+          "shows": "Fernando Alonso in a United Autosports racing suit",
+          "reason": "The photo clearly shows Formula 1 world champion Fernando Alonso with his name labeled on the suit.",
+          "by": "ai"
+        }
+      }
+    ],
+    "standards": [
+      {
+        "level": "WARN",
+        "area": "ethics",
+        "msg": "Private-life or legal topic ('divorce'). Only include it if it is the news itself, confirmed by a major outlet, and stated neutrally"
+      },
+      {
+        "level": "INFO",
+        "area": "facts",
+        "msg": "Strong claim 'youngest': confirm it in a source before publishing"
+      },
+      {
+        "level": "WARN",
+        "area": "sources",
+        "msg": "No major or official outlet among the sources (e.g. BBC, Reuters, AP, ESPN, the Guardian, FIFA/UEFA/AFC, the club or federation)"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-03-news-4b8332",
+    "slug": "fifa-president-gianni-infantino-praises-vietnam-u17-world-cu",
+    "date": "2026-12-03",
+    "created": "2026-12-03T15:41:25+07:00",
+    "type": "news",
+    "status": "draft",
+    "model": "gemini-3.8-flash",
+    "sport": "football",
+    "tags": [
+      "Vietnam Football Federation",
+      "FIFA U-17 World Cup",
+      "Gianni Infantino",
+      "Youth Football",
+      "Vietnam"
+    ],
+    "athletes": [
+      "Le Sy Bach",
+      "Chu Ngoc Nguyen Luc"
+    ],
+    "image_subjects": [
+      "Gianni Infantino",
+      "Vietnam national under-17 football team",
+      "Vietnam Football Federation",
+      "FIFA"
+    ],
+    "match": null,
+    "fight": null,
+    "facts_to_verify": [],
+    "sources": [
+      {
+        "title": "FIFA president praises Vietnam U17 player's stunning World Cup goal",
+        "url": "https://vietnamnet.vn/en/fifa-president-praises-vietnam-u17-player-s-stunning-world-cup-goal-2348102.html"
+      },
+      {
+        "title": "FIFA weighs investment in youth football academy in southern Vietnam",
+        "url": "https://tuoitrenews.vn/news/sports/20261202/fifa-weighs-investment-in-youth-football-academy-in-southern-vietnam/83210.html"
+      },
+      {
+        "title": "FIFA President praises U17 Vietnam in their first participation in the U17 World Cup",
+        "url": "https://laodong.vn/bong-da/chu-tich-fifa-khen-ngoi-u17-viet-nam-trong-lan-dau-du-u17-world-cup-1430030.ldo"
+      },
+      {
+        "title": "Báo VietNamNet: FIFA president praises Vietnam U17 player's stunning World Cup goal",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOXg0YVBrVS1OY251aFgtWmkta0RWTUNKZXpkT2VNbVRDQl84WTZNdl8zbWpmWU9MZUpWS0dZaVFIM0Y4S0k0MFBjTDVLQTBzMmZUUlY4Z21qNDh0N2FJVHFxUXV3ekNOUFRSYWl5U21CVEZKbXVnbFViMFJEZERTT09xY3R0Q1k1N3lpOGRqd01CWTFmWmJLSk56WDg2ZHllT0kyeEFVQ1g?oc=5"
+      },
+      {
+        "title": "Laodong.vn: FIFA President praises U17 Vietnam in their first participation in the U17 World Cup",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWWZFTFExZGN0ZEZFaUZPclg2RXFPYjYxbmY2ek55bUMwbWxQdkFSSEtaZkEwQWpPcTI0RzRPV0hybXZTT3RSUFhJb2FNbXdJN2lsSUVfeFgtRmlMVE02WFNUNzRXSVN1X0RNM1V3c2VUemhBc0l1dmx5Z1VHRlYzWjFSYXNFa1U3anFKTnZYcm9WQnhsdVM4M1F4WkllYnJYWS1Sc0dvRWpfVUhTdU45Ug?oc=5"
+      }
+    ],
+    "published_to": [],
+    "originality": {
+      "overlap": 0.0,
+      "longest": 0,
+      "phrases": []
+    },
+    "grounded": true,
+    "en": {
+      "headline": "FIFA President Gianni Infantino Praises Vietnam U17 World Cup Wonder Goal and Backs Southern Academy",
+      "seo_title": "FIFA Praises Vietnam U17 World Cup Goal, Backs Academy",
+      "subheadline": "Meeting VFF President Tran Quoc Tuan in Zurich, Infantino highlights Le Sy Bach's strike against Belgium and supports infrastructure expansion.",
+      "body_markdown": "FIFA President Gianni Infantino commended Vietnam’s debut performance at the 2026 FIFA U-17 World Cup and praised forward Le Sy Bach’s backheel goal against Belgium during an official meeting at FIFA headquarters in Zurich, Switzerland, on December 1, 2026.\n\nInfantino welcomed Vietnam Football Federation (VFF) President Tran Quoc Tuan ahead of a FIFA Men's National Teams Competitions Committee session. Following a proposal submitted by Tuan, Infantino confirmed that FIFA agreed to explore supporting investment in a new youth football academy in southern Vietnam to expand the country’s player development infrastructure.\n\n## Backheel Brilliance on the World Stage\n\nVietnam competed in their first FIFA U-17 World Cup in Qatar as the tournament expanded to 48 nations. Head coach Cristiano Roland’s squad finished their group stage fixtures at the Aspire Zone in Al Rayyan with one point and five goals, including a 3-3 draw against New Zealand.\n\nThe tournament's individual highlight came against European runners-up Belgium, where Sy Bach scored with an improvised backheel finish. FIFA included the effort in its official top 10 goals of the group stage. Vietnam converted 31.25% of their total shots into goals across three matches, recording the highest shot-conversion rate among all 48 participating teams. Midfielder Chu Ngoc Nguyen Luc added two goals from set pieces while averaging 3.7 successful dribbles per game, ranking among the top five players in the tournament for dribbling volume.\n\n## Expanding Youth Infrastructure to the South\n\nDuring the meeting in Zurich, Infantino reviewed football infrastructure progress across Vietnam following his official tour of the country in August 2026. The FIFA president commended the standard of existing facilities at the Vietnam Youth Football Training Centre in Hanoi and the PVF Football Academy in Hung Yen Province.\n\nInfantino highlighted Vietnam's consistent youth achievements across Asian competitions. The men’s U23 squad claimed a bronze medal at the 2026 AFC U23 Asian Cup and won three consecutive Southeast Asian U23 championship titles, while the U17 squad has won four regional championships.\n\nTuan, serving as a member of FIFA's Competitions Committee for the 2025–2029 term, also participated in sessions addressing preparations for the 2030 World Cup centenary fixtures across Uruguay, Argentina, and Paraguay. The proposed southern training academy will now be evaluated by FIFA technical programs to strengthen grassroots talent pipelines across Vietnam's southern provinces.",
+      "social_post": "From Zurich to Ho Chi Minh City 🇻🇳 FIFA President Gianni Infantino has officially backed plans to study a new youth football academy in southern Vietnam after praising the Golden Star Warriors' debut at the U-17 World Cup. Le Sy Bach's stunning backheel against Belgium highlighted a campaign where Vietnam scored five goals and led all 48 teams in shooting efficiency at 31.25%. Can Vietnam's next generation break into senior World Cup qualification? Tell us your thoughts below! #VietnamFootball #U17WorldCup #FIFA #VFF"
+    },
+    "zh": {
+      "headline": "因凡蒂诺盛赞越南U17世界杯脚后跟“神仙球”，国际足联拟支持其在南部建立青训学院",
+      "seo_title": "因凡蒂诺盛赞越南U17世界杯进球 支持南部建青训基地",
+      "subheadline": "在苏黎世会见越南足协主席陈国俊时，因凡蒂诺高度评价黎士百对阵比利时的惊艳破门，并表态支持拓展青训基础设施。",
+      "body_markdown": "2026年12月1日，在瑞士苏黎世国际足联总部举行的一次正式会晤中，国际足联主席詹尼·因凡蒂诺（Gianni Infantino）高度评价了越南队在2026年国际足联U-17世界杯上的历史首秀，并盛赞前锋黎士百（Le Sy Bach）在对阵比利时队时攻入的那记精妙绝伦的脚后跟进球。\n\n在国际足联男子国家队比赛委员会会议召开前夕，因凡蒂诺热情接见了越南足球联合会（VFF）主席陈国俊（Tran Quoc Tuan）。在陈国俊提交相关提案后，因凡蒂诺明确确认，国际足联已同意探讨为越南南部新建一所青少年足球学院提供投资支持，以此进一步完善该国的青年球员培养体系。\n\n## 闪耀世界舞台的“神仙脚后跟”\n\n本届在卡塔尔举办的U-17世界杯历史性扩军至48支球队，越南队也借此迎来了队史首届U-17世界杯之旅。主教练克里斯蒂亚诺·罗兰（Cristiano Roland）率领的这支青年军，在赖扬阿斯拜尔体育区（Aspire Zone）结束了他们的小组赛征程，三战斩获1个积分并打入5球，其中还包括一场与新西兰队荡气回肠的3-3平局。\n\n整届赛事中最令人难忘的个人高光时刻出现在对阵欧洲亚军比利时队的比赛中：前锋黎士百灵光乍现，以一记极具想象力的脚后跟巧射破门。国际足联官方也将这粒进球收录进了本届赛事的“小组赛十佳进球”。纵观三场小组赛，越南队展现出了令人惊叹的进攻效率，全队射门转化率高达31.25%，在全部48支参赛球队中独占鳌头。中场核心朱玉阮力（Chu Ngoc Nguyen Luc）则通过定位球贡献两球，同时交出了场均3.7次成功过人的惊艳数据，跻身本届杯赛成功过人榜前五位。\n\n## 青训基础设施版图向南部延伸\n\n在此次苏黎世的会晤中，因凡蒂诺还结合自己2026年8月对越南的正式访问，回顾了该国足球基础设施的建设进展。国际足联主席对位于河内的越南国家青少年足球训练中心，以及兴安省PVF足球学院的高规格设施给予了充分肯定。\n\n因凡蒂诺特别强调了越南近年来在亚洲各级青少年赛事中所展现出的持续竞争力：越南U23男足在2026年U23亚洲杯上斩获铜牌，并实现了东南亚U23锦标赛的三连冠；而U17梯队也已四次夺得该年龄段的区域赛事冠军。\n\n作为国际足联比赛委员会2025至2029年任期的委员，陈国俊此行还参与了推进2030年世界杯百年纪念赛（将在乌拉圭、阿根廷和巴拉圭三国举行）筹备工作的多项研讨。而针对在越南南部筹建全新足球学院的提议，接下来将由国际足联技术项目部门展开全面评估，旨在为越南南部各省源源不断地夯实基层青训与人才输送链条。",
+      "social_post": "从苏黎世到胡志明市🇻🇳 国际足联主席因凡蒂诺公开盛赞了“金星战士”在U-17世界杯上的亮眼首秀，并正式表态支持在越南南部探讨建立全新青训学院！黎士百面对欧洲强敌比利时打进的那记即兴脚后跟破门令人拍案叫绝；整届赛事越南队不仅轰入5球，更以31.25%的射门转化率领跑全部48支参赛球队。这批青年才俊未来能否助推越南成年国家队冲击世界杯？欢迎在评论区聊聊你的看法！👇 #越南足球 #U17世界杯 #国际足联 #青训 #亚洲足球"
+    },
+    "region": "sea",
+    "images": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Gianni_Infantino_Argentina_v_Spain_19_July_2026-279_%28cropped%29.jpg/1280px-Gianni_Infantino_Argentina_v_Spain_19_July_2026-279_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Gianni_Infantino_Argentina_v_Spain_19_July_2026-279_(cropped).jpg",
+        "artist": "Bryan Berlin",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "Gianni Infantino during Argentina vs Spain at the 2026 FIFA World Cup Final",
+        "width": 1200,
+        "height": 1750,
+        "year": 2026,
+        "subject": "Gianni Infantino",
+        "asked": "Gianni Infantino",
+        "page_title": "Gianni Infantino",
+        "check": {
+          "v": 2,
+          "key": "https://commons.wikimedia.org/wiki/file:gianni_infantino_argentina_v_spain_19_july_2026-279_(cropped).jpg|Gianni Infantino",
+          "verdict": "ok",
+          "flags": [],
+          "shows": "Gianni Infantino in a suit with a FIFA badge",
+          "reason": "The photo clearly shows FIFA President Gianni Infantino, matching the caption and story.",
+          "by": "ai"
+        }
+      }
+    ],
+    "standards": [
+      {
+        "level": "BLOCK",
+        "area": "photos",
+        "msg": "Only 1 picture(s). Rule: at least 2 relevant pictures (people in the story, venue, match card). Add free photos in photos.yaml, or use publish-anyway if no free photo exists"
+      },
+      {
+        "level": "INFO",
+        "area": "facts",
+        "msg": "Strong claim 'debut': confirm it in a source before publishing"
+      },
+      {
+        "level": "WARN",
+        "area": "sources",
+        "msg": "No major or official outlet among the sources (e.g. BBC, Reuters, AP, ESPN, the Guardian, FIFA/UEFA/AFC, the club or federation)"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-03-news-d09b65",
+    "slug": "late-ouattara-equaliser-stuns-arsenal-as-arteta-s-referee-gr",
+    "date": "2026-12-03",
+    "created": "2026-12-03T15:40:01+07:00",
+    "type": "news",
+    "status": "draft",
+    "model": "gemini-3.8-flash",
+    "sport": "Football",
+    "tags": [
+      "Arsenal",
+      "Brentford",
+      "Premier League",
+      "Mikel Arteta",
+      "Manchester City"
+    ],
+    "athletes": [
+      "Dango Ouattara",
+      "Eberechi Eze",
+      "Mikel Arteta",
+      "Viktor Gyökeres"
+    ],
+    "image_subjects": [
+      "Dango Ouattara",
+      "Eberechi Eze",
+      "Mikel Arteta",
+      "Gtech Community Stadium"
+    ],
+    "match": {
+      "competition": "Premier League",
+      "date": "2 December 2026",
+      "home": "Brentford",
+      "away": "Arsenal",
+      "home_score": 1,
+      "away_score": 1,
+      "home_scorers": [
+        "Ouattara 88'"
+      ],
+      "away_scorers": [
+        "Eze 29'"
+      ],
+      "note": "Arsenal lead cut to four points"
+    },
+    "fight": null,
+    "facts_to_verify": [],
+    "sources": [
+      {
+        "title": "Dango Ouattara's late Brentford leveller stuns Arsenal and angers Mikel Arteta",
+        "url": "https://www.theguardian.com/football/2026/dec/02/brentford-arsenal-premier-league-match-report"
+      },
+      {
+        "title": "Brentford 1 - 1 Arsenal - Match Report & Highlights",
+        "url": "https://www.skysports.com/football/brentford-vs-arsenal/report/509370"
+      },
+      {
+        "title": "Arteta believes Arsenal 'still owed a lot' of referee decisions after controversial Manchester City draw",
+        "url": "https://www.vavel.com/en/football/2026/12/02/arsenal/1281742-arteta-believes-arsenal-still-owed-a-lot-of-referee-decisions-after-controversial-manchester-city-draw.html"
+      },
+      {
+        "title": "Arsenal still owed favourable decisions, says Arteta",
+        "url": "https://www.freemalaysiatoday.com/category/sports/2026/12/02/arsenal-still-owed-favourable-decisions-says-arteta"
+      },
+      {
+        "title": "Citi Sports Online: Arsenal drop points at Brentford as Premier League lead shrinks to four points",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRjd2cmI0c3NtZUZ4R2FDdVRMQXY0ZWQ2bklET1lGUUJ1OWxhTmFESnZENU9PcmtHZkY4ZFdxMUo2WXZGMm93R19wVlZ0T2hwM01CZDBJMFNXcTVlb1pXalItTmd2RlBVcTU0MmMxMlFlTHlVWjNsR28zZ0d4SHlFa1hFTWtfTmZfY1dGd0tjbkhKelpaT2FuYlE3M1preFRzb1NDUVBkZUVTSGFUVjh0WVIwMzZqWnc?oc=5"
+      },
+      {
+        "title": "The Guardian: Dango Ouattara’s late Brentford leveller stuns Arsenal and angers Mikel Arteta",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYkJvOEhoUzR0ZXFKQUZaSmFCcUNFcmZuZ3RkQzdEN3VLdUs5Tml2UU8tb2dOYVRGcWRQS0VJd014ZWZ4UUQ3SC1CTUs5MEFzLWlKc3pCMnZIMS1MUmdSVXBFRXVabkJ4UGEyQ2c2cTc1Z1E1S2JLSERrLVotMnJJWGVhU2pINlNVcnBFVzBldHFBaG5WdWR4Q0hCZ2Q?oc=5"
+      },
+      {
+        "title": "Sky Sports: Ouattara scores late Brentford leveller to deny Arsenal win",
+        "url": "https://www.skysports.com/watch/video/13619358/brentford-1-1-arsenal-premier-league-highlights"
+      },
+      {
+        "title": "Deccan Herald: Premier League | Arsenal's lead cut by Brentford draw; Manchester United slip further, City back to winning ways",
+        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQTlg2eU1zYlR1TW9SV0hNQzkybkduQnB0NG1ISXZvWVJHay0zY0lINHRkcTVnb1phWDQ0Y3JIUFRqQnptVWl6akIxLWpQd0FHVHczVmpoS2MzUEtJN1NPZU1tcFp3ME1VdE9GNVAxVkJmR1A2ODlpMG5hRkIycm5BYWEwNkdaU2JVaE1xYVVpRnZHSW5heGtfWlJOQUpWQ1dnazhmZVBkcmkyb2JJUGJPVU5FTG82Y3Ewd3lQYkh5c19OU1dPQ1BhQm42MDhKSG5mQWg5d3E1NzlSdmREOG9rc1ByeHBKVFN4cVhoQ0o5Z1FwUQ?oc=5"
+      },
+      {
+        "title": "www.thebrief.news",
+        "url": "https://www.thebrief.news/en/standard/article/49184/arteta-says-arsenal-are-owed-a-lot-by-referees"
+      }
+    ],
+    "published_to": [],
+    "originality": {
+      "overlap": 0.007,
+      "longest": 10,
+      "phrases": [
+        "still owe us a lot much more than other teams"
+      ]
+    },
+    "grounded": true,
+    "en": {
+      "headline": "Late Ouattara Equaliser Stuns Arsenal as Arteta's Referee Grievances Loom Over Title Race",
+      "seo_title": "Brentford 1-1 Arsenal: Ouattara leveller cuts Gunners' lead",
+      "subheadline": "Mikel Arteta watched from the stands serving a touchline ban as Dango Ouattara struck in the 88th minute to trim the Premier League lead to four points.",
+      "body_markdown": "Brentford held Premier League leaders Arsenal to a 1-1 draw at the Gtech Community Stadium on Wednesday night after Dango Ouattara struck an 88th-minute equaliser, trimming the champions' advantage at the summit to four points.\n\nEberechi Eze gave Arsenal the lead in the 29th minute, firing in after his initial effort was blocked. However, the visitors failed to convert several opportunities to double their advantage, with Martin Ødegaard hitting the post and Caoimhín Kelleher denying Mikel Merino. With two minutes of regulation time remaining, Ouattara collected a flick from substitute Fábio Carvalho and drove a low left-footed strike past David Raya to seal a point before a crowd of 17,109.\n\n## Arteta watches from the stands\n\nArsenal manager Mikel Arteta watched the dropped points from the directors' box while serving a one-match touchline suspension. Arteta collected his third caution of the season during Sunday's 2-2 draw against Manchester City, booked in the 15th minute for making an imaginary yellow-card gesture after Elliot Anderson fouled Noni Madueke. \n\nSpeaking ahead of the trip to west London, Arteta argued that manager sanctions are disproportionate compared to the five yellow cards permitted to outfield players before a suspension takes effect.\n\n## The data debate and Manchester City fallout\n\nArteta's suspension followed an escalating public debate over refereeing standards. On Tuesday, Arteta claimed Premier League referees \"still owe us a lot, much more than other teams,\" stating that internal club data across the opening 12 rounds showed Arsenal on the negative side of official verdicts.\n\nThat claim stood alongside Manchester City's formal contact with refereeing body Pro Ref regarding five controversial calls from Sunday's clash at Emirates Stadium. City disputed an unpenalised stoppage-time handball by Arsenal striker Viktor Gyökeres inside his own area and an uncalled elbow from Gabriel Magalhães on goalkeeper Gianluigi Donnarumma before Jurriën Timber's late equaliser.\n\nArteta grounded his position on findings from the Premier League's independent Key Match Incidents panel. Prior to the City encounter, the panel acknowledged three errors against Arsenal: missed penalties for challenges on Bruno Guimarães against Aston Villa and Kai Havertz against Hull City, and an incorrectly awarded penalty to Sunderland. However, the panel also ruled that Arsenal benefited from an uncalled Timber foul on Newcastle United forward Alexander Isak inside the penalty area.\n\n## Four draws in a row ahead of the derby\n\nThe result in west London marked Arsenal's fourth consecutive draw in all competitions and third straight in the Premier League. With Manchester City securing a 2-0 victory over Leeds United, Arsenal's lead stands at four points after 13 matches (30 points to 26). Keith Andrews' Brentford remain sixth on 21 points, while Arsenal now prepare for Sunday's north London derby against Tottenham Hotspur.",
+      "social_post": "Four consecutive draws have slashed Arsenal's Premier League cushion from six points down to four. Mikel Arteta was forced to watch from the Gtech Community Stadium stands on Wednesday as Dango Ouattara's 88th-minute strike earned Brentford a 1-1 draw. Arteta insisted this week that referees 'still owe us a lot' after Sunday's fiery clash with Manchester City, but dropped points on the pitch have opened the door for their rivals ahead of the north London derby. Do you think Arteta has a point about officiating decisions? #Arsenal #BrentfordFC #PremierLeague"
+    },
+    "zh": {
+      "headline": "瓦塔拉终场前绝平爆冷阻击阿森纳，阿尔特塔裁判争议论调笼罩争冠局势",
+      "seo_title": "布伦特福德1-1阿森纳：瓦塔拉绝平缩小分差",
+      "subheadline": "主帅米克尔·阿尔特塔因场边禁赛只能在看台观战，丹戈·瓦塔拉第88分钟扳平比分，阿森纳在英超榜首的领先优势被蚕食至4分。",
+      "body_markdown": "周三晚间的Gtech社区球场，布伦特福德以1比1逼平了领头羊阿森纳。丹戈·瓦塔拉（Dango Ouattara）在第88分钟打入绝平进球，将卫冕冠军在积分榜榜首的领先优势缩小到了4分。\n\n第29分钟，埃贝雷奇·埃泽（Eberechi Eze）在首次射门被挡出后补射破门，为阿森纳首开纪录。然而，客队随后错失了多次扩大战果的良机，马丁·厄德高（Martin Ødegaard）击中立柱，而米克尔·梅里诺（Mikel Merino）的攻门则被曹姆欣·凯莱赫（Caoimhín Kelleher）化解。在常规时间仅剩两分钟时，瓦塔拉接到替补登场的法比奥·卡瓦略（Fábio Carvalho）的蹭传，左脚低射洞穿戴维·拉亚（David Raya）把守的大门，在17109名现场观众面前为球队抢下关键一分。\n\n## 阿尔特塔看台观战\n\n由于累计黄牌被处以单场边线禁赛处罚，阿森纳主教练米克尔·阿尔特塔（Mikel Arteta）只能在董事包厢内目睹球队丢分。在此前周日2比2战平曼城的比赛中，阿尔特塔在第15分钟因埃利奥特·安德森（Elliot Anderson）侵犯诺尼·马杜埃凯（Noni Madueke）后做出要求出牌的虚构手势，吃到了个人本赛季的第三张黄牌。\n\n在出征西伦敦之前，阿尔特塔就曾公开表达不满，认为相较于场上非门将球员累积5张黄牌才停赛的规则，针对主教练的处罚标准显然有失公允。\n\n## 数据之争与曼城战后的余波\n\n阿尔特塔遭遇禁赛的背后，是外界围绕裁判判罚标准愈演愈烈的公开争论。周二，阿尔特塔直言英超裁判“欠我们的还很多，远多于其他球队”，并透露俱乐部前12轮的内部数据显示，阿森纳在裁判的关键裁决中明显处于不利的一方。\n\n与此同时，曼城俱乐部也已就周日在酋长球场比赛中的5次争议判罚，正式联络了裁判机构Pro Ref。曼城方面对阿森纳前锋维克托·约克雷斯（Viktor Gyökeres）在伤停补时阶段本方禁区内的手球未判点球提出了质疑；此外，在尤里安·廷贝尔（Jurriën Timber）打入绝平进球前，加布里埃尔·马加良斯（Gabriel Magalhães）对门将吉安卢吉·多纳鲁马（Gianluigi Donnarumma）的手肘动作同样未被裁判吹罚。\n\n阿尔特塔的论据立足于英超关键比赛事件独立评估小组（Key Match Incidents panel）的认定结论。在对阵曼城之前，该评估小组已经确认了三起对阿森纳不利的误判：对阵阿斯顿维拉时布鲁诺·吉马良斯（Bruno Guimarães）遭侵犯漏判点球、对阵赫尔城时凯·哈弗茨（Kai Havertz）遭侵犯漏判点球，以及误判给桑德兰一粒点球。不过，该小组同时判定，在对阵纽卡斯尔联时，廷贝尔禁区内放倒前锋亚历山大·伊萨克（Alexander Isak）未被判罚，阿森纳也曾从中获利。\n\n## 德比前遭遇四连平\n\n西伦敦的这场平局，让阿森纳在各项赛事中遭遇四连平，同时也是英超赛场上的三连平。随着曼城以2比0击败利兹联，阿森纳在13轮过后的领先优势被缩小至4分（30分对26分）。基斯·安德鲁斯（Keith Andrews）执教的布伦特福德积21分位列第六，而阿森纳接下来则要全力备战周日客场挑战托特纳姆热刺的北伦敦德比。",
+      "social_post": "四连平之后，阿森纳在英超积分榜上的领先优势从6分被蚕食至4分！阿尔特塔周三只能在Gtech社区球场的看台上作壁上观，眼睁睁看着瓦塔拉在第88分钟绝平，布伦特福德1-1逼平领头羊。在经历了与曼城的火爆大战后，阿尔特塔本周直言裁判“还欠我们很多”，但场上的持续丢分已经给追赶者打开了大门。北伦敦德比在即，你认为阿尔特塔对裁判判罚的抱怨站得住脚吗？ #阿森纳 #布伦特福德 #英超"
+    },
+    "images": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Dango_Ouattara_29112025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File:Dango_Ouattara_29112025_(1).jpg",
+        "artist": "Timmy96",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "description": "Dango Ouattara arriving at Brentford Community Stadium prior to the match between Brentford and Burnley.",
+        "width": 1200,
+        "height": 1645,
+        "year": 2025,
+        "subject": "Dango Ouattara",
+        "asked": "Dango Ouattara",
+        "page_title": "Dango Ouattara",
+        "check": {
+          "v": 2,
+          "key": "https://commons.wikimedia.org/wiki/file:dango_ouattara_29112025_(1).jpg|Dango Ouattara",
+          "verdict": "unsure",
+          "flags": [],
+          "shows": "A football player arriving at a stadium wearing a durag and pullover",
+          "reason": "While it shows a contemporary footballer arriving at Brentford Community Stadium, it cannot be confirmed whether the individual is Dango Ouattara.",
+          "by": "ai"
+        }
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Eberechi_Eze_England_v_Ghana_23_June_2026-039.jpg/1280px-Eberechi_Eze_England_v_Ghana_23_June_2026-039.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Eberechi_Eze_England_v_Ghana_23_June_2026-039.jpg",
+        "artist": "Bryan Berlin",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "Eberechi Eze during England v Ghana on 23 June 2026 at the 2026 FIFA World CupWikiPortraits at 2026 FIFA World Cup (England v Ghana, 23 June 2026)",
+        "width": 1200,
+        "height": 1800,
+        "year": 2026,
+        "subject": "Eberechi Eze",
+        "asked": "Eberechi Eze",
+        "page_title": "Eberechi Eze",
+        "check": {
+          "v": 2,
+          "key": "https://commons.wikimedia.org/wiki/file:eberechi_eze_england_v_ghana_23_june_2026-039.jpg|Eberechi Eze",
+          "verdict": "ok",
+          "flags": [],
+          "shows": "footballer Eberechi Eze in an England training shirt",
+          "reason": "The image clearly shows England international footballer Eberechi Eze as captioned.",
+          "by": "ai"
+        }
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Arsenal_v_Everton_-_52223142689_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File:Arsenal_v_Everton_-_52223142689_(cropped).jpg",
+        "artist": "Maryland GovPics",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "description": "Lt. Governor Rutherford Attends the Arsenal v Everton Friendly at M&T Bank Stadium by Patrick Siebert at 1101 Russell St, Baltimore, MD 21230",
+        "width": 1200,
+        "height": 1794,
+        "year": 2022,
+        "subject": "Mikel Arteta",
+        "asked": "Mikel Arteta",
+        "page_title": "Mikel Arteta",
+        "check": {
+          "v": 2,
+          "key": "https://commons.wikimedia.org/wiki/file:arsenal_v_everton_-_52223142689_(cropped).jpg|Mikel Arteta",
+          "verdict": "ok",
+          "flags": [],
+          "shows": "Mikel Arteta in Arsenal training gear at a stadium",
+          "reason": "The image clearly shows Arsenal manager Mikel Arteta, matching the caption.",
+          "by": "ai"
+        }
+      },
+      {
+        "url": "../photos/card-2026-12-03-news-d09b65.png",
+        "page": "",
+        "artist": "Bang Sport Daily (graphic)",
+        "license": "Own work",
+        "license_url": "",
+        "subject": "Brentford 1 - 1 Arsenal · Premier League",
+        "via": "",
+        "card": true,
+        "card_v": 2,
+        "year": 2026,
+        "width": 1200,
+        "height": 675
+      }
+    ],
+    "standards": [
+      {
+        "level": "WARN",
+        "area": "photos",
+        "msg": "Photo 1 (cover) captioned 'Dango Ouattara': check it by eye (shows A football player arriving at a stadium wearing a durag and pullover; While it shows a contemporary footballer arriving at Brentford Community Stadium, it cannot be confirmed whether the individ) — data/photo-review.md"
+      },
+      {
+        "level": "WARN",
+        "area": "ethics",
+        "msg": "1 first-person word(s) (I/my/we/us) outside quotes. Journalism style is third person; never publish personal lines you did not write yourself"
+      }
+    ]
+  },
+  {
     "id": "2026-12-02-news-95e544",
     "slug": "premier-league-panel-unanimously-backs-yoro-red-card-despite",
     "date": "2026-12-02",
