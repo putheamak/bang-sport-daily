@@ -1,0 +1,84 @@
+{
+ "date": "2026-12-04",
+ "paragraphs": [
+  {
+   "kind": "hook",
+   "caption": "Panel backs overturned Yoro red card",
+   "spoken": "Panel backs overturned Yoro red card. Football drama, Arsenal, boxing, and MMA tragedy. This is Bang Sport Daily.",
+   "ids": [
+    "2026-12-02-news-95e544"
+   ]
+  },
+  {
+   "kind": "story",
+   "caption": "The Premier League panel ruled 5-0 that Leny Yoro deserved his red card, contradicting the FA.",
+   "spoken": "The Premier League panel ruled 5 to 0 that Leny Yoro deserved his red card, contradicting the FA.",
+   "key": "5-0 panel vote",
+   "ids": [
+    "2026-12-02-news-95e544"
+   ],
+   "sport": "football",
+   "headline": "Premier League Panel Unanimously Backs Yoro Red Card the FA Had Already Overturned"
+  },
+  {
+   "kind": "story",
+   "caption": "FIFA will study backing a new youth football academy in southern Vietnam following talks in Zurich.",
+   "spoken": "FIFA will study backing a new youth football academy in southern Vietnam following talks in Zurich.",
+   "key": "Vietnam academy plan",
+   "ids": [
+    "2026-12-03-news-4b8332"
+   ],
+   "sport": "football",
+   "headline": "FIFA to Study Support for a Youth Football Academy in Southern Vietnam"
+  },
+  {
+   "kind": "story",
+   "caption": "Thailand's Punrawee Ruenros narrowly missed gold in Tashkent, losing 3:2 to Kazakhstan's Karina Ibragimova.",
+   "spoken": "Thailand's Punrawee Ruenros narrowly missed gold in Tashkent, losing 3:2 to Kazakhstan's Karina Ibragimova.",
+   "key": "3:2 boxing final",
+   "ids": [
+    "2026-12-03-news-dbb9b2"
+   ],
+   "sport": "combat",
+   "headline": "Asian Champion Punrawee Ruenros Loses World Boxing Cup Final on a 3:2 Split"
+  },
+  {
+   "kind": "story",
+   "caption": "Dango Ouattara struck in the 88th minute for a 1-1 draw, Arsenal's fourth in a row, and the Premier League lead over Manchester City is down to four points.",
+   "spoken": "Dango Ouattara struck in the 88th minute for a 1 to 1 draw, Arsenal's fourth in a row, and the Premier League lead over Manchester City is down to four points.",
+   "key": "Brentford 1-1 Arsenal",
+   "ids": [
+    "2026-12-03-news-d09b65"
+   ],
+   "sport": "Football",
+   "headline": "Late Ouattara Equaliser Holds Arsenal at Brentford as Arteta Watches From the Stands"
+  },
+  {
+   "kind": "story",
+   "caption": "Japanese MMA fighter Sho Sekihara has died at 33 after suffering a brain injury at RIZIN 55.",
+   "spoken": "Japanese MMA fighter Sho Sekihara has died at 33 after suffering a brain injury at RIZIN 55.",
+   "key": "Sho Sekihara dies",
+   "ids": [
+    "2026-12-02-news-3b6319"
+   ],
+   "sport": "Mixed Martial Arts",
+   "headline": "Japanese Fighter Sho Sekihara Dies at 33 After RIZIN 55 Bout; Promotion Orders Safety Review"
+  },
+  {
+   "kind": "outro",
+   "caption": "Full stories at bangsportdaily.com",
+   "spoken": "Full stories at bang sport daily dot com.",
+   "ids": []
+  }
+ ],
+ "style": {
+  "accent": "orange",
+  "hook": "type",
+  "hook_bg": "accent",
+  "cap": 104,
+  "words": 3,
+  "cut": 1.6,
+  "zoom": 0.06,
+  "pattern": "grid"
+ }
+}
