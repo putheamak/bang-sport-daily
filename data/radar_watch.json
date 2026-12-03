@@ -1179,5 +1179,96 @@
         "combat_rank": null
       }
     ]
+  },
+  {
+    "run_at": "2026-12-03T14:40:54+00:00",
+    "radar_updated": "2026-12-03T13:43:16+00:00",
+    "top": [
+      {
+        "key": "3ca123c92f",
+        "title": "Man United loses again in the Premier League, Arsenal drops points, City and Liverpool win",
+        "lang": "en",
+        "sport": "football",
+        "outlets": 24,
+        "heat": 53.5
+      },
+      {
+        "key": "0ba99b573f",
+        "title": "Max Verstappen to race Daytona 24 Hours after wrapping up F1 season",
+        "lang": "en",
+        "sport": "motorsport",
+        "outlets": 17,
+        "heat": 38.66
+      },
+      {
+        "key": "9b57802af6",
+        "title": "短池游泳世锦赛：李冰洁摘女子800米自由泳银牌",
+        "lang": "zh",
+        "sport": null,
+        "outlets": 16,
+        "heat": 35.67
+      },
+      {
+        "key": "7f93f0231b",
+        "title": "2026年成都乒乓球混合团体世界杯每日比赛结果：中国队逐场战报与赛程",
+        "lang": "zh",
+        "sport": "olympic",
+        "outlets": 11,
+        "heat": 25.76
+      }
+    ],
+    "combat": [
+      {
+        "key": "e87f1f3eea",
+        "title": "Карина Ибрагимова завоевала золото финального этапа Кубка мира по боксу",
+        "lang": "ru",
+        "sport": "combat",
+        "outlets": 7,
+        "heat": 18.45
+      },
+      {
+        "key": "2bb8819c76",
+        "title": "Morning Report: Yair Rodriguez believes Diego Lopes grudge match still ‘has to happen’",
+        "lang": "en",
+        "sport": "combat",
+        "outlets": 5,
+        "heat": 13.28
+      },
+      {
+        "key": "20f8120a83",
+        "title": "Кормье заявил, что Царукян больше всех заслуживает титульный бой в UFC",
+        "lang": "ru",
+        "sport": "combat",
+        "outlets": 5,
+        "heat": 12.91
+      },
+      {
+        "key": "c343f77592",
+        "title": "Роман Копылов: кто может заменить Шару Буллета в бою с Адесаньей",
+        "lang": "ru",
+        "sport": "combat",
+        "outlets": 4,
+        "heat": 11.39
+      },
+      {
+        "key": "d9f4fa52f6",
+        "title": "Ian Machado Garry insists he’d beat Islam Makhachev 8 times out of 10",
+        "lang": "en",
+        "sport": "combat",
+        "outlets": 4,
+        "heat": 10.87
+      }
+    ],
+    "picks": [
+      {
+        "id": "2026-12-03-news-74282c",
+        "type": "news",
+        "headline": "Daniel Farke Nominated for Premier League Award as Leeds Chase 25-Year First",
+        "region": "global",
+        "sport": "football",
+        "top_rank": 1,
+        "combat_rank": null
+      }
+    ]
   }
 ]

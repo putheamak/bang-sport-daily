@@ -1,5 +1,221 @@
 [
   {
+    "id": "2026-12-03-news-74282c",
+    "slug": "daniel-farke-nominated-for-premier-league-award-as-leeds-cha",
+    "date": "2026-12-03",
+    "created": "2026-12-03T21:40:19+07:00",
+    "type": "news",
+    "status": "draft",
+    "model": "gemini-3.8-flash",
+    "sport": "football",
+    "tags": [
+      "Premier League",
+      "Leeds United",
+      "Daniel Farke",
+      "Florian Wirtz",
+      "Mikel Arteta",
+      "Awards"
+    ],
+    "athletes": [
+      "Daniel Farke",
+      "Florian Wirtz",
+      "Mikel Arteta",
+      "Marco Rose",
+      "Noah Okafor",
+      "Tarik Muharemović",
+      "Keith Andrews",
+      "Alysson"
+    ],
+    "image_subjects": [
+      "Daniel Farke",
+      "Florian Wirtz",
+      "Leeds United F.C.",
+      "Mikel Arteta"
+    ],
+    "match": null,
+    "fight": null,
+    "facts_to_verify": [],
+    "sources": [
+      {
+        "title": "Daniel Farke nominated for Premier League Manager of the Month - Leeds United",
+        "url": "https://www.leedsunited.com/en/news/daniel-farke-nominated-for-premier-league-manager-of-the-month"
+      },
+      {
+        "title": "Vote for your Barclays Manager of the Month - Premier League",
+        "url": "https://www.premierleague.com/news/barclays-manager-of-the-month-nominees-november-2026"
+      },
+      {
+        "title": "Pick your EA SPORTS Player of the Month - Premier League",
+        "url": "https://www.premierleague.com/news/ea-sports-player-of-the-month-nominees-november-2026"
+      },
+      {
+        "title": "Marco Rose on Bournemouth manager of the month nomination - Daily Echo",
+        "url": "https://www.bournemouthecho.co.uk/sport/24768391.marco-rose-bournemouth-manager-month-nomination/"
+      },
+      {
+        "title": "leedsunited.com",
+        "url": "https://www.leedsunited.com/en/news/daniel-farke-nominated-for-premier-league-manager-of-the-month"
+      },
+      {
+        "title": "premierleague.com",
+        "url": "https://www.premierleague.com/en/news/4777613/november-2026-ea-sports-player-of-the-month-nominees/"
+      },
+      {
+        "title": "premierleague.com",
+        "url": "https://www.premierleague.com/en/news/4777601/november-2026-barclays-manager-of-the-month-nominees"
+      },
+      {
+        "title": "si.com",
+        "url": "https://www.si.com/soccer/premier-league-player-manager-month-november-2026-nominees-revealed"
+      },
+      {
+        "title": "bournemouthecho.co.uk",
+        "url": "https://www.bournemouthecho.co.uk/sport/26785613.marco-rose-bournemouth-manager-month-nomination/"
+      },
+      {
+        "title": "bet365.com",
+        "url": "https://news.bet365.com/en-gb/article/premier-league-december-manager-of-the-month-odds/2026120208562046520"
+      },
+      {
+        "title": "onefootball.com",
+        "url": "https://onefootball.com/id/tim/liverpool-fc-18"
+      },
+      {
+        "title": "Leeds United | Official Website: Daniel Farke nominated for Premier League Manager of the Month",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPakpEcmdxc3I0Z3p1ajhyaFIteFE0VzUwT0hTc2RWNTRDNWV2blNodzQ1bjVBNF8welZlNDNCSUpIS2Y1SDk2MjJZTEdkRF9XdVZhZXdVbV9zdEFkS3JTTzBzQW1EM2Z0NWZTRHZyODVwMG91VkRFc0JFZUFZcEMzUV9fT24yclRzOTBxdTJ1TUhoWEJXTTBCajJUVnBycnc?oc=5"
+      },
+      {
+        "title": "Liverpool FC: Florian Wirtz nominated for Premier League Player of the Month award",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSHlrQkhFdFlUTll2NU93SFB6NmUwNVJFRVN1TkU0X2QtTURCb0thc3BSQkliVE9HNXBsQ25EUFhYZmlVVzBWVzgyMTl5ZGhxdUEtcXVGMkFKcVJ0aXR3aVFiTVNsa0VMazBKdzZoRFFTRUdHcU9LaWF5LXZNcUotVl9zdzUydmUwX0VWRzQzb1o2anZkLXRFMmJQTlN4TUpxandV?oc=5"
+      },
+      {
+        "title": "OneFootball: Premier League reveals November Player and Manager of the Month nominees",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTEdrWEdsUzlaeDJLbi1TcG5FWWRmb2lCeXFYU3hvZ1hfUFZhT2xsckdWT2p3RWE3T3VURFhjdHBfTzBSdlJHOF9VSkxhX1JZWjFHWkZvWERlenBBY0ZWNENIalk2b2ttaVZwOEJLc1pJazRaUU02Z0JyXzBDa1dJcVRCV3FLVm9uZkp4VFVFekJuVzRDTkNlQ1RLaS1YOXpVc005VjVJRnk4eU5SbVNwUzMxUQ?oc=5"
+      },
+      {
+        "title": "Yahoo Sports – Soccer: Premier League reveals November Player and Manager of the Month nominees",
+        "url": "https://sports.yahoo.com/soccer/articles/breaking-premier-league-reveals-november-125500451.html"
+      },
+      {
+        "title": "Arsenal.com: Arteta nominated for Premier League Manager of the Month",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNd3dWUS1WdVRxeDB4aVZMaHpFb1YyS0dYWFN6OVd1TVhRTk9hTk0wVlJMaUxhRERhNS05WUxRdmVCdHN6OE9QOGlwcVNfVE5hVTl5U3h3bmF5MXRwRmlOV2gzeXNsTk5MZlZzbzBVbDRMT29xeVhWYWJKdDA2ZV9fbmYzdmVieXZFNERQRjNSSDJWbE9JejVyWHRzdU1YQmc?oc=5"
+      },
+      {
+        "title": "Aston Villa: Alysson nominated for Premier League Player of the Month",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSUJhbU9SazF3c0dNMEt1T2lYTmhDME9lM2E2UFhQYzZfOF83LXBkd3kzXzFNRG9qbGk5c1Nrc2FoYXVFaDBWcmxPZXVtTkhqSngwZFlGT0lIT0JIMVVYaUZ2aWlmcVd6LUc4M0c5VkJib1B6ekRrSk5rX0NKa2tNYVRFVUVDMzRlX2lGOHJObWNieUgwRFRORFJ0aTVCdWg0MnI2NUNiQjd5MEU?oc=5"
+      },
+      {
+        "title": "Newcastle United: Latest. Murphy nominated for Premier League Guinness Goal of the Month award",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNR0VjSXRTV0MtYzJTa1VaVm8zZnljMEhSNG9jQnpJbGw0UTA0TDhRM1U5aEV0SEZqZFVsdldnQzN0TWdhMWNUOE1fbmsxSXV4WjEyV2FmN1RTVXVtZV9BRklLWHhzOEJhZXplYmNQSFg3ZkpVQUlOVkl0aGdlLTVsUk9ScC11aVQybXN3MURGLTM3aXpxdEdLOWhlX3p0OHZPbVkyUUZ5RzNOUFMx?oc=5"
+      }
+    ],
+    "published_to": [],
+    "originality": {
+      "overlap": 0.0,
+      "longest": 0,
+      "phrases": []
+    },
+    "grounded": true,
+    "en": {
+      "headline": "Daniel Farke Nominated for Premier League Award as Leeds Chase 25-Year First",
+      "seo_title": "Premier League Awards: Farke and Wirtz Shortlisted",
+      "subheadline": "Leeds United secure three nominations across the managerial and player ballots following a flawless November campaign.",
+      "body_markdown": "The Premier League officially revealed its shortlists for the November 2026 Barclays Manager of the Month and EA SPORTS Player of the Month awards on Thursday, December 3. Daniel Farke earned a nomination after guiding Leeds United to three victories from three matches, putting him in position to become the first Elland Road boss to collect the honour since David O'Leary in April 2001.\n\n## Farke Targets First Elland Road Win Since 2001\n\nLeeds collected a maximum nine points with a +7 goal difference during November. Farke's side opened the month with a 1-0 win over Tottenham Hotspur at Elland Road, produced a 4-1 victory at Chelsea for their first triumph at Stamford Bridge since 1999, and finished with a 3-0 victory against Coventry City. \n\nLeeds managers have won the monthly accolade five times in Premier League history: Howard Wilkinson in April 1995, George Graham in November 1997, and O'Leary on three occasions between March 1999 and April 2001. Leeds also emerged as the only club with two representatives on the eight-man Player of the Month shortlist: forward Noah Okafor, who scored three goals including a brace at Chelsea, and defender Tarik Muharemović.\n\n## Historic Streaks Across the Six-Man Shortlist\n\nFarke faces competition from five other managers who oversaw historic milestones during November. Mikel Arteta kept Arsenal six points clear at the top with two wins and two draws, which included a 1-0 win at Liverpool that marked the club's first victory at Anfield in 14 years. \n\nMarco Rose guided Bournemouth to three consecutive wins against Ipswich Town, Nottingham Forest, and Fulham, extending the club's top-flight winning streak to a record six matches. Keith Andrews took Brentford to back-to-back 4-0 victories over Everton and Manchester United, the latter sealing the Bees' first triumph at Old Trafford in 89 years. Nottingham Forest head coach Oliver Glasner and August award winner Sergej Jakirović of Hull City completed the six-manager ballot.\n\n## Playmaking Milestones on the Pitch\n\nLiverpool midfielder Florian Wirtz headlines the Player of the Month contenders after registering two goals and three assists across four appearances. In Liverpool's 4-0 win against Manchester United, Wirtz created 10 open-play chances, the most recorded by any Premier League player in a single match since David Silva in 2015. \n\nAston Villa's 20-year-old Brazilian forward Alysson earned recognition after scoring twice in three starts, opening November with a first-minute goal during a 4-4 draw at Old Trafford. Bournemouth striker Evanilson, Brentford playmaker Mikkel Damsgaard, Nottingham Forest captain Morgan Gibbs-White, and Hull City forward Oli McBurnie completed the eight-man list. Public voting closes at 12:00 GMT on Monday, December 7, with results confirmed after combining fan ballots with an expert panel.",
+      "social_post": "25 years have passed since a Leeds United manager won the Premier League Manager of the Month award, but Daniel Farke could end that drought after a perfect November. Three wins from three, including Leeds' first victory at Stamford Bridge since 1999, earned Farke a spot alongside Mikel Arteta and Marco Rose on the six-man shortlist. Who deserves to take home the November trophy? Share your pick below. #PremierLeague #LUFC #Farke #EPL"
+    },
+    "zh": {
+      "headline": "法尔克获英超最佳主帅提名 利兹联盼终结25年等待",
+      "seo_title": "英超11月最佳候选：法尔克维尔茨领衔",
+      "subheadline": "凭借11月份的全胜战绩，利兹联在英超月度最佳教练与最佳球员候选名单中一举揽下三席提名。",
+      "body_markdown": "12月3日周四，英超联赛官方正式公布了2026年11月巴克莱最佳主教练与EA SPORTS最佳球员的候选名单。率领利兹联打出三战全胜战绩的丹尼尔·法尔克强势入围，他有望成为自2001年4月的大卫·奥利里（David O'Leary）以来，首位斩获这一荣誉的埃兰路掌门人。\n\n## 法尔克剑指埃兰路2001年以来首座月最佳奖杯\n\n在整个11月的征程中，利兹联斩获满分9分，净胜球高达+7。法尔克的球队先是在埃兰路主场1-0力克托特纳姆热刺，随后在客场4-1大胜切尔西——这是白衣军团自1999年以来首次在斯坦福桥球场凯旋，最后又以3-0完胜考文垂收官。\n\n在英超历史上，利兹联主帅曾5次斩获月度最佳教练殊荣：霍华德·威尔金森（Howard Wilkinson）于1995年4月登顶，乔治·格拉汉姆（George Graham）在1997年11月折桂，而奥利里则在1999年3月至2001年4月期间先后3次夺魁。与此同时，利兹联也是八人最佳球员候选名单中唯一坐拥两个席位的俱乐部：前锋诺阿·奥卡福尔在当月攻入3球（包括客战切尔西时的梅开二度），后卫塔里克·穆哈雷莫维奇（Tarik Muharemović）同样凭借稳健表现成功入选。\n\n## 最佳教练六人候选：历史性里程碑交相辉映\n\n法尔克面临着来自其他五位主帅的激烈竞争，这些教头在11月同样带领各自球队迈过了历史性关口。米克尔·阿尔特塔率领阿森纳取得2胜2平，以6分优势领跑积分榜，其中包括客场1-0击败利物浦的硬仗——那是枪手近14年来首次攻陷安菲尔德。\n\n马尔科·罗泽执掌的伯恩茅斯接连斩落伊普斯维奇、诺丁汉森林和富勒姆，豪取三连胜，将队史顶级联赛最长连胜纪录刷新至6场。基思·安德鲁斯（Keith Andrews）则率布伦特福德接连以两个4-0横扫埃弗顿与曼联，后一场更是“小蜜蜂”89年来首次在老特拉福德带走胜利。诺丁汉森林主帅奥利弗·格拉斯纳与8月月度最佳得主、赫尔城主帅塞尔吉·亚基罗维奇（Sergej Jakirović）亦入围六人候选之列。\n\n## 绿茵场组织核心竞逐月度最佳\n\n最佳球员候选名单由利物浦中场弗洛里安·维尔茨领衔，他在4次出场中交出2球3助攻的亮眼答卷。在利物浦4-0击败曼联的较量中，维尔茨在运动战中一人创造出10次破门良机，创下自2015年大卫·席尔瓦以来英超单场比赛运动战创造机会最高纪录。\n\n阿斯顿维拉年仅20岁的巴西前锋阿利松（Alysson）同样入选，他在3次首发中攻入2球，并在月初客场4-4战平曼联一战中开场仅1分钟便闪电破门。其余入围候选名单的球员还包括：伯恩茅斯前锋埃瓦尼尔森、布伦特福德中场核心米克尔·达姆斯高、诺丁汉森林队长摩根·吉布斯-怀特以及赫尔城前锋奥利·麦克伯尼（Oli McBurnie）。公众投票将于格林尼治标准时间12月7日周一12:00截止，最终评选结果将由球迷投票结合专家委员会评审共同决出。",
+      "social_post": "利兹联上一次有教练捧起英超月度最佳奖杯，还要追溯到整整25年前。如今，丹尼尔·法尔克用完美的11月给出了最有力的回应！三战全胜，包括利兹联自1999年以来首次攻陷斯坦福桥，法尔克与阿尔特塔、罗泽等名帅一同跻身六人候选名单。你认为谁最该当选11月英超最佳主帅？评论区聊聊你的选择！#英超 #利兹联 #法尔克 #英超月最佳"
+    },
+    "region": "global",
+    "images": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Daniel_Farke.jpg/1280px-Daniel_Farke.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Daniel_Farke.jpg",
+        "artist": "ZakNelson1995",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "Daniel Farke prior to his first game in charge of Norwich City in England against Lowestoft Town",
+        "width": 1200,
+        "height": 1568,
+        "year": 2017,
+        "subject": "Daniel Farke",
+        "asked": "Daniel Farke",
+        "page_title": "Daniel Farke",
+        "check": {
+          "v": 2,
+          "key": "https://commons.wikimedia.org/wiki/file:daniel_farke.jpg|Daniel Farke",
+          "verdict": "ok",
+          "flags": [],
+          "shows": "Daniel Farke in Norwich City training gear",
+          "reason": "The photo clearly shows football manager Daniel Farke wearing Norwich City training apparel.",
+          "by": "ai"
+        }
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Florian_Wirtz_Ecuador_v_Germany_25_June_2026-181_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File:Florian_Wirtz_Ecuador_v_Germany_25_June_2026-181_(cropped).jpg",
+        "artist": "Bryan Berlin",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "Florian Wirtz during Ecuador v Germany on 25 June 2026 at the 2026 FIFA World Cup",
+        "width": 1200,
+        "height": 1832,
+        "year": 2026,
+        "subject": "Florian Wirtz",
+        "asked": "Florian Wirtz",
+        "page_title": "Florian Wirtz",
+        "check": {
+          "v": 2,
+          "key": "https://commons.wikimedia.org/wiki/file:florian_wirtz_ecuador_v_germany_25_june_2026-181_(cropped).jpg|Florian Wirtz",
+          "verdict": "ok",
+          "flags": [],
+          "shows": "Florian Wirtz in a Germany national football kit",
+          "reason": "The image clearly shows German footballer Florian Wirtz wearing a Germany national team jersey.",
+          "by": "ai"
+        }
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Arsenal_v_Everton_-_52223142689_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File:Arsenal_v_Everton_-_52223142689_(cropped).jpg",
+        "artist": "Maryland GovPics",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "description": "Lt. Governor Rutherford Attends the Arsenal v Everton Friendly at M&T Bank Stadium by Patrick Siebert at 1101 Russell St, Baltimore, MD 21230",
+        "width": 1200,
+        "height": 1794,
+        "year": 2022,
+        "subject": "Mikel Arteta",
+        "asked": "Mikel Arteta",
+        "page_title": "Mikel Arteta",
+        "check": {
+          "v": 2,
+          "key": "https://commons.wikimedia.org/wiki/file:arsenal_v_everton_-_52223142689_(cropped).jpg|Mikel Arteta",
+          "verdict": "ok",
+          "flags": [],
+          "shows": "Mikel Arteta in an Arsenal training shirt at a stadium",
+          "reason": "The image clearly shows Arsenal manager Mikel Arteta on a football pitch.",
+          "by": "ai"
+        }
+      }
+    ],
+    "standards": [
+      {
+        "level": "WARN",
+        "area": "photos",
+        "msg": "Cover photo is from 2017. Use the most recent free photo available (for example the latest title celebration), even if it is not from this event"
+      },
+      {
+        "level": "WARN",
+        "area": "sources",
+        "msg": "No major or official outlet among the sources (e.g. BBC, Reuters, AP, ESPN, the Guardian, FIFA/UEFA/AFC, the club or federation)"
+      }
+    ]
+  },
+  {
     "id": "2026-12-03-news-dbb9b2",
     "slug": "karina-ibragimova-edges-punrawee-ruenros-to-win-world-boxing",
     "date": "2026-12-03",

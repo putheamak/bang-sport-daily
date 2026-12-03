@@ -4,6 +4,26 @@ Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
+## 📝 DRAFT · Daniel Farke Nominated for Premier League Award as Leeds Chase 25-Year First
+`2026-12-03-news-74282c` · 2026-12-03
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Daniel_Farke.jpg/1280px-Daniel_Farke.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**1. 🟢 OK** · cover<br>Caption: **Daniel Farke**<br>2017 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Daniel_Farke.jpg)<br>AI sees: _Daniel Farke in Norwich City training gear_
+<br clear="left">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/70/Florian_Wirtz_Ecuador_v_Germany_25_June_2026-181_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+
+**2. 🟢 OK**<br>Caption: **Florian Wirtz**<br>2026 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Florian_Wirtz_Ecuador_v_Germany_25_June_2026-181_(cropped).jpg)<br>AI sees: _Florian Wirtz in a Germany national football kit_
+<br clear="left">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/4/49/Arsenal_v_Everton_-_52223142689_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+
+**3. 🟢 OK**<br>Caption: **Mikel Arteta**<br>2022 · CC BY 2.0 · [source](https://commons.wikimedia.org/wiki/File:Arsenal_v_Everton_-_52223142689_(cropped).jpg)<br>AI sees: _Mikel Arteta in an Arsenal training shirt at a stadium_
+<br clear="left">
+
+---
+
 ## 📝 DRAFT · Lorn Panha's K-1 Shot Leads a Big International Window for Kun Khmer
 `2026-12-01-news-2c3558` · 2026-12-01
 
