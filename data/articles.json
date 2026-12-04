@@ -382,7 +382,7 @@
     "date": "2026-12-04",
     "created": "2026-12-04T15:40:12+07:00",
     "type": "news",
-    "status": "draft",
+    "status": "published",
     "model": "gemini-3.8-flash",
     "sport": "tennis",
     "tags": [
@@ -443,7 +443,16 @@
         "url": "https://www.tatlerasia.com/lifestyle/sports/alex-eala-live-how-to-buy-tickets"
       }
     ],
-    "published_to": [],
+    "published_to": [
+      {
+        "channel": "telegram-en",
+        "at": "2026-12-04T21:37:58+07:00"
+      },
+      {
+        "channel": "telegram-zh",
+        "at": "2026-12-04T21:37:58+07:00"
+      }
+    ],
     "originality": {
       "overlap": 0.0,
       "longest": 0,
@@ -575,7 +584,8 @@
       }
     ],
     "updated_at": "2026-12-04T21:36:44+07:00",
-    "translated_at": "2026-12-04T21:36:44+07:00"
+    "translated_at": "2026-12-04T21:36:44+07:00",
+    "published_at": "2026-12-04T21:37:58+07:00"
   },
   {
     "id": "2026-12-04-news-ce2e4d",
