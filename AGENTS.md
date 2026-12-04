@@ -139,6 +139,11 @@ same colour or hook as the night before), the BANG logo stays. Vary the hook and
 3. Never force-push or rewrite history. Commit messages end with the attribution lines required by the session.
 4. Start workflows **one at a time** (publish, then reject, then others) and wait for each to finish: parallel
    runs overwrite each other's saved data.
+   **Before starting any publish, reject, import or rebuild, check that no scheduled run is in progress**
+   (`gh run list --limit 5`; the daily runs start at 15:37, 18:37 and 21:37 Cambodia time and take about 6-10 min).
+   If one is running, wait for it to finish. The shared concurrency group did not stop this: on 4 Dec 2026 a publish
+   started during the 21:37 run, the run's draft was not saved, and the run had to be repeated (one extra AI draft).
+   Also push inbox fix files only when no run is in progress, and check the import's log ends with "Imported".
 5. Keep `COMPLIANCE.md` and this file up to date when a rule changes, with the date and the reason.
 
 ## Languages and Google (editor, 1 Dec 2026)
