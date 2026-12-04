@@ -1,54 +1,43 @@
-# Mirra Andreeva Cracks Top 10 Highest-Paid Female Athletes With $17.1M Season
+# Alex Eala Is the World's 12th Highest-Paid Female Athlete, and Southeast Asia's Only Name in the Top 20
 
-*The 19-year-old French Open champion tied Elena Rybakina at No. 9 on Sportico's 2026 list as tennis secured 12 of the top 20 spots.*
+*Sportico puts the Filipina's 2026 earnings at $14.1 million, almost all of it from sponsors, days before her record-chasing homecoming against Indonesia's Janice Tjen.*
 
 **News** · 2026-12-04
 
-Nineteen-year-old tennis player Mirra Andreeva entered the top 10 of the world’s highest-paid female athletes for the first time, accumulating $17.1 million across 2026 according to the annual earnings report published by sports business outlet Sportico on Dec. 3. Andreeva tied Kazakhstan’s Elena Rybakina for ninth place, making the Russian teenager the youngest competitor inside the global top 20.
+Alex Eala earned an estimated $14.1 million in 2026, enough to rank 12th on Sportico's annual list of the world's highest-paid female athletes. The 21-year-old Filipina is the only Southeast Asian in the top 20, and with Russia's Mirra Andreeva, 19, one of its two youngest names.
 
-Unlike most of her peers on the leaderboard, Andreeva generated over 60 percent of her income through competition. She collected $10.6 million in tournament prize money and $6.5 million from commercial partnerships with sponsors including Nike, Wilson, Rolex, and ISDIN. The on-court earnings rewarded a campaign in which she reached six WTA singles finals and secured four titles: Adelaide, Linz, her maiden Grand Slam championship at Roland Garros, and the season-ending WTA Finals. Andreeva completed 2026 ranked World No. 2 with a tour-leading 55 match wins in 71 appearances, becoming the youngest woman to end a season in the top two since Maria Sharapova in 2006.
+## Almost all of it from sponsors
 
-## Prize money drives Andreeva's rapid ascent
+The split is what stands out. Of Eala's $14.1 million, only $2.1 million came from prize money. The other $12 million came from endorsements, with partners including Nike, Globe Telecom, BPI and Philippine Airlines.
 
-Andreeva and Rybakina were the only athletes in the top 10 who earned more from prize money than from endorsements. Rybakina, who won both the Australian Open and the US Open to finish the year as World No. 1, took home $11.1 million on court alongside $6 million off it.
+That makes her one of the most marketable players in the sport rather than one of the biggest winners on court, and Sportico found evidence of it at tournaments too: the chairman of the Washington event told the publication that more than 80% of ticket inquiries before this year's tournament asked when Eala would play.
 
-By contrast, American star Coco Gauff led the worldwide ranking for a fourth consecutive year with $41.8 million. Gauff collected $7.8 million on court while generating $34 million through endorsement deals with brands including New Balance and Miu Miu. Serena Williams placed second at $40.2 million despite competing in only seven matches during a summer comeback that yielded $209,432 in prize money, relying on $40 million from business ventures and sponsor relationships.
+Compare Andreeva and Kazakhstan's Elena Rybakina, tied ninth on $17.1 million each. They were the only two in the top 10 who earned more on court than off it.
 
-## Tennis cements financial dominance over women's sport
+## The season behind the money
 
-Tennis players claimed seven of the top 10 positions and 12 of the top 20. World No. 3 Aryna Sabalenka finished third with $30.6 million ($8.6 million in prize money and $22 million from sponsors), while China's Zheng Qinwen took fifth place with $24.5 million. The only three non-tennis competitors in the top 10 were Chinese freestyle skier Eileen Gu (fourth, $27.3 million), American golfer Nelly Korda (sixth, $19.9 million), and WNBA guard Caitlin Clark (seventh, $19.6 million).
+Eala started 2026 ranked No. 53 and finished it at No. 15. She won the Mubadala Citi DC Open in Washington in August, the biggest title of her career, beat top-10 players seven times, and played 72 matches, more than anyone else on the WTA Tour this year.
 
-Southeast Asia was represented at No. 12 by 21-year-old Filipina Alexandra Eala, who earned $14.1 million. Eala made $2.1 million in WTA prize money—bolstered by a run to the Wimbledon fourth round and her first WTA title at the Mubadala Citi DC Open—and $12 million in endorsements with partners such as Nike, Globe Telecom, and Philippine Airlines. Combined earnings across the top 20 athletes reached $375 million in 2026, a 16 percent increase over 2025, while the cutoff to make the list rose to $10.5 million.
+## Asia on the list
+
+Eala is one of five Asian names in the top 20. China's Eileen Gu (4th, $27.3 million) and Zheng Qinwen (5th, $24.5 million) earn even more of their money from sponsors than she does: Zheng made $2.5 million on court and $22 million off it. Rybakina is ninth and Japan's Naomi Osaka 19th. American Coco Gauff tops the list for a fourth straight year with $41.8 million.
+
+Across the top 20, earnings reached an estimated $375 million, up 16% on last year, and every athlete on the list cleared $10 million. Twelve of the twenty play tennis.
+
+## Next: a homecoming that could set a record
+
+Eala's year ends at home. On Tuesday, 8 December, she headlines "Alex Eala Live: Game. Set. Celebrate" at the Philippine Arena in Bulacan, an exhibition against Indonesia's top player, Janice Tjen, in an arena set up for more than 52,000 fans.
+
+Organisers hope the crowd will beat the attendance record for a tennis match: 51,954, set when Roger Federer and Rafael Nadal played the 2020 Match in Africa exhibition in Cape Town. A match between the two best players in Southeast Asian women's tennis, in front of a world-record crowd, would be a fitting end to the year the money followed Eala home.
 
 ---
 **Sources**
 
-- [Мирра вошла в топ-10 самых высокооплачиваемых спортсменок. У неё $ 17 млн за сезон](https://www.championat.ru/)
-- [Coco Gauff and Serena Williams lead highest-paid female athletes list as WTA Tour stars dominate top 10](https://www.tennis365.com/)
-- [With over P900 million in earnings, Eala among Top 20 highest-paid female athletes of 2026](https://mb.com.ph/)
-- [tennisuptodate.com](https://tennisuptodate.com/wta/tennis-dominates-womens-sport-finances-12-of-the-20-highest-paid-female-athletes-play-tennis)
-- [forbes.ru](https://www.forbes.ru/sport/573791-mirra-andreeva-vosla-v-top-10-samyh-vysokooplacivaemyh-sportsmenok-2026-goda)
-- [reddit.com](https://www.reddit.com/r/popculturechat/comments/1yc1fut/top_10_highestpaid_female_athletes_of_2026/)
-- [sport-express.net](https://www.sport-express.net/tennis/wta/reviews/andreeva-v-top-10-samyh-vysokooplachivaemyh-sportsmenok-goda-skolko-zarabotala-rossiyskaya-zvezda-tennisa-2482157/)
-- [tennis365.com](https://www.tennis365.com/tennis-news/coco-gauff-serena-williams-lead-highest-paid-female-athletes-wta-tour-stars-dominate)
-- [mb.com.ph](https://mb.com.ph/2026/12/04/alex-eala-ranks-12th-among-worlds-highest-paid-female-athletes-of-2026)
-- [newsbreak.com](https://www.newsbreak.com/essentially-sports-363861119/5047101852817-coco-gauff-joins-million-dollar-club-ahead-of-serena-williams-and-aryna-sabalenka)
-- [philstar.com](https://www.philstar.com/sports/2026/12/04/2574601/over-p900-million-earnings-eala-among-top-20-highest-paid-female-athletes-2026)
-- [hindustantimes.com](https://www.hindustantimes.com/sports/tennis/coco-gauff-edges-serena-williams-to-remain-worlds-highest-paid-female-athlete-in-2026-101796318634516.html)
-- [https://www.championat.ru/: Мирра вошла в топ-10 самых высокооплачиваемых спортсменок. У неё $ 17 млн за сезон](https://news.google.com/rss/articles/CBMihwJBVV95cUxOZ2NjamxPT1Y0VktacHBGTmplWEc2TjZTclFmcktDd1E1TkR6RFpWRDdJS3duVmpFTHRwalE1cXlPOWtac1lONzdUV1h0czNNTWxUY2VXM0lmYTZVVDZFZkl6QXJUSlVWREw1NktlbEUzWlk3NU45X0xsZ3UxalNPR2RZWjh1OGZTbG9DV29ON0hqQUIxcmktZDVPZWlhYzhhQmlrb3J0M0dUMDMwdXp6aU92SjBOeGJxS3BXVENNdHBlVGs3RnZrS0NxZDd5U0NEWTFoSlVEN3dwbVdWM3lQTEhlVEhNVXk3elVwU2JOV3prV3ZRUjB3aWFaZGhGaXk3bF9OVEtnbw?oc=5)
-- [Sport5.by: Мирра Андреева вошла в топ-10 самых высокооплачиваемых спортсменок 2026 года](https://news.google.com/rss/articles/CBMipwFBVV95cUxNMW84bzl1UG9tWUJoaHBGLXlFLWpOVHpVaXZfYkhjYVlNbEJ3dWlvZ3l5OU1ZTXVjSkNTRVI1ZFVQMWJ5TDNxTHJQYWg4SlI3c3gxSVBaR3dmem9pZ1luZHhZSHU5RlV2aWVyZWpYSzJHRFMxaFZPMm00VUVMOWszcEE2VWFRNklpZmQxRk1rckszX0k5eS0xdjV2UWxHWUlhX0MyeFZuYw?oc=5)
-- [evening-kazan: Мирра Андреева вошла в десятку самых высокооплачиваемых спортсменок мира](https://news.google.com/rss/articles/CBMivwFBVV95cUxNNWpyZTBIZUhXSHdYNl9DdHlVRjNRYndiOHgxbm9zVmxkQng3bFdkNWh4V0toczVDc3dhTGpvYlVlT0RaRnZwVFg0SmFFQkdFU0pNaTlQNV9NNWQ0NXpLU0wxNm1fMXJHZnJsZWtiWHNJdjVYNzVMV1Bma2VVbTlsWkpxZGk0YVV5TXFBVHNnMUhTWHBXV2xBanI2S2VQUTZqWW51cGVxT19NZGMwRjFaN29uZXlmSmJjdC1ERzBMONIBxAFBVV95cUxPTkxZeV9fUHo4dXZnem02TEV1eERQMU5kemlBS2doeTNYRVMxOHlLaXF6b1h6M0hJTkNnSTkxeGU0bkJNd2NSRXJtcGN4S1dDRHBfR1BoeVZBeS02MDFpT1lzRUZmbGc0aUMxLWwzUUQ3NWphZkJKd2JMQWw1Qld0MVNTM1VjbXQ0V21UWS11WVZ0eTZ1V0ltSHdmZnlGQ3VnWG8ycUtrVDFLbTdGRkN4Q1BhanRoaklHUVJOTm4yM2c5MzN1?oc=5)
-- [The World Inform: Андреева вошла в топ-10 самых высокооплачиваемых спортсменок 2026 года](https://news.google.com/rss/articles/CBMisgFBVV95cUxOY1VFbXBZczQwaEZkX3AxdDMwNXBVYUpFLUl2U0ZXU1BWdE5BY2pRWmtzVkFza01ZUDlDX3gzQl9LOFREVWdfU1J5Vkx3Y09HZE00cmtjRXItTW1jeXdfbUxoYXF1VndydGE2WEJBQTRWdVhUSmZnbTgxVDBHMm0zZmVadFdXRVZZXzRfbkota0d5dzVMdFlxazZ3dHVsMzNtMWs2XzAtcVMtd1QwR0RjSXBn?oc=5)
-- [Чемпионат – Теннис: Мирра Андреева вошла в топ-10 самых высокооплачиваемых спортсменок 2026 года](https://www.championat.com/tennis/news-6725312-mirra-andreeva-voshla-v-top-10-samyh-vysokooplachivaemyh-sportsmenok-2026-goda.html)
-- [Городские Новости Красноярск: Мирра Андреева вошла в десятку самых высокооплачиваемых спортсменок мира](https://news.google.com/rss/articles/CBMiqAFBVV95cUxObkpsWFNiMi1iOC0tX0JwSGx2VlBIbnN0cVVZa3B2YUNDMmhGczJySG1GUmZLME9IZ0R3X2ZoSjVtRFdXanZKSGVUT01CbVhHZUVQemQ5S2tPenNSUDRQZ1NQOHpkZ0lMU0hjNUdPQVlTQW9CekFQcEM0WjhnT093YUR6NmY3VDhXaElCRk5LUlhWRXF0dU1haXJfSXd0amFvNGRpRnV3bHg?oc=5)
-- [legalbet.ru: Мирра Андреева вошла в топ-10 самых высокооплачиваемых спортсменок мира](https://news.google.com/rss/articles/CBMilwFBVV95cUxPOHFIdFdaNzczRzQ0Vlc1WjJyWmJxRGxwNDlRY1lJazZuSjc1VUd5RHg2ay1ta2dNa21WM1V2NWZWczR5RmRFVkR4c2k4Q0wxZ2liXzBBaUpLaXhUSGZRQ2FROHFiS2hrWllpdFZLODFSdDNrZTAyaDVTS084WFhKckl0cTVNSVhyLWtQa1JaWnVZalpLeXJR?oc=5)
-- [Sport.ru: Андреева вошла в топ-10 самых высокооплачиваемых спортсменок 2026 года](https://news.google.com/rss/articles/CBMitgFBVV95cUxOc3RvckxfeGxpWWFKbHVJVmltSmkwMi1qZkNNbmZsT1pFTTN2Y0tsQVBZNjZEYVJScnlSMHRBdm53TTZKbjZiTEgwRk02SWI1TlBMaFZqQ21ia2pTNHBacjh6Q2pqcnlVaFVsN1AtR2R5bDVRUW42Yks5V3ZCWkhScWJQeEE4TktWRlhMVWF0SGRhODBjd0Npajc4X2QxNjVhZEMwZXlkQzlTb0VYczB4UUZ2dmZEdw?oc=5)
-- [StavkiPrognozy.ru: Андреева вошла в топ-10 самых высокооплачиваемых спортсменок](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUXNQbDlpUEg0T2xTYkpzS0x2SVFGb2l2aGhtRzhzSkFGdkpmZG8tc2wwNHgySEJKYm9fdEttRkhKUGQ0RHdydWNZVFl0djF4RGxHYzd6UURCbm8xV09Gdnh4MW9mdXNDM2I4ZU1WWTNBWVpPNktQWjhoZ2RrV1cxRHhleFZ4XzRLdklHb1FOWHJQTXNjVnBOS3Z0RXdiM1F6Rjg1SlVNeEM?oc=5)
-- [Рейтинг Букмекеров: Мирра Андреева вошла в топ-10 самых высокооплачиваемых спортсменок года](https://news.google.com/rss/articles/CBMirAFBVV95cUxQMFBOaElTYlNDMFNuMzVnZHBGVFF1aUc3TmRFSS03cmF5cjJZeEw0WjdZb25fT21JZnNsOVoycXNpN1FpcWZUNXgtc3ZENjFrc3lIeWVzckllNmtXVW51N3g5V2tIeGZ3WWNpSmc2OGs1c3VfUUpjd0ZpWVJvRktlV051bXdJeFFyUEhEMG9rRFRjRVlXaUdrdFVZckdRdGlNcFRvSURZWjVzMG85?oc=5)
-- [Sportbox: Мирра Андреева вошла в топ‑10 самых высокооплачиваемых спортсменок 2026 года](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUlR4a1gtYy1ZdGk1b0xqV2E3NFZvREE0cWQ0b0s3M1hTTHMwQ2pGNGhKLWZRU0pnanpfeUdtMHFhYW9kdTg1NVh4XzBGVjdNRnl6OUJiNDNSeHpSSHFiTjZNRnc1cnpwXzZhUmtWbjZWamdibldYaXVRZlZYVE9FTmxvNER3bzc3cEpjTDhZalNjWXJBMVFONXpYSGNrU0VIUmJ0X2lodzd5RDRUQTNhY2NON2dCTXdacUp0UGxmcnduNnlubTVhOUZLOUU4Q213ZVpURG1OSTM?oc=5)
-- [Forbes.ru: Мирра Андреева вошла в топ-10 самых высокооплачиваемых спортсменок 2026 года](https://news.google.com/rss/articles/CBMisAFBVV95cUxQdWpiUkNyX2pNblNIM0Ztc1ZLWTA4UEVVVUNVSnZtZkRTcm8waWVKUWNZTHpTZVgyNkw1X3p4WDhSNURaVTFnNGJqWHVfLW9BVjhsWXJwWng2TzVwN1JRVEdhNHBWLWhmU0lEdU5zVE11TXFTb1JlRDJaSWlWYlYweW14ZmdJa3BRWThmM3lPRGdCWnlKOU9pMm16d1YzOVFKUmNEd3VSdnRRVlVOZDZxTg?oc=5)
-- [Спорт Mail: Мирра Андреева вошла в топ-10 самых высокооплачиваемых спортсменок мира по версии Sportico](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9rM1FwMTZMYVZvWHVXM0Vfd0FyamZmdnAyWHA5UWVlYUdVN1FoVkYyZVM5TmY0M2ViR2t2ZWdMT216Sms0WTBEUndQZG5SY2g2RGtldTljR3k?oc=5)
-- [Sport24.ru: 19-летняя Мирра Андреева вошла в топ-10 самых высокооплачиваемых спортсменок по итогам 2026 года](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUVhPb01lSlZ6YkRIWkNkV0trSUoyV0NFZEd2SXlQb3JZUzFwWm9xcThGbWtPT1RvRWxkNml0M29YdElWWDEzTjFNSTFrNDN6Rnk3Y3d0MFM5eTZSa05TQTNBRTVheWx6alRHRlpnMmtMTkF6WnFYVDY5NndwVGZrOEhXVWlLcm1BdU8wYW9nQXlMX3JCdmhoVlI0WUplMjJ1UzdXam90em1SOGNCai1Ra05RSFcyVnhYWUpRbWlmVm9QTXM3UGJLMDR4QTZDX2cwZXpDRURyMzMyZ9IB3wFBVV95cUxPcHlfMDBxcHFKSzJhWUx3SW51c2JTNUxhMlZJcFoxOGdhVUZKdzJoYi14VEFILTJfX0dHYWMyamo3VUVKdjZJa1V2cVQ5cEI3ZDJBcWZuN3oyNFlmRTVyaVZ5cWY5V29TbnBQTU5CaTJFMjRLdk9BaDVZeDZVUXlaYVdtaDJsMWZWR3pudVJIYTR5VzdTVlltR2ozUVJZN0VwV3hENTFha1JkT0R3U2x4S0NJTDJkRFBCcE1tSVRVQ2ZjbVJETnE1UHhkQmZnUVdKanJEcW9PZUFaT19qbHh3?oc=5)
-- [Общественная служба новостей: Андреева вошла в топ-10 самых высокооплачиваемых спортсменок 2026 года](https://news.google.com/rss/articles/CBMipgFBVV95cUxOQ1JJX2w4NjlMZE9LWGlzZGZIR0dHRVdUWnF3eGxkQUtpR3VUVkZ2N241dDkxOWNuU1pxS0ZqTE5yV3haMXBacEtIaTVnZGRkLXQ1LWQ1UUNmbWdBallLdWJLMDVzc28zeG1oYkN4OF9pQkpQbzlwVmhIM0xJY2RRUU14clY5M3dPRmIycG9KOGdRR2w0cjMtYkFQT1FIV3dxNGN2bU53?oc=5)
-- [sport-express.net: Мирра Андреева вошла в топ-10 самых высокооплачиваемых спортсменок 2026 года по версии Sportico](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOVUZBRnp1OGxXZkZMQjdoTzlnYmRmMTNoR3B6VDNtcEV5dU51WXdQUE5TdW5PbjNDVzcxZmdEQ2VyeVR1QkpEV1djbG5MSHoxNE1FajE0WHBCdTlYdDVfeGhYWHVpXzlXRzJ6dzQ3bi1zTTlMTURwSi1kRXB5bHN4N0hRTlNpODZ5VTloejRBRmZBc2x0MFBURHl5anlJWFpGX25idUJXMGdHZDJZRGlfd2tkOEdRT0Rrb0EtcWZjcjdsYWJDcHNTM081ODh1T0N3aWRNQllhTXU0d01rQmlUSnF2elgyVHFnWGtJdjRndEZYcXc0c3J6Yy1Xcw?oc=5)
-- [Спорт-Экспресс: Мирра Андреева вошла в топ-10 самых высокооплачиваемых спортсменок 2026 года по версии Sportico](https://www.sport-express.ru/tennis/wta/news/mirra-andreeva-voshla-v-top-10-samyh-vysokooplachivaemyh-sportsmenok-2026-goda-po-versii-sportico-polnyy-reyting-2482051/)
+- [Sportico: Highest-Paid Female Athletes 2026: Coco Gauff, Serena Top $40M](https://www.sportico.com/personalities/athletes/2026/highest-paid-female-athletes-coco-gauff-serena-williams-1234959884/)
+- [USA TODAY via AOL: Coco Gauff, Caitlin Clark, Serena Williams among highest-paid female athletes](https://aol.com/articles/coco-gauff-caitlin-clark-serena-220932000.html)
+- [Manila Bulletin: Alex Eala ranks 12th among world's highest-paid female athletes of 2026](https://mb.com.ph/article/10947325/sports/span-stylecolor-rgb0-0-0-font-family-gilroy-font-size-15px-font-weight-400-text-align-start-white-space-normal-display-inline-importantalex-eala-ranks-12th-among-worlds-highest-paid-female-athletes-of-2026span)
+- [GMA News: Alex Eala among highest-paid female athletes of 2026](https://www.gmanetwork.com/news/sports/basketball/1011711/alex-eala-among-highest-paid-female-athletes-of-2026/story/)
+- [SPORTbible: Where Alex Eala ranked among highest-paid female athletes after history-making 2026](https://www.sportbible.com/tennis/alex-eala-highest-paid-female-athletes-2026-390201-20261204)
+- [Gulf News: Six Filipino celebrities to join Alex Eala's tennis event](https://gulfnews.com/sport/tennis/six-filipino-celebrities-to-join-alex-ealas-tennis-event-1.500673791)
+- [Manila Bulletin: What to expect at Alex Eala's homecoming tennis event](https://mb.com.ph/2026/08/28/what-to-expect-at-alex-ealas-homecoming-tennis-event)
+- [Tatler Asia: Alex Eala Live at the Philippine Arena, tickets and details](https://www.tatlerasia.com/lifestyle/sports/alex-eala-live-how-to-buy-tickets)

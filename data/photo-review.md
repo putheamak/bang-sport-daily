@@ -19,7 +19,7 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 
 ---
 
-## 📝 DRAFT · Mirra Andreeva Cracks Top 10 Highest-Paid Female Athletes With $17.1M Season
+## 📝 DRAFT · Alex Eala Is the World's 12th Highest-Paid Female Athlete, and Southeast Asia's Only Name in the Top 20
 `2026-12-04-news-327aea` · 2026-12-04
 
 <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Coco_Gauff_Miami_Open.jpg/1280px-Coco_Gauff_Miami_Open.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
@@ -35,6 +35,11 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Elena_Rybakina_%282025_DC_Open%29_11_%28cropped%29.jpg/1280px-Elena_Rybakina_%282025_DC_Open%29_11_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
 
 **3. 🟢 OK**<br>Caption: **Elena Rybakina**<br>2025 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Elena_Rybakina_(2025_DC_Open)_11_(cropped).jpg)<br>AI sees: _Elena Rybakina smiling on a tennis court_
+<br clear="left">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/6e/Ealas_and_Patrick_Gregorio_%28cropped_Alexandra_Eala%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+
+**4. 🟢 OK**<br>Caption: **Alex Eala of the Philippines**<br>2025 · Public domain · [source](https://commons.wikimedia.org/wiki/File:Ealas_and_Patrick_Gregorio_(cropped_Alexandra_Eala).jpg)<br>AI sees: _Alex Eala smiling in Philippine formal attire_
 <br clear="left">
 
 ---
