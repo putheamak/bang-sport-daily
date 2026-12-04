@@ -7,9 +7,14 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 ## 📝 DRAFT · Two Defeats, Two Endings: Svay Rieng Out on 10 Points, Phnom Penh Crown Through on Nine
 `2026-12-04-news-ce2e4d` · 2026-12-04
 
+<img src="../docs/photos/card-2026-12-04-news-ce2e4d.png" width="240" align="left" hspace="10">
+
+**1. 🟢 our score card** · cover<br>Caption: **Shanghai Shenhua 1 - 0 PKR Svay Rieng · AFC Champions League Two · Group G**<br>2026 · Own work
+<br clear="left">
+
 <img src="https://upload.wikimedia.org/wikipedia/commons/5/5b/Morodok_Techno_Stadium_in_2021.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
 
-**1. 🟢 OK** · cover<br>Caption: **Morodok Techo National Stadium**<br>2021 · CC BY-SA 3.0 · [source](https://commons.wikimedia.org/wiki/File:Morodok_Techno_Stadium_in_2021.png)<br>AI sees: _Morodok Techo National Stadium_
+**2. 🟢 OK**<br>Caption: **Morodok Techo National Stadium**<br>2021 · CC BY-SA 3.0 · [source](https://commons.wikimedia.org/wiki/File:Morodok_Techno_Stadium_in_2021.png)<br>AI sees: _Morodok Techo National Stadium_
 <br clear="left">
 
 ---

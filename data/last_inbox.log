@@ -1,13 +1,13 @@
-2026-12-04 03:23:53,142 INFO Importing editor's article: 2026-12-04-acl-two-cambodia-two-endings.md
-2026-12-04 03:23:53,142 INFO Adapting to zh ...
-2026-12-04 03:23:54,115 INFO Gemini models available: 26 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
-2026-12-04 03:24:26,933 INFO Looking up photos for 2026-12-04-news-ce2e4d: ['Morodok Techo National Stadium', 'Phnom Penh Crown FC', 'Preah Khan Reach Svay Rieng FC']
-2026-12-04 03:24:27,074 INFO Photo check Morodok_Techno_Stadium_in_2021.png (Wikimedia Commons, 1073x631): OK, licence 'CC BY-SA 3.0'
-2026-12-04 03:24:27,074 INFO Photo for 'Morodok Techo National Stadium': Morodok_Techno_Stadium_in_2021.png (中国新闻社, CC BY-SA 3.0)
-2026-12-04 03:24:36,316 INFO Photo check 2026-12-04-news-ce2e4d #1 'Morodok Techo National Stadium': OK
-2026-12-04 03:24:36,589 INFO Exported 1 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-04
-2026-12-04 03:24:37,751 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
-2026-12-04 03:24:37,843 INFO Stories kept out of Google: 27
-2026-12-04 03:24:41,627 INFO Website built: 131 published stories, 435 pages
-2026-12-04 03:24:41,627 INFO Imported 1 editor's article(s): 2026-12-04-news-ce2e4d
-2026-12-04 03:24:41,629 INFO Gemini today (2026-12-03, Pacific): gemini-3.8-flash 35 ok / 0 failed (63,184 in / 64,461 out tokens) · estimated cost if billed: US$0.289
+2026-12-04 03:25:51,502 INFO Updating story 2026-12-04-news-ce2e4d from inbox
+2026-12-04 03:25:51,502 INFO Adapting to zh ...
+2026-12-04 03:25:52,081 INFO Gemini models available: 26 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
+2026-12-04 03:26:21,096 WARNING No free-licence lead photo for Wikipedia article 'Kwame Peprah'
+2026-12-04 03:26:21,664 WARNING No free-licence lead photo for Wikipedia article 'Kunshan Olympic Sports Center'
+2026-12-04 03:26:22,195 WARNING No free-licence lead photo for Wikipedia article 'Gangwon FC'
+2026-12-04 03:26:22,287 INFO Match card added to 2026-12-04-news-ce2e4d
+2026-12-04 03:26:22,497 INFO Exported 1 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-04
+2026-12-04 03:26:23,828 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
+2026-12-04 03:26:23,927 INFO Stories kept out of Google: 27
+2026-12-04 03:26:26,117 INFO Website built: 131 published stories, 435 pages
+2026-12-04 03:26:26,117 INFO Imported 1 editor's article(s): 2026-12-04-news-ce2e4d
+2026-12-04 03:26:26,120 INFO Gemini today (2026-12-03, Pacific): gemini-3.8-flash 36 ok / 0 failed (64,746 in / 67,753 out tokens) · estimated cost if billed: US$0.303

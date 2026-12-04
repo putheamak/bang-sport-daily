@@ -22,7 +22,7 @@ The unexpected part is how well Svay Rieng had played to get there. After losing
 
 ## Phnom Penh Crown: through on someone else's result
 
-Crown's campaign ran the other way. They won their first three games, including a 2-1 win in Gangneung in October that Korean media called a shocking home defeat for Gangwon. Then came three straight losses: 2-1 at Kitchee, 3-0 at Kuching City, and Thursday's 2-0 against Gangwon at Morodok Techo.
+Crown's campaign ran the other way. They won their first three games, including a 2-1 win in Gangneung in October that Korean media described as a heavy blow for Gangwon. Then came three straight losses: 2-1 at Kitchee, 3-0 at Kuching City, and Thursday's 2-0 against Gangwon at Morodok Techo.
 
 They went into the final night top of Group H, needing a draw. Gangwon, needing a win, took the lead in the 24th minute when Shin Min-ha headed in a Kim Dae-won free kick, and Choi Byeong-chan made it 2-0 early in the second half after a goalkeeping error. Gangwon finished top on 10.
 
@@ -63,5 +63,4 @@ Taken together, it was a group stage in which both Cambodian clubs beat Japanese
 - [Starnews: Gangwon suffers shocking home defeat to Cambodia's Phnom Penh Crown](https://starnewskorea.com/en/sports/2026/10/15/2026101521104338876)
 - [AFC: Group E: FC Seoul (KOR) 2-2 Melbourne Victory (AUS)](https://www.the-afc.com/en/club/afc_champions_league_two.html/news/group-e-fc-seoul-kor-2-2-melbourne-victory-aus)
 - [AFC: Group F: Adelaide United FC (AUS) 1-2 BG Pathum United](https://www.the-afc.com/en/club/afc_champions_league_two.html/news/group-f-adelaide-united-fc-aus-1-2-bg-pathum-united)
-- [Little Big Red Dot: Lion City Sailors beat BG Pathum 3-0 to win ACL Two Group F with a game to spare](https://littlebigreddot.com/?p=34305)
 - [AIFF: ACL Two 2026-27 group stage draw and knockout calendar](https://www.the-aiff.com/article/east-bengal-drawn-with-al-hussein-al-shorta-al-seeb-in-acl-two-group-stage)
