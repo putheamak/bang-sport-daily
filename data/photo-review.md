@@ -1,8 +1,28 @@
-# Photo review — 2026-12-04
+# Photo review — 2026-12-05
 
 Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look at: 1**
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
+
+## 📝 DRAFT · Pieter Coetze Reclaims 50m Backstroke World Record in Beijing
+`2026-12-05-news-1589f0` · 2026-12-05
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/39/Pieter_Theunis_Coetze_%28born_2004%29_at_the_Rhine-Ruhr_2025_FISU_World_University_Games.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+
+**1. 🟢 OK** · cover<br>Caption: **Pieter Coetze**<br>2025 · CC BY 4.0 · [source](https://commons.wikimedia.org/wiki/File:Pieter_Theunis_Coetze_(born_2004)_at_the_Rhine-Ruhr_2025_FISU_World_University_Games.png)<br>AI sees: _South African swimmer Pieter Coetze on a medal podium_
+<br clear="left">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/bd/Xu_at_the_2014_Asian_Games_Men%27s_4%C3%97100_m_medley_award_ceremony.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+
+**2. 🟢 OK**<br>Caption: **Xu Jiayu**<br>2014 · CC BY-SA 2.0 · [source](https://commons.wikimedia.org/wiki/File:Xu_at_the_2014_Asian_Games_Men%27s_4%C3%97100_m_medley_award_ceremony.jpg)<br>AI sees: _Chinese swimmer Xu Jiayu with a gold medal at the 2014 Asian Games_<br>⚑ file looks like a non-sport scene (Ministry)
+<br clear="left">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/18/Caeleb_Dressel_before_winning_100_fly_%2842769914221%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+
+**3. 🟢 OK**<br>Caption: **Caeleb Dressel**<br>2018 · CC BY 2.0 · [source](https://commons.wikimedia.org/wiki/File:Caeleb_Dressel_before_winning_100_fly_(42769914221)_(cropped).jpg)<br>AI sees: _Swimmer Caeleb Dressel wearing a Florida Gators swim cap poolside_
+<br clear="left">
+
+---
 
 ## 📝 DRAFT · Chile Youth International Angel Diaz Inspires Wimborne Town's Record FA Cup Run
 `2026-12-04-news-ae436b` · 2026-12-04
@@ -200,61 +220,6 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 <img src="../docs/photos/c/65f27a083f6c210f.jpg" width="240" align="left" hspace="10">
 
 **2. 🟢 OK**<br>Caption: **Nobuyuki Sakakibara**<br>2019 · CC BY 3.0 · [source](https://commons.wikimedia.org/wiki/File:%E6%A6%8A%E5%8E%9F%E4%BF%A1%E8%A1%8C_Nobuyuki_Sakakibara_Rizin14%EF%BC%882019.01.02%EF%BC%89.png)<br>AI sees: _Nobuyuki Sakakibara speaking at a Rizin press conference_
-<br clear="left">
-
----
-
-## ✅ live · Sol Campbell Inducted Into Premier League Hall of Fame Following Peer Vote
-`2026-12-01-news-e08740` · 2026-12-01
-
-<img src="../docs/photos/c/1c4ca79f79b1be99-640.jpg" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **Sol Campbell**<br>2025 · CC BY 4.0 · [source](https://commons.wikimedia.org/wiki/File:Sol_Campbell_(54921202604)_(cropped).jpg)<br>AI sees: _portrait of former footballer Sol Campbell_
-<br clear="left">
-
-<img src="../docs/photos/c/65d786485b3ebea3-640.jpg" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **Patrick Vieira**<br>2016 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Patrick_Vieira_NYCFC_(cropped).JPG)<br>AI sees: _Patrick Vieira smiling in a suit at a stadium_
-<br clear="left">
-
----
-
-## ✅ live · Analysis: Why China Keep Winning 8-1 in Chengdu, and Where Their Rivals Can Still Hurt Them
-`2026-12-01-news-649263` · 2026-12-01
-
-<img src="../docs/photos/c/764de36619c305f6-640.jpg" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **Wang Chuqin**<br>2018 · CC BY-SA 3.0 · [source](https://commons.wikimedia.org/wiki/File:Table_tennis_at_the_2018_Summer_Youth_Olympics_%E2%80%93_Men%27s_Singles_Gold_Medal_Match_068_(cropped).jpg)<br>AI sees: _Wang Chuqin playing table tennis in China kit_
-<br clear="left">
-
-<img src="../docs/photos/c/cf621032a5cb10ad.jpg" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **Sun Yingsha**<br>2024 · CC BY 3.0 · [source](https://commons.wikimedia.org/wiki/File:Sun_Yingsha.png)<br>AI sees: _Sun Yingsha in Chinese Olympic kit speaking into a microphone_
-<br clear="left">
-
-<img src="../docs/photos/c/3d8d22eff708da70-640.jpg" width="240" align="left" hspace="10">
-
-**3. 🟢 OK**<br>Caption: **Wang Manyu**<br>2017 · CC BY-SA 2.0 · [source](https://commons.wikimedia.org/wiki/File:Wang_Manyu_ATTC2017_2.jpeg)<br>AI sees: _Chinese table tennis player Wang Manyu competing_
-<br clear="left">
-
-<img src="../docs/photos/card-2026-12-01-news-649263.png" width="240" align="left" hspace="10">
-
-**4. 🟢 our score card**<br>Caption: **China 8 - 1 South Korea · ITTF Mixed Team World Cup 2026**<br>2026 · Own work
-<br clear="left">
-
----
-
-## ✅ live · Fraser-Pryce and Farah Appointed Ambassadors for Beijing 2027 World Championships
-`2026-12-01-news-57c37a` · 2026-12-01
-
-<img src="../docs/photos/c/7d1f6d992e5967ed.jpg" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **Mo Farah**<br>2023 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:2023_London_Marathon_-_Sir_Mo_Farah_(2)_(cropped).jpg)<br>AI sees: _Sir Mo Farah running in Great Britain kit_
-<br clear="left">
-
-<img src="../docs/photos/c/10950ee73cd11d44-640.jpg" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **Beijing National Stadium**<br>2009 · CC BY-SA 3.0 · [source](https://commons.wikimedia.org/wiki/File:Beijing_China_Beijing-National-Stadium-01.jpg)<br>AI sees: _Beijing National Stadium, also known as the Bird's Nest_
 <br clear="left">
 
 ---

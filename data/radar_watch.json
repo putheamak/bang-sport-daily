@@ -1576,5 +1576,104 @@
         "combat_rank": null
       }
     ]
+  },
+  {
+    "run_at": "2026-12-04T17:30:06+00:00",
+    "radar_updated": "2026-12-04T14:07:26+00:00",
+    "top": [
+      {
+        "key": "e34a91ef3a",
+        "title": "Мирра Андреева вошла в топ-10 самых высокооплачиваемых спортсменок 2026 года",
+        "lang": "ru",
+        "sport": "tennis",
+        "outlets": 18,
+        "heat": 49.48
+      },
+      {
+        "key": "e8f33c7ac2",
+        "title": "Fulham hold Tottenham to 1-1 draw to halt Spurs’ Premier League revival",
+        "lang": "en",
+        "sport": "football",
+        "outlets": 20,
+        "heat": 46.71
+      },
+      {
+        "key": "c6342810f9",
+        "title": "Verstappen on top ahead of Ferraris in opening Abu Dhabi F1 GP practice",
+        "lang": "en",
+        "sport": "motorsport",
+        "outlets": 16,
+        "heat": 44.81
+      },
+      {
+        "key": "b554dbb2f1",
+        "title": "短池游泳世锦赛：张展硕破世界纪录，唐钱婷卫冕",
+        "lang": "zh",
+        "sport": null,
+        "outlets": 17,
+        "heat": 37.62
+      },
+      {
+        "key": "ea9262ca67",
+        "title": "Klay Thompson passes Ray Allen for third-most 3-pointers in NBA history",
+        "lang": "en",
+        "sport": "basketball",
+        "outlets": 14,
+        "heat": 34.47
+      }
+    ],
+    "combat": [
+      {
+        "key": "ada3eaf625",
+        "title": "UFC Saudi Arabia Weigh In Results",
+        "lang": "en",
+        "sport": "combat",
+        "outlets": 5,
+        "heat": 13.51
+      },
+      {
+        "key": "0cb200f310",
+        "title": "Morning Report | Khabib Nurmagomedov say he wasn’t even in his prime when he retired from MMA",
+        "lang": "en",
+        "sport": "combat",
+        "outlets": 4,
+        "heat": 10.94
+      },
+      {
+        "key": "0961004030",
+        "title": "Conor McGregor Admits UFC 329 Still Haunts Him — Then Explains What He Thinks Really Happened",
+        "lang": "en",
+        "sport": "combat",
+        "outlets": 4,
+        "heat": 10.18
+      },
+      {
+        "key": "5f4352075c",
+        "title": "Israel Adesanya’s opponent makes weight on 3 days’ notice to rescue UFC Saudi Arabia main event",
+        "lang": "en",
+        "sport": "combat",
+        "outlets": 3,
+        "heat": 9.23
+      },
+      {
+        "key": "9b2371682e",
+        "title": "UFC 335 main event update after Charles Oliveira undergoes late medical procedure",
+        "lang": "en",
+        "sport": "combat",
+        "outlets": 3,
+        "heat": 8.98
+      }
+    ],
+    "picks": [
+      {
+        "id": "2026-12-05-news-1589f0",
+        "type": "news",
+        "headline": "Pieter Coetze Reclaims 50m Backstroke World Record in Beijing",
+        "region": "china",
+        "sport": "swimming",
+        "top_rank": 4,
+        "combat_rank": null
+      }
+    ]
   }
 ]
