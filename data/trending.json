@@ -1,18 +1,213 @@
 {
-  "updated": "2026-12-04T14:07:26+00:00",
+  "updated": "2026-12-04T17:43:15+00:00",
   "stories": [
     {
-      "key": "c6342810f9",
-      "title": "Verstappen on top ahead of Ferraris in opening Abu Dhabi F1 GP practice",
-      "summary": "ABU DHABI, Dec 4 — Max Verstappen topped the times for Red Bull ahead of Ferrari’s Charles Leclerc in today’s opening fr...",
+      "key": "5f4352075c",
+      "title": "UFC Saudi Arabia weigh-in results: Israel Adesanya sets return",
+      "summary": "UFC Saudi Arabia weigh-in results: Israel Adesanya sets return Sherdog",
+      "lang": "en",
+      "sport": "combat",
+      "outlets": 19,
+      "growth": 0,
+      "heat": 43.73,
+      "published": "2026-12-04T16:52:30+00:00",
+      "latest": "2026-12-04T17:18:39+00:00",
+      "refs": [
+        {
+          "source": "Sherdog",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQXJNWUd4TGNXa203TjJTbEJneDNCTEJsVTVYcXk3SzFzb2x6dldLOXFkTmhWcndMc1I1TVc5LTVyM0ZzXzVIQjRyQnc0RHN0ZmpqT2Z2OHhCUDU5WmRGUnpTSl9zVW9Jc0FCWGJfZENjY1hlVlozSjBDVUJDcGZCSTMxTnBsd2xtVHd2c2tBSjRMc2dsa0QxaHNsLU9GQ1BxY3Bv0gGoAUFVX3lxTE8yNXdURlpEQ1NpN0VTSUF1WURrNVpBbFQ3M2txS0hwVDA0S3N0NHFJSXBhM1FZdmNEOExPVDhOSUpiM1Y0SFltQnJIT2FzWW9QVXZPUHcya0UyMmhSazJ5ekp4OHQ1dU45cTFwUWRZSGVFRnQwU2w4QnBpbFVvQ0VWUFhfMGQ1bGh3aUNIQnh4eGE2U0JyZjdObGNEbWZpQ2JpbmNqOUN4Rw?oc=5",
+          "title": "UFC Saudi Arabia weigh-in results: Israel Adesanya sets return"
+        },
+        {
+          "source": "UFC.com",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9hTXNxMnoxQno1YzlqMkNuOUdIenhDb2ZiSDh1X2xRWkppUEFCOERnUGU3VHFnMzNsblBWeGVzeGtGU2lCWnN3UGdGM05UZnRNLUhNTXhHN2NaRldtY0lGT2xzQy1mcHhnUUE?oc=5",
+          "title": "Adesanya"
+        },
+        {
+          "source": "MMA Fighting",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNOWR4dmV1c0MycUxQaERYSTQxVlYydHF5TzNzUkRZSU9BS0V3VGI4Q1RDQkV2TXB0UkY1TjIxWkxUTzFtU0kxaV9uNFQzZTNvWWZXcUFqblRYNGp5bkVuRzF2Q19QUXRVaXQ1OHRqN2JobzZhZ0o4X2I3Q3BVRVpnamYza2N0bi10Ymg4YXA3V2hPUjZMQUI2REVYalZ1Q3pwa0xYSnl0b1l1cEZsZ3dhOXMwdGM3cWVGc1RTT19mWVdldjVOWXk4TnRDSFBzYXZQTmdSSjVNaFpTdw?oc=5",
+          "title": "UFC Saudi Arabia weigh-in results: Roman Kopylov makes weight for last-minute fight with Israel Adesanya"
+        },
+        {
+          "source": "MMA Fighting – latest",
+          "link": "https://www.mmafighting.com/ufc/524467/ufc-saudi-arabia-weigh-in-results-roman-kopylov-makes-weight-for-last-minute-fight-with-israel-adesanya",
+          "title": "UFC Saudi Arabia weigh-in results: Roman Kopylov makes weight for last-minute fight with Israel Adesanya"
+        },
+        {
+          "source": "Yahoo Sports – MMA",
+          "link": "https://sports.yahoo.com/mma/articles/ufc-saudi-arabia-weigh-results-123703337.html",
+          "title": "UFC Saudi Arabia weigh-in results: Israel Adesanya sets return"
+        },
+        {
+          "source": "Yahoo Sports",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQLU1YdnpSSjJ4SWpMb0owUWIzaTJiczk0cjZCR1JVd2tvQ0VRRkVTOXd3Q1FWTDVDbXZXWmRSaW40aHVLcnlwa3lrU3VvcUY5ak5kNjVwWmZGRjZQaklaUjV0VWlmb3NwQjdCWnlidmIxb0o4RkZiVWhPM2plRzVvRmRYUmE3QXUx?oc=5",
+          "title": "UFC Saudi Arabia weigh-ins: Israel Adesanya vs. Roman Kopylov"
+        },
+        {
+          "source": "MMA Mania",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcVlabFRUYjd4cS1ueUcxOGc0XzUzc09zX0Z2dDRMUWFXT3pYMkRCRHExYk54OW9YZm5YRXBNX3I4QTRHRTF3VVhuUUhoUk4wamU3R3B6dlVqOVVtUndPMnJPS09TY0d3TnpXVGwxb2xnTFlUR2hqdGFTOENEX1RIUlB6WEI3Z0V3QjFUMS15cDlmZEdRVWdFdHFpZWtIN3VGTlhteEROcXo0WEN1QWlwbU5mYkFYUQ?oc=5",
+          "title": "Live: UFC Saudi Arabia early weigh-in results | Adesanya vs. Kopylov"
+        },
+        {
+          "source": "Cageside Press",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdzRRc2JiYjNvWWRjMVJnSnJCeno4T0ZGeWlYX0NDRmJjTmhoNnd6ZTAwVllqLU4yUUVlOXphQkRKMUpDemdpcFAwblFRZHFPV1RFMzVWN0JfbEgxUExMVXBTNXl1UTlSbFd4YzFpRU9pS2xBcDE1ZkR2QnVVTVkxeFZad0MxZGVIdlBpWV9TNmVDZHRBbnc?oc=5",
+          "title": "UFC Saudi Arabia: Adesanya vs. Kopylov Weigh-In Results"
+        }
+      ],
+      "first_seen": "2026-12-04T05:43:36+00:00"
+    },
+    {
+      "key": "263f5217ac",
+      "title": "（体育）游泳——短池世锦赛：男子4x200米自由泳接力赛况",
+      "summary": "（体育）游泳——短池世锦赛：男子4x200米自由泳接力赛况 Sohu",
+      "lang": "zh",
+      "sport": null,
+      "outlets": 14,
+      "growth": 0,
+      "heat": 31.19,
+      "published": "2026-12-04T14:06:37+00:00",
+      "latest": "2026-12-04T15:58:41+00:00",
+      "refs": [
+        {
+          "source": "Sohu",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQLS03c0FCeEcwZFdBUFdHUGgxM1pxVmgzS2pWNkhfVU5UQzhqZzJOQ0huTktPMTltejlFbW1DOG5IUWw3dzg2Y2pPM2paUkhhNDZQRy04Z241OUJFRzV1aVBTNnlqTGI1VmxRV2F5eXJOM0lsMTRmZXpqbjVyajBGbVktTkJEX2g0?oc=5",
+          "title": "（体育）游泳——短池世锦赛：男子4x200米自由泳接力赛况"
+        },
+        {
+          "source": "新华网",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE50N1BJaUctVXQyTVdnVzY1QXVqWjZtWXBpYU9tMjBWRF9ONk5BSVo3c3BBM3VzRW9YQzVMTV9LYnJpaHp0UjFldVlCQmg0dHJqbGl2ZjNVUW13a0ZyWXRXS2hkVEZ5WTAySTluUFo3X1NXbWp0LTZua0NuaXVZMVk?oc=5",
+          "title": "短池游泳世锦赛：女子4x200米自由泳接力赛况"
+        },
+        {
+          "source": "极目新闻",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zVThNVTRhM3ZpYTJmd1ltbGROYy1PZTlCdFFxQ0tVYmRTbFhidkU1ZEhwejBJMkxMcHRnOGtfakY1NF9FNXRTRUdTYWRmWUg4UW5ZaVVQVUFlYjQ?oc=5",
+          "title": "短池游泳世锦赛：徐嘉余获男子50米仰泳铜牌"
+        },
+        {
+          "source": "新浪网",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5YRmRqRjBvWUJ1NUNnWTNVQUpSSTl6ZE9rMUdDT0tyYTFfOTRkVnZwWGJyTTZyTEIxc2c3cVN1WjF2dUU0YU9pdTFkR00yX0w4bHNDaWtPeC1fYjVZdEhBQlRJVEtxZUxCQ2ctbWdDOHY?oc=5",
+          "title": "短池游泳世锦赛：徐嘉余打破男子100米仰泳亚洲纪录获得铜牌"
+        },
+        {
+          "source": "新体育网",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE40aTJrT0lJZGl0OTBDYXRwU214ZWFsb1d5dWJkMkNYYkt1bVVXOFZLeTN3VS1PaVF5OUZWM1Z6VUhieGJUMnoxMUVQSXplV1NaTFVOSnpIWFpmRllFaGgyTXpmOHZJQ01yWmo2Vg?oc=5",
+          "title": "2026北京游泳短池世锦赛｜夺男子50米仰泳铜牌，徐嘉余：赛场上我还是“学生”"
+        },
+        {
+          "source": "央视网",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0ybllaekVkNjFsTnNLZDlzZDRhQVF3aGlrRVNweUlXRzNyajhKNnpLS3N6UjVNWDIwaE85UlBHNEt5WTVOc2pNdXE4ZUdtaVJtaHBDTDFLVkk1X3hyQXdvSC1xTkVOeVljRTJyWVkzRFRfVmIwVkE?oc=5",
+          "title": "[视频]【2026短池游泳世锦赛】张展硕破短池世界纪录 唐钱婷成功卫冕"
+        },
+        {
+          "source": "京报网",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5MZm9iZWdDMEtKZnRNbXJuYkpYdjZ6MWV0ZmZ1ZFdzX1hxN2o0VW5RMDQ4dS0wVE9rTGNfaGFxVTktcHpUTXl3WmZxQTJPN3JwOVFZNUFwUVZBOWRZU1l4bFBqSWZzSGlzOUdyTzdFWE8xQQ?oc=5",
+          "title": "视频丨短池游泳世锦赛：张展硕破世界纪录 唐钱婷卫冕"
+        },
+        {
+          "source": "手机网易网",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1OY3lFQ0p4SHQtXzktejMxZGpBM0owTkZGNi13N3NGYVJBM0NqWG55bFlhOUVjSHNoT1JyRnowQW8yUGtBaGlITTlqUGh1UTRwMmV2XzBCa2s3Z1N1YXoyaEJR?oc=5",
+          "title": "打破亚洲纪录！李冰洁获短池世锦赛女子1500米自由泳铜牌"
+        }
+      ],
+      "first_seen": "2026-12-04T17:43:15+00:00"
+    },
+    {
+      "key": "c0347e0e53",
+      "title": "Table Tennis Star Shin Yu-bin's Donations Help Young Players Compete Abroad",
+      "summary": "Table Tennis Star Shin Yu-bin's Donations Help Young Players Compete Abroad 매일경제",
+      "lang": "en",
+      "sport": "olympic",
+      "outlets": 14,
+      "growth": 0,
+      "heat": 30.82,
+      "published": "2026-12-04T09:52:29+00:00",
+      "latest": "2026-12-04T12:12:14+00:00",
+      "refs": [
+        {
+          "source": "매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9YWm5WQV9WbEJfSWpkMjVwcXNDc3RYNHZacTdQX2duc3E5eF9qTkZ5NlpiY3lST2IxSzRlQndxQUxUbElFZmJnaXFDYTFNQzZ0?oc=5",
+          "title": "Table Tennis Star Shin Yu-bin's Donations Help Young Players Compete Abroad"
+        },
+        {
+          "source": "Chosunbiz",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMEh6XzBXRUplSU9rWEFvSVhyeU9iYlZsRnFLVUJlc1U4S01QaHJaMm9vcUY0MVNYZC1FSnB2NzNqUnBFWkVuSzg3dmJyZjVfTUJjQVJoa0hUWFMyQlo1dVFnRVE2NzRkWGQ2amtvYzYzS1AxbndtNWdxNnZWdWl3aktlRTFzTlEwVFVwMlRjY3QxenfSAZMBQVVfeXFMTTBIel8wV0VKZUlPa1hBb0lYcnlPYmJWbEZxS1VCZXNVOEtNUGhyWjJvb3FGNDFTWGQtRUpwdjczalJwRVpFbks4N3ZicmY1X01CY0FSaGtIVFhTMkJaNXVRZ0VRNjc0ZFhkNmprb2M2M0tQMW53bTVncTZ2VnVpd2pLZUUxc05RMFRVcDJUY2N0MXp3?oc=5",
+          "title": "Shin Yu-bin’s donations help young Korean players compete internationally"
+        },
+        {
+          "source": "조선일보",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOS3FGWFo2NFlNWS1MV1NGaXIzRWNLZmhhWkVkamQwRmc3ODM0UWlxcm1UTmNUbGhXVWFWbTBRa1VaMGNHNGVBUkFKUUNsclN4SDZHYkRfaUpNUzRKUFNuYnRUWWhSTXNUdElxLTEzdUhCaHliMnlxX1pnb3ZZQWZXYkZYdEZHQQ?oc=5",
+          "title": "Shin Yu-bin's Donation Supports Young Table Tennis Players' International Challenges"
+        },
+        {
+          "source": "Korea JoongAng Daily",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSnl1ckp3WjNEbVVpbVA0bnN5NDhaTjFqc09xV1hINHU1a3N1V0NUME9qN3J2Ry01eDM2RElzYUE3LWxKdktCOWxtSFF1N0Ixc3dyTHdPT0FDdFo3RXJDUklnYXZrR3NfQ2hqWUZhV3FheG1sSEMyMUU0anM1Z3FlZHIxVnZxMzhGVzQwaWNhUWdsZ2g0LWhEQ21RSmhBV1BydGVqTzhqUUxYTnpWcTlQdE9pYWhtUlBWSzJBaU5Ca0dkU01IeTB2MkU0WjRVV0dCMWpxQW9xRW5TWnVG?oc=5",
+          "title": "South Korea eyes 2028 Asian Table Tennis Championships after North Korea loses hosting rights"
+        },
+        {
+          "source": "Unite.AI",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQazh3R1VZZG82SlVxRXpkeXBFeEg5UG4wZng0WjVPcXU0SXZ2VjJpTEJ0RVVoNy1iaVczaVF2N1dfR2kwSjJhend5TzFMQ2FiUjFoaXF5bHUtdk9sWWVjNktteWlqeUhBT1BXeHoxV1ViSDJJT0g4QkdEdG5FTkpJcVFYRWVXeU0?oc=5",
+          "title": "Galbot Brings Embodied AI Robots to Table Tennis World Cup"
+        },
+        {
+          "source": "MTV Lebanon",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Vc1VTT0IyZnhJQXUzUUFxQVBJZFl5X0RaeVh4XzRGMFVlb3Rsc0dxSjludURwbzN4MlRnczNKcklmRDd0RWlxdmpxS0pQbEcwdkoyazFkUWNUVTVWbUlKQg?oc=5",
+          "title": "ALIVE 2026 Tony Fersan - Lebanese Table Tennis"
+        },
+        {
+          "source": "Rediff.com",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS1NlX1NPQmhZSmhIdDhwdjFWU2gyTTh5cDdHUjItbjYwNm02SXNNWm9RWm1TUXJ5R3pYV0pheWNXUUd6Y2xqeFI3NTRiQUxXRUozRmt1aXhmUUYtU3hkWVZ5MjZUU0NjWHRQemwyMzNlWGV1MVM2NEhWaGpDN0hzdUhrQ2JXN1Vnd0doZWVaZ1pNTms2Rkd0eGFOZVlDQk3SAaIBQVVfeXFMUGg2eThkMk1aUFVLVlRHUk1IUDVEMkloVXpPdXBrejN5VERfZ3hyUGxMckZhMVpCcW5kZmNadHAyU3V4Vnp2OEJOdWlpdzRFbEM0NEoxSVdqREoyS09NTmJDeUxLYUVfRXoyNFM3QnVNTk5pZzdHQk9famVPQlY5VkVDaWxKTlBZNTR2OHdmUUZmbUgyWXVIeFV5cHVtWWsyOFZn?oc=5",
+          "title": "Under-11 Table Tennis: Mishika, Rehansh Stun Top Seeds"
+        },
+        {
+          "source": "الهيئة العامة للاستعلامات",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTm9kT3ppUmpjSlI4NDc1b0xpS2gwNC1XZXlpMDZWREp3cndBbUN3amY4ejZZTXpVWUh4Z0w3NTJhX3VfMnBQOVBDNnhZZVA2Mi1qMlZXMm9EN2NFTm51Ym9KQk5JT0RpbTZrS0FUR3pjY2NyUmdPS3BhblJoTXlCVFpnSXloLU44djU0VWZyeGZFM0RyZkJiQlBNeW1iV2UwNnpDM1BFb05hMGxKUWJIYWNIRDlnemt1?oc=5",
+          "title": "Higher Education Minister honors Hana Goda for World Youth Table Tennis Gold"
+        }
+      ],
+      "first_seen": "2026-12-04T13:42:57+00:00"
+    },
+    {
+      "key": "da17bbf805",
+      "title": "Norris heads Verstappen in Abu Dhabi practice",
+      "summary": "McLaren's Lando Norris is fastest from Red Bull's Max Verstappen in Friday practice at the Abu Dhabi Grand Prix.",
       "lang": "en",
       "sport": "motorsport",
-      "outlets": 16,
-      "growth": 5,
-      "heat": 44.81,
-      "published": "2026-12-04T12:00:00+00:00",
-      "latest": "2026-12-04T14:01:59+00:00",
+      "outlets": 12,
+      "growth": 0,
+      "heat": 28.97,
+      "published": "2026-12-04T15:19:52+00:00",
+      "latest": "2026-12-04T15:19:52+00:00",
       "refs": [
+        {
+          "source": "BBC Sport",
+          "link": "https://www.bbc.co.uk/sport/formula1/articles/cm3vgey1evpxo?at_medium=RSS&at_campaign=rss",
+          "title": "Norris heads Verstappen in Abu Dhabi practice"
+        },
+        {
+          "source": "AutoRacing1.com",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOT0w2dWx5S3JPbzJZUDNLZFA4VlRtUUxyQ0pyVmdxczhrbEgyb0RfalR0REZaWHJySWxyZjBGRWN5Y2VaRHBsR3FtU0hUT3JpZmtoQ2VJRUpiWlFhdFI5VmR0eFczS2x6OFZOMWNZUVJNRk52RkVCV0xwbXNGblVpa0dqOElRZ19jM3U2YWFGT014QXZoalJEOVFfMHI?oc=5",
+          "title": "Formula 1 News: Norris over Verstappen in Abu Dhabi GP FP2"
+        },
+        {
+          "source": "Motorsport.com",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1BcndUQTRIOFFSTmRrYnYtOV9QbVpHMDd4aERsd1VhLTMwUWhQZ3hCSGFHSzNtQWlqWGZtcFhHeTdoS0dleDZ6b0VHUG9NWWtzNzU4SzFsUTB5OUU3MHY4YkRNYTR1MFh1VkswVHJoMUljZDJGRzJSZF9tMA?oc=5",
+          "title": "F1 Abu Dhabi GP: Lando Norris leads Max Verstappen in FP2"
+        },
+        {
+          "source": "Formula 1",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNd1FhVktnMTBIMHUtRWJhdVV3TWFYUWJkb3A0dlhJNnFTU0cwTnFIenp0ck15eXdYbjBJSFBsMktMODBlbGgwcDdLS3RPYlNLSGYtQ3A5SUVvLVUySEZjYmpiMjBfVE1mVWNoN216b1ZYZk90REpyeS1XX2pPU0JDN3AweW85SUZXM2xvcEZrbC1EaVJGTlB6bC1HOWJjVjZBMVhfZWY5ZlRKR1JXSEdWTjFQWTdiMmlxeWRFZFhaRGJ2aXF2S0RfNVV0ME55bXNhOVF2MkxHSjRCemRQZWVuT3pB?oc=5",
+          "title": "Norris beats Verstappen to top spot in Abu Dhabi FP2"
+        },
+        {
+          "source": "Autosport",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdUhTaEdDVzdMemJBVHgxTkl1OFF3N3BySTROdmcxa3JzbWJKVEIyMU5EN2FnaUtJeVc5dGtjMFJXNjBYSTNXM1pyNDlaem45SktaMmVNVXRGV0I1amd2WWt1T2l6Wnctcjg1cVQ0NUo0Z182UWhNZmN1MnVIVlhYcTBhMUkyQQ?oc=5",
+          "title": "F1 Abu Dhabi GP: Norris leads Verstappen in second practice"
+        },
+        {
+          "source": "Sky Sports",
+          "link": "https://www.skysports.com/f1/news/12040/13619831/abu-dhabi-gp-lando-norris-tops-max-verstappen-in-practice-two-as-mclaren-red-bull-battle-for-third-in-constructors-championship-hots-up",
+          "title": "Norris edges Verstappen in Abu Dhabi practice as McLaren-Red Bull battle hots up"
+        },
         {
           "source": "Malay Mail – Sports",
           "link": "https://www.malaymail.com/news/sports/2026/12/04/verstappen-on-top-ahead-of-ferraris-in-opening-abu-dhabi-f1-gp-practice/245988",
@@ -21,40 +216,10 @@
         {
           "source": "The Straits Times – Sport",
           "link": "https://www.straitstimes.com/sport/formula-one/verstappen-fastest-in-first-abu-dhabi-practice",
-          "title": "Verstappen fastest in first Abu Dhabi practice"
-        },
-        {
-          "source": "Federation Internationale de l'Automobile",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYjd6XzdOc2N0c250RVI3cWgyal80Y2pkVzAyMkhFZzI5bHItZkp2Z2d5WVFvdE9LMkhWcndoR1JQS3Z1YnZRRWlMNmJXb05rZ2QwMVBHTDd5TlFUOXFHOEUzclpGVXE0cExJQmFmNjctTzVBbURsU1V2X0F6djdRVE5vM19NM0p3eC02U2lKOXFHQQ?oc=5",
-          "title": "F1 – Verstappen tops opening practice in Abu Dhabi ahead of Ferrari duo"
-        },
-        {
-          "source": "Yahoo Sports",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQa0RZSlJMWkxtR2JpcFhBaU10T0NBN1djN0Vyblh2RUdkWUQwdG04YVItdGV1QV9BLXB0U0IxaUxnR3R5eWwzbFBrbVkwd0tWWXdKVk9SZkhxS1JESjRra0xFQWthS0Vhdy1tT3BKTDRZZjZoYVB2VnFURmxDYXp4TFdZbkJpRGdWMkNNcnlIcTJyM0U?oc=5",
-          "title": "Verstappen tops first practice for season-closer F1 Abu Dhabi GP"
-        },
-        {
-          "source": "BBC Sport – Formula 1",
-          "link": "https://www.bbc.co.uk/sport/formula1/articles/cm3vgey1evpxo?at_medium=RSS&at_campaign=rss",
-          "title": "Verstappen heads Ferraris in Abu Dhabi practice"
-        },
-        {
-          "source": "ESPN",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOa19XdFVURlZyMFBNSE5yN05tdWJNOUNxUlpIQ25ZbDhiSUdXX3hoVm5PLVNkRFM5TndFaFFNd3d4TGdxUVRZZ055dmtheUpFSkNkQmFmMFpSRGVLNXZsY29xRTdIbHZZeHNzVU13R1pwb2YyTlhjSUxxRGtYYW9QcjFyTzRYYmRDNWJ3X3haTkNwc2JYT1FDR3lyNmp6UVRSTnZoUEpramgtTlcwanNZcWxB?oc=5",
-          "title": "Abu Dhabi GP: Max Verstappen sets pace in first practice, Ferrari duo behind"
-        },
-        {
-          "source": "Autosport",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbU03SENwanVDaENLanFJb3QtUlY3VTN1QlNuVlZBQWZURDN2aGg3eGMwTGxfc2ZJMTBEeGxnTzFaY2pJNVN1Y2I2eHZrNXd0RjhnRWE3bUk3N3VkOGtoZXlEOHJMUkdCeXUtZHlDVGVmX1lnSHlybDRIQVhXbDZmTzRLcWlfZw?oc=5",
-          "title": "F1 Abu Dhabi GP: Verstappen comfortably quickest in opening practice"
-        },
-        {
-          "source": "Sky Sports",
-          "link": "https://www.skysports.com/f1/news/12040/13619830/abu-dhabi-gp-max-verstappen-fastest-in-first-practice-for-red-bull-as-mercedes-trial-macarena-wing-for-first-time",
-          "title": "Verstappen sets stellar first practice pace in Abu Dhabi"
+          "title": "Norris leads Verstappen in Abu Dhabi practice"
         }
       ],
-      "first_seen": "2026-12-04T13:42:57+00:00"
+      "first_seen": "2026-12-04T17:43:15+00:00"
     },
     {
       "key": "100c79c54c",
@@ -62,11 +227,11 @@
       "summary": "Мирра Андреева вошла в топ-10 самых высокооплачиваемых спортсменок 2026 года Sport5.by",
       "lang": "ru",
       "sport": "tennis",
-      "outlets": 15,
-      "growth": -2,
-      "heat": 37.76,
+      "outlets": 11,
+      "growth": -4,
+      "heat": 27.15,
       "published": "2026-12-04T07:19:02+00:00",
-      "latest": "2026-12-04T13:52:49+00:00",
+      "latest": "2026-12-04T14:29:16+00:00",
       "refs": [
         {
           "source": "Sport5.by",
@@ -89,503 +254,30 @@
           "title": "Мирра Андреева вошла в десятку самых высокооплачиваемых спортсменок мира"
         },
         {
-          "source": "Sport.ru",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOc3RvckxfeGxpWWFKbHVJVmltSmkwMi1qZkNNbmZsT1pFTTN2Y0tsQVBZNjZEYVJScnlSMHRBdm53TTZKbjZiTEgwRk02SWI1TlBMaFZqQ21ia2pTNHBacjh6Q2pqcnlVaFVsN1AtR2R5bDVRUW42Yks5V3ZCWkhScWJQeEE4TktWRlhMVWF0SGRhODBjd0Npajc4X2QxNjVhZEMwZXlkQzlTb0VYczB4UUZ2dmZEdw?oc=5",
-          "title": "Андреева вошла в топ-10 самых высокооплачиваемых спортсменок 2026 года"
-        },
-        {
-          "source": "Советский спорт",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUzdrRDVSTms1SmtIZldSTUFRLUlyZU9HaXF3X1d3MHkxRC02VlZ2R0FCODNWUUQwMEUyNExzQ2ZWUFhuUFZzMkJWMnBzc210SFNDMmkxZlN1ZWxRWTVUNGMyT3poaHdPd3F0M3JnUXozMkxWZ1VZQ0RObFl1WkE3OHp6T2dtS3NLelFCQUZ0akltdjE0UTcwc3NZYmJXWlFwdU5oU1JnQmNzUzBEQ2ZsWWFzck5sVEtrYl9mQU5R?oc=5",
-          "title": "Российская теннисистка Мирра Андреева – в топ‑10 самых высокооплачиваемых спортсменок"
-        },
-        {
-          "source": "Newsroom24",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4teXV2UC1OVU5tX3ZEQ25LeXlUbU5zWjYtZHNPRTZLZ2hoanMyRWdOZnNSa21VUlMxcTNKMm5URWpnRnplV19QdTVJTUVQTDBIZjFBb0FlXzJHWjZoNlptMGdhS3E?oc=5",
-          "title": "Мирра Андреева вошла в десятку самых высокооплачиваемых спортсменок 2026 года"
-        },
-        {
           "source": "Sportbox",
           "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUlR4a1gtYy1ZdGk1b0xqV2E3NFZvREE0cWQ0b0s3M1hTTHMwQ2pGNGhKLWZRU0pnanpfeUdtMHFhYW9kdTg1NVh4XzBGVjdNRnl6OUJiNDNSeHpSSHFiTjZNRnc1cnpwXzZhUmtWbjZWamdibldYaXVRZlZYVE9FTmxvNER3bzc3cEpjTDhZalNjWXJBMVFONXpYSGNrU0VIUmJ0X2lodzd5RDRUQTNhY2NON2dCTXdacUp0UGxmcnduNnlubTVhOUZLOUU4Q213ZVpURG1OSTM?oc=5",
           "title": "Мирра Андреева вошла в топ‑10 самых высокооплачиваемых спортсменок 2026 года"
-        }
-      ],
-      "first_seen": "2026-12-04T09:43:12+00:00"
-    },
-    {
-      "key": "eafda88284",
-      "title": "UFC Saudi Arabia weigh-in results: Roman Kopylov makes weight for last-minute fight with Israel Adesanya",
-      "summary": "UFC Saudi Arabia weigh-in results: Roman Kopylov makes weight for last-minute fight with Israel Adesanya Yahoo Sports",
-      "lang": "en",
-      "sport": "combat",
-      "outlets": 16,
-      "growth": 0,
-      "heat": 37.68,
-      "published": "2026-12-04T13:30:00+00:00",
-      "latest": "2026-12-04T13:30:00+00:00",
-      "refs": [
-        {
-          "source": "Yahoo Sports",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVXFYSDQ0dkxEUzhhd0dqNHo2YkQteDk1NkZfN05LVmJEYmtJRUZvbDlzel83UFl5SEh1ZzN0S1R3dXJMcEVQYkJ3RE9OUGRsNzA3Mmh3a3lUaXFERmx2ZHNHTms1MEFxeTlBN0JPazJFWEZYbkJLeUQwbHJ1N3dYUVlocFplVUJxMWE0?oc=5",
-          "title": "UFC Saudi Arabia weigh-in results: Roman Kopylov makes weight for last-minute fight with Israel Adesanya"
         },
         {
-          "source": "MMA Fighting",
-          "link": "https://www.mmafighting.com/ufc/524467/ufc-saudi-arabia-weigh-in-results-roman-kopylov-makes-weight-for-last-minute-fight-with-israel-adesanya",
-          "title": "UFC Saudi Arabia weigh-in results: Roman Kopylov makes weight for last-minute fight with Israel Adesanya"
-        },
-        {
-          "source": "Sherdog",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQXJNWUd4TGNXa203TjJTbEJneDNCTEJsVTVYcXk3SzFzb2x6dldLOXFkTmhWcndMc1I1TVc5LTVyM0ZzXzVIQjRyQnc0RHN0ZmpqT2Z2OHhCUDU5WmRGUnpTSl9zVW9Jc0FCWGJfZENjY1hlVlozSjBDVUJDcGZCSTMxTnBsd2xtVHd2c2tBSjRMc2dsa0QxaHNsLU9GQ1BxY3Bv0gGoAUFVX3lxTE8yNXdURlpEQ1NpN0VTSUF1WURrNVpBbFQ3M2txS0hwVDA0S3N0NHFJSXBhM1FZdmNEOExPVDhOSUpiM1Y0SFltQnJIT2FzWW9QVXZPUHcya0UyMmhSazJ5ekp4OHQ1dU45cTFwUWRZSGVFRnQwU2w4QnBpbFVvQ0VWUFhfMGQ1bGh3aUNIQnh4eGE2U0JyZjdObGNEbWZpQ2JpbmNqOUN4Rw?oc=5",
-          "title": "UFC Saudi Arabia weigh-in results: Israel Adesanya sets return"
-        },
-        {
-          "source": "Yahoo Sports – MMA",
-          "link": "https://sports.yahoo.com/mma/articles/ufc-saudi-arabia-weigh-results-123703337.html",
-          "title": "UFC Saudi Arabia weigh-in results: Israel Adesanya sets return"
-        },
-        {
-          "source": "UFC.com",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPR2hmd0tpdkd5d3c0QzJhdzdXeDNFcUphRGFjZ3h1aDBZbDloenNRSjkzQlg5MW9ycEFyY291RmowcGhuazBDRVBiMms5UFhfV2lBUkVjNHdKYlZ3ZEVuTFVpZ2hTVUNIMnJjSlhPazF1N0I5OGpoNFZrSVZLTlBQaTYtLVJ5aVlJM1RMRg?oc=5",
-          "title": "Official Weigh-In Results | UFC Saudi Arabia"
-        },
-        {
-          "source": "MMA Mania",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcVlabFRUYjd4cS1ueUcxOGc0XzUzc09zX0Z2dDRMUWFXT3pYMkRCRHExYk54OW9YZm5YRXBNX3I4QTRHRTF3VVhuUUhoUk4wamU3R3B6dlVqOVVtUndPMnJPS09TY0d3TnpXVGwxb2xnTFlUR2hqdGFTOENEX1RIUlB6WEI3Z0V3QjFUMS15cDlmZEdRVWdFdHFpZWtIN3VGTlhteEROcXo0WEN1QWlwbU5mYkFYUQ?oc=5",
-          "title": "Live: UFC Saudi Arabia early weigh-in results | Adesanya vs. Kopylov"
-        },
-        {
-          "source": "Cageside Press",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdzRRc2JiYjNvWWRjMVJnSnJCeno4T0ZGeWlYX0NDRmJjTmhoNnd6ZTAwVllqLU4yUUVlOXphQkRKMUpDemdpcFAwblFRZHFPV1RFMzVWN0JfbEgxUExMVXBTNXl1UTlSbFd4YzFpRU9pS2xBcDE1ZkR2QnVVTVkxeFZad0MxZGVIdlBpWV9TNmVDZHRBbnc?oc=5",
-          "title": "UFC Saudi Arabia: Adesanya vs. Kopylov Weigh-In Results"
-        },
-        {
-          "source": "MMA Sucka",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBhcE5uclliMEwzRTlORUJGTUFWQmpsU1hhaHhNU1JoWDNBeEsxT05xR01kVl82amFnM0tiMDlJNk5nTDhxWGg5QjBodjctdERNaENRZVlvWnRGTGhRTGNRTHR6ZXdvSW9wQXVOMw?oc=5",
-          "title": "UFC Saudi Arabia Weigh In Results"
-        }
-      ],
-      "first_seen": "2026-12-04T09:43:12+00:00"
-    },
-    {
-      "key": "2d34189475",
-      "title": "Klay Thompson passes Ray Allen for 3rd on NBA’s 3-pointers list",
-      "summary": "MIAMI — Klay Thompson acknowledged the obvious. On the brink of passing one of his idols for a piece of NBA history, the Miami Heat sharpshooter was feeling the pressure. And then years and years of habits took over. Thompson is now No. 3 in 3s, after passing former Heat guard Ray Allen for third",
-      "lang": "en",
-      "sport": "basketball",
-      "outlets": 10,
-      "growth": 0,
-      "heat": 26.53,
-      "published": "2026-12-04T15:25:01+00:00",
-      "latest": "2026-12-04T15:25:01+00:00",
-      "refs": [
-        {
-          "source": "Inquirer Sports",
-          "link": "https://sports.inquirer.net/709939/klay-thompson-passes-ray-allen-for-3rd-on-nbas-3-pointers-list",
-          "title": "Klay Thompson passes Ray Allen for 3rd on NBA’s 3-pointers list"
-        },
-        {
-          "source": "News4JAX",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQWFkOGJqVmlGd1NkTF9DREU0QWVqbXFJZU9HZnd1aExZYTd2bHNYaDlTVERNdkNybG83WXNMRmVRV0hnRWt6QUQ4STBvblY0X21acDkzMXM0alZENDk5aThobTYyVi03U1NENFhuRk9wTmJmTF9qQk9DTHJZVUtOWkR5eVgyZ2t2V2tsX0tRcUIwN0tvNFdvUEdnSlBYR1BzM29RZGFOSmd1cU9takpIdzhRaw?oc=5",
-          "title": "Klay Thompson passes Ray Allen for 3rd on NBA's career 3-pointers list"
-        },
-        {
-          "source": "Moscow-Pullman Daily News",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMXprV3ZhODdWSjk0MFRnVTQyeXgyeHctcHVnbktyZWxLUkNIYlpia0RxRVZZSjR0WVVvNU51TExXaVRQRnBzSTJVeU00XzB5TXBIYm5zSVY2RW9QM1ZmNmwtRmVocElxanEtVzE4S2tJbVo3Q1RyVC1VN2ZmcE1zNkZDX0pWQTRVVUs4elVYc2NLakRWc0ZiYjFLMnhaeHdSZGl1R1lsaFY2U1U?oc=5",
-          "title": "Klay Thompson passes Ray Allen for 3rd on NBA’s career 3-poi..."
-        },
-        {
-          "source": "The New York Times",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPazJnTDBPWTVhY05NWFhyRnhqR3lkVktnNGM0T0c0c1B6YlF5T0RCWW9RTl9pVUpCU1NkOU5wZXhydUU3N0tjTmlURDZySGpxbEstaWRNcUhsQlRuTm9BMGZSemo0Zm5namFiNjR4NGNCODRwYlhKeUpwbFhrV1pPR0lIcGstZ1VOcUYxakQxSHJ0LVhUTlh2blVaQWVLVlU?oc=5",
-          "title": "Klay Thompson passes Ray Allen for third-most 3-pointers in NBA history"
-        },
-        {
-          "source": "NBA.com",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9VbllDZG0yTi1pUUxFTkVkTzYxVmlQTUNJLTBHM2xvMkRNOVNudmpBQUc2SVNPVHdxQUs5cXNueUtPa015bTFhclo1SFBDa3FMdjhpTXNobnRGeGdnSl9YWlhDekY1YzhJOHdhcThMZXZnOFFUUUZjbFJnRQ?oc=5",
-          "title": "Klay Thompson passes Ray Allen for No. 3 on all-time 3-pointers made list"
-        },
-        {
-          "source": "ESPN",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNFNjQ1RUTjJtWVhsVVFxOVEtWEEwcVpvQlBvVnBPVmdibUY2Z2Z3WTlMcGtILVAxd0RLWHZpMFZHOVJJSmExalBuLTdFYTJ0eHJVUXJKQmFmRTVNNXA2aFNRQmhSTWlWQU1qZ0NKb0VBMUpKa0hPNDJMa08zTDFyVWNnRms1WTFwTGlSOFdXSjJuOGQtMEZHOUlOWW5sQQ?oc=5",
-          "title": "Klay Thompson passes Ray Allen for third on NBA's career 3-pointers list"
-        },
-        {
-          "source": "Yahoo Sports – NBA",
-          "link": "https://sports.yahoo.com/nba/breaking-news/article/klay-thompson-passes-ray-allen-sits-in-third-on-nbas-all-time-3-pointers-list-in-win-over-wizards-133216512.html",
-          "title": "Klay Thompson passes Ray Allen, sits in third on NBA's all-time 3-pointers list in win over Wizards"
-        },
-        {
-          "source": "ESPN",
-          "link": "https://www.espn.com/nba/story/_/id/50678964/klay-thompson-3-pointer-list-ray-allen",
-          "title": "Klay Thompson's impressive journey up the NBA's 3-point list"
-        }
-      ],
-      "first_seen": "2026-12-04T09:43:12+00:00"
-    },
-    {
-      "key": "7158d5dad9",
-      "title": "张展硕在北京打破尘封14年的游泳世界纪录：“你的目标不能只是夺金”",
-      "summary": "张展硕在北京打破尘封14年的游泳世界纪录：“你的目标不能只是夺金” www.olympics.com",
-      "lang": "zh",
-      "sport": "olympic",
-      "outlets": 11,
-      "growth": 0,
-      "heat": 25.79,
-      "published": "2026-12-03T18:11:00+00:00",
-      "latest": "2026-12-04T13:58:15+00:00",
-      "refs": [
-        {
-          "source": "www.olympics.com",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRHpPcFNyWk9Xb3lZMkhHSkxMekd6R2E3TkRSM21WSGt2anAydlNZTUs3NElDYXlPZ3Y0Rmltc1JGVWpfQUpMRDJOOENtaUlxRGNhbjgwYVdtSDVtSUJUNVdmUXZVU0dNd2E1SkVKVGNsbi10cmpwSHpfUTJVS0JfamJ5TnJmRS1KZ09pb1F2NzcwY1daRlNyRlhURGxKQmdNSi1F?oc=5",
-          "title": "张展硕在北京打破尘封14年的游泳世界纪录：“你的目标不能只是夺金”"
-        },
-        {
-          "source": "Sohu",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVFMzQWlyaVp6ekdaS3ByYThGblVFdzdoNWhYa0RXUjFaQ0stRGluNUJSMldxMmh5ZzBPSmpBMzdCNkVCSjU5RWVxczQ0azNpeGZwcmxpLU5Dc2VUTXNJVVdsYTY1eENSTzNUODZvSjFBd1A3WWY3Y2tXR2RqMlYwZTdLQnFhd2U3?oc=5",
-          "title": "短池游泳世锦赛：张展硕破世界纪录 唐钱婷卫冕"
-        },
-        {
-          "source": "信网",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKaTh4UVJhNHNpMktEY3dZODg0aDdxNW9mLUtxaWQySHhOdU9NS0t3TVZ1RXF2Y25kNkJ2ZTJGMmFFaFEwbjNKVlFrejFDd2JFeWk0Z01R?oc=5",
-          "title": "短池游泳世锦赛：张展硕破世界纪录 唐钱婷卫冕"
-        },
-        {
-          "source": "新华网",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZnR3dTFlTEs5UDVFYW5YelFyUTVPdjdleHhJdHNvOFBKQ0JNLUF0UEMwRHVlREdsZ1VISWh2LTlRS3VJbE9scVFieUZCbTBQTEY0dXg2NXFNVVNrREs5cXZydGp1OFM5Y2E1ZXBHSmh3SFVzSE85WnlBaEo0blF0Mg?oc=5",
-          "title": "短池游泳世锦赛：张展硕破世界纪录 唐钱婷卫冕"
-        },
-        {
-          "source": "新浪网",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5jN1AwT21sZnJDcXY0MnFZZjBzeVNJRE9NRnNoZWR1X2pybm5KczJSZU1rWmlCOWtrTm5aSV9NTm9IVWZjejBZSGJBejRsNUZrc3ZOVGk3WlZ0ZmNyTzhpWmlUVU5OMmNpMlZyZk5SOERvUQ?oc=5",
-          "title": "游泳世锦赛第3日综述：中国队2金2铜！张展硕打破世界纪录夺冠"
-        },
-        {
-          "source": "https://xxsb.gz-cmc.com/",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdXBEYXhyNU5DY3ZzMnE0eTAwMkpGU0V0M0RrVkVHVC1vcXloX2JfSTNvTjBld2NJakYxeC1GSDVRbWFRdjZad2plVVU0dXhqaGNaMkdOSnY3RnU2NWVFYUV1dTR1WDJqQ19WSUtmOGRaNkhSUjBURVpLXzZYX2c3dWVtalo?oc=5",
-          "title": "3分31秒81 改写14年历史！张展硕破世界纪录夺冠，赛前曾参加农夫山泉冠军课堂"
-        },
-        {
-          "source": "西部网",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1SNGdPakF6LTA0QkNUR3ZVY0dhY1JEMXh0ZENkRzZvSHRaV2lLdVNxT1dhRDZhbzZMMjhFMThrU1lvbmFMc3B6ck1YUXNmSnM0b3U0TnVSeDk5VXF4QjJRNGhhTGJPZ1Yx?oc=5",
-          "title": "打破世界纪录！张展硕夺得北京短池游泳世锦赛男子400米自由泳金牌"
-        },
-        {
-          "source": "中国新闻网 体育",
-          "link": "https://www.chinanews.com.cn/ty/2026/12-03/10742283.shtml",
-          "title": "破世界纪录！张展硕夺得短池世锦赛男子400米自由泳金牌"
-        }
-      ],
-      "first_seen": "2026-12-04T14:07:26+00:00"
-    }
-  ],
-  "known": {
-    "04c1e93101": {
-      "key": "04c1e93101",
-      "title": "Abu Dhabi Grand Prix Weather Forecast Points To A Dry Race Day",
-      "summary": "Abu Dhabi Grand Prix Weather Forecast Points To A Dry Race Day Yahoo Sports",
-      "lang": "en",
-      "sport": "motorsport",
-      "outlets": 15,
-      "growth": 0,
-      "heat": 33.94,
-      "published": "2026-12-02T22:31:59+00:00",
-      "latest": "2026-12-02T22:31:59+00:00",
-      "refs": [
-        {
-          "source": "Yahoo Sports",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTU9aNEVRdDc0cXdyalplRnlaUlJQSUhuUVc4Q3Vaa1pEelhnN1ljZTh0Um42cEJScUxUejhUUWxJR193d2JObTJHaHNlTTNNQmZwMnl0dmwyU2F5c2ZBWXRsWWIwQnRGZ044RGhoWVRmQXpXWTF3ZDZpSzFoZWFYLXAtRWg3dFE?oc=5",
-          "title": "Abu Dhabi Grand Prix Weather Forecast Points To A Dry Race Day"
-        },
-        {
-          "source": "The Daily News | Texas' Oldest Newspaper",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMDBaVnUwczJQc3l5OGQwRFk5RGN4bWhUcV9hMTdEeWR1U3Q1WlItYzBWYzdmYVdKQXM4b0RZU2lyTjl2c0tySGlCSnZVcVFRdC04WnVfSFNKZXAwa3NZNkJ0emVmeGZseVlYem9CM1JJYVlQSUp6RVBSOERjQXdIUnJCU28tdVBMOTZHdWd4bkZ3TFUwMHpzU2VQUEh3emhzNWJETDRXRFowaW9IWUE?oc=5",
-          "title": "Qatar Grand Prix"
-        },
-        {
-          "source": "Formula 1",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdi1aRm9GekVycTREV0VHTUZFVGVURGg0em5Pa0lxa05wNkNEdGdpdHJxdDk3SU10Rm5tWmIydkpKYWNqNWxvVnFvYzl2eW1wWjhlZnNrNUFWczVQWWZVNTFZWFlHMGFWTm1Uem1YOUI1V2lrSnhFdEVFWUlQSkt0T1NjVk5pNEFLV1d2TFFmZGlQYUJtTFpESzhxckZYbUtVYzBZcjBqUGp5QWxEck50enV5dkQwcFBhdzItQXRWTGhnY3pWNmsw?oc=5",
-          "title": "What is the weather forecast for the Abu Dhabi Grand Prix?"
-        },
-        {
-          "source": "BVM Sports",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdV9SWXJ5amIyNndKUEJpMEpoRGpxM3hIZm1JendHcF80RE5oakl1S0tFdldVck5GZDV3TmdwbHBoZDQ0ZS1nWnBLNWctaUYxSzJ3NjZzbWcyVFFtZS1ZRlRVN2hrNVRFc0h6akFmTU01TFVjMnBvNjQ1YXhsNEg2R3BzczVxSzRjVHg3WXlQRHVhUzlIZF8tQXFqb0Q?oc=5",
-          "title": "How F1 drivers and strategists tackle the Abu Dhabi Grand Prix"
-        },
-        {
-          "source": "Federation Internationale de l'Automobile",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAxcjZjOFkyc2Y1SENFdU9nMHBnaHdaUUVPR3ctV2plelB1aFVYUHNpUzJfazVkc2FZX2pwZzhnN2VlS05CQms3bVQ3OXNqZDlUZjZyQVRPY08temxYOThoVEpHNTNRU1hEOGVtbkNR?oc=5",
-          "title": "F1 - 2026 Abu Dhabi Grand Prix Preview"
-        },
-        {
-          "source": "SRN News",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbUFpcW95NGZqQThLNDVWX2pfX0paMUtPQThpMHhuMmNfYVQtM2UtTm94RUY0MnJzZTNjYmlXOHN4QUItOFFEWmNoVnF5d2FxUHBtbjhNTU5XdmhsZkFxSmxQN2FoY2JoNFdocEdieWJwQ2poYmk1ME1lY05ydDQ2MFdncWlXUmpOZGRKeUtn?oc=5",
-          "title": "Motor racing-Formula One statistics for the Abu Dhabi Grand Prix"
-        },
-        {
-          "source": "The Straits Times – Sport",
-          "link": "https://www.straitstimes.com/sport/formula-one/formula-one-statistics-for-the-abu-dhabi-grand-prix",
-          "title": "Formula One statistics for the Abu Dhabi Grand Prix"
-        },
-        {
-          "source": "Clearwater Tribune",
-          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNU0hoVUYzVWE0LVdaM25iUXhhZFlhYUhXTzhIM0lyWkZSSDc5cTZNOFFxZmpYTE1rWThjeGw2cU9uZVBlcWQyRjdEV1Y5ZVFMUUg3Um9IZnh1M2ttNmR5QTFoVmcwZDlFVF9zZkdrVjA2TkZoZzB0bnhFVVZDMXlNa2xTMnBnZEE2eHJKZF9kQUU0XzdJaE0xaUxaTW1lSFc2NkFjdFRldUJ2cU1fNHhNOEkxLWlKMzZILTZYYm4tY0pIRDVLcXhTOFAxc0o1dnRNRjhKWnRHVVdjcUl2WUhDN3hIeVJnOFdMRjhmcmhHMVZ2YWt1LVdfX1pVZC0?oc=5",
-          "title": "Madhatter Grand Prix Race recap from the perspective of a non-racer volunteer"
-        }
-      ],
-      "first_seen": "2026-12-02T23:24:32+00:00"
-    },
-    "b44f54199b": {
-      "key": "b44f54199b",
-      "title": "北京短池游泳世锦赛：唐钱婷排名第一晋级女子100米蛙泳半决赛",
-      "summary": "北京短池游泳世锦赛：唐钱婷排名第一晋级女子100米蛙泳半决赛 手机新浪网",
-      "lang": "zh",
-      "sport": null,
-      "outlets": 15,
-      "growth": 0,
-      "heat": 33.51,
-      "published": "2026-12-02T17:12:26+00:00",
-      "latest": "2026-12-02T22:40:02+00:00",
-      "refs": [
-        {
-          "source": "手机新浪网",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5VN05jRUpHMVExV0Q0d1JsaVF1cGsyNzgyampSblMwcEhnTlBuWTRtTm5pdjl2c2lPTWtHTG9GYkltREUzSjFfSUJrMXF6Sk5MLWlPLUo0a1NwLXc3UVpDSmZJaElzdUhxdlpJUXNuMXM?oc=5",
-          "title": "北京短池游泳世锦赛：唐钱婷排名第一晋级女子100米蛙泳半决赛"
-        },
-        {
-          "source": "中国新闻网",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5CRFpqanh0TVlxQ0VXREtoZWZPdnhSTEx6UWh5WUlIUXFKRTFkY1FjWnc5dHpTLWRPUlJ2aXNid19OcjlMblRRazN1QW5GbzlfbkRyMTh0MFFpb1BxOXhaZ2tzTUI1WmZTTlJOVklyeEs?oc=5",
-          "title": "北京短池游泳世锦赛：唐钱婷排名第一晋级女子100米蛙泳半决赛"
-        },
-        {
-          "source": "Sohu",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaGFBS2NkektudThjeUtIVlhGbHhZRzVucUhQcThTNDl4bTdNVVhYQ21aakh0SElLRWdvMWNfSUpfTkxNdnlnVzFOQ21lQ0NVZzNXQTBMS3E3WFpQNjBhQWZaWTUzbkNrYXVmVTFiUmxTeTI3TUdDVHdYSzdPM1ZVNnZFbDlXTFB4?oc=5",
-          "title": "北京短池游泳世锦赛：唐钱婷排名第一晋级女子100米蛙泳半决赛"
-        },
-        {
-          "source": "中国新闻网 体育",
-          "link": "https://www.chinanews.com.cn/ty/2026/12-02/10741690.shtml",
-          "title": "短池游泳世锦赛混合泳接力中国队打破亚洲纪录"
-        },
-        {
-          "source": "新京报",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE01ajAtd2YxSjIyOWhPY0ZHZ0FxY29PdzVLNzYxVzVtUU5tUFNhZUJ6MDRDd3JGeURKYW9rZ2NiSTNtUWdRSUZESXA2NlBlelktZmpLbWlsdFdVcWE0OGlVS2JXb0M?oc=5",
-          "title": "短池游泳世锦赛混合泳接力中国队打破亚洲纪录"
-        },
-        {
-          "source": "京报网",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE01UXVkclcyWDdEeVpGM251YmU4N1duclZIUVNzaFVQU2ZUMVRuN3g1a3dKd19FWlNNWmxhSnVXS0NPU0VLTDVYeTVzLWpXZUVENkZYcFFQNkNkSHR1ZXc?oc=5",
-          "title": "短池游泳世锦赛混合泳接力中国队打破亚洲纪录"
-        },
-        {
-          "source": "上观新闻",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE01ZjVDU2czakZ0Z1BCdDdwaXhEUDMtU1drblB5eGprQWdITldGZ2wyTkdXQ0RzR3lTZjByanRELURWUU5aOEFrWGdMWW1SVHBDamZXbUJOUVUtaGJSSUE?oc=5",
-          "title": "短池游泳世锦赛｜打破100米蛙泳世界纪录，唐钱婷：这么久的努力没白费"
-        },
-        {
-          "source": "新蓝网",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5USGZ3RDVkaUpoUFpCRVNRVEZVWFhHRmZPdzQtUmRJSEs4WHAyNkZhMEdmbDczNTFvR0VFQWxndFZXdzdiTDVNdnhQdkcxbzQ?oc=5",
-          "title": "短池游泳世锦赛中国泳军连破纪录 后程看点拉满"
-        }
-      ],
-      "first_seen": "2026-12-02T23:24:32+00:00"
-    },
-    "04cbba80de": {
-      "key": "04cbba80de",
-      "title": "Легковес Пимблетт выразил готовность заменить Шару Буллета в бою с Адесаньей на турнире UFC",
-      "summary": "Легковес Пимблетт выразил готовность заменить Шару Буллета в бою с Адесаньей на турнире UFC Матч ТВ",
-      "lang": "ru",
-      "sport": "combat",
-      "outlets": 14,
-      "growth": 0,
-      "heat": 32.52,
-      "published": "2026-12-02T21:59:41+00:00",
-      "latest": "2026-12-02T22:59:38+00:00",
-      "refs": [
-        {
-          "source": "Матч ТВ",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNY3hlLXZBZTJORlFTdWVLdk9KVTRUSTBuZ2lQaDc0VHFNMjczTXNaQ3FoWW5QZjhDRjkxRGhzbjQ2RE1mRXV2cl8xOVpXenZIcHR3RmUzeTdGeG9fWDFlWTFmeW1oRnhJb1QwUmZ1dnY0MXpna25Qb19JX1YyaE1ReHc3M0NzbGViWXp2YlN0d3hscmdxdFRtZzlrOHptYkROZHNBS0dsSnJDQXVsWV91SlhRQzVlM091UXY3cUwzNmo4UzdGaFdmQkhuRnhDNURNNHBlSC1GUmxtVV9qbXc?oc=5",
-          "title": "Легковес Пимблетт выразил готовность заменить Шару Буллета в бою с Адесаньей на турнире UFC"
-        },
-        {
-          "source": "Спорт-Экспресс",
-          "link": "https://www.sport-express.ru/martial/mma/ufc/news/tass-kopylov-zamenit-sharu-bulleta-v-boyu-s-adesaney-na-turnire-ufc-v-saudovskoy-aravii-2481666/",
-          "title": "ТАСС: Копылов заменит Шару Буллета в бою с Адесаньей на турнире UFC в Саудовской Аравии"
+          "source": "Forbes.ru",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdWpiUkNyX2pNblNIM0Ztc1ZLWTA4UEVVVUNVSnZtZkRTcm8waWVKUWNZTHpTZVgyNkw1X3p4WDhSNURaVTFnNGJqWHVfLW9BVjhsWXJwWng2TzVwN1JRVEdhNHBWLWhmU0lEdU5zVE11TXFTb1JlRDJaSWlWYlYweW14ZmdJa3BRWThmM3lPRGdCWnlKOU9pMm16d1YzOVFKUmNEd3VSdnRRVlVOZDZxTg?oc=5",
+          "title": "Мирра Андреева вошла в топ-10 самых высокооплачиваемых спортсменок 2026 года"
         },
         {
           "source": "sport-express.net",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZnVpb2FTMWFTMHNpenVhLVRXMmdfeVR1bmgtdldOamJDVXZjWnJkWUVOcmdGUnNqeW9tS0NSU3R6ZzV2VWhjOW9VaTBrOFNSZTlkX3lmMklIZkF3RTR3UFU1OWZaNE42d21KSTkzR1lmcUlic1F6WDJnN1psUEhiV3hZZ2VzanFDMzFJeWFIb2liQjhBUDV1ZjNrQ3UteGRVWWQ2XzB0VFJRLWZPWllzYlQ4bW85ZHhzQ1BjLVNDM0drUkdCejR4M1ByaGxNVHFJaFlCZmtrekVFRDNSRjg4MA?oc=5",
-          "title": "ТАСС: Копылов заменит Шару Буллета в бою с Адесаньей на турнире UFC в Саудовской Аравии"
+          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOVUZBRnp1OGxXZkZMQjdoTzlnYmRmMTNoR3B6VDNtcEV5dU51WXdQUE5TdW5PbjNDVzcxZmdEQ2VyeVR1QkpEV1djbG5MSHoxNE1FajE0WHBCdTlYdDVfeGhYWHVpXzlXRzJ6dzQ3bi1zTTlMTURwSi1kRXB5bHN4N0hRTlNpODZ5VTloejRBRmZBc2x0MFBURHl5anlJWFpGX25idUJXMGdHZDJZRGlfd2tkOEdRT0Rrb0EtcWZjcjdsYWJDcHNTM081ODh1T0N3aWRNQllhTXU0d01rQmlUSnF2elgyVHFnWGtJdjRndEZYcXc0c3J6Yy1Xcw?oc=5",
+          "title": "Мирра Андреева вошла в топ-10 самых высокооплачиваемых спортсменок 2026 года по версии Sportico"
         },
         {
-          "source": "Советский спорт",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaV9uNktEc0lUSTJlcmkzWWdlWkQ3dXl2WUxramgzRGdZSHpSTDRGNkx1Zl9va2c3ZWp3UW1xcXRrLURZb0M4dlQyTm5iR3JkUDdjYnZod3VFR1N5SGIyTnliNFk1NjRFVHZJT0lfbW96aGlDRWlhMnZyVFo3Q1RzN2JaMW1Gdy1hYnRidW1Wbw?oc=5",
-          "title": "Копылов готов заменить Шару Буллета в бою с Адесаньей"
-        },
-        {
-          "source": "vRINGe.com",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNEhRWWRiODJjTlVFYzlWcEdfSXBTRGlydHFlRHk0REpqeVBVYkV1RWxVUnlWOXRiQWhhWmFUbkhyY01DbTNTOVBkUVVPeUt1Umh0SFBlTGY3OHZzdURNdTB0M1l1ZXpnMEdqd2NTUnU0WlNxZXBGdUdSd21rNXoxV20wWHg?oc=5",
-          "title": "Бой Адесаньи и Шары Буллета 5 декабря может сорваться — СМИ"
-        },
-        {
-          "source": "Allboxing",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcWlrWFhxbnZlTC1MY3hTWkZRNnM0UlRUVHhBaHV3RXY4dVloYVBxeWk5ekpxOHhGcGdTdm44c3ZpWmZqZEFDZmdFYS1UVDFuRUUzMEM0TmQzSGZOZlBnVEFCWVVSZ3NERjBfVWZoWEtFUTA3S0t3Yk1oNUk5RzJiNkJYNGxWV1lIcEZZTVRCSlRDa29VdXVBWndRNGw2Q1dm?oc=5",
-          "title": "Источник: Бой Шара Буллет — Исраэль Адесанья может сорваться"
-        },
-        {
-          "source": "FightTime",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPanpNODNTVzZpVnBYVm1WRTQ5eGFXQlRpNDMxR0dlVVp2a2NMaXdqR2w3T1psd3VYMDZyNGctbFBGLVRqWTJScmNoMmtKSVl1bV9RTVNINXo3V2l6aEVDYUZ1OWFZMGw2eERwTFlVYlpMQVhFWXJEVGl6MjBIZU1WMGdwNWhoQTRkNVNDOHBlaV9JOGw5YzlFRlBNaWp3LXM?oc=5",
-          "title": "Бой Исраэля Адесаньи и Шары Буллета может быть отменён"
-        },
-        {
-          "source": "Sportarena.kz",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSmphQXFfTDAtblhOUUNCVWdRZW4wTmJfeVM2LTlSQmdxNktjME1SWVBYZnNvdVQwSE00S1MzcE1NbEpvRzZGWGIzbXhremFGTDZnZjlHQTFaWWtuWjREdVpxR3p0dGh0bldqUHpwaGRReDk4UnQxSHZjZmV2bHhycmJnVXZfbFFscFhFd2t3Y2ptWGpMOFpDOERIUzVaUXljMVpUMnF30gGrAUFVX3lxTE55VmZKbFkyYzZNdG0wZkgzTjBraUl0cEU4Y0wtdlVITm9pbng1V1BrQl8wLTQ0THNPeTZyM2w4b3lQendzak9STm4zRi1hTDNiQjVuN0RrQ1VsWl9iU2RKS1kwLXJpVGZMNmJEUVNuZWtFNEZJRkhHZnFvRmlqY0Frd3RyYWlvN0VYM2FxQlAzYjczZ2hRUEUxZ0FpU2JDeFhuRWprd292ZmlZMA?oc=5",
-          "title": "Бой между Адесаньей и Шарой Буллетом в UFC может сорваться"
+          "source": "Спорт-Экспресс",
+          "link": "https://www.sport-express.ru/tennis/wta/news/mirra-andreeva-voshla-v-top-10-samyh-vysokooplachivaemyh-sportsmenok-2026-goda-po-versii-sportico-polnyy-reyting-2482051/",
+          "title": "Мирра Андреева вошла в топ-10 самых высокооплачиваемых спортсменок 2026 года по версии Sportico"
         }
       ],
-      "first_seen": "2026-12-02T23:24:32+00:00"
-    },
-    "55f90161db": {
-      "key": "55f90161db",
-      "title": "Yaroslav Amosov ‘surprised’ by Ian Machado Garry booking, but not buying UFC punishing recent title challenger",
-      "summary": "Yaroslav Amosov ‘surprised’ by Ian Machado Garry booking, but not buying UFC punishing recent title challenger Yahoo Sports",
-      "lang": "en",
-      "sport": "combat",
-      "outlets": 8,
-      "growth": 0,
-      "heat": 17.64,
-      "kun_khmer": false,
-      "needs_source": false,
-      "published": "2026-12-02T14:00:00+00:00",
-      "refs": [
-        {
-          "source": "Yahoo Sports",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQm1lMzJaZ0xrRTVOeE1JSEM2TmR4d3BUTFJKdEdFN2xwZ051TlY3U25jSW1ja3FqLTdqeHJZT0VtWFRSRkViQ2NmRFhJcVJoQ1h6Z1JaSTZmSDRvaUtNZUlIYS1nRzM5bzZfOW0xZEpHNVlYQ0NiYTNIVnNGMktael9jN0lIZTJyWWhnVjNBaTVTVFFf?oc=5",
-          "title": "Yaroslav Amosov ‘surprised’ by Ian Machado Garry booking, but not buying UFC punishing recent title challenger"
-        },
-        {
-          "source": "MMA Fighting",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQekJfa3VnN2RGTzdRRUpMMWExYll6em9OdWFqWmZzWnp3c1ZNNXoxX2NXa2htSnB5Zm9zZG5OcGdpdjZkMi1pa0laRmxCb2pTU0FSTmUxZUFfcFNMZE8xMnc3clQ2VzNSaFN6LTAzS19VRUpPWHBXcWRPQWlla3VldHJMT3JydzNTOVlCZHppQkdTLUV2czB3NnZnOXE1dTFPWVE5dFNZYS1aTGtETVNHTENfbk5qV0hXUWp5d1BtNmJoZkc5QzBYeEFkSFRkVUlEd3gxZ0pOQzhOTi01YWlv?oc=5",
-          "title": "Yaroslav Amosov ‘surprised’ by Ian Machado Garry booking, but not buying UFC punishing recent title challenger"
-        },
-        {
-          "source": "MMA Fighting – latest",
-          "link": "https://www.mmafighting.com/ufc/524124/yaroslav-amosov-surprised-by-ian-machado-garry-booking-but-not-buying-ufc-punishing-recent-title-challenger",
-          "title": "Yaroslav Amosov ‘surprised’ by Ian Machado Garry booking, but not buying UFC punishing recent title challenger"
-        },
-        {
-          "source": "Yahoo Sports – MMA",
-          "link": "https://sports.yahoo.com/mma/articles/yaroslav-amosov-surprised-ian-machado-140000031.html",
-          "title": "Yaroslav Amosov ‘surprised’ by Ian Machado Garry booking, but not buying UFC punishing recent title challenger"
-        },
-        {
-          "source": "Sherdog",
-          "link": "https://www.sherdog.com/news/news/A-lot-of-padding-Ian-Garry-takes-aim-at-Yaroslav-Amosovs-record-203817",
-          "title": "‘A lot of padding’: Ian Garry takes aim at Yaroslav Amosov’s record"
-        },
-        {
-          "source": "MMA Junkie",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOX2M1elMyWEJjaW5DRzhsaTF4NlcwUF9TSW5fX2RscGlyOEhGNWJrMDZBQ09BM2VDeWZhdUVxMUsxWVdSTjVFRHRDRjc2cEY0clBlMWtFYVBxRkRLV2xnM24yN3pLNDFUSmZmNTVZdzdzVnpyZzhIVV96RmlmbWlJUkVzX3BjdW9Ldmh4UkVCSXFET3c2dFNId2NtSVhkTjBMc0trS2RIYW5WYWdmOGU5V1RpMC1HbzdaRWNxbG1KVkdsdzUwX2RvLVdzalpoZ2tHa01ZUmhpUQ?oc=5",
-          "title": "Ex-Bellator champion Yaroslav Amosov admits he expected ranked opponent in UFC debut"
-        },
-        {
-          "source": "MMA Sucka",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaWtJd0NGZHRjbVBabm13Ums0OUUxQ3ktc0pzZUl6SG1MY0NBWGJMRmxxOGhwekJmOWFaUXdBdXAyeFlWMGFDMHdqVXFfQU9kSDFMWU5YNkk4WVBQMEJyUktsSUdHUlY3OVB4cmVXbEJiSHpQV25nYjhxVHlIMG5jdXAyZkhoWmowRU9kVGhiQmVHTi1udVBXM21NSXlfUzN6NHdSWXpPa2lZT2VpSmZhS3ljRHJWSnZhTlpuWS1zVm1FNW1NY3c?oc=5",
-          "title": "Yaroslav Amosov responds to narrative of Ian Machado Garry being punished with UFC Saudi Arabia bout"
-        },
-        {
-          "source": "UFC.com",
-          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9hNXJ3VmstRXJ4T1prazdMdGhqRlAzQUJFczZiZEM5TGJMZE1QUGlXamlqVGFiYTZ1RTJ4XzROWGhkT1AyYnpR?oc=5",
-          "title": "Yaroslav Amosov: 'To Be The Best, You Must Have UFC Belt' | UFC Saudi Arabia"
-        }
-      ],
-      "first_seen": "2026-12-02T23:24:32+00:00"
-    },
-    "dcfb7bbf4c": {
-      "key": "dcfb7bbf4c",
-      "title": "Mairon Santos out to prove Dana White wrong at UFC Saudi Arabia",
-      "summary": "Mairon Santos out to prove Dana White wrong at UFC Saudi Arabia Yahoo Sports",
-      "lang": "en",
-      "sport": "combat",
-      "outlets": 6,
-      "growth": 0,
-      "heat": 15.2,
-      "kun_khmer": false,
-      "needs_source": false,
-      "published": "2026-12-02T19:00:00+00:00",
-      "refs": [
-        {
-          "source": "Yahoo Sports",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQWRPRFRPNzBVLWl3V2t6aDEtVkkycC1XTlZPT1gwSEdOclZIYS1WMGFZbVNodmZ5WWRQdHE5NXNLQVl4MWlIdXphMkFVaDdNZWY4cGVUT1hDLW1kaExXRUhQRHA3bkM2M3NPWC1MTTFLclhKUGFvWEVEVzJnNEYxbEd3b0lVZWViOUw4?oc=5",
-          "title": "Mairon Santos out to prove Dana White wrong at UFC Saudi Arabia"
-        },
-        {
-          "source": "MMA Fighting",
-          "link": "https://www.mmafighting.com/ufc/523992/mairon-santos-out-to-prove-dana-white-wrong-at-ufc-saudi-arabia",
-          "title": "Mairon Santos out to prove Dana White wrong at UFC Saudi Arabia"
-        },
-        {
-          "source": "Yahoo Sports – MMA",
-          "link": "https://sports.yahoo.com/mma/articles/mairon-santos-prove-dana-white-190000054.html",
-          "title": "Mairon Santos out to prove Dana White wrong at UFC Saudi Arabia"
-        },
-        {
-          "source": "MMA Junkie",
-          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNbUFRNFM5REpIQ1plSnd1azcyYnpZMkpwdHlOUTFjaVZIamFmNm1sbmZsYmNia3pMdkthd0tLMUFxTmZCYTN2NEdGWHJnUVRLX01IS2t0X3B5SjhHWUY5M1YxUTZZVEozbUJPenBSWlJlV1c0TVRQZzRldlRoSVd1MEQyYkZyQ1VqeHB1QjgwNkVab0hNZGVQVlExN0lEOEdQaVhIZUpFSldpemNmWF9jSEVZM2kzUDhsZUVJdEhVTXFrMlp0VWVXVlhha2dpU1M4QXkwbEstZUhGZDljeThzRl9kbWFNaW9sSXhkWHpPNG50dkE0ZjJrbWh3?oc=5",
-          "title": "Ian Machado Garry on Dana White's criticism: 'Why speak negatively about your fighters?'"
-        },
-        {
-          "source": "UFC.com",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQY0lzQUJUNmlWU2E2dGduNWhPdTk1Y19rQ0JGWWxaSW1uelduaERpNTJsdGpPTzRObDFxVHNkN2hySTc1ZE1kX19UVlFzQnZWYXB6Z2NPcUttblRWVHR2SW1Yd3VGV3hsQjlGRXppUUtDOWVzTzJGdmVGWFpJN3Z0X1VodWJ1cTI2UXU2dDRFdw?oc=5",
-          "title": "Mairon Santos Wants All The Tough Challenges"
-        },
-        {
-          "source": "Sherdog",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMmVGU2NDWm5Zb2pSWThIa2tUU19ZWlFKMHRKU2Y3Y1M3OU1nM0pMYUJwUzU5SG0xbHBXcXY4XzhTX0dZVXlla3FPVDZMU01iWXo0Uzl5bkxqek50SnZwMFBJUUlQMzVaTXoyemxqdF9vV3NYTTdxRDNwTGtXeXQ0c2VvVHpNNmlqR24zMUVSUUlRQ2E0ZFgtT0F5MnBCQ0pVdDg3N2M5TdIBrAFBVV95cUxQUkxiRDFNTE9WX3UxMGhZbXFzLWVsWkJyeFo4LTVveXFyQW1pXzFkV3BjRjFBMHFuLUozVWlNbXlYampSNHZGNjVwNDIzQTJ1LXNGMEN2TDNzVWRYTnRtOTJrX2NfNHQtNFhpd3BuUmsxT2gtbEl6aUtVZFNtb1VXT0xtZExTM1NsU3d4dmdQMHJTZzRidm16QThyWnM0UHFjUEp6aVExUlZtLTdn?oc=5",
-          "title": "UPDATED Andrei Arlovski slams BKFC over unpaid purse, praises Dana White"
-        }
-      ],
-      "first_seen": "2026-12-02T23:24:32+00:00"
-    },
-    "891c594f8a": {
-      "key": "891c594f8a",
-      "title": "Japanese MMA Fighter Sho Sekihara Dies After Injuries at RIZIN 55",
-      "summary": "Japanese MMA Fighter Sho Sekihara Dies After Injuries at RIZIN 55 ColombiaOne.com",
-      "lang": "en",
-      "sport": "combat",
-      "outlets": 5,
-      "growth": 0,
-      "heat": 13.81,
-      "kun_khmer": false,
-      "needs_source": false,
-      "published": "2026-12-02T22:00:00+00:00",
-      "refs": [
-        {
-          "source": "ColombiaOne.com",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeXVMcGlSUEVVUVlsUTFac2twZk5yYmpienJsTkM0QU5Dc3dVTFpCWE1na3FkSlV0WC1jb1pIeGlFelpDaGpOaWVtZC1qX0JXSVZsZWxjVVZzOHJPZHdqVnB2MmliUF8xTU42OUc1clBXeXV6MlpWMFdZaXJmU2ZEX0VuRkQ5TlBoWkQ3d3FaOVpJSW9uaVJvLW9DYw?oc=5",
-          "title": "Japanese MMA Fighter Sho Sekihara Dies After Injuries at RIZIN 55"
-        },
-        {
-          "source": "Sherdog",
-          "link": "https://www.sherdog.com/news/news/Sho-Sekihara-dies-from-injuries-sustained-in-bout-at-Rizin-55-203809",
-          "title": "Sho Sekihara dies from injuries sustained in bout at Rizin 55"
-        },
-        {
-          "source": "Yahoo Sports",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQ21PUTVsbHBERDBJbTJoQTI1Y1lKRWoyOWlCLW1ZUjJuTG5sdC1pa2t1dTI5TURTNzg3NEd0S3dOdEV6NEJrcUJWZ1drNG5DemU2TmUwX2ZwZ3hQOWpEbWFGSlJ5bnRZeUpOMTJzNklTR2NmcnV4Zkc5dzBBQ2hqcUNmNm5LZEFZQTRnTTZDMnRkT3dJWnJHWl81Y0JUSlRmRUNKSW55TnNWVVBCc1lHYW9zZURRN2hKUzZNblJZYko0ZEE1R2QtT0hBOTBqQkdidVJRbzdn?oc=5",
-          "title": "RIZIN fighter Sho Sekihara dies at 33 due to fight-related injuries after slam knockout"
-        },
-        {
-          "source": "Yahoo Sports – MMA",
-          "link": "https://sports.yahoo.com/mma/article/rizin-fighter-sho-sekihara-dies-at-33-due-to-fight-related-injuries-after-slam-knockout-180241095.html",
-          "title": "RIZIN fighter Sho Sekihara dies at 33 due to fight-related injuries after slam knockout"
-        },
-        {
-          "source": "MMA Fighting",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVHhJVWoyQkNHdXV5NEFNcjRWU2JzWDNYeVkxU0doUERCQlptT19mVnBwU1hqUGFJcTZWYnliakJ4SXU3dFh1YjRyakJ6ckdibmc0TlJqc19HWUxwMlROVFRjTldoRzBzQUwzTTFqanFTTjJBcnRRY1lIR1g1blV3T0ZVa0h1TENWaFY4YTUwNFh1cXhvQW44ajN5U0F6a0lWOUNSc3pLb09XODVMQTNIbzU1NGp2Zw?oc=5",
-          "title": "Sho Sekihara dies from injuries suffered in slam knockout loss at RIZIN 55"
-        }
-      ],
-      "first_seen": "2026-12-02T23:24:32+00:00"
-    },
+      "first_seen": "2026-12-04T09:43:12+00:00"
+    }
+  ],
+  "known": {
     "3b2030c7d6": {
       "key": "3b2030c7d6",
       "title": "Fury vs Joshua Official Fight Card",
@@ -3040,31 +2732,55 @@
     },
     "5f4352075c": {
       "key": "5f4352075c",
-      "title": "Israel Adesanya’s opponent makes weight on 3 days’ notice to rescue UFC Saudi Arabia main event",
-      "summary": "Israel Adesanya’s opponent makes weight on 3 days’ notice to rescue UFC Saudi Arabia main event Yahoo Sports",
+      "title": "UFC Saudi Arabia weigh-in results: Israel Adesanya sets return",
+      "summary": "UFC Saudi Arabia weigh-in results: Israel Adesanya sets return Sherdog",
       "lang": "en",
       "sport": "combat",
-      "outlets": 3,
+      "outlets": 19,
       "growth": 0,
-      "heat": 9.23,
-      "kun_khmer": false,
-      "needs_source": false,
-      "published": "2026-12-04T12:57:35+00:00",
+      "heat": 43.73,
+      "published": "2026-12-04T16:52:30+00:00",
+      "latest": "2026-12-04T17:18:39+00:00",
       "refs": [
         {
-          "source": "Yahoo Sports",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMnd4MDlZQ0R0eDA4R2k0SFl1SVJYQ2ViR25ISWsyMm5sY0lkUF9IbHd5Q01uNUdtMkk5aWxxMGVZbXhRanNfR3ZPamU2OTRYUnNBeURVN3dqQlB4VHg1bUx2LU9YeG44M2JwaGxxdjBrUFZSY0VWdHhvVC1iaXRHdjNRMS12X0I4Q0dfZ043VDdQdHBB?oc=5",
-          "title": "Israel Adesanya’s opponent makes weight on 3 days’ notice to rescue UFC Saudi Arabia main event"
+          "source": "Sherdog",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQXJNWUd4TGNXa203TjJTbEJneDNCTEJsVTVYcXk3SzFzb2x6dldLOXFkTmhWcndMc1I1TVc5LTVyM0ZzXzVIQjRyQnc0RHN0ZmpqT2Z2OHhCUDU5WmRGUnpTSl9zVW9Jc0FCWGJfZENjY1hlVlozSjBDVUJDcGZCSTMxTnBsd2xtVHd2c2tBSjRMc2dsa0QxaHNsLU9GQ1BxY3Bv0gGoAUFVX3lxTE8yNXdURlpEQ1NpN0VTSUF1WURrNVpBbFQ3M2txS0hwVDA0S3N0NHFJSXBhM1FZdmNEOExPVDhOSUpiM1Y0SFltQnJIT2FzWW9QVXZPUHcya0UyMmhSazJ5ekp4OHQ1dU45cTFwUWRZSGVFRnQwU2w4QnBpbFVvQ0VWUFhfMGQ1bGh3aUNIQnh4eGE2U0JyZjdObGNEbWZpQ2JpbmNqOUN4Rw?oc=5",
+          "title": "UFC Saudi Arabia weigh-in results: Israel Adesanya sets return"
         },
         {
-          "source": "Yahoo Sports – MMA",
-          "link": "https://sports.yahoo.com/mma/articles/israel-adesanya-opponent-makes-weight-125735153.html",
-          "title": "Israel Adesanya’s opponent makes weight on 3 days’ notice to rescue UFC Saudi Arabia main event"
+          "source": "UFC.com",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9hTXNxMnoxQno1YzlqMkNuOUdIenhDb2ZiSDh1X2xRWkppUEFCOERnUGU3VHFnMzNsblBWeGVzeGtGU2lCWnN3UGdGM05UZnRNLUhNTXhHN2NaRldtY0lGT2xzQy1mcHhnUUE?oc=5",
+          "title": "Adesanya"
         },
         {
           "source": "MMA Fighting",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOaFJoMlgxNmhCVVdMY1JmUTJ4WTBJM3hiOUptRF9OdGhyU0NhMEVKY21YQlBzVy05UzBPSDQzMTkyWWFkY0R5eTdmVW5qazliUHByN1NvLW1CNlFYQ2JiWEZTeC10SzFIVXBfRkFicmlMWGs0dXdvVU9oUHNURUxVTkU1LXVnR3dCRnlySHZwSXdaaWNjTlZldXRxNEV6SHMwc1oyRDFGdWx4UVZvaV9NTXNJX09wUWdaSjB0eHRJakw2OUdDNlhmZHpnay1oTHJvc3Uzbg?oc=5",
-          "title": "Shara Bullet out of UFC Saudia Arabia main event, Israel Adesanya faces replacement on 3 days’ notice"
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNOWR4dmV1c0MycUxQaERYSTQxVlYydHF5TzNzUkRZSU9BS0V3VGI4Q1RDQkV2TXB0UkY1TjIxWkxUTzFtU0kxaV9uNFQzZTNvWWZXcUFqblRYNGp5bkVuRzF2Q19QUXRVaXQ1OHRqN2JobzZhZ0o4X2I3Q3BVRVpnamYza2N0bi10Ymg4YXA3V2hPUjZMQUI2REVYalZ1Q3pwa0xYSnl0b1l1cEZsZ3dhOXMwdGM3cWVGc1RTT19mWVdldjVOWXk4TnRDSFBzYXZQTmdSSjVNaFpTdw?oc=5",
+          "title": "UFC Saudi Arabia weigh-in results: Roman Kopylov makes weight for last-minute fight with Israel Adesanya"
+        },
+        {
+          "source": "MMA Fighting – latest",
+          "link": "https://www.mmafighting.com/ufc/524467/ufc-saudi-arabia-weigh-in-results-roman-kopylov-makes-weight-for-last-minute-fight-with-israel-adesanya",
+          "title": "UFC Saudi Arabia weigh-in results: Roman Kopylov makes weight for last-minute fight with Israel Adesanya"
+        },
+        {
+          "source": "Yahoo Sports – MMA",
+          "link": "https://sports.yahoo.com/mma/articles/ufc-saudi-arabia-weigh-results-123703337.html",
+          "title": "UFC Saudi Arabia weigh-in results: Israel Adesanya sets return"
+        },
+        {
+          "source": "Yahoo Sports",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQLU1YdnpSSjJ4SWpMb0owUWIzaTJiczk0cjZCR1JVd2tvQ0VRRkVTOXd3Q1FWTDVDbXZXWmRSaW40aHVLcnlwa3lrU3VvcUY5ak5kNjVwWmZGRjZQaklaUjV0VWlmb3NwQjdCWnlidmIxb0o4RkZiVWhPM2plRzVvRmRYUmE3QXUx?oc=5",
+          "title": "UFC Saudi Arabia weigh-ins: Israel Adesanya vs. Roman Kopylov"
+        },
+        {
+          "source": "MMA Mania",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcVlabFRUYjd4cS1ueUcxOGc0XzUzc09zX0Z2dDRMUWFXT3pYMkRCRHExYk54OW9YZm5YRXBNX3I4QTRHRTF3VVhuUUhoUk4wamU3R3B6dlVqOVVtUndPMnJPS09TY0d3TnpXVGwxb2xnTFlUR2hqdGFTOENEX1RIUlB6WEI3Z0V3QjFUMS15cDlmZEdRVWdFdHFpZWtIN3VGTlhteEROcXo0WEN1QWlwbU5mYkFYUQ?oc=5",
+          "title": "Live: UFC Saudi Arabia early weigh-in results | Adesanya vs. Kopylov"
+        },
+        {
+          "source": "Cageside Press",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdzRRc2JiYjNvWWRjMVJnSnJCeno4T0ZGeWlYX0NDRmJjTmhoNnd6ZTAwVllqLU4yUUVlOXphQkRKMUpDemdpcFAwblFRZHFPV1RFMzVWN0JfbEgxUExMVXBTNXl1UTlSbFd4YzFpRU9pS2xBcDE1ZkR2QnVVTVkxeFZad0MxZGVIdlBpWV9TNmVDZHRBbnc?oc=5",
+          "title": "UFC Saudi Arabia: Adesanya vs. Kopylov Weigh-In Results"
         }
       ],
       "first_seen": "2026-12-04T05:43:36+00:00"
@@ -3263,11 +2979,11 @@
       "summary": "Мирра Андреева вошла в топ-10 самых высокооплачиваемых спортсменок 2026 года Sport5.by",
       "lang": "ru",
       "sport": "tennis",
-      "outlets": 15,
-      "growth": -2,
-      "heat": 37.76,
+      "outlets": 11,
+      "growth": -4,
+      "heat": 27.15,
       "published": "2026-12-04T07:19:02+00:00",
-      "latest": "2026-12-04T13:52:49+00:00",
+      "latest": "2026-12-04T14:29:16+00:00",
       "refs": [
         {
           "source": "Sport5.by",
@@ -3290,24 +3006,24 @@
           "title": "Мирра Андреева вошла в десятку самых высокооплачиваемых спортсменок мира"
         },
         {
-          "source": "Sport.ru",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOc3RvckxfeGxpWWFKbHVJVmltSmkwMi1qZkNNbmZsT1pFTTN2Y0tsQVBZNjZEYVJScnlSMHRBdm53TTZKbjZiTEgwRk02SWI1TlBMaFZqQ21ia2pTNHBacjh6Q2pqcnlVaFVsN1AtR2R5bDVRUW42Yks5V3ZCWkhScWJQeEE4TktWRlhMVWF0SGRhODBjd0Npajc4X2QxNjVhZEMwZXlkQzlTb0VYczB4UUZ2dmZEdw?oc=5",
-          "title": "Андреева вошла в топ-10 самых высокооплачиваемых спортсменок 2026 года"
-        },
-        {
-          "source": "Советский спорт",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUzdrRDVSTms1SmtIZldSTUFRLUlyZU9HaXF3X1d3MHkxRC02VlZ2R0FCODNWUUQwMEUyNExzQ2ZWUFhuUFZzMkJWMnBzc210SFNDMmkxZlN1ZWxRWTVUNGMyT3poaHdPd3F0M3JnUXozMkxWZ1VZQ0RObFl1WkE3OHp6T2dtS3NLelFCQUZ0akltdjE0UTcwc3NZYmJXWlFwdU5oU1JnQmNzUzBEQ2ZsWWFzck5sVEtrYl9mQU5R?oc=5",
-          "title": "Российская теннисистка Мирра Андреева – в топ‑10 самых высокооплачиваемых спортсменок"
-        },
-        {
-          "source": "Newsroom24",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4teXV2UC1OVU5tX3ZEQ25LeXlUbU5zWjYtZHNPRTZLZ2hoanMyRWdOZnNSa21VUlMxcTNKMm5URWpnRnplV19QdTVJTUVQTDBIZjFBb0FlXzJHWjZoNlptMGdhS3E?oc=5",
-          "title": "Мирра Андреева вошла в десятку самых высокооплачиваемых спортсменок 2026 года"
-        },
-        {
           "source": "Sportbox",
           "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUlR4a1gtYy1ZdGk1b0xqV2E3NFZvREE0cWQ0b0s3M1hTTHMwQ2pGNGhKLWZRU0pnanpfeUdtMHFhYW9kdTg1NVh4XzBGVjdNRnl6OUJiNDNSeHpSSHFiTjZNRnc1cnpwXzZhUmtWbjZWamdibldYaXVRZlZYVE9FTmxvNER3bzc3cEpjTDhZalNjWXJBMVFONXpYSGNrU0VIUmJ0X2lodzd5RDRUQTNhY2NON2dCTXdacUp0UGxmcnduNnlubTVhOUZLOUU4Q213ZVpURG1OSTM?oc=5",
           "title": "Мирра Андреева вошла в топ‑10 самых высокооплачиваемых спортсменок 2026 года"
+        },
+        {
+          "source": "Forbes.ru",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdWpiUkNyX2pNblNIM0Ztc1ZLWTA4UEVVVUNVSnZtZkRTcm8waWVKUWNZTHpTZVgyNkw1X3p4WDhSNURaVTFnNGJqWHVfLW9BVjhsWXJwWng2TzVwN1JRVEdhNHBWLWhmU0lEdU5zVE11TXFTb1JlRDJaSWlWYlYweW14ZmdJa3BRWThmM3lPRGdCWnlKOU9pMm16d1YzOVFKUmNEd3VSdnRRVlVOZDZxTg?oc=5",
+          "title": "Мирра Андреева вошла в топ-10 самых высокооплачиваемых спортсменок 2026 года"
+        },
+        {
+          "source": "sport-express.net",
+          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOVUZBRnp1OGxXZkZMQjdoTzlnYmRmMTNoR3B6VDNtcEV5dU51WXdQUE5TdW5PbjNDVzcxZmdEQ2VyeVR1QkpEV1djbG5MSHoxNE1FajE0WHBCdTlYdDVfeGhYWHVpXzlXRzJ6dzQ3bi1zTTlMTURwSi1kRXB5bHN4N0hRTlNpODZ5VTloejRBRmZBc2x0MFBURHl5anlJWFpGX25idUJXMGdHZDJZRGlfd2tkOEdRT0Rrb0EtcWZjcjdsYWJDcHNTM081ODh1T0N3aWRNQllhTXU0d01rQmlUSnF2elgyVHFnWGtJdjRndEZYcXc0c3J6Yy1Xcw?oc=5",
+          "title": "Мирра Андреева вошла в топ-10 самых высокооплачиваемых спортсменок 2026 года по версии Sportico"
+        },
+        {
+          "source": "Спорт-Экспресс",
+          "link": "https://www.sport-express.ru/tennis/wta/news/mirra-andreeva-voshla-v-top-10-samyh-vysokooplachivaemyh-sportsmenok-2026-goda-po-versii-sportico-polnyy-reyting-2482051/",
+          "title": "Мирра Андреева вошла в топ-10 самых высокооплачиваемых спортсменок 2026 года по версии Sportico"
         }
       ],
       "first_seen": "2026-12-04T09:43:12+00:00"
@@ -3721,16 +3437,21 @@
       "summary": "Table Tennis Star Shin Yu-bin's Donations Help Young Players Compete Abroad 매일경제",
       "lang": "en",
       "sport": "olympic",
-      "outlets": 11,
+      "outlets": 14,
       "growth": 0,
-      "heat": 25.43,
+      "heat": 30.82,
       "published": "2026-12-04T09:52:29+00:00",
-      "latest": "2026-12-04T11:31:06+00:00",
+      "latest": "2026-12-04T12:12:14+00:00",
       "refs": [
         {
           "source": "매일경제",
           "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9YWm5WQV9WbEJfSWpkMjVwcXNDc3RYNHZacTdQX2duc3E5eF9qTkZ5NlpiY3lST2IxSzRlQndxQUxUbElFZmJnaXFDYTFNQzZ0?oc=5",
           "title": "Table Tennis Star Shin Yu-bin's Donations Help Young Players Compete Abroad"
+        },
+        {
+          "source": "Chosunbiz",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMEh6XzBXRUplSU9rWEFvSVhyeU9iYlZsRnFLVUJlc1U4S01QaHJaMm9vcUY0MVNYZC1FSnB2NzNqUnBFWkVuSzg3dmJyZjVfTUJjQVJoa0hUWFMyQlo1dVFnRVE2NzRkWGQ2amtvYzYzS1AxbndtNWdxNnZWdWl3aktlRTFzTlEwVFVwMlRjY3QxenfSAZMBQVVfeXFMTTBIel8wV0VKZUlPa1hBb0lYcnlPYmJWbEZxS1VCZXNVOEtNUGhyWjJvb3FGNDFTWGQtRUpwdjczalJwRVpFbks4N3ZicmY1X01CY0FSaGtIVFhTMkJaNXVRZ0VRNjc0ZFhkNmprb2M2M0tQMW53bTVncTZ2VnVpd2pLZUUxc05RMFRVcDJUY2N0MXp3?oc=5",
+          "title": "Shin Yu-bin’s donations help young Korean players compete internationally"
         },
         {
           "source": "조선일보",
@@ -3743,14 +3464,14 @@
           "title": "South Korea eyes 2028 Asian Table Tennis Championships after North Korea loses hosting rights"
         },
         {
-          "source": "Chosunbiz",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE10ZlBJM1BpV19LU2hhQUxlWkFVRklHTTJ3TUVFTWNQV2hjRXZRZlI5ZktUUGtlbUpRSUNoQVBkZTdha2h3N3ZCUl91eUxrYUNrcXgzdjVETmxhSEFQQnd5QzhVdDdCeWdCSF92eVVWLTBRdnhiTXVrVTEwdVRIVGfSAZMBQVVfeXFMT3FVSW5FRktzenVCQnV0QVlyeTR5XzVlUHRkcUxsb19SdFdtZlJPUUpFS3d4MU9Rd2tDNENrbEFkcmFVQk5OOERDWENiYnRNSjJOUG5EaWZjcGdjTG1VcEVTLUpjQnJaY1Q0a2VESVZJTkptRG1rcnlsNzUzS0FLN1FMa0U2RzNqU1pFZEJTemI1QTFZ?oc=5",
-          "title": "South Korea seeks to host 2028 Asian Table Tennis Championships after North Korea loses rights"
-        },
-        {
           "source": "Unite.AI",
           "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQazh3R1VZZG82SlVxRXpkeXBFeEg5UG4wZng0WjVPcXU0SXZ2VjJpTEJ0RVVoNy1iaVczaVF2N1dfR2kwSjJhend5TzFMQ2FiUjFoaXF5bHUtdk9sWWVjNktteWlqeUhBT1BXeHoxV1ViSDJJT0g4QkdEdG5FTkpJcVFYRWVXeU0?oc=5",
           "title": "Galbot Brings Embodied AI Robots to Table Tennis World Cup"
+        },
+        {
+          "source": "MTV Lebanon",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Vc1VTT0IyZnhJQXUzUUFxQVBJZFl5X0RaeVh4XzRGMFVlb3Rsc0dxSjludURwbzN4MlRnczNKcklmRDd0RWlxdmpxS0pQbEcwdkoyazFkUWNUVTVWbUlKQg?oc=5",
+          "title": "ALIVE 2026 Tony Fersan - Lebanese Table Tennis"
         },
         {
           "source": "Rediff.com",
@@ -3761,11 +3482,6 @@
           "source": "الهيئة العامة للاستعلامات",
           "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTm9kT3ppUmpjSlI4NDc1b0xpS2gwNC1XZXlpMDZWREp3cndBbUN3amY4ejZZTXpVWUh4Z0w3NTJhX3VfMnBQOVBDNnhZZVA2Mi1qMlZXMm9EN2NFTm51Ym9KQk5JT0RpbTZrS0FUR3pjY2NyUmdPS3BhblJoTXlCVFpnSXloLU44djU0VWZyeGZFM0RyZkJiQlBNeW1iV2UwNnpDM1BFb05hMGxKUWJIYWNIRDlnemt1?oc=5",
           "title": "Higher Education Minister honors Hana Goda for World Youth Table Tennis Gold"
-        },
-        {
-          "source": "스타뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAwczF6UGxiMkxKUGJuVHJOeWdGS1BnTC1iQjdvSUdZRTdVU1ctbTlFV1dsSzBDOEdwTnl2ZXJHMlplX04zQWNlNVYwUGl1bGtOREFUY3BnQU42OC13SzhJMXJycE1hLWVoZ3FZQkxDWjFTMGxzNEJZZzBB?oc=5",
-          "title": "Shin Yu-bin’s positive influence shines! Donations fund Japanese stage debut → 12 elementary school table tennis prospects sent to international tournament"
         }
       ],
       "first_seen": "2026-12-04T13:42:57+00:00"
@@ -3952,10 +3668,10 @@
       "sport": "combat",
       "outlets": 5,
       "growth": 0,
-      "heat": 13.51,
+      "heat": 14.06,
       "kun_khmer": false,
       "needs_source": false,
-      "published": "2026-12-04T09:51:07+00:00",
+      "published": "2026-12-04T15:51:08+00:00",
       "refs": [
         {
           "source": "MMA Sucka",
@@ -3964,11 +3680,6 @@
         },
         {
           "source": "MMA Fighting",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSExJUHVGY1QzaEt1RkhXUlZrMXNreEY4eTgzQ1BTYy1jLUhESUlLMXduTXJBaDBLMmUtNmxSTWFFZ1p6bmFFOWwzWFBxcGtsZW1rZjhrXzQ2aHhjYjJqeDF0a3NwX3NSYlEzYl9mZDVpa2dNZ3pGcm1ZQ296QVNVLTVCMUJYeFNZWTVNN3BOWDVVVUd0ZGJ5VU9sMllVSmJZSkpQdmhTM1FWZEdvX2hDUFpKUzI?oc=5",
-          "title": "Roman Kopylov reveals how he stepped in on short notice at UFC Saudi Arabia"
-        },
-        {
-          "source": "MMA Fighting – latest",
           "link": "https://www.mmafighting.com/ufc/524412/roman-kopylov-reveals-how-he-stepped-in-on-short-notice-at-ufc-saudi-arabia",
           "title": "Roman Kopylov reveals how he stepped in on short notice at UFC Saudi Arabia"
         },
@@ -3981,6 +3692,11 @@
           "source": "Sports Illustrated",
           "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeW9yZFd4V1c2Szd2ZXRpd3ZZcnNFenZIN3JINmhNbEtzM2c5WXR2TVNPc212MVA2eWlvWkF1aUVtX2t3OVZtQ196b0RNa2RYRHNOVG4zVXBiaHVBbWJKY01PYlZpU3loa1l3aWhqb0tIdEdvdjVyLTU1Wnl1clFubU93RFhKYzNqT1dmV3UxOFFwTmNyRUdpNFo5VkN2WFVJ?oc=5",
           "title": "UFC Saudi Arabia Personnel Reportedly Woken Up by Nearby Missile Attack in Riyadh"
+        },
+        {
+          "source": "UFC.com",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSFNDdWJvdnNzUnhHcnhVVFVlNC1rOG56eVRvdzBMTlN3ZzJuNm9UNFg5S3ZyWHNrV0pIelhLOC16MDBXV3gxZGYtMkxQLU01U1dLeFhLb2luM3ZRajM0VUxIT2hzdFhFWktWRDVwUTRpUnI5NlJDWnlRdWJoam9HcVVmN1Y4NWdEN2hhdnB2OWxZLUY4?oc=5",
+          "title": "Roman Kopylov To Face Israel Adesanya In UFC Saudi Arabia Main Event"
         }
       ],
       "first_seen": "2026-12-04T14:07:26+00:00"
@@ -4087,6 +3803,245 @@
         }
       ],
       "first_seen": "2026-12-04T14:07:26+00:00"
+    },
+    "263f5217ac": {
+      "key": "263f5217ac",
+      "title": "（体育）游泳——短池世锦赛：男子4x200米自由泳接力赛况",
+      "summary": "（体育）游泳——短池世锦赛：男子4x200米自由泳接力赛况 Sohu",
+      "lang": "zh",
+      "sport": null,
+      "outlets": 14,
+      "growth": 0,
+      "heat": 31.19,
+      "published": "2026-12-04T14:06:37+00:00",
+      "latest": "2026-12-04T15:58:41+00:00",
+      "refs": [
+        {
+          "source": "Sohu",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQLS03c0FCeEcwZFdBUFdHUGgxM1pxVmgzS2pWNkhfVU5UQzhqZzJOQ0huTktPMTltejlFbW1DOG5IUWw3dzg2Y2pPM2paUkhhNDZQRy04Z241OUJFRzV1aVBTNnlqTGI1VmxRV2F5eXJOM0lsMTRmZXpqbjVyajBGbVktTkJEX2g0?oc=5",
+          "title": "（体育）游泳——短池世锦赛：男子4x200米自由泳接力赛况"
+        },
+        {
+          "source": "新华网",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE50N1BJaUctVXQyTVdnVzY1QXVqWjZtWXBpYU9tMjBWRF9ONk5BSVo3c3BBM3VzRW9YQzVMTV9LYnJpaHp0UjFldVlCQmg0dHJqbGl2ZjNVUW13a0ZyWXRXS2hkVEZ5WTAySTluUFo3X1NXbWp0LTZua0NuaXVZMVk?oc=5",
+          "title": "短池游泳世锦赛：女子4x200米自由泳接力赛况"
+        },
+        {
+          "source": "极目新闻",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zVThNVTRhM3ZpYTJmd1ltbGROYy1PZTlCdFFxQ0tVYmRTbFhidkU1ZEhwejBJMkxMcHRnOGtfakY1NF9FNXRTRUdTYWRmWUg4UW5ZaVVQVUFlYjQ?oc=5",
+          "title": "短池游泳世锦赛：徐嘉余获男子50米仰泳铜牌"
+        },
+        {
+          "source": "新浪网",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5YRmRqRjBvWUJ1NUNnWTNVQUpSSTl6ZE9rMUdDT0tyYTFfOTRkVnZwWGJyTTZyTEIxc2c3cVN1WjF2dUU0YU9pdTFkR00yX0w4bHNDaWtPeC1fYjVZdEhBQlRJVEtxZUxCQ2ctbWdDOHY?oc=5",
+          "title": "短池游泳世锦赛：徐嘉余打破男子100米仰泳亚洲纪录获得铜牌"
+        },
+        {
+          "source": "新体育网",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE40aTJrT0lJZGl0OTBDYXRwU214ZWFsb1d5dWJkMkNYYkt1bVVXOFZLeTN3VS1PaVF5OUZWM1Z6VUhieGJUMnoxMUVQSXplV1NaTFVOSnpIWFpmRllFaGgyTXpmOHZJQ01yWmo2Vg?oc=5",
+          "title": "2026北京游泳短池世锦赛｜夺男子50米仰泳铜牌，徐嘉余：赛场上我还是“学生”"
+        },
+        {
+          "source": "央视网",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0ybllaekVkNjFsTnNLZDlzZDRhQVF3aGlrRVNweUlXRzNyajhKNnpLS3N6UjVNWDIwaE85UlBHNEt5WTVOc2pNdXE4ZUdtaVJtaHBDTDFLVkk1X3hyQXdvSC1xTkVOeVljRTJyWVkzRFRfVmIwVkE?oc=5",
+          "title": "[视频]【2026短池游泳世锦赛】张展硕破短池世界纪录 唐钱婷成功卫冕"
+        },
+        {
+          "source": "京报网",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5MZm9iZWdDMEtKZnRNbXJuYkpYdjZ6MWV0ZmZ1ZFdzX1hxN2o0VW5RMDQ4dS0wVE9rTGNfaGFxVTktcHpUTXl3WmZxQTJPN3JwOVFZNUFwUVZBOWRZU1l4bFBqSWZzSGlzOUdyTzdFWE8xQQ?oc=5",
+          "title": "视频丨短池游泳世锦赛：张展硕破世界纪录 唐钱婷卫冕"
+        },
+        {
+          "source": "手机网易网",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1OY3lFQ0p4SHQtXzktejMxZGpBM0owTkZGNi13N3NGYVJBM0NqWG55bFlhOUVjSHNoT1JyRnowQW8yUGtBaGlITTlqUGh1UTRwMmV2XzBCa2s3Z1N1YXoyaEJR?oc=5",
+          "title": "打破亚洲纪录！李冰洁获短池世锦赛女子1500米自由泳铜牌"
+        }
+      ],
+      "first_seen": "2026-12-04T17:43:15+00:00"
+    },
+    "da17bbf805": {
+      "key": "da17bbf805",
+      "title": "Norris heads Verstappen in Abu Dhabi practice",
+      "summary": "McLaren's Lando Norris is fastest from Red Bull's Max Verstappen in Friday practice at the Abu Dhabi Grand Prix.",
+      "lang": "en",
+      "sport": "motorsport",
+      "outlets": 12,
+      "growth": 0,
+      "heat": 28.97,
+      "published": "2026-12-04T15:19:52+00:00",
+      "latest": "2026-12-04T15:19:52+00:00",
+      "refs": [
+        {
+          "source": "BBC Sport",
+          "link": "https://www.bbc.co.uk/sport/formula1/articles/cm3vgey1evpxo?at_medium=RSS&at_campaign=rss",
+          "title": "Norris heads Verstappen in Abu Dhabi practice"
+        },
+        {
+          "source": "AutoRacing1.com",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOT0w2dWx5S3JPbzJZUDNLZFA4VlRtUUxyQ0pyVmdxczhrbEgyb0RfalR0REZaWHJySWxyZjBGRWN5Y2VaRHBsR3FtU0hUT3JpZmtoQ2VJRUpiWlFhdFI5VmR0eFczS2x6OFZOMWNZUVJNRk52RkVCV0xwbXNGblVpa0dqOElRZ19jM3U2YWFGT014QXZoalJEOVFfMHI?oc=5",
+          "title": "Formula 1 News: Norris over Verstappen in Abu Dhabi GP FP2"
+        },
+        {
+          "source": "Motorsport.com",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1BcndUQTRIOFFSTmRrYnYtOV9QbVpHMDd4aERsd1VhLTMwUWhQZ3hCSGFHSzNtQWlqWGZtcFhHeTdoS0dleDZ6b0VHUG9NWWtzNzU4SzFsUTB5OUU3MHY4YkRNYTR1MFh1VkswVHJoMUljZDJGRzJSZF9tMA?oc=5",
+          "title": "F1 Abu Dhabi GP: Lando Norris leads Max Verstappen in FP2"
+        },
+        {
+          "source": "Formula 1",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNd1FhVktnMTBIMHUtRWJhdVV3TWFYUWJkb3A0dlhJNnFTU0cwTnFIenp0ck15eXdYbjBJSFBsMktMODBlbGgwcDdLS3RPYlNLSGYtQ3A5SUVvLVUySEZjYmpiMjBfVE1mVWNoN216b1ZYZk90REpyeS1XX2pPU0JDN3AweW85SUZXM2xvcEZrbC1EaVJGTlB6bC1HOWJjVjZBMVhfZWY5ZlRKR1JXSEdWTjFQWTdiMmlxeWRFZFhaRGJ2aXF2S0RfNVV0ME55bXNhOVF2MkxHSjRCemRQZWVuT3pB?oc=5",
+          "title": "Norris beats Verstappen to top spot in Abu Dhabi FP2"
+        },
+        {
+          "source": "Autosport",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdUhTaEdDVzdMemJBVHgxTkl1OFF3N3BySTROdmcxa3JzbWJKVEIyMU5EN2FnaUtJeVc5dGtjMFJXNjBYSTNXM1pyNDlaem45SktaMmVNVXRGV0I1amd2WWt1T2l6Wnctcjg1cVQ0NUo0Z182UWhNZmN1MnVIVlhYcTBhMUkyQQ?oc=5",
+          "title": "F1 Abu Dhabi GP: Norris leads Verstappen in second practice"
+        },
+        {
+          "source": "Sky Sports",
+          "link": "https://www.skysports.com/f1/news/12040/13619831/abu-dhabi-gp-lando-norris-tops-max-verstappen-in-practice-two-as-mclaren-red-bull-battle-for-third-in-constructors-championship-hots-up",
+          "title": "Norris edges Verstappen in Abu Dhabi practice as McLaren-Red Bull battle hots up"
+        },
+        {
+          "source": "Malay Mail – Sports",
+          "link": "https://www.malaymail.com/news/sports/2026/12/04/verstappen-on-top-ahead-of-ferraris-in-opening-abu-dhabi-f1-gp-practice/245988",
+          "title": "Verstappen on top ahead of Ferraris in opening Abu Dhabi F1 GP practice"
+        },
+        {
+          "source": "The Straits Times – Sport",
+          "link": "https://www.straitstimes.com/sport/formula-one/verstappen-fastest-in-first-abu-dhabi-practice",
+          "title": "Norris leads Verstappen in Abu Dhabi practice"
+        }
+      ],
+      "first_seen": "2026-12-04T17:43:15+00:00"
+    },
+    "34439193cf": {
+      "key": "34439193cf",
+      "title": "Fury vs Joshua records: How many wins, losses and knockouts does each boxer have?",
+      "summary": "Tyson Fury and Anthony Joshua will finally square off after years of waiting, in arguably the biggest fight in British boxing history",
+      "lang": "en",
+      "sport": "combat",
+      "outlets": 4,
+      "growth": 0,
+      "heat": 10.92,
+      "kun_khmer": false,
+      "needs_source": false,
+      "published": "2026-12-04T14:59:37+00:00",
+      "refs": [
+        {
+          "source": "The Independent – Sport",
+          "link": "https://www.independent.co.uk/sport/boxing/fury-joshua-record-kos-wins-losses-boxrec-b3092778.html",
+          "title": "Fury vs Joshua records: How many wins, losses and knockouts does each boxer have?"
+        },
+        {
+          "source": "DAZN",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUkhQWjF2d2d2UmpzenEwZ0dPUEtXMDdiWno3bk5iMzlqTTc0bDlyeS1nYV82ZU43bDNtbkd6anlYN01JVnRPajlYcUlBemxEOG16UnZKWHdSMGRXNWJ5QlpGQnppckxwZGhtZDU4S25CZnl4d3R2U2dhNDJWMW5LV1lYc1ktVlA1dzRPYTU5YXA2Tmp1VGNnMVFpUlN6WDNPWTlqNkJVYUdPMG13ckZCZkNHTVcxVVFT?oc=5",
+          "title": "Tyson Fury vs. Anthony Joshua world title status confirmed by WBA"
+        },
+        {
+          "source": "talkSPORT",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbXhjdHRlT0JSWEtPVXJ1MGs3eUh2QXUzUUFaZ2tFaWZyNC1kdzlRT0ZMSi12MlgzbFFaZHVGNjg3aV80QUgwSTl3eklTcUw4eXdfNVlraFpaZTViUlVabHYwRmZ6dUtuQnBHVk1VczlDQXQycDl0YnN5S1lhbmljVWVMd2pXU2NqNVQtemdJWVliTEh4UUJB?oc=5",
+          "title": "World title status for Tyson Fury vs Anthony Joshua finally officially confirmed in ruling"
+        },
+        {
+          "source": "ESPN",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOb0h5QXNnMmt1dndXSDRqUEFBOUFHY2dHY1hnSnA4UGdJY2dHdXhDcmxJbnFsVkMzbjhmazZuSHNPS3dvX0w3ZHpLeTI4d1VtUWpWLWpqQ3R1RGhlbzFDSm93WlVMaG5yc2NjYkdXR2NYT25jWGxuekJLNm9zWUVoTGZFMTc4YnRyd2JwMA?oc=5",
+          "title": "Fury, Joshua to fight for WBA 'super' title: Explaining what it means, why it's valuable"
+        }
+      ],
+      "first_seen": "2026-12-03T01:43:04+00:00"
+    },
+    "259ccccf38": {
+      "key": "259ccccf38",
+      "title": "Khabib Nurmagomedov thinks he retired from MMA before even entering his ‘prime’",
+      "summary": "Khabib Nurmagomedov thinks he retired from MMA before even entering his ‘prime’ Yahoo Sports",
+      "lang": "en",
+      "sport": "combat",
+      "outlets": 3,
+      "growth": 0,
+      "heat": 9.52,
+      "kun_khmer": false,
+      "needs_source": false,
+      "published": "2026-12-04T16:27:38+00:00",
+      "refs": [
+        {
+          "source": "Yahoo Sports",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaWowVm1uOWJ1UEplOGFJRWlvdEdodGlkOGMzRUZ6STJFLTFJc1lCeFY2V1U1MExXWjk0V1JTWC05MGoyMTdmblNHcmNjR3pJU2E5SzNvYmtLRmd4SmNob3JpRC1nVGpUanU4cWs5R3lCOXAwQW01WkRWTExMcnFfRHRGR3E1eFdnSDg3d3AwOXlxdEZXNGc?oc=5",
+          "title": "Khabib Nurmagomedov thinks he retired from MMA before even entering his ‘prime’"
+        },
+        {
+          "source": "Yahoo Sports – MMA",
+          "link": "https://sports.yahoo.com/mma/articles/khabib-nurmagomedov-thinks-retired-mma-162738228.html",
+          "title": "Khabib Nurmagomedov thinks he retired from MMA before even entering his ‘prime’"
+        },
+        {
+          "source": "MMA Fighting",
+          "link": "https://www.mmafighting.com/ufc/524367/morning-report-khabib-nurmagomedov-say-he-wasnt-even-in-his-prime-when-he-was-ufc-retired-from-mma",
+          "title": "Morning Report: Khabib Nurmagomedov say he wasn’t even in his prime when he retired from MMA"
+        }
+      ],
+      "first_seen": "2026-12-04T17:43:15+00:00"
+    },
+    "651985e4d2": {
+      "key": "651985e4d2",
+      "title": "Former UFC champs collide as Cris Cyborg takes on Julianna Pena at RAF 18 on Feb. 13 in Fresno",
+      "summary": "Former UFC champs collide as Cris Cyborg takes on Julianna Pena at RAF 18 on Feb. 13 in Fresno Yahoo Sports",
+      "lang": "en",
+      "sport": "combat",
+      "outlets": 3,
+      "growth": 0,
+      "heat": 9.28,
+      "kun_khmer": false,
+      "needs_source": false,
+      "published": "2026-12-04T17:02:46+00:00",
+      "refs": [
+        {
+          "source": "Yahoo Sports",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSEpuelhKUkRKUUpKT3NmeVNsUHpROFRrX3UwQU1nUUllVnZNbjhydjZSNUV4QTY4RFZNdkpsdVgtTEhJN3RGRFlYa3dqdUduTXRHbktWdjVFRnBETC1jWWE5aHcwSmhncWpodTF6QllQRExCSjN3emtDTjdyTUo5Z1FVWmxIckxaX2VJ?oc=5",
+          "title": "Former UFC champs collide as Cris Cyborg takes on Julianna Pena at RAF 18 on Feb. 13 in Fresno"
+        },
+        {
+          "source": "MMA Fighting",
+          "link": "https://www.mmafighting.com/raf-wrestling/524429/cris-cyborg-wrestles-julianna-pena-at-raf-18",
+          "title": "Cris Cyborg wrestles Julianna Peña at RAF 18"
+        },
+        {
+          "source": "Yahoo Sports – MMA",
+          "link": "https://sports.yahoo.com/mma/articles/ufc-legend-cris-cyborg-set-145713758.html",
+          "title": "UFC legend Cris Cyborg set to compete in another sport after making history in MMA and boxing"
+        }
+      ],
+      "first_seen": "2026-12-04T17:43:15+00:00"
+    },
+    "9fc970fcaa": {
+      "key": "9fc970fcaa",
+      "title": "‘It was so loud’: Watch UFC BJJ match end with leg-snapping submission",
+      "summary": "‘It was so loud’: Watch UFC BJJ match end with leg-snapping submission MMA Fighting",
+      "lang": "en",
+      "sport": "combat",
+      "outlets": 3,
+      "growth": 0,
+      "heat": 9.12,
+      "kun_khmer": false,
+      "needs_source": false,
+      "published": "2026-12-04T15:30:00+00:00",
+      "refs": [
+        {
+          "source": "MMA Fighting",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVWtpclJkcVpqcVM5WTVEQ21ZYUFEZ0JxLTVuQ1FPLWZ1aGNXU3JKazZhVHNZcEVROUZvckJLOFN3dHI3QTlRNTZFclFKbHllaXhjU0ZhSWx5VE5YZGthYVdUejV1SkV3S3pMeFI2dk9aVEdBVTdBZEIyWmNrQzVhYTRkeWkxQlZINmhoY1o1enlCYi1DOFBxa3o0aG0xZUFVZFExV2RQcWZqQQ?oc=5",
+          "title": "‘It was so loud’: Watch UFC BJJ match end with leg-snapping submission"
+        },
+        {
+          "source": "Yahoo Sports",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTVRzbTdwN1RVa19oXzFqNElkeUl2WVJzc1F3OU9JdS05cmhrZnVQeDhBVTVvTThRVmYzaklkMVJuQzhOZFRRMXZjdEZpTXM0ejdWSEFxUzN5RVJ3V0phREE5MURDZ3VRYVZ4R2hGUlV4dDRMVDcxMUQyWC1UMUNzdnBzZw?oc=5",
+          "title": "‘It was so loud’: Watch UFC BJJ match end with leg-snapping submission"
+        },
+        {
+          "source": "MMA Fighting – latest",
+          "link": "https://www.mmafighting.com/ufc/524519/it-was-so-loud-watch-ufc-bjj-match-end-with-leg-snapping-submission",
+          "title": "‘It was so loud’: Watch UFC BJJ match end with leg-snapping submission"
+        }
+      ],
+      "first_seen": "2026-12-04T17:43:15+00:00"
     }
   },
   "sent": [
@@ -4377,10 +4332,10 @@
       "sport": "combat",
       "outlets": 5,
       "growth": 0,
-      "heat": 13.51,
+      "heat": 14.06,
       "kun_khmer": false,
       "needs_source": false,
-      "published": "2026-12-04T09:51:07+00:00",
+      "published": "2026-12-04T15:51:08+00:00",
       "refs": [
         {
           "source": "MMA Sucka",
@@ -4389,11 +4344,6 @@
         },
         {
           "source": "MMA Fighting",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSExJUHVGY1QzaEt1RkhXUlZrMXNreEY4eTgzQ1BTYy1jLUhESUlLMXduTXJBaDBLMmUtNmxSTWFFZ1p6bmFFOWwzWFBxcGtsZW1rZjhrXzQ2aHhjYjJqeDF0a3NwX3NSYlEzYl9mZDVpa2dNZ3pGcm1ZQ296QVNVLTVCMUJYeFNZWTVNN3BOWDVVVUd0ZGJ5VU9sMllVSmJZSkpQdmhTM1FWZEdvX2hDUFpKUzI?oc=5",
-          "title": "Roman Kopylov reveals how he stepped in on short notice at UFC Saudi Arabia"
-        },
-        {
-          "source": "MMA Fighting – latest",
           "link": "https://www.mmafighting.com/ufc/524412/roman-kopylov-reveals-how-he-stepped-in-on-short-notice-at-ufc-saudi-arabia",
           "title": "Roman Kopylov reveals how he stepped in on short notice at UFC Saudi Arabia"
         },
@@ -4406,143 +4356,143 @@
           "source": "Sports Illustrated",
           "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeW9yZFd4V1c2Szd2ZXRpd3ZZcnNFenZIN3JINmhNbEtzM2c5WXR2TVNPc212MVA2eWlvWkF1aUVtX2t3OVZtQ196b0RNa2RYRHNOVG4zVXBiaHVBbWJKY01PYlZpU3loa1l3aWhqb0tIdEdvdjVyLTU1Wnl1clFubU93RFhKYzNqT1dmV3UxOFFwTmNyRUdpNFo5VkN2WFVJ?oc=5",
           "title": "UFC Saudi Arabia Personnel Reportedly Woken Up by Nearby Missile Attack in Riyadh"
+        },
+        {
+          "source": "UFC.com",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSFNDdWJvdnNzUnhHcnhVVFVlNC1rOG56eVRvdzBMTlN3ZzJuNm9UNFg5S3ZyWHNrV0pIelhLOC16MDBXV3gxZGYtMkxQLU01U1dLeFhLb2luM3ZRajM0VUxIT2hzdFhFWktWRDVwUTRpUnI5NlJDWnlRdWJoam9HcVVmN1Y4NWdEN2hhdnB2OWxZLUY4?oc=5",
+          "title": "Roman Kopylov To Face Israel Adesanya In UFC Saudi Arabia Main Event"
         }
       ],
       "first_seen": "2026-12-04T14:07:26+00:00"
     },
     {
-      "key": "0cb200f310",
-      "title": "Morning Report | Khabib Nurmagomedov say he wasn’t even in his prime when he retired from MMA",
-      "summary": "Morning Report | Khabib Nurmagomedov say he wasn’t even in his prime when he retired from MMA MMA Fighting",
+      "key": "34439193cf",
+      "title": "Fury vs Joshua records: How many wins, losses and knockouts does each boxer have?",
+      "summary": "Tyson Fury and Anthony Joshua will finally square off after years of waiting, in arguably the biggest fight in British boxing history",
       "lang": "en",
       "sport": "combat",
       "outlets": 4,
       "growth": 0,
-      "heat": 10.94,
+      "heat": 10.92,
       "kun_khmer": false,
       "needs_source": false,
-      "published": "2026-12-04T13:00:00+00:00",
+      "published": "2026-12-04T14:59:37+00:00",
+      "refs": [
+        {
+          "source": "The Independent – Sport",
+          "link": "https://www.independent.co.uk/sport/boxing/fury-joshua-record-kos-wins-losses-boxrec-b3092778.html",
+          "title": "Fury vs Joshua records: How many wins, losses and knockouts does each boxer have?"
+        },
+        {
+          "source": "DAZN",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUkhQWjF2d2d2UmpzenEwZ0dPUEtXMDdiWno3bk5iMzlqTTc0bDlyeS1nYV82ZU43bDNtbkd6anlYN01JVnRPajlYcUlBemxEOG16UnZKWHdSMGRXNWJ5QlpGQnppckxwZGhtZDU4S25CZnl4d3R2U2dhNDJWMW5LV1lYc1ktVlA1dzRPYTU5YXA2Tmp1VGNnMVFpUlN6WDNPWTlqNkJVYUdPMG13ckZCZkNHTVcxVVFT?oc=5",
+          "title": "Tyson Fury vs. Anthony Joshua world title status confirmed by WBA"
+        },
+        {
+          "source": "talkSPORT",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbXhjdHRlT0JSWEtPVXJ1MGs3eUh2QXUzUUFaZ2tFaWZyNC1kdzlRT0ZMSi12MlgzbFFaZHVGNjg3aV80QUgwSTl3eklTcUw4eXdfNVlraFpaZTViUlVabHYwRmZ6dUtuQnBHVk1VczlDQXQycDl0YnN5S1lhbmljVWVMd2pXU2NqNVQtemdJWVliTEh4UUJB?oc=5",
+          "title": "World title status for Tyson Fury vs Anthony Joshua finally officially confirmed in ruling"
+        },
+        {
+          "source": "ESPN",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOb0h5QXNnMmt1dndXSDRqUEFBOUFHY2dHY1hnSnA4UGdJY2dHdXhDcmxJbnFsVkMzbjhmazZuSHNPS3dvX0w3ZHpLeTI4d1VtUWpWLWpqQ3R1RGhlbzFDSm93WlVMaG5yc2NjYkdXR2NYT25jWGxuekJLNm9zWUVoTGZFMTc4YnRyd2JwMA?oc=5",
+          "title": "Fury, Joshua to fight for WBA 'super' title: Explaining what it means, why it's valuable"
+        }
+      ],
+      "first_seen": "2026-12-03T01:43:04+00:00"
+    },
+    {
+      "key": "259ccccf38",
+      "title": "Khabib Nurmagomedov thinks he retired from MMA before even entering his ‘prime’",
+      "summary": "Khabib Nurmagomedov thinks he retired from MMA before even entering his ‘prime’ Yahoo Sports",
+      "lang": "en",
+      "sport": "combat",
+      "outlets": 3,
+      "growth": 0,
+      "heat": 9.52,
+      "kun_khmer": false,
+      "needs_source": false,
+      "published": "2026-12-04T16:27:38+00:00",
+      "refs": [
+        {
+          "source": "Yahoo Sports",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaWowVm1uOWJ1UEplOGFJRWlvdEdodGlkOGMzRUZ6STJFLTFJc1lCeFY2V1U1MExXWjk0V1JTWC05MGoyMTdmblNHcmNjR3pJU2E5SzNvYmtLRmd4SmNob3JpRC1nVGpUanU4cWs5R3lCOXAwQW01WkRWTExMcnFfRHRGR3E1eFdnSDg3d3AwOXlxdEZXNGc?oc=5",
+          "title": "Khabib Nurmagomedov thinks he retired from MMA before even entering his ‘prime’"
+        },
+        {
+          "source": "Yahoo Sports – MMA",
+          "link": "https://sports.yahoo.com/mma/articles/khabib-nurmagomedov-thinks-retired-mma-162738228.html",
+          "title": "Khabib Nurmagomedov thinks he retired from MMA before even entering his ‘prime’"
+        },
+        {
+          "source": "MMA Fighting",
+          "link": "https://www.mmafighting.com/ufc/524367/morning-report-khabib-nurmagomedov-say-he-wasnt-even-in-his-prime-when-he-was-ufc-retired-from-mma",
+          "title": "Morning Report: Khabib Nurmagomedov say he wasn’t even in his prime when he retired from MMA"
+        }
+      ],
+      "first_seen": "2026-12-04T17:43:15+00:00"
+    },
+    {
+      "key": "651985e4d2",
+      "title": "Former UFC champs collide as Cris Cyborg takes on Julianna Pena at RAF 18 on Feb. 13 in Fresno",
+      "summary": "Former UFC champs collide as Cris Cyborg takes on Julianna Pena at RAF 18 on Feb. 13 in Fresno Yahoo Sports",
+      "lang": "en",
+      "sport": "combat",
+      "outlets": 3,
+      "growth": 0,
+      "heat": 9.28,
+      "kun_khmer": false,
+      "needs_source": false,
+      "published": "2026-12-04T17:02:46+00:00",
+      "refs": [
+        {
+          "source": "Yahoo Sports",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSEpuelhKUkRKUUpKT3NmeVNsUHpROFRrX3UwQU1nUUllVnZNbjhydjZSNUV4QTY4RFZNdkpsdVgtTEhJN3RGRFlYa3dqdUduTXRHbktWdjVFRnBETC1jWWE5aHcwSmhncWpodTF6QllQRExCSjN3emtDTjdyTUo5Z1FVWmxIckxaX2VJ?oc=5",
+          "title": "Former UFC champs collide as Cris Cyborg takes on Julianna Pena at RAF 18 on Feb. 13 in Fresno"
+        },
+        {
+          "source": "MMA Fighting",
+          "link": "https://www.mmafighting.com/raf-wrestling/524429/cris-cyborg-wrestles-julianna-pena-at-raf-18",
+          "title": "Cris Cyborg wrestles Julianna Peña at RAF 18"
+        },
+        {
+          "source": "Yahoo Sports – MMA",
+          "link": "https://sports.yahoo.com/mma/articles/ufc-legend-cris-cyborg-set-145713758.html",
+          "title": "UFC legend Cris Cyborg set to compete in another sport after making history in MMA and boxing"
+        }
+      ],
+      "first_seen": "2026-12-04T17:43:15+00:00"
+    },
+    {
+      "key": "9fc970fcaa",
+      "title": "‘It was so loud’: Watch UFC BJJ match end with leg-snapping submission",
+      "summary": "‘It was so loud’: Watch UFC BJJ match end with leg-snapping submission MMA Fighting",
+      "lang": "en",
+      "sport": "combat",
+      "outlets": 3,
+      "growth": 0,
+      "heat": 9.12,
+      "kun_khmer": false,
+      "needs_source": false,
+      "published": "2026-12-04T15:30:00+00:00",
       "refs": [
         {
           "source": "MMA Fighting",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQclFjVVlmQUx4MkRsRjNUX0sweG1fY2Y5S2N5cFplSE9tWGpqMzJpbUx0T1I0aUlUM3puR0NIekhKUHgtcTFKZ2dfQ1NNdDAxenptWkppYXM1R21pcWZUZldHY2VHLTdmcVFkMU5SRzdZbDRzOXgzQy04NTlITVNUMENyRUw4ckQtWWdUWUJ1c0pyRHpiRV9XTzFjd1c3S1NKTGtoczVaVnNkeFQ2QmpDRDZBZE9xS19OcGlNeWpyRXhfNExneXZTc2tDQnJrWDZuUmZR?oc=5",
-          "title": "Morning Report | Khabib Nurmagomedov say he wasn’t even in his prime when he retired from MMA"
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVWtpclJkcVpqcVM5WTVEQ21ZYUFEZ0JxLTVuQ1FPLWZ1aGNXU3JKazZhVHNZcEVROUZvckJLOFN3dHI3QTlRNTZFclFKbHllaXhjU0ZhSWx5VE5YZGthYVdUejV1SkV3S3pMeFI2dk9aVEdBVTdBZEIyWmNrQzVhYTRkeWkxQlZINmhoY1o1enlCYi1DOFBxa3o0aG0xZUFVZFExV2RQcWZqQQ?oc=5",
+          "title": "‘It was so loud’: Watch UFC BJJ match end with leg-snapping submission"
+        },
+        {
+          "source": "Yahoo Sports",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTVRzbTdwN1RVa19oXzFqNElkeUl2WVJzc1F3OU9JdS05cmhrZnVQeDhBVTVvTThRVmYzaklkMVJuQzhOZFRRMXZjdEZpTXM0ejdWSEFxUzN5RVJ3V0phREE5MURDZ3VRYVZ4R2hGUlV4dDRMVDcxMUQyWC1UMUNzdnBzZw?oc=5",
+          "title": "‘It was so loud’: Watch UFC BJJ match end with leg-snapping submission"
         },
         {
           "source": "MMA Fighting – latest",
-          "link": "https://www.mmafighting.com/ufc/524367/morning-report-khabib-nurmagomedov-say-he-wasnt-even-in-his-prime-when-he-was-ufc-retired-from-mma",
-          "title": "Morning Report: Khabib Nurmagomedov say he wasn’t even in his prime when he retired from MMA"
-        },
-        {
-          "source": "Yahoo Sports – MMA",
-          "link": "https://sports.yahoo.com/mma/articles/dont-think-ever-fight-again-070739494.html",
-          "title": "“I Don't Think I Will Ever Fight Again” – Khabib Nurmagomedov Revisits His Retirement Decision"
-        },
-        {
-          "source": "Yahoo Sports",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVXZiSERPZklKNnlFYWhHSmh3VlJYVmpmVTBxZkNWZl9EY2dISEIySFJRZGJRSG1jMzZOc0RKNVQtNGVkeGNrZGltSFRsT1FMV2dkZjE1LTZ1ZGQtNjlpYWgyY283RlJjNXVsN2FPOWEtQVkwbTVmM0FTUks0TTNRTzU5eUc1eDA?oc=5",
-          "title": "“I Don't Think I Will Ever Fight Again” – Khabib Nurmagomedov Revisits His Retirement Decision"
+          "link": "https://www.mmafighting.com/ufc/524519/it-was-so-loud-watch-ufc-bjj-match-end-with-leg-snapping-submission",
+          "title": "‘It was so loud’: Watch UFC BJJ match end with leg-snapping submission"
         }
       ],
-      "first_seen": "2026-12-04T14:07:26+00:00"
-    },
-    {
-      "key": "0961004030",
-      "title": "Conor McGregor Admits UFC 329 Still Haunts Him — Then Explains What He Thinks Really Happened",
-      "summary": "Conor McGregor Admits UFC 329 Still Haunts Him — Then Explains What He Thinks Really Happened Forbes",
-      "lang": "en",
-      "sport": "combat",
-      "outlets": 4,
-      "growth": 0,
-      "heat": 10.18,
-      "kun_khmer": false,
-      "needs_source": false,
-      "published": "2026-12-04T05:36:16+00:00",
-      "refs": [
-        {
-          "source": "Forbes",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYkM3bTZGb3J2YkZUcUwwUXlaekdpZ1JTaW1wdEVqN3NHVHZ3d3RjdEEtZlE2UE5KM2drbl9VMlU0NXFpM3FVUTVBaDR2TVZNTkw5ZFBYZExNOElOMjNkWnhZRldHUFFkTkthcGh0dE5nSHdhaElmOTVCYllYdXQ2RWtYdVpsYVhLaFZLenRLRWpUS2U4dnRWdktCVzJ6WGRMUG5KeldwQlRnc2pBWFlLX0I3Vk1mVG41dGpCcTJKM1RjOHcxaXRwTG5GT01lZ19QQ3dKbjU3TU5JSEZJSW9mRg?oc=5",
-          "title": "Conor McGregor Admits UFC 329 Still Haunts Him — Then Explains What He Thinks Really Happened"
-        },
-        {
-          "source": "Yahoo Sports",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQkNIQmQteGhkWlFYX3d3dmEzSl83WDBhTnZrSUtWNUk5Z1pDOGp4YkM4UTRDOGFrU2hwN3ljYU91cnZ3VDk0WWRHQ2QyVndkMFg3ZVhtTWtjenRGUGgzNmpHbjRZZ1VZdk1taVpKQ3ZEY1ZmLUpiNG1td0tLVnZFZmFPSGpnVmxMckE?oc=5",
-          "title": "Conor McGregor Admits UFC 329 Still Haunts Him — Then Explains What He Thinks Really Happened"
-        },
-        {
-          "source": "Sherdog",
-          "link": "https://www.sherdog.com/news/news/Conor-McGregor-still-haunted-by-his-injuryshortened-UFC-comeback-203844",
-          "title": "Conor McGregor still haunted by his injury-shortened UFC comeback"
-        },
-        {
-          "source": "MMA Fighting",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZ1AzcjNiWDllaUl5cWplZTJvVHFaWGVTeTBVOXpiaTA0THBvbzlFX2c0LUVhVE9PWU9aSWNuMjZFRTBfT1RJTGlWencyakdLTlh2dXlyVFVjcl9IeEgwNE5zZldCZDBSOVU0Tjl5dXJZbU1PcTd5RU9heWJXNXBYOXNnc2NRMTl2a1NxZW00R1pHa29wMndOQk1aSFJYTDJLQ0R2Q1dGVGpzNTZPNURBaWFkekc3OXl5ZlB2eEJWRVQ2YWxYaHc?oc=5",
-          "title": "Conor McGregor calls UFC 329 comeback flop ‘something I’m still dealing with traumatically’"
-        }
-      ],
-      "first_seen": "2026-12-04T14:07:26+00:00"
-    },
-    {
-      "key": "5f4352075c",
-      "title": "Israel Adesanya’s opponent makes weight on 3 days’ notice to rescue UFC Saudi Arabia main event",
-      "summary": "Israel Adesanya’s opponent makes weight on 3 days’ notice to rescue UFC Saudi Arabia main event Yahoo Sports",
-      "lang": "en",
-      "sport": "combat",
-      "outlets": 3,
-      "growth": 0,
-      "heat": 9.23,
-      "kun_khmer": false,
-      "needs_source": false,
-      "published": "2026-12-04T12:57:35+00:00",
-      "refs": [
-        {
-          "source": "Yahoo Sports",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMnd4MDlZQ0R0eDA4R2k0SFl1SVJYQ2ViR25ISWsyMm5sY0lkUF9IbHd5Q01uNUdtMkk5aWxxMGVZbXhRanNfR3ZPamU2OTRYUnNBeURVN3dqQlB4VHg1bUx2LU9YeG44M2JwaGxxdjBrUFZSY0VWdHhvVC1iaXRHdjNRMS12X0I4Q0dfZ043VDdQdHBB?oc=5",
-          "title": "Israel Adesanya’s opponent makes weight on 3 days’ notice to rescue UFC Saudi Arabia main event"
-        },
-        {
-          "source": "Yahoo Sports – MMA",
-          "link": "https://sports.yahoo.com/mma/articles/israel-adesanya-opponent-makes-weight-125735153.html",
-          "title": "Israel Adesanya’s opponent makes weight on 3 days’ notice to rescue UFC Saudi Arabia main event"
-        },
-        {
-          "source": "MMA Fighting",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOaFJoMlgxNmhCVVdMY1JmUTJ4WTBJM3hiOUptRF9OdGhyU0NhMEVKY21YQlBzVy05UzBPSDQzMTkyWWFkY0R5eTdmVW5qazliUHByN1NvLW1CNlFYQ2JiWEZTeC10SzFIVXBfRkFicmlMWGs0dXdvVU9oUHNURUxVTkU1LXVnR3dCRnlySHZwSXdaaWNjTlZldXRxNEV6SHMwc1oyRDFGdWx4UVZvaV9NTXNJX09wUWdaSjB0eHRJakw2OUdDNlhmZHpnay1oTHJvc3Uzbg?oc=5",
-          "title": "Shara Bullet out of UFC Saudia Arabia main event, Israel Adesanya faces replacement on 3 days’ notice"
-        }
-      ],
-      "first_seen": "2026-12-04T05:43:36+00:00"
-    },
-    {
-      "key": "9b2371682e",
-      "title": "UFC 335 main event update after Charles Oliveira undergoes late medical procedure",
-      "summary": "UFC 335 main event update after Charles Oliveira undergoes late medical procedure Yahoo Sports",
-      "lang": "en",
-      "sport": "combat",
-      "outlets": 3,
-      "growth": 0,
-      "heat": 8.98,
-      "kun_khmer": false,
-      "needs_source": false,
-      "published": "2026-12-04T13:27:26+00:00",
-      "refs": [
-        {
-          "source": "Yahoo Sports",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTXRHMUIzMHpkQmxicTRjRWlsMUR2M0hINF9JNU5CUzYtODhGNGI5RHRuT01rcF9RenEwM0hZaldXY25vVEQtVDFqMXRTSXFHeHEtUEZEdE11enFkbERKUTdPYUtmSWZxem1WM2d6X0R6dUJiZmpBRENLUFZ6Qmhjb1ZpTldsUQ?oc=5",
-          "title": "UFC 335 main event update after Charles Oliveira undergoes late medical procedure"
-        },
-        {
-          "source": "Yahoo Sports – MMA",
-          "link": "https://sports.yahoo.com/mma/articles/ufc-335-main-event-charles-132726672.html",
-          "title": "UFC 335 main event update after Charles Oliveira undergoes late medical procedure"
-        },
-        {
-          "source": "MMA Sucka",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQN1MzSm1feFlZTl85eHhGd056MVJfM1RKNHBMVlZldjhRN2tnMTExQzlGblYwTWotTzdLZFhtNTRReVVVMzVkYk13VzNReU52c2U0QUJ2SERWZnhUNUplTENQU3VfUno0QmdGYTVDUjdLNnkteUZmd0RuanpKWUhuWERUbC1BcXl0anI5V2E5R0R4eUtNeGNjSEoyWVVqV0x5Y3dxZnFrVkNMQVNMeUEwUkRGNEpBNGgxREZTcm5nUFFYZmtlVlE?oc=5",
-          "title": "Charles Oliveira Reportedly Needs Last-Minute Dental Procedure Before UFC 335 Clash With Diego Lopes"
-        }
-      ],
-      "first_seen": "2026-12-04T14:07:26+00:00"
+      "first_seen": "2026-12-04T17:43:15+00:00"
     }
   ],
   "combat_sent": [
@@ -4723,25 +4673,6 @@
     }
   ],
   "first_seen": {
-    "c33a7f981f": "2026-12-02T09:43:02+00:00",
-    "e9f02ef7e6": "2026-12-02T09:43:02+00:00",
-    "d579bae9fa": "2026-12-02T09:43:02+00:00",
-    "0057803041": "2026-12-02T09:43:02+00:00",
-    "de1b85d5f5": "2026-12-02T09:43:02+00:00",
-    "cc1c8ef9d9": "2026-12-02T09:43:02+00:00",
-    "f710e79795": "2026-12-02T09:43:02+00:00",
-    "a985d480c1": "2026-12-02T09:43:02+00:00",
-    "6cf3a8e4fe": "2026-12-02T09:43:02+00:00",
-    "09f5b24281": "2026-12-02T09:43:02+00:00",
-    "53c32f88da": "2026-12-02T09:43:02+00:00",
-    "cb4556b627": "2026-12-02T09:43:02+00:00",
-    "828f3579de": "2026-12-02T09:43:02+00:00",
-    "c9edb77137": "2026-12-02T09:43:02+00:00",
-    "6afbf4def7": "2026-12-02T09:43:02+00:00",
-    "d29e72ba0a": "2026-12-02T09:43:02+00:00",
-    "a4a68c82a8": "2026-12-02T09:43:02+00:00",
-    "d4471a70c1": "2026-12-02T17:43:22+00:00",
-    "1f1b55e877": "2026-12-02T17:43:22+00:00",
     "71f0c78aa0": "2026-12-02T17:43:22+00:00",
     "b27e1c50d8": "2026-12-02T17:43:22+00:00",
     "e79445ac21": "2026-12-02T17:43:22+00:00",
@@ -5022,22 +4953,51 @@
     "761574c976": "2026-12-04T14:07:26+00:00",
     "26f8fa065e": "2026-12-04T14:07:26+00:00",
     "a8d70b5472": "2026-12-04T14:07:26+00:00",
-    "6e4b05eef2": "2026-12-04T14:07:26+00:00"
+    "6e4b05eef2": "2026-12-04T14:07:26+00:00",
+    "263f5217ac": "2026-12-04T17:43:15+00:00",
+    "da17bbf805": "2026-12-04T17:43:15+00:00",
+    "259ccccf38": "2026-12-04T17:43:15+00:00",
+    "651985e4d2": "2026-12-04T17:43:15+00:00",
+    "9fc970fcaa": "2026-12-04T17:43:15+00:00",
+    "bec29b3528": "2026-12-04T17:43:15+00:00",
+    "bbc18ee7d9": "2026-12-04T17:43:15+00:00",
+    "0dde884bde": "2026-12-04T17:43:15+00:00",
+    "c1e6fdc5b5": "2026-12-04T17:43:15+00:00",
+    "08ff648fa2": "2026-12-04T17:43:15+00:00",
+    "0a5882156e": "2026-12-04T17:43:15+00:00",
+    "2f4d12cc44": "2026-12-04T17:43:15+00:00",
+    "18f227dfc6": "2026-12-04T17:43:15+00:00",
+    "d3d99e2767": "2026-12-04T17:43:15+00:00",
+    "bdbbc276b3": "2026-12-04T17:43:15+00:00",
+    "f495e2aefe": "2026-12-04T17:43:15+00:00",
+    "5b4ee7cd2d": "2026-12-04T17:43:15+00:00",
+    "0221395c5f": "2026-12-04T17:43:15+00:00",
+    "f90bef6d89": "2026-12-04T17:43:15+00:00"
   },
   "board": {
     "en": [
       {
-        "key": "c6342810f9",
-        "title": "Verstappen on top ahead of Ferraris in opening Abu Dhabi F1 GP practice",
-        "summary": "ABU DHABI, Dec 4 — Max Verstappen topped the times for Red Bull ahead of Ferrari’s Charles Leclerc in today’s opening fr...",
+        "key": "da17bbf805",
+        "title": "Norris heads Verstappen in Abu Dhabi practice",
+        "summary": "McLaren's Lando Norris is fastest from Red Bull's Max Verstappen in Friday practice at the Abu Dhabi Grand Prix.",
         "lang": "en",
         "sport": "motorsport",
         "outlets": 4,
-        "growth": -7,
-        "heat": 22.8,
-        "published": "2026-12-04T12:00:00+00:00",
-        "latest": "2026-12-04T12:00:00+00:00",
+        "growth": -3,
+        "heat": 22.97,
+        "published": "2026-12-04T15:19:52+00:00",
+        "latest": "2026-12-04T15:19:52+00:00",
         "refs": [
+          {
+            "source": "BBC Sport",
+            "link": "https://www.bbc.co.uk/sport/formula1/articles/cm3vgey1evpxo?at_medium=RSS&at_campaign=rss",
+            "title": "Norris heads Verstappen in Abu Dhabi practice"
+          },
+          {
+            "source": "Sky Sports",
+            "link": "https://www.skysports.com/f1/news/12040/13619831/abu-dhabi-gp-lando-norris-tops-max-verstappen-in-practice-two-as-mclaren-red-bull-battle-for-third-in-constructors-championship-hots-up",
+            "title": "Norris edges Verstappen in Abu Dhabi practice as McLaren-Red Bull battle hots up"
+          },
           {
             "source": "Malay Mail – Sports",
             "link": "https://www.malaymail.com/news/sports/2026/12/04/verstappen-on-top-ahead-of-ferraris-in-opening-abu-dhabi-f1-gp-practice/245988",
@@ -5046,83 +5006,52 @@
           {
             "source": "The Straits Times – Sport",
             "link": "https://www.straitstimes.com/sport/formula-one/verstappen-fastest-in-first-abu-dhabi-practice",
-            "title": "Verstappen fastest in first Abu Dhabi practice"
+            "title": "Norris leads Verstappen in Abu Dhabi practice"
+          }
+        ],
+        "first_seen": "2026-12-04T17:43:15+00:00",
+        "headline_own": "Norris and Verstappen set the pace during Abu Dhabi Grand Prix practice runs"
+      },
+      {
+        "key": "bec29b3528",
+        "title": "Pochettino says United ‘not in the best mental state’; Nyoni signs six-year Liverpool deal: football – live",
+        "summary": "⚽ All the latest football news going into the weekend ⚽ Fixtures | Tables | Ten things to look out for | Mail Gregg The weekend’s FA Cup fixtures here. Friday 4 December 7.30pm – Wimborne Town v Bradford City 7.45pm – Wycombe Wanderers v MK Dons 3pm – Chesterfield v Cheltenham Town 3pm – Wigan Athletic v Barnsley 3pm – Exeter City v Stevenage 3pm – York City v Carlisle United 3pm – Colchester Unit",
+        "lang": "en",
+        "sport": "football",
+        "outlets": 5,
+        "growth": 0,
+        "heat": 16.27,
+        "published": "2026-12-04T17:25:17+00:00",
+        "latest": "2026-12-04T17:25:17+00:00",
+        "refs": [
+          {
+            "source": "The Guardian Sport",
+            "link": "https://www.theguardian.com/football/live/2026/dec/04/premier-league-fa-cup-news-tottenham-revival-stalls-and-more-football-live",
+            "title": "Pochettino says United ‘not in the best mental state’; Nyoni signs six-year Liverpool deal: football – live"
           },
           {
-            "source": "BBC Sport – Formula 1",
-            "link": "https://www.bbc.co.uk/sport/formula1/articles/cm3vgey1evpxo?at_medium=RSS&at_campaign=rss",
-            "title": "Verstappen heads Ferraris in Abu Dhabi practice"
+            "source": "The Independent – Sport",
+            "link": "https://www.independent.co.uk/sport/football/man-utd-latest-news-pochettino-press-conference-b3096895.html",
+            "title": "Mauricio Pochettino explains slow Man United start and lack of ‘magic touch’"
+          },
+          {
+            "source": "The Straits Times – Sport",
+            "link": "https://www.straitstimes.com/sport/football/every-game-is-must-win-for-manchester-united-says-pochettino",
+            "title": "Every game is must-win for Manchester United, says Pochettino"
           },
           {
             "source": "Sky Sports",
-            "link": "https://www.skysports.com/f1/news/12040/13619830/abu-dhabi-gp-max-verstappen-fastest-in-first-practice-for-red-bull-as-mercedes-trial-macarena-wing-for-first-time",
-            "title": "Verstappen sets stellar first practice pace in Abu Dhabi"
+            "link": "https://www.skysports.com/football/live-blog/12040/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+            "title": "Liverpool latest: Nyoni signs new long-term contract"
+          },
+          {
+            "source": "Malay Mail – Sports",
+            "link": "https://www.malaymail.com/news/sports/2026/12/04/beckham-backs-pochettino-to-revive-man-united-if-given-time/245840",
+            "title": "Beckham backs Pochettino to revive Man United if given time"
           }
         ],
-        "first_seen": "2026-12-04T13:42:57+00:00",
-        "headline_own": "Max Verstappen posts fastest time in first practice session in Abu Dhabi"
-      },
-      {
-        "key": "2d34189475",
-        "title": "Klay Thompson passes Ray Allen for 3rd on NBA’s 3-pointers list",
-        "summary": "MIAMI — Klay Thompson acknowledged the obvious. On the brink of passing one of his idols for a piece of NBA history, the Miami Heat sharpshooter was feeling the pressure. And then years and years of habits took over. Thompson is now No. 3 in 3s, after passing former Heat guard Ray Allen for third",
-        "lang": "en",
-        "sport": "basketball",
-        "outlets": 3,
-        "growth": -2,
-        "heat": 22.53,
-        "published": "2026-12-04T15:25:01+00:00",
-        "latest": "2026-12-04T15:25:01+00:00",
-        "refs": [
-          {
-            "source": "Inquirer Sports",
-            "link": "https://sports.inquirer.net/709939/klay-thompson-passes-ray-allen-for-3rd-on-nbas-3-pointers-list",
-            "title": "Klay Thompson passes Ray Allen for 3rd on NBA’s 3-pointers list"
-          },
-          {
-            "source": "Yahoo Sports – NBA",
-            "link": "https://sports.yahoo.com/nba/breaking-news/article/klay-thompson-passes-ray-allen-sits-in-third-on-nbas-all-time-3-pointers-list-in-win-over-wizards-133216512.html",
-            "title": "Klay Thompson passes Ray Allen, sits in third on NBA's all-time 3-pointers list in win over Wizards"
-          },
-          {
-            "source": "ESPN",
-            "link": "https://www.espn.com/nba/story/_/id/50678964/klay-thompson-3-pointer-list-ray-allen",
-            "title": "Klay Thompson's impressive journey up the NBA's 3-point list"
-          }
-        ],
-        "first_seen": "2026-12-04T09:43:12+00:00",
-        "headline_own": "Klay Thompson moves into third place on NBA career three-pointers list"
-      },
-      {
-        "key": "958772d7d2",
-        "title": "ECB blocks Moeen Ali and seven other English cricketers from Afghanistan Premier League",
-        "summary": "The former England all-rounder was among those bought at last month's auction with the tournament to begin on 27 December in the UAE",
-        "lang": "en",
-        "sport": "football",
-        "outlets": 3,
-        "growth": 0,
-        "heat": 18.2,
-        "published": "2026-12-04T12:38:18+00:00",
-        "latest": "2026-12-04T12:38:18+00:00",
-        "refs": [
-          {
-            "source": "The Independent – Sport",
-            "link": "https://www.independent.co.uk/sport/cricket/ecb-moeen-ali-block-afghanistan-premier-league-b3096849.html",
-            "title": "ECB blocks Moeen Ali and seven other English cricketers from Afghanistan Premier League"
-          },
-          {
-            "source": "BBC Sport",
-            "link": "https://www.bbc.co.uk/sport/cricket/articles/c9vg2d627gn6o?at_medium=RSS&at_campaign=rss",
-            "title": "ECB could block players from Afghanistan league"
-          },
-          {
-            "source": "The Guardian – Cricket",
-            "link": "https://www.theguardian.com/sport/2026/dec/03/ecb-block-english-cricketers-playing-afghanistan-t20-franchise-league",
-            "title": "ECB to block English cricketers from playing in Afghanistan T20 franchise league"
-          }
-        ],
-        "first_seen": "2026-12-04T13:42:57+00:00",
-        "headline_own": "ECB stops Moeen Ali and seven other cricketers from joining Afghanistan league"
+        "first_seen": "2026-12-04T17:43:15+00:00",
+        "headline_own": "Pochettino assesses Manchester United while Nyoni signs a fresh Liverpool deal"
       },
       {
         "key": "d7e7bf3d02",
@@ -5130,9 +5059,9 @@
         "summary": "With the Australian Open set to kick off in just over a month, Carlos Alcaraz will be setting his sights on an eighth Grand Slam...",
         "lang": "en",
         "sport": "tennis",
-        "outlets": 5,
+        "outlets": 4,
         "growth": 0,
-        "heat": 18.05,
+        "heat": 15.08,
         "published": "2026-12-04T10:00:00+00:00",
         "latest": "2026-12-04T12:37:40+00:00",
         "refs": [
@@ -5152,11 +5081,6 @@
             "title": "Rory McIlroy climbs Australian Open leaderboard with improved second round"
           },
           {
-            "source": "Sky Sports",
-            "link": "https://www.skysports.com/golf/news/12040/13619829/rory-mcilroy-six-off-australian-open-leader-joaquin-niemann-at-halfway-stage-after-improved-second-round",
-            "title": "McIlroy 'much better' at Australian Open but six off leader Niemann"
-          },
-          {
             "source": "The Straits Times – Sport",
             "link": "https://www.straitstimes.com/sport/golf/mcilroy-fights-back-at-australian-open-as-niemann-leads",
             "title": "Rory McIlroy fights back at Australian Open as Joaquin Niemann leads"
@@ -5166,66 +5090,30 @@
         "headline_own": "Joaquin Niemann leads Australian Open as Rory McIlroy moves up leaderboard"
       },
       {
-        "key": "b956cffb94",
-        "title": "NBA: Kings fire coach Doug Christie after a 2-19 start",
-        "summary": "The Sacramento Kings fired coach Doug Christie on Thursday after a 2-19 start to the NBA season that is the worst in franchise history. Christie was dismissed following the team’s latest loss on Wednesday night in Phoenix, and the Kings said assistant Mike Woodson will be the interim coach. “I want to thank Doug for",
+        "key": "958772d7d2",
+        "title": "ECB blocks Moeen Ali and seven other English cricketers from Afghanistan Premier League",
+        "summary": "The former England all-rounder was among those bought at last month's auction with the tournament to begin on 27 December in the UAE",
         "lang": "en",
-        "sport": "basketball",
+        "sport": "football",
         "outlets": 2,
         "growth": 0,
-        "heat": 17.21,
-        "published": "2026-12-04T14:51:24+00:00",
-        "latest": "2026-12-04T14:51:24+00:00",
+        "heat": 14.33,
+        "published": "2026-12-04T12:38:18+00:00",
+        "latest": "2026-12-04T12:38:18+00:00",
         "refs": [
-          {
-            "source": "Inquirer Sports",
-            "link": "https://sports.inquirer.net/709925/nba-kings-fire-coach-doug-christie-after-a-2-19-start",
-            "title": "NBA: Kings fire coach Doug Christie after a 2-19 start"
-          },
-          {
-            "source": "Yahoo Sports – NBA",
-            "link": "https://sports.yahoo.com/nba/article/the-kings-fired-doug-christie-but-the-nbas-worst-team-has-bigger-problems-223242052.html",
-            "title": "The Kings fired Doug Christie, but the NBA's worst team has bigger problems"
-          }
-        ],
-        "first_seen": "2026-12-04T09:43:12+00:00",
-        "headline_own": "Sacramento Kings dismiss Doug Christie following a 2-19 record"
-      },
-      {
-        "key": "b04f101073",
-        "title": "New Israel Adesanya opponent lifts lid on late-notice fight with UFC legend",
-        "summary": "Roman Kopylov is stepping in for the ill Shara Magomedov on two days’ notice",
-        "lang": "en",
-        "sport": "combat",
-        "outlets": 4,
-        "growth": 0,
-        "heat": 13.76,
-        "published": "2026-12-04T13:04:05+00:00",
-        "latest": "2026-12-04T13:04:05+00:00",
-        "refs": [
-          {
-            "source": "Yahoo Sports – MMA",
-            "link": "https://sports.yahoo.com/mma/articles/israel-adesanya-opponent-lifts-lid-125350399.html",
-            "title": "New Israel Adesanya opponent lifts lid on late-notice fight with UFC legend"
-          },
           {
             "source": "The Independent – Sport",
-            "link": "https://www.independent.co.uk/sport/ufc/roman-kopylov-record-israel-adesanya-ufc-saudi-arabia-b3096845.html",
-            "title": "New Israel Adesanya opponent lifts lid on late-notice fight with UFC legend"
+            "link": "https://www.independent.co.uk/sport/cricket/ecb-moeen-ali-block-afghanistan-premier-league-b3096849.html",
+            "title": "ECB blocks Moeen Ali and seven other English cricketers from Afghanistan Premier League"
           },
           {
-            "source": "MMA Fighting",
-            "link": "https://www.mmafighting.com/ufc/524293/between-the-links-ufc-saudi-arabia-israel-adesanya-arman-tsarukyan-vs-henry-cejudo-more",
-            "title": "Between the Links: UFC Saudi Arabia, Israel Adesanya, Arman Tsarukyan vs. Henry Cejudo, more"
-          },
-          {
-            "source": "Sherdog",
-            "link": "https://www.sherdog.com/news/news/Roman-Kopylovs-teammate-predicts-quick-KO-of-Israel-Adesanya-203853",
-            "title": "Roman Kopylov's teammate predicts quick KO of Israel Adesanya"
+            "source": "The Guardian – Cricket",
+            "link": "https://www.theguardian.com/sport/2026/dec/03/ecb-block-english-cricketers-playing-afghanistan-t20-franchise-league",
+            "title": "ECB to block English cricketers from playing in Afghanistan T20 franchise league"
           }
         ],
         "first_seen": "2026-12-04T13:42:57+00:00",
-        "headline_own": "New rival speaks on taking short-notice bout against Israel Adesanya"
+        "headline_own": "ECB stops Moeen Ali and seven other cricketers from joining Afghanistan league"
       },
       {
         "key": "e8f33c7ac2",
@@ -5235,7 +5123,7 @@
         "sport": "football",
         "outlets": 5,
         "growth": 0,
-        "heat": 13.75,
+        "heat": 13.97,
         "published": "2026-12-04T02:46:00+00:00",
         "latest": "2026-12-04T02:46:00+00:00",
         "refs": [
@@ -5255,9 +5143,9 @@
             "title": "Tottenham held to frustrating draw as battling Fulham earn vital Premier League point"
           },
           {
-            "source": "Sky Sports – Football",
-            "link": "https://www.skysports.com/watch/video/13619769/spurs-1-1-fulham-premier-league-highlights",
-            "title": "Spurs' winning home run ended by draw with Fulham"
+            "source": "The Straits Times – Sport",
+            "link": "https://www.straitstimes.com/sport/football/fulham-check-tottenham-hotspurs-premier-league-momentum",
+            "title": "Fulham check Tottenham Hotspur’s Premier League momentum"
           },
           {
             "source": "BBC Sport",
@@ -5269,308 +5157,333 @@
         "headline_own": "Tottenham and Fulham share points after 1-1 Premier League result"
       },
       {
-        "key": "1f2d9b8253",
-        "title": "Nick Kyrgios set for comeback from doping ban at low-level event",
-        "summary": "MELBOURNE–Nick Kyrgios is set to make his return from a doping ban at a low-level event in Melbourne on December 12, with the temperamental Australian “looking forward to getting out there”. The 31-year-old, who reached the Wimbledon final in 2022, will feature at a new state versus state competition, appearing for a combined New South",
+        "key": "bbc18ee7d9",
+        "title": "De Zerbi: I was at Spurs' last win over Arsenal - and I want to repeat it",
+        "summary": "It has been over four years since Tottenham last beat Arsenal.",
         "lang": "en",
-        "sport": "tennis",
-        "outlets": 2,
+        "sport": null,
+        "outlets": 3,
         "growth": 0,
-        "heat": 12.98,
-        "published": "2026-12-04T15:54:38+00:00",
-        "latest": "2026-12-04T15:54:38+00:00",
+        "heat": 11.5,
+        "published": "2026-12-04T17:00:00+00:00",
+        "latest": "2026-12-04T17:00:00+00:00",
         "refs": [
           {
-            "source": "Inquirer Sports",
-            "link": "https://sports.inquirer.net/709946/nick-kyrgios-set-for-comeback-from-doping-ban-at-low-level-event",
-            "title": "Nick Kyrgios set for comeback from doping ban at low-level event"
-          },
-          {
-            "source": "Yahoo Sports – Tennis",
-            "link": "https://sports.yahoo.com/tennis/articles/every-grand-slam-wild-card-030000713.html",
-            "title": "How every Grand Slam wild card performed in 2026 as Nick Kyrgios and Serena Williams bid for Australian Open spots"
-          }
-        ],
-        "first_seen": "2026-12-04T09:43:12+00:00",
-        "headline_own": "Nick Kyrgios prepares for return to competition after serving doping suspension"
-      },
-      {
-        "key": "f7f39b2382",
-        "title": "Manchester United fans organise protest against plans to leave Old Trafford",
-        "summary": "The protest will take place before United’s next game in the Premier League, against Coventry",
-        "lang": "en",
-        "sport": "football",
-        "outlets": 4,
-        "growth": 0,
-        "heat": 11.95,
-        "published": "2026-12-04T12:37:16+00:00",
-        "latest": "2026-12-04T12:37:16+00:00",
-        "refs": [
-          {
-            "source": "The Independent – Sport",
-            "link": "https://www.independent.co.uk/sport/football/manchester-united-fans-protest-old-trafford-relocation-b3096823.html",
-            "title": "Manchester United fans organise protest against plans to leave Old Trafford"
-          },
-          {
-            "source": "Yahoo Sports – Soccer",
-            "link": "https://sports.yahoo.com/soccer/articles/manchester-united-fans-organise-protest-115552326.html",
-            "title": "Manchester United fans organise protest against plans to leave Old Trafford"
-          },
-          {
-            "source": "The Guardian – Football",
-            "link": "https://www.theguardian.com/football/video/2026/dec/03/xabi-alonso-saved-and-manchester-uniteds-relegation-battle-football-weekly-video",
-            "title": "Xabi Alonso saved and Manchester United’s relegation battle | Football Weekly – video"
+            "source": "Sky Sports",
+            "link": "https://www.skysports.com/football/news/12040/13620012/tottenham-vs-arsenal-roberto-de-zerbi-aiming-to-earn-spurs-first-win-over-north-london-rivals-in-four-years",
+            "title": "De Zerbi: I was at Spurs' last win over Arsenal - and I want to repeat it"
           },
           {
             "source": "The Straits Times – Sport",
-            "link": "https://www.straitstimes.com/sport/football/too-big-to-fail-manchester-uniteds-alarming-slide-sparks-relegation-talk",
-            "title": "Too big to fail? Manchester United’s alarming slide sparks relegation talk"
-          }
-        ],
-        "first_seen": "2026-12-04T14:07:26+00:00",
-        "headline_own": "Manchester United supporters plan to demonstrate against relocating from Old Trafford."
-      },
-      {
-        "key": "fef8606e63",
-        "title": "Florian Wirtz broke 19-year Liverpool record against Sunderland",
-        "summary": "Florian Wirtz gives Liverpool a Steven Gerrard level attacking threatLiverpool are still a work in progress under Andoni Iraola. That much was obvious in the injury-time win over Sunderland. The struc...",
-        "lang": "en",
-        "sport": null,
-        "outlets": 4,
-        "growth": 0,
-        "heat": 11.94,
-        "published": "2026-12-04T13:50:00+00:00",
-        "latest": "2026-12-04T13:50:00+00:00",
-        "refs": [
-          {
-            "source": "Yahoo Sports – Soccer",
-            "link": "https://sports.yahoo.com/soccer/articles/florian-wirtz-broke-19-liverpool-135000900.html",
-            "title": "Florian Wirtz broke 19-year Liverpool record against Sunderland"
-          },
-          {
-            "source": "The Independent – Sport",
-            "link": "https://www.independent.co.uk/sport/football/pro-ref-liverpool-sunderland-florian-wirtz-goal-var-b3096653.html",
-            "title": "Sunderland: Pro Ref has acknowledged mistake made in lead-up to Liverpool opener"
+            "link": "https://www.straitstimes.com/sport/football/arsenals-wobble-gives-revived-spurs-derby-belief",
+            "title": "Arsenal’s wobble gives revived Spurs derby belief"
           },
           {
             "source": "BBC Sport",
-            "link": "https://www.bbc.co.uk/sport/football/articles/cqd01y7zvdp1o?at_medium=RSS&at_campaign=rss",
-            "title": "Liverpool opener included mistake, Pro Ref tells Sunderland"
-          },
-          {
-            "source": "Sky Sports – Football",
-            "link": "https://www.skysports.com/football/news/11095/13619727/sunderland-say-pro-ref-chief-howard-webb-acknowledged-mistake-in-build-up-to-florian-wirtzs-opener-for-liverpool",
-            "title": "Pro Ref admits mistake in Liverpool opener vs Sunderland"
+            "link": "https://www.bbc.co.uk/sport/football/articles/c623jrn9k9gjo?at_medium=RSS&at_campaign=rss",
+            "title": "Missing the Maddison X-factor - De Zerbi struggles for Spurs fix"
           }
         ],
-        "first_seen": "2026-12-04T14:07:26+00:00",
-        "headline_own": "Officials admit error in build-up to Liverpool opening goal against Sunderland."
+        "first_seen": "2026-12-04T17:43:15+00:00",
+        "headline_own": "De Zerbi targets another Tottenham victory against Arsenal in upcoming derby"
+      },
+      {
+        "key": "ddd60b5729",
+        "title": "Lewis Hamilton rejects Ferrari team orders, says he has his own plan",
+        "summary": "ABU DHABI–Lewis Hamilton said on Thursday that he neither expects nor wants Ferrari to issue team orders again, and revealed he has put forward a plan to resolve his costly clashes with teammate Charles Leclerc. Speaking ahead of this weekend’s season-ending Abu Dhabi Grand Prix, the seven-time champion said Ferrari had “made great strides” in",
+        "lang": "en",
+        "sport": "motorsport",
+        "outlets": 4,
+        "growth": 0,
+        "heat": 11.43,
+        "published": "2026-12-04T15:51:20+00:00",
+        "latest": "2026-12-04T15:51:20+00:00",
+        "refs": [
+          {
+            "source": "Inquirer Sports",
+            "link": "https://sports.inquirer.net/709942/lewis-hamilton-rejects-ferrari-team-orders-says-he-has-his-own-plan",
+            "title": "Lewis Hamilton rejects Ferrari team orders, says he has his own plan"
+          },
+          {
+            "source": "Malay Mail – Sports",
+            "link": "https://www.malaymail.com/news/sports/2026/12/04/hamilton-rejects-ferrari-team-orders-proposes-plan-to-resolve-leclerc-clashes/245839",
+            "title": "Hamilton rejects Ferrari team orders, proposes plan to resolve Leclerc clashes"
+          },
+          {
+            "source": "The Guardian Sport",
+            "link": "https://www.theguardian.com/sport/2026/dec/03/hamilton-wants-ferrari-to-engage-with-his-plan-to-avoid-clashes-with-leclerc-in-2027",
+            "title": "Hamilton wants Ferrari to engage with his plan to avoid clashes with Leclerc in 2027"
+          },
+          {
+            "source": "The Straits Times – Sport",
+            "link": "https://www.straitstimes.com/sport/formula-one/hamilton-says-money-in-all-the-wrong-places-as-children-starve",
+            "title": "Lewis Hamilton says money ‘in all the wrong places’ as children starve"
+          }
+        ],
+        "first_seen": "2026-12-04T09:43:12+00:00",
+        "headline_own": "Lewis Hamilton dismisses Ferrari instructions and suggests his own strategy"
+      },
+      {
+        "key": "0dde884bde",
+        "title": "Curtis Blaydes: Sergei Pavlovich 'is very beatable,' movement key for Alex Pereira",
+        "summary": "Curtis Blaydes broke down Alex Pereira's keys to victory at UFC 335.",
+        "lang": "en",
+        "sport": "combat",
+        "outlets": 2,
+        "growth": 0,
+        "heat": 9.9,
+        "published": "2026-12-04T17:10:27+00:00",
+        "latest": "2026-12-04T17:10:27+00:00",
+        "refs": [
+          {
+            "source": "Yahoo Sports – MMA",
+            "link": "https://sports.yahoo.com/mma/articles/curtis-blaydes-sergei-pavlovich-very-171027438.html",
+            "title": "Curtis Blaydes: Sergei Pavlovich 'is very beatable,' movement key for Alex Pereira"
+          },
+          {
+            "source": "Sherdog",
+            "link": "https://www.sherdog.com/news/news/UFC-heavyweight-doubts-Alex-Pereira-is-big-enough-for-division-yet-203849",
+            "title": "UFC heavyweight doubts Alex Pereira is big enough for division yet"
+          }
+        ],
+        "first_seen": "2026-12-04T17:43:15+00:00",
+        "headline_own": "Curtis Blaydes questions Alex Pereira's size and previews Sergei Pavlovich"
+      },
+      {
+        "key": "c1e6fdc5b5",
+        "title": "Jiri Prochazka shoots down Jan Blachowicz fight talk ahead of potential division change, Blachowicz responds",
+        "summary": "Jiri Prochazka vs. Jan Blachowicz might never happen, with Prochazka potentially exiting their weight class entirely. The two former UFC light heavyweight champions have gone back and forth over the years over a potential fight, and with both currently on losing streaks, the likelihood of the matchup seems as high as ever. However, Prochazka apparently […]",
+        "lang": "en",
+        "sport": "combat",
+        "outlets": 3,
+        "growth": 0,
+        "heat": 9.86,
+        "published": "2026-12-04T17:00:00+00:00",
+        "latest": "2026-12-04T17:00:00+00:00",
+        "refs": [
+          {
+            "source": "MMA Fighting",
+            "link": "https://www.mmafighting.com/ufc/524531/jiri-prochazka-shoots-down-jan-blachowicz-fight-talk-ahead-of-potential-division-change-blachowicz-responds",
+            "title": "Jiri Prochazka shoots down Jan Blachowicz fight talk ahead of potential division change, Blachowicz responds"
+          },
+          {
+            "source": "Yahoo Sports – MMA",
+            "link": "https://sports.yahoo.com/mma/articles/jiri-prochazka-sees-3-weight-142049826.html",
+            "title": "Jiri Prochazka sees 3 weight classes as options for his UFC return after back-to-back knockouts"
+          },
+          {
+            "source": "Sherdog",
+            "link": "https://www.sherdog.com/news/news/Jiri-Prochazka-reveals-what-went-wrong-in-KO-loss-to-Navajo-Stirling-at-UFC-Qatar-203852",
+            "title": "Jiri Prochazka reveals what went wrong in KO loss to Navajo Stirling at UFC Qatar"
+          }
+        ],
+        "first_seen": "2026-12-04T17:43:15+00:00",
+        "headline_own": "Jiri Prochazka dismisses Jan Blachowicz bout while weighing possible weight moves"
       }
     ],
     "zh": [],
     "ru": [
       {
-        "key": "2dadef58b5",
-        "title": "РПЛ, расписание и результаты 17-го тура: «Спартак» — «Динамо», «Зенит» — «Балтика». Все матчи",
-        "summary": "Матчи 17-го тура чемпионата России-2026/27.",
+        "key": "08ff648fa2",
+        "title": "Божина унесли на носилках в матче с «Махачкалой». Защитник «Крыльев» неудачно приземлился на руку после борьбы с Миро",
+        "summary": "Защитник « Крыльев Советов » Сергей Божин получил тяжелую травму во время матча 17-го тура Альфа-Банк РПЛ с « Динамо » Махачкала (1:1, перерыв). 32-летний футболист в конце первого тайма после верховой борьбы с форвардом Миро неудачно приземлился на руку и повредил ее. Божин не смог сам покинуть поле – его унесли на носилках. На 44-й минуте в игру вступил Дани Фернандес. Подробная статистика высту",
+        "lang": "ru",
+        "sport": "football",
+        "outlets": 3,
+        "growth": 0,
+        "heat": 10.34,
+        "published": "2026-12-04T17:32:00+00:00",
+        "latest": "2026-12-04T17:40:33+00:00",
+        "refs": [
+          {
+            "source": "Sports.ru",
+            "link": "https://www.sports.ru/football/1117457924-bozhina-unesli-na-nosilkax-v-matche-s-maxachkaloj-zashhitnik-krylev-ne.html",
+            "title": "Божина унесли на носилках в матче с «Махачкалой». Защитник «Крыльев» неудачно приземлился на руку после борьбы с Миро"
+          },
+          {
+            "source": "Championat",
+            "link": "https://www.championat.com/football/news-6726382-bozhina-unesli-na-nosilkah-posle-neudachnogo-padeniya-v-matche-s-dinamo-mh.html",
+            "title": "Божина унесли на носилках после неудачного падения в матче с «Динамо» Мх"
+          },
+          {
+            "source": "Спорт-Экспресс",
+            "link": "https://www.sport-express.ru/football/rfpl/news/dinamo-mahachkala-krylya-sovetov-bozhin-poluchil-zhutkuyu-travmu-ruki-2482538/",
+            "title": "«Динамо» Махачкала — «Крылья Советов»: Божин получил жуткую травму руки"
+          }
+        ],
+        "first_seen": "2026-12-04T17:43:15+00:00",
+        "headline_own": "Защитник «Крыльев Советов» Божин травмировал руку в игре с махачкалинцами"
+      },
+      {
+        "key": "0a5882156e",
+        "title": "На «Анжи Арене» пропало освещение во время матча махачкалинского «Динамо» и «Крыльев Советов»",
+        "summary": "Во время матча 17-го тура РПЛ между махачкалинским «Динамо» и «Крыльями Советов» на «Анжи Арене» пропало освещение.",
         "lang": "ru",
         "sport": "football",
         "outlets": 2,
         "growth": 0,
-        "heat": 10.18,
-        "published": "2026-12-04T08:20:00+00:00",
-        "latest": "2026-12-04T13:52:35+00:00",
+        "heat": 9.7,
+        "published": "2026-12-04T16:48:00+00:00",
+        "latest": "2026-12-04T16:58:47+00:00",
         "refs": [
           {
             "source": "Спорт-Экспресс",
-            "link": "https://www.sport-express.ru/football/rfpl/news/rpl-17-tur-raspisanie-i-rezultaty-spartak-dinamo-zenit-baltika-rodina-cska-krasnodar-rubin-4-6-dekabrya-2026-2482302/",
-            "title": "РПЛ, расписание и результаты 17-го тура: «Спартак» — «Динамо», «Зенит» — «Балтика». Все матчи"
+            "link": "https://www.sport-express.ru/football/rfpl/news/na-anzhi-arene-propalo-osveschenie-vo-vremya-matcha-mahachkalinskogo-dinamo-i-krylev-sovetov-v-17-m-ture-rpl-2482519/",
+            "title": "На «Анжи Арене» пропало освещение во время матча махачкалинского «Динамо» и «Крыльев Советов»"
           },
           {
             "source": "Championat",
-            "link": "https://www.championat.com/football/news-6726086-tyukavin-nazval-dvuh-igrokov-spartaka-kotoryh-priglasil-by-v-dinamo.html",
-            "title": "Тюкавин назвал двух игроков «Спартака», которых пригласил бы в «Динамо»"
+            "link": "https://www.championat.com/football/news-6726350-dinamo-mahachkala-krylya-sovetov-stolbov-sravnyal-schyot-na-24-j-minute.html",
+            "title": "«Динамо» Мх — «Крылья Советов»: Столбов сравнял счёт на 24-й минуте"
           }
         ],
-        "first_seen": "2026-12-04T09:43:12+00:00",
-        "headline_own": "Среди матчей 17-го тура РПЛ пройдут игры «Зенит» — «Балтика» и «Спартак» — «Динамо»"
+        "first_seen": "2026-12-04T17:43:15+00:00",
+        "headline_own": "Во время матча «Динамо» и «Крыльев Советов» на «Анжи Арене» погас свет"
       },
       {
-        "key": "b42a614a0c",
-        "title": "Российские пловцы завоевали бронзу в эстафете 4x200 м вольным стилем на ЧМ",
-        "summary": "",
+        "key": "2f4d12cc44",
+        "title": "«Детройт» повторил предложение «Сиэтла» и сохранил Эдвинссона",
+        "summary": "«Детройт» повторил предложение «Сиэтла» по контракту защитника Симона Эдвинссона, сообщает пресс-служба «Ред Уингз». Соглашение рассчитано на два года, общая сумма — 19 миллионов долларов.",
         "lang": "ru",
         "sport": null,
         "outlets": 3,
         "growth": 0,
-        "heat": 9.68,
-        "published": "2026-12-04T13:37:31+00:00",
-        "latest": "2026-12-04T13:37:31+00:00",
+        "heat": 9.66,
+        "published": "2026-12-04T16:16:00+00:00",
+        "latest": "2026-12-04T17:42:13+00:00",
         "refs": [
           {
-            "source": "РИА Новости Спорт",
-            "link": "https://ria.ru/20261204/plovtsy-2136198807.html",
-            "title": "Российские пловцы завоевали бронзу в эстафете 4x200 м вольным стилем на ЧМ"
-          },
-          {
-            "source": "Championat",
-            "link": "https://www.championat.com/other/news-6726062-rossijskie-plovcy-zavoevali-bronzovye-medali-v-estafete-4h200-m-volnym-stilem-na-chm-2026.html",
-            "title": "Российские пловцы завоевали бронзовые медали в эстафете 4х200 м вольным стилем на ЧМ-2026"
-          },
-          {
             "source": "Спорт-Экспресс",
-            "link": "https://www.sport-express.ru/swimming/news/sbornaya-rossii-vyigrala-bronzu-v-smeshannoy-estafete-4x50-m-volnym-stilem-na-chm-2482354/",
-            "title": "Сборная России выиграла бронзу в смешанной эстафете 4x50 м вольным стилем на ЧМ"
-          }
-        ],
-        "first_seen": "2026-12-04T13:42:57+00:00",
-        "headline_own": "Российские пловцы взяли бронзовые медали в эстафетах на чемпионате мира"
-      },
-      {
-        "key": "22a7045e34",
-        "title": "Норрис показал лучшее время во второй тренировке в Абу-Даби. Ферстаппен — второй",
-        "summary": "Пилот «Макларена» Ландо Норрис стал самым быстрым во второй свободной практике заключительного этапа сезона-2026 Формулы-1 в Абу-Даби.",
-        "lang": "ru",
-        "sport": null,
-        "outlets": 3,
-        "growth": 0,
-        "heat": 9.68,
-        "published": "2026-12-04T14:05:38+00:00",
-        "latest": "2026-12-04T14:05:38+00:00",
-        "refs": [
-          {
-            "source": "Championat",
-            "link": "https://www.championat.com/auto/news-6726106-formula-1-gran-pri-abu-dabi-2026-rezultaty-vtoroj-svobodnoj-praktiki-na-4-dekabrya-2026-goda.html",
-            "title": "Норрис показал лучшее время во второй тренировке в Абу-Даби. Ферстаппен — второй"
+            "link": "https://www.sport-express.ru/hockey/nhl/news/detroyt-povtoril-predlozhenie-sietla-i-sohranil-zaschitnika-simona-edvinssona-novosti-nhl-4-dekabrya-2026-2482499/",
+            "title": "«Детройт» повторил предложение «Сиэтла» и сохранил Эдвинссона"
           },
           {
-            "source": "Спорт-Экспресс",
-            "link": "https://www.sport-express.ru/autosport/formula1/news/ferstappen-pokazal-luchshee-vremya-v-pervoy-praktike-gran-pri-abu-dabi-2482351/",
-            "title": "Ферстаппен показал лучшее время в первой практике Гран-при Абу-Даби"
+            "source": "Чемпионат – Хоккей",
+            "link": "https://www.championat.com/hockey/news-6726228-detrojt-soobschil-chto-klub-povtoril-offershit-sietla-i-sohranil-edvinssona.html",
+            "title": "«Детройт» сообщил, что клуб повторил оффершит «Сиэтла» и сохранил Эдвинссона"
           },
           {
             "source": "Sports.ru",
-            "link": "https://www.sports.ru/automoto/1117455068-gran-pri-abu-dabi-2026-2-ya-praktika.html",
-            "title": "Гран-при Абу-Даби-2026. 2-я практика. Норрис – 1-й, Ферстаппен – 2-й, Расселл – 3-й"
+            "link": "https://www.sports.ru/hockey/1117457904-genmenedzher-detrojta-u-nas-est-12-mesyaczev-chtoby-izmenit-mnenie.html",
+            "title": "Генменеджер «Детройта»: «У нас есть 12 месяцев, чтобы изменить мнение Эдвинссона. Ему устроят совместный ужин, чтобы было проще вернуться в коллектив»"
           }
         ],
-        "first_seen": "2026-12-04T14:07:26+00:00",
-        "headline_own": "Норрис стал лидером второй свободной практики Гран-при Абу-Даби, Ферстаппен занял второе место."
+        "first_seen": "2026-12-04T17:43:15+00:00",
+        "headline_own": "«Детройт» оставил в составе Эдвинссона, повторив контрактный оффер «Сиэтла»"
       },
       {
-        "key": "12f541b593",
-        "title": "Фонбет Чемпионат КХЛ. «Сибирь» принимает «Спартак», ЦСКА в гостях у «Нефтехимика», «Локомотив» сыграет с «Северсталью», «Динамо» Минск против «Динамо» Москва",
-        "summary": "4 декабря « Сибирь » принимает « Спартак » в матче Фонбет Чемпионата КХЛ, ЦСКА сыграет с « Нефтехимиком » в гостях, « Локомотив » будет противостоять «Северстали», «Динамо» Минск встретится с «Динамо» Москва. Фонбет Чемпионат КХЛ ПРИМЕЧАНИЕ: время начала матча – московское. Таблица Фонбет Чемпионата КХЛ Статистика Фонбет Чемпионата КХЛ",
+        "key": "18f227dfc6",
+        "title": "Норрис прокомментировал первое место во второй практике Гран-при Абу-Даби",
+        "summary": "Пилот «Макларена» Ландо Норрис, показавший лучшее время во второй свободной практике Гран-при Абу-Даби, подвёл итоги первого дня гоночного уикенда.",
+        "lang": "ru",
+        "sport": null,
+        "outlets": 2,
+        "growth": 0,
+        "heat": 9.65,
+        "published": "2026-12-04T17:08:50+00:00",
+        "latest": "2026-12-04T17:08:50+00:00",
+        "refs": [
+          {
+            "source": "Championat",
+            "link": "https://www.championat.com/auto/news-6726356-norris-prokommentiroval-pervoe-mesto-vo-vtoroj-praktike-gran-pri-abu-dabi.html",
+            "title": "Норрис прокомментировал первое место во второй практике Гран-при Абу-Даби"
+          },
+          {
+            "source": "Спорт-Экспресс",
+            "link": "https://www.sport-express.ru/autosport/formula1/news/formula-1-gran-pri-abu-dabi-rezultaty-vtoroy-praktiki-4-dekabrya-2026-2482440/",
+            "title": "Норрис стал лучшим во второй практике Гран-при Абу-Даби"
+          }
+        ],
+        "first_seen": "2026-12-04T17:43:15+00:00",
+        "headline_own": "Норрис показал быстрейшее время во второй тренировке Гран-при Абу-Даби"
+      },
+      {
+        "key": "d3d99e2767",
+        "title": "\"Спартак\" обыграл \"Сибирь\" в матче КХЛ, Кейн набрал первое очко",
+        "summary": "",
         "lang": "ru",
         "sport": "hockey",
         "outlets": 3,
         "growth": 0,
-        "heat": 9.66,
-        "published": "2026-12-04T14:00:00+00:00",
-        "latest": "2026-12-04T14:00:00+00:00",
+        "heat": 9.45,
+        "published": "2026-12-04T15:02:42+00:00",
+        "latest": "2026-12-04T15:02:42+00:00",
+        "refs": [
+          {
+            "source": "РИА Новости Спорт",
+            "link": "https://ria.ru/20261204/spartak-2136230432.html",
+            "title": "\"Спартак\" обыграл \"Сибирь\" в матче КХЛ, Кейн набрал первое очко"
+          },
+          {
+            "source": "Спорт-Экспресс",
+            "link": "https://www.sport-express.ru/hockey/khl/news/keyn-nabral-pervoe-ochko-za-sibir-v-matche-so-spartakom-2482441/",
+            "title": "Кейн набрал первое очко за «Сибирь» в матче со «Спартаком»"
+          },
+          {
+            "source": "Чемпионат – Хоккей",
+            "link": "https://www.championat.com/hockey/news-6726092-evander-kejn-nabral-svoyo-pervoe-ochko-za-sibir-v-matche-so-spartakom.html",
+            "title": "Эвандер Кейн набрал своё первое очко за «Сибирь» в матче со «Спартаком»"
+          }
+        ],
+        "first_seen": "2026-12-04T17:43:15+00:00",
+        "headline_own": "«Спартак» победил «Сибирь», а Кейн записал в актив дебютный результативный балл"
+      },
+      {
+        "key": "bdbbc276b3",
+        "title": "Дегтярев: мировой спорт не сойдет с пути возвращения россиян на турниры",
+        "summary": "",
+        "lang": "ru",
+        "sport": "olympic",
+        "outlets": 2,
+        "growth": 0,
+        "heat": 7.98,
+        "published": "2026-12-04T17:27:19+00:00",
+        "latest": "2026-12-04T17:27:19+00:00",
+        "refs": [
+          {
+            "source": "РИА Новости Спорт",
+            "link": "https://ria.ru/20261204/sport-2136251656.html",
+            "title": "Дегтярев: мировой спорт не сойдет с пути возвращения россиян на турниры"
+          },
+          {
+            "source": "Спорт-Экспресс",
+            "link": "https://www.sport-express.ru/olympics/news/degtyarev-mirovoy-sport-ne-soydet-s-puti-vozvrascheniya-rossiyan-i-belorusov-2482515/",
+            "title": "Дегтярев: «Мировой спорт не сойдет с пути возвращения россиян и белорусов»"
+          }
+        ],
+        "first_seen": "2026-12-04T17:43:15+00:00",
+        "headline_own": "Дегтярев заявил о продолжении курса на допуск россиян к международным стартам"
+      },
+      {
+        "key": "f495e2aefe",
+        "title": "Олимпийская чемпионка Мария Шурочкина перенесла операцию. В ноябре она пострадала при пожаре в квартире",
+        "summary": "Двукратная олимпийская чемпионка по синхронному плаванию Мария Шурочкина перенесла операцию по пересадке кожи. 9 ноября спортсменку госпитализировали с ожогами тела после пожара в квартире. «Мария в среду перенесла операцию по пересадке кожи», – сообщил источник ТАСС, знакомый с ситуацией. Генеральный секретарь Федерации водных видов спорта России Радмир Габдуллин отметил, что Шурочкина находится ",
+        "lang": "ru",
+        "sport": "olympic",
+        "outlets": 2,
+        "growth": 0,
+        "heat": 7.98,
+        "published": "2026-12-04T17:27:00+00:00",
+        "latest": "2026-12-04T17:27:00+00:00",
         "refs": [
           {
             "source": "Sports.ru",
-            "link": "https://www.sports.ru/hockey/1117457278-fonbet-chempionat-kxl-sibir-primet-spartak-czska-v-gostyax-u-nefteximi.html",
-            "title": "Фонбет Чемпионат КХЛ. «Сибирь» принимает «Спартак», ЦСКА в гостях у «Нефтехимика», «Локомотив» сыграет с «Северсталью», «Динамо» Минск против «Динамо» Москва"
-          },
-          {
-            "source": "Championat",
-            "link": "https://www.championat.com/hockey/news-6726092-evander-kejn-nabral-svoyo-pervoe-ochko-za-sibir-v-matche-so-spartakom.html",
-            "title": "Эвандер Кейн набрал своё первое очко за «Сибирь» в матче со «Спартаком»"
+            "link": "https://www.sports.ru/aquatics/1117457935-olimpijskaya-chempionka-mariya-shurochkina-perenesla-operacziyu-v-noya.html",
+            "title": "Олимпийская чемпионка Мария Шурочкина перенесла операцию. В ноябре она пострадала при пожаре в квартире"
           },
           {
             "source": "Спорт-Экспресс",
-            "link": "https://www.sport-express.ru/hockey/khl/news/khl-raspisanie-rezultaty-i-video-golov-4-dekabrya-2026-lokomotiv-severstal-sibir-spartak-neftehimik-cska-2482262/",
-            "title": "КХЛ, расписание и результаты 4 декабря: «Локомотив» — «Северсталь», «Нефтехимик» — ЦСКА. Все матчи"
+            "link": "https://www.sport-express.ru/synchronized-swimming/news/dvukratnaya-olimpiyskaya-chempionka-shurochkina-perenesla-operaciyu-2482535/",
+            "title": "Двукратная олимпийская чемпионка Шурочкина перенесла операцию"
           }
         ],
-        "first_seen": "2026-12-04T14:07:26+00:00",
-        "headline_own": "Кейн заработал первое очко за «Сибирь» в очередном игровом дне регулярного чемпионата КХЛ."
-      },
-      {
-        "key": "d7c9dc7983",
-        "title": "Президент Федерации тенниса России Тарпищев: «Россия могла выиграть еще пару Кубков Дэвиса, если бы не отстранение»",
-        "summary": "Президент Федерации тенниса России Шамиль Тарпищев заявил, что российская сборная могла еще дважды выиграть Кубок Дэвиса, если бы не отстранение от международных командных соревнований.",
-        "lang": "ru",
-        "sport": "tennis",
-        "outlets": 2,
-        "growth": 0,
-        "heat": 8.38,
-        "published": "2026-12-04T07:55:00+00:00",
-        "latest": "2026-12-04T07:55:00+00:00",
-        "refs": [
-          {
-            "source": "Спорт-Экспресс",
-            "link": "https://www.sport-express.ru/tennis/davis-cup/news/prezident-federacii-tennisa-rossii-tarpischev-rossiya-mogla-vyigrat-esche-paru-kubkov-devisa-esli-by-ne-otstranenie-2482298/",
-            "title": "Президент Федерации тенниса России Тарпищев: «Россия могла выиграть еще пару Кубков Дэвиса, если бы не отстранение»"
-          },
-          {
-            "source": "Чемпионат – Теннис",
-            "link": "https://www.championat.com/tennis/news-6724392-ne-ta-intriga-tarpischev-o-nyneshnem-formate-kubka-devisa.html",
-            "title": "«Не та интрига». Тарпищев — о нынешнем формате Кубка Дэвиса"
-          }
-        ],
-        "first_seen": "2026-12-04T14:07:26+00:00",
-        "headline_own": "Тарпищев высказался об упущенных победах сборной России и раскритиковал формат Кубка Дэвиса."
-      },
-      {
-        "key": "a0a54e06d6",
-        "title": "Почеттино определил трёх игроков, которых «Манчестер Юнайтед» продаст зимой — Daily Mail",
-        "summary": "«Манчестер Юнайтед» намерен продать как минимум трёх футболистов с целью приобрести новых игроков в зимнее трансферное окно.",
-        "lang": "ru",
-        "sport": "football",
-        "outlets": 2,
-        "growth": 0,
-        "heat": 7.89,
-        "published": "2026-12-04T14:06:05+00:00",
-        "latest": "2026-12-04T14:06:05+00:00",
-        "refs": [
-          {
-            "source": "Championat",
-            "link": "https://www.championat.com/football/news-6726098-pochettino-opredelil-tryoh-igrokov-kotoryh-manchester-yunajted-prodast-zimoj-daily-mail.html",
-            "title": "Почеттино определил трёх игроков, которых «Манчестер Юнайтед» продаст зимой — Daily Mail"
-          },
-          {
-            "source": "Спорт-Экспресс",
-            "link": "https://www.sport-express.ru/football/england/news/alderveyreld-raskritikoval-naznachenie-pochettino-v-manchester-yunayted-2482155/",
-            "title": "Алдервейрелд раскритиковал назначение Почеттино в «Манчестер Юнайтед»"
-          }
-        ],
-        "first_seen": "2026-12-04T14:07:26+00:00",
-        "headline_own": "Почеттино наметил зимние трансферы в «МЮ» на фоне критики своего назначения от Алдервейрелда."
-      },
-      {
-        "key": "edee7639b0",
-        "title": "Ксения Мишарина установила юношеский рекорд мира на дистанции 1500 м на ЧМ в Китае",
-        "summary": "Российская пловчиха Ксения Мишарина установила юношеский рекорд мира на дистанции 1500 м вольным стилем на чемпионате мира – 2026 по плаванию на короткой воде в Пекине, Китай.",
-        "lang": "ru",
-        "sport": null,
-        "outlets": 2,
-        "growth": 0,
-        "heat": 7.57,
-        "published": "2026-12-04T13:41:47+00:00",
-        "latest": "2026-12-04T13:41:47+00:00",
-        "refs": [
-          {
-            "source": "Championat",
-            "link": "https://www.championat.com/other/news-6726064-kseniya-misharina-ustanovila-yunosheskij-rekord-mira-na-distancii-1500-m-na-chm-v-kitae.html",
-            "title": "Ксения Мишарина установила юношеский рекорд мира на дистанции 1500 м на ЧМ в Китае"
-          },
-          {
-            "source": "Спорт-Экспресс",
-            "link": "https://www.sport-express.ru/swimming/news/chempionat-mira-po-plavaniyu-na-korotkoy-vode-rezultat-na-1500-m-volnym-stilem-4-dekabrya-2026-2482424/",
-            "title": "Мишарина стала шестой с юношеским рекордом мира на дистанции 1500 м на ЧМ на короткой воде"
-          }
-        ],
-        "first_seen": "2026-12-04T14:07:26+00:00",
-        "headline_own": "Мишарина финишировала шестой на ЧМ, обновив мировой юношеский рекорд на дистанции 1500 метров."
+        "first_seen": "2026-12-04T17:43:15+00:00",
+        "headline_own": "Олимпийской чемпионке Марии Шурочкиной сделали операцию после пожара в ноябре"
       }
     ]
   },
   "spotlight_history": {
     "en": [
-      "football",
       "basketball",
       "tennis",
       "football",
@@ -5579,10 +5492,10 @@
       "football",
       "basketball",
       "combat",
-      "football"
+      "football",
+      "basketball"
     ],
     "ru": [
-      "olympic",
       "football",
       "hockey",
       "tennis",
@@ -5591,7 +5504,8 @@
       "hockey",
       "football",
       "olympic",
-      "hockey"
+      "hockey",
+      "combat"
     ],
     "zh": [
       "olympic",
@@ -5600,257 +5514,122 @@
   },
   "spotlight": {
     "en": {
-      "sport": "football",
-      "total": 15,
+      "sport": "basketball",
+      "total": 10,
       "items": [
         {
-          "key": "650fe04818",
-          "title": "How to follow the Premier League on the BBC this weekend",
-          "summary": "Our Ask Me Anything team explains how to follow midweek matches from gameweek 14 of the Premier League season on the BBC.",
+          "key": "5b4ee7cd2d",
+          "title": "Burton saves the day as NLEX survives Converge in PBA Semis Game 1 thriller",
+          "summary": "Deonte Burton delivered the biggest plays down the stretch to help NLEX survive the no-quit Converge, 118-117, and take Game 1 of their PBA Season 50 Governors’ Cup semifinal series, Friday night at the Ninoy Aquino Stadium. The former NBA pro finished with 35 points and nine rebounds plus three steals, coming through on both […] The post Burton saves the day as NLEX survives Converge in PBA Semis",
           "lang": "en",
-          "sport": "football",
+          "sport": "basketball",
           "outlets": 2,
           "growth": 0,
-          "heat": 10.48,
-          "published": "2026-12-04T11:15:35+00:00",
-          "latest": "2026-12-04T11:15:35+00:00",
+          "heat": 9.49,
+          "published": "2026-12-04T14:26:40+00:00",
+          "latest": "2026-12-05T00:34:23+00:00",
           "refs": [
             {
-              "source": "BBC Sport – Football",
-              "link": "https://www.bbc.co.uk/sport/football/articles/cp30ggvqj0do?at_medium=RSS&at_campaign=rss",
-              "title": "How to follow the Premier League on the BBC this weekend"
+              "source": "Tiebreaker Times",
+              "link": "https://tiebreakertimes.com.ph/tbt/burton-saves-the-day-as-nlex-survives-converge-in-pba-semis-game-1-thriller/391888",
+              "title": "Burton saves the day as NLEX survives Converge in PBA Semis Game 1 thriller"
             },
             {
-              "source": "The Guardian Sport",
-              "link": "https://www.theguardian.com/football/2026/dec/04/premier-league-10-things-to-look-out-for-this-weekend",
-              "title": "Premier League: 10 things to look out for this weekend"
+              "source": "Inquirer Sports",
+              "link": "https://sports.inquirer.net/710091/pba-alapag-credits-team-effort-as-nlex-survives-converge-rally",
+              "title": "PBA: Alapag credits team effort as NLEX survives Converge rally"
             }
           ],
-          "first_seen": "2026-12-04T13:42:57+00:00",
-          "headline_own": "Guide to following weekly Premier League coverage"
+          "first_seen": "2026-12-04T17:43:15+00:00",
+          "headline_own": "NLEX edges Converge to open PBA semifinals with narrow Game 1 victory"
         },
         {
-          "key": "e33227d2cb",
-          "title": "Athletic Club’s tactical plan to stop Jose Mourinho’s Real Madrid in La Liga clash – report",
-          "summary": "Athletic Club manager Edin Terzic has intensified preparations for Sunday’s La Liga meeting with Real Madrid, organising an attacking-focused training session at Lezama as he looks to find a way pas...",
+          "key": "0221395c5f",
+          "title": "The Kings fired Doug Christie, but the NBA's worst team has bigger problems",
+          "summary": "Given the dearth of talent in Sacramento, charting a path forward remains a challenge.",
           "lang": "en",
-          "sport": "football",
+          "sport": "basketball",
           "outlets": 2,
           "growth": 0,
-          "heat": 10.27,
-          "published": "2026-12-04T13:30:00+00:00",
-          "latest": "2026-12-04T13:50:00+00:00",
+          "heat": 9.15,
+          "published": "2026-12-03T22:32:42+00:00",
+          "latest": "2026-12-04T14:51:24+00:00",
           "refs": [
             {
-              "source": "Yahoo Sports – Soccer",
-              "link": "https://sports.yahoo.com/soccer/articles/athletic-club-tactical-plan-stop-133000328.html",
-              "title": "Athletic Club’s tactical plan to stop Jose Mourinho’s Real Madrid in La Liga clash – report"
+              "source": "Yahoo Sports – NBA",
+              "link": "https://sports.yahoo.com/nba/article/the-kings-fired-doug-christie-but-the-nbas-worst-team-has-bigger-problems-223242052.html",
+              "title": "The Kings fired Doug Christie, but the NBA's worst team has bigger problems"
             },
             {
-              "source": "BBC Sport",
-              "link": "https://www.bbc.co.uk/sport/football/articles/cwj3kvxxp4k7o?at_medium=RSS&at_campaign=rss",
-              "title": "Endrick asks to leave Real Madrid - Friday's gossip"
+              "source": "Inquirer Sports",
+              "link": "https://sports.inquirer.net/709925/nba-kings-fire-coach-doug-christie-after-a-2-19-start",
+              "title": "NBA: Kings fire coach Doug Christie after a 2-19 start"
             }
           ],
-          "first_seen": "2026-12-04T14:07:26+00:00",
-          "headline_own": "Athletic Club prepare for Real Madrid as Endrick reportedly seeks a transfer."
+          "first_seen": "2026-12-04T17:43:15+00:00",
+          "headline_own": "Sacramento Kings dismiss head coach Doug Christie following two-and-19 start"
         },
         {
-          "key": "5369b4b01b",
-          "title": "England unthinkable without 150-cap Bronze",
-          "summary": "Lucy Bronze is in line to make her 150th appearance for her country as England look to confirm their place in the 2027 Women's World Cup on Saturday.",
+          "key": "cc2e24ebf2",
+          "title": "NBA: Heat erase 16-point deficit on Klay’s big night, top Wizards",
+          "summary": "MIAMI— Giannis Antetokounmpo had 29 points and 13 rebounds, Bam Adebayo was an assist shy of a triple-double and the Miami Heat erased a 16-point deficit to beat the Washington Wizards 125-121 on Thursday night. Klay Thompson had 18 points, including a 3-pointer that pushed him ahead of Ray Allen for No. 3 on the",
           "lang": "en",
-          "sport": "football",
-          "outlets": 2,
-          "growth": 0,
-          "heat": 9.12,
-          "published": "2026-12-04T13:39:18+00:00",
-          "latest": "2026-12-04T13:39:18+00:00",
-          "refs": [
-            {
-              "source": "Yahoo Sports – Soccer",
-              "link": "https://sports.yahoo.com/womens-college-basketball/articles/england-unthinkable-without-150-cap-133918415.html",
-              "title": "England unthinkable without 150-cap Bronze"
-            },
-            {
-              "source": "BBC Sport",
-              "link": "https://www.bbc.co.uk/sport/football/articles/cmwy0ngz2yv8o?at_medium=RSS&at_campaign=rss",
-              "title": "England unthinkable without 150-cap Bronze"
-            }
-          ],
-          "first_seen": "2026-12-04T14:07:26+00:00",
-          "headline_own": "Bronze reaches 150 appearances for the England national team."
-        },
-        {
-          "key": "1ec15e52c5",
-          "title": "Man United staring into the abyss ahead of Coventry clash",
-          "summary": "Analysts Opta has given the Red Devils a 41% chance of being relegated this season.",
-          "lang": "en",
-          "sport": "football",
+          "sport": "basketball",
           "outlets": 3,
           "growth": 0,
-          "heat": 7.67,
-          "published": "2026-12-04T02:30:00+00:00",
-          "latest": "2026-12-04T02:30:00+00:00",
+          "heat": 9.1,
+          "published": "2026-12-04T14:57:54+00:00",
+          "latest": "2026-12-04T14:57:54+00:00",
           "refs": [
             {
+              "source": "Inquirer Sports",
+              "link": "https://sports.inquirer.net/709928/nba-heat-erase-16-point-deficit-on-klays-big-night-top-wizards",
+              "title": "NBA: Heat erase 16-point deficit on Klay’s big night, top Wizards"
+            },
+            {
               "source": "The Straits Times – Sport",
-              "link": "https://www.straitstimes.com/sport/football/man-united-staring-into-the-abyss-ahead-of-coventry-clash",
-              "title": "Man United staring into the abyss ahead of Coventry clash"
+              "link": "https://www.straitstimes.com/sport/basketball/klay-thompson-moves-third-in-all-time-three-pointer-nba-list-as-heat-top-wizards",
+              "title": "Thompson now third in NBA’s all-time three-pointer list as Heat scorch Wizards"
             },
             {
-              "source": "Bangkok Post – Sports",
-              "link": "https://www.bangkokpost.com/sports/3366315/man-utd-staring-into-the-abyss-ahead-of-coventry-clash",
-              "title": "Man Utd staring into the abyss ahead of Coventry clash"
-            },
-            {
-              "source": "Malay Mail – Sports",
-              "link": "https://www.malaymail.com/news/sports/2026/12/04/man-united-face-relegation-threat-as-coventry-clash-looms/245848",
-              "title": "Man United face relegation threat as Coventry clash looms"
+              "source": "Yahoo Sports – NBA",
+              "link": "https://sports.yahoo.com/nba/articles/wizards-play-better-still-lose-110000853.html",
+              "title": "Wizards play better but still lose to the Miami Heat"
             }
           ],
-          "first_seen": "2026-12-04T02:34:41+00:00",
-          "headline_own": "Manchester United encounter relegation concerns ahead of Coventry fixture"
+          "first_seen": "2026-12-04T09:43:12+00:00",
+          "headline_own": "Miami Heat rally from 16 points down to defeat Washington Wizards"
+        },
+        {
+          "key": "f90bef6d89",
+          "title": "NBA: Deni Avdija, Scoot Henderson lead Trail Blazers past Jazz",
+          "summary": "READ: NBA Scores, News, Schedules PORTLAND, Oregon— Deni Avdija had 27 points, 10 assists and eight rebounds, Scoot Henderson scored 26 points and the Portland Trail Blazers beat the Utah Jazz 118-109 in the NBA on Thursday night. Toumani Camara added 18 points, Ja Morant had 14 and Donovan Clingan finished with 13 points and",
+          "lang": "en",
+          "sport": "basketball",
+          "outlets": 2,
+          "growth": 0,
+          "heat": 7.2,
+          "published": "2026-12-04T15:20:56+00:00",
+          "latest": "2026-12-04T15:20:56+00:00",
+          "refs": [
+            {
+              "source": "Inquirer Sports",
+              "link": "https://sports.inquirer.net/709936/nba-deni-avdija-scoot-henderson-lead-trail-blazers-past-jazz",
+              "title": "NBA: Deni Avdija, Scoot Henderson lead Trail Blazers past Jazz"
+            },
+            {
+              "source": "Yahoo Sports – NBA",
+              "link": "https://sports.yahoo.com/nba/articles/utah-jazz-vs-portland-trail-065503868.html",
+              "title": "Utah Jazz vs Portland Trail Blazers: Recap and final score"
+            }
+          ],
+          "first_seen": "2026-12-04T17:43:15+00:00",
+          "headline_own": "Deni Avdija and Scoot Henderson guide Portland Trail Blazers to win over Jazz"
         }
       ]
     },
     "zh": {},
-    "ru": {
-      "sport": "hockey",
-      "total": 6,
-      "items": [
-        {
-          "key": "761574c976",
-          "title": "Тренер «Вашингтона» Карбери — о поражении от «Эдмонтона»: «Они полностью перевернули свой стиль игры»",
-          "summary": "Главный тренер «Вашингтона» Спенсер Карбери прокомментировал поражение команды в гостевом матча регулярного чемпионата НХЛ против «Эдмонтона» (2:4).",
-          "lang": "ru",
-          "sport": "hockey",
-          "outlets": 2,
-          "growth": 0,
-          "heat": 7.38,
-          "published": "2026-12-04T12:05:00+00:00",
-          "latest": "2026-12-04T12:05:00+00:00",
-          "refs": [
-            {
-              "source": "Спорт-Экспресс",
-              "link": "https://www.sport-express.ru/hockey/nhl/news/trener-vashingtona-karberi-prokommentiroval-porazhenie-ot-edmontona-2482369/",
-              "title": "Тренер «Вашингтона» Карбери — о поражении от «Эдмонтона»: «Они полностью перевернули свой стиль игры»"
-            },
-            {
-              "source": "Чемпионат – Хоккей",
-              "link": "https://www.championat.com/hockey/news-6725908-oni-polnostyu-perevernuli-svoj-stil-igry-trener-vashingtona-karberi-ob-edmontone.html",
-              "title": "«Они полностью перевернули свой стиль игры». Тренер «Вашингтона» Карбери — об «Эдмонтоне»"
-            }
-          ],
-          "first_seen": "2026-12-04T14:07:26+00:00",
-          "headline_own": "Наставник «Вашингтона» Карбери высказался о смене игрового стиля «Эдмонтона»."
-        },
-        {
-          "key": "26f8fa065e",
-          "title": "Подколзин про гол в пустые ворота «Вашингтона»: «Мне повезло, я думал, что будет проброс»",
-          "summary": "Российский нападающий «Эдмонтона» Павел Подколзин прокомментировал свой гол в пустые ворота во время домашнего матча регулярного чемпионата НХЛ с «Вашингтоном» (4:2).",
-          "lang": "ru",
-          "sport": "hockey",
-          "outlets": 2,
-          "growth": 0,
-          "heat": 6.65,
-          "published": "2026-12-04T10:15:01+00:00",
-          "latest": "2026-12-04T10:15:01+00:00",
-          "refs": [
-            {
-              "source": "Спорт-Экспресс",
-              "link": "https://www.sport-express.ru/hockey/nhl/news/napadayuschiy-vasiliy-podkolzin-pro-gol-v-pustye-vorota-vashingtona-mne-povezlo-ya-dumal-chto-budet-probros-2482335/",
-              "title": "Подколзин про гол в пустые ворота «Вашингтона»: «Мне повезло, я думал, что будет проброс»"
-            },
-            {
-              "source": "Чемпионат – Хоккей",
-              "link": "https://www.championat.com/hockey/news-6725554-k-koncu-smeny-ya-chut-ne-umer-podkolzin-o-shajbe-makdevida-v-vorota-vashingtona.html",
-              "title": "«К концу смены я чуть не умер». Подколзин — о шайбе Макдэвида в ворота «Вашингтона»"
-            }
-          ],
-          "first_seen": "2026-12-04T14:07:26+00:00",
-          "headline_own": "Подколзин поделился впечатлениями от заброшенных шайб в ворота «Вашингтона»."
-        },
-        {
-          "key": "a8d70b5472",
-          "title": "Малкин набрал 25 очков в текущем сезоне — столько же, сколько Кросби и Овечкин суммарно",
-          "summary": "Российский нападающий «Питтсбург Пингвинз» Евгений Малкин после 25 матчей набрал 25 (10+15) очков в текущем регулярном чемпионате НХЛ.",
-          "lang": "ru",
-          "sport": "hockey",
-          "outlets": 2,
-          "growth": 0,
-          "heat": 6.63,
-          "published": "2026-12-04T10:10:04+00:00",
-          "latest": "2026-12-04T10:10:04+00:00",
-          "refs": [
-            {
-              "source": "Чемпионат – Хоккей",
-              "link": "https://www.championat.com/hockey/news-6725754-malkin-nabral-25-ochkov-v-tekuschem-sezone-stolko-zhe-skolko-krosbi-i-ovechkin-summarno.html",
-              "title": "Малкин набрал 25 очков в текущем сезоне — столько же, сколько Кросби и Овечкин суммарно"
-            },
-            {
-              "source": "Спорт-Экспресс",
-              "link": "https://www.sport-express.ru/hockey/nhl/news/malkin-krosbi-i-letang-vyshli-na-pervoe-mesto-v-istorii-nhl-po-kolichestvu-sovmestnyh-matchey-s-uchetom-pley-off-2481802/",
-              "title": "Малкин, Кросби и Летанг вышли на первое место в истории НХЛ по количеству совместных матчей с учетом плей-офф"
-            }
-          ],
-          "first_seen": "2026-12-04T14:07:26+00:00",
-          "headline_own": "Малкин догнал связку Кросби и Овечкина по очкам и стал рекордсменом НХЛ по матчам в трио."
-        },
-        {
-          "key": "6e4b05eef2",
-          "title": "Макдэвид шестой год подряд набрал 140 очков за календарный год. Это второй результат в истории НХЛ",
-          "summary": "Капитан «Эдмонтона» Коннор Макдэвид набрал 140 (43+97) очков за календарный 2026 год с учетом матчей регулярного чемпионата и плей-офф НХЛ. Он достиг этой отметки шестой год подряд.",
-          "lang": "ru",
-          "sport": "hockey",
-          "outlets": 2,
-          "growth": 0,
-          "heat": 6.03,
-          "published": "2026-12-04T07:04:00+00:00",
-          "latest": "2026-12-04T07:04:00+00:00",
-          "refs": [
-            {
-              "source": "Спорт-Экспресс",
-              "link": "https://www.sport-express.ru/hockey/nhl/news/makdevid-shestoy-god-podryad-nabral-140-ochkov-za-kalendarnyy-god-eto-vtoroy-rezultat-v-istorii-nhl-2482263/",
-              "title": "Макдэвид шестой год подряд набрал 140 очков за календарный год. Это второй результат в истории НХЛ"
-            },
-            {
-              "source": "Чемпионат – Хоккей",
-              "link": "https://www.championat.com/hockey/news-6725458-makdevid-nabral-140-ochkov-za-kalendarnyj-god-shestoj-raz-podryad-2-j-rezultat-v-istorii.html",
-              "title": "Макдэвид набрал 140 очков за календарный год шестой раз подряд — 2-й результат в истории"
-            }
-          ],
-          "first_seen": "2026-12-04T14:07:26+00:00",
-          "headline_own": "Макдэвид в шестой раз подряд достиг отметки в 140 очков за календарный год в НХЛ."
-        },
-        {
-          "key": "0ababac655",
-          "title": "«Торонто» потерпел поражение от «Флориды», Бобровский сделал 22 сэйва",
-          "summary": "«Торонто» проиграл «Флориде» в матче регулярного чемпионата НХЛ — 1:2.",
-          "lang": "ru",
-          "sport": "hockey",
-          "outlets": 2,
-          "growth": 0,
-          "heat": 5.9,
-          "published": "2026-12-04T02:41:00+00:00",
-          "latest": "2026-12-04T07:50:07+00:00",
-          "refs": [
-            {
-              "source": "Спорт-Экспресс",
-              "link": "https://www.sport-express.ru/hockey/nhl/news/toronto-florida-schet-1-2-rezultat-matcha-regulyarnogo-chempionata-nhl-4-dekabrya-2026-goda-2482192/",
-              "title": "«Торонто» потерпел поражение от «Флориды», Бобровский сделал 22 сэйва"
-            },
-            {
-              "source": "Чемпионат – Хоккей",
-              "link": "https://www.championat.com/hockey/news-6725608-eto-byl-seryoznyj-vyzov-sergej-borbovskij-ob-igre-protiv-floridy.html",
-              "title": "«Это был серьёзный вызов». Сергей Бобровский — об игре с «Флоридой»"
-            }
-          ],
-          "first_seen": "2026-12-04T05:43:36+00:00",
-          "headline_own": "«Флорида» взяла верх над «Торонто», Бобровский отразил 22 броска"
-        }
-      ]
-    }
+    "ru": {}
   },
   "local": {
     "en": [],
@@ -5858,21 +5637,6 @@
     "ru": []
   },
   "own_headlines": {
-    "ru:4897a3c0c1": "Германия встретится с Польшей в рамках отбора на ЧМ-2027",
-    "ru:4250a0b183": "«Родина» одержала волевую победу над «Оренбургом»",
-    "ru:e9c4039317": "40 очков Вембаньямы принесли «Сан-Антонио» победу над «Бостоном»",
-    "en:bad3822dc5": "Premier League players face the risk of suspensions for accumulated yellow cards",
-    "ru:2a53b78b0e": "Встреча между «Ростовом» и «Краснодаром» завершилась со счетом 1:1",
-    "ru:abe5384bee": "Руководство «Факела» допускает переговоры с Дзюбой в зимнее трансферное окно",
-    "ru:0260be5261": "Дегтярев допустил отзыв олимпийской заявки Германии при недопуске России на ЧМ",
-    "ru:82f7548af7": "«Зенит» победил ЦСКА с крупным счетом, а Соболев оценил свой мяч в игре",
-    "ru:6f7e2c2bc4": "Игрок «Зенита» Карпукас высказался о несостоявшемся трансфере в «Дженоа»",
-    "ru:ee2146ae95": "Гарначо не входит в планы ряда клубов АПЛ и может отправиться в Саудовскую Аравию",
-    "en:f2be65d2ae": "Officers respond to supporter demonstrations at Manchester United complex",
-    "en:4b19f413d4": "Italy overcomes Spain to claim another Davis Cup trophy",
-    "en:4edc7882e6": "Liverpool held to draw in Merseyside derby against Everton",
-    "en:8375962e2e": "France captures Nations Championship with win against South Africa",
-    "en:99bff0fbe9": "Gary Neville urges squad changes and calls for end to post-match walks",
     "en:e089587610": "Cuthbert welcomes underdog label and hopes to play golf alongside Murray",
     "en:8035d1ab3c": "Arsenal and Manchester City face each other in intense league clash",
     "en:d101d2cfc5": "Morocco and Senegal compete once more for African football honours",
@@ -6257,6 +6021,21 @@
     "ru:761574c976": "Наставник «Вашингтона» Карбери высказался о смене игрового стиля «Эдмонтона».",
     "ru:26f8fa065e": "Подколзин поделился впечатлениями от заброшенных шайб в ворота «Вашингтона».",
     "ru:a8d70b5472": "Малкин догнал связку Кросби и Овечкина по очкам и стал рекордсменом НХЛ по матчам в трио.",
-    "ru:6e4b05eef2": "Макдэвид в шестой раз подряд достиг отметки в 140 очков за календарный год в НХЛ."
+    "ru:6e4b05eef2": "Макдэвид в шестой раз подряд достиг отметки в 140 очков за календарный год в НХЛ.",
+    "en:da17bbf805": "Norris and Verstappen set the pace during Abu Dhabi Grand Prix practice runs",
+    "en:bec29b3528": "Pochettino assesses Manchester United while Nyoni signs a fresh Liverpool deal",
+    "en:bbc18ee7d9": "De Zerbi targets another Tottenham victory against Arsenal in upcoming derby",
+    "en:0dde884bde": "Curtis Blaydes questions Alex Pereira's size and previews Sergei Pavlovich",
+    "en:c1e6fdc5b5": "Jiri Prochazka dismisses Jan Blachowicz bout while weighing possible weight moves",
+    "en:5b4ee7cd2d": "NLEX edges Converge to open PBA semifinals with narrow Game 1 victory",
+    "en:0221395c5f": "Sacramento Kings dismiss head coach Doug Christie following two-and-19 start",
+    "en:f90bef6d89": "Deni Avdija and Scoot Henderson guide Portland Trail Blazers to win over Jazz",
+    "ru:08ff648fa2": "Защитник «Крыльев Советов» Божин травмировал руку в игре с махачкалинцами",
+    "ru:0a5882156e": "Во время матча «Динамо» и «Крыльев Советов» на «Анжи Арене» погас свет",
+    "ru:2f4d12cc44": "«Детройт» оставил в составе Эдвинссона, повторив контрактный оффер «Сиэтла»",
+    "ru:18f227dfc6": "Норрис показал быстрейшее время во второй тренировке Гран-при Абу-Даби",
+    "ru:d3d99e2767": "«Спартак» победил «Сибирь», а Кейн записал в актив дебютный результативный балл",
+    "ru:bdbbc276b3": "Дегтярев заявил о продолжении курса на допуск россиян к международным стартам",
+    "ru:f495e2aefe": "Олимпийской чемпионке Марии Шурочкиной сделали операцию после пожара в ноябре"
   }
 }
