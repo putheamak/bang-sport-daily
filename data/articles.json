@@ -5,7 +5,7 @@
     "date": "2026-12-04",
     "created": "2026-12-04T10:24:26+07:00",
     "type": "news",
-    "status": "draft",
+    "status": "published",
     "model": "editor",
     "sport": "football",
     "tags": [],
@@ -74,7 +74,16 @@
         "url": "https://www.the-aiff.com/article/east-bengal-drawn-with-al-hussein-al-shorta-al-seeb-in-acl-two-group-stage"
       }
     ],
-    "published_to": [],
+    "published_to": [
+      {
+        "channel": "telegram-en",
+        "at": "2026-12-04T11:05:50+07:00"
+      },
+      {
+        "channel": "telegram-zh",
+        "at": "2026-12-04T11:05:51+07:00"
+      }
+    ],
     "en": {
       "headline": "Two Defeats, Two Endings: Svay Rieng Out on 10 Points, Phnom Penh Crown Through on Nine",
       "subheadline": "Both Cambodian clubs lost on the last night of the AFC Champions League Two group stage. A head-to-head rule sent Svay Rieng home; a result in Hong Kong carried Crown into the round of 16.",
@@ -149,7 +158,8 @@
       ],
       "away_scorers": [],
       "note": "Shenhua through on head-to-head, Svay Rieng out on 10 points"
-    }
+    },
+    "published_at": "2026-12-04T11:05:51+07:00"
   },
   {
     "id": "2026-12-03-news-74282c",
