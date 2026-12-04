@@ -1,12 +1,10 @@
-2026-12-04 14:36:17,493 INFO Updating story 2026-12-04-news-327aea from inbox
-2026-12-04 14:36:17,494 INFO Adapting to zh ...
-2026-12-04 14:36:18,632 INFO Gemini models available: 26 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
-2026-12-04 14:36:45,266 INFO Photo check Ealas_and_Patrick_Gregorio_(cropped_Alexandra_Eala).jpg (Wikimedia Commons, 313x454): OK, licence 'Public domain'
-2026-12-04 14:36:45,771 INFO Photo check Philippine_Arena_drone_2_(Bocaue,_Bulacan;_08-22-2026).jpg (English Wikipedia only, 4000x3000): REFUSED, licence 'CC-BY-SA-4.0' (a file kept only on Wikipedia must be public domain)
-2026-12-04 14:36:45,772 WARNING No free-licence lead photo for Wikipedia article 'Philippine Arena'
-2026-12-04 14:36:46,130 INFO Exported 4 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-04
-2026-12-04 14:36:47,143 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
-2026-12-04 14:36:47,213 INFO Stories kept out of Google: 44
-2026-12-04 14:36:50,682 INFO Website built: 132 published stories, 437 pages
-2026-12-04 14:36:50,682 INFO Imported 1 editor's article(s): 2026-12-04-news-327aea
-2026-12-04 14:36:50,684 INFO Gemini today (2026-12-04, Pacific): gemini-3.8-flash 22 ok / 0 failed (37,095 in / 37,469 out tokens) · estimated cost if billed: US$0.168
+2026-12-04 15:13:17,398 INFO Updating story 2026-12-04-news-449c8d from inbox
+2026-12-04 15:13:17,398 INFO Adapting to zh ...
+2026-12-04 15:13:18,059 INFO Gemini models available: 26 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
+2026-12-04 15:13:47,103 INFO Cover photo of 2026-12-04-news-449c8d changed: another story already uses that picture
+2026-12-04 15:13:47,396 INFO Exported 5 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-04
+2026-12-04 15:13:48,392 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
+2026-12-04 15:13:48,497 INFO Stories kept out of Google: 44
+2026-12-04 15:13:51,546 INFO Website built: 133 published stories, 439 pages
+2026-12-04 15:13:51,547 INFO Imported 1 editor's article(s): 2026-12-04-news-449c8d
+2026-12-04 15:13:51,549 INFO Gemini today (2026-12-04, Pacific): gemini-3.8-flash 30 ok / 0 failed (49,137 in / 51,509 out tokens) · estimated cost if billed: US$0.230

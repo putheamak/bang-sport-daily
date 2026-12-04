@@ -1,47 +1,53 @@
-# 8-1轻取瑞典豪取九连胜！国乒不败战绩挺进成都混合团体世界杯四强
+# 国乒9连胜仅丢9局强势领跑，但德日双雄仍是加冕第四冠的最大障碍
 
-*卫冕冠军以72胜9负总局分锁定第1组头名，周启豪复出建功，孙颖莎横扫贝尔甘德终结悬念。*
+*成都混团世界杯小组赛以8-1击败瑞典完美收官。周六半决赛国乒迎战德国、日本对阵韩国，而新加坡的表现则折射出东南亚乒乓球与顶尖水准的差距。*
 
 **新闻** · 2026-12-04
 
-2026年12月4日，在成都高新体育中心举行的国际乒联混合团体世界杯小组赛最后一轮较量中，卫冕冠军中国队以8-1击败瑞典队，豪取9战全胜战绩锁定第1组头名，强势晋级周六的半决赛。凭借这场胜利，东道主中国队在九场比赛中创下了72胜9负的累计胜负局骄人战绩。
+周五，中国队在成都国际乒联混合团体世界杯上以8-1轻取瑞典队，豪取开赛以来的九连胜，为小组赛阶段画上圆满句号。在这九场对决中，国乒共胜72局仅失9局，成为全场20支参赛队中唯一一支失局数保持在个位数的队伍。
 
-## 周启豪伤愈复出，混双小将先声夺人
+从数据上看，中国队无疑是实现四连冠的最大热门；但从签表来看，接下来的两天将比此前走过的任何一段赛程都要凶险。
 
-世界第一王楚钦本场轮休，中国队派出林诗栋/蒯曼出战首盘混双，迎战瑞典组合安德斯·埃里克森（Anders Eriksson）和阿尔玛·鲁斯（Alma Roose）。中国组合火力全开，三局仅让对手拿到10分，以11-4、11-3、11-3轻取对手。「我们之前从来没和这对瑞典组合打过，」林诗栋赛后在成都接受采访时表示，「我们把注意力放在自己的战术上，有意识地在击球线路和衔接转换上下功夫。」
+## 8比1是如何炼成的
 
-随后，周启豪在男单比赛中迎战安东·卡尔伯格（Anton Källberg），这也是他病愈后的本届赛事首秀。周启豪开局迅速进入状态，以11-5拔得头筹；但卡尔伯格在第二局凭借高质量相持以11-9扳回一城。决胜局中周启豪稳住心态，以11-8锁定胜局，大比分2-1力克对手，帮助中国队将总比分扩大至5-1。「身体恢复得挺好，」周启豪赛后坦言，「我做好了充分的准备，因为每次和他交手都很不容易。」
+首盘混双，林诗栋/蒯曼率先登场，以11-4、11-3、11-3直落三局横扫安德斯·埃里克森（Anders Eriksson）与阿尔玛·鲁斯（Alma Roose）。随后迎来本届赛事首秀的周启豪出战男单，以11-5、9-11、11-8力克安东·卡尔伯格（Anton Källberg），丢掉了全场唯一一局。第三盘女单，孙颖莎以11-6、11-8、11-3干脆利落地击败菲利帕·贝尔甘德（Filippa Bergand），帮助国乒率先拿满获胜所需的8局，提前锁定胜局。
 
-## 孙颖莎横扫终结悬念，瑞典队无缘四强
+此役瑞典队阵中缺少了巴黎奥运会男单银牌得主特鲁斯·莫雷加德（Truls Möregårdh），在周五交手之前他们仅赢下两场比赛。
 
-第三盘女单对决，世界第一孙颖莎登上1号台迎战菲利帕·贝尔甘德（Filippa Bergand）。只要孙颖莎打出3-0，中国队即可直接达到8局获胜的赛制标准，无需再进行后续双打比赛。贝尔甘德开场拼得很凶，但孙颖莎沉着化解攻势，以11-6、11-8、11-3连下三城终结整场对决。
+## 冲击第四冠之路
 
-「我上场的时候队伍已经5-1领先了，在比分上完全没有压力，」孙颖莎赛后说，「对手有她自己的节奏特点，但我始终专注于执行自己的战术。」缺少了奥运会银牌得主特鲁斯·莫雷加德（Truls Möregårdh）的瑞典队最终未能跻身小组前两名，遗憾止步淘汰赛门外。
+回顾国乒此前的九场胜利，对手涵盖巴西、印度、中国香港、韩国、英国、法国、克罗地亚、新加坡和瑞典。在这九支队伍中，唯有法国和新加坡曾从国乒手中各抢下两局。此外，队伍还在部分场次轮休了世锦赛单打冠军王楚钦和孙颖莎（例如8-0轻取克罗地亚一战），依然能够轻松过关。
 
-## 72胜9负迈向2028洛杉矶奥运会
+淘汰赛阶段将于12月5日星期六全面打响：
 
-自2023年在成都创办以来，中国队包揽了该项赛事的前三届冠军。2026年赛事规模从16支队伍扩军至20支，总奖金达90万美元，冠军不仅能带走20.5万美元奖金，还将捧起国际乒联「国梁-索林杯」。
+| 半决赛对阵 | 晋级路径 |
+|---|---|
+| 中国 vs 德国 | 第1组第一 vs 第2组第二 |
+| 日本 vs 韩国 | 第2组第一 vs 第1组第二 |
 
-随着国际奥委会正式将混合团体列入2028年洛杉矶奥运会比赛项目，该赛事在全球乒坛的战略意义进一步凸显。第2组头名日本队同样以全胜战绩出线，淘汰赛将于12月5日全面打响。
+周五晚间，德国队以8-4力克中华台北队锁定出线名额；韩国队则在直接对话中以8-5力克法国队，抢下中国队所在小组的第二名。由张本智和与张本美和兄妹领衔的日本队同样以全胜战绩突围，其中还包括一场以8-4击败德国队的硬仗。
+
+面对即将到来的半决赛，孙颖莎赛后没有丝毫轻敌。她在战胜瑞典队后表示，德国队整体阵容非常均衡，女队打法多变，混双也极具杀伤力，中国队必须做好应对苦战的准备。
+
+因此，周日最有可能上演的决赛对决正是中国迎战日本——两支在本届赛事保持9胜0负的豪强。赛事的冠军队伍将捧起“国梁-索林杯”，并从90万美元的赛事总奖金池中分走20.5万美元。
+
+## 走出成都的深远意义
+
+混合团体乒乓球已确定将在2028年洛杉矶奥运会上首次亮相，这让本届成都世界杯具备了全方位实战预演的性质。自2023年成都首创这项赛事以来，中国队包揽了此前每一届的冠军。然而，在这个每一小局都直接计入总局数、率先达到8局即告终结的全新赛制下，任何微小的闪失都会被无限放大，容错空间远小于传统的团体赛。
+
+## 东南亚视线
+
+作为本届赛事唯一一支东南亚队伍，新加坡队与中国队同分在一组。他们的表现既展现了长足的进步，也客观映射出当下依然存在的鸿沟。他们曾把韩国队逼入绝境（6-8憾负），力克巴西和英国，更在中国队身上抢下两局（2-8告负），追平了东道主在本届杯赛中的单场最多失局数。在曾尖和郭勇（Izaac Quek）的带领下，新加坡队虽未能跻身小组前两名，但这份战绩对于正在放眼2028周期的亚洲乒坛而言，依然具有沉甸甸的参考价值。
 
 ---
 **来源**
 
-- [Everything you need to know: ITTF Mixed Team World Cup Chengdu 2026](https://www.ittf.com/2026/11/28/everything-you-need-to-know-ittf-mixed-team-world-cup-chengdu-2026/)
-- [乒乓球——混合团体世界杯小组赛：中国队胜瑞典队](https://www.news.cn/sports/20261204/8f8ba8ba18e744ee90f46a2a513511eb/c.html)
-- [成都混团世界杯|九战全胜！中国队锁定小组第一晋级四强](https://www.yangtse.com/znw/amucsite//pad/index.html#/detail/2301905)
-- [sohu.com](https://m.sohu.com/a/1110406842_267106?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334)
-- [wikipedia.org](https://zh.wikipedia.org/zh-tw/2026%E5%B9%B4%E4%B9%92%E4%B9%93%E7%90%83%E6%B7%B7%E5%90%88%E5%9B%A2%E4%BD%93%E4%B8%96%E7%95%8C%E6%9D%AF)
-- [yzwb.net](https://www.yzwb.net/news/ty/202612/t20261204_419245.html)
-- [scol.com.cn](https://sichuan.scol.com.cn/ggxw/202612/83368709.html)
-- [scol.com.cn](https://cbgc.scol.com.cn/news/8197782)
-- [163.com](https://www.163.com/dy/article/LDB10ES90556BUY8.html)
-- [163.com](https://m.163.com/sports/article/LDADB22305299JMD.html)
-- [sohu.com](https://m.sohu.com/a/1110367576_355475?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334)
-- [ittf.com](https://www.ittf.com/2026/11/28/everything-you-need-to-know-ittf-mixed-team-world-cup-chengdu-2026/)
-- [sina.com.cn](https://k.sina.com.cn/article_1352367147_509b7c2b00101njy3.html)
-- [chinadailyasia.com](https://www.chinadailyasia.com/article/643691)
-- [Sohu: 乒乓球混合团体世界杯小组赛中国队胜瑞典队](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUkkzVVJvOFZMZFNoMGY4aGg1aGEwbk5UYnBzQWNqS0t5REVXakYtcDdKT0NFZWJIdG9fZDA5bXlULW9lM2d2QkNfV0tPdVM0eFgwems3bk42aDBRRlhoV0FidGJxVXJBZkZpYW82VmhvcXZ5dG1CX3lQNVpZdVg4SzRuQmR5a2dw?oc=5)
-- [中国新闻网: 九连胜！国乒混合团体世界杯小组赛战胜瑞典队](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5qanNFTW1PRDhtb2dvRHRYZVczaFJvSEtnS0N0Y2tfMl9fSVc2OU1SVENPNmpsVkw1YnZoVnlxTW1YZ1JCSGVBd0MwWEpPZDBtRXZjNXpFQmN2MC1INDctUDNYc0xzNzNB?oc=5)
-- [中国新闻网 体育: 九连胜！国乒混合团体世界杯小组赛战胜瑞典队](https://www.chinanews.com.cn/ty/2026/12-04/10742676.shtml)
-- [新华网: 乒乓球——混合团体世界杯小组赛：中国队胜新加坡队](https://news.google.com/rss/articles/CBMigAFBVV95cUxNMTMzbnpxYXBzWWpiVTFwZmZkRnA5OVZDY01GNy1NWGZsUFFRRW9KbVRQQVkwZkp5YklwdjI2OWx3OE92N2xDb0xGYnlaUGRsbTBKTGY3V0lpRlVoSTB3NEtOTVBhYkppUDJlZEVBQ2xza1ZnMXZsNEVKSWtzclh0Yw?oc=5)
+- [Xinhua (via Sina): China win all nine group matches at the ITTF Mixed Team World Cup](https://k.sina.cn/article_1699432410_654b47da02001yevc.html)
+- [Sina Sports: China 8-1 Sweden, Sun Yingsha wins in three, nine straight wins to reach the semi-finals](https://www.sina.cn/news/detail/5372398113392628.html)
+- [Sina Sports: Korea 8-5 France; semi-final line-up set, China v Germany](https://k.sina.com.cn/article_7879995911_1d5af3207027038au2.html)
+- [Sina Sports: China's nine wins, 72 games won and 9 lost, semi-final schedule](https://k.sina.com.cn/article_7879995911_1d5af3207068038911.html)
+- [People's Daily Online / Xinhua: Unbeaten China seal semi-final berth at Mixed Team World Cup](https://en.people.cn/n3/2026/1204/c90000-20526114.html)
+- [ITTF: Everything you need to know, ITTF Mixed Team World Cup Chengdu 2026](https://www.ittf.com/2026/11/28/everything-you-need-to-know-ittf-mixed-team-world-cup-chengdu-2026/)
+- [ITTF: Teams confirmed for ITTF Mixed Team World Cup Chengdu 2026](https://www.ittf.com/2026/11/19/teams-confirmed-for-ittf-mixed-team-world-cup-chengdu-2026/)
+- [SBS News: South Korea defeats Singapore 8-6 in table tennis](https://news.sbs.co.kr/english/article.do?news_id=N1008874547)
+- [Table Tennis England: ITTF Mixed Team World Cup 2026 results](https://www.tabletennisengland.co.uk/news/2026/ittf-mixed-team-world-cup-2026/)
