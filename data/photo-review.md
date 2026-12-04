@@ -4,6 +4,26 @@ Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
+## 📝 DRAFT · Elina Svitolina Details War Strain, Sabalenka Clash and Monfils Split in Two-Hour Kyiv Interview
+`2026-12-04-news-c06f6a` · 2026-12-04
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Elina_Svitolina_at_Sports_Festival_2026.jpg/1280px-Elina_Svitolina_at_Sports_Festival_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**1. 🟢 OK** · cover<br>Caption: **Elina Svitolina**<br>2026 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Elina_Svitolina_at_Sports_Festival_2026.jpg)<br>AI sees: _Elina Svitolina at a Sports Festival press conference_
+<br clear="left">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/57/Aryna_Sabalenka_Miami_Open_Final.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+
+**2. 🟢 OK**<br>Caption: **Aryna Sabalenka**<br>2026 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Aryna_Sabalenka_Miami_Open_Final.jpg)<br>AI sees: _Aryna Sabalenka in pink tennis kit_
+<br clear="left">
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Ga%C3%ABl_Monfils_at_Sports_Festival_2026.jpg/1280px-Ga%C3%ABl_Monfils_at_Sports_Festival_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**3. 🟢 OK**<br>Caption: **Gaël Monfils**<br>2026 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Ga%C3%ABl_Monfils_at_Sports_Festival_2026.jpg)<br>AI sees: _French tennis player Gaël Monfils seated at a press conference_
+<br clear="left">
+
+---
+
 ## 📝 DRAFT · Chile Youth International Angel Diaz Inspires Wimborne Town's Record FA Cup Run
 `2026-12-04-news-ae436b` · 2026-12-04
 

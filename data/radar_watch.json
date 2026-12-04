@@ -1378,5 +1378,104 @@
         "combat_rank": null
       }
     ]
+  },
+  {
+    "run_at": "2026-12-04T11:40:35+00:00",
+    "radar_updated": "2026-12-04T09:43:12+00:00",
+    "top": [
+      {
+        "key": "3ca123c92f",
+        "title": "Man United loses again in the Premier League, Arsenal drops points, City and Liverpool win",
+        "lang": "en",
+        "sport": "football",
+        "outlets": 24,
+        "heat": 53.5
+      },
+      {
+        "key": "e34a91ef3a",
+        "title": "Мирра Андреева вошла в топ-10 самых высокооплачиваемых спортсменок 2026 года",
+        "lang": "ru",
+        "sport": "tennis",
+        "outlets": 18,
+        "heat": 49.48
+      },
+      {
+        "key": "2d34189475",
+        "title": "Klay Thompson passes Ray Allen for 3rd on NBA’s 3-pointers list",
+        "lang": "en",
+        "sport": "basketball",
+        "outlets": 14,
+        "heat": 37.66
+      },
+      {
+        "key": "b554dbb2f1",
+        "title": "短池游泳世锦赛：张展硕破世界纪录，唐钱婷卫冕",
+        "lang": "zh",
+        "sport": null,
+        "outlets": 17,
+        "heat": 37.62
+      },
+      {
+        "key": "5f91e5a1a0",
+        "title": "唐钱婷短池世锦赛蛙泳夺金后发声：洛杉矶奥运会想拿冠军，她离圆满还差什么？",
+        "lang": "zh",
+        "sport": "olympic",
+        "outlets": 14,
+        "heat": 32.07
+      }
+    ],
+    "combat": [
+      {
+        "key": "5f4352075c",
+        "title": "Israel Adesanya reacts to last-minute UFC Saudi Arabia opponent change",
+        "lang": "en",
+        "sport": "combat",
+        "outlets": 8,
+        "heat": 20.25
+      },
+      {
+        "key": "eafda88284",
+        "title": "Video: Israel Adesanya, Roman Kopylov make weight for UFC Saudi Arabia headliner",
+        "lang": "en",
+        "sport": "combat",
+        "outlets": 7,
+        "heat": 17.05
+      },
+      {
+        "key": "49ec57be0d",
+        "title": "Копылов заменит Шару Буллета в бою с Адесаньей на турнире UFC",
+        "lang": "ru",
+        "sport": "combat",
+        "outlets": 6,
+        "heat": 14.44
+      },
+      {
+        "key": "1fdcb9bda1",
+        "title": "UFC Fight Night 295 - Adesanya vs. Kopylov",
+        "lang": "en",
+        "sport": "combat",
+        "outlets": 5,
+        "heat": 13.87
+      },
+      {
+        "key": "cb6c074b3d",
+        "title": "Merab Dvalishvili vs. Demetrious Johnson headlines RAF 18",
+        "lang": "en",
+        "sport": "combat",
+        "outlets": 5,
+        "heat": 12.95
+      }
+    ],
+    "picks": [
+      {
+        "id": "2026-12-04-news-c06f6a",
+        "type": "news",
+        "headline": "Elina Svitolina Details War Strain, Sabalenka Clash and Monfils Split in Two-Hour Kyiv Interview",
+        "region": "global",
+        "sport": "Tennis",
+        "top_rank": null,
+        "combat_rank": null
+      }
+    ]
   }
 ]
