@@ -61,5 +61,24 @@
    "zoom": 0.06,
    "pattern": "grid"
   }
+ },
+ "2026-12-05": {
+  "ids": [
+   "2026-12-04-news-449c8d",
+   "2026-12-04-news-ce2e4d",
+   "2026-12-04-news-327aea"
+  ],
+  "made": "2026-12-04T23:06:38+00:00",
+  "approved": false,
+  "style": {
+   "accent": "purple",
+   "hook": "slam",
+   "hook_bg": "accent",
+   "cap": 88,
+   "words": 3,
+   "cut": 1.6,
+   "zoom": 0.06,
+   "pattern": "stripes"
+  }
  }
 }

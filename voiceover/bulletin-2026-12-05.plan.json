@@ -1,0 +1,62 @@
+{
+ "date": "2026-12-05",
+ "paragraphs": [
+  {
+   "kind": "hook",
+   "caption": "China drop nine games in nine wins",
+   "spoken": "China drop nine games in nine wins. Table tennis, Asian football, and Alex Eala. This is Bang Sport Daily.",
+   "ids": [
+    "2026-12-04-news-449c8d"
+   ]
+  },
+  {
+   "kind": "story",
+   "caption": "China beat Sweden 8-1 to complete a perfect group stage at the Mixed Team World Cup. They dropped just 9 games across 9 ties, setting up a semi-final against Germany.",
+   "spoken": "China beat Sweden 8 to 1 to complete a perfect group stage at the Mixed Team World Cup. They dropped just 9 games across 9 ties, setting up a semi-final against Germany.",
+   "key": "China beat Sweden 8-1",
+   "ids": [
+    "2026-12-04-news-449c8d"
+   ],
+   "sport": "table tennis",
+   "headline": "China Drop Just Nine Games in Nine Wins, but Germany and Japan Stand Between Them and a Fourth Title"
+  },
+  {
+   "kind": "story",
+   "caption": "Svay Rieng are out of the AFC Champions League Two after losing 1-0 to Shanghai Shenhua on head-to-head. Phnom Penh Crown reached the round of 16 despite a 2-0 defeat.",
+   "spoken": "Svay Rieng are out of the AFC Champions League Two after losing 1 to 0 to Shanghai Shenhua on head-to-head. Phnom Penh Crown reached the round of 16 despite a 2 to 0 defeat.",
+   "key": "Svay Rieng knocked out",
+   "ids": [
+    "2026-12-04-news-ce2e4d"
+   ],
+   "sport": "football",
+   "headline": "Two Defeats, Two Endings: Svay Rieng Out on 10 Points, Phnom Penh Crown Through on Nine"
+  },
+  {
+   "kind": "story",
+   "caption": "Alex Eala is the world's 12th highest-paid female athlete in 2026 with $14.1 million in earnings. The 21-year-old Filipina made $12 million from endorsements as Southeast Asia's only athlete in the top 20.",
+   "spoken": "Alex Eala is the world's 12th highest-paid female athlete in 2026 with $14.1 million in earnings. The 21-year-old Filipina made $12 million from endorsements as Southeast Asia's only athlete in the top 20.",
+   "key": "Eala earns $14.1 million",
+   "ids": [
+    "2026-12-04-news-327aea"
+   ],
+   "sport": "tennis",
+   "headline": "Alex Eala Is the World's 12th Highest-Paid Female Athlete, and Southeast Asia's Only Name in the Top 20"
+  },
+  {
+   "kind": "outro",
+   "caption": "Full stories at bangsportdaily.com",
+   "spoken": "Full stories at bang sport daily dot com.",
+   "ids": []
+  }
+ ],
+ "style": {
+  "accent": "purple",
+  "hook": "slam",
+  "hook_bg": "accent",
+  "cap": 88,
+  "words": 3,
+  "cut": 1.6,
+  "zoom": 0.06,
+  "pattern": "stripes"
+ }
+}
