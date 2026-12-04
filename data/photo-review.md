@@ -19,22 +19,22 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 
 ---
 
-## 📝 DRAFT · China Drop Just Nine Games in Nine Wins, but Germany and Japan Stand Between Them and a Fourth Mixed Team Title
+## 📝 DRAFT · China Drop Just Nine Games in Nine Wins, but Germany and Japan Stand Between Them and a Fourth Title
 `2026-12-04-news-449c8d` · 2026-12-04
+
+<img src="../docs/photos/card-2026-12-04-news-449c8d.png" width="240" align="left" hspace="10">
+
+**1. 🟢 our score card** · cover<br>Caption: **China 8 - 1 Sweden · ITTF Mixed Team World Cup**<br>2026 · Own work
+<br clear="left">
 
 <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/ITTF_World_Tour_2017_German_Open_Kallberg_Anton_01.jpg/1280px-ITTF_World_Tour_2017_German_Open_Kallberg_Anton_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
 
-**1. 🟢 OK** · cover<br>Caption: **Anton Källberg**<br>2017 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:ITTF_World_Tour_2017_German_Open_Kallberg_Anton_01.jpg)<br>AI sees: _Swedish table tennis player Anton Källberg serving during a match_
+**2. 🟢 OK**<br>Caption: **Anton Källberg**<br>2017 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:ITTF_World_Tour_2017_German_Open_Kallberg_Anton_01.jpg)<br>AI sees: _Swedish table tennis player Anton Källberg serving during a match_
 <br clear="left">
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/1/16/Sun_Yingsha.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
 
-**2. 🟢 OK**<br>Caption: **Sun Yingsha**<br>2024 · CC BY 3.0 · [source](https://commons.wikimedia.org/wiki/File:Sun_Yingsha.png)<br>AI sees: _Sun Yingsha speaking into a microphone_
-<br clear="left">
-
-<img src="../docs/photos/card-2026-12-04-news-449c8d.png" width="240" align="left" hspace="10">
-
-**3. 🟢 our score card**<br>Caption: **China 8 - 1 Sweden · ITTF Mixed Team World Cup**<br>2026 · Own work
+**3. 🟢 OK**<br>Caption: **Sun Yingsha**<br>2024 · CC BY 3.0 · [source](https://commons.wikimedia.org/wiki/File:Sun_Yingsha.png)<br>AI sees: _Sun Yingsha speaking into a microphone_
 <br clear="left">
 
 ---

@@ -1,4 +1,4 @@
-# China Drop Just Nine Games in Nine Wins, but Germany and Japan Stand Between Them and a Fourth Mixed Team Title
+# China Drop Just Nine Games in Nine Wins, but Germany and Japan Stand Between Them and a Fourth Title
 
 *An 8-1 win over Sweden completed a perfect group stage in Chengdu. Saturday's semi-finals are China v Germany and Japan v Korea, while Singapore's campaign shows how far Southeast Asia still has to go.*
 
