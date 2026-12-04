@@ -320,7 +320,8 @@ seo:
     after_days: 14
     regions: [global, russia]
     from: "2026-10-01"   # editor, 4 Dec 2026: rule extended to older stories (was 2026-12-01)
-  keep_indexed: []          # story ids the 14-day rule must never touch (e.g. an analysis piece)
+  keep_indexed:             # story ids the 14-day rule must never touch (e.g. an analysis piece)
+    - 2026-11-16-news-33cc67   # editor, 4 Dec 2026: Ignatova Grand Prix silver, best clicks in Search Console
   # Editor, 1 Dec 2026: kept on the site, but out of Google search (meta robots noindex,follow). Reversible: delete
   # a line and Google indexes the page again at its next crawl (usually days to a few weeks).
   noindex:
