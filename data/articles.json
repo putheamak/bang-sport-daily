@@ -5,7 +5,7 @@
     "date": "2026-12-04",
     "created": "2026-12-04T21:49:21+07:00",
     "type": "news",
-    "status": "draft",
+    "status": "published",
     "model": "gemini-3.8-flash",
     "sport": "table tennis",
     "tags": [
@@ -87,7 +87,16 @@
         "url": "https://www.tabletennisengland.co.uk/news/2026/ittf-mixed-team-world-cup-2026/"
       }
     ],
-    "published_to": [],
+    "published_to": [
+      {
+        "channel": "telegram-en",
+        "at": "2026-12-04T22:17:10+07:00"
+      },
+      {
+        "channel": "telegram-zh",
+        "at": "2026-12-04T22:17:11+07:00"
+      }
+    ],
     "originality": {
       "overlap": 0.0,
       "longest": 0,
@@ -182,7 +191,8 @@
       }
     ],
     "updated_at": "2026-12-04T22:15:22+07:00",
-    "translated_at": "2026-12-04T22:15:22+07:00"
+    "translated_at": "2026-12-04T22:15:22+07:00",
+    "published_at": "2026-12-04T22:17:11+07:00"
   },
   {
     "id": "2026-12-04-news-c06f6a",
