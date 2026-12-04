@@ -1270,5 +1270,113 @@
         "combat_rank": null
       }
     ]
+  },
+  {
+    "run_at": "2026-12-04T08:43:12+00:00",
+    "radar_updated": "2026-12-04T05:43:36+00:00",
+    "top": [
+      {
+        "key": "3ca123c92f",
+        "title": "Man United loses again in the Premier League, Arsenal drops points, City and Liverpool win",
+        "lang": "en",
+        "sport": "football",
+        "outlets": 24,
+        "heat": 53.5
+      },
+      {
+        "key": "e34a91ef3a",
+        "title": "Мирра Андреева вошла в топ-10 самых высокооплачиваемых спортсменок 2026 года",
+        "lang": "ru",
+        "sport": "tennis",
+        "outlets": 18,
+        "heat": 49.48
+      },
+      {
+        "key": "ea9262ca67",
+        "title": "Klay Thompson passes Ray Allen for third-most 3-pointers in NBA history",
+        "lang": "en",
+        "sport": "basketball",
+        "outlets": 14,
+        "heat": 34.47
+      },
+      {
+        "key": "a6834bbf55",
+        "title": "短池游泳世锦赛：唐钱婷打破女子100米蛙泳世界纪录晋级决赛",
+        "lang": "zh",
+        "sport": null,
+        "outlets": 15,
+        "heat": 34.09
+      },
+      {
+        "key": "c1e9495d56",
+        "title": "VIDEO: Harrie Smolders and Mr. Tac win the inaugural Horse GP Grand Prix in Paris",
+        "lang": "en",
+        "sport": "motorsport",
+        "outlets": 15,
+        "heat": 33.71
+      }
+    ],
+    "combat": [
+      {
+        "key": "e9569797cf",
+        "title": "Roman Kopylov to replace Shara Magomedov at UFC Fight Night",
+        "lang": "en",
+        "sport": "combat",
+        "outlets": 12,
+        "heat": 26.49
+      },
+      {
+        "key": "5f4352075c",
+        "title": "Israel Adesanya reacts to last-minute UFC Saudi Arabia opponent change",
+        "lang": "en",
+        "sport": "combat",
+        "outlets": 8,
+        "heat": 20.65
+      },
+      {
+        "key": "b17e6c8934",
+        "title": "Merab Dvalishvili Set to Face Demetrious Johnson in UFC Legend's RAF Debut",
+        "lang": "en",
+        "sport": "combat",
+        "outlets": 5,
+        "heat": 13.78
+      },
+      {
+        "key": "84d7d1bfb9",
+        "title": "Conor McGregor Says UFC 329 Loss Still Haunts Him",
+        "lang": "en",
+        "sport": "combat",
+        "outlets": 4,
+        "heat": 11.04
+      },
+      {
+        "key": "53d851bcb7",
+        "title": "Сборная России по боксу завоевала девять медалей в финале Кубка мира в Ташкенте",
+        "lang": "ru",
+        "sport": "combat",
+        "outlets": 4,
+        "heat": 10.75
+      }
+    ],
+    "picks": [
+      {
+        "id": "2026-12-04-news-327aea",
+        "type": "news",
+        "headline": "Mirra Andreeva Cracks Top 10 Highest-Paid Female Athletes With $17.1M Season",
+        "region": "global",
+        "sport": "tennis",
+        "top_rank": null,
+        "combat_rank": null
+      },
+      {
+        "id": "2026-12-04-news-ae436b",
+        "type": "news",
+        "headline": "Chile Youth International Angel Diaz Inspires Wimborne Town's Record FA Cup Run",
+        "region": "global",
+        "sport": "football",
+        "top_rank": null,
+        "combat_rank": null
+      }
+    ]
   }
 ]
