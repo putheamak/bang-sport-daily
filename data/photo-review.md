@@ -1,6 +1,6 @@
 # Photo review — 2026-12-04
 
-Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look at: 1**
+Drafts and stories published in the last 3 days. **🔴 wrong: 1 · 🟠 to look at: 1**
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
@@ -15,6 +15,31 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 <img src="https://upload.wikimedia.org/wikipedia/commons/7/75/TimSills.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
 
 **2. 🟢 OK**<br>Caption: **Tim Sills**<br>2011 · CC0 · [source](https://commons.wikimedia.org/wiki/File:TimSills.jpg)<br>AI sees: _footballer warming up on the pitch in a yellow training bib_
+<br clear="left">
+
+---
+
+## 📝 DRAFT · China Rout Sweden 8-1 to Seal Undefeated Run into Chengdu Semifinals
+`2026-12-04-news-449c8d` · 2026-12-04
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Qihao_Weng_spoke_at_the_International_Workshop_on_Earth_Observation_and_Remote_Sensing_Applications%2C_Changsha%2C_China%2C_2014.jpg/1280px-Qihao_Weng_spoke_at_the_International_Workshop_on_Earth_Observation_and_Remote_Sensing_Applications%2C_Changsha%2C_China%2C_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**1. 🔴 WRONG** · cover<br>Caption: **Qihao Weng**<br>Asked for: Zhou Qihao → got page: Qihao Weng<br>2014 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Qihao_Weng_spoke_at_the_International_Workshop_on_Earth_Observation_and_Remote_Sensing_Applications,_Changsha,_China,_2014.jpg)<br>AI sees: _an academic speaking at a remote sensing workshop podium_<br>Why: The photo depicts a conference presentation about remote sensing, not a table tennis player or sport setting.<br>⚑ asked for 'Zhou Qihao' but the photo comes from the page 'Qihao Weng'
+<br clear="left">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/16/Sun_Yingsha.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+
+**2. 🟢 OK**<br>Caption: **Sun Yingsha**<br>2024 · CC BY 3.0 · [source](https://commons.wikimedia.org/wiki/File:Sun_Yingsha.png)<br>AI sees: _Sun Yingsha speaking into a microphone_
+<br clear="left">
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/ITTF_World_Tour_2017_German_Open_Kallberg_Anton_01.jpg/1280px-ITTF_World_Tour_2017_German_Open_Kallberg_Anton_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**3. 🟢 OK**<br>Caption: **Anton Källberg**<br>2017 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:ITTF_World_Tour_2017_German_Open_Kallberg_Anton_01.jpg)<br>AI sees: _Swedish table tennis player Anton Källberg serving during a match_
+<br clear="left">
+
+<img src="../docs/photos/card-2026-12-04-news-449c8d.png" width="240" align="left" hspace="10">
+
+**4. 🟢 our score card**<br>Caption: **China 8 - 1 Sweden · ITTF Mixed Team World Cup**<br>2026 · Own work
 <br clear="left">
 
 ---

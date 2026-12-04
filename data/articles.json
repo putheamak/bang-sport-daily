@@ -1,5 +1,256 @@
 [
   {
+    "id": "2026-12-04-news-449c8d",
+    "slug": "china-rout-sweden-8-1-to-seal-undefeated-run-into-chengdu-se",
+    "date": "2026-12-04",
+    "created": "2026-12-04T21:49:21+07:00",
+    "type": "news",
+    "status": "draft",
+    "model": "gemini-3.8-flash",
+    "sport": "table tennis",
+    "tags": [
+      "Table Tennis",
+      "ITTF Mixed Team World Cup",
+      "China",
+      "Sweden",
+      "Sun Yingsha",
+      "Lin Shidong",
+      "Chengdu"
+    ],
+    "athletes": [
+      "Sun Yingsha",
+      "Lin Shidong",
+      "Kuai Man",
+      "Zhou Qihao",
+      "Anton Källberg"
+    ],
+    "image_subjects": [
+      "Sun Yingsha",
+      "Lin Shidong",
+      "Zhou Qihao",
+      "Anton Källberg"
+    ],
+    "match": {
+      "competition": "ITTF Mixed Team World Cup",
+      "date": "4 December 2026",
+      "home": "China",
+      "away": "Sweden",
+      "home_score": 8,
+      "away_score": 1,
+      "home_scorers": [
+        "Lin Shidong/Kuai Man 3-0",
+        "Zhou Qihao 2-1",
+        "Sun Yingsha 3-0"
+      ],
+      "away_scorers": [
+        "Anton Källberg 1-2"
+      ],
+      "note": "China top Group 1 with 9-0 record to reach semifinals"
+    },
+    "fight": null,
+    "facts_to_verify": [],
+    "sources": [
+      {
+        "title": "Everything you need to know: ITTF Mixed Team World Cup Chengdu 2026",
+        "url": "https://www.ittf.com/2026/11/28/everything-you-need-to-know-ittf-mixed-team-world-cup-chengdu-2026/"
+      },
+      {
+        "title": "乒乓球——混合团体世界杯小组赛：中国队胜瑞典队",
+        "url": "https://www.news.cn/sports/20261204/8f8ba8ba18e744ee90f46a2a513511eb/c.html"
+      },
+      {
+        "title": "成都混团世界杯|九战全胜！中国队锁定小组第一晋级四强",
+        "url": "https://www.yangtse.com/znw/amucsite//pad/index.html#/detail/2301905"
+      },
+      {
+        "title": "sohu.com",
+        "url": "https://m.sohu.com/a/1110406842_267106?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334"
+      },
+      {
+        "title": "wikipedia.org",
+        "url": "https://zh.wikipedia.org/zh-tw/2026%E5%B9%B4%E4%B9%92%E4%B9%93%E7%90%83%E6%B7%B7%E5%90%88%E5%9B%A2%E4%BD%93%E4%B8%96%E7%95%8C%E6%9D%AF"
+      },
+      {
+        "title": "yzwb.net",
+        "url": "https://www.yzwb.net/news/ty/202612/t20261204_419245.html"
+      },
+      {
+        "title": "scol.com.cn",
+        "url": "https://sichuan.scol.com.cn/ggxw/202612/83368709.html"
+      },
+      {
+        "title": "scol.com.cn",
+        "url": "https://cbgc.scol.com.cn/news/8197782"
+      },
+      {
+        "title": "163.com",
+        "url": "https://www.163.com/dy/article/LDB10ES90556BUY8.html"
+      },
+      {
+        "title": "163.com",
+        "url": "https://m.163.com/sports/article/LDADB22305299JMD.html"
+      },
+      {
+        "title": "sohu.com",
+        "url": "https://m.sohu.com/a/1110367576_355475?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334"
+      },
+      {
+        "title": "ittf.com",
+        "url": "https://www.ittf.com/2026/11/28/everything-you-need-to-know-ittf-mixed-team-world-cup-chengdu-2026/"
+      },
+      {
+        "title": "sina.com.cn",
+        "url": "https://k.sina.com.cn/article_1352367147_509b7c2b00101njy3.html"
+      },
+      {
+        "title": "chinadailyasia.com",
+        "url": "https://www.chinadailyasia.com/article/643691"
+      },
+      {
+        "title": "Sohu: 乒乓球混合团体世界杯小组赛中国队胜瑞典队",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUkkzVVJvOFZMZFNoMGY4aGg1aGEwbk5UYnBzQWNqS0t5REVXakYtcDdKT0NFZWJIdG9fZDA5bXlULW9lM2d2QkNfV0tPdVM0eFgwems3bk42aDBRRlhoV0FidGJxVXJBZkZpYW82VmhvcXZ5dG1CX3lQNVpZdVg4SzRuQmR5a2dw?oc=5"
+      },
+      {
+        "title": "中国新闻网: 九连胜！国乒混合团体世界杯小组赛战胜瑞典队",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5qanNFTW1PRDhtb2dvRHRYZVczaFJvSEtnS0N0Y2tfMl9fSVc2OU1SVENPNmpsVkw1YnZoVnlxTW1YZ1JCSGVBd0MwWEpPZDBtRXZjNXpFQmN2MC1INDctUDNYc0xzNzNB?oc=5"
+      },
+      {
+        "title": "中国新闻网 体育: 九连胜！国乒混合团体世界杯小组赛战胜瑞典队",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-04/10742676.shtml"
+      },
+      {
+        "title": "新华网: 乒乓球——混合团体世界杯小组赛：中国队胜新加坡队",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMTMzbnpxYXBzWWpiVTFwZmZkRnA5OVZDY01GNy1NWGZsUFFRRW9KbVRQQVkwZkp5YklwdjI2OWx3OE92N2xDb0xGYnlaUGRsbTBKTGY3V0lpRlVoSTB3NEtOTVBhYkppUDJlZEVBQ2xza1ZnMXZsNEVKSWtzclh0Yw?oc=5"
+      }
+    ],
+    "published_to": [],
+    "originality": {
+      "overlap": 0.0,
+      "longest": 0,
+      "phrases": []
+    },
+    "grounded": true,
+    "en": {
+      "headline": "China Rout Sweden 8-1 to Seal Undefeated Run into Chengdu Semifinals",
+      "seo_title": "China 8-1 Sweden: ITTF Mixed Team World Cup 2026",
+      "subheadline": "Defending champions finish Group 1 with a 72-9 game record as Zhou Qihao returns and Sun Yingsha sweeps Filippa Bergand.",
+      "body_markdown": "Defending champions China defeated Sweden 8-1 on Friday, 4 December 2026, at the Chengdu High-Tech Zone Center Gymnasium to finish the ITTF Mixed Team World Cup group stage with a perfect 9-0 record and secure top spot in Group 1. The result carried the hosts into Saturday's semifinals and pushed China's cumulative game record across nine ties to 72 wins against just nine losses.\n\n## Zhou Qihao returns as mixed doubles sets early tone\n\nWith world No. 1 Wang Chuqin rested, China opened the tie with Lin Shidong and Kuai Man in mixed doubles against Sweden's Anders Eriksson and Alma Roose. The Chinese pair dropped only 10 points across three games, winning 11-4, 11-3, 11-3. \"We had never faced this Swedish pair before,\" Lin told reporters in Chengdu. \"We focused on our own game, consciously working on our shot lines and transitions.\"\n\nZhou Qihao then made his first appearance of the tournament in men's singles after recovering from illness, facing Anton Källberg. Zhou dominated early to take the opener 11-5, but Källberg countered in extended rallies to edge the second 11-9. Zhou recovered his composure in the third game, sealing an 11-8 win to claim the rubber 2-1 and push China's overall lead to 5-1. \"My physical recovery went well,\" Zhou said. \"I prepared thoroughly because facing him is never easy.\"\n\n## Sun Yingsha closes the door on Sweden\n\nWorld No. 1 Sun Yingsha took Table 1 for the women's singles rubber against Filippa Bergand needing all three games to reach the eight-game winning threshold without requiring doubles play. Bergand attacked aggressively early on, but Sun absorbed the pressure to win 11-6, 11-8, 11-3.\n\n\"When I went out, we were already leading 5-1, so there was no scoreboard pressure,\" Sun said after the match. \"The opponent had her own distinct rhythm, but I stayed focused on my own tactics.\" Sweden, competing without Olympic silver medallist Truls Möregårdh, ended the group stage outside the top two and missed out on the semifinals.\n\n## A 72-9 record on the road to Los Angeles 2028\n\nChina has won all three previous editions of the tournament since its launch in Chengdu in 2023. The 2026 event expanded from 16 to 20 teams competing for a share of a $900,000 prize pool, with $205,000 earmarked for the champions alongside the Guoliang-Sörling Trophy.\n\nThe mixed team discipline has gained heightened strategic value across world table tennis following the International Olympic Committee's decision to include the event on the official programme for the Los Angeles 2028 Olympic Games. Group 2 winners Japan also progressed unbeaten, setting up the knockout rounds scheduled for 5 December.",
+      "social_post": "72 games won and only nine lost across nine consecutive ties: China wrapped up an undefeated group stage at the ITTF Mixed Team World Cup in Chengdu on Friday with an 8-1 win over Sweden. Lin Shidong and Kuai Man stormed to a 3-0 mixed doubles win, Zhou Qihao held off Anton Källberg 2-1 on debut, and Sun Yingsha shut out Filippa Bergand 3-0 to send the three-time defending champions into Saturday's semifinals. Can anyone stop China from lifting the Guoliang-Sörling Trophy again? Share your thoughts below! #TableTennis #Chengdu2026 #ITTF #SunYingsha"
+    },
+    "zh": {
+      "headline": "8-1轻取瑞典豪取九连胜！国乒不败战绩挺进成都混合团体世界杯四强",
+      "seo_title": "中国8-1瑞典：国乒全胜晋级混合团体世界杯半决赛",
+      "subheadline": "卫冕冠军以72胜9负总局分锁定第1组头名，周启豪复出建功，孙颖莎横扫贝尔甘德终结悬念。",
+      "body_markdown": "2026年12月4日，在成都高新体育中心举行的国际乒联混合团体世界杯小组赛最后一轮较量中，卫冕冠军中国队以8-1击败瑞典队，豪取9战全胜战绩锁定第1组头名，强势晋级周六的半决赛。凭借这场胜利，东道主中国队在九场比赛中创下了72胜9负的累计胜负局骄人战绩。\n\n## 周启豪伤愈复出，混双小将先声夺人\n\n世界第一王楚钦本场轮休，中国队派出林诗栋/蒯曼出战首盘混双，迎战瑞典组合安德斯·埃里克森（Anders Eriksson）和阿尔玛·鲁斯（Alma Roose）。中国组合火力全开，三局仅让对手拿到10分，以11-4、11-3、11-3轻取对手。「我们之前从来没和这对瑞典组合打过，」林诗栋赛后在成都接受采访时表示，「我们把注意力放在自己的战术上，有意识地在击球线路和衔接转换上下功夫。」\n\n随后，周启豪在男单比赛中迎战安东·卡尔伯格（Anton Källberg），这也是他病愈后的本届赛事首秀。周启豪开局迅速进入状态，以11-5拔得头筹；但卡尔伯格在第二局凭借高质量相持以11-9扳回一城。决胜局中周启豪稳住心态，以11-8锁定胜局，大比分2-1力克对手，帮助中国队将总比分扩大至5-1。「身体恢复得挺好，」周启豪赛后坦言，「我做好了充分的准备，因为每次和他交手都很不容易。」\n\n## 孙颖莎横扫终结悬念，瑞典队无缘四强\n\n第三盘女单对决，世界第一孙颖莎登上1号台迎战菲利帕·贝尔甘德（Filippa Bergand）。只要孙颖莎打出3-0，中国队即可直接达到8局获胜的赛制标准，无需再进行后续双打比赛。贝尔甘德开场拼得很凶，但孙颖莎沉着化解攻势，以11-6、11-8、11-3连下三城终结整场对决。\n\n「我上场的时候队伍已经5-1领先了，在比分上完全没有压力，」孙颖莎赛后说，「对手有她自己的节奏特点，但我始终专注于执行自己的战术。」缺少了奥运会银牌得主特鲁斯·莫雷加德（Truls Möregårdh）的瑞典队最终未能跻身小组前两名，遗憾止步淘汰赛门外。\n\n## 72胜9负迈向2028洛杉矶奥运会\n\n自2023年在成都创办以来，中国队包揽了该项赛事的前三届冠军。2026年赛事规模从16支队伍扩军至20支，总奖金达90万美元，冠军不仅能带走20.5万美元奖金，还将捧起国际乒联「国梁-索林杯」。\n\n随着国际奥委会正式将混合团体列入2028年洛杉矶奥运会比赛项目，该赛事在全球乒坛的战略意义进一步凸显。第2组头名日本队同样以全胜战绩出线，淘汰赛将于12月5日全面打响。",
+      "social_post": "九战全胜，总局分72胜9负！周五成都国际乒联混合团体世界杯，中国队8-1轻取瑞典队锁定第1组头名。林诗栋/蒯曼打出3-0开门红，病愈首秀的周启豪2-1力克卡尔伯格，孙颖莎3-0速胜贝尔甘德终结悬念，卫冕冠军昂首挺进周六半决赛！你觉得国乒能否再度蝉联「国梁-索林杯」？欢迎在评论区留下你的看法！#乒乓球 #成都2026 #国际乒联 #孙颖莎"
+    },
+    "region": "china",
+    "images": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Qihao_Weng_spoke_at_the_International_Workshop_on_Earth_Observation_and_Remote_Sensing_Applications%2C_Changsha%2C_China%2C_2014.jpg/1280px-Qihao_Weng_spoke_at_the_International_Workshop_on_Earth_Observation_and_Remote_Sensing_Applications%2C_Changsha%2C_China%2C_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Qihao_Weng_spoke_at_the_International_Workshop_on_Earth_Observation_and_Remote_Sensing_Applications,_Changsha,_China,_2014.jpg",
+        "artist": "Qhweng",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "Qihao Weng spoke at the International Workshop on Earth Observation and Remote Sensing Applications, Changsha, China, 2014",
+        "width": 1200,
+        "height": 800,
+        "year": 2014,
+        "subject": "Qihao Weng",
+        "asked": "Zhou Qihao",
+        "page_title": "Qihao Weng",
+        "check": {
+          "v": 2,
+          "key": "https://commons.wikimedia.org/wiki/file:qihao_weng_spoke_at_the_international_workshop_on_earth_observation_and_remote_sensing_applications,_changsha,_china,_2014.jpg|Qihao Weng",
+          "verdict": "wrong",
+          "flags": [
+            "asked for 'Zhou Qihao' but the photo comes from the page 'Qihao Weng'"
+          ],
+          "shows": "an academic speaking at a remote sensing workshop podium",
+          "reason": "The photo depicts a conference presentation about remote sensing, not a table tennis player or sport setting.",
+          "by": "ai"
+        }
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Sun_Yingsha.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File:Sun_Yingsha.png",
+        "artist": "China News Service",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "description": "​当地时间8月11日，孙颖莎在法国接受了中新社记者的专访。她表示，这届奥运会收获很多，非常开心能够为国而战。 “在女单方面，虽然有些可惜，但我觉得我和梦姐也都捍卫了中国女乒的荣誉，我们各自守住自己的半区，会师到决赛。我觉得我们也没有失败者。”孙颖莎谈到。",
+        "width": 1200,
+        "height": 1561,
+        "year": 2024,
+        "subject": "Sun Yingsha",
+        "asked": "Sun Yingsha",
+        "page_title": "Sun Yingsha",
+        "check": {
+          "v": 2,
+          "key": "https://commons.wikimedia.org/wiki/file:sun_yingsha.png|Sun Yingsha",
+          "verdict": "ok",
+          "flags": [],
+          "shows": "Sun Yingsha speaking into a microphone",
+          "reason": "The image clearly shows Chinese table tennis player Sun Yingsha in team attire during an interview.",
+          "by": "ai"
+        }
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/ITTF_World_Tour_2017_German_Open_Kallberg_Anton_01.jpg/1280px-ITTF_World_Tour_2017_German_Open_Kallberg_Anton_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:ITTF_World_Tour_2017_German_Open_Kallberg_Anton_01.jpg",
+        "artist": "Peter Porai-Koshits",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "ITTF World Tour 2017 German Open, Magdeburg, Germany, 7 Nov 2017 - 12 Nov 2017, Anton Kallberg",
+        "width": 1200,
+        "height": 1801,
+        "year": 2017,
+        "subject": "Anton Källberg",
+        "asked": "Anton Källberg",
+        "page_title": "Anton Källberg",
+        "check": {
+          "v": 2,
+          "key": "https://commons.wikimedia.org/wiki/file:ittf_world_tour_2017_german_open_kallberg_anton_01.jpg|Anton Källberg",
+          "verdict": "ok",
+          "flags": [],
+          "shows": "Swedish table tennis player Anton Källberg serving during a match",
+          "reason": "The image shows Anton Källberg competing in a Sweden team kit in professional table tennis.",
+          "by": "ai"
+        }
+      },
+      {
+        "url": "../photos/card-2026-12-04-news-449c8d.png",
+        "page": "",
+        "artist": "Bang Sport Daily (graphic)",
+        "license": "Own work",
+        "license_url": "",
+        "subject": "China 8 - 1 Sweden · ITTF Mixed Team World Cup",
+        "via": "",
+        "card": true,
+        "card_v": 2,
+        "year": 2026,
+        "width": 1200,
+        "height": 675
+      }
+    ],
+    "standards": [
+      {
+        "level": "BLOCK",
+        "area": "photos",
+        "msg": "Photo 1 (cover) captioned 'Qihao Weng' looks WRONG (shows an academic speaking at a remote sensing workshop podium; asked for 'Zhou Qihao' but the photo comes from the page 'Qihao Weng'; The photo depicts a conference presentation about remote sensing, not a table tennis ). Replace or remove it in photos.yaml — see data/photo-review.md"
+      },
+      {
+        "level": "WARN",
+        "area": "photos",
+        "msg": "Cover photo is from 2014. Use the most recent free photo available (for example the latest title celebration), even if it is not from this event"
+      },
+      {
+        "level": "INFO",
+        "area": "facts",
+        "msg": "Strong claim 'Undefeated': confirm it in a source before publishing"
+      }
+    ]
+  },
+  {
     "id": "2026-12-04-news-c06f6a",
     "slug": "elina-svitolina-details-war-strain-sabalenka-clash-and-monfi",
     "date": "2026-12-04",
