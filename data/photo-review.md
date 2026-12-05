@@ -4,41 +4,6 @@ Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
-## 📝 DRAFT · Pieter Coetze Reclaims 50m Backstroke World Record in Beijing
-`2026-12-05-news-1589f0` · 2026-12-05
-
-<img src="https://upload.wikimedia.org/wikipedia/commons/3/39/Pieter_Theunis_Coetze_%28born_2004%29_at_the_Rhine-Ruhr_2025_FISU_World_University_Games.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **Pieter Coetze**<br>2025 · CC BY 4.0 · [source](https://commons.wikimedia.org/wiki/File:Pieter_Theunis_Coetze_(born_2004)_at_the_Rhine-Ruhr_2025_FISU_World_University_Games.png)<br>AI sees: _South African swimmer Pieter Coetze on a medal podium_
-<br clear="left">
-
-<img src="https://upload.wikimedia.org/wikipedia/commons/b/bd/Xu_at_the_2014_Asian_Games_Men%27s_4%C3%97100_m_medley_award_ceremony.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **Xu Jiayu**<br>2014 · CC BY-SA 2.0 · [source](https://commons.wikimedia.org/wiki/File:Xu_at_the_2014_Asian_Games_Men%27s_4%C3%97100_m_medley_award_ceremony.jpg)<br>AI sees: _Chinese swimmer Xu Jiayu with a gold medal at the 2014 Asian Games_<br>⚑ file looks like a non-sport scene (Ministry)
-<br clear="left">
-
-<img src="https://upload.wikimedia.org/wikipedia/commons/1/18/Caeleb_Dressel_before_winning_100_fly_%2842769914221%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
-
-**3. 🟢 OK**<br>Caption: **Caeleb Dressel**<br>2018 · CC BY 2.0 · [source](https://commons.wikimedia.org/wiki/File:Caeleb_Dressel_before_winning_100_fly_(42769914221)_(cropped).jpg)<br>AI sees: _Swimmer Caeleb Dressel wearing a Florida Gators swim cap poolside_
-<br clear="left">
-
----
-
-## 📝 DRAFT · Chile Youth International Angel Diaz Inspires Wimborne Town's Record FA Cup Run
-`2026-12-04-news-ae436b` · 2026-12-04
-
-<img src="https://upload.wikimedia.org/wikipedia/commons/5/50/Alexis_S%C3%A1nchez_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **Alexis Sánchez**<br>2017 · CC BY-SA 3.0 · [source](https://commons.wikimedia.org/wiki/File:Alexis_S%C3%A1nchez_2017.jpg)<br>AI sees: _Alexis Sánchez playing football for Chile_
-<br clear="left">
-
-<img src="https://upload.wikimedia.org/wikipedia/commons/7/75/TimSills.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **Tim Sills**<br>2011 · CC0 · [source](https://commons.wikimedia.org/wiki/File:TimSills.jpg)<br>AI sees: _footballer warming up on the pitch in a yellow training bib_
-<br clear="left">
-
----
-
 ## 📝 DRAFT · Lorn Panha's K-1 Shot Leads a Big International Window for Kun Khmer
 `2026-12-01-news-2c3558` · 2026-12-01
 
