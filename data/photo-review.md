@@ -1,4 +1,4 @@
-# Photo review — 2026-12-05
+# Photo review — 2026-12-06
 
 Drafts and stories published in the last 3 days. **🔴 wrong: 1 · 🟠 to look at: 1**
 
@@ -162,61 +162,6 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 <img src="../docs/photos/c/b28975191e188d35-640.jpg" width="240" align="left" hspace="10">
 
 **2. 🟢 OK**<br>Caption: **Home of FIFA, the governing body's headquarters in Zurich, where Infantino met VFF president Tran Quoc Tuan**<br>Asked for: Home of FIFA → got page: FIFA headquarters<br>2009 · CC BY-SA 3.0 · [source](https://commons.wikimedia.org/wiki/File:FIFA-Headquarter.jpg)<br>AI sees: _FIFA headquarters building in Zurich_
-<br clear="left">
-
----
-
-## ✅ live · China Drops 'Gold Medals Above All', Sets 2029 Deadline to Rebuild Football, Basketball and Volleyball
-`2026-12-02-news-c28a00` · 2026-12-02
-
-<img src="../docs/photos/c/494a16161470987a-640.jpg" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **General Administration of Sport of China**<br>2022 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:General_Administration_of_Sport_of_China_(20221028162400).jpg)<br>AI sees: _Headquarters of the General Administration of Sport of China in Beijing_
-<br clear="left">
-
-<img src="../docs/photos/c/3e4121de87193094-640.jpg" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **Workers' Stadium in Beijing, home of Chinese Super League club Beijing Guoan**<br>2023 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Workers%27_Stadium_from_the_Western_Stands.jpg)<br>AI sees: _interior view of Workers' Stadium with Beijing FC seating_
-<br clear="left">
-
-<img src="../docs/photos/c/95e5fc6a6f68a670-640.jpg" width="240" align="left" hspace="10">
-
-**3. 🟢 OK**<br>Caption: **Li Yueru of China's women's basketball team**<br>2025 · CC BY-SA 2.0 · [source](https://commons.wikimedia.org/wiki/File:Li_Yueru_2025_(cropped).jpg)<br>AI sees: _Chinese basketball player Li Yueru playing for the Seattle Storm_
-<br clear="left">
-
----
-
-## ✅ live · Premier League Panel Unanimously Backs Yoro Red Card the FA Had Already Overturned
-`2026-12-02-news-95e544` · 2026-12-02
-
-<img src="../docs/photos/c/89997ed512fd4d9f-640.jpg" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **Leny Yoro**<br>2023 · CC0 · [source](https://commons.wikimedia.org/wiki/File:RC_Lens_-_Lille_OSC_(08-10-2023)_12_(cropped1).jpg)<br>AI sees: _Leny Yoro warming up in a Lille training kit_
-<br clear="left">
-
-<img src="../docs/photos/c/ba992f528d637867-640.jpg" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **Alexander Isak**<br>2026 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Alexander_Isak_-_Sweden_-_Greece21_(cropped).jpg)<br>AI sees: _Alexander Isak in a Sweden national football team kit_
-<br clear="left">
-
-<img src="../docs/photos/c/8ee0ffc17644d2f1-640.jpg" width="240" align="left" hspace="10">
-
-**3. 🟢 OK**<br>Caption: **Mauricio Pochettino**<br>2026 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Mauricio_Pochettino_USMNT_v_Belgium_Mar_28_2026-3_(cropped).jpg)<br>AI sees: _Mauricio Pochettino_
-<br clear="left">
-
----
-
-## ✅ live · Japanese Fighter Sho Sekihara Dies at 33 After RIZIN 55 Bout; Promotion Orders Safety Review
-`2026-12-02-news-3b6319` · 2026-12-02
-
-<img src="../docs/photos/c/1c308e8f64f07b1c.jpg" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **Shinya Aoki**<br>2024 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:KO-D%E7%84%A1%E5%B7%AE%E5%88%A5%E7%B4%9A%E7%8E%8B%E8%80%85%E3%83%BB%E9%9D%92%E6%9C%A8%E7%9C%9F%E4%B9%9F.jpg)<br>AI sees: _Shinya Aoki holding a championship belt and microphone in a ring_
-<br clear="left">
-
-<img src="../docs/photos/c/65f27a083f6c210f.jpg" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **Nobuyuki Sakakibara**<br>2019 · CC BY 3.0 · [source](https://commons.wikimedia.org/wiki/File:%E6%A6%8A%E5%8E%9F%E4%BF%A1%E8%A1%8C_Nobuyuki_Sakakibara_Rizin14%EF%BC%882019.01.02%EF%BC%89.png)<br>AI sees: _Nobuyuki Sakakibara speaking at a Rizin press conference_
 <br clear="left">
 
 ---
