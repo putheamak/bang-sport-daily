@@ -297,7 +297,22 @@
     ],
     "updated_at": "2026-12-05T23:50:29+07:00",
     "translated_at": "2026-12-05T23:50:29+07:00",
-    "published_at": "2026-12-05T23:02:04+07:00"
+    "published_at": "2026-12-05T23:02:04+07:00",
+    "embeds": [
+      {
+        "platform": "Facebook",
+        "url": "https://www.facebook.com/reel/1642526484586456/",
+        "src": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1642526484586456%2F&show_text=true&width=267&height=476",
+        "caption": {
+          "en": "Ewolo Ulrich Donovan scores Visakha's 86th-minute winner: NagaWorld 1-2 Visakha",
+          "zh": "埃沃洛·乌尔里希·多诺万第86分钟打进制胜球：NagaWorld 1-2 Visakha"
+        },
+        "account": "Cambodian Premier League",
+        "height": 591,
+        "vertical": true
+      }
+    ],
+    "photos_override": "{\"embeds\": [{\"account\": \"Cambodian Premier League\", \"caption\": {\"en\": \"Ewolo Ulrich Donovan scores Visakha's 86th-minute winner: NagaWorld 1-2 Visakha\", \"zh\": \"埃沃洛·乌尔里希·多诺万第86分钟打进制胜球：NagaWorld 1-2 Visakha\"}, \"url\": \"https://www.facebook.com/reel/1642526484586456/\"}]}"
   },
   {
     "id": "2026-12-05-news-d66d0f",

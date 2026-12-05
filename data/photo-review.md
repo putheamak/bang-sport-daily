@@ -52,6 +52,8 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 **2. 🟢 OK**<br>Caption: **Phnom Penh Olympic Stadium**<br>2023 · CC BY 3.0 · [source](https://commons.wikimedia.org/wiki/File:Olympic_Stadium_Phnom_Penh_SG2023.png)<br>AI sees: _Phnom Penh Olympic Stadium during the 2023 SEA Games football final_
 <br clear="left">
 
+🔗 Embedded post: [Cambodian Premier League](https://www.facebook.com/reel/1642526484586456/) — {'en': "Ewolo Ulrich Donovan scores Visakha's 86th-minute winner: NagaWorld 1-2 Visakha", 'zh': '埃沃洛·乌尔里希·多诺万第86分钟打进制胜球：NagaWorld 1-2 Visakha'}
+
 ---
 
 ## ✅ live · Two Defeats, Two Endings: Svay Rieng Out on 10 Points, Phnom Penh Crown Through on Nine
