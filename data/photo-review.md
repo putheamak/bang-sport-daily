@@ -4,6 +4,26 @@ Drafts and stories published in the last 3 days. **🔴 wrong: 1 · 🟠 to look
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
+## 📝 DRAFT · Andrey Rublev Outlasts Daniil Medvedev to Claim Moscow WOW Cup Title
+`2026-12-06-news-377ef8` · 2026-12-06
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Andrey_Rublev_%282023_US_Open%29_02_%28cropped%29.jpg/1280px-Andrey_Rublev_%282023_US_Open%29_02_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**1. 🟢 OK** · cover<br>Caption: **Andrey Rublev**<br>2023 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Andrey_Rublev_(2023_US_Open)_02_(cropped).jpg)<br>AI sees: _tennis player Andrey Rublev wearing an orange headband on a tennis court_
+<br clear="left">
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Danill_Medvedev_Miami_2019_%28cropped%29.jpg/1280px-Danill_Medvedev_Miami_2019_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**2. 🟢 OK**<br>Caption: **Daniil Medvedev**<br>2019 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Danill_Medvedev_Miami_2019_(cropped).jpg)<br>AI sees: _tennis player Daniil Medvedev wearing a white Lacoste shirt_
+<br clear="left">
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Anna_Kalinskaya_%282025_DC_Open%29_01_%28cropped%29.jpg/1280px-Anna_Kalinskaya_%282025_DC_Open%29_01_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**3. 🟢 OK**<br>Caption: **Anna Kalinskaya**<br>2025 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Anna_Kalinskaya_(2025_DC_Open)_01_(cropped).jpg)<br>AI sees: _Anna Kalinskaya in tennis kit and visor_
+<br clear="left">
+
+---
+
 ## 📝 DRAFT · Lorn Panha's K-1 Shot Leads a Big International Window for Kun Khmer
 `2026-12-01-news-2c3558` · 2026-12-01
 
