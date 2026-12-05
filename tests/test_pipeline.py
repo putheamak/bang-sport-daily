@@ -1917,3 +1917,34 @@ def test_ai_value_filter_keeps_all_without_test_or_when_check_fails(monkeypatch)
 def test_value_test_is_in_the_standing_memo():
     from sportnews import pipeline
     assert "Southeast Asian or Cambodian angle" in pipeline.value_test_text()
+
+
+def test_gemini_credit_used_up_is_not_saved_as_daily_quota(repo, monkeypatch):
+    """5 Dec 2026: a 402 'prepayment credits are depleted' was saved as 'daily quota used up', so after the editor
+    topped up, every run still skipped every model until the next day. Now it stops this run only and saves nothing."""
+    import pytest
+    from google import genai
+    from sportnews import llm
+    monkeypatch.delenv("SPORTNEWS_MOCK")
+    monkeypatch.setenv("GEMINI_API_KEY", "x")
+    monkeypatch.setattr(llm.time, "sleep", lambda s: None)
+    calls = []
+
+    class Models:
+        def list(self):
+            return [NS(name="models/gemini-3.6-flash", supported_actions=["generateContent"]),
+                    NS(name="models/gemini-3.1-flash-lite", supported_actions=["generateContent"])]
+
+        def generate_content(self, model, contents, config):
+            calls.append(model)
+            raise RuntimeError("402 RESOURCE_EXHAUSTED. {'error': {'code': 402, 'message': 'Your prepayment credits "
+                               "are depleted. Please go to AI Studio at https://ai.studio/projects to manage'}}")
+
+    monkeypatch.setattr(genai, "Client", lambda api_key, **kw: NS(models=Models()))
+    llm._STATE.clear(); llm._STATE.update(chain=None, dead=set(), no_search=False, broken=None)
+    with pytest.raises(RuntimeError, match="prepaid credit"):
+        llm.generate(cfg(), "sys", "prompt")
+    assert len(calls) == 1                                   # no pointless retries on other models
+    assert llm._quota()["exhausted"] == []                   # nothing marked "used up" for the day
+    assert llm._credit_used_up("402 ... Your prepayment credits are depleted")
+    assert not llm._credit_used_up("429 RESOURCE_EXHAUSTED rate limit, retry in 30s")

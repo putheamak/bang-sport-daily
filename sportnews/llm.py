@@ -124,6 +124,14 @@ def _spend_cap_hit(msg: str) -> bool:
     return "spending cap" in m or "spend cap" in m
 
 
+def _credit_used_up(msg: str) -> bool:
+    """True when the AI Studio prepaid credit is used up (402 "Your prepayment credits are depleted").
+    This is NOT the daily quota: it ends the moment the editor tops up, so no model may be marked "used up"
+    for the day (on 5 Dec 2026 that kept every model blocked after the top-up until the marks were cleared by hand)."""
+    m = msg.lower()
+    return "prepayment credit" in m or "credits are depleted" in m or ("402" in m and "credit" in m)
+
+
 def _daily_limit(msg: str) -> bool:
     """True when a 429 is the per-DAY quota (waiting a minute will not help)."""
     m = msg.lower().replace("_", "")
@@ -252,6 +260,12 @@ def _gemini(cfg: dict, system: str, prompt: str, search: bool, images=None) -> t
                         _STATE["logged_full"] = True
                         log.warning("First Gemini error in full: %s", msg[:3000])
                     log.warning("Gemini %s failed [%s]%s: %s", model, kind, " (with search)" if use_search else "", msg[:200])
+                    if _credit_used_up(msg):
+                        # Stop this run only; nothing is saved, so the next run tries again (after a top-up it works).
+                        _STATE["broken"] = "prepaid credit used up"
+                        log.error("Gemini prepaid credit used up — no AI writing until it is topped up "
+                                  "(AI Studio > your project > billing). The next run will try again.")
+                        raise RuntimeError("Gemini prepaid credit used up (AI Studio billing)") from e
                     if _spend_cap_hit(msg):
                         # The AI Studio monthly spend cap applies to the whole project: every model and every retry
                         # will get the same answer until the 1st of next month (or until the cap is raised).
