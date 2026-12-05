@@ -1,164 +1,153 @@
-2026-12-05 08:37:45,695 INFO AI drafts allowed this run: 6 (limit 6 per Google billing day, which starts 15:00 Cambodia time)
-2026-12-05 08:37:45,978 INFO BBC Sport                         39 items
-2026-12-05 08:37:46,233 INFO The Guardian Sport                24 items
-2026-12-05 08:37:46,303 INFO ESPN                              36 items
-2026-12-05 08:37:46,468 INFO Sky Sports                        19 items
-2026-12-05 08:37:46,699 INFO Google News – Sports (EN)         57 items
-2026-12-05 08:37:46,891 INFO Google News – 体育 (ZH)             36 items
-2026-12-05 08:37:47,503 INFO Google News – Спорт (RU)          39 items
-2026-12-05 08:44:34,007 WARNING Feed unreadable Championat: <urlopen error [Errno 110] Connection timed out>
-2026-12-05 08:44:34,695 INFO Sports.ru                         18 items
-2026-12-05 08:44:41,843 INFO Спорт-Экспресс                   438 items
-2026-12-05 08:44:42,646 INFO РИА Новости Спорт                 20 items
-2026-12-05 08:44:43,334 INFO 中国新闻网 体育                          24 items
-2026-12-05 08:44:43,740 INFO Google News – Cambodia sport       8 items
-2026-12-05 08:44:44,312 INFO Google News – Southeast Asia sport  79 items
-2026-12-05 08:44:44,851 INFO Google News – Combat promotions   67 items
-2026-12-05 08:44:45,313 INFO Google News – Boxing              56 items
-2026-12-05 08:44:45,488 INFO Google News – Kun Khmer            0 items
-2026-12-05 08:44:45,674 INFO Google News – គុនខ្មែរ (Khmer)     0 items
-2026-12-05 08:44:46,172 INFO Google News – Единоборства (RU)   81 items
-2026-12-05 08:44:46,537 INFO Google News – 格斗 (ZH)             43 items
-2026-12-05 08:44:46,662 INFO MMA Fighting                       8 items
-2026-12-05 08:44:46,907 INFO Google News – Khmer Times sport    4 items
-2026-12-05 08:44:47,193 INFO BBC Sport – Tennis                 1 items
-2026-12-05 08:44:47,430 INFO BBC Sport – Formula 1              4 items
-2026-12-05 08:44:47,677 INFO BBC Sport – Cricket                5 items
-2026-12-05 08:44:47,876 INFO BBC Sport – Boxing                 1 items
-2026-12-05 08:44:48,109 INFO BBC Sport – Athletics              1 items
-2026-12-05 08:44:48,298 INFO The Guardian – Tennis              1 items
-2026-12-05 08:44:48,486 INFO The Guardian – Formula 1           1 items
-2026-12-05 08:44:48,681 INFO The Guardian – Cricket             4 items
-2026-12-05 08:44:48,799 INFO Sherdog                           10 items
-2026-12-05 08:44:48,911 INFO Sky Sports – Football             16 items
-2026-12-05 08:51:35,895 WARNING Feed unreadable Чемпионат – Теннис: <urlopen error [Errno 110] Connection timed out>
-2026-12-05 08:58:21,399 WARNING Feed unreadable Чемпионат – Хоккей: <urlopen error [Errno 110] Connection timed out>
-2026-12-05 08:58:21,500 INFO MMA Fighting – latest              8 items
-2026-12-05 08:58:21,609 INFO BBC Sport – Football              46 items
-2026-12-05 08:58:21,744 INFO The Guardian – Football           17 items
-2026-12-05 08:58:22,341 INFO Yahoo Sports – Soccer             49 items
-2026-12-05 08:58:22,933 INFO Yahoo Sports – MMA                35 items
-2026-12-05 08:58:23,287 INFO Yahoo Sports – Tennis             48 items
-2026-12-05 08:58:23,595 INFO Yahoo Sports – NBA                49 items
-2026-12-05 08:58:23,759 INFO The Independent – Sport           37 items
-2026-12-05 08:58:24,348 INFO Google News – Football            70 items
-2026-12-05 08:58:24,796 INFO Google News – 足球 (ZH)             93 items
-2026-12-05 08:58:25,306 INFO Google News – Футбол (RU)         85 items
-2026-12-05 08:58:25,809 INFO Google News – Tennis              63 items
-2026-12-05 08:58:26,302 INFO Google News – Basketball          97 items
-2026-12-05 08:58:26,824 INFO Google News – Motorsport          88 items
-2026-12-05 08:58:27,378 INFO Google News – Badminton, athletics, table tennis  59 items
-2026-12-05 08:58:27,900 INFO Google News – Cricket             92 items
-2026-12-05 08:58:28,372 INFO Google News – 网球与篮球 (ZH)          98 items
-2026-12-05 08:58:28,795 INFO Google News – 羽毛球与乒乓 (ZH)         77 items
-2026-12-05 08:58:29,417 INFO Google News – Теннис и баскетбол (RU)  94 items
-2026-12-05 08:58:29,885 INFO Google News – Формула-1 и биатлон (RU)  89 items
-2026-12-05 08:58:30,096 INFO Google News – AKP sport            0 items
-2026-12-05 08:58:30,297 INFO Google News – Cambodianess sport   0 items
-2026-12-05 08:58:30,516 INFO Google News – Cambodian Premier League   0 items
-2026-12-05 08:58:30,718 INFO Google News – Phnom Penh Post sport   0 items
-2026-12-05 08:58:32,759 INFO DAP News (Khmer)                   1 items
-2026-12-05 08:58:35,191 INFO Kampuchea Thmey (Khmer)            1 items
-2026-12-05 08:58:36,487 INFO KBN News (Khmer)                   0 items
-2026-12-05 08:58:40,862 INFO ASEAN Football Federation          4 items
-2026-12-05 08:58:41,133 INFO Google News – AFC ASEAN            4 items
-2026-12-05 08:58:41,549 INFO Google News – ESPN ASEAN football   3 items
-2026-12-05 08:58:41,681 INFO Malay Mail – Sports               19 items
-2026-12-05 08:58:42,040 INFO Inquirer Sports                   35 items
-2026-12-05 08:58:43,576 INFO Tiebreaker Times                  10 items
-2026-12-05 08:58:45,182 INFO VnExpress – Sports                 4 items
-2026-12-05 08:58:46,921 INFO Bangkok Post – Sports             10 items
-2026-12-05 08:58:47,059 INFO The Straits Times – Sport         49 items
-2026-12-05 08:58:50,518 INFO Candidate stories after clustering: 2056
-2026-12-05 08:58:50,657 INFO Skipped (pre-match piece, no previews): Махачкалинское «Динамо» уступило «Крыльям Советов» на старте 17-го тура РПЛ
-2026-12-05 08:58:50,699 INFO Skipped (pre-match piece, no previews): UFC Fight Night: Adesanya vs Kopylov Live Fight Coverage
-2026-12-05 08:58:50,760 INFO Skipped (pre-match piece, no previews): Chelsea vs Liverpool: Projected lineups for the 2026-27 Premier League match
-2026-12-05 08:58:50,808 INFO Skipped (pre-match piece, no previews): UFC Saudi Arabia Preview Show: Can Israel Adesanya stop the slide against a short-notice Roman Kopylov?
-2026-12-05 08:58:50,986 INFO Skipped (we already have this story): Who has made Troy's Premier League team of the week?
-2026-12-05 08:58:50,991 INFO Skipped (pre-match piece, no previews): «Акрон» и «Оренбург» назвали стартовые составы на матч РПЛ
-2026-12-05 08:58:51,010 INFO Skipped (pre-match piece, no previews): 英超零首发球员出场时间榜：姆巴耶211分钟居首_足球新闻
-2026-12-05 08:58:51,010 INFO Skipped (pre-match piece, no previews): 周日010 英超第14轮埃弗顿迎战富勒姆预计首发_足球新闻
-2026-12-05 08:58:51,035 INFO Skipped (pre-match piece, no previews): Aston Villa vs Crystal Palace: Premier League preview, team news, stats & head-to-head
-2026-12-05 08:58:51,041 INFO Skipped (we already have this story): Filipina tennis star Alex Eala ranked 12th among the world's highest-paid female athletes in 2026, according to digital sports business publication Sportico. See comments section for the full story.
-2026-12-05 08:58:51,064 INFO Skipped (pre-match piece, no previews): 英超 曼联VS考文垂 伯恩茅斯VS赫尔城 比分预测 足球分析
-2026-12-05 08:58:51,126 INFO Skipped (pre-match piece, no previews): Barcelona vs Celta Vigo, La Liga: Preview
-2026-12-05 08:58:51,206 INFO Skipped (match still in progress, live update): Discussion: Premier League news live updates: Nyoni signs new Liverpool contract, Maresca expects January exits, McAtee sidelined for Forest
-2026-12-05 08:58:51,234 INFO Skipped (same match as our story 2026-12-04-news-449c8d, nothing new): [乒乓球]国际乒联混合团体世界杯第一阶段：中国VS瑞典 集锦
-2026-12-05 08:58:51,235 INFO Skipped (we already have this story): 乒乓球——混合团体世界杯小组赛：中国队胜新加坡队
-2026-12-05 08:58:51,354 INFO Skipped (pre-match piece, no previews): Mavericks vs Spurs Preview and Injury Report Update: Respecting the Cup starts here
-2026-12-05 08:58:51,426 INFO Skipped (pre-match piece, no previews): Liverpool Starting XI vs Chelsea: Confirmed Team News and Predicted Lineup
-2026-12-05 08:58:51,441 INFO Skipped (pre-match piece, no previews): Aston Martin announce F1 driver lineup following Esteban Ocon speculation
-2026-12-05 08:58:51,537 INFO Skipped (pre-match piece, no previews): Premier League team news: predicted lineups for the weekend action
-2026-12-05 08:58:51,543 INFO Skipped (pre-match piece, no previews): Champions League Previews: Arsenal vs. Real Madrid and More
-2026-12-05 08:58:51,572 INFO Skipped (we already have this story): Cesc Fabregas, Sol Campbell join Premier League Hall of Fame: Ninth ex-Arsenal players in exclusive club
-2026-12-05 08:58:51,587 INFO Kept (result after our pre-event story): Florian Wirtz wins second Premier League Player of the Matchweek award this season
-2026-12-05 08:58:51,631 INFO Skipped (pre-match piece, no previews): NHL Power Rankings: A new poll, plus the top betting trend for all 32 teams
-2026-12-05 08:58:51,637 INFO Skipped (pre-match piece, no previews): Week 13 Fantasy Football Start 'Em, Sit 'Em: Lineup advice from Justin Boone
-2026-12-05 08:58:51,648 INFO Skipped (match still in progress, live update): Women's Big Bash final 2026-27 LIVE: Sydney Sixers vs Perth Scorchers - cricket score & commentary
-2026-12-05 08:58:51,656 INFO Skipped (pre-match piece, no previews): Шестой тур Лиги чемпионов: статистика и анонсы
-2026-12-05 08:58:51,682 INFO Skipped (pre-match piece, no previews): Chelsea fans’ preferred lineup against Liverpool: Estêvão and Mike Penders, but not Cole Palmer
-2026-12-05 08:58:51,687 INFO Skipped (pre-match piece, no previews): Составы команд на Кубок МЛКБ: Резцова и Поварницын выступят за «ЛК Наседкина», Виктория и Кирилл Бажины – за BARA
-2026-12-05 08:58:51,868 INFO Skipped (pre-match piece, no previews): «Динамо» встретится с «Самарой», «Автодор» примет «Зенит». Превью 5 декабря
-2026-12-05 08:58:51,870 INFO Skipped (pre-match piece, no previews): Team News: Five Liverpool stars set to miss Chelsea clash
-2026-12-05 08:58:51,948 INFO Skipped (match still in progress, live update): Championship weekend live: Utah earns a bye; Boise State locks up CFP bid
-2026-12-05 08:58:51,965 INFO Skipped (pre-match piece, no previews): Manchester United vs Convetry – Predicted lineup and team news
-2026-12-05 08:58:51,985 INFO Skipped (pre-match piece, no previews): 2026-27西甲第15轮预测：巴萨3-0，皇马1-1，马竞2-1，比利亚1-1
-2026-12-05 08:58:52,058 INFO Skipped (pre-match piece, no previews): 天空体育预测英超14轮结果，曼联曼城赢球，阿森纳输球
-2026-12-05 08:58:52,092 INFO Skipped (pre-match piece, no previews): AI赛前预测西甲 · 第15轮 12月6号毕尔巴鄂竞技对皇家马德里
-2026-12-05 08:58:52,208 INFO Skipped (we already have this story): Stunning Maggie Jenkins goal spurs Football Ferns to 3-0 win over Philippines in Wellington
-2026-12-05 08:58:52,211 INFO Skipped (match still in progress, live update): Live: Football Ferns v Philippines second women's international friendly
-2026-12-05 08:58:52,457 INFO Skipped (pre-match piece, no previews): “Looks like A Police Lineup”; “I’m Crying” – Fans React Hilariously To Jessica Pegula, Frances Tiafoe & Co.’s Press Conference At World Team Tennis
-2026-12-05 08:58:52,458 INFO Skipped (pre-match piece, no previews): 奥利维拉赛前接受牙科处理 UFC335照常出战_综合体育新闻
-2026-12-05 08:58:52,477 INFO Skipped (pre-match piece, no previews): Robertson, Bentancur And Maddison To Start | 4-2-3-1 Tottenham Hotspur Predicted Lineup Vs Arsenal
-2026-12-05 08:58:52,507 INFO Skipped (pre-match piece, no previews): Angulo To Play From The Start | 4-2-3-1 Sunderland Predicted Lineup Vs Newcastle United
-2026-12-05 08:58:52,732 INFO Skipped (we already have this story): Where Alex Eala ranks among the highest paid female athletes of 2026 with Coco Gauff taking top spot
-2026-12-05 08:58:52,779 INFO Skipped (pre-match piece, no previews): 百胜泰拳王小瞧中国年轻选手，赛前嘲讽太张狂！｜体坛记忆
-2026-12-05 08:58:53,021 INFO Skipped (pre-match piece, no previews): Great Britain v Spain: Preview
-2026-12-05 08:58:53,196 INFO Skipped (pre-match piece, no previews): Kosgei and Cheptegei lead Shanghai Marathon fields | PREVIEWS
-2026-12-05 08:58:53,250 INFO Skipped (pre-match piece, no previews): Line-ups Persijap Jepara vs Persita: team news and injuries | Indonesia Liga 1
-2026-12-05 08:58:53,289 INFO Skipped (pre-match piece, no previews): В Dispatch анонсировали продолжение — решения из первого сезона повлияют на события второго
-2026-12-05 08:58:53,332 INFO Skipped (we already have this story): Watch Svay Rieng vs Machida Zelvia
-2026-12-05 08:58:53,406 INFO Skipped (politics): Кремлев переизбран на пост президента Международной ассоциации бокса
-2026-12-05 08:58:53,661 INFO Google News search                 3 items
-2026-12-05 08:58:54,074 INFO Google News search                54 items
-2026-12-05 08:58:54,075 INFO Skipped (only 1 outlet): Who am I? Guess WSL star No 14
-2026-12-05 08:58:54,076 INFO Skipped (same event as a stronger story): UFC Saudi Arabia ‘Adesanya vs. Kopylov’ play-by-play, results & round scoring
-2026-12-05 08:58:54,076 INFO Skipped (same event as a stronger story): Spurs advance to NBA Cup Semifinals with thrilling win over Mavericks
-2026-12-05 08:58:54,076 INFO Confirmed by 2+ outlets: 21 of 25 candidates (2 searches)
-2026-12-05 08:58:54,864 INFO Gemini models available: 26 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
-2026-12-05 08:58:54,976 WARNING First Gemini error in full: 402 RESOURCE_EXHAUSTED. {'error': {'code': 402, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. ', 'status': 'RESOURCE_EXHAUSTED'}}
-2026-12-05 08:58:54,976 WARNING Gemini gemini-3.8-flash failed [rate]: 402 RESOURCE_EXHAUSTED. {'error': {'code': 402, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at
-2026-12-05 08:59:30,067 WARNING Gemini gemini-3.8-flash failed [rate]: 402 RESOURCE_EXHAUSTED. {'error': {'code': 402, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at
-2026-12-05 08:59:30,067 WARNING gemini-3.8-flash: daily free quota used up; skipped until 15:00 Cambodia time
-2026-12-05 08:59:30,135 WARNING Gemini gemini-3.7-flash failed [rate]: 402 RESOURCE_EXHAUSTED. {'error': {'code': 402, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at
-2026-12-05 09:00:05,245 WARNING Gemini gemini-3.7-flash failed [rate]: 402 RESOURCE_EXHAUSTED. {'error': {'code': 402, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at
-2026-12-05 09:00:05,245 WARNING gemini-3.7-flash: daily free quota used up; skipped until 15:00 Cambodia time
-2026-12-05 09:00:05,320 WARNING Gemini gemini-omni-flash-preview failed [rate]: 402 RESOURCE_EXHAUSTED. {'error': {'code': 402, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at
-2026-12-05 09:00:40,416 WARNING Gemini gemini-omni-flash-preview failed [rate]: 402 RESOURCE_EXHAUSTED. {'error': {'code': 402, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at
-2026-12-05 09:00:40,417 WARNING gemini-omni-flash-preview: daily free quota used up; skipped until 15:00 Cambodia time
-2026-12-05 09:00:40,488 WARNING Gemini gemini-flash-latest failed [rate]: 402 RESOURCE_EXHAUSTED. {'error': {'code': 402, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at
-2026-12-05 09:01:15,582 WARNING Gemini gemini-flash-latest failed [rate]: 402 RESOURCE_EXHAUSTED. {'error': {'code': 402, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at
-2026-12-05 09:01:15,582 WARNING gemini-flash-latest: daily free quota used up; skipped until 15:00 Cambodia time
-2026-12-05 09:01:15,582 INFO Skipping models whose daily free quota is used up: gemini-3.8-flash, gemini-3.7-flash, gemini-omni-flash-preview, gemini-flash-latest
-2026-12-05 09:01:15,582 WARNING Repeat check (AI) skipped: Gemini failed on every model: gemini-3.7-flash: rate: 402 RESOURCE_EXHAUSTED. {'error': {'code': 402, 'message': 'Your prepayment credits are depleted
-2026-12-05 09:01:15,583 WARNING Value test (AI) skipped: Skipped — Gemini already failed on every model this run: gemini-3.7-flash: rate: 402 RESOURCE_EXHAUSTED. {'error': {'code': 402, 'message': 'Your prep
-2026-12-05 09:01:15,583 INFO Picked [global combat 7.8 · 7 outlets] Aaron McKenna shuts out Jevgenijs Aleksejevs to retain IBF middleweight title
-2026-12-05 09:01:15,583 INFO Writing news (EN) ...
-2026-12-05 09:01:15,583 ERROR News article failed (Aaron McKenna shuts out Jevgenijs Aleksejevs to retain IBF middleweight title): Skipped — Gemini already failed on every model this run: gemini-3.7-flash: rate: 402 RESOURCE_EXHAUSTED. {'error': {'code': 402, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage | gemini-3.7-flash: rate: 402 RESOURCE_EXHAUSTED. {'error': {'code': 402, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage | gemini-omni-flash-preview: rate: 402 RESOURCE_EXHAUSTED. {'error': {'code': 402, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage | gemini-omni-flash-preview: rate: 402 RESOURCE_EXHAUSTED. {'error': {'code': 402, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage | gemini-flash-latest: rate: 402 RESOURCE_EXHAUSTED. {'error': {'code': 402, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage | gemini-flash-latest: rate: 402 RESOURCE_EXHAUSTED. {'error': {'code': 402, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage
-2026-12-05 09:01:15,583 INFO Picked [sea basketball 8.3 · 5 outlets] NBA scores today: Spurs, Hawks advance to NBA Cup semifinals
-2026-12-05 09:01:15,686 INFO Writing news (EN) ...
-2026-12-05 09:01:15,686 ERROR News article failed (NBA scores today: Spurs, Hawks advance to NBA Cup semifinals): Skipped — Gemini already failed on every model this run: gemini-3.7-flash: rate: 402 RESOURCE_EXHAUSTED. {'error': {'code': 402, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage | gemini-3.7-flash: rate: 402 RESOURCE_EXHAUSTED. {'error': {'code': 402, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage | gemini-omni-flash-preview: rate: 402 RESOURCE_EXHAUSTED. {'error': {'code': 402, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage | gemini-omni-flash-preview: rate: 402 RESOURCE_EXHAUSTED. {'error': {'code': 402, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage | gemini-flash-latest: rate: 402 RESOURCE_EXHAUSTED. {'error': {'code': 402, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage | gemini-flash-latest: rate: 402 RESOURCE_EXHAUSTED. {'error': {'code': 402, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage
-2026-12-05 09:01:15,686 INFO Picked [global football 7.4 · 3 outlets] Toone's England comeback a show of character
-2026-12-05 09:01:15,926 INFO Writing news (EN) ...
-2026-12-05 09:01:15,926 ERROR News article failed (Toone's England comeback a show of character): Skipped — Gemini already failed on every model this run: gemini-3.7-flash: rate: 402 RESOURCE_EXHAUSTED. {'error': {'code': 402, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage | gemini-3.7-flash: rate: 402 RESOURCE_EXHAUSTED. {'error': {'code': 402, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage | gemini-omni-flash-preview: rate: 402 RESOURCE_EXHAUSTED. {'error': {'code': 402, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage | gemini-omni-flash-preview: rate: 402 RESOURCE_EXHAUSTED. {'error': {'code': 402, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage | gemini-flash-latest: rate: 402 RESOURCE_EXHAUSTED. {'error': {'code': 402, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage | gemini-flash-latest: rate: 402 RESOURCE_EXHAUSTED. {'error': {'code': 402, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage
-2026-12-05 09:01:15,926 INFO Picked [global olympic 5.9 · 3 outlets] BWF World Tour Finals 2026 draws: PV Sindhu, Lakshya Sen learn group-stage opponents
-2026-12-05 09:01:15,926 INFO Writing news (EN) ...
-2026-12-05 09:01:15,926 ERROR News article failed (BWF World Tour Finals 2026 draws: PV Sindhu, Lakshya Sen learn group-stage opponents): Skipped — Gemini already failed on every model this run: gemini-3.7-flash: rate: 402 RESOURCE_EXHAUSTED. {'error': {'code': 402, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage | gemini-3.7-flash: rate: 402 RESOURCE_EXHAUSTED. {'error': {'code': 402, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage | gemini-omni-flash-preview: rate: 402 RESOURCE_EXHAUSTED. {'error': {'code': 402, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage | gemini-omni-flash-preview: rate: 402 RESOURCE_EXHAUSTED. {'error': {'code': 402, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage | gemini-flash-latest: rate: 402 RESOURCE_EXHAUSTED. {'error': {'code': 402, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage | gemini-flash-latest: rate: 402 RESOURCE_EXHAUSTED. {'error': {'code': 402, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage
-2026-12-05 09:01:15,958 INFO Feature: 2 already written this week: none today
-2026-12-05 09:01:16,071 INFO Drafts for review: 0 of 0 (others auto-rejected by the standards check)
-2026-12-05 09:01:16,174 INFO Wrote 0 new articles for 2026-12-05
-2026-12-05 09:01:16,188 ERROR No articles were written today — see the warnings above (data/last_run.log)
-2026-12-05 09:01:16,235 INFO Exported 1 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-05
-2026-12-05 09:01:16,448 INFO Stories kept out of Google: 45
-2026-12-05 09:01:18,994 INFO Website built: 134 published stories, 441 pages
-2026-12-05 09:01:18,997 INFO Gemini today (2026-12-05, Pacific): gemini-3.7-flash 0 ok / 2 failed; gemini-3.8-flash 0 ok / 2 failed; gemini-flash-latest 0 ok / 2 failed; gemini-omni-flash-preview 0 ok / 2 failed · daily quota used up: gemini-3.8-flash, gemini-3.7-flash, gemini-omni-flash-preview, gemini-flash-latest
+2026-12-05 09:16:54,953 INFO AI drafts allowed this run: 6 (limit 6 per Google billing day, which starts 15:00 Cambodia time)
+2026-12-05 09:16:55,311 INFO BBC Sport                         40 items
+2026-12-05 09:16:55,463 INFO The Guardian Sport                24 items
+2026-12-05 09:16:55,520 INFO ESPN                               0 items
+2026-12-05 09:16:55,620 INFO Sky Sports                        19 items
+2026-12-05 09:16:55,833 INFO Google News – Sports (EN)         55 items
+2026-12-05 09:16:56,282 INFO Google News – 体育 (ZH)             35 items
+2026-12-05 09:16:57,048 INFO Google News – Спорт (RU)          43 items
+2026-12-05 09:16:58,115 INFO Championat                        27 items
+2026-12-05 09:16:58,889 INFO Sports.ru                         17 items
+2026-12-05 09:17:00,185 INFO Спорт-Экспресс                   445 items
+2026-12-05 09:17:01,327 INFO РИА Новости Спорт                 20 items
+2026-12-05 09:17:02,146 INFO 中国新闻网 体育                          25 items
+2026-12-05 09:17:02,505 INFO Google News – Cambodia sport       8 items
+2026-12-05 09:17:03,003 INFO Google News – Southeast Asia sport  80 items
+2026-12-05 09:17:03,529 INFO Google News – Combat promotions   65 items
+2026-12-05 09:17:03,972 INFO Google News – Boxing              57 items
+2026-12-05 09:17:04,156 INFO Google News – Kun Khmer            0 items
+2026-12-05 09:17:04,337 INFO Google News – គុនខ្មែរ (Khmer)     0 items
+2026-12-05 09:17:04,809 INFO Google News – Единоборства (RU)   82 items
+2026-12-05 09:17:05,198 INFO Google News – 格斗 (ZH)             45 items
+2026-12-05 09:17:05,312 INFO MMA Fighting                       8 items
+2026-12-05 09:17:05,570 INFO Google News – Khmer Times sport    4 items
+2026-12-05 09:17:05,774 INFO BBC Sport – Tennis                 1 items
+2026-12-05 09:17:06,005 INFO BBC Sport – Formula 1              4 items
+2026-12-05 09:17:06,183 INFO BBC Sport – Cricket                5 items
+2026-12-05 09:17:06,478 INFO BBC Sport – Boxing                 1 items
+2026-12-05 09:17:06,692 INFO BBC Sport – Athletics              1 items
+2026-12-05 09:17:07,026 INFO The Guardian – Tennis              1 items
+2026-12-05 09:17:07,152 INFO The Guardian – Formula 1           1 items
+2026-12-05 09:17:07,283 INFO The Guardian – Cricket             4 items
+2026-12-05 09:17:07,345 INFO Sherdog                           10 items
+2026-12-05 09:17:07,382 INFO Sky Sports – Football             16 items
+2026-12-05 09:17:08,337 INFO Чемпионат – Теннис                17 items
+2026-12-05 09:17:09,462 INFO Чемпионат – Хоккей                27 items
+2026-12-05 09:17:09,580 INFO MMA Fighting – latest              8 items
+2026-12-05 09:17:09,981 INFO BBC Sport – Football              46 items
+2026-12-05 09:17:10,066 INFO The Guardian – Football           17 items
+2026-12-05 09:17:10,290 INFO Yahoo Sports – Soccer             49 items
+2026-12-05 09:17:10,498 INFO Yahoo Sports – MMA                35 items
+2026-12-05 09:17:10,703 INFO Yahoo Sports – Tennis             47 items
+2026-12-05 09:17:10,901 INFO Yahoo Sports – NBA                49 items
+2026-12-05 09:17:11,033 INFO The Independent – Sport           37 items
+2026-12-05 09:17:11,570 INFO Google News – Football            74 items
+2026-12-05 09:17:12,012 INFO Google News – 足球 (ZH)             91 items
+2026-12-05 09:17:12,496 INFO Google News – Футбол (RU)         81 items
+2026-12-05 09:17:12,772 WARNING Feed unreadable Google News – Tennis: <unknown>:2:252: not well-formed (invalid token)
+2026-12-05 09:17:13,222 INFO Google News – Basketball          97 items
+2026-12-05 09:17:13,694 INFO Google News – Motorsport          88 items
+2026-12-05 09:17:14,197 INFO Google News – Badminton, athletics, table tennis  60 items
+2026-12-05 09:17:14,696 INFO Google News – Cricket             92 items
+2026-12-05 09:17:15,118 INFO Google News – 网球与篮球 (ZH)          98 items
+2026-12-05 09:17:15,558 INFO Google News – 羽毛球与乒乓 (ZH)         77 items
+2026-12-05 09:17:16,034 INFO Google News – Теннис и баскетбол (RU)  95 items
+2026-12-05 09:17:16,525 INFO Google News – Формула-1 и биатлон (RU)  88 items
+2026-12-05 09:17:16,719 INFO Google News – AKP sport            0 items
+2026-12-05 09:17:16,939 INFO Google News – Cambodianess sport   0 items
+2026-12-05 09:17:17,174 INFO Google News – Cambodian Premier League   0 items
+2026-12-05 09:17:17,372 INFO Google News – Phnom Penh Post sport   0 items
+2026-12-05 09:17:19,949 INFO DAP News (Khmer)                   1 items
+2026-12-05 09:17:22,037 INFO Kampuchea Thmey (Khmer)            1 items
+2026-12-05 09:17:23,641 INFO KBN News (Khmer)                   0 items
+2026-12-05 09:17:45,200 INFO ASEAN Football Federation          4 items
+2026-12-05 09:17:45,476 INFO Google News – AFC ASEAN            4 items
+2026-12-05 09:17:45,864 INFO Google News – ESPN ASEAN football   3 items
+2026-12-05 09:17:46,515 INFO Malay Mail – Sports               19 items
+2026-12-05 09:17:46,996 INFO Inquirer Sports                   36 items
+2026-12-05 09:17:47,729 INFO Tiebreaker Times                  10 items
+2026-12-05 09:17:49,745 INFO VnExpress – Sports                 4 items
+2026-12-05 09:17:51,986 INFO Bangkok Post – Sports             10 items
+2026-12-05 09:17:52,189 INFO The Straits Times – Sport         49 items
+2026-12-05 09:17:55,212 INFO Candidate stories after clustering: 2062
+2026-12-05 09:17:55,350 INFO Skipped (pre-match piece, no previews): «Акрон» – «Оренбург»: стартовые составы команд на матч Премьер-лиги России (РПЛ), 5 декабря 2026 года
+2026-12-05 09:17:55,390 INFO Skipped (pre-match piece, no previews): UFC Fight Night: Adesanya vs Kopylov Live Fight Coverage
+2026-12-05 09:17:55,397 INFO Skipped (pre-match piece, no previews): Махачкалинское «Динамо» уступило «Крыльям Советов» на старте 17-го тура РПЛ
+2026-12-05 09:17:55,485 INFO Skipped (pre-match piece, no previews): UFC Saudi Arabia Preview Show: Can Israel Adesanya stop the slide against a short-notice Roman Kopylov?
+2026-12-05 09:17:55,626 INFO Skipped (match still in progress, live update): Live: Football Ferns v Philippines second women's international friendly
+2026-12-05 09:17:55,628 INFO Skipped (we already have this story): Who has made Troy's Premier League team of the week?
+2026-12-05 09:17:55,632 INFO Skipped (pre-match piece, no previews): Manchester United vs Coventry: Projected lineups for the 2026-27 Premier League match
+2026-12-05 09:17:55,663 INFO Skipped (pre-match piece, no previews): 英超零首发球员出场时间榜：姆巴耶211分钟居首_足球新闻
+2026-12-05 09:17:55,663 INFO Skipped (pre-match piece, no previews): 周日010 英超第14轮埃弗顿迎战富勒姆预计首发_足球新闻
+2026-12-05 09:17:55,683 INFO Skipped (pre-match piece, no previews): Aston Villa vs Crystal Palace: Premier League preview, team news, stats & head-to-head
+2026-12-05 09:17:55,709 INFO Skipped (pre-match piece, no previews): 英超 曼联VS考文垂 伯恩茅斯VS赫尔城 比分预测 足球分析
+2026-12-05 09:17:55,775 INFO Skipped (pre-match piece, no previews): 篮网新秀布朗首发六场表现亮眼_篮球新闻
+2026-12-05 09:17:55,777 INFO Skipped (pre-match piece, no previews): Barcelona vs Celta Vigo, La Liga: Preview
+2026-12-05 09:17:55,850 INFO Skipped (match still in progress, live update): Discussion: Premier League news live updates: Nyoni signs new Liverpool contract, Maresca expects January exits, McAtee sidelined for Forest
+2026-12-05 09:17:55,859 INFO Skipped (same match as our story 2026-12-04-news-449c8d, nothing new): [乒乓球]国际乒联混合团体世界杯第一阶段：中国VS瑞典 集锦
+2026-12-05 09:17:55,860 INFO Skipped (we already have this story): 乒乓球——混合团体世界杯小组赛：中国队胜新加坡队
+2026-12-05 09:17:55,974 INFO Skipped (pre-match piece, no previews): Mavericks vs Spurs Preview and Injury Report Update: Respecting the Cup starts here
+2026-12-05 09:17:56,006 INFO Skipped (pre-match piece, no previews): Единая лига ВТБ. «Динамо-Владивосток» примет «Самару», «Автодор» встретится с «Зенитом»
+2026-12-05 09:17:56,050 INFO Skipped (pre-match piece, no previews): Liverpool Starting XI vs Chelsea: Confirmed Team News and Predicted Lineup
+2026-12-05 09:17:56,064 INFO Skipped (pre-match piece, no previews): Aston Martin announce F1 driver lineup following Esteban Ocon speculation
+2026-12-05 09:17:56,162 INFO Skipped (pre-match piece, no previews): Premier League team news: predicted lineups for the weekend action
+2026-12-05 09:17:56,167 INFO Skipped (pre-match piece, no previews): Champions League Previews: Arsenal vs. Real Madrid and More
+2026-12-05 09:17:56,188 INFO Skipped (we already have this story): Cesc Fabregas, Sol Campbell join Premier League Hall of Fame: Ninth ex-Arsenal players in exclusive club
+2026-12-05 09:17:56,197 INFO Kept (result after our pre-event story): Florian Wirtz wins second Premier League Player of the Matchweek award this season
+2026-12-05 09:17:56,230 INFO Skipped (pre-match piece, no previews): Week 13 Fantasy Football Start 'Em, Sit 'Em: Lineup advice from Justin Boone
+2026-12-05 09:17:56,236 INFO Skipped (pre-match piece, no previews): Chelsea vs. Liverpool: Premier League 2026-27 Preview & Team New
+2026-12-05 09:17:56,274 INFO Skipped (pre-match piece, no previews): 意媒：图拉姆将重回首发，目标打破客场和欧冠进球荒
+2026-12-05 09:17:56,307 INFO Skipped (pre-match piece, no previews): Chelsea fans’ preferred lineup against Liverpool: Estêvão and Mike Penders, but not Cole Palmer
+2026-12-05 09:17:56,311 INFO Skipped (we already have this story): Alex Eala among 20 highest-paid female athletes of 2026–report
+2026-12-05 09:17:56,455 INFO Skipped (pre-match piece, no previews): Team News: Five Liverpool stars set to miss Chelsea clash
+2026-12-05 09:17:56,466 INFO Skipped (pre-match piece, no previews): 沃尔卡诺夫斯基放话手握绝招！赛前积极备战UFC卫冕战
+2026-12-05 09:17:56,535 INFO Skipped (pre-match piece, no previews): Manchester United vs Convetry – Predicted lineup and team news
+2026-12-05 09:17:56,605 INFO Skipped (pre-match piece, no previews): 天空体育预测英超14轮结果，曼联曼城赢球，阿森纳输球
+2026-12-05 09:17:56,634 INFO Skipped (pre-match piece, no previews): AI赛前预测西甲 · 第15轮 12月6号毕尔巴鄂竞技对皇家马德里
+2026-12-05 09:17:56,709 INFO Skipped (we already have this story): Stunning Maggie Jenkins goal spurs Football Ferns to 3-0 win over Philippines in Wellington
+2026-12-05 09:17:56,931 INFO Skipped (pre-match piece, no previews): 奥利维拉UFC 335赛前紧急牙科手术_综合体育新闻
+2026-12-05 09:17:56,938 INFO Skipped (pre-match piece, no previews): “Looks like A Police Lineup”; “I’m Crying” – Fans React Hilariously To Jessica Pegula, Frances Tiafoe & Co.’s Press Conference At World Team Tennis
+2026-12-05 09:17:56,939 INFO Skipped (pre-match piece, no previews): 奥利维拉赛前接受牙科处理 UFC335照常出战_综合体育新闻
+2026-12-05 09:17:56,954 INFO Skipped (pre-match piece, no previews): Robertson, Bentancur And Maddison To Start | 4-2-3-1 Tottenham Hotspur Predicted Lineup Vs Arsenal
+2026-12-05 09:17:56,973 INFO Skipped (pre-match piece, no previews): Angulo To Play From The Start | 4-2-3-1 Sunderland Predicted Lineup Vs Newcastle United
+2026-12-05 09:17:57,148 INFO Skipped (we already have this story): Where Alex Eala ranks among the highest paid female athletes of 2026 with Coco Gauff taking top spot
+2026-12-05 09:17:57,195 INFO Skipped (pre-match piece, no previews): 百胜泰拳王小瞧中国年轻选手，赛前嘲讽太张狂！｜体坛记忆
+2026-12-05 09:17:57,534 INFO Skipped (pre-match piece, no previews): 打破14年尘封纪录！中国游泳队张展硕破世界纪录夺冠，赛前他曾参加农夫山泉冠军课堂
+2026-12-05 09:17:57,561 INFO Skipped (pre-match piece, no previews): Kosgei and Cheptegei lead Shanghai Marathon fields | PREVIEWS
+2026-12-05 09:17:57,606 INFO Skipped (pre-match piece, no previews): Line-ups Persijap Jepara vs Persita: team news and injuries | Indonesia Liga 1
+2026-12-05 09:17:57,639 INFO Skipped (pre-match piece, no previews): В Dispatch анонсировали продолжение — решения из первого сезона повлияют на события второго
+2026-12-05 09:17:57,648 INFO Skipped (we already have this story): Malaysia's BAM protests BWF's 2028 Thomas and Uber Cup format, threatens boycott
+2026-12-05 09:17:57,673 INFO Skipped (we already have this story): Watch Svay Rieng vs Machida Zelvia
+2026-12-05 09:17:57,989 INFO Google News search                 3 items
+2026-12-05 09:17:58,369 INFO Google News search                54 items
+2026-12-05 09:17:58,370 INFO Skipped (only 1 outlet): Who am I? Guess WSL star No 14
+2026-12-05 09:17:58,371 INFO Skipped (politics): Россиянин Кремлев переизбран на пост президента IBA
+2026-12-05 09:17:58,371 INFO Skipped (same event as a stronger story): UFC Saudi Arabia ‘Adesanya vs. Kopylov’ play-by-play, results & round scoring
+2026-12-05 09:17:58,371 INFO Skipped (same event as a stronger story): Spurs advance to NBA Cup Semifinals with thrilling win over Mavericks
+2026-12-05 09:17:58,619 INFO Google News search                 5 items
+2026-12-05 09:17:58,620 INFO Skipped (only 1 outlet): Wales ready to deliver in World Cup play-off
+2026-12-05 09:17:58,620 INFO Confirmed by 2+ outlets: 20 of 25 candidates (3 searches)
+2026-12-05 09:17:59,181 INFO Gemini models available: 26 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
+2026-12-05 09:17:59,181 INFO Skipping models whose daily free quota is used up: gemini-3.8-flash, gemini-3.7-flash, gemini-omni-flash-preview, gemini-flash-latest
+2026-12-05 09:17:59,181 WARNING Repeat check (AI) skipped: Gemini failed on every model: 
+2026-12-05 09:17:59,192 WARNING Value test (AI) skipped: Gemini failed on every model: 
+2026-12-05 09:17:59,193 INFO Picked [global combat 7.8 · 7 outlets] Aaron McKenna shuts out Jevgenijs Aleksejevs to retain IBF middleweight title
+2026-12-05 09:17:59,193 INFO Writing news (EN) ...
+2026-12-05 09:17:59,199 ERROR News article failed (Aaron McKenna shuts out Jevgenijs Aleksejevs to retain IBF middleweight title): Gemini failed on every model: 
+2026-12-05 09:17:59,200 INFO Picked [sea basketball 8.3 · 5 outlets] NBA scores today: Spurs, Hawks advance to NBA Cup semifinals
+2026-12-05 09:17:59,327 INFO Writing news (EN) ...
+2026-12-05 09:17:59,333 ERROR News article failed (NBA scores today: Spurs, Hawks advance to NBA Cup semifinals): Gemini failed on every model: 
+2026-12-05 09:17:59,334 INFO Picked [global football 7.4 · 3 outlets] Toone's England comeback a show of character
+2026-12-05 09:17:59,532 INFO Writing news (EN) ...
+2026-12-05 09:17:59,538 ERROR News article failed (Toone's England comeback a show of character): Gemini failed on every model: 
+2026-12-05 09:17:59,539 INFO Picked [global olympic 5.5 · 4 outlets] Расписание матчей НХЛ в ночь на 6 декабря 2026 года
+2026-12-05 09:18:00,826 INFO Writing news (EN) ...
+2026-12-05 09:18:00,832 ERROR News article failed (Расписание матчей НХЛ в ночь на 6 декабря 2026 года): Gemini failed on every model: 
+2026-12-05 09:18:00,864 INFO Feature: 2 already written this week: none today
+2026-12-05 09:18:00,975 INFO Drafts for review: 0 of 0 (others auto-rejected by the standards check)
+2026-12-05 09:18:01,071 INFO Wrote 0 new articles for 2026-12-05
+2026-12-05 09:18:01,084 ERROR No articles were written today — see the warnings above (data/last_run.log)
+2026-12-05 09:18:01,129 INFO Exported 1 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-05
+2026-12-05 09:18:01,267 INFO Stories kept out of Google: 45
+2026-12-05 09:18:03,567 INFO Website built: 134 published stories, 441 pages
+2026-12-05 09:18:03,571 INFO Gemini today (2026-12-05, Pacific): gemini-3.7-flash 0 ok / 2 failed; gemini-3.8-flash 0 ok / 2 failed; gemini-flash-latest 0 ok / 2 failed; gemini-omni-flash-preview 0 ok / 2 failed · daily quota used up: gemini-3.8-flash, gemini-3.7-flash, gemini-omni-flash-preview, gemini-flash-latest
