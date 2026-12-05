@@ -1,17 +1,10 @@
-2026-12-05 15:51:50,196 INFO Updating story 2026-12-05-news-6976a2 from inbox
-2026-12-05 15:51:50,196 INFO Adapting to zh ...
-2026-12-05 15:51:51,135 INFO Gemini models available: 26 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
-2026-12-05 15:52:15,320 INFO Photo check RSN_Stadium_Pitch.jpg (Wikimedia Commons, 4032x3024): OK, licence 'CC BY-SA 4.0'
-2026-12-05 15:52:15,692 INFO Photo check SVR11.jpg (Wikimedia Commons, 960x406): OK, licence 'CC BY-SA 4.0'
-2026-12-05 15:52:16,348 INFO Photo check Moulay_Abdellah_Stadium.jpg (Wikimedia Commons, 5568x3712): OK, licence 'CC BY-SA 4.0'
-2026-12-05 15:52:16,612 INFO Photo check Olympic_Stadium_Phnom_Penh_SG2023.png (Wikimedia Commons, 1920x1080): OK, licence 'CC BY 3.0'
-2026-12-05 15:52:24,875 INFO Photo check 2026-12-05-news-6976a2 #1 'Smart RSN Stadium in Phnom Penh, Phnom P': OK
-2026-12-05 15:52:31,792 INFO Photo check 2026-12-05-news-6976a2 #2 'Svay Rieng Stadium, home of Preah Khan R': OK
-2026-12-05 15:52:40,472 INFO Photo check 2026-12-05-news-6976a2 #3 'Prince Stadium, Phnom Penh': WRONG
-2026-12-05 15:52:49,523 INFO Photo check 2026-12-05-news-6976a2 #4 'Phnom Penh Olympic Stadium': OK
-2026-12-05 15:52:49,831 INFO Exported 5 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-05
-2026-12-05 15:52:50,573 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
-2026-12-05 15:52:50,646 INFO Stories kept out of Google: 45
-2026-12-05 15:52:54,197 INFO Website built: 134 published stories, 441 pages
-2026-12-05 15:52:54,197 INFO Imported 1 editor's article(s): 2026-12-05-news-6976a2
-2026-12-05 15:52:54,199 INFO Gemini today (2026-12-05, Pacific): gemini-3.7-flash 0 ok / 2 failed; gemini-3.8-flash 26 ok / 2 failed (38,299 in / 52,301 out tokens); gemini-flash-latest 0 ok / 2 failed; gemini-omni-flash-preview 0 ok / 2 failed · estimated cost if billed: US$0.225
+2026-12-05 15:54:09,748 INFO Updating story 2026-12-05-news-6976a2 from inbox
+2026-12-05 15:54:09,748 INFO Adapting to zh ...
+2026-12-05 15:54:10,337 INFO Gemini models available: 26 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
+2026-12-05 15:54:32,085 INFO Added zh translation for 2026-12-05-news-d4ac26
+2026-12-05 15:54:32,483 INFO Exported 5 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-05
+2026-12-05 15:54:34,061 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
+2026-12-05 15:54:34,170 INFO Stories kept out of Google: 45
+2026-12-05 15:54:37,296 INFO Website built: 134 published stories, 441 pages
+2026-12-05 15:54:37,296 INFO Imported 2 editor's article(s): 2026-12-05-news-6976a2, 2026-12-05-news-d4ac26
+2026-12-05 15:54:37,299 INFO Gemini today (2026-12-05, Pacific): gemini-3.7-flash 0 ok / 2 failed; gemini-3.8-flash 27 ok / 2 failed (39,367 in / 54,608 out tokens); gemini-flash-latest 0 ok / 2 failed; gemini-omni-flash-preview 0 ok / 2 failed · estimated cost if billed: US$0.234
