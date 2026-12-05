@@ -5,7 +5,7 @@
     "date": "2026-12-05",
     "created": "2026-12-05T22:50:17+07:00",
     "type": "news",
-    "status": "draft",
+    "status": "published",
     "model": "editor",
     "sport": "swimming",
     "tags": [],
@@ -46,7 +46,16 @@
         "url": "https://mothership.sg/2025/07/singapore-gan-ching-hwee-7th/"
       }
     ],
-    "published_to": [],
+    "published_to": [
+      {
+        "channel": "telegram-en",
+        "at": "2026-12-05T23:03:10+07:00"
+      },
+      {
+        "channel": "telegram-zh",
+        "at": "2026-12-05T23:03:11+07:00"
+      }
+    ],
     "en": {
       "headline": "Gan Ching Hwee Makes a Second World Final in 17 Months as Singapore's Distance Queen Keeps Climbing",
       "subheadline": "The 23-year-old finished seventh in the women's 1500m freestyle at the short-course World Championships in Beijing, while Teong Tzen Wei finished ninth in the 50m butterfly, three hundredths off eighth place.",
@@ -135,7 +144,8 @@
     ],
     "lang_updated": {
       "zh": "2026-12-05T22:54:32+07:00"
-    }
+    },
+    "published_at": "2026-12-05T23:03:11+07:00"
   },
   {
     "id": "2026-12-05-news-6976a2",
