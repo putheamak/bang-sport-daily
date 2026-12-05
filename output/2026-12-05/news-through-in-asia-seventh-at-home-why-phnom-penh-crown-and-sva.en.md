@@ -18,9 +18,9 @@ For a club that pushed Svay Rieng all the way for the title last season before f
 
 ## The cost of two competitions
 
-Crown's league games have been squeezed between six continental matches, including trips to Korea, Hong Kong and Malaysia. Svay Rieng played the same number of Asian games and still kept winning at home, which makes Crown's league form harder to explain by fixtures alone.
+Crown's league games have been squeezed between six continental matches, including trips to Korea, Hong Kong and Malaysia. Svay Rieng have had an even busier calendar: the same six AFC games, plus the ASEAN Club Championship (the Shopee Cup), and they still kept winning at home. That makes Crown's league form harder to explain by fixtures alone.
 
-Svay Rieng, meanwhile, have only the league left until the domestic cup, and on current form they look well placed for a fourth straight title.
+Svay Rieng's continental season is not over either. They are still in the 2026/27 Shopee Cup, Southeast Asia's club championship, although their campaign began with a 6-0 defeat away to Johor Darul Ta'zim. At home, on current form, they look well placed for a fourth straight league title.
 
 ## Sunday's games
 
@@ -35,4 +35,6 @@ Both clubs are at home on Sunday, 6 December. Svay Rieng host Life FC, and Crown
 - [Flashscore USA: Cambodian Premier League 2026/27 round 10 fixtures](https://www.flashscoreusa.com/soccer/cambodia/cpl/)
 - [AFC: Group G: Shanghai Shenhua FC (CHN) 1-0 Preah Khan Reach Svay Rieng FC (CAM)](https://www.the-afc.com/en/club/afc_champions_league_two.html/news/group-g-shanghai-shenhua-fc-chn-1-0-preah-khan-reach-svay-rieng-fc-cam)
 - [RTM: ACL2 - Two Obieta goals end Kuching City's hopes (Group H, Phnom Penh Crown through)](https://berita.rtm.gov.my/arena/senarai-berita-arena/senarai-artikel/acl2-dua-gol-obieta-lebur-impian-kuching-city/)
+- [The Star: Title holders Buriram Utd to unveil new coach (JDT 6-0 PKR Svay Rieng, Shopee Cup 2026/27)](https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/16/title-holders-buriram-utd-of-thailand-to-unveil-new-coach-raul-caneda-in-asean-club-championship-shopee-cup)
+- [ASEAN United FC: About the Shopee Cup 2026/27 (participating clubs)](https://aseanutdfc.com/asean-club-championship/about)
 - [Cambodianess: Svay Rieng edge closer to title glory after 4-1 victory (April 2026)](https://cambodianess.com/index.php/article/svay-rieng-edge-closer-to-title-glory-after-4-1-victory)

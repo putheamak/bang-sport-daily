@@ -1,30 +1,30 @@
-# 外战突围却在主场沉沦：金边王冠与柴桢何以走出截然相反的赛季？
+# 亚冠杀进16强，联赛却排第七：金边皇冠与柴桢的“冰火两重天”
 
-*柴桢虽从亚冠二级联赛出局，却以不败战绩领跑柬超；金边王冠跻身亚冠16强，联赛7轮却仅获一胜。本周日，两队将重返国内赛场。*
+*柴桢圣剑从亚冠二级联赛出局，却在柬超保持不败领跑；金边皇冠跻身亚冠16强，联赛前7轮却仅取1胜。周日，两强将重返国内赛场。*
 
 **新闻** · 2026-12-05
 
-亚冠二级联赛（AFC Champions League Two）小组赛落幕仅两天，柬埔寨的两支洲际代表队便在这个周末走向了截然不同的轨迹。
+在亚冠二级联赛（AFC Champions League Two）小组赛战罢两天后，柬埔寨的两支洲际级别劲旅本周末正走向截然相反的轨迹。
 
-柴桢皇家剑（Preah Khan Reach Svay Rieng）已告别洲际赛场。他们在小组赛中与上海申花同积10分，最终因相互胜负关系劣势遗憾出局。然而回到国内，这支卫冕冠军却未尝败绩：联赛7战5胜2平，打进22球仅失5球，积17分高居柬埔寨超级联赛（Cambodian Premier League）榜首。
+柴桢圣剑（Preah Khan Reach Svay Rieng）告别了亚洲赛场——尽管与上海申花同积10分，却因胜负关系劣势遗憾出局。然而回到国内，卫冕冠军至今未尝败绩：联赛7轮斩获5胜2平，狂轰22球仅失5球，积17分稳坐柬埔寨超级联赛（CPL）榜首。
 
-金边王冠（Phnom Penh Crown）的情况则恰恰相反。尽管他们在周四0比2不敌江原FC（Gangwon），依然凭借9个积分昂首挺进16强淘汰赛。但在本土联赛中，他们7战仅得一胜：1胜4平2负，进9球失10球，仅积7分在积分榜下游徘徊。
+金边皇冠（Phnom Penh Crown）则恰恰相反。虽然周四以0比2不敌韩国的江原FC（Gangwon），他们仍凭9分惊险挺进16强淘汰赛。但在国内联赛中，他们前7场却仅有1胜：1胜4平2负，进9球失10球，只拿到可怜的7分。
 
-## 积分榜透露了什么
+## 积分榜透露出的玄机
 
-在周六金界（NagaWorld）对阵维萨卡（Visakha）的比赛打响前，柴桢以7场17分领跑积分榜。虽然他们与维萨卡、金界积分相同，但在赛程上分别少赛一场和两场。Moi Kompong Dewa积16分暂列第四。而金边王冠远远落后，仅积7分，在比大多数球队少赛的情况下已落后榜首整整10分。
+在周六娜迦世界（NagaWorld）对阵维萨卡（Visakha）的较量之前，柴桢圣剑战罢7轮积17分领跑，与维萨卡、娜迦世界积分相同，但分别少赛一场和两场。莫伊磅德瓦（Moi Kompong Dewa）积16分位列第四。金边皇冠则以7分远远掉在后面，虽然少赛几场，却已经落后榜首10分之多。
 
-上赛季他们曾与柴桢缠斗至最后一刻屈居亚军，如今这样的开局显然过于慢热。「平局怪圈」成了金边王冠本赛季的缩影：首轮2比2战平金界，随后2比2握手吴哥老虎（Angkor Tiger），接着又接连以1比1战平生活FC（Life FC）和基里翁索森柴（Kirivong Sok Sen Chey）。他们唯一的联赛胜利，不过是客场2比1险胜遭遇全败的蒂菲陆军（Tiffy Army）。
+上赛季他们还一路死咬柴桢圣剑直至屈居亚军，本赛季的开局着实令人大跌眼镜。平局成了他们的主旋律：首轮2比2战平娜迦世界，随后2比2战平吴哥老虎（Angkor Tiger），1比1被生命FC（Life FC）逼平，1比1握手言和基里翁索森柴（Kirivong Sok Sen Chey）。他们唯一的胜仗不过是客场2比1险胜遭遇连败的提菲陆军（Tiffy Army）。
 
-## 双线作战的代价
+## 双线作战的沉重代价
 
-金边王冠的联赛赛程被6场洲际比赛切得支离破碎，其间还远赴韩国、中国香港和马来西亚客场作战。不过，柴桢同样经历了等量的亚洲赛程，却能在国内赛场保持连胜——这让金边王冠仅用赛程紧密来开脱联赛低迷显得有些站不住脚。
+金边皇冠的联赛赛程被穿插在6场亚冠赛事之间，期间还要奔波奔赴韩国、中国香港和马来西亚打客场。然而柴桢圣剑的赛程甚至更密集：同样是6场亚冠比赛，还要分心东盟俱乐部锦标赛（Shopee Cup），即便如此他们依然在国内赛场高歌猛进。正因如此，单拿赛程密集来为金边皇冠的联赛疲软开脱，未免有些站不住脚。
 
-与此同时，柴桢在本土杯赛开打前只需专注于联赛。以目前的火热状态来看，他们极有希望向联赛四连冠发起强力冲击。
+柴桢圣剑在洲际赛场的征程也并未彻底画上句号。他们仍在征战2026/27赛季的东南亚俱乐部锦标赛（Shopee Cup），尽管客场首战便以0比6惨败于柔佛新山（Johor Darul Ta'zim）。以目前的状态来看，他们在国内赛场蝉联联赛四连冠的势头依旧大好。
 
-## 周日战局
+## 周日战火重燃
 
-12月6日星期日，两家俱乐部都将在主场迎来联赛角逐。柴桢坐镇主场迎战生活FC，而金边王冠则迎战ISI东阁森切（ISI Dangkor Senchey）。如果柴桢取胜，他们将确立独占积分榜首的优势；而对金边王冠而言，这是拿下赛季联赛第二胜的机会，也是他们在明年2月亚冠16强战打响前缩小分差的当务之急。
+12月6日周日，两支豪门都将坐镇主场。柴桢圣剑将迎战生命FC，而金边皇冠则迎战ISI顿阔森柴（ISI Dangkor Senchey）。如果全取三分，柴桢圣剑将进一步拉大榜首优势；而对金边皇冠而言，若能迎来联赛第二场胜利，便是在明年2月亚冠16强淘汰赛打响前，吹响追分号角的绝佳机会。
 
 ---
 **来源**
@@ -35,4 +35,6 @@
 - [Flashscore USA: Cambodian Premier League 2026/27 round 10 fixtures](https://www.flashscoreusa.com/soccer/cambodia/cpl/)
 - [AFC: Group G: Shanghai Shenhua FC (CHN) 1-0 Preah Khan Reach Svay Rieng FC (CAM)](https://www.the-afc.com/en/club/afc_champions_league_two.html/news/group-g-shanghai-shenhua-fc-chn-1-0-preah-khan-reach-svay-rieng-fc-cam)
 - [RTM: ACL2 - Two Obieta goals end Kuching City's hopes (Group H, Phnom Penh Crown through)](https://berita.rtm.gov.my/arena/senarai-berita-arena/senarai-artikel/acl2-dua-gol-obieta-lebur-impian-kuching-city/)
+- [The Star: Title holders Buriram Utd to unveil new coach (JDT 6-0 PKR Svay Rieng, Shopee Cup 2026/27)](https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/16/title-holders-buriram-utd-of-thailand-to-unveil-new-coach-raul-caneda-in-asean-club-championship-shopee-cup)
+- [ASEAN United FC: About the Shopee Cup 2026/27 (participating clubs)](https://aseanutdfc.com/asean-club-championship/about)
 - [Cambodianess: Svay Rieng edge closer to title glory after 4-1 victory (April 2026)](https://cambodianess.com/index.php/article/svay-rieng-edge-closer-to-title-glory-after-4-1-victory)
