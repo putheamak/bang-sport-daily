@@ -1,5 +1,193 @@
 [
   {
+    "id": "2026-12-05-news-d66d0f",
+    "slug": "china-sweep-germany-8-1-to-reach-ittf-mixed-team-world-cup-f",
+    "date": "2026-12-05",
+    "created": "2026-12-05T21:44:13+07:00",
+    "type": "news",
+    "status": "draft",
+    "model": "gemini-3.8-flash",
+    "sport": "olympic",
+    "tags": [
+      "Table Tennis",
+      "ITTF Mixed Team World Cup",
+      "China",
+      "Germany",
+      "Sun Yingsha",
+      "Wang Chuqin"
+    ],
+    "athletes": [
+      "Sun Yingsha",
+      "Wang Chuqin",
+      "Lin Shidong",
+      "Kuai Man",
+      "Patrick Franziska",
+      "Benedikt Duda",
+      "Nina Mittelham",
+      "Sabine Winter"
+    ],
+    "image_subjects": [
+      "Sun Yingsha",
+      "Wang Chuqin",
+      "Lin Shidong",
+      "Patrick Franziska"
+    ],
+    "match": {
+      "competition": "ITTF Mixed Team World Cup Semifinal",
+      "date": "5 December 2026",
+      "home": "China",
+      "away": "Germany",
+      "home_score": 8,
+      "away_score": 1,
+      "home_scorers": [],
+      "away_scorers": [],
+      "note": "China advance to the final"
+    },
+    "fight": null,
+    "facts_to_verify": [],
+    "sources": [
+      {
+        "title": "成都混团世界杯：中国乒乓球队十战十胜晋级决赛",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-05/10743524.shtml"
+      },
+      {
+        "title": "China, Japan reach ITTF Mixed Team World Cup final for 2nd straight year",
+        "url": "https://english.news.cn/20261205/xinhua_mixed_team_world_cup_semis.html"
+      },
+      {
+        "title": "Everything you need to know: ITTF Mixed Team World Cup Chengdu 2026",
+        "url": "https://www.ittf.com/2026/11/28/everything-you-need-to-know-ittf-mixed-team-world-cup-chengdu-2026/"
+      },
+      {
+        "title": "中国新闻网: 成都混团世界杯：中国乒乓球队十战十胜晋级决赛",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBCUTk5SnVyczhSV0o0c0NwZW53NDY2UmFVdkpNeE5UU2QwSFVadGxFQmxxMlh1aFduXzFCLVJxWEJ3ekRKVHNWblVJYjNLV1FwUnlISHhYQlh5Tk16bjdpZ1ZXMGJfMFo0?oc=5"
+      },
+      {
+        "title": "央视网体育: [乒乓球]国际乒联混合团体世界杯半决赛：中国VS德国",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5MUTJJT0lVb2Y4dDhJQ09qU2JFMm5YQkNPSTNjZU5XTmNGVWV3X2NtU1lOWTBHcUNuQXgwMGU2QzRGSVN3eDFoRW8yVHlibmpQTDJ1Q1BlYmp0STlhbERHZURPLWdYRFpJY0doMzBMUzQwTVhwVzY4ZTJmSQ?oc=5"
+      }
+    ],
+    "published_to": [],
+    "originality": {
+      "overlap": 0.0,
+      "longest": 0,
+      "phrases": []
+    },
+    "grounded": true,
+    "en": {
+      "headline": "China Sweep Germany 8-1 to Reach ITTF Mixed Team World Cup Final",
+      "seo_title": "China 8-1 Germany: ITTF Mixed Team World Cup semifinal",
+      "subheadline": "A 10th straight victory in Chengdu sets up a title decider against Japan as mixed team table tennis eyes Los Angeles 2028.",
+      "body_markdown": "Defending champions China reached the final of the ITTF Mixed Team World Cup in Chengdu on Saturday, defeating Germany 8-1 to extend their winning run at the tournament to 10 consecutive ties.\n\nThe semifinal at the Chengdu High-Tech Zone Center Gymnasium required only three rubbers to settle the contest under the competition’s first-to-eight-games system. Lin Shidong and Kuai Man set the platform in the opening mixed doubles rubber, beating Germany's Benedikt Duda and Nina Mittelham in straight games, 3-0.\n\n## Wang and Sun wrap up the tie\n\nWorld singles champion Wang Chuqin widened China's advantage to 5-1 by taking the first two games of the men's singles encounter against Patrick Franziska, 11-4 and 11-9. Franziska responded by capturing seven consecutive points to take the third game 11-6, representing the solitary game China dropped during the semifinal. \"In the third, his attacking percentage was beyond what I expected,\" Wang told reporters in Chengdu, while Franziska conceded to German television that \"China was too strong today, especially in the mixed doubles.\"\n\nSun Yingsha completed the sweep in the women's singles, defeating Sabine Winter 3-0 to deliver the eighth and decisive game. \"The mixed doubles and men's singles gave me a lead, so there wasn't much pressure,\" Sun said after the win.\n\n## Decider against Japan and the road to LA28\n\nThe result books China a final matchup on Sunday evening, 6 December, against Japan, who survived an 8-6 semifinal encounter against South Korea earlier on Saturday. In that tie, Hina Hayata and Miwa Harimoto secured the winning points in the fifth rubber of women's doubles. Germany will meet South Korea in Sunday's third-place playoff for the bronze medal.\n\nChina enters the championship clash pursuing a fourth consecutive title after winning the trophy in 2023, 2024, and 2025. The 2026 edition in Chengdu features 20 teams competing for a share of a $900,000 prize fund, with $205,000 awarded to the champions. The event also functions as early operational preparation for the 2028 Summer Olympics in Los Angeles, where the mixed team format will make its official Olympic debut.\n\nLooking ahead to Sunday's clash, Sun noted that Japan's squad depth will make the final tight. \"Japan's overall strength is very balanced, and our matches are always close,\" Sun told China News Service. \"Under this mixed format, every game is demanding, so we must be mentally prepared for swings in the score.\"",
+      "social_post": "10 straight match wins and only one game dropped on Saturday: China dismantled Germany 8-1 in Chengdu to advance to the ITTF Mixed Team World Cup final. Lin Shidong and Kuai Man set the tone with a 3-0 mixed doubles victory, followed by Wang Chuqin and Sun Yingsha closing out the tie. China will face Japan for the championship on Sunday, while Germany meets South Korea for bronze. Can Japan halt China’s push for a fourth consecutive crown? Share your predictions below. #TableTennis #ITTFMixedTeam #Chengdu2026 #PingPong"
+    },
+    "zh": {
+      "headline": "国乒8比1横扫德国闯入混团世界杯决赛，豪取十连胜将与日本争冠",
+      "seo_title": "中国8-1德国：国乒进混团世界杯决赛",
+      "subheadline": "成都赛场豪取十连胜，国乒决战日本冲击四连冠，混合团体赛制全面练兵洛杉矶奥运会。",
+      "body_markdown": "周六，卫冕冠军中国队在成都举行的国际乒联混合团体世界杯半决赛中，以总比分8比1轻取德国队，将本届赛事的连胜纪录扩大到十场，强势挺进决赛。\n\n在这场于成都高新体育中心进行的半决赛中，国乒在15局8胜制（先赢8局者胜）的规则下，仅用三盘便结束了战斗。首盘混双较量，林诗栋/蒯曼为中国队奠定基调，他们直落三局，以3比0横扫德国组合贝内迪克特·杜达（Benedikt Duda）和尼娜·米特兰姆（Nina Mittelham）。\n\n## 王楚钦与孙颖莎联手终结悬念\n\n随后登场的世界单打冠军王楚钦在男单对决中迎战帕特里克·弗朗西斯卡（Patrick Franziska）。王楚钦以11比4和11比9连下两城，将中国队的领先优势扩大至5比1。弗朗西斯卡在第三局强势反扑，连得7分以11比6扳回一局，这也是国乒在整场半决赛中丢掉的唯一一局。“第三局他的搏杀进攻命中率超出了我的预期，”王楚钦赛后在成都接受采访时表示。弗朗西斯卡在接受德国电视台采访时也坦言：“中国队今天实在太强了，尤其是在混双项目上。”\n\n女单比赛中，孙颖莎干净利落地以3比0横扫萨宾·温特（Sabine Winter），为中国队拿下锁定胜局的第8分。“前面的混双和男单为我们建立了领先优势，所以我上场时并没有太大压力，”孙颖莎赛后说道。\n\n## 决战日本与进军洛杉矶奥运之路\n\n这场大胜让中国队锁定了12月6日周日晚间的决赛席位，对手将是日本队。在周六早些时候进行的第一场半决赛中，日本队与韩国队激战至第五盘女双，最终早田希娜与张本美和顶住压力拿下制胜分，日本队以8比6艰难险胜。德国队则将与韩国队在周日展开季军争夺战，角逐铜牌。\n\n继2023年、2024年和2025年连续捧杯之后，中国队将在周日全力冲击该赛事的四连冠。2026年成都混合团体世界杯共有20支队伍角逐总额达90万美元的奖金池，其中冠军奖金为20.5万美元。本次赛事同时也是2028年洛杉矶奥运会前的重要实战演练与运营准备——届时混合团体赛制将迎来奥运历史首秀。\n\n展望周日的争冠焦点战，孙颖莎指出，日本队的阵容深度将使这场决赛变得极为胶着。“日本队的整体实力非常均衡，我们每次交手比分都咬得很紧，”孙颖莎在接受中新社采访时表示，“在这种混合团体赛制下，每一局球都至关重要，我们必须做好比分出现起伏的充分心理准备。”",
+      "social_post": "十连胜！周六半决赛仅失一局，中国队8比1轻取德国挺进国际乒联混合团体世界杯决赛！林诗栋/蒯曼混双3比0先拔头筹，王楚钦与孙颖莎随后登场终结悬念。周日决赛国乒将迎战日本冲击四连冠，德国与韩国争夺铜牌。你认为日本队能给国乒制造多大威胁？欢迎在评论区留下你的比分预测！ #乒乓球 #国乒 #混合团体世界杯 #成都2026 #王楚钦 #孙颖莎"
+    },
+    "region": "china",
+    "images": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/2023_DM_Tischtennis_-_Patrick_Franziska_-_by_2eight_-_9SC1552.jpg/1280px-2023_DM_Tischtennis_-_Patrick_Franziska_-_by_2eight_-_9SC1552.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:2023_DM_Tischtennis_-_Patrick_Franziska_-_by_2eight_-_9SC1552.jpg",
+        "artist": "Stefan Brending ( 2eight )",
+        "license": "CC BY-SA 3.0 de",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+        "description": "91. nationale Deutsche Tischtennis-Meisterschaft,Kia Metropol Arena,Patrick Franziska",
+        "width": 1200,
+        "height": 800,
+        "year": 2023,
+        "subject": "Patrick Franziska",
+        "asked": "Patrick Franziska",
+        "page_title": "Patrick Franziska",
+        "check": {
+          "v": 2,
+          "key": "https://commons.wikimedia.org/wiki/file:2023_dm_tischtennis_-_patrick_franziska_-_by_2eight_-_9sc1552.jpg|Patrick Franziska",
+          "verdict": "ok",
+          "flags": [],
+          "shows": "table tennis player Patrick Franziska serving at a table tennis table",
+          "reason": "The image clearly shows German table tennis player Patrick Franziska in action, matching the caption.",
+          "by": "ai"
+        }
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Sun_Yingsha.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File:Sun_Yingsha.png",
+        "artist": "China News Service",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "description": "​当地时间8月11日，孙颖莎在法国接受了中新社记者的专访。她表示，这届奥运会收获很多，非常开心能够为国而战。 “在女单方面，虽然有些可惜，但我觉得我和梦姐也都捍卫了中国女乒的荣誉，我们各自守住自己的半区，会师到决赛。我觉得我们也没有失败者。”孙颖莎谈到。",
+        "width": 1200,
+        "height": 1561,
+        "year": 2024,
+        "subject": "Sun Yingsha",
+        "asked": "Sun Yingsha",
+        "page_title": "Sun Yingsha",
+        "check": {
+          "v": 2,
+          "key": "https://commons.wikimedia.org/wiki/file:sun_yingsha.png|Sun Yingsha",
+          "verdict": "ok",
+          "flags": [],
+          "shows": "Chinese table tennis player Sun Yingsha being interviewed",
+          "reason": "The image clearly shows Chinese Olympic table tennis player Sun Yingsha in official team apparel.",
+          "by": "ai"
+        }
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Table_tennis_at_the_2018_Summer_Youth_Olympics_%E2%80%93_Men%27s_Singles_Gold_Medal_Match_068_%28cropped%29.jpg/1280px-Table_tennis_at_the_2018_Summer_Youth_Olympics_%E2%80%93_Men%27s_Singles_Gold_Medal_Match_068_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Table_tennis_at_the_2018_Summer_Youth_Olympics_%E2%80%93_Men%27s_Singles_Gold_Medal_Match_068_(cropped).jpg",
+        "artist": "Marcus Cyron",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "description": "Table tennis at the 2018 Summer Youth Olympics at 9 October 2018 – Girl's Singles Final – Tomokazu Harimoto (JPN) Vs Wang Chuqin (CHN) 1:4",
+        "width": 1200,
+        "height": 1422,
+        "year": 2018,
+        "subject": "Wang Chuqin",
+        "asked": "Wang Chuqin",
+        "page_title": "Wang Chuqin",
+        "check": {
+          "v": 2,
+          "key": "https://commons.wikimedia.org/wiki/file:table_tennis_at_the_2018_summer_youth_olympics_%e2%80%93_men%27s_singles_gold_medal_match_068_(cropped).jpg|Wang Chuqin",
+          "verdict": "ok",
+          "flags": [],
+          "shows": "Chinese table tennis player Wang Chuqin during a match",
+          "reason": "The image correctly shows Chinese table tennis player Wang Chuqin in national team kit.",
+          "by": "ai"
+        }
+      },
+      {
+        "url": "../photos/card-2026-12-05-news-d66d0f.png",
+        "page": "",
+        "artist": "Bang Sport Daily (graphic)",
+        "license": "Own work",
+        "license_url": "",
+        "subject": "China 8 - 1 Germany · ITTF Mixed Team World Cup Semifinal",
+        "via": "",
+        "card": true,
+        "card_v": 2,
+        "year": 2026,
+        "width": 1200,
+        "height": 675
+      }
+    ],
+    "standards": [
+      {
+        "level": "INFO",
+        "area": "facts",
+        "msg": "Strong claim 'debut': confirm it in a source before publishing"
+      },
+      {
+        "level": "WARN",
+        "area": "sources",
+        "msg": "No major or official outlet among the sources (e.g. BBC, Reuters, AP, ESPN, the Guardian, FIFA/UEFA/AFC, the club or federation)"
+      }
+    ]
+  },
+  {
     "id": "2026-12-05-news-dedb0e",
     "slug": "minnesota-wild-and-carolina-hurricanes-lead-nhl-into-12-game",
     "date": "2026-12-05",

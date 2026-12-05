@@ -1774,5 +1774,104 @@
         "combat_rank": null
       }
     ]
+  },
+  {
+    "run_at": "2026-12-05T14:44:40+00:00",
+    "radar_updated": "2026-12-05T13:43:04+00:00",
+    "top": [
+      {
+        "key": "c6342810f9",
+        "title": "Verstappen on top ahead of Ferraris in opening Abu Dhabi F1 GP practice",
+        "lang": "en",
+        "sport": "motorsport",
+        "outlets": 16,
+        "heat": 44.81
+      },
+      {
+        "key": "05235be1fe",
+        "title": "Proteas Take on Bangladesh in Second ODI – Bangladesh tour of South Africa",
+        "lang": "en",
+        "sport": "cricket",
+        "outlets": 14,
+        "heat": 31.72
+      },
+      {
+        "key": "263f5217ac",
+        "title": "（体育）游泳——短池世锦赛：男子4x200米自由泳接力赛况",
+        "lang": "zh",
+        "sport": null,
+        "outlets": 14,
+        "heat": 31.19
+      },
+      {
+        "key": "6740d46ff8",
+        "title": "«Крылья Советов» победили махачкалинское «Динамо» в матче РПЛ",
+        "lang": "ru",
+        "sport": "football",
+        "outlets": 12,
+        "heat": 29.77
+      },
+      {
+        "key": "876f361ffb",
+        "title": "NBA Cup: Wembanyama outduels Flagg, leads Spurs over Mavericks",
+        "lang": "en",
+        "sport": "basketball",
+        "outlets": 11,
+        "heat": 27.81
+      }
+    ],
+    "combat": [
+      {
+        "key": "1f6dee269a",
+        "title": "Polish bare-knuckle fighter dies after bout at controversial gala",
+        "lang": "en",
+        "sport": "combat",
+        "outlets": 9,
+        "heat": 22.92
+      },
+      {
+        "key": "632e01b54b",
+        "title": "Польский боец Януш Магдонь умер после удара на турнире по кулачным боям",
+        "lang": "ru",
+        "sport": "combat",
+        "outlets": 6,
+        "heat": 16.28
+      },
+      {
+        "key": "13eca0f5d2",
+        "title": "UFC Saudi Arabia ‘Adesanya vs. Kopylov’ play-by-play, results & round scoring",
+        "lang": "en",
+        "sport": "combat",
+        "outlets": 6,
+        "heat": 16.02
+      },
+      {
+        "key": "76d6d63a9b",
+        "title": "Aaron McKenna shuts out Jevgenijs Aleksejevs to retain IBF middleweight title",
+        "lang": "en",
+        "sport": "combat",
+        "outlets": 6,
+        "heat": 14.67
+      },
+      {
+        "key": "f0e6dec5a2",
+        "title": "UFC 337 Main and Co-Main Events Potentially Leaked Featuring Sean Strickland and Jorge Masvidal",
+        "lang": "en",
+        "sport": "combat",
+        "outlets": 5,
+        "heat": 12.55
+      }
+    ],
+    "picks": [
+      {
+        "id": "2026-12-05-news-d66d0f",
+        "type": "news",
+        "headline": "China Sweep Germany 8-1 to Reach ITTF Mixed Team World Cup Final",
+        "region": "china",
+        "sport": "olympic",
+        "top_rank": null,
+        "combat_rank": null
+      }
+    ]
   }
 ]
