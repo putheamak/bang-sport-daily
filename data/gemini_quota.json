@@ -1,13 +1,28 @@
 {
-  "day": "2026-12-04",
-  "exhausted": [],
+  "day": "2026-12-05",
+  "exhausted": [
+    "gemini-3.8-flash",
+    "gemini-3.7-flash",
+    "gemini-omni-flash-preview",
+    "gemini-flash-latest"
+  ],
   "no_search": false,
   "usage": {
     "gemini-3.8-flash": {
-      "ok": 39,
-      "fail": 0,
-      "in": 64693,
-      "out": 69337
+      "ok": 0,
+      "fail": 2
+    },
+    "gemini-3.7-flash": {
+      "ok": 0,
+      "fail": 2
+    },
+    "gemini-omni-flash-preview": {
+      "ok": 0,
+      "fail": 2
+    },
+    "gemini-flash-latest": {
+      "ok": 0,
+      "fail": 2
     }
   }
 }
