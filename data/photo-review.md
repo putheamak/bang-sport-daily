@@ -1,8 +1,28 @@
 # Photo review — 2026-12-05
 
-Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look at: 1**
+Drafts and stories published in the last 3 days. **🔴 wrong: 1 · 🟠 to look at: 1**
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
+
+## 📝 DRAFT · Minnesota Wild and Carolina Hurricanes Lead NHL into 12-Game Saturday Slate
+`2026-12-05-news-dedb0e` · 2026-12-05
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/84/XcelEnergyCenteroverview.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+
+**1. 🔴 WRONG** · cover<br>Caption: **Grand Casino Arena**<br>Asked for: Xcel Energy Center → got page: Grand Casino Arena<br>2006 · Public domain · [source](https://commons.wikimedia.org/wiki/File:XcelEnergyCenteroverview.jpg)<br>AI sees: _Exterior of Xcel Energy Center in Saint Paul, Minnesota_<br>Why: The arena building prominently displays the name 'Xcel Energy Center', which directly contradicts the caption 'Grand Casino Arena'.<br>⚑ asked for 'Xcel Energy Center' but the photo comes from the page 'Grand Casino Arena'
+<br clear="left">
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Lenovo_Center_Side.jpg/1280px-Lenovo_Center_Side.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**2. 🟢 OK**<br>Caption: **Lenovo Center**<br>2025 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Lenovo_Center_Side.jpg)<br>AI sees: _Exterior of the Lenovo Center arena in Raleigh, North Carolina_
+<br clear="left">
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Andr%C3%A9_Tourigny.jpg/1280px-Andr%C3%A9_Tourigny.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**3. 🟢 OK**<br>Caption: **André Tourigny**<br>2013 · CC BY-SA 2.0 · [source](https://commons.wikimedia.org/wiki/File:Andr%C3%A9_Tourigny.jpg)<br>AI sees: _André Tourigny behind the bench at an ice rink_
+<br clear="left">
+
+---
 
 ## 📝 DRAFT · Lorn Panha's K-1 Shot Leads a Big International Window for Kun Khmer
 `2026-12-01-news-2c3558` · 2026-12-01

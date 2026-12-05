@@ -1675,5 +1675,104 @@
         "combat_rank": null
       }
     ]
+  },
+  {
+    "run_at": "2026-12-05T09:25:22+00:00",
+    "radar_updated": "2026-12-05T05:43:13+00:00",
+    "top": [
+      {
+        "key": "c6342810f9",
+        "title": "Verstappen on top ahead of Ferraris in opening Abu Dhabi F1 GP practice",
+        "lang": "en",
+        "sport": "motorsport",
+        "outlets": 16,
+        "heat": 44.81
+      },
+      {
+        "key": "b554dbb2f1",
+        "title": "短池游泳世锦赛：张展硕破世界纪录，唐钱婷卫冕",
+        "lang": "zh",
+        "sport": null,
+        "outlets": 17,
+        "heat": 37.62
+      },
+      {
+        "key": "05235be1fe",
+        "title": "Proteas Take on Bangladesh in Second ODI – Bangladesh tour of South Africa",
+        "lang": "en",
+        "sport": "cricket",
+        "outlets": 14,
+        "heat": 31.72
+      },
+      {
+        "key": "c0347e0e53",
+        "title": "Table Tennis Star Shin Yu-bin's Donations Help Young Players Compete Abroad",
+        "lang": "en",
+        "sport": "olympic",
+        "outlets": 14,
+        "heat": 30.82
+      },
+      {
+        "key": "6740d46ff8",
+        "title": "«Крылья Советов» победили махачкалинское «Динамо» в матче РПЛ",
+        "lang": "ru",
+        "sport": "football",
+        "outlets": 12,
+        "heat": 29.77
+      }
+    ],
+    "combat": [
+      {
+        "key": "76d6d63a9b",
+        "title": "Aaron McKenna shuts out Jevgenijs Aleksejevs to retain IBF middleweight title",
+        "lang": "en",
+        "sport": "combat",
+        "outlets": 11,
+        "heat": 26.12
+      },
+      {
+        "key": "13eca0f5d2",
+        "title": "UFC Saudi Arabia Results: Adesanya vs. Kopylov",
+        "lang": "en",
+        "sport": "combat",
+        "outlets": 5,
+        "heat": 18.38
+      },
+      {
+        "key": "f0e6dec5a2",
+        "title": "UFC 337 Main and Co-Main Events Potentially Leaked Featuring Sean Strickland and Jorge Masvidal",
+        "lang": "en",
+        "sport": "combat",
+        "outlets": 7,
+        "heat": 17.17
+      },
+      {
+        "key": "6f251e8d81",
+        "title": "Modestino Rodrigues",
+        "lang": "en",
+        "sport": "combat",
+        "outlets": 4,
+        "heat": 11.32
+      },
+      {
+        "key": "34439193cf",
+        "title": "Fury vs Joshua records: How many wins, losses and knockouts does each boxer have?",
+        "lang": "en",
+        "sport": "combat",
+        "outlets": 4,
+        "heat": 9.7
+      }
+    ],
+    "picks": [
+      {
+        "id": "2026-12-05-news-dedb0e",
+        "type": "news",
+        "headline": "Minnesota Wild and Carolina Hurricanes Lead NHL into 12-Game Saturday Slate",
+        "region": "global",
+        "sport": "ice hockey",
+        "top_rank": null,
+        "combat_rank": null
+      }
+    ]
   }
 ]
