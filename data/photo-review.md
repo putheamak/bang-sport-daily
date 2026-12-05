@@ -4,31 +4,6 @@ Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
-## 📝 DRAFT · China Sweep Germany 8-1 to Reach ITTF Mixed Team World Cup Final
-`2026-12-05-news-d66d0f` · 2026-12-05
-
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/2023_DM_Tischtennis_-_Patrick_Franziska_-_by_2eight_-_9SC1552.jpg/1280px-2023_DM_Tischtennis_-_Patrick_Franziska_-_by_2eight_-_9SC1552.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **Patrick Franziska**<br>2023 · CC BY-SA 3.0 de · [source](https://commons.wikimedia.org/wiki/File:2023_DM_Tischtennis_-_Patrick_Franziska_-_by_2eight_-_9SC1552.jpg)<br>AI sees: _table tennis player Patrick Franziska serving at a table tennis table_
-<br clear="left">
-
-<img src="https://upload.wikimedia.org/wikipedia/commons/1/16/Sun_Yingsha.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **Sun Yingsha**<br>2024 · CC BY 3.0 · [source](https://commons.wikimedia.org/wiki/File:Sun_Yingsha.png)<br>AI sees: _Chinese table tennis player Sun Yingsha being interviewed_
-<br clear="left">
-
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Table_tennis_at_the_2018_Summer_Youth_Olympics_%E2%80%93_Men%27s_Singles_Gold_Medal_Match_068_%28cropped%29.jpg/1280px-Table_tennis_at_the_2018_Summer_Youth_Olympics_%E2%80%93_Men%27s_Singles_Gold_Medal_Match_068_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
-
-**3. 🟢 OK**<br>Caption: **Wang Chuqin**<br>2018 · CC BY-SA 3.0 · [source](https://commons.wikimedia.org/wiki/File:Table_tennis_at_the_2018_Summer_Youth_Olympics_%E2%80%93_Men%27s_Singles_Gold_Medal_Match_068_(cropped).jpg)<br>AI sees: _Chinese table tennis player Wang Chuqin during a match_
-<br clear="left">
-
-<img src="../docs/photos/card-2026-12-05-news-d66d0f.png" width="240" align="left" hspace="10">
-
-**4. 🟢 our score card**<br>Caption: **China 8 - 1 Germany · ITTF Mixed Team World Cup Semifinal**<br>2026 · Own work
-<br clear="left">
-
----
-
 ## 📝 DRAFT · Lorn Panha's K-1 Shot Leads a Big International Window for Kun Khmer
 `2026-12-01-news-2c3558` · 2026-12-01
 
