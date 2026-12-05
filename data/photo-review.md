@@ -1,6 +1,6 @@
 # Photo review — 2026-12-05
 
-Drafts and stories published in the last 3 days. **🔴 wrong: 1 · 🟠 to look at: 1**
+Drafts and stories published in the last 3 days. **🔴 wrong: 2 · 🟠 to look at: 1**
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
@@ -22,9 +22,24 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 ## 📝 DRAFT · Through in Asia, Seventh at Home: Why Phnom Penh Crown and Svay Rieng Are Living Opposite Seasons
 `2026-12-05-news-6976a2` · 2026-12-05
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/5/5b/Morodok_Techno_Stadium_in_2021.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/RSN_Stadium_Pitch.jpg/1280px-RSN_Stadium_Pitch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
 
-**1. 🟢 OK** · cover<br>Caption: **Morodok Techo National Stadium**<br>2021 · CC BY-SA 3.0 · [source](https://commons.wikimedia.org/wiki/File:Morodok_Techno_Stadium_in_2021.png)<br>AI sees: _Morodok Techo National Stadium in Phnom Penh_
+**1. 🟢 OK** · cover<br>Caption: **Smart RSN Stadium in Phnom Penh, Phnom Penh Crown's home ground**<br>Asked for: Smart RSN Stadium → got page: RSN Stadium<br>2024 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:RSN_Stadium_Pitch.jpg)<br>AI sees: _Smart RSN Stadium football pitch and Phu Cherlin Stand_
+<br clear="left">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/6d/SVR11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+
+**2. 🟢 OK**<br>Caption: **Svay Rieng Stadium, home of Preah Khan Reach Svay Rieng**<br>2015 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:SVR11.jpg)<br>AI sees: _Svay Rieng Stadium grandstand, pitch, and floodlights_
+<br clear="left">
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Moulay_Abdellah_Stadium.jpg/1280px-Moulay_Abdellah_Stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**3. 🔴 WRONG**<br>Caption: **Prince Stadium, Phnom Penh**<br>Asked for: Prince Stadium → got page: Prince Moulay Abdellah Stadium<br>2025 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Moulay_Abdellah_Stadium.jpg)<br>AI sees: _Moulay Abdellah Stadium during a Morocco match_<br>Why: The image shows a massive stadium with electronic boards displaying Morocco vs Niger and Arabic text, not Prince Stadium in Phnom Penh.
+<br clear="left">
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Olympic_Stadium_Phnom_Penh_SG2023.png/1280px-Olympic_Stadium_Phnom_Penh_SG2023.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**4. 🟢 OK**<br>Caption: **Phnom Penh Olympic Stadium**<br>2023 · CC BY 3.0 · [source](https://commons.wikimedia.org/wiki/File:Olympic_Stadium_Phnom_Penh_SG2023.png)<br>AI sees: _Phnom Penh Olympic Stadium during the 2023 SEA Games football final_
 <br clear="left">
 
 ---

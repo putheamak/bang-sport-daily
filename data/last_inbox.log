@@ -1,22 +1,17 @@
-2026-12-05 15:49:35,864 INFO Importing editor's article: 2026-12-05-cpl-crown-svay-rieng-mirror.md
-2026-12-05 15:49:35,864 INFO Adapting to zh ...
-2026-12-05 15:49:36,594 INFO Gemini models available: 26 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
-2026-12-05 15:49:57,650 INFO Importing editor's article: 2026-12-05-gan-ching-hwee-beijing-final.md
-2026-12-05 15:49:57,651 INFO Adapting to zh ...
-2026-12-05 15:50:17,900 INFO Looking up photos for 2026-12-05-news-6976a2: ['Phnom Penh Crown FC', 'Preah Khan Reach Svay Rieng FC', 'Morodok Techo National Stadium']
-2026-12-05 15:50:18,917 INFO Photo check Morodok_Techno_Stadium_in_2021.png (Wikimedia Commons, 1073x631): OK, licence 'CC BY-SA 3.0'
-2026-12-05 15:50:18,917 INFO Photo for 'Morodok Techo National Stadium': Morodok_Techno_Stadium_in_2021.png (中国新闻社, CC BY-SA 3.0)
-2026-12-05 15:50:18,917 INFO Looking up photos for 2026-12-05-news-d4ac26: ['Gan Ching Hwee', 'Teong Tzen Wei', 'Beijing National Aquatics Center']
-2026-12-05 15:50:19,073 INFO Photo check 1_gan_ching_hwee_2024_(cropped).jpg (Wikimedia Commons, 1218x1511): OK, licence 'CC BY-SA 4.0'
-2026-12-05 15:50:19,073 INFO Photo for 'Gan Ching Hwee': 1_gan_ching_hwee_2024_(cropped).jpg (Chensiyuan, CC BY-SA 4.0)
-2026-12-05 15:50:19,611 INFO Photo check 国家游泳中心夜景.jpg (Wikimedia Commons, 2771x1600): OK, licence 'Public domain'
-2026-12-05 15:50:19,611 INFO Photo for 'Beijing National Aquatics Center': 国家游泳中心夜景.jpg (Charlie fong, Public domain)
-2026-12-05 15:50:28,499 INFO Photo check 2026-12-05-news-6976a2 #1 'Morodok Techo National Stadium': OK
-2026-12-05 15:50:36,487 INFO Photo check 2026-12-05-news-d4ac26 #1 'Gan Ching Hwee': OK
-2026-12-05 15:50:43,456 INFO Photo check 2026-12-05-news-d4ac26 #2 'Water Cube': WRONG — asked for 'Beijing National Aquatics Center' but the photo comes from the page 'Water Cube'
-2026-12-05 15:50:43,716 INFO Exported 5 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-05
-2026-12-05 15:50:45,015 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
-2026-12-05 15:50:45,208 INFO Stories kept out of Google: 45
-2026-12-05 15:50:47,707 INFO Website built: 134 published stories, 441 pages
-2026-12-05 15:50:47,707 INFO Imported 2 editor's article(s): 2026-12-05-news-6976a2, 2026-12-05-news-d4ac26
-2026-12-05 15:50:47,710 INFO Gemini today (2026-12-05, Pacific): gemini-3.7-flash 0 ok / 2 failed; gemini-3.8-flash 21 ok / 2 failed (31,237 in / 48,695 out tokens); gemini-flash-latest 0 ok / 2 failed; gemini-omni-flash-preview 0 ok / 2 failed · estimated cost if billed: US$0.206
+2026-12-05 15:51:50,196 INFO Updating story 2026-12-05-news-6976a2 from inbox
+2026-12-05 15:51:50,196 INFO Adapting to zh ...
+2026-12-05 15:51:51,135 INFO Gemini models available: 26 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
+2026-12-05 15:52:15,320 INFO Photo check RSN_Stadium_Pitch.jpg (Wikimedia Commons, 4032x3024): OK, licence 'CC BY-SA 4.0'
+2026-12-05 15:52:15,692 INFO Photo check SVR11.jpg (Wikimedia Commons, 960x406): OK, licence 'CC BY-SA 4.0'
+2026-12-05 15:52:16,348 INFO Photo check Moulay_Abdellah_Stadium.jpg (Wikimedia Commons, 5568x3712): OK, licence 'CC BY-SA 4.0'
+2026-12-05 15:52:16,612 INFO Photo check Olympic_Stadium_Phnom_Penh_SG2023.png (Wikimedia Commons, 1920x1080): OK, licence 'CC BY 3.0'
+2026-12-05 15:52:24,875 INFO Photo check 2026-12-05-news-6976a2 #1 'Smart RSN Stadium in Phnom Penh, Phnom P': OK
+2026-12-05 15:52:31,792 INFO Photo check 2026-12-05-news-6976a2 #2 'Svay Rieng Stadium, home of Preah Khan R': OK
+2026-12-05 15:52:40,472 INFO Photo check 2026-12-05-news-6976a2 #3 'Prince Stadium, Phnom Penh': WRONG
+2026-12-05 15:52:49,523 INFO Photo check 2026-12-05-news-6976a2 #4 'Phnom Penh Olympic Stadium': OK
+2026-12-05 15:52:49,831 INFO Exported 5 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-05
+2026-12-05 15:52:50,573 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
+2026-12-05 15:52:50,646 INFO Stories kept out of Google: 45
+2026-12-05 15:52:54,197 INFO Website built: 134 published stories, 441 pages
+2026-12-05 15:52:54,197 INFO Imported 1 editor's article(s): 2026-12-05-news-6976a2
+2026-12-05 15:52:54,199 INFO Gemini today (2026-12-05, Pacific): gemini-3.7-flash 0 ok / 2 failed; gemini-3.8-flash 26 ok / 2 failed (38,299 in / 52,301 out tokens); gemini-flash-latest 0 ok / 2 failed; gemini-omni-flash-preview 0 ok / 2 failed · estimated cost if billed: US$0.225
