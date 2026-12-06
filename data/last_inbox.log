@@ -1,11 +1,12 @@
-2026-12-06 09:32:27,994 INFO Updating story 2026-12-06-news-9f9e6d from inbox
-2026-12-06 09:32:27,995 INFO Adapting to zh ...
-2026-12-06 09:32:28,629 INFO Gemini models available: 26 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
-2026-12-06 09:32:51,807 INFO Photo check Nagoya_Grampus_game_in_Toyota_Stadium_100814.JPG (Wikimedia Commons, 2048x1536): OK, licence 'CC0'
-2026-12-06 09:33:00,022 INFO Photo check 2026-12-06-news-9f9e6d #1 'Toyota Stadium in Toyota, Aichi, where C': OK
-2026-12-06 09:33:00,315 INFO Exported 2 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-06
-2026-12-06 09:33:01,146 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
-2026-12-06 09:33:01,275 INFO Stories kept out of Google: 46
-2026-12-06 09:33:05,004 INFO Website built: 136 published stories, 445 pages
-2026-12-06 09:33:05,004 INFO Imported 1 editor's article(s): 2026-12-06-news-9f9e6d
-2026-12-06 09:33:05,007 INFO Gemini today (2026-12-06, Pacific): gemini-3.8-flash 9 ok / 0 failed (12,502 in / 14,352 out tokens) · estimated cost if billed: US$0.063
+2026-12-06 11:58:36,608 INFO Updating story 2026-12-06-news-f24187 from inbox
+2026-12-06 11:58:36,608 INFO Adapting to zh ...
+2026-12-06 11:58:37,405 INFO Gemini models available: 26 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
+2026-12-06 11:58:58,407 WARNING No free-licence lead photo for Wikipedia article 'Sepang International Circuit'
+2026-12-06 11:58:58,548 WARNING No free-licence lead photo for Wikipedia article 'Marina Bay Street Circuit'
+2026-12-06 11:58:58,844 INFO Exported 3 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-06
+2026-12-06 11:58:59,771 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
+2026-12-06 11:58:59,813 INFO Stories kept out of Google: 48
+2026-12-06 11:59:00,501 INFO IndexNow: 2 page(s) submitted (HTTP 200)
+2026-12-06 11:59:03,298 INFO Website built: 137 published stories, 447 pages
+2026-12-06 11:59:03,298 INFO Imported 1 editor's article(s): 2026-12-06-news-f24187
+2026-12-06 11:59:03,300 INFO Gemini today (2026-12-06, Pacific): gemini-3.8-flash 17 ok / 0 failed (24,235 in / 26,430 out tokens) · estimated cost if billed: US$0.117
