@@ -4,21 +4,6 @@ Drafts and stories published in the last 3 days. **🔴 wrong: 1 · 🟠 to look
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
-## 📝 DRAFT · Two Tickets to Los Angeles: China Hand Puche the Olympic Job After a Record Year
-`2026-12-06-news-9f9e6d` · 2026-12-06
-
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Nagoya_Grampus_game_in_Toyota_Stadium_100814.JPG/1280px-Nagoya_Grampus_game_in_Toyota_Stadium_100814.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **Toyota Stadium in Toyota, Aichi, where China beat Uzbekistan on penalties for Asian Games bronze in October**<br>Asked for: City of Toyota Stadium → got page: Toyota Stadium (Japan)<br>2010 · CC0 · [source](https://commons.wikimedia.org/wiki/File:Nagoya_Grampus_game_in_Toyota_Stadium_100814.JPG)<br>AI sees: _A football match inside Toyota Stadium in Toyota, Aichi_
-<br clear="left">
-
-<img src="https://upload.wikimedia.org/wikipedia/commons/f/f6/Prince_Abdullah_Al-Faisal_Sports_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **Prince Abdullah Al-Faisal Sports City Stadium in Jeddah, venue of January's U-23 Asian Cup final**<br>Asked for: Prince Abdullah Al-Faisal Sports City → got page: Prince Abdullah Al-Faisal Sports City Stadium<br>2023 · CC BY-SA 2.5 · [source](https://commons.wikimedia.org/wiki/File:Prince_Abdullah_Al-Faisal_Sports_City.jpg)<br>AI sees: _interior view of Prince Abdullah Al-Faisal Sports City Stadium in Jeddah_
-<br clear="left">
-
----
-
 ## 📝 DRAFT · Andrey Rublev Outlasts Daniil Medvedev to Claim Moscow WOW Cup Title
 `2026-12-06-news-377ef8` · 2026-12-06
 
@@ -55,6 +40,21 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Thoeun_Theara.jpg/1280px-Thoeun_Theara.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
 
 **3. 🟢 OK**<br>Caption: **Thoeun Theara**<br>2021 · CC BY-SA 2.0 · [source](https://commons.wikimedia.org/wiki/File:Thoeun_Theara.jpg)<br>AI sees: _Cambodian Kun Khmer fighter Thoeun Theara in a boxing ring_
+<br clear="left">
+
+---
+
+## ✅ live · Two Tickets to Los Angeles: China Hand Puche the Olympic Job After a Record Year
+`2026-12-06-news-9f9e6d` · 2026-12-06
+
+<img src="../docs/photos/c/32702ed04ab17825-640.jpg" width="240" align="left" hspace="10">
+
+**1. 🟢 OK** · cover<br>Caption: **Toyota Stadium in Toyota, Aichi, where China beat Uzbekistan on penalties for Asian Games bronze in October**<br>Asked for: City of Toyota Stadium → got page: Toyota Stadium (Japan)<br>2010 · CC0 · [source](https://commons.wikimedia.org/wiki/File:Nagoya_Grampus_game_in_Toyota_Stadium_100814.JPG)<br>AI sees: _A football match inside Toyota Stadium in Toyota, Aichi_
+<br clear="left">
+
+<img src="../docs/photos/c/ef29c67cfaf9a283-640.jpg" width="240" align="left" hspace="10">
+
+**2. 🟢 OK**<br>Caption: **Prince Abdullah Al-Faisal Sports City Stadium in Jeddah, venue of January's U-23 Asian Cup final**<br>Asked for: Prince Abdullah Al-Faisal Sports City → got page: Prince Abdullah Al-Faisal Sports City Stadium<br>2023 · CC BY-SA 2.5 · [source](https://commons.wikimedia.org/wiki/File:Prince_Abdullah_Al-Faisal_Sports_City.jpg)<br>AI sees: _interior view of Prince Abdullah Al-Faisal Sports City Stadium in Jeddah_
 <br clear="left">
 
 ---
