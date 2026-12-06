@@ -5,7 +5,7 @@
     "date": "2026-12-06",
     "created": "2026-12-06T18:40:11+07:00",
     "type": "news",
-    "status": "draft",
+    "status": "published",
     "model": "gemini-3.8-flash",
     "sport": "motorsport",
     "tags": [
@@ -85,7 +85,16 @@
         "url": "https://www.autoracing1.com/pl/426460/formula-1-rumor-thailand-pushes-hard-to-land-f1-race/"
       }
     ],
-    "published_to": [],
+    "published_to": [
+      {
+        "channel": "telegram-en",
+        "at": "2026-12-06T19:03:23+07:00"
+      },
+      {
+        "channel": "telegram-zh",
+        "at": "2026-12-06T19:03:23+07:00"
+      }
+    ],
     "originality": {
       "overlap": 0.0,
       "longest": 0,
@@ -178,7 +187,8 @@
     ],
     "standards": [],
     "updated_at": "2026-12-06T19:02:06+07:00",
-    "translated_at": "2026-12-06T19:02:06+07:00"
+    "translated_at": "2026-12-06T19:02:06+07:00",
+    "published_at": "2026-12-06T19:03:23+07:00"
   },
   {
     "id": "2026-12-06-news-9f9e6d",

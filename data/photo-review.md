@@ -4,26 +4,6 @@ Drafts and stories published in the last 3 days. **🔴 wrong: 1 · 🟠 to look
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
-## 📝 DRAFT · Abu Dhabi Is Locked In Until 2040. Southeast Asia Is Still Waiting for Its Turn
-`2026-12-06-news-f24187` · 2026-12-06
-
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Alex_Albon_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_%28028A8626%29_%28cropped%29.jpg/1280px-Alex_Albon_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_%28028A8626%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **Alex Albon, who races for Thailand with Williams**<br>2026 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Alex_Albon_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_(028A8626)_(cropped).jpg)<br>AI sees: _Alex Albon wearing Williams F1 team gear_
-<br clear="left">
-
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Yas_Marina_Circuit.png/1280px-Yas_Marina_Circuit.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **Yas Marina Circuit**<br>2021 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Yas_Marina_Circuit.png)<br>AI sees: _Track map diagram of the Yas Marina Circuit layout_
-<br clear="left">
-
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/2024-08-25_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3973_by_Stepro_%28medium_crop%29.jpg/1280px-2024-08-25_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3973_by_Stepro_%28medium_crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
-
-**3. 🟢 OK**<br>Caption: **Max Verstappen, winner of the 2026 Bahrain Grand Prix at Sepang and of the last Malaysian Grand Prix in 2017**<br>2024 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:2024-08-25_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3973_by_Stepro_(medium_crop).jpg)<br>AI sees: _Max Verstappen in Red Bull Racing overalls on a podium_
-<br clear="left">
-
----
-
 ## 📝 DRAFT · Andrey Rublev Outlasts Daniil Medvedev to Claim Moscow WOW Cup Title
 `2026-12-06-news-377ef8` · 2026-12-06
 
@@ -60,6 +40,26 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Thoeun_Theara.jpg/1280px-Thoeun_Theara.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
 
 **3. 🟢 OK**<br>Caption: **Thoeun Theara**<br>2021 · CC BY-SA 2.0 · [source](https://commons.wikimedia.org/wiki/File:Thoeun_Theara.jpg)<br>AI sees: _Cambodian Kun Khmer fighter Thoeun Theara in a boxing ring_
+<br clear="left">
+
+---
+
+## ✅ live · Abu Dhabi Is Locked In Until 2040. Southeast Asia Is Still Waiting for Its Turn
+`2026-12-06-news-f24187` · 2026-12-06
+
+<img src="../docs/photos/c/3a090daffc9453b9-640.jpg" width="240" align="left" hspace="10">
+
+**1. 🟢 OK** · cover<br>Caption: **Alex Albon, who races for Thailand with Williams**<br>2026 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Alex_Albon_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_(028A8626)_(cropped).jpg)<br>AI sees: _Alex Albon wearing Williams F1 team gear_
+<br clear="left">
+
+<img src="../docs/photos/c/a9c553768fd08f42-640.jpg" width="240" align="left" hspace="10">
+
+**2. 🟢 OK**<br>Caption: **Yas Marina Circuit**<br>2021 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Yas_Marina_Circuit.png)<br>AI sees: _Track map diagram of the Yas Marina Circuit layout_
+<br clear="left">
+
+<img src="../docs/photos/c/77017d99bfa80e7c-640.jpg" width="240" align="left" hspace="10">
+
+**3. 🟢 OK**<br>Caption: **Max Verstappen, winner of the 2026 Bahrain Grand Prix at Sepang and of the last Malaysian Grand Prix in 2017**<br>2024 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:2024-08-25_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3973_by_Stepro_(medium_crop).jpg)<br>AI sees: _Max Verstappen in Red Bull Racing overalls on a podium_
 <br clear="left">
 
 ---
