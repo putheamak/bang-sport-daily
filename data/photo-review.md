@@ -1,13 +1,21 @@
 # Photo review — 2026-12-06
 
-Drafts and stories published in the last 3 days. **🔴 wrong: 1 · 🟠 to look at: 1**
+Drafts and stories published in the last 3 days. **🔴 wrong: 2 · 🟠 to look at: 1**
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
-## 📝 DRAFT · Antonio Puche Appointed China U-21 Head Coach Ahead of 2028 Olympic Campaign
+## 📝 DRAFT · Two Tickets to Los Angeles: China Hand Puche the Olympic Job After a Record Year
 `2026-12-06-news-9f9e6d` · 2026-12-06
 
-_No photos._
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Toyota_Stadium.jpeg/1280px-Toyota_Stadium.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**1. 🔴 WRONG** · cover<br>Caption: **Toyota Stadium, where China beat Uzbekistan on penalties for Asian Games bronze in October**<br>2019 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Toyota_Stadium.jpeg)<br>AI sees: _Toyota Stadium and the National Soccer Hall of Fame in Frisco, Texas_<br>Why: Shows FC Dallas's stadium in Texas, USA, not an Asian Games venue in Asia.
+<br clear="left">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/f6/Prince_Abdullah_Al-Faisal_Sports_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+
+**2. 🟢 OK**<br>Caption: **Prince Abdullah Al-Faisal Sports City Stadium in Jeddah, venue of January's U-23 Asian Cup final**<br>Asked for: Prince Abdullah Al-Faisal Sports City → got page: Prince Abdullah Al-Faisal Sports City Stadium<br>2023 · CC BY-SA 2.5 · [source](https://commons.wikimedia.org/wiki/File:Prince_Abdullah_Al-Faisal_Sports_City.jpg)<br>AI sees: _interior view of Prince Abdullah Al-Faisal Sports City Stadium in Jeddah_
+<br clear="left">
 
 ---
 
