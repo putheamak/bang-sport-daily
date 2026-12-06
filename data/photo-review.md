@@ -1,6 +1,6 @@
 # Photo review — 2026-12-06
 
-Drafts and stories published in the last 3 days. **🔴 wrong: 2 · 🟠 to look at: 1**
+Drafts and stories published in the last 3 days. **🔴 wrong: 1 · 🟠 to look at: 1**
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
@@ -9,7 +9,7 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 
 <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Alex_Albon_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_%28028A8626%29_%28cropped%29.jpg/1280px-Alex_Albon_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_%28028A8626%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
 
-**1. 🔴 WRONG** · cover<br>Caption: **Alex Albon, Thailand's driver in Formula 1 with Williams**<br>Asked for: Alexander Albon → got page: Alex Albon<br>2026 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Alex_Albon_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_(028A8626)_(cropped).jpg)<br>AI sees: _Alex Albon wearing Williams F1 team apparel_<br>Why: Clearly shows Formula 1 driver Alex Albon in Williams team gear.<br>⚑ asked for 'Alexander Albon' but the photo comes from the page 'Alex Albon'
+**1. 🟢 OK** · cover<br>Caption: **Alex Albon, who races for Thailand with Williams**<br>2026 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Alex_Albon_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_(028A8626)_(cropped).jpg)<br>AI sees: _Alex Albon wearing Williams F1 team gear_
 <br clear="left">
 
 <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Yas_Marina_Circuit.png/1280px-Yas_Marina_Circuit.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
