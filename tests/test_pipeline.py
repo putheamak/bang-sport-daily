@@ -1903,6 +1903,19 @@ def test_ai_value_filter_drops_stories_that_fail_the_editors_test(monkeypatch):
     assert "Southeast Asian angle" in seen["prompt"]
 
 
+def test_ai_value_filter_keeps_the_strongest_when_all_fail(monkeypatch):
+    """Editor, 6 Dec 2026: when all candidates fail the test, write the best one rather than nothing."""
+    from sportnews import pipeline, llm
+    monkeypatch.setattr(llm, "provider", lambda cfg: "gemini")
+    monkeypatch.setattr(pipeline, "value_test_text", lambda: "## Value test\n- a Southeast Asian angle")
+    monkeypatch.setattr(llm, "generate", lambda *a, **k: (
+        '{"fail": [{"n": 1, "why": "x"}, {"n": 2, "why": "y"}, {"n": 3, "why": "z"}], "best": 2}', [], "test"))
+    picked = [{"title": "A"}, {"title": "B"}, {"title": "C"}]
+    assert [i["title"] for i in pipeline.ai_value_filter({}, picked)] == ["B"]
+    monkeypatch.setattr(llm, "generate", lambda *a, **k: ('{"fail": [{"n": 1}, {"n": 2}, {"n": 3}]}', [], "t"))
+    assert [i["title"] for i in pipeline.ai_value_filter({}, picked)] == ["A"]
+
+
 def test_ai_value_filter_keeps_all_without_test_or_when_check_fails(monkeypatch):
     from sportnews import pipeline, llm
     monkeypatch.setattr(llm, "provider", lambda cfg: "gemini")

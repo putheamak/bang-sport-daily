@@ -103,7 +103,9 @@ def ai_value_filter(cfg: dict, picked: list[dict]) -> list[dict]:
     Suns-Pelicans trade and a Premier League award shortlist were drafted and rejected for this). The writer saw the
     value test, but the picker did not, so it kept choosing such stories. ONE short AI call (no web search) applies
     the test in memos/general.md to the candidates before any draft is paid for. If the test is missing or the check
-    cannot run, the candidates go through unchanged."""
+    cannot run, the candidates go through unchanged. Editor, 6 Dec 2026: if EVERY candidate fails, the run must not
+    end empty-handed: the one the AI names as the strongest (most room for an original, outcome-focused angle) is
+    still written, and the editor decides."""
     from .llm import generate, provider
     test = value_test_text()
     if not picked or not test or provider(cfg) == "mock":
@@ -115,12 +117,14 @@ def ai_value_filter(cfg: dict, picked: list[dict]) -> list[dict]:
               "Headlines may be in English, Chinese, Russian, Thai, Vietnamese or Khmer. Output JSON only.")
     prompt = (f"THE EDITOR'S VALUE TEST:\n{test}\n\nCANDIDATES:\n{cands}\n\n"
               "Which candidates fail the test, i.e. a story with none of the listed values, that the big English "
-              "outlets already covered in full?\n"
-              'Answer as JSON: {"fail": [{"n": <candidate number>, "why": "<a few words>"}]}')
+              "outlets already covered in full? Also name the single strongest candidate: the one with the most room "
+              "for an original story about what happens next (outcome, consequences, a Southeast Asian angle).\n"
+              'Answer as JSON: {"fail": [{"n": <candidate number>, "why": "<a few words>"}], "best": <candidate number>}')
     try:
         text, _, _ = generate(cfg, system, prompt)
         m = re.search(r"\{.*\}", text or "", re.S)
-        fails = (json.loads(m.group(0)) if m else {}).get("fail") or []
+        answer = json.loads(m.group(0)) if m else {}
+        fails = answer.get("fail") or []
     except Exception as e:  # noqa: BLE001
         log.warning("Value test (AI) skipped: %s", str(e)[:150])
         return picked
@@ -136,6 +140,15 @@ def ai_value_filter(cfg: dict, picked: list[dict]) -> list[dict]:
             log.info("Skipped before writing (fails the value test: %s): %s", drop[n], it["title"])
         else:
             out.append(it)
+    if not out and picked:
+        try:
+            best = int(answer.get("best") or 1)
+        except (TypeError, ValueError):
+            best = 1
+        keep = picked[best - 1] if 1 <= best <= len(picked) else picked[0]
+        log.info("All candidates failed the value test; still writing the strongest one for the editor to judge: %s",
+                 keep["title"])
+        out.append(keep)
     return out
 
 
