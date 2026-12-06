@@ -2063,5 +2063,96 @@
         "combat_rank": null
       }
     ]
+  },
+  {
+    "run_at": "2026-12-06T11:40:47+00:00",
+    "radar_updated": "2026-12-06T09:45:50+00:00",
+    "top": [
+      {
+        "key": "e21955cbba",
+        "title": "Lewis Hamilton hails Isack Hadjar over Red Bull driver's maiden F1 pole position at Abu Dhabi Grand Prix",
+        "lang": "en",
+        "sport": "motorsport",
+        "outlets": 36,
+        "heat": 77.47
+      },
+      {
+        "key": "8b3b1097b7",
+        "title": "Man United-Coventry match in Premier League delayed after chaotic training-ground protest by fans",
+        "lang": "en",
+        "sport": "football",
+        "outlets": 28,
+        "heat": 66.04
+      },
+      {
+        "key": "12667061f7",
+        "title": "NBA Cup: Celtics get back at Pistons to reach semifinals",
+        "lang": "en",
+        "sport": "basketball",
+        "outlets": 24,
+        "heat": 55.81
+      },
+      {
+        "key": "c8554fa27e",
+        "title": "Виктория Бажина выиграла женский спринт на этапе Кубка России по биатлону в Ханты-Мансийске, Метеля — 10-я",
+        "lang": "ru",
+        "sport": null,
+        "outlets": 14,
+        "heat": 32.21
+      }
+    ],
+    "combat": [
+      {
+        "key": "521f04e2b4",
+        "title": "UFC Saudi Arabia bonuses: Kopylov cashes in with main event win",
+        "lang": "en",
+        "sport": "combat",
+        "outlets": 8,
+        "heat": 20.78
+      },
+      {
+        "key": "eaf2a773e6",
+        "title": "UFC Saudi Arabia results: Ian Machado Garry finishes Yaroslav Amosov with barrage",
+        "lang": "en",
+        "sport": "combat",
+        "outlets": 8,
+        "heat": 19.14
+      },
+      {
+        "key": "0eb52d8a80",
+        "title": "Никита Цзю победил Роберто Валенсуэлу решением судей",
+        "lang": "ru",
+        "sport": "combat",
+        "outlets": 7,
+        "heat": 17.63
+      },
+      {
+        "key": "97b8fce76c",
+        "title": "Bare-knuckle boxer Janusz Magdon dies after collapsing during fight - The Athletic",
+        "lang": "en",
+        "sport": "combat",
+        "outlets": 7,
+        "heat": 17.15
+      },
+      {
+        "key": "d011526285",
+        "title": "David Benavidez adds WBC cruiserweight title after Michal Cieślak KO",
+        "lang": "en",
+        "sport": "combat",
+        "outlets": 6,
+        "heat": 16.69
+      }
+    ],
+    "picks": [
+      {
+        "id": "2026-12-06-news-f24187",
+        "type": "news",
+        "headline": "Formula 1 Secures Abu Dhabi Grand Prix on Calendar Through 2040",
+        "region": "global",
+        "sport": "motorsport",
+        "top_rank": 1,
+        "combat_rank": null
+      }
+    ]
   }
 ]

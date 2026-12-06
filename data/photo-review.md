@@ -4,6 +4,26 @@ Drafts and stories published in the last 3 days. **🔴 wrong: 1 · 🟠 to look
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
+## 📝 DRAFT · Formula 1 Secures Abu Dhabi Grand Prix on Calendar Through 2040
+`2026-12-06-news-f24187` · 2026-12-06
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/00/Stefano_Domenicali_2_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+
+**1. 🟢 OK** · cover<br>Caption: **Stefano Domenicali**<br>2020 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Stefano_Domenicali_2_(cropped).jpg)<br>AI sees: _Stefano Domenicali smiling in a suit and glasses_
+<br clear="left">
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Yas_Marina_Circuit.png/1280px-Yas_Marina_Circuit.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**2. 🟢 OK**<br>Caption: **Yas Marina Circuit**<br>2021 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Yas_Marina_Circuit.png)<br>AI sees: _Track map diagram of the Yas Marina Circuit layout_
+<br clear="left">
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Yas_Marina_Circuit_%2B_Ferrari_World_-Abu_Dhabi.jpg/1280px-Yas_Marina_Circuit_%2B_Ferrari_World_-Abu_Dhabi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**3. 🟢 OK**<br>Caption: **Yas Island**<br>2010 · CC BY-SA 3.0 · [source](https://commons.wikimedia.org/wiki/File:Yas_Marina_Circuit_%2B_Ferrari_World_-Abu_Dhabi.jpg)<br>AI sees: _Aerial view of Yas Island showing Yas Marina Circuit and Ferrari World_
+<br clear="left">
+
+---
+
 ## 📝 DRAFT · Andrey Rublev Outlasts Daniil Medvedev to Claim Moscow WOW Cup Title
 `2026-12-06-news-377ef8` · 2026-12-06
 
