@@ -1,15 +1,15 @@
 # Photo review — 2026-12-06
 
-Drafts and stories published in the last 3 days. **🔴 wrong: 2 · 🟠 to look at: 1**
+Drafts and stories published in the last 3 days. **🔴 wrong: 1 · 🟠 to look at: 1**
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
 ## 📝 DRAFT · Two Tickets to Los Angeles: China Hand Puche the Olympic Job After a Record Year
 `2026-12-06-news-9f9e6d` · 2026-12-06
 
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Toyota_Stadium.jpeg/1280px-Toyota_Stadium.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Nagoya_Grampus_game_in_Toyota_Stadium_100814.JPG/1280px-Nagoya_Grampus_game_in_Toyota_Stadium_100814.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
 
-**1. 🔴 WRONG** · cover<br>Caption: **Toyota Stadium, where China beat Uzbekistan on penalties for Asian Games bronze in October**<br>2019 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Toyota_Stadium.jpeg)<br>AI sees: _Toyota Stadium and the National Soccer Hall of Fame in Frisco, Texas_<br>Why: Shows FC Dallas's stadium in Texas, USA, not an Asian Games venue in Asia.
+**1. 🟢 OK** · cover<br>Caption: **Toyota Stadium in Toyota, Aichi, where China beat Uzbekistan on penalties for Asian Games bronze in October**<br>Asked for: City of Toyota Stadium → got page: Toyota Stadium (Japan)<br>2010 · CC0 · [source](https://commons.wikimedia.org/wiki/File:Nagoya_Grampus_game_in_Toyota_Stadium_100814.JPG)<br>AI sees: _A football match inside Toyota Stadium in Toyota, Aichi_
 <br clear="left">
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/f/f6/Prince_Abdullah_Al-Faisal_Sports_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">

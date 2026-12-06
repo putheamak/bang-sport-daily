@@ -1,14 +1,11 @@
-2026-12-06 09:28:29,219 INFO Updating story 2026-12-06-news-9f9e6d from inbox
-2026-12-06 09:28:29,219 INFO Adapting to zh ...
-2026-12-06 09:28:30,105 INFO Gemini models available: 26 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
-2026-12-06 09:28:54,880 WARNING No free-licence lead photo for Wikipedia article 'Antonio Puche'
-2026-12-06 09:28:55,171 INFO Photo check Toyota_Stadium.jpeg (Wikimedia Commons, 4032x3024): OK, licence 'CC BY-SA 4.0'
-2026-12-06 09:28:55,257 INFO Photo check Prince_Abdullah_Al-Faisal_Sports_City.jpg (Wikimedia Commons, 1164x776): OK, licence 'CC BY-SA 2.5'
-2026-12-06 09:29:02,318 INFO Photo check 2026-12-06-news-9f9e6d #1 'Toyota Stadium, where China beat Uzbekis': WRONG
-2026-12-06 09:29:11,235 INFO Photo check 2026-12-06-news-9f9e6d #2 'Prince Abdullah Al-Faisal Sports City St': OK
-2026-12-06 09:29:11,552 INFO Exported 2 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-06
-2026-12-06 09:29:12,219 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
-2026-12-06 09:29:12,310 INFO Stories kept out of Google: 46
-2026-12-06 09:29:16,468 INFO Website built: 136 published stories, 445 pages
-2026-12-06 09:29:16,468 INFO Imported 1 editor's article(s): 2026-12-06-news-9f9e6d
-2026-12-06 09:29:16,471 INFO Gemini today (2026-12-06, Pacific): gemini-3.8-flash 7 ok / 0 failed (9,910 in / 11,839 out tokens) · estimated cost if billed: US$0.052
+2026-12-06 09:32:27,994 INFO Updating story 2026-12-06-news-9f9e6d from inbox
+2026-12-06 09:32:27,995 INFO Adapting to zh ...
+2026-12-06 09:32:28,629 INFO Gemini models available: 26 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
+2026-12-06 09:32:51,807 INFO Photo check Nagoya_Grampus_game_in_Toyota_Stadium_100814.JPG (Wikimedia Commons, 2048x1536): OK, licence 'CC0'
+2026-12-06 09:33:00,022 INFO Photo check 2026-12-06-news-9f9e6d #1 'Toyota Stadium in Toyota, Aichi, where C': OK
+2026-12-06 09:33:00,315 INFO Exported 2 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-06
+2026-12-06 09:33:01,146 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
+2026-12-06 09:33:01,275 INFO Stories kept out of Google: 46
+2026-12-06 09:33:05,004 INFO Website built: 136 published stories, 445 pages
+2026-12-06 09:33:05,004 INFO Imported 1 editor's article(s): 2026-12-06-news-9f9e6d
+2026-12-06 09:33:05,007 INFO Gemini today (2026-12-06, Pacific): gemini-3.8-flash 9 ok / 0 failed (12,502 in / 14,352 out tokens) · estimated cost if billed: US$0.063
