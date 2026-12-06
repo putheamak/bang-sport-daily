@@ -1,0 +1,62 @@
+{
+ "date": "2026-12-07",
+ "paragraphs": [
+  {
+   "kind": "hook",
+   "caption": "Philippines await their World Cup draw",
+   "spoken": "Philippines await their World Cup draw. Women's World Cup, Abu Dhabi F1 and China. This is Bang Sport Daily.",
+   "ids": [
+    "2026-12-06-news-3755be"
+   ]
+  },
+  {
+   "kind": "story",
+   "caption": "The Philippines are Southeast Asia's only team at the 2027 Women's World Cup. They are set for Pot 4 in Friday's 32-team draw in Rio de Janeiro.",
+   "spoken": "The Philippines are Southeast Asia's only team at the 2027 Women's World Cup. They are set for Pot 4 in Friday's 32-team draw in Rio de Janeiro.",
+   "key": "Pot 4 draw",
+   "ids": [
+    "2026-12-06-news-3755be"
+   ],
+   "sport": "football",
+   "headline": "Pot 4, With a Path: What Friday's World Cup Draw Could Mean for the Philippines"
+  },
+  {
+   "kind": "story",
+   "caption": "Formula 1 will race in Abu Dhabi until at least 2040. A new 10-year extension with organiser Ethara adds a decade to the Yas Marina event.",
+   "spoken": "Formula 1 will race in Abu Dhabi until at least 2040. A new 10-year extension with organiser Ethara adds a decade to the Yas Marina event.",
+   "key": "Contract to 2040",
+   "ids": [
+    "2026-12-06-news-f24187"
+   ],
+   "sport": "motorsport",
+   "headline": "Abu Dhabi Is Locked In Until 2040. Southeast Asia Is Still Waiting for Its Turn"
+  },
+  {
+   "kind": "story",
+   "caption": "China named Antonio Puche head coach of their under-21 team. With Asia's Olympic spots cut to 2 for Los Angeles 2028, only the finalists will qualify.",
+   "spoken": "China named Antonio Puche head coach of their under-21 team. With Asia's Olympic spots cut to 2 for Los Angeles 2028, only the finalists will qualify.",
+   "key": "Puche takes charge",
+   "ids": [
+    "2026-12-06-news-9f9e6d"
+   ],
+   "sport": "Football",
+   "headline": "Two Tickets to Los Angeles: China Hand Puche the Olympic Job After a Record Year"
+  },
+  {
+   "kind": "outro",
+   "caption": "Full stories at bangsportdaily.com",
+   "spoken": "Full stories at bang sport daily dot com.",
+   "ids": []
+  }
+ ],
+ "style": {
+  "accent": "purple",
+  "hook": "flash",
+  "hook_bg": "accent",
+  "cap": 104,
+  "words": 4,
+  "cut": 2.0,
+  "zoom": 0.09,
+  "pattern": "stripes"
+ }
+}
