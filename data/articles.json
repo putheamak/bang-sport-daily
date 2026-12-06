@@ -5,7 +5,7 @@
     "date": "2026-12-06",
     "created": "2026-12-06T22:25:47+07:00",
     "type": "news",
-    "status": "draft",
+    "status": "published",
     "model": "editor",
     "sport": "football",
     "tags": [],
@@ -70,7 +70,16 @@
         "url": "https://en.wikipedia.org/wiki/Philippines_women's_national_football_team"
       }
     ],
-    "published_to": [],
+    "published_to": [
+      {
+        "channel": "telegram-en",
+        "at": "2026-12-06T22:28:54+07:00"
+      },
+      {
+        "channel": "telegram-zh",
+        "at": "2026-12-06T22:28:54+07:00"
+      }
+    ],
     "en": {
       "headline": "Pot 4, With a Path: What Friday's World Cup Draw Could Mean for the Philippines",
       "subheadline": "The field for Brazil 2027 is almost complete, and the Filipinas are Southeast Asia's only team in it. They look set for Pot 4, which means a big name in their group but also a realistic route to their first knockout game.",
@@ -146,7 +155,8 @@
       }
     ],
     "updated_at": "2026-12-06T22:27:36+07:00",
-    "translated_at": "2026-12-06T22:27:36+07:00"
+    "translated_at": "2026-12-06T22:27:36+07:00",
+    "published_at": "2026-12-06T22:28:54+07:00"
   },
   {
     "id": "2026-12-06-news-f24187",
