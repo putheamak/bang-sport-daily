@@ -1,8 +1,68 @@
-# Photo review — 2026-12-06
+# Photo review — 2026-12-07
 
-Drafts and stories published in the last 3 days. **🔴 wrong: 1 · 🟠 to look at: 1**
+Drafts and stories published in the last 3 days. **🔴 wrong: 1 · 🟠 to look at: 0**
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
+
+## 📝 DRAFT · Roman Kopylov Stuns Israel Adesanya by Unanimous Decision at UFC Fight Night 295 in Riyadh
+`2026-12-07-news-7c7755` · 2026-12-07
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/12/Israel_Adesanya_at_UFC_230.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+
+**1. 🟢 OK** · cover<br>Caption: **Israel Adesanya**<br>2018 · CC BY 3.0 · [source](https://commons.wikimedia.org/wiki/File:Israel_Adesanya_at_UFC_230.jpg)<br>AI sees: _Israel Adesanya portrait_
+<br clear="left">
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/1280px-Riyadh_Skyline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**2. 🟢 OK**<br>Caption: **Riyadh**<br>2018 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Riyadh_Skyline.jpg)<br>AI sees: _skyline of Riyadh featuring Al Faisaliah Tower and Kingdom Centre_
+<br clear="left">
+
+<img src="../docs/photos/card-2026-12-07-news-7c7755.png" width="240" align="left" hspace="10">
+
+**3. 🟢 our score card**<br>Caption: **Roman Kopylov def. Israel Adesanya · Unanimous decision · Round 5 · 5:00 · UFC Fight Night 295**<br>2026 · Own work
+<br clear="left">
+
+---
+
+## 📝 DRAFT · Eleven Men, Eleven Defeats: The Exclusive Club to Beat Novak Djokovic in Melbourne
+`2026-12-07-news-17ce51` · 2026-12-07
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Novak_Djokovic_Paris_2024_Olympic_Games_%28cropped%29.jpg/1280px-Novak_Djokovic_Paris_2024_Olympic_Games_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**1. 🟢 OK** · cover<br>Caption: **Novak Djokovic**<br>2024 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Novak_Djokovic_Paris_2024_Olympic_Games_(cropped).jpg)<br>AI sees: _Novak Djokovic smiling during a press conference at the Paris 2024 Olympics_
+<br clear="left">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/d4/25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Carlos_Alcaraz_-_240422_192324_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+
+**2. 🟢 OK**<br>Caption: **Carlos Alcaraz**<br>2024 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Carlos_Alcaraz_-_240422_192324_(cropped).jpg)<br>AI sees: _Carlos Alcaraz in a tuxedo on a red carpet_
+<br clear="left">
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Chung_WMQ23_%2853062101050%29.jpg/1280px-Chung_WMQ23_%2853062101050%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**3. 🟢 OK**<br>Caption: **Chung Hyeon**<br>Asked for: Hyeon Chung → got page: Chung Hyeon<br>2023 · CC BY-SA 2.0 · [source](https://commons.wikimedia.org/wiki/File:Chung_WMQ23_(53062101050).jpg)<br>AI sees: _South Korean tennis player Hyeon Chung playing tennis_
+<br clear="left">
+
+---
+
+## 📝 DRAFT · On This Day in 1936: Jack Fingleton Sets Test Cricket's First Four-Century Streak
+`2026-12-07-hist-3929ec` · 2026-12-07
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/88/Jack_Fingleton.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+
+**1. 🟢 OK** · cover<br>Caption: **Jack Fingleton**<br>2018 · Public domain · [source](https://commons.wikimedia.org/wiki/File:Jack_Fingleton.jpg)<br>AI sees: _Vintage black-and-white portrait of cricketer Jack Fingleton_
+<br clear="left">
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/The_Gabba_Panorama.jpg/1280px-The_Gabba_Panorama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**2. 🟢 OK**<br>Caption: **The Gabba**<br>2012 · CC BY 2.0 · [source](https://commons.wikimedia.org/wiki/File:The_Gabba_Panorama.jpg)<br>AI sees: _A panoramic view of a cricket match at The Gabba_
+<br clear="left">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/d8/Don_Bradman_1930.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+
+**3. 🟢 OK**<br>Caption: **Don Bradman**<br>2018 · CC BY 2.0 · [source](https://commons.wikimedia.org/wiki/File:Don_Bradman_1930.jpg)<br>AI sees: _portrait of Australian cricketer Sir Donald Bradman_
+<br clear="left">
+
+---
 
 ## 📝 DRAFT · Andrey Rublev Outlasts Daniil Medvedev to Claim Moscow WOW Cup Title
 `2026-12-06-news-377ef8` · 2026-12-06
@@ -182,56 +242,6 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 <img src="../docs/photos/c/5c76f1f4f9d63138-640.jpg" width="240" align="left" hspace="10">
 
 **4. 🟢 OK**<br>Caption: **Elena Rybakina**<br>2025 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Elena_Rybakina_(2025_DC_Open)_11_(cropped).jpg)<br>AI sees: _Elena Rybakina smiling on a tennis court_
-<br clear="left">
-
----
-
-## ✅ live · Asian Champion Punrawee Ruenros Loses World Boxing Cup Final on a 3:2 Split
-`2026-12-03-news-dbb9b2` · 2026-12-03
-
-<img src="../docs/photos/card-2026-12-03-news-dbb9b2.png" width="240" align="left" hspace="10">
-
-**1. 🟢 our score card** · cover<br>Caption: **Karina Ibragimova def. Punrawee Ruenros · Split decision (3:2) · Round 3 · 3:00 · World Boxing Cup Finals 2026**<br>2026 · Own work
-<br clear="left">
-
----
-
-## ✅ live · Late Ouattara Equaliser Holds Arsenal at Brentford as Arteta Watches From the Stands
-`2026-12-03-news-d09b65` · 2026-12-03
-
-<img src="../docs/photos/c/1d2923744c5aa8fa-640.jpg" width="240" align="left" hspace="10">
-
-**1. 🟠 CHECK** · cover<br>Caption: **Dango Ouattara**<br>2025 · CC0 · [source](https://commons.wikimedia.org/wiki/File:Dango_Ouattara_29112025_(1).jpg)<br>AI sees: _A football player arriving at a stadium wearing a durag and pullover_<br>Why: While it shows a contemporary footballer arriving at Brentford Community Stadium, it cannot be confirmed whether the individual is Dango Ouattara.
-<br clear="left">
-
-<img src="../docs/photos/c/85d746c97c6fce3c-640.jpg" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **Eberechi Eze**<br>2026 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Eberechi_Eze_England_v_Ghana_23_June_2026-039.jpg)<br>AI sees: _footballer Eberechi Eze in an England training shirt_
-<br clear="left">
-
-<img src="../docs/photos/c/704045bb010c5cc0-640.jpg" width="240" align="left" hspace="10">
-
-**3. 🟢 OK**<br>Caption: **Mikel Arteta**<br>2022 · CC BY 2.0 · [source](https://commons.wikimedia.org/wiki/File:Arsenal_v_Everton_-_52223142689_(cropped).jpg)<br>AI sees: _Mikel Arteta in Arsenal training gear at a stadium_
-<br clear="left">
-
-<img src="../docs/photos/card-2026-12-03-news-d09b65.png" width="240" align="left" hspace="10">
-
-**4. 🟢 our score card**<br>Caption: **Brentford 1 - 1 Arsenal · Premier League**<br>2026 · Own work
-<br clear="left">
-
----
-
-## ✅ live · FIFA to Study Support for a Youth Football Academy in Southern Vietnam
-`2026-12-03-news-4b8332` · 2026-12-03
-
-<img src="../docs/photos/c/94b13fbd49f324d0-640.jpg" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **Gianni Infantino**<br>2026 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Gianni_Infantino_Argentina_v_Spain_19_July_2026-279_(cropped).jpg)<br>AI sees: _Gianni Infantino in a suit with a FIFA badge_
-<br clear="left">
-
-<img src="../docs/photos/c/b28975191e188d35-640.jpg" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **Home of FIFA, the governing body's headquarters in Zurich, where Infantino met VFF president Tran Quoc Tuan**<br>Asked for: Home of FIFA → got page: FIFA headquarters<br>2009 · CC BY-SA 3.0 · [source](https://commons.wikimedia.org/wiki/File:FIFA-Headquarter.jpg)<br>AI sees: _FIFA headquarters building in Zurich_
 <br clear="left">
 
 ---

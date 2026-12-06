@@ -2154,5 +2154,114 @@
         "combat_rank": null
       }
     ]
+  },
+  {
+    "run_at": "2026-12-06T17:33:10+00:00",
+    "radar_updated": "2026-12-06T13:43:26+00:00",
+    "top": [
+      {
+        "key": "e21955cbba",
+        "title": "Lewis Hamilton hails Isack Hadjar over Red Bull driver's maiden F1 pole position at Abu Dhabi Grand Prix",
+        "lang": "en",
+        "sport": "motorsport",
+        "outlets": 36,
+        "heat": 77.47
+      },
+      {
+        "key": "8b3b1097b7",
+        "title": "Man United-Coventry match in Premier League delayed after chaotic training-ground protest by fans",
+        "lang": "en",
+        "sport": "football",
+        "outlets": 28,
+        "heat": 66.04
+      },
+      {
+        "key": "12667061f7",
+        "title": "NBA Cup: Celtics get back at Pistons to reach semifinals",
+        "lang": "en",
+        "sport": "basketball",
+        "outlets": 24,
+        "heat": 55.81
+      },
+      {
+        "key": "1f6e1825d2",
+        "title": "Дмитрий Медведев переизбран председателем \"Единой России\"",
+        "lang": "ru",
+        "sport": null,
+        "outlets": 16,
+        "heat": 37.31
+      }
+    ],
+    "combat": [
+      {
+        "key": "eafda88284",
+        "title": "Israel Adesanya reveals the injury he suffered in Roman Kopylov fight, thanks corner at UFC Saudi Arabia",
+        "lang": "en",
+        "sport": "combat",
+        "outlets": 8,
+        "heat": 20.75
+      },
+      {
+        "key": "eaf2a773e6",
+        "title": "UFC Saudi Arabia results: Ian Machado Garry finishes Yaroslav Amosov with barrage",
+        "lang": "en",
+        "sport": "combat",
+        "outlets": 8,
+        "heat": 18.73
+      },
+      {
+        "key": "c666a35666",
+        "title": "UFC Saudi Arabia bonuses: Kopylov cashes in with main event win",
+        "lang": "en",
+        "sport": "combat",
+        "outlets": 7,
+        "heat": 18.12
+      },
+      {
+        "key": "d011526285",
+        "title": "David Benavidez adds WBC cruiserweight title after Michal Cieślak KO",
+        "lang": "en",
+        "sport": "combat",
+        "outlets": 6,
+        "heat": 15.99
+      },
+      {
+        "key": "9e696c4c2d",
+        "title": "UFC Saudi Arabia post-fight show: Reaction to Israel Adesanya’s fifth straight loss, Ian Machado Garry’s big finish",
+        "lang": "en",
+        "sport": "combat",
+        "outlets": 5,
+        "heat": 12.49
+      }
+    ],
+    "picks": [
+      {
+        "id": "2026-12-07-news-7c7755",
+        "type": "news",
+        "headline": "Roman Kopylov Stuns Israel Adesanya by Unanimous Decision at UFC Fight Night 295 in Riyadh",
+        "region": "global",
+        "sport": "combat",
+        "top_rank": null,
+        "combat_rank": 1
+      },
+      {
+        "id": "2026-12-07-news-17ce51",
+        "type": "news",
+        "headline": "Eleven Men, Eleven Defeats: The Exclusive Club to Beat Novak Djokovic in Melbourne",
+        "region": "global",
+        "sport": "tennis",
+        "top_rank": null,
+        "combat_rank": null
+      },
+      {
+        "id": "2026-12-07-hist-3929ec",
+        "type": "history",
+        "headline": "On This Day in 1936: Jack Fingleton Sets Test Cricket's First Four-Century Streak",
+        "region": "global",
+        "sport": "Cricket",
+        "top_rank": null,
+        "combat_rank": null
+      }
+    ]
   }
 ]
