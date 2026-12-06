@@ -188,6 +188,23 @@ def fmt_date(d: str, lang: str) -> str:
     return f"{dd} {MONTHS['en'][m - 1]} {y}"
 
 
+UPDATED_LBL = {"en": "Updated", "zh": "更新于", "ru": "Обновлено"}
+
+
+def updated_note(a: dict, lang: str) -> str:
+    """Editor, 6 Dec 2026: a published story that was changed later (new results, a correction) shows when, e.g.
+    ' · Updated 6 Dec 2026, 22:22 (GMT+7)'. Only for changes more than an hour after publishing."""
+    from datetime import datetime as _dt
+    pub, upd = a.get("published_at") or "", a.get("updated_at") or ""
+    try:
+        if not pub or not upd or (_dt.fromisoformat(upd) - _dt.fromisoformat(pub)).total_seconds() < 3600:
+            return ""
+    except ValueError:
+        return ""
+    return (f' · <time datetime="{upd}">{UPDATED_LBL.get(lang, "Updated")} {fmt_date(upd[:10], lang)}, '
+            f'{upd[11:16]} (GMT+7)</time>')
+
+
 def read_minutes(L: dict, lang: str) -> int:
     body = L.get("body_markdown", "")
     n = len(re.sub(r"\s", "", body)) / 400 if lang == "zh" else len(body.split()) / (180 if lang == "ru" else 230)
@@ -717,7 +734,7 @@ def _article_page(cfg, a, lang, related, latest, wire):
   <div class="byline">
     <span class="mono k-{key}">{E(initials(name))}</span>
     <div><b>{f'<a href="author.html">{E(name)}</a>' if byline_mode(cfg) != "pen_names" else E(name)}</b> · {E(columnist(cfg, a).get('beat_' + lang, ''))}<br>
-      <small><time datetime="{E(a.get('published_at') or a['created'])}">{fmt_date((a.get('published_at') or a['date'])[:10], lang)}{', ' + (a.get('published_at') or '')[11:16] + ' (GMT+7)' if a.get('published_at') else ''}</time> · {read_minutes(L, lang)} {UI2[lang]['read']} ·
+      <small><time datetime="{E(a.get('published_at') or a['created'])}">{fmt_date((a.get('published_at') or a['date'])[:10], lang)}{', ' + (a.get('published_at') or '')[11:16] + ' (GMT+7)' if a.get('published_at') else ''}</time>{updated_note(a, lang)} · {read_minutes(L, lang)} {UI2[lang]['read']} ·
       <a href="{note_link(cfg)}">{E(byline_note(cfg, lang))}</a></small></div>
   </div>
   {_share(cfg, a, lang)}

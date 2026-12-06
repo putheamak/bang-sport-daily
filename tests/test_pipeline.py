@@ -1961,3 +1961,13 @@ def test_gemini_credit_used_up_is_not_saved_as_daily_quota(repo, monkeypatch):
     assert llm._quota()["exhausted"] == []                   # nothing marked "used up" for the day
     assert llm._credit_used_up("402 ... Your prepayment credits are depleted")
     assert not llm._credit_used_up("429 RESOURCE_EXHAUSTED rate limit, retry in 30s")
+
+
+def test_story_shows_updated_time_when_changed_after_publishing():
+    """Editor, 6 Dec 2026: the CPL story was updated a day after publishing; the byline must say so."""
+    from sportnews.site import updated_note
+    a = {"published_at": "2026-12-05T23:02:04+07:00", "updated_at": "2026-12-06T22:22:44+07:00"}
+    assert "Updated 6 Dec 2026, 22:22 (GMT+7)" in updated_note(a, "en")
+    assert "更新于" in updated_note(a, "zh")
+    assert updated_note({"published_at": "2026-12-05T23:02:04+07:00", "updated_at": "2026-12-05T23:10:00+07:00"}, "en") == ""
+    assert updated_note({"updated_at": "2026-12-06T22:22:44+07:00"}, "en") == ""
