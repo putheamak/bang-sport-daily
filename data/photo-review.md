@@ -94,7 +94,7 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 
 ---
 
-## ✅ live · Through in Asia, Seventh at Home: Why Phnom Penh Crown and Svay Rieng Are Living Opposite Seasons
+## ✅ live · Through in Asia, Struggling at Home: Why Phnom Penh Crown and Svay Rieng Are Living Opposite Seasons
 `2026-12-05-news-6976a2` · 2026-12-05
 
 <img src="../docs/photos/c/8e1d3d3196d6bb97-640.jpg" width="240" align="left" hspace="10">

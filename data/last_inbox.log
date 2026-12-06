@@ -1,11 +1,9 @@
-2026-12-06 12:01:35,394 INFO Updating story 2026-12-06-news-f24187 from inbox
-2026-12-06 12:01:35,394 INFO Adapting to zh ...
-2026-12-06 12:01:36,042 INFO Gemini models available: 26 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
-2026-12-06 12:02:07,078 INFO Photo check Alex_Albon_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_(028A8626)_(cropped).jpg (Wikimedia Commons, 1492x1990): OK, licence 'CC BY-SA 4.0'
-2026-12-06 12:02:13,441 INFO Photo check 2026-12-06-news-f24187 #1 'Alex Albon, who races for Thailand with ': OK
-2026-12-06 12:02:13,723 INFO Exported 3 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-06
-2026-12-06 12:02:14,399 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
-2026-12-06 12:02:14,469 INFO Stories kept out of Google: 48
-2026-12-06 12:02:18,216 INFO Website built: 137 published stories, 447 pages
-2026-12-06 12:02:18,216 INFO Imported 1 editor's article(s): 2026-12-06-news-f24187
-2026-12-06 12:02:18,218 INFO Gemini today (2026-12-06, Pacific): gemini-3.8-flash 22 ok / 0 failed (31,252 in / 32,779 out tokens) · estimated cost if billed: US$0.146
+2026-12-06 15:22:15,163 INFO Updating story 2026-12-05-news-6976a2 from inbox
+2026-12-06 15:22:15,163 INFO Adapting to zh ...
+2026-12-06 15:22:15,736 INFO Gemini models available: 26 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
+2026-12-06 15:22:52,481 INFO Exported 3 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-06
+2026-12-06 15:22:54,741 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
+2026-12-06 15:22:55,985 INFO Stories kept out of Google: 48
+2026-12-06 15:23:04,331 INFO Website built: 138 published stories, 449 pages
+2026-12-06 15:23:04,331 INFO Imported 1 editor's article(s): 2026-12-05-news-6976a2
+2026-12-06 15:23:04,334 INFO Gemini today (2026-12-06, Pacific): gemini-3.8-flash 25 ok / 0 failed (34,733 in / 36,743 out tokens) · estimated cost if billed: US$0.164
