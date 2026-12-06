@@ -1,162 +1,129 @@
-2026-12-05 19:28:50,649 INFO AI drafts allowed this run: 4 (limit 6 per Google billing day, which starts 15:00 Cambodia time)
-2026-12-05 19:28:51,109 INFO BBC Sport                         37 items
-2026-12-05 19:28:51,343 INFO The Guardian Sport                22 items
-2026-12-05 19:28:51,396 INFO ESPN                               0 items
-2026-12-05 19:28:51,678 INFO Sky Sports                        19 items
-2026-12-05 19:28:51,972 INFO Google News – Sports (EN)         53 items
-2026-12-05 19:28:52,378 INFO Google News – 体育 (ZH)             29 items
-2026-12-05 19:28:53,256 INFO Google News – Спорт (RU)          49 items
-2026-12-05 19:28:54,476 INFO Championat                        31 items
-2026-12-05 19:28:55,359 INFO Sports.ru                         19 items
-2026-12-05 19:28:57,418 INFO Спорт-Экспресс                   505 items
-2026-12-05 19:28:58,498 INFO РИА Новости Спорт                 19 items
-2026-12-05 19:28:59,595 INFO 中国新闻网 体育                          29 items
-2026-12-05 19:29:00,025 INFO Google News – Cambodia sport       6 items
-2026-12-05 19:29:00,643 INFO Google News – Southeast Asia sport  62 items
-2026-12-05 19:29:01,211 INFO Google News – Combat promotions   82 items
-2026-12-05 19:29:01,648 INFO Google News – Boxing              60 items
-2026-12-05 19:29:01,866 INFO Google News – Kun Khmer            0 items
-2026-12-05 19:29:02,069 INFO Google News – គុនខ្មែរ (Khmer)     0 items
-2026-12-05 19:29:02,620 INFO Google News – Единоборства (RU)   87 items
-2026-12-05 19:29:03,027 INFO Google News – 格斗 (ZH)             51 items
-2026-12-05 19:29:03,182 INFO MMA Fighting                       8 items
-2026-12-05 19:29:03,444 INFO Google News – Khmer Times sport    7 items
-2026-12-05 19:29:03,812 INFO BBC Sport – Tennis                 1 items
-2026-12-05 19:29:04,331 INFO BBC Sport – Formula 1              6 items
-2026-12-05 19:29:04,733 INFO BBC Sport – Cricket                6 items
-2026-12-05 19:29:05,421 INFO BBC Sport – Boxing                 2 items
-2026-12-05 19:29:05,915 INFO BBC Sport – Athletics              1 items
-2026-12-05 19:29:06,107 INFO The Guardian – Tennis              2 items
-2026-12-05 19:29:06,300 INFO The Guardian – Formula 1           3 items
-2026-12-05 19:29:06,489 INFO The Guardian – Cricket             4 items
-2026-12-05 19:29:06,656 INFO Sherdog                            4 items
-2026-12-05 19:29:07,596 INFO Sky Sports – Football             18 items
-2026-12-05 19:29:10,352 INFO Чемпионат – Теннис                29 items
-2026-12-05 19:29:11,287 INFO Чемпионат – Хоккей                29 items
-2026-12-05 19:29:11,339 INFO MMA Fighting – latest              8 items
-2026-12-05 19:29:12,362 INFO BBC Sport – Football              33 items
-2026-12-05 19:29:12,485 INFO The Guardian – Football           22 items
-2026-12-05 19:29:12,919 INFO Yahoo Sports – Soccer             49 items
-2026-12-05 19:29:13,552 INFO Yahoo Sports – MMA                32 items
-2026-12-05 19:29:13,899 INFO Yahoo Sports – Tennis             49 items
-2026-12-05 19:29:14,274 INFO Yahoo Sports – NBA                48 items
-2026-12-05 19:29:14,609 INFO The Independent – Sport           21 items
-2026-12-05 19:29:15,257 INFO Google News – Football            90 items
-2026-12-05 19:29:15,751 INFO Google News – 足球 (ZH)             94 items
-2026-12-05 19:29:16,283 INFO Google News – Футбол (RU)         92 items
-2026-12-05 19:29:16,832 INFO Google News – Tennis              77 items
-2026-12-05 19:29:17,432 INFO Google News – Basketball          93 items
-2026-12-05 19:29:18,018 INFO Google News – Motorsport          99 items
-2026-12-05 19:29:18,564 INFO Google News – Badminton, athletics, table tennis  60 items
-2026-12-05 19:29:19,134 INFO Google News – Cricket             89 items
-2026-12-05 19:29:19,635 INFO Google News – 网球与篮球 (ZH)         100 items
-2026-12-05 19:29:20,107 INFO Google News – 羽毛球与乒乓 (ZH)         67 items
-2026-12-05 19:29:20,736 INFO Google News – Теннис и баскетбол (RU)  96 items
-2026-12-05 19:29:21,401 INFO Google News – Формула-1 и биатлон (RU)  92 items
-2026-12-05 19:29:21,635 INFO Google News – AKP sport            0 items
-2026-12-05 19:29:21,850 INFO Google News – Cambodianess sport   0 items
-2026-12-05 19:29:22,125 INFO Google News – Cambodian Premier League   1 items
-2026-12-05 19:29:22,369 INFO Google News – Phnom Penh Post sport   0 items
-2026-12-05 19:29:24,523 INFO DAP News (Khmer)                   1 items
-2026-12-05 19:29:26,916 INFO Kampuchea Thmey (Khmer)            2 items
-2026-12-05 19:29:28,850 WARNING Feed unreadable KBN News (Khmer): <urlopen error [Errno 104] Connection reset by peer>
-2026-12-05 19:29:57,248 INFO ASEAN Football Federation          5 items
-2026-12-05 19:29:57,555 INFO Google News – AFC ASEAN            3 items
-2026-12-05 19:29:58,047 INFO Google News – ESPN ASEAN football   3 items
-2026-12-05 19:29:58,209 INFO Malay Mail – Sports               11 items
-2026-12-05 19:29:59,171 INFO Inquirer Sports                   35 items
-2026-12-05 19:30:00,115 INFO Tiebreaker Times                  10 items
-2026-12-05 19:30:01,850 INFO VnExpress – Sports                 3 items
-2026-12-05 19:30:04,799 INFO Bangkok Post – Sports              5 items
-2026-12-05 19:30:05,375 INFO The Straits Times – Sport         50 items
-2026-12-05 19:30:08,587 INFO Candidate stories after clustering: 2144
-2026-12-05 19:30:08,728 INFO Skipped (match still in progress, live update): UFC Saudi Arabia live results, highlights, play-by-play | Adesanya vs. Kopylov
-2026-12-05 19:30:08,736 INFO Skipped (match still in progress, live update): England see off Ukraine to book spot at 2027 World Cup
-2026-12-05 19:30:08,776 INFO Skipped (pre-match piece, no previews): «Барселона» — «Сельта»: стартовые составы команд на матч 15-го тура Ла Лиги
-2026-12-05 19:30:08,785 INFO Skipped (pre-match piece, no previews): «Ахмат» — «Локомотив»: стартовые составы на матч РПЛ
-2026-12-05 19:30:08,826 INFO Skipped (match still in progress, live update): Man United v Coventry LIVE: Pochettino ends long wait for win after fans block team bus to delay start on crazy day
-2026-12-05 19:30:08,830 INFO Skipped (we already have this story): Supercomputer Predicts Man Utd Final Premier League Standings After Big Coventry Win
-2026-12-05 19:30:08,848 INFO Skipped (pre-match piece, no previews): Confirmed: Barcelona starting lineup to face Celta Vigo | La Liga MD 15
-2026-12-05 19:30:08,848 INFO Skipped (pre-match piece, no previews): The starting lineups are in ahead of Manchester City taking on a quality Brentford side
-2026-12-05 19:30:08,849 INFO Skipped (pre-match piece, no previews): Serie A official line-ups: Napoli vs. Lecce
-2026-12-05 19:30:08,857 INFO Skipped (match still in progress, live update): Abdul Hussein Post-Fight Press Conference | UFC Saudi Arabia
-2026-12-05 19:30:08,869 INFO Skipped (match still in progress, live update): Nottingham Forest v Brighton & Hove Albion
-2026-12-05 19:30:08,870 INFO Skipped (we already have this story): Premier League table for 2026-27 season: Latest standings
-2026-12-05 19:30:08,895 INFO Skipped (match still in progress, live update): Man United vs Coventry LIVE: Premier League score, updates and commentary
-2026-12-05 19:30:08,913 INFO Skipped (pre-match piece, no previews): «Акрон» — «Оренбург»: составы команд на матч РПЛ
-2026-12-05 19:30:08,937 INFO Skipped (same match as our story 2026-12-05-news-d66d0f, nothing new): [乒乓球]国际乒联混合团体世界杯半决赛：中国VS德国
-2026-12-05 19:30:09,005 INFO Skipped (pre-match piece, no previews): 乒乓球混合团体世界杯日本队半决赛前轻松备战_综合体育新闻
-2026-12-05 19:30:09,074 INFO Skipped (pre-match piece, no previews): 周六023 英超第14轮布伦特福德迎战曼城首发公布_足球新闻
-2026-12-05 19:30:09,087 INFO Skipped (pre-match piece, no previews): Confirmed Line-Ups: Brentford vs Manchester City (Premier League)
-2026-12-05 19:30:09,124 INFO Skipped (pre-match piece, no previews): 佩德罗缺阵 蓝军红军首发预测出炉_足球新闻
-2026-12-05 19:30:09,189 INFO Skipped (pre-match piece, no previews): Predicting the 2027 Premier League Darts lineup ahead of the 2027 PDC Darts World Championship
-2026-12-05 19:30:09,213 INFO Skipped (match still in progress, live update): Kyle Whittingham Michigan hot seat news: Live updates as school leadership mulls future of embattled coach
-2026-12-05 19:30:09,242 INFO Skipped (pre-match piece, no previews): Darío Osorio Makes First Premier League Start For Crystal Palace - Lineups Announced
-2026-12-05 19:30:09,257 INFO Skipped (pre-match piece, no previews): 乌迪内主席佩多内赛前探望球队鼓舞德比士气_篮球新闻
-2026-12-05 19:30:09,272 INFO Skipped (pre-match piece, no previews): Is The Manchester United vs. Coventry City Premier League Match Rescheduled for a Later Kickoff Time?
-2026-12-05 19:30:09,282 INFO Skipped (pre-match piece, no previews): Selangor – DPMM Brunei – live · stream · lineups | Malaysia Super League | All Football
-2026-12-05 19:30:09,347 INFO Skipped (pre-match piece, no previews): Confirmed 2. Bundesliga lineups: 1. FC Nürnberg vs. VfL Bochum
-2026-12-05 19:30:09,425 INFO Skipped (match still in progress, live update): UFC Fight Night results, live updates as Israel Adesanya, Roman Kopylov headline fight card in Saudi Arabia
-2026-12-05 19:30:09,479 INFO Skipped (match still in progress, live update): «Ахмат» и «Локомотив» сыграли вничью, Келиано был удален на 80-й минуте
-2026-12-05 19:30:09,494 INFO Skipped (match still in progress, live update): Semenyo returns to Man City XI as Thiago starts for Brentford LIVE!
-2026-12-05 19:30:09,509 INFO Skipped (pre-match piece, no previews): UFC Saudi Arabia Preview Show: Can Israel Adesanya stop the slide against a short-notice Roman Kopylov?
-2026-12-05 19:30:09,577 INFO Skipped (pre-match piece, no previews): ‘There’s no way we could have predicted this’ – Russell hails Mercedes for Abu Dhabi turnaround after P3 in Qualifying
-2026-12-05 19:30:09,691 INFO Skipped (pre-match piece, no previews): Yas Marina F1 qualifying, full Abu Dhabi Grand Prix starting lineup
-2026-12-05 19:30:09,706 INFO Skipped (match still in progress, live update): LIVE: F1 Abu Dhabi GP updates - Isack Hadjar fastest again in Q2 | Live text
-2026-12-05 19:30:09,706 INFO Skipped (pre-match piece, no previews): 格洛夫斯等人预测泰森-富里Vs约书亚
-2026-12-05 19:30:09,724 INFO Skipped (match still in progress, live update): «Вильярреал» обыграл «Реал Сосьедад» в матче Ла Лиги, Захарян вышел на поле на 62-й минуте
-2026-12-05 19:30:09,756 INFO Skipped (pre-match piece, no previews): «Фортуна Ситтард» – «Зволле»: стартовые составы команд на матч Эредивизи Нидерландов, 5 декабря 2026 года
-2026-12-05 19:30:09,757 INFO Skipped (pre-match piece, no previews): «Брентфорд» – «Манчестер Сити»: стартовые составы команд на матч Премьер-лиги Англии (АПЛ), 5 декабря 2026 ...
-2026-12-05 19:30:09,764 INFO Skipped (pre-match piece, no previews): 周六023 英超布伦特福德vs曼城官方首发：两队11人阵容与上轮变阵对比
-2026-12-05 19:30:09,896 INFO Skipped (match still in progress, live update): «Ахмат» — «Локомотив»: Фассон вывел гостей вперед на 9-й минуте
-2026-12-05 19:30:09,965 INFO Skipped (pre-match piece, no previews): Mavericks vs Spurs Preview and Injury Report Update: Respecting the Cup starts here
-2026-12-05 19:30:10,024 INFO Skipped (pre-match piece, no previews): Siem Reap United vs Battambang live score, H2H and lineups
-2026-12-05 19:30:10,070 INFO Skipped (pre-match piece, no previews): 英超官网公布曼联vs考文垂首发，曼联社媒暂未公布
-2026-12-05 19:30:10,080 INFO Skipped (pre-match piece, no previews): 天空体育预测英超第14轮 曼联2-1考文垂热刺2-1阿森纳
-2026-12-05 19:30:10,120 INFO Skipped (pre-match piece, no previews): Premier League team news: predicted lineups for the weekend action
-2026-12-05 19:30:10,282 INFO Skipped (we already have this story): Alex Eala among 20 highest-paid female athletes of 2026–report
-2026-12-05 19:30:10,304 INFO Skipped (pre-match piece, no previews): 张伟丽揭秘UFC赛前脱水减重过程
-2026-12-05 19:30:10,397 INFO Skipped (pre-match piece, no previews): «Динамо» встретится с «Самарой», «Автодор» примет «Зенит». Превью 5 декабря
-2026-12-05 19:30:10,403 INFO Skipped (pre-match piece, no previews): 沃尔卡诺夫斯基放话手握绝招！赛前积极备战UFC卫冕战
-2026-12-05 19:30:10,405 INFO Skipped (we already have this story): Единая лига: расписание матчей 5 декабря
-2026-12-05 19:30:10,507 INFO Skipped (pre-match piece, no previews): “Looks like A Police Lineup”; “I’m Crying” – Fans React Hilariously To Jessica Pegula, Frances Tiafoe & Co.’s Press Conference At World Team Tennis
-2026-12-05 19:30:10,508 INFO Skipped (pre-match piece, no previews): 奥利维拉赛前接受牙科处理 UFC335照常出战_综合体育新闻
-2026-12-05 19:30:10,539 INFO Skipped (we already have this story): Where Alex Eala ranks among the highest paid female athletes of 2026 with Coco Gauff taking top spot
-2026-12-05 19:30:10,655 INFO Skipped (pre-match piece, no previews): 奥利维拉UFC 335赛前紧急牙科手术_综合体育新闻
-2026-12-05 19:30:10,780 INFO Skipped (pre-match piece, no previews): Махачкалинское «Динамо» — «Крылья Советов»: стартовые составы
-2026-12-05 19:30:10,882 INFO Skipped (pre-match piece, no previews): Kosgei and Cheptegei lead Shanghai Marathon fields | PREVIEWS
-2026-12-05 19:30:10,916 INFO Skipped (pre-match piece, no previews): Line-ups Persijap Jepara vs Persita: team news and injuries | Indonesia Liga 1
-2026-12-05 19:30:10,931 INFO Skipped (same event as a stronger story): Man United-Coventry match in Premier League delayed after chaotic training-ground protest by fans
-2026-12-05 19:30:10,932 INFO Skipped (same event as a stronger story): Isack Hadjar dominates to claim maiden F1 pole position at Abu Dhabi GP
-2026-12-05 19:30:10,932 INFO Skipped (same event as a stronger story): Manchester United’s Premier League match against Coventry delayed by protest
-2026-12-05 19:30:10,933 INFO Skipped (politics): Кремлева переизбрали президентом Международной ассоциации бокса
-2026-12-05 19:30:10,940 INFO Skipped (same event as a stronger story): Brentford v Manchester City: Premier League – live
-2026-12-05 19:30:10,941 INFO Skipped (same event as a stronger story): Chelsea make Liverpool pay after Barcola sees red in dominant victory
-2026-12-05 19:30:10,941 INFO Skipped (same event as a stronger story): UFC Saudi Arabia video: Mairon Santos annihilates super prospect Akbar Abdullaev with head kick knoc
-2026-12-05 19:30:10,942 INFO Confirmed by 2+ outlets: 17 of 25 candidates (0 searches)
-2026-12-05 19:30:11,499 INFO Gemini models available: 26 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
-2026-12-05 19:30:27,110 INFO Skipped before writing (fails the value test: Major Premier League story already covered in full by major outlets with no regional angle): Manchester United end wait for Premier League win after fan protest delays kick-off
-2026-12-05 19:30:27,110 INFO Skipped before writing (fails the value test: Widely covered international combat sports news lacking a Southeast Asian angle or unique context): Bare-knuckle boxer Janusz Magdon dies after collapsing during fight - The Athletic
-2026-12-05 19:30:27,110 INFO Skipped before writing (fails the value test: Standard Formula 1 news already widely reported in English without regional relevance): Isack Hadjar Gets His First F1 Pole in 2026 Season Finale
-2026-12-05 19:30:27,110 INFO Picked [global tennis 6.5 · 5 outlets] Рублев победил Медведева и выиграл турнир WOW Cup
-2026-12-05 19:30:27,110 INFO Writing news (EN) ...
-2026-12-05 19:31:09,779 INFO Adapting to zh ...
-2026-12-05 19:31:37,043 INFO Feature: 2 already written this week: none today
-2026-12-05 19:31:37,082 INFO Looking up photos for 2026-12-06-news-377ef8: ['Andrey Rublev', 'Daniil Medvedev', 'Anna Kalinskaya', 'Anastasia Potapova']
-2026-12-05 19:31:37,428 INFO Photo check Andrey_Rublev_(2023_US_Open)_02_(cropped).jpg (Wikimedia Commons, 1527x2040): OK, licence 'CC BY-SA 4.0'
-2026-12-05 19:31:37,428 INFO Photo for 'Andrey Rublev': Andrey_Rublev_(2023_US_Open)_02_(cropped).jpg (Hameltion, CC BY-SA 4.0)
-2026-12-05 19:31:37,699 INFO Photo check Danill_Medvedev_Miami_2019_(cropped).jpg (Wikimedia Commons, 3206x4281): OK, licence 'CC BY-SA 4.0'
-2026-12-05 19:31:37,699 INFO Photo for 'Daniil Medvedev': Danill_Medvedev_Miami_2019_(cropped).jpg (LacosteWiki, CC BY-SA 4.0)
-2026-12-05 19:31:37,977 INFO Photo check Anna_Kalinskaya_(2025_DC_Open)_01_(cropped).jpg (Wikimedia Commons, 1831x2479): OK, licence 'CC BY-SA 4.0'
-2026-12-05 19:31:37,977 INFO Photo for 'Anna Kalinskaya': Anna_Kalinskaya_(2025_DC_Open)_01_(cropped).jpg (Hameltion, CC BY-SA 4.0)
-2026-12-05 19:31:45,442 INFO Replaced 10 Google News links with the outlets' own links
-2026-12-05 19:31:52,369 INFO Photo check 2026-12-06-news-377ef8 #1 'Andrey Rublev': OK
-2026-12-05 19:31:58,598 INFO Photo check 2026-12-06-news-377ef8 #2 'Daniil Medvedev': OK
-2026-12-05 19:32:04,973 INFO Photo check 2026-12-06-news-377ef8 #3 'Anna Kalinskaya': OK
-2026-12-05 19:32:05,044 INFO Drafts for review: 1 of 1 (others auto-rejected by the standards check)
-2026-12-05 19:32:05,146 INFO Wrote 1 new articles for 2026-12-06
-2026-12-05 19:32:05,209 INFO Exported 1 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-06
-2026-12-05 19:32:05,946 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
-2026-12-05 19:32:06,049 INFO Stories kept out of Google: 45
-2026-12-05 19:32:08,414 INFO Website built: 136 published stories, 445 pages
-2026-12-05 19:32:08,417 INFO Gemini today (2026-12-05, Pacific): gemini-3.7-flash 0 ok / 2 failed; gemini-3.8-flash 38 ok / 2 failed (53,601 in / 70,165 out tokens); gemini-flash-latest 0 ok / 2 failed; gemini-omni-flash-preview 0 ok / 2 failed · estimated cost if billed: US$0.303
+2026-12-06 08:37:42,198 INFO AI drafts allowed this run: 6 (limit 6 per Google billing day, which starts 15:00 Cambodia time)
+2026-12-06 08:37:42,444 INFO BBC Sport                         56 items
+2026-12-06 08:37:42,572 INFO The Guardian Sport                23 items
+2026-12-06 08:37:42,595 INFO ESPN                               0 items
+2026-12-06 08:37:42,707 INFO Sky Sports                        18 items
+2026-12-06 08:37:42,996 INFO Google News – Sports (EN)         51 items
+2026-12-06 08:37:43,491 INFO Google News – 体育 (ZH)             33 items
+2026-12-06 08:37:44,234 INFO Google News – Спорт (RU)          35 items
+2026-12-06 08:37:45,086 INFO Championat                        26 items
+2026-12-06 08:37:46,150 INFO Sports.ru                         19 items
+2026-12-06 08:37:47,731 INFO Спорт-Экспресс                   384 items
+2026-12-06 08:37:48,500 INFO РИА Новости Спорт                 20 items
+2026-12-06 08:37:49,501 INFO 中国新闻网 体育                          30 items
+2026-12-06 08:37:49,889 INFO Google News – Cambodia sport       8 items
+2026-12-06 08:37:50,435 INFO Google News – Southeast Asia sport  63 items
+2026-12-06 08:37:50,998 INFO Google News – Combat promotions   94 items
+2026-12-06 08:37:51,400 INFO Google News – Boxing              50 items
+2026-12-06 08:37:51,639 INFO Google News – Kun Khmer            0 items
+2026-12-06 08:37:51,815 INFO Google News – គុនខ្មែរ (Khmer)     0 items
+2026-12-06 08:37:52,393 INFO Google News – Единоборства (RU)   97 items
+2026-12-06 08:37:52,842 INFO Google News – 格斗 (ZH)             67 items
+2026-12-06 08:37:52,993 INFO MMA Fighting                      10 items
+2026-12-06 08:37:53,240 INFO Google News – Khmer Times sport   11 items
+2026-12-06 08:37:53,403 INFO BBC Sport – Tennis                 0 items
+2026-12-06 08:37:53,668 INFO BBC Sport – Formula 1              4 items
+2026-12-06 08:37:53,848 INFO BBC Sport – Cricket                3 items
+2026-12-06 08:37:54,008 INFO BBC Sport – Boxing                 4 items
+2026-12-06 08:37:54,152 INFO BBC Sport – Athletics              0 items
+2026-12-06 08:37:54,302 INFO The Guardian – Tennis              1 items
+2026-12-06 08:37:54,445 INFO The Guardian – Formula 1           2 items
+2026-12-06 08:37:54,586 INFO The Guardian – Cricket             2 items
+2026-12-06 08:37:54,693 INFO Sherdog                            4 items
+2026-12-06 08:37:54,749 INFO Sky Sports – Football             18 items
+2026-12-06 08:37:55,594 INFO Чемпионат – Теннис                30 items
+2026-12-06 08:37:56,434 INFO Чемпионат – Хоккей                26 items
+2026-12-06 08:37:56,497 INFO MMA Fighting – latest             10 items
+2026-12-06 08:37:56,689 INFO BBC Sport – Football              50 items
+2026-12-06 08:37:56,864 INFO The Guardian – Football           20 items
+2026-12-06 08:37:57,331 INFO Yahoo Sports – Soccer             50 items
+2026-12-06 08:37:57,690 INFO Yahoo Sports – MMA                41 items
+2026-12-06 08:37:58,019 INFO Yahoo Sports – Tennis             41 items
+2026-12-06 08:37:58,336 INFO Yahoo Sports – NBA                45 items
+2026-12-06 08:37:58,623 INFO The Independent – Sport           26 items
+2026-12-06 08:37:59,202 INFO Google News – Football            85 items
+2026-12-06 08:37:59,690 INFO Google News – 足球 (ZH)             83 items
+2026-12-06 08:38:00,195 INFO Google News – Футбол (RU)         83 items
+2026-12-06 08:38:00,706 INFO Google News – Tennis              78 items
+2026-12-06 08:38:01,225 INFO Google News – Basketball          96 items
+2026-12-06 08:38:01,770 INFO Google News – Motorsport          87 items
+2026-12-06 08:38:02,237 INFO Google News – Badminton, athletics, table tennis  56 items
+2026-12-06 08:38:02,761 INFO Google News – Cricket             97 items
+2026-12-06 08:38:03,223 INFO Google News – 网球与篮球 (ZH)          85 items
+2026-12-06 08:38:03,715 INFO Google News – 羽毛球与乒乓 (ZH)         70 items
+2026-12-06 08:38:04,317 INFO Google News – Теннис и баскетбол (RU)  95 items
+2026-12-06 08:38:04,825 INFO Google News – Формула-1 и биатлон (RU)  86 items
+2026-12-06 08:38:05,025 INFO Google News – AKP sport            0 items
+2026-12-06 08:38:05,191 INFO Google News – Cambodianess sport   0 items
+2026-12-06 08:38:05,409 INFO Google News – Cambodian Premier League   5 items
+2026-12-06 08:38:05,618 INFO Google News – Phnom Penh Post sport   0 items
+2026-12-06 08:38:08,091 INFO DAP News (Khmer)                   0 items
+2026-12-06 08:38:10,479 INFO Kampuchea Thmey (Khmer)            0 items
+2026-12-06 08:38:12,445 INFO KBN News (Khmer)                   0 items
+2026-12-06 08:39:11,704 INFO ASEAN Football Federation          5 items
+2026-12-06 08:39:11,995 INFO Google News – AFC ASEAN            2 items
+2026-12-06 08:39:12,394 INFO Google News – ESPN ASEAN football   3 items
+2026-12-06 08:39:12,882 INFO Malay Mail – Sports               12 items
+2026-12-06 08:39:13,717 INFO Inquirer Sports                   32 items
+2026-12-06 08:39:14,350 INFO Tiebreaker Times                  10 items
+2026-12-06 08:39:16,397 INFO VnExpress – Sports                 3 items
+2026-12-06 08:39:18,738 INFO Bangkok Post – Sports              4 items
+2026-12-06 08:39:19,019 INFO The Straits Times – Sport         50 items
+2026-12-06 08:39:23,454 INFO Candidate stories after clustering: 1974
+2026-12-06 08:39:23,605 INFO Skipped (match still in progress, live update): Israel Adesanya reveals the injury he suffered in Roman Kopylov fight, thanks corner at UFC Saudi Arabia
+2026-12-06 08:39:23,710 INFO Skipped (match still in progress, live update): Ian Garry Shines on Short Notice to Hand Yaroslav Amosov Second Career Loss at UFC Saudi Arabia
+2026-12-06 08:39:23,768 INFO Skipped (we already have this story): Рублев обыграл Медведева на турнире WOW Cup в Москве
+2026-12-06 08:39:23,914 INFO Skipped (we already have this story): Premier League table for 2026-27 season: Latest standings
+2026-12-06 08:39:23,970 INFO Skipped (pre-match piece, no previews): Match Report & Player Ratings: Brentford 1-1 Manchester City (Premier League)
+2026-12-06 08:39:23,985 INFO Skipped (same match as our story 2026-12-03-news-d09b65, nothing new): Brentford hit back again as Man City miss chance to cut Arsenal's lead to one point
+2026-12-06 08:39:24,093 INFO Skipped (we already have this story): ITTF Mixed Team World Cup 2026
+2026-12-06 08:39:24,100 INFO Skipped (pre-match piece, no previews): «Ахмат» — «Локомотив»: стартовые составы на матч РПЛ
+2026-12-06 08:39:24,290 INFO Skipped (pre-match piece, no previews): 曼联3-1胜考文垂终结英超不胜，赛前抗议致比赛推迟95分钟_足球新闻
+2026-12-06 08:39:24,422 INFO Skipped (same match as our story 2026-12-05-news-d66d0f, nothing new): [乒乓球]国际乒联混合团体世界杯半决赛：中国VS德国 集锦
+2026-12-06 08:39:24,513 INFO Skipped (pre-match piece, no previews): Houston Rockets vs. Phoenix Suns game preview
+2026-12-06 08:39:24,906 INFO Skipped (pre-match piece, no previews): Serie A official line-ups: Napoli vs. Lecce
+2026-12-06 08:39:24,984 INFO Skipped (pre-match piece, no previews): 知名教练预测杜布瓦可以KO卡巴耶尔
+2026-12-06 08:39:25,041 INFO Skipped (pre-match piece, no previews): 帕克、杜布瓦等人预测泰森-富里Vs约书亚
+2026-12-06 08:39:25,102 INFO Skipped (pre-match piece, no previews): Predicting the 2027 Premier League Darts lineup ahead of the 2027 PDC Darts World Championship
+2026-12-06 08:39:25,309 INFO Skipped (pre-match piece, no previews): Darío Osorio Makes First Premier League Start For Crystal Palace - Lineups Announced
+2026-12-06 08:39:25,372 INFO Skipped (pre-match piece, no previews): Эберг, Киркейде и Симон на заключительных этапах: составы женской эстафеты в Хохфильцене
+2026-12-06 08:39:25,408 INFO Skipped (pre-match piece, no previews): «Зенит» и «Балтика» назвали стартовые составы на матч 17‑го тура РПЛ
+2026-12-06 08:39:25,441 INFO Skipped (pre-match piece, no previews): Selangor – DPMM Brunei – live · stream · lineups | Malaysia Super League | All Football
+2026-12-06 08:39:25,485 INFO Skipped (pre-match piece, no previews): Arsenal XI vs Tottenham – Predicted lineup and team news
+2026-12-06 08:39:25,717 INFO Skipped (pre-match piece, no previews): «Акрон» — «Оренбург»: составы команд на матч РПЛ
+2026-12-06 08:39:25,942 INFO Skipped (we already have this story): Watch Shanghai Shenhua vs Svay Rieng
+2026-12-06 08:39:25,988 INFO Skipped (pre-match piece, no previews): ‘There’s no way we could have predicted this’ – Russell hails Mercedes for Abu Dhabi turnaround after P3 in Qualifying
+2026-12-06 08:39:26,119 INFO Skipped (pre-match piece, no previews): Stephen Curry reportedly expected to return to Warriors lineup on Monday, will travel with team to New Orleans
+2026-12-06 08:39:26,276 INFO Skipped (match still in progress, live update): «Ахмат» и «Локомотив» сыграли вничью, Келиано был удален на 80-й минуте
+2026-12-06 08:39:26,457 INFO Skipped (match still in progress, live update): «Ахмат» — «Локомотив»: Фассон вывел гостей вперед на 9-й минуте
+2026-12-06 08:39:26,484 INFO Skipped (pre-match piece, no previews): Line-ups Persija vs Bali United: team news and injuries | Indonesia Liga 1
+2026-12-06 08:39:26,589 INFO Skipped (pre-match piece, no previews): Siem Reap United vs Battambang live score, H2H and lineups
+2026-12-06 08:39:26,918 INFO Skipped (we already have this story): Единая лига: результаты матчей 5 декабря
+2026-12-06 08:39:26,961 INFO Skipped (pre-match piece, no previews): 奥利维拉UFC 335赛前紧急牙科手术_综合体育新闻
+2026-12-06 08:39:27,010 INFO Skipped (same event as a stronger story): Tatum and Pritchard lead Celtics past Pistons in NBA Cup quarterfinal,
+2026-12-06 08:39:27,295 INFO Google News search                13 items
+2026-12-06 08:39:27,296 INFO Skipped (only 1 outlet): 'We've grafted for two years, we deserve this' - McCabe
+2026-12-06 08:39:27,296 INFO Skipped (same event as a stronger story): Boston Celtics rally to knock Detroit Pistons out of NBA Cup
+2026-12-06 08:39:27,522 INFO Google News search                 1 items
+2026-12-06 08:39:27,522 INFO Skipped (only 1 outlet): Lionesses face fresh cycle challenge of blending old and new in time for World Cup | Suzanne Wrack
+2026-12-06 08:39:27,522 INFO Skipped (same event as a stronger story): UFC Saudi Arabia post-fight show: Reaction to Israel Adesanya’s fifth straight loss, Ian Machado Gar
+2026-12-06 08:39:27,523 INFO Confirmed by 2+ outlets: 20 of 25 candidates (2 searches)
+2026-12-06 08:39:28,241 INFO Gemini models available: 26 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
+2026-12-06 08:39:46,820 INFO Skipped before writing (fails the value test: Major NBA recap already covered in full by mainstream outlets with no SEA angle): Celtics take down Pistons to advance to NBA Cup semifinals
+2026-12-06 08:39:46,820 INFO Skipped before writing (fails the value test: Standard global F1 coverage already handled by major outlets with no regional angle): Can Isack Hadjar Keep the Abu Dhabi GP Pole-to-Victory Record Going To Claim His Maiden F1 Win?
+2026-12-06 08:39:46,820 INFO Skipped before writing (fails the value test: Widely covered global sports news with no Southeast Asian connection or unique context): Bare-knuckle boxer Janusz Magdon dies after collapsing during fight
+2026-12-06 08:39:46,820 INFO Picked [china football 11.8 · 7 outlets] 中国足协：安东尼奥·普切出任U21国足主教练
+2026-12-06 08:39:46,820 INFO Writing news (EN) ...
+2026-12-06 08:40:30,453 INFO Adapting to zh ...
+2026-12-06 08:40:53,111 INFO Feature: 2 already written this week: none today
+2026-12-06 08:40:53,157 INFO Looking up photos for 2026-12-06-news-9f9e6d: ['Antonio Puche', 'Chinese Football Association', 'China national under-23 football team']
+2026-12-06 08:40:54,142 WARNING No free-licence photo for 'China national under-23 football team' (Flag_of_the_People's_Republic_of_China.svg)
+2026-12-06 08:41:01,686 INFO Replaced 7 Google News links with the outlets' own links
+2026-12-06 08:41:01,803 INFO Drafts for review: 1 of 1 (others auto-rejected by the standards check)
+2026-12-06 08:41:01,949 INFO Wrote 1 new articles for 2026-12-06
+2026-12-06 08:41:02,085 INFO Exported 2 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-06
+2026-12-06 08:41:02,783 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
+2026-12-06 08:41:02,870 INFO Stories kept out of Google: 46
+2026-12-06 08:41:03,481 INFO IndexNow: 1 page(s) submitted (HTTP 200)
+2026-12-06 08:41:07,559 INFO Website built: 136 published stories, 445 pages
+2026-12-06 08:41:07,562 INFO Gemini today (2026-12-06, Pacific): gemini-3.8-flash 4 ok / 0 failed (5,831 in / 8,634 out tokens) · estimated cost if billed: US$0.037

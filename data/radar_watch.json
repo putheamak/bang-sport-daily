@@ -1972,5 +1972,96 @@
         "combat_rank": null
       }
     ]
+  },
+  {
+    "run_at": "2026-12-06T08:41:01+00:00",
+    "radar_updated": "2026-12-06T05:43:49+00:00",
+    "top": [
+      {
+        "key": "e21955cbba",
+        "title": "Lewis Hamilton hails Isack Hadjar over Red Bull driver's maiden F1 pole position at Abu Dhabi Grand Prix",
+        "lang": "en",
+        "sport": "motorsport",
+        "outlets": 36,
+        "heat": 77.47
+      },
+      {
+        "key": "8b3b1097b7",
+        "title": "Man United-Coventry match in Premier League delayed after chaotic training-ground protest by fans",
+        "lang": "en",
+        "sport": "football",
+        "outlets": 28,
+        "heat": 66.04
+      },
+      {
+        "key": "12667061f7",
+        "title": "NBA Cup: Celtics get back at Pistons to reach semifinals",
+        "lang": "en",
+        "sport": "basketball",
+        "outlets": 24,
+        "heat": 55.81
+      },
+      {
+        "key": "2c75e22f93",
+        "title": "北京短池游泳世锦赛：张雨霏获女子100米蝶泳铜牌",
+        "lang": "zh",
+        "sport": null,
+        "outlets": 12,
+        "heat": 27.64
+      }
+    ],
+    "combat": [
+      {
+        "key": "00d5d41f68",
+        "title": "Updates To UFC Saudi Arabia",
+        "lang": "en",
+        "sport": "combat",
+        "outlets": 13,
+        "heat": 32.07
+      },
+      {
+        "key": "c927ab930e",
+        "title": "UFC Fight Night: Adesanya vs Kopylov Fight Results",
+        "lang": "en",
+        "sport": "combat",
+        "outlets": 7,
+        "heat": 18.3
+      },
+      {
+        "key": "1f078beda1",
+        "title": "Магомед Тучалов победил Иона Куцелабу на турнире UFC в Эр-Рияде",
+        "lang": "ru",
+        "sport": "combat",
+        "outlets": 7,
+        "heat": 17.81
+      },
+      {
+        "key": "fde1a83b26",
+        "title": "Bare-knuckle boxer Janusz Magdon dies after collapsing during fight",
+        "lang": "en",
+        "sport": "combat",
+        "outlets": 7,
+        "heat": 17.57
+      },
+      {
+        "key": "1451eacba1",
+        "title": "Никита Цзю победил Валенсуэлу в первом боксерском поединке в США",
+        "lang": "ru",
+        "sport": "combat",
+        "outlets": 5,
+        "heat": 13.92
+      }
+    ],
+    "picks": [
+      {
+        "id": "2026-12-06-news-9f9e6d",
+        "type": "news",
+        "headline": "Antonio Puche Appointed China U-21 Head Coach Ahead of 2028 Olympic Campaign",
+        "region": "china",
+        "sport": "Football",
+        "top_rank": null,
+        "combat_rank": null
+      }
+    ]
   }
 ]

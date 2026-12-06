@@ -1,5 +1,138 @@
 [
   {
+    "id": "2026-12-06-news-9f9e6d",
+    "slug": "antonio-puche-appointed-china-u-21-head-coach-ahead-of-2028-",
+    "date": "2026-12-06",
+    "created": "2026-12-06T15:40:52+07:00",
+    "type": "news",
+    "status": "draft",
+    "model": "gemini-3.8-flash",
+    "sport": "Football",
+    "tags": [
+      "Antonio Puche",
+      "China national under-21 football team",
+      "Chinese Football Association",
+      "AFC U23 Asian Cup",
+      "Olympic Games"
+    ],
+    "athletes": [
+      "Antonio Puche"
+    ],
+    "image_subjects": [
+      "Antonio Puche",
+      "Chinese Football Association",
+      "China national under-23 football team"
+    ],
+    "match": null,
+    "fight": null,
+    "facts_to_verify": [],
+    "sources": [
+      {
+        "title": "中国足协：安东尼奥·普切出任U21国足主教练 - 中国日报网",
+        "url": "https://cn.chinadaily.com.cn/a/202612/06/WS6b14f88de4b0e14252fcf7a2.html"
+      },
+      {
+        "title": "中国足协：安东尼奥出任中国U21男足主教练 - 新华网",
+        "url": "http://www.news.cn/sports/20261206/49f5062a4d33454b8d8cf906e30b65f0/c.html"
+      },
+      {
+        "title": "Interview: China U23 coach Puche looks beyond final defeat - Xinhua",
+        "url": "https://english.news.cn/20260125/487900b46eb34f19b161f3014d59bc35/c.html"
+      },
+      {
+        "title": "xinhuanet.com",
+        "url": "http://xinhuanet.com/sports/20261206/c7d9f1d9e03c479cbc55730fc18caaf9/c.html"
+      },
+      {
+        "title": "chinadaily.com.cn",
+        "url": "https://cn.chinadaily.com.cn/a/202612/06/WS6b14f88de4b0e14252fcf7a2.html"
+      },
+      {
+        "title": "wikipedia.org",
+        "url": "https://en.wikipedia.org/wiki/Antonio_Puche"
+      },
+      {
+        "title": "news.cn",
+        "url": "https://www.news.cn/sports/20261206/c7d9f1d9e03c479cbc55730fc18caaf9/c.html"
+      },
+      {
+        "title": "news.cn",
+        "url": "https://english.news.cn/20260125/9dc52d0924ce48d7b6fa4490f4b06183/c.html"
+      },
+      {
+        "title": "sina.cn",
+        "url": "https://sports.sina.cn/2026-12-06/detail-inkcerxu4090657.d.html?vt=4"
+      },
+      {
+        "title": "leisu.com",
+        "url": "https://www.leisu.com/news/view-808731"
+      },
+      {
+        "title": "中国日报网: 中国足协：安东尼奥·普切出任U21国足主教练",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBZazUtVk9CUTQtemhNNDZhbzAwSmMwTmZJZi1SdTNxQjFpMzhLZnpDQnU1eEplcWZMR25Za1dTNWFyd01sMkVORkF0OE9meS1Va01GR0YzcEg3amhnaFFaRV9rSm02WmdEOUJsREhnOHNEbVN2RXY0YkpzWQ?oc=5"
+      },
+      {
+        "title": "新华网: 中国足协：安东尼奥出任中国U21男足主教练",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5iRGt6U2ZQLURxX3RrejlsOUJ6LWZJNGgwVXl3bVlFWlZZODZ5SXZWNkRFanc4TW94YVdmRXBrU29KTnJQdU5uMGpLSXNNaENGMUZ4eVJPQ1pEa3U0WEVsV0xJelU1aG9ob2pSSEdYNVY2alUxWmsw?oc=5"
+      },
+      {
+        "title": "中国新闻网 体育: 安东尼奥·普切出任中国U21男足主教练",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-06/10743631.shtml"
+      },
+      {
+        "title": "央视网: [国足]安东尼奥出任U21国足主教练",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBoTGhiaXFvMzNKLXMtNDVZNFNnSjcyRFFoenBRZ0NveW9WOXg2LWxrQUFlUE1SekxEeUtqVVNnUTZOYmlCX1F5ajVhOG1jUnVmTi1nLWhYTERDaGJzZjBTLVVWR3pFcVVmLWNBZU54WDRFVWI5SEE?oc=5"
+      },
+      {
+        "title": "京报网: 安东尼奥·普切出任中国U-21国家男子足球队主教练",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5KZ25iVmhRSGJSbG9VMFZ2R1d3Y1psa0dkTzE4aXVudjV4Zld4TDBqZEJHUHh5MHhhTkkxSm9uNHJiRU95aURYZGpTeEFBMi11ajViUTJpODdqNjk1WXc?oc=5"
+      },
+      {
+        "title": "中国新闻网: 安东尼奥·普切出任中国U-21国家男子足球队主教练",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAtLVFYOTZKVktKMUlCazYtUDNONVhnSFlIcElDUFUwaWhvZDhCdjByTFJLbWUteEdRZ1VEVXMtX0t1VlpuQnR6TlJuQmZFYUtxRkdKbTVxZHRQOHJkV25yMWxwN1ZSNWg1?oc=5"
+      },
+      {
+        "title": "新京报: 安东尼奥·普切出任中国U-21国家男子足球队主教练",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8zZE9nMjZhdU5WelZlWm52djdJTXNxczk5Q3ZoeG9OWDZheTljamFJUG0wb0tac0RMSjNQZC1SQlNoV0hUWENpeXFXcmcwWHVEaUdqcHBYalkyamM1NlMyb2NjbFQ?oc=5"
+      }
+    ],
+    "published_to": [],
+    "originality": {
+      "overlap": 0.0,
+      "longest": 0,
+      "phrases": []
+    },
+    "grounded": true,
+    "en": {
+      "headline": "Antonio Puche Appointed China U-21 Head Coach Ahead of 2028 Olympic Campaign",
+      "seo_title": "Antonio Puche named China U21 head coach for 2028 Olympics",
+      "subheadline": "The Spanish tactician takes charge of the 2005 age group after guiding China to silver at the AFC U-23 Asian Cup and bronze at the Asian Games in 2026.",
+      "body_markdown": "The Chinese Football Association (CFA) officially appointed Spanish manager Antonio Puche as head coach of the China under-21 men’s national team on Sunday, Dec. 6, handing him the responsibility of steering the squad through the qualifying process for the 2028 Los Angeles Olympic Games.\n\nThe CFA confirmed that its technical committee evaluation group reviewed and approved Puche's appointment to oversee players born in 2005 and later. The decision retains the 54-year-old at the core of China's youth national setup following a 2026 campaign that produced the country's best international tournament runs in decades.\n\n## Four Age Groups, Two Historic Podiums\n\nPuche, a former forward who holds a UEFA Pro License, has built a record of ending long tournament droughts across multiple Chinese youth age brackets since 2019. In September 2019, he led China’s under-15 squad into the Asian under-16 finals for the first time in six years. In March 2023, he guided China to the quarter-finals of the AFC U-20 Asian Cup in Uzbekistan, ending a nine-year absence from that competition's knockout stage.\n\nHis results peaked during 2026 across two continental tournaments. In January, Puche coached China’s under-23 team to the final of the AFC U-23 Asian Cup in Saudi Arabia, taking a silver medal after a 4-0 loss to Japan. \"We have the future,\" Puche told Xinhua after the final, adding: \"First of all, I give the team a perfect 10\". Nine months later, in October, he guided the Chinese men's team to bronze at the Aichi-Nagoya Asian Games in Japan, ending a 28-year wait for an Asian Games football medal.\n\n## Tactical Continuity on the Path to Los Angeles\n\nPuche's teams have operated on compact defensive lines, quick counter-attacks, and set-piece efficiency. While the pragmatic style drew scrutiny from some domestic observers during tournament runs, it brought structural discipline to a national programme that has frequently rotated coaching staffs.\n\nThat continuity will face immediate demands over the next two years. Preliminary qualifiers for the 2028 Los Angeles Olympics begin in 2027, feeding into the 2028 AFC U-23 Asian Cup tournament. With Asian berths for the 16-team Olympic men's football tournament capped tightly, the CFA has opted for Puche’s tournament record to anchor China's next Olympic push.",
+      "social_post": "28 years without an Asian Games medal, and two historic podium finishes in 2026 alone. Spain's Antonio Puche has been officially appointed head coach of the China under-21 men's national team by the CFA. After claiming silver at the AFC U-23 Asian Cup and bronze in Aichi-Nagoya, the 54-year-old now takes over the 2005 generation for the 2028 Los Angeles Olympic cycle. Can Puche's disciplined structure secure China an Olympic ticket? Share your thoughts below. #ChinaFootball #AntonioPuche #AsianFootball #OlympicFootball"
+    },
+    "zh": {
+      "headline": "安东尼奥挂帅中国U21男足，全面开启2028洛杉矶奥运备战周期",
+      "seo_title": "安东尼奥出任中国U21主帅 备战2028奥运",
+      "subheadline": "率队接连斩获U23亚洲杯亚军与亚运会铜牌后，西班牙名帅正式接手2005年龄段队伍。",
+      "body_markdown": "12月6日，中国足协官方宣布，正式任命西班牙籍教练安东尼奥·普切（Antonio Puche）出任中国U-21国家男子足球队主教练。这位功勋教头将挑起大梁，率队征战2028年洛杉矶奥运会的各项预选赛事。\n\n根据中国足协官方通报，经协会技术委员会评议组综合评估，决定由安东尼奥挂帅，全面负责以2005年龄段及以后出生的球员为主体的队伍。在经历堪称数十年来最佳战绩的2026赛季后，足协选择留用这位54岁的西班牙教头，继续巩固其在中国男足青年梯队建设中的核心地位。\n\n## 历经四个年龄段，两度刷新历史站上领奖台\n\n球员时代司职前锋并持有欧足联职业级教练证书（UEFA Pro License）的安东尼奥，自2019年执教中国青少年梯队以来，多次打破各级别赛事的长期战绩荒。2019年9月，他率领中国U-15男足时隔六年重返亚少赛决赛圈；2023年3月，他又率队在乌兹别克斯坦进行的U-20亚洲杯中闯入八强，终结了中国队在该项赛事淘汰赛长达九年的缺席纪录。\n\n进入2026年，安东尼奥带队的战绩迎来了巅峰。1月，他率领中国U-23男足打入在沙特阿拉伯举行的U-23亚洲杯决赛，在0-4不敌日本队后收获一枚宝贵银牌。赛后接受新华社采访时，安东尼奥坚定地表示：“我们拥有未来。”他随后补充道：“首先，我要给全队打满分10分。”仅九个月后的10月，他又率领中国男足在日本举行的爱知·名古屋亚运会上斩获铜牌，一举终结了中国男足长达28年的亚运会奖牌荒。\n\n## 战术延续性：通往洛杉矶的关键基石\n\n紧凑严密的防线结构、坚决高效的快速反击以及高成功率的定位球战术，向来是安东尼奥球队的鲜明标志。尽管这种务实的战术风格在各大赛事期间曾引来国内部分观察人士的审视，但不可否认的是，它为长期频繁更换主帅的中国国字号体系带来了急需的战术纪律与稳定性。\n\n这一战术延续性将在接下来的两年时间里迎来大考。2028年洛杉矶奥运会男足预选赛初赛阶段将于2027年打响，球队需全力争取晋级2028年U-23亚洲杯决赛圈。在16支队伍争夺极其有限的奥运入场券背景下，中国足协最终选择倚仗安东尼奥过硬的大赛战绩，作为冲击新一届奥运征程的核心支撑。",
+      "social_post": "时隔28年再夺亚运奖牌，2026年单年两度站上洲际大赛领奖台！中国足协官宣：西班牙名帅安东尼奥·普切出任中国U-21男足主教练。在相继率队斩获U-23亚洲杯银牌和爱知·名古屋亚运会铜牌后，这位54岁的战术大师正式挂帅2005年龄段，全面进军2028洛杉矶奥运周期。安东尼奥打造的钢铁纪律，能否带中国男足叩开洛杉矶奥运会的大门？来评论区聊聊你的看法！#中国男足 #国足U21 #安东尼奥 #洛杉矶奥运会 #亚洲足球"
+    },
+    "region": "china",
+    "images": [],
+    "standards": [
+      {
+        "level": "BLOCK",
+        "area": "photos",
+        "msg": "Only 0 picture(s). Rule: at least 2 relevant pictures (people in the story, venue, match card). Add free photos in photos.yaml, or use publish-anyway if no free photo exists"
+      },
+      {
+        "level": "INFO",
+        "area": "facts",
+        "msg": "Strong claim 'for the first time': confirm it in a source before publishing"
+      }
+    ]
+  },
+  {
     "id": "2026-12-06-news-377ef8",
     "slug": "andrey-rublev-outlasts-daniil-medvedev-to-claim-moscow-wow-c",
     "date": "2026-12-06",

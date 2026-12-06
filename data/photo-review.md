@@ -4,6 +4,13 @@ Drafts and stories published in the last 3 days. **🔴 wrong: 1 · 🟠 to look
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
+## 📝 DRAFT · Antonio Puche Appointed China U-21 Head Coach Ahead of 2028 Olympic Campaign
+`2026-12-06-news-9f9e6d` · 2026-12-06
+
+_No photos._
+
+---
+
 ## 📝 DRAFT · Andrey Rublev Outlasts Daniil Medvedev to Claim Moscow WOW Cup Title
 `2026-12-06-news-377ef8` · 2026-12-06
 
