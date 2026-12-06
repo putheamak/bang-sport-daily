@@ -24,6 +24,21 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 
 ---
 
+## 📝 DRAFT · Pot 4, With a Path: What Friday's World Cup Draw Could Mean for the Philippines
+`2026-12-06-news-3755be` · 2026-12-06
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/MAM_-_Museu_de_Arte_Moderna_do_Rio_de_Janeiro_02.jpg/1280px-MAM_-_Museu_de_Arte_Moderna_do_Rio_de_Janeiro_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**1. 🟢 OK** · cover<br>Caption: **Rio de Janeiro's Museum of Modern Art, venue of Friday's Women's World Cup draw**<br>2013 · CC BY-SA 3.0 · [source](https://commons.wikimedia.org/wiki/File:MAM_-_Museu_de_Arte_Moderna_do_Rio_de_Janeiro_02.jpg)<br>AI sees: _Museum of Modern Art (MAM) in Rio de Janeiro_
+<br clear="left">
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Maracana_2022.jpg/1280px-Maracana_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**2. 🟢 OK**<br>Caption: **The Maracanã in Rio de Janeiro, one of the venues for the 2027 Women's World Cup**<br>2022 · CC BY-SA 3.0 de · [source](https://commons.wikimedia.org/wiki/File:Maracana_2022.jpg)<br>AI sees: _aerial view of the Maracanã Stadium in Rio de Janeiro_
+<br clear="left">
+
+---
+
 ## 📝 DRAFT · Lorn Panha's K-1 Shot Leads a Big International Window for Kun Khmer
 `2026-12-01-news-2c3558` · 2026-12-01
 

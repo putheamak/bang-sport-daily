@@ -1,9 +1,16 @@
-2026-12-06 15:22:15,163 INFO Updating story 2026-12-05-news-6976a2 from inbox
-2026-12-06 15:22:15,163 INFO Adapting to zh ...
-2026-12-06 15:22:15,736 INFO Gemini models available: 26 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
-2026-12-06 15:22:52,481 INFO Exported 3 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-06
-2026-12-06 15:22:54,741 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
-2026-12-06 15:22:55,985 INFO Stories kept out of Google: 48
-2026-12-06 15:23:04,331 INFO Website built: 138 published stories, 449 pages
-2026-12-06 15:23:04,331 INFO Imported 1 editor's article(s): 2026-12-05-news-6976a2
-2026-12-06 15:23:04,334 INFO Gemini today (2026-12-06, Pacific): gemini-3.8-flash 25 ok / 0 failed (34,733 in / 36,743 out tokens) · estimated cost if billed: US$0.164
+2026-12-06 15:25:17,248 INFO Importing editor's article: 2026-12-06-filipinas-world-cup-draw-pot-4.md
+2026-12-06 15:25:17,248 INFO Adapting to zh ...
+2026-12-06 15:25:17,809 INFO Gemini models available: 26 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
+2026-12-06 15:25:47,377 WARNING No free-licence lead photo for Wikipedia article "Philippines women's national football team"
+2026-12-06 15:25:47,706 INFO Photo check Sarina_Bolden.png (Wikimedia Commons, 152x172): REFUSED, smaller than 200 px wide (licence 'Public domain' is fine)
+2026-12-06 15:25:47,706 WARNING No free-licence lead photo for Wikipedia article 'Sarina Bolden'
+2026-12-06 15:25:48,029 INFO Photo check MAM_-_Museu_de_Arte_Moderna_do_Rio_de_Janeiro_02.jpg (Wikimedia Commons, 5184x3456): OK, licence 'CC BY-SA 3.0'
+2026-12-06 15:25:48,332 INFO Photo check Maracana_2022.jpg (Wikimedia Commons, 6432x4290): OK, licence 'CC BY-SA 3.0 de'
+2026-12-06 15:25:56,008 INFO Photo check 2026-12-06-news-3755be #1 "Rio de Janeiro's Museum of Modern Art, v": OK
+2026-12-06 15:26:02,744 INFO Photo check 2026-12-06-news-3755be #2 'The Maracanã in Rio de Janeiro, one of t': OK
+2026-12-06 15:26:02,994 INFO Exported 4 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-06
+2026-12-06 15:26:06,202 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
+2026-12-06 15:26:06,309 INFO Stories kept out of Google: 48
+2026-12-06 15:26:09,522 INFO Website built: 138 published stories, 449 pages
+2026-12-06 15:26:09,523 INFO Imported 1 editor's article(s): 2026-12-06-news-3755be
+2026-12-06 15:26:09,525 INFO Gemini today (2026-12-06, Pacific): gemini-3.8-flash 28 ok / 0 failed (39,035 in / 40,360 out tokens) · estimated cost if billed: US$0.181
