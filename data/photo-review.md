@@ -1,28 +1,8 @@
 # Photo review — 2026-12-07
 
-Drafts and stories published in the last 3 days. **🔴 wrong: 1 · 🟠 to look at: 0**
+Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look at: 0**
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
-
-## 📝 DRAFT · VTB United League Names Team of the Week as Jalen Blackmon Hits 33 Points
-`2026-12-07-news-58a6e4` · 2026-12-07
-
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Samson_Ruzhentsev_%40_BC_Parma_%282025-04-02%29-0.jpg/1280px-Samson_Ruzhentsev_%40_BC_Parma_%282025-04-02%29-0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **Samson Ruzhentsev**<br>2025 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Samson_Ruzhentsev_@_BC_Parma_(2025-04-02)-0.jpg)<br>AI sees: _Samson Ruzhentsev in a Parma basketball jersey_
-<br clear="left">
-
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Jeremiah_Martin_%40_Lokomotiv%E2%80%93Kuban_%282025-11-18%29_-_0_2.jpg/1280px-Jeremiah_Martin_%40_Lokomotiv%E2%80%93Kuban_%282025-11-18%29_-_0_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **Jeremiah Martin**<br>2025 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Jeremiah_Martin_@_Lokomotiv%E2%80%93Kuban_(2025-11-18)_-_0_2.jpg)<br>AI sees: _Basketball player wearing Lokomotiv Kuban #5 shirt at an arena_
-<br clear="left">
-
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Julian_Blackmon_taking_a_picture_with_a_fan_after_a_game.jpg/1280px-Julian_Blackmon_taking_a_picture_with_a_fan_after_a_game.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
-
-**3. 🔴 WRONG**<br>Caption: **Julian Blackmon**<br>Asked for: Jalen Blackmon → got page: Julian Blackmon<br>2019 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Julian_Blackmon_taking_a_picture_with_a_fan_after_a_game.jpg)<br>AI sees: _Julian Blackmon posing with a young fan at a football stadium_<br>Why: The story is about basketball player Jalen Blackmon, but the photo depicts football player Julian Blackmon, representing the wrong person and sport.<br>⚑ asked for 'Jalen Blackmon' but the photo comes from the page 'Julian Blackmon'
-<br clear="left">
-
----
 
 ## 📝 DRAFT · Andrey Rublev Outlasts Daniil Medvedev to Claim Moscow WOW Cup Title
 `2026-12-06-news-377ef8` · 2026-12-06
