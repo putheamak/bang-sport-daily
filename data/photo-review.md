@@ -64,26 +64,6 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 
 ---
 
-## 📝 DRAFT · On This Day in 1936: Jack Fingleton Sets Test Cricket's First Four-Century Streak
-`2026-12-07-hist-3929ec` · 2026-12-07
-
-<img src="https://upload.wikimedia.org/wikipedia/commons/8/88/Jack_Fingleton.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **Jack Fingleton**<br>2018 · Public domain · [source](https://commons.wikimedia.org/wiki/File:Jack_Fingleton.jpg)<br>AI sees: _Vintage black-and-white portrait of cricketer Jack Fingleton_
-<br clear="left">
-
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/The_Gabba_Panorama.jpg/1280px-The_Gabba_Panorama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **The Gabba**<br>2012 · CC BY 2.0 · [source](https://commons.wikimedia.org/wiki/File:The_Gabba_Panorama.jpg)<br>AI sees: _A panoramic view of a cricket match at The Gabba_
-<br clear="left">
-
-<img src="https://upload.wikimedia.org/wikipedia/commons/d/d8/Don_Bradman_1930.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
-
-**3. 🟢 OK**<br>Caption: **Don Bradman**<br>2018 · CC BY 2.0 · [source](https://commons.wikimedia.org/wiki/File:Don_Bradman_1930.jpg)<br>AI sees: _portrait of Australian cricketer Sir Donald Bradman_
-<br clear="left">
-
----
-
 ## 📝 DRAFT · Andrey Rublev Outlasts Daniil Medvedev to Claim Moscow WOW Cup Title
 `2026-12-06-news-377ef8` · 2026-12-06
 
@@ -120,6 +100,26 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Thoeun_Theara.jpg/1280px-Thoeun_Theara.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
 
 **3. 🟢 OK**<br>Caption: **Thoeun Theara**<br>2021 · CC BY-SA 2.0 · [source](https://commons.wikimedia.org/wiki/File:Thoeun_Theara.jpg)<br>AI sees: _Cambodian Kun Khmer fighter Thoeun Theara in a boxing ring_
+<br clear="left">
+
+---
+
+## ✅ live · On This Day in 1936: Jack Fingleton Sets Test Cricket's First Four-Century Streak
+`2026-12-07-hist-3929ec` · 2026-12-07
+
+<img src="../docs/photos/c/b64f8edae7f588c8-640.jpg" width="240" align="left" hspace="10">
+
+**1. 🟢 OK** · cover<br>Caption: **Jack Fingleton**<br>2018 · Public domain · [source](https://commons.wikimedia.org/wiki/File:Jack_Fingleton.jpg)<br>AI sees: _Vintage black-and-white portrait of cricketer Jack Fingleton_
+<br clear="left">
+
+<img src="../docs/photos/c/a015f181329dde07-640.jpg" width="240" align="left" hspace="10">
+
+**2. 🟢 OK**<br>Caption: **The Gabba**<br>2012 · CC BY 2.0 · [source](https://commons.wikimedia.org/wiki/File:The_Gabba_Panorama.jpg)<br>AI sees: _A panoramic view of a cricket match at The Gabba_
+<br clear="left">
+
+<img src="../docs/photos/c/3169fd67a3ab75ec-640.jpg" width="240" align="left" hspace="10">
+
+**3. 🟢 OK**<br>Caption: **Don Bradman**<br>2018 · CC BY 2.0 · [source](https://commons.wikimedia.org/wiki/File:Don_Bradman_1930.jpg)<br>AI sees: _portrait of Australian cricketer Sir Donald Bradman_
 <br clear="left">
 
 ---

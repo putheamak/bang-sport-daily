@@ -183,7 +183,7 @@
     "date": "2026-12-07",
     "created": "2026-12-07T00:32:02+07:00",
     "type": "history",
-    "status": "draft",
+    "status": "published",
     "model": "gemini-3.8-flash",
     "sport": "Cricket",
     "tags": [
@@ -223,7 +223,16 @@
         "url": "https://en.wikipedia.org/wiki/Cricket"
       }
     ],
-    "published_to": [],
+    "published_to": [
+      {
+        "channel": "telegram-en",
+        "at": "2026-12-07T16:26:49+07:00"
+      },
+      {
+        "channel": "telegram-zh",
+        "at": "2026-12-07T16:26:50+07:00"
+      }
+    ],
     "originality": {
       "overlap": 0.001,
       "longest": 8,
@@ -324,7 +333,8 @@
         "area": "facts",
         "msg": "Strong claim 'debut': confirm it in a source before publishing"
       }
-    ]
+    ],
+    "published_at": "2026-12-07T16:26:50+07:00"
   },
   {
     "id": "2026-12-07-news-17ce51",
