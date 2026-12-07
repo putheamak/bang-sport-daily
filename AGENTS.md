@@ -148,6 +148,8 @@ same colour or hook as the night before), the BANG logo stays. Vary the hook and
    at 0: too many Gemini drafts were rejected. Do not switch them back on without the editor's word. Instead, the
    agent pitches the best 1-2 stories a day (from the trending radar, which keeps running, and its own research):
    big, comprehensive pieces (up-to-date news, an event, or a life story), with an outcome or Southeast Asian angle.
+   Global / Western stories only for particular big events (a World Cup or major final, a Grand Slam, the Olympics,
+   a world championship, a title decider, a record, a major transfer or retirement), not routine results.
    Once the editor picks one, the agent researches it, writes it as an editor's article in `inbox/`, and publishes
    only on the editor's word. Gemini still does the small jobs (Chinese translation on import, photo checks, radar).
 5. Keep `COMPLIANCE.md` and this file up to date when a rule changes, with the date and the reason.
