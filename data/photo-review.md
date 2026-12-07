@@ -1,4 +1,4 @@
-# Photo review — 2026-12-07
+# Photo review — 2026-12-08
 
 Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look at: 0**
 
@@ -143,66 +143,6 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 <br clear="left">
 
 🔗 Embedded post: [Cambodian Premier League](https://www.facebook.com/reel/1642526484586456/) — {'en': "Ewolo Ulrich Donovan scores Visakha's 86th-minute winner: NagaWorld 1-2 Visakha", 'zh': '埃沃洛·乌尔里希·多诺万第86分钟打进制胜球：NagaWorld 1-2 Visakha'}
-
----
-
-## ✅ live · Two Defeats, Two Endings: Svay Rieng Out on 10 Points, Phnom Penh Crown Through on Nine
-`2026-12-04-news-ce2e4d` · 2026-12-04
-
-<img src="../docs/photos/card-2026-12-04-news-ce2e4d.png" width="240" align="left" hspace="10">
-
-**1. 🟢 our score card** · cover<br>Caption: **Shanghai Shenhua 1 - 0 PKR Svay Rieng · AFC Champions League Two · Group G**<br>2026 · Own work
-<br clear="left">
-
-<img src="../docs/photos/c/d297230cb6db425d-640.jpg" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **Morodok Techo National Stadium**<br>2021 · CC BY-SA 3.0 · [source](https://commons.wikimedia.org/wiki/File:Morodok_Techno_Stadium_in_2021.png)<br>AI sees: _Morodok Techo National Stadium_
-<br clear="left">
-
----
-
-## ✅ live · China Drop Just Nine Games in Nine Wins, but Germany and Japan Stand Between Them and a Fourth Title
-`2026-12-04-news-449c8d` · 2026-12-04
-
-<img src="../docs/photos/card-2026-12-04-news-449c8d.png" width="240" align="left" hspace="10">
-
-**1. 🟢 our score card** · cover<br>Caption: **China 8 - 1 Sweden · ITTF Mixed Team World Cup**<br>2026 · Own work
-<br clear="left">
-
-<img src="../docs/photos/c/e0731cfec41bbabf-640.jpg" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **Anton Källberg**<br>2017 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:ITTF_World_Tour_2017_German_Open_Kallberg_Anton_01.jpg)<br>AI sees: _Swedish table tennis player Anton Källberg serving during a match_
-<br clear="left">
-
-<img src="../docs/photos/c/cf621032a5cb10ad.jpg" width="240" align="left" hspace="10">
-
-**3. 🟢 OK**<br>Caption: **Sun Yingsha**<br>2024 · CC BY 3.0 · [source](https://commons.wikimedia.org/wiki/File:Sun_Yingsha.png)<br>AI sees: _Sun Yingsha speaking into a microphone_
-<br clear="left">
-
----
-
-## ✅ live · Alex Eala Is the World's 12th Highest-Paid Female Athlete, and Southeast Asia's Only Name in the Top 20
-`2026-12-04-news-327aea` · 2026-12-04
-
-<img src="../docs/photos/c/c7d38392820be851.jpg" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **Alex Eala of the Philippines**<br>2025 · Public domain · [source](https://commons.wikimedia.org/wiki/File:Ealas_and_Patrick_Gregorio_(cropped_Alexandra_Eala).jpg)<br>AI sees: _Alex Eala smiling in Philippine formal attire_
-<br clear="left">
-
-<img src="../docs/photos/c/333241f1c5c6bf16-640.jpg" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **Coco Gauff**<br>2026 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Coco_Gauff_Miami_Open.jpg)<br>AI sees: _tennis player Coco Gauff in New Balance kit_
-<br clear="left">
-
-<img src="../docs/photos/c/eb2a094d21553351-640.jpg" width="240" align="left" hspace="10">
-
-**3. 🟢 OK**<br>Caption: **Mirra Andreeva**<br>2023 · CC BY-SA 2.0 · [source](https://commons.wikimedia.org/wiki/File:Mirra_Andreeva_WMQ23_(cropped).jpg)<br>AI sees: _Mirra Andreeva wearing a tennis visor and kit_
-<br clear="left">
-
-<img src="../docs/photos/c/5c76f1f4f9d63138-640.jpg" width="240" align="left" hspace="10">
-
-**4. 🟢 OK**<br>Caption: **Elena Rybakina**<br>2025 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Elena_Rybakina_(2025_DC_Open)_11_(cropped).jpg)<br>AI sees: _Elena Rybakina smiling on a tennis court_
-<br clear="left">
 
 ---
 
