@@ -478,14 +478,15 @@
         en: "Ewolo Ulrich Donovan scores Visakha's 86th-minute winner: NagaWorld 1-2 Visakha"
         zh: "埃沃洛·乌尔里希·多诺万第86分钟打进制胜球：NagaWorld 1-2 Visakha"
 
-# 7 Dec 2026: editor-approved waivers. The "Water Cube" photo was removed because the photo check marked it WRONG
-# (a WRONG photo is never waived), even though its reason says it shows the Beijing National Aquatics Centre.
+# 7 Dec 2026: the photo check wrongly marked the Water Cube photo WRONG ("Water Cube" is the popular name of the
+# Beijing National Aquatics Centre, the venue in the story). The editor checked it and put it back as correct.
 2026-12-05-news-d4ac26:
-  photo_waiver: "accepted: no free photo"   # editor-approved 7 Dec 2026: fewer than 2 pictures is OK for this story
   mode: replace
   photos:
     - commons: "File:1_gan_ching_hwee_2024_(cropped).jpg"
       caption: "Gan Ching Hwee"
+    - commons: "File:国家游泳中心夜景.jpg"
+      caption: "The Beijing National Aquatics Centre (Water Cube), venue of the 2026 World Aquatics Swimming Championships (25m)"
 
 2026-12-03-news-dbb9b2:
   photo_waiver: "accepted: no free photo"   # editor-approved 7 Dec 2026: fewer than 2 pictures is OK for this story
