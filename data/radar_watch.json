@@ -2445,5 +2445,88 @@
         "combat_rank": null
       }
     ]
+  },
+  {
+    "run_at": "2026-12-07T15:00:56+00:00",
+    "radar_updated": "2026-12-07T13:43:10+00:00",
+    "top": [
+      {
+        "key": "c64cbf57b8",
+        "title": "Медведев переизбран председателем «Единой России» в год 25-летия партии",
+        "lang": "ru",
+        "sport": null,
+        "outlets": 26,
+        "heat": 57.52
+      },
+      {
+        "key": "e0c3438d8a",
+        "title": "Man City appeals ruling set for 2027 as Premier League releases full judgement",
+        "lang": "en",
+        "sport": "football",
+        "outlets": 25,
+        "heat": 56.07
+      },
+      {
+        "key": "8b3796e054",
+        "title": "Verstappen wins F1’s season-ending race in Abu Dhabi with daring late overtake",
+        "lang": "en",
+        "sport": "motorsport",
+        "outlets": 22,
+        "heat": 48.81
+      }
+    ],
+    "combat": [
+      {
+        "key": "3e476522d4",
+        "title": "David Adesanya issues a statement on brother Israel Adesanya's UFC Saudi Arabia loss to Roman Kopylov",
+        "lang": "en",
+        "sport": "combat",
+        "outlets": 9,
+        "heat": 21.85
+      },
+      {
+        "key": "d011526285",
+        "title": "David Benavidez adds WBC cruiserweight title after Michal Cieślak KO",
+        "lang": "en",
+        "sport": "combat",
+        "outlets": 8,
+        "heat": 19.04
+      },
+      {
+        "key": "4bbaad9d1d",
+        "title": "UFC 335 Countdown | Charles Oliveira vs Diego Lopes",
+        "lang": "en",
+        "sport": "combat",
+        "outlets": 7,
+        "heat": 16.1
+      },
+      {
+        "key": "2b7b3dd27e",
+        "title": "Cameron to Vacate WBC Title for Mayer Rematch",
+        "lang": "en",
+        "sport": "combat",
+        "outlets": 5,
+        "heat": 13.61
+      },
+      {
+        "key": "bf87e0ed47",
+        "title": "Top Three Fight Options for Israel Adesanya After UFC Saudi Arabia Loss",
+        "lang": "en",
+        "sport": "combat",
+        "outlets": 5,
+        "heat": 13.33
+      }
+    ],
+    "picks": [
+      {
+        "id": "2026-12-07-news-7f30af",
+        "type": "news",
+        "headline": "Amosov Breaks Silence After Garry Halts Undefeated UFC Run in Riyadh",
+        "region": "global",
+        "sport": "MMA",
+        "top_rank": null,
+        "combat_rank": null
+      }
+    ]
   }
 ]

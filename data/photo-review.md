@@ -4,6 +4,21 @@ Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
+## 📝 DRAFT · Amosov Breaks Silence After Garry Halts Undefeated UFC Run in Riyadh
+`2026-12-07-news-7f30af` · 2026-12-07
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/1280px-Riyadh_Skyline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**1. 🟢 OK** · cover<br>Caption: **Riyadh**<br>2018 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Riyadh_Skyline.jpg)<br>AI sees: _The skyline of Riyadh featuring prominent skyscrapers at dusk_
+<br clear="left">
+
+<img src="../docs/photos/card-2026-12-07-news-7f30af.png" width="240" align="left" hspace="10">
+
+**2. 🟢 our score card**<br>Caption: **Ian Machado Garry def. Yaroslav Amosov · TKO (body kick and punches) · Round 4 · 3:48 · UFC Fight Night 295**<br>2026 · Own work
+<br clear="left">
+
+---
+
 ## 📝 DRAFT · Andrey Rublev Outlasts Daniil Medvedev to Claim Moscow WOW Cup Title
 `2026-12-06-news-377ef8` · 2026-12-06
 
