@@ -4,26 +4,6 @@ Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
-## 📝 DRAFT · Ning Zhongyan Breaks Thialf Track Record as China Skaters Dominate World Cup in Heerenveen
-`2026-12-07-news-8bf748` · 2026-12-07
-
-<img src="https://upload.wikimedia.org/wikipedia/commons/f/f2/Jordan_Stolz_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **Jordan Stolz**<br>2024 · CC BY 4.0 · [source](https://commons.wikimedia.org/wiki/File:Jordan_Stolz_2024.jpg)<br>AI sees: _American speed skater Jordan Stolz being interviewed_
-<br clear="left">
-
-<img src="https://upload.wikimedia.org/wikipedia/commons/0/08/%E5%AE%81%E5%BF%A0%E5%B2%A9%E8%B5%9B%E5%90%8E%E9%87%87%E8%AE%BF.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **Ning Zhongyan**<br>2026 · CC BY 4.0 · [source](https://commons.wikimedia.org/wiki/File:%E5%AE%81%E5%BF%A0%E5%B2%A9%E8%B5%9B%E5%90%8E%E9%87%87%E8%AE%BF.png)<br>AI sees: _Chinese speed skater Ning Zhongyan speaking at a press conference_
-<br clear="left">
-
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Thialf_ijsbaan.jpg/1280px-Thialf_ijsbaan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
-
-**3. 🟢 OK**<br>Caption: **Thialf**<br>2016 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Thialf_ijsbaan.jpg)<br>AI sees: _interior view of the Thialf speed skating arena in Heerenveen_
-<br clear="left">
-
----
-
 ## 📝 DRAFT · Roman Kopylov Stuns Israel Adesanya by Unanimous Decision at UFC Fight Night 295 in Riyadh
 `2026-12-07-news-7c7755` · 2026-12-07
 
@@ -40,26 +20,6 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 <img src="../docs/photos/card-2026-12-07-news-7c7755.png" width="240" align="left" hspace="10">
 
 **3. 🟢 our score card**<br>Caption: **Roman Kopylov def. Israel Adesanya · Unanimous decision · Round 5 · 5:00 · UFC Fight Night 295**<br>2026 · Own work
-<br clear="left">
-
----
-
-## 📝 DRAFT · Eleven Men, Eleven Defeats: The Exclusive Club to Beat Novak Djokovic in Melbourne
-`2026-12-07-news-17ce51` · 2026-12-07
-
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Novak_Djokovic_Paris_2024_Olympic_Games_%28cropped%29.jpg/1280px-Novak_Djokovic_Paris_2024_Olympic_Games_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **Novak Djokovic**<br>2024 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Novak_Djokovic_Paris_2024_Olympic_Games_(cropped).jpg)<br>AI sees: _Novak Djokovic smiling during a press conference at the Paris 2024 Olympics_
-<br clear="left">
-
-<img src="https://upload.wikimedia.org/wikipedia/commons/d/d4/25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Carlos_Alcaraz_-_240422_192324_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **Carlos Alcaraz**<br>2024 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Carlos_Alcaraz_-_240422_192324_(cropped).jpg)<br>AI sees: _Carlos Alcaraz in a tuxedo on a red carpet_
-<br clear="left">
-
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Chung_WMQ23_%2853062101050%29.jpg/1280px-Chung_WMQ23_%2853062101050%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
-
-**3. 🟢 OK**<br>Caption: **Chung Hyeon**<br>Asked for: Hyeon Chung → got page: Chung Hyeon<br>2023 · CC BY-SA 2.0 · [source](https://commons.wikimedia.org/wiki/File:Chung_WMQ23_(53062101050).jpg)<br>AI sees: _South Korean tennis player Hyeon Chung playing tennis_
 <br clear="left">
 
 ---
