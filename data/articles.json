@@ -1470,7 +1470,7 @@
       },
       {
         "title": "Little Big Red Dot: Six Singapore swimmers head to the short-course World Championships in Beijing",
-        "url": "https://littlebigreddot.com/?p=33987"
+        "url": "https://littlebigreddot.com/singapore-swimmers-world-aquatics-short-course-championships-beijing-2026/"
       },
       {
         "title": "Olympics.com: World Aquatics Swimming Championships (25m) 2026 schedule and results",
@@ -1478,7 +1478,7 @@
       },
       {
         "title": "SwimSwam: 2025 Worlds, Day 2 Asia recap: Ching Hwee Gan makes host nation history",
-        "url": "https://swimswam.com/?p=943985"
+        "url": "https://swimswam.com/2025-worlds-day2-asia-recap-ching-hwee-gan-makes-host-nation-history/"
       },
       {
         "title": "Mothership: S'pore swimmer Gan Ching Hwee places 7th in 1,500m freestyle final (2025)",
@@ -1574,11 +1574,6 @@
         "level": "INFO",
         "area": "facts",
         "msg": "Strong claim 'debut': confirm it in a source before publishing"
-      },
-      {
-        "level": "WARN",
-        "area": "sources",
-        "msg": "2 source(s) are homepages, not articles: https://littlebigreddot.com/?p=33987, https://swimswam.com/?p=943985"
       }
     ],
     "lang_updated": {
@@ -8459,7 +8454,7 @@
       },
       {
         "title": "Tennis Majors: Sabalenka and Pegula, two of Toronto's biggest favourites, both fall in the round of 16",
-        "url": "https://www.tennismajors.com/?p=858071"
+        "url": "https://www.tennismajors.com/wta-tour-news/sabalenka-and-pegula-two-of-torontos-biggest-favourites-both-fall-in-the-round-of-16-858071.html"
       },
       {
         "title": "Flashscore: Shnaider shrugs off Pegula to book Toronto quarter-final with Swiatek",
@@ -8593,11 +8588,6 @@
       }
     ],
     "standards": [
-      {
-        "level": "WARN",
-        "area": "sources",
-        "msg": "1 source(s) are homepages, not articles: https://www.tennismajors.com/?p=858071"
-      },
       {
         "level": "WARN",
         "area": "sources",
@@ -11059,16 +11049,12 @@
     ],
     "sources": [
       {
-        "title": "BWF Statement on Pitchamon Opatniputh",
-        "url": "https://bwfbadminton.com"
+        "title": "The Edge Malaysia: Thai badminton star banned for doping offence",
+        "url": "https://theedgemalaysia.com/node/827764"
       },
       {
-        "title": "Thai badminton star banned for doping offence - The Edge Malaysia",
-        "url": "https://theedgemalaysia.com"
-      },
-      {
-        "title": "Asian Games Aichi-Nagoya 2026 - The ITA sanctions Thai athlete Pitchamon Opatniputh for her anti-doping rule violation - International Testing Agency",
-        "url": "https://ita.sport"
+        "title": "International Testing Agency: The ITA sanctions Thai athlete Pitchamon Opatniputh for her anti-doping rule violation",
+        "url": "https://ita.sport/news/asian-games-aichi-nagoya-2026-the-ita-sanctions-thai-athlete-pitchamon-opatniputh-for-her-anti-doping-rule-violation/"
       },
       {
         "title": "freemalaysiatoday.com",
@@ -11210,11 +11196,6 @@
         "level": "INFO",
         "area": "facts",
         "msg": "Verify: Whether the BWF published a separate reasoned decision detailing the exact degree of fault found in the case beyond its website summary."
-      },
-      {
-        "level": "WARN",
-        "area": "sources",
-        "msg": "3 source(s) are homepages, not articles: https://bwfbadminton.com, https://theedgemalaysia.com, https://ita.sport"
       }
     ],
     "published_at": "2026-11-28T19:19:40+07:00"
@@ -24907,10 +24888,6 @@
         "url": "https://en.wikipedia.org/wiki/Cristiano_Ronaldo"
       },
       {
-        "title": "ronaldo.fyi",
-        "url": "https://ronaldo.fyi/"
-      },
-      {
         "title": "goal.com",
         "url": "https://www.goal.com/en-us/lists/career-goals-cristiano-ronaldo-man-united-real-madrid/blt9dc3234ddd889216"
       },
@@ -25116,16 +25093,6 @@
         "level": "INFO",
         "area": "facts",
         "msg": "Strong claim 'debut': confirm it in a source before publishing"
-      },
-      {
-        "level": "WARN",
-        "area": "sources",
-        "msg": "1 source(s) are homepages, not articles: https://ronaldo.fyi/"
-      },
-      {
-        "level": "INFO",
-        "area": "sources",
-        "msg": "Source blocks automatic checks (403), open it by hand: https://www.sofascore.com/football/player/cristiano-ronaldo/750"
       }
     ],
     "photos_override": "{\"mode\": \"replace\", \"photos\": [{\"max\": 4, \"wikipedia_all\": \"Cristiano Ronaldo\"}, {\"caption\": \"Estádio José Alvalade in Lisbon, home of Sporting CP, where Ronaldo turned professional\", \"wikipedia\": \"Estádio José Alvalade\"}, {\"caption\": \"Old Trafford, Manchester United's home, where Ronaldo won his first Ballon d'Or\", \"wikipedia\": \"Old Trafford\"}]}",
