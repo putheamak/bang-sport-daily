@@ -4,26 +4,6 @@ Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
-## 📝 DRAFT · Roman Kopylov Stuns Israel Adesanya by Unanimous Decision at UFC Fight Night 295 in Riyadh
-`2026-12-07-news-7c7755` · 2026-12-07
-
-<img src="https://upload.wikimedia.org/wikipedia/commons/1/12/Israel_Adesanya_at_UFC_230.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **Israel Adesanya**<br>2018 · CC BY 3.0 · [source](https://commons.wikimedia.org/wiki/File:Israel_Adesanya_at_UFC_230.jpg)<br>AI sees: _Israel Adesanya portrait_
-<br clear="left">
-
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/1280px-Riyadh_Skyline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **Riyadh**<br>2018 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Riyadh_Skyline.jpg)<br>AI sees: _skyline of Riyadh featuring Al Faisaliah Tower and Kingdom Centre_
-<br clear="left">
-
-<img src="../docs/photos/card-2026-12-07-news-7c7755.png" width="240" align="left" hspace="10">
-
-**3. 🟢 our score card**<br>Caption: **Roman Kopylov def. Israel Adesanya · Unanimous decision · Round 5 · 5:00 · UFC Fight Night 295**<br>2026 · Own work
-<br clear="left">
-
----
-
 ## 📝 DRAFT · Andrey Rublev Outlasts Daniil Medvedev to Claim Moscow WOW Cup Title
 `2026-12-06-news-377ef8` · 2026-12-06
 
