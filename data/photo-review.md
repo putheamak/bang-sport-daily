@@ -1,6 +1,6 @@
 # Photo review — 2026-12-07
 
-Drafts and stories published in the last 3 days. **🔴 wrong: 1 · 🟠 to look at: 0**
+Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look at: 0**
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
@@ -179,12 +179,7 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 
 <img src="../docs/photos/c/98e78bd3977a597d-640.jpg" width="240" align="left" hspace="10">
 
-**1. 🟢 OK** · cover<br>Caption: **Gan Ching Hwee**<br>2024 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:1_gan_ching_hwee_2024_(cropped).jpg)<br>AI sees: _Singaporean swimmer Gan Ching Hwee smiling during a 2024 Olympic parade_
-<br clear="left">
-
-<img src="../docs/photos/c/f8e22b00869bc182-640.jpg" width="240" align="left" hspace="10">
-
-**2. 🔴 WRONG**<br>Caption: **Water Cube**<br>Asked for: Beijing National Aquatics Center → got page: Water Cube<br>2009 · Public domain · [source](https://commons.wikimedia.org/wiki/File:%E5%9B%BD%E5%AE%B6%E6%B8%B8%E6%B3%B3%E4%B8%AD%E5%BF%83%E5%A4%9C%E6%99%AF.jpg)<br>AI sees: _Beijing National Aquatics Center (Water Cube) illuminated at night_<br>Why: The image clearly shows the famous Beijing National Aquatics Center, commonly known as the Water Cube.<br>⚑ asked for 'Beijing National Aquatics Center' but the photo comes from the page 'Water Cube'
+**1. ⚪ not checked** · cover<br>Caption: **Gan Ching Hwee**<br>2024 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:1_gan_ching_hwee_2024_(cropped).jpg)
 <br clear="left">
 
 ---

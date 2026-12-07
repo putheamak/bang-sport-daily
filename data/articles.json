@@ -1521,42 +1521,7 @@
         "height": 1489,
         "year": 2024,
         "subject": "Gan Ching Hwee",
-        "asked": "Gan Ching Hwee",
-        "page_title": "Gan Ching Hwee",
-        "check": {
-          "v": 2,
-          "key": "https://commons.wikimedia.org/wiki/file:1_gan_ching_hwee_2024_(cropped).jpg|Gan Ching Hwee",
-          "verdict": "ok",
-          "flags": [],
-          "shows": "Singaporean swimmer Gan Ching Hwee smiling during a 2024 Olympic parade",
-          "reason": "The photo clearly shows Singaporean Olympic swimmer Gan Ching Hwee during the 2024 Paris Olympic bus parade.",
-          "by": "ai"
-        }
-      },
-      {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/%E5%9B%BD%E5%AE%B6%E6%B8%B8%E6%B3%B3%E4%B8%AD%E5%BF%83%E5%A4%9C%E6%99%AF.jpg/1280px-%E5%9B%BD%E5%AE%B6%E6%B8%B8%E6%B3%B3%E4%B8%AD%E5%BF%83%E5%A4%9C%E6%99%AF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "page": "https://commons.wikimedia.org/wiki/File:%E5%9B%BD%E5%AE%B6%E6%B8%B8%E6%B3%B3%E4%B8%AD%E5%BF%83%E5%A4%9C%E6%99%AF.jpg",
-        "artist": "Charlie fong",
-        "license": "Public domain",
-        "license_url": "",
-        "description": "The night view of Beijing National Aquatics Center",
-        "width": 1200,
-        "height": 693,
-        "year": 2009,
-        "subject": "Water Cube",
-        "asked": "Beijing National Aquatics Center",
-        "page_title": "Water Cube",
-        "check": {
-          "v": 2,
-          "key": "https://commons.wikimedia.org/wiki/file:%e5%9b%bd%e5%ae%b6%e6%b8%b8%e6%b3%b3%e4%b8%ad%e5%bf%83%e5%a4%9c%e6%99%af.jpg|Water Cube",
-          "verdict": "wrong",
-          "flags": [
-            "asked for 'Beijing National Aquatics Center' but the photo comes from the page 'Water Cube'"
-          ],
-          "shows": "Beijing National Aquatics Center (Water Cube) illuminated at night",
-          "reason": "The image clearly shows the famous Beijing National Aquatics Center, commonly known as the Water Cube.",
-          "by": "ai"
-        }
+        "editor": true
       }
     ],
     "standards": [
@@ -1579,7 +1544,8 @@
     "lang_updated": {
       "zh": "2026-12-05T22:54:32+07:00"
     },
-    "published_at": "2026-12-05T23:03:11+07:00"
+    "published_at": "2026-12-05T23:03:11+07:00",
+    "photos_override": "{\"mode\": \"replace\", \"photos\": [{\"caption\": \"Gan Ching Hwee\", \"commons\": \"File:1_gan_ching_hwee_2024_(cropped).jpg\"}]}"
   },
   {
     "id": "2026-12-05-news-6976a2",
@@ -3610,7 +3576,8 @@
     ],
     "updated_at": "2026-12-03T20:09:09+07:00",
     "translated_at": "2026-12-03T20:09:09+07:00",
-    "published_at": "2026-12-03T20:33:35+07:00"
+    "published_at": "2026-12-03T20:33:35+07:00",
+    "photos_override": "{}"
   },
   {
     "id": "2026-12-03-news-c8dcde",
