@@ -1522,6 +1522,19 @@
         "year": 2024,
         "subject": "Gan Ching Hwee",
         "editor": true
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/%E5%9B%BD%E5%AE%B6%E6%B8%B8%E6%B3%B3%E4%B8%AD%E5%BF%83%E5%A4%9C%E6%99%AF.jpg/1280px-%E5%9B%BD%E5%AE%B6%E6%B8%B8%E6%B3%B3%E4%B8%AD%E5%BF%83%E5%A4%9C%E6%99%AF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:%E5%9B%BD%E5%AE%B6%E6%B8%B8%E6%B3%B3%E4%B8%AD%E5%BF%83%E5%A4%9C%E6%99%AF.jpg",
+        "artist": "Charlie fong",
+        "license": "Public domain",
+        "license_url": "",
+        "description": "The night view of Beijing National Aquatics Center",
+        "width": 1200,
+        "height": 693,
+        "year": 2009,
+        "subject": "The Beijing National Aquatics Centre (Water Cube), venue of the 2026 World Aquatics Swimming Championships (25m)",
+        "editor": true
       }
     ],
     "standards": [
@@ -1545,7 +1558,7 @@
       "zh": "2026-12-05T22:54:32+07:00"
     },
     "published_at": "2026-12-05T23:03:11+07:00",
-    "photos_override": "{\"mode\": \"replace\", \"photos\": [{\"caption\": \"Gan Ching Hwee\", \"commons\": \"File:1_gan_ching_hwee_2024_(cropped).jpg\"}]}"
+    "photos_override": "{\"mode\": \"replace\", \"photos\": [{\"caption\": \"Gan Ching Hwee\", \"commons\": \"File:1_gan_ching_hwee_2024_(cropped).jpg\"}, {\"caption\": \"The Beijing National Aquatics Centre (Water Cube), venue of the 2026 World Aquatics Swimming Championships (25m)\", \"commons\": \"File:国家游泳中心夜景.jpg\"}]}"
   },
   {
     "id": "2026-12-05-news-6976a2",

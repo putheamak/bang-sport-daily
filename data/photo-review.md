@@ -182,6 +182,11 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 **1. ⚪ not checked** · cover<br>Caption: **Gan Ching Hwee**<br>2024 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:1_gan_ching_hwee_2024_(cropped).jpg)
 <br clear="left">
 
+<img src="../docs/photos/c/f8e22b00869bc182-640.jpg" width="240" align="left" hspace="10">
+
+**2. ⚪ not checked**<br>Caption: **The Beijing National Aquatics Centre (Water Cube), venue of the 2026 World Aquatics Swimming Championships (25m)**<br>2009 · Public domain · [source](https://commons.wikimedia.org/wiki/File:%E5%9B%BD%E5%AE%B6%E6%B8%B8%E6%B3%B3%E4%B8%AD%E5%BF%83%E5%A4%9C%E6%99%AF.jpg)
+<br clear="left">
+
 ---
 
 ## ✅ live · Through in Asia, Struggling at Home: Why Phnom Penh Crown and Svay Rieng Are Living Opposite Seasons
