@@ -2263,5 +2263,96 @@
         "combat_rank": null
       }
     ]
+  },
+  {
+    "run_at": "2026-12-07T08:41:41+00:00",
+    "radar_updated": "2026-12-07T05:43:32+00:00",
+    "top": [
+      {
+        "key": "c64cbf57b8",
+        "title": "Медведев переизбран председателем «Единой России» в год 25-летия партии",
+        "lang": "ru",
+        "sport": null,
+        "outlets": 26,
+        "heat": 57.52
+      },
+      {
+        "key": "e0c3438d8a",
+        "title": "Man City appeals ruling set for 2027 as Premier League releases full judgement",
+        "lang": "en",
+        "sport": "football",
+        "outlets": 25,
+        "heat": 56.07
+      },
+      {
+        "key": "12667061f7",
+        "title": "NBA Cup: Celtics get back at Pistons to reach semifinals",
+        "lang": "en",
+        "sport": "basketball",
+        "outlets": 24,
+        "heat": 55.81
+      },
+      {
+        "key": "8b3796e054",
+        "title": "Verstappen wins F1’s season-ending race in Abu Dhabi with daring late overtake",
+        "lang": "en",
+        "sport": "motorsport",
+        "outlets": 22,
+        "heat": 48.81
+      }
+    ],
+    "combat": [
+      {
+        "key": "0c18717c94",
+        "title": "Копылов победил Адесанью на турнире UFC в Саудовской Аравии",
+        "lang": "ru",
+        "sport": "combat",
+        "outlets": 8,
+        "heat": 20.69
+      },
+      {
+        "key": "4bbaad9d1d",
+        "title": "UFC 335 Countdown | Charles Oliveira vs Diego Lopes",
+        "lang": "en",
+        "sport": "combat",
+        "outlets": 8,
+        "heat": 20.42
+      },
+      {
+        "key": "87d0310204",
+        "title": "Glover Teixeira compares Alex Pereira to Mike Tyson",
+        "lang": "en",
+        "sport": "combat",
+        "outlets": 7,
+        "heat": 17.21
+      },
+      {
+        "key": "d011526285",
+        "title": "David Benavidez adds WBC cruiserweight title after Michal Cieślak KO",
+        "lang": "en",
+        "sport": "combat",
+        "outlets": 7,
+        "heat": 16.65
+      },
+      {
+        "key": "75c95f12e8",
+        "title": "Roman Kopylov sets sights on UFC gold after beating Israel Adesanya",
+        "lang": "en",
+        "sport": "combat",
+        "outlets": 6,
+        "heat": 15.65
+      }
+    ],
+    "picks": [
+      {
+        "id": "2026-12-07-news-8bf748",
+        "type": "news",
+        "headline": "Ning Zhongyan Breaks Thialf Track Record as China Skaters Dominate World Cup in Heerenveen",
+        "region": "china",
+        "sport": "Speed Skating",
+        "top_rank": null,
+        "combat_rank": null
+      }
+    ]
   }
 ]
