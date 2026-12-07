@@ -91,7 +91,8 @@ def test_daily_publish_site(repo, monkeypatch):
         "sources": "EVENT: 1994 Foreman", "source_links": [{"title": "Wikipedia: Foreman", "url": "https://en.wikipedia.org/wiki/George_Foreman"}]})
     monkeypatch.setattr(factsource, "athlete_context", lambda name: ("WIKIPEDIA: " + name, [{"title": name, "url": "https://en.wikipedia.org/wiki/X"}]))
     cfgp = repo / "config.yaml"
-    cfgp.write_text(cfgp.read_text().replace("news: 2 ", "news: 3 ").replace("alternate_features: true", "alternate_features: false").replace("features_per_week: 2", "features_per_week: 0").replace("max_drafts_24h: 6", "max_drafts_24h: 0").replace("others: [zh]", "others: [zh, ru]").replace("noindex_langs: [zh, ru]", "noindex_langs: []"))
+    # the real config may have AI writing paused (editor, 7 Dec 2026); this test switches it on explicitly
+    cfgp.write_text(cfgp.read_text().replace("news: 2 ", "news: 3 ").replace("news: 0 ", "news: 3 ").replace("history: 0 ", "history: 1 ").replace("athlete_story: 0 ", "athlete_story: 1 ").replace("alternate_features: true", "alternate_features: false").replace("features_per_week: 2", "features_per_week: 0").replace("max_drafts_24h: 6", "max_drafts_24h: 0").replace("others: [zh]", "others: [zh, ru]").replace("noindex_langs: [zh, ru]", "noindex_langs: []"))
     new = pipeline.run_daily(publish_now=False)
     assert [a["type"] for a in new] == ["news", "news", "news", "history", "athlete_story"]
     assert all(a.get("zh") and a.get("ru") for a in new)
@@ -1971,3 +1972,11 @@ def test_story_shows_updated_time_when_changed_after_publishing():
     assert "更新于" in updated_note(a, "zh")
     assert updated_note({"published_at": "2026-12-05T23:02:04+07:00", "updated_at": "2026-12-05T23:10:00+07:00"}, "en") == ""
     assert updated_note({"updated_at": "2026-12-06T22:22:44+07:00"}, "en") == ""
+
+
+def test_gemini_writing_is_paused_in_config():
+    """Editor, 7 Dec 2026: Gemini news and feature drafts are paused; Claude writes 1-2 stories a day instead."""
+    import yaml
+    plan = yaml.safe_load(open("config.yaml"))["daily_plan"]
+    assert plan["news"] == 0 and plan["history"] == 0 and plan["athlete_story"] == 0
+    assert not plan["alternate_features"] and plan["features_per_week"] == 0

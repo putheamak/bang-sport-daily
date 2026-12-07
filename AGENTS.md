@@ -144,6 +144,12 @@ same colour or hook as the night before), the BANG logo stays. Vary the hook and
    If one is running, wait for it to finish. The shared concurrency group did not stop this: on 4 Dec 2026 a publish
    started during the 21:37 run, the run's draft was not saved, and the run had to be repeated (one extra AI draft).
    Also push inbox fix files only when no run is in progress, and check the import's log ends with "Imported".
+5. **Gemini writing is paused (editor, 7 Dec 2026).** `daily_plan` in config.yaml has news, history and life stories
+   at 0: too many Gemini drafts were rejected. Do not switch them back on without the editor's word. Instead, the
+   agent pitches the best 1-2 stories a day (from the trending radar, which keeps running, and its own research):
+   big, comprehensive pieces (up-to-date news, an event, or a life story), with an outcome or Southeast Asian angle.
+   Once the editor picks one, the agent researches it, writes it as an editor's article in `inbox/`, and publishes
+   only on the editor's word. Gemini still does the small jobs (Chinese translation on import, photo checks, radar).
 5. Keep `COMPLIANCE.md` and this file up to date when a rule changes, with the date and the reason.
 
 ## Languages and Google (editor, 1 Dec 2026)
