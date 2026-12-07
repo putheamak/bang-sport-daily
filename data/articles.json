@@ -332,6 +332,16 @@
         "level": "INFO",
         "area": "facts",
         "msg": "Strong claim 'debut': confirm it in a source before publishing"
+      },
+      {
+        "level": "INFO",
+        "area": "sources",
+        "msg": "Source blocks automatic checks (403), open it by hand: https://www.espncricinfo.com/series/england-tour-of-australia-1936-37-61722/australia-vs-england-1st-test-62641/full-scorecard"
+      },
+      {
+        "level": "WARN",
+        "area": "sources",
+        "msg": "Source link does not open (404): https://www.rediff.com/cricket/2002/oct/10dravid.htm"
       }
     ],
     "published_at": "2026-12-07T16:26:50+07:00"
@@ -867,6 +877,16 @@
         "level": "WARN",
         "area": "sources",
         "msg": "Newest source is 7 days older than the story (2026-11-29). Check for later developments before publishing"
+      },
+      {
+        "level": "WARN",
+        "area": "sources",
+        "msg": "Source link does not open (404): https://www.foxsports.com/articles/motor/philippines-beats-uzbekistan-20-in-an-asian-playoff-to-secure-a-womens-world-cup-spot"
+      },
+      {
+        "level": "INFO",
+        "area": "sources",
+        "msg": "Source blocks automatic checks (403), open it by hand: https://sports.inquirer.net/673614/rising-filipinas-eye-competitive-fifa-world-cup-campaign"
       }
     ],
     "updated_at": "2026-12-06T22:27:36+07:00",
@@ -1059,7 +1079,13 @@
         }
       }
     ],
-    "standards": [],
+    "standards": [
+      {
+        "level": "INFO",
+        "area": "sources",
+        "msg": "Source blocks automatic checks (403), open it by hand: https://www.autoracing1.com/pl/426460/formula-1-rumor-thailand-pushes-hard-to-land-f1-race/"
+      }
+    ],
     "updated_at": "2026-12-06T19:02:06+07:00",
     "translated_at": "2026-12-06T19:02:06+07:00",
     "published_at": "2026-12-06T19:03:23+07:00"
@@ -1219,6 +1245,16 @@
         "level": "WARN",
         "area": "photos",
         "msg": "Cover photo is from 2010. Use the most recent free photo available (for example the latest title celebration), even if it is not from this event"
+      },
+      {
+        "level": "WARN",
+        "area": "sources",
+        "msg": "Source link does not open (404): http://www.news.cn/sports/20261206/49f5062a4d33454b8d8cf906e30b65f0/c.html"
+      },
+      {
+        "level": "WARN",
+        "area": "sources",
+        "msg": "Source link does not open (UnicodeEncodeError): https://www.the-afc.com/en/about_afc/committees.html/news/japan-to-host-afc-u23-asian-cup-2028™"
       }
     ],
     "updated_at": "2026-12-06T16:32:51+07:00",
@@ -1445,6 +1481,11 @@
         "level": "WARN",
         "area": "sources",
         "msg": "4 source(s) are homepages, not articles: https://www.sport-express.ru, https://ria.ru, https://sportmail.ru"
+      },
+      {
+        "level": "INFO",
+        "area": "sources",
+        "msg": "Source blocks automatic checks (403), open it by hand: https://www.sport-express.ru/tennis/atp/news/daniil-medvedev-andrey-rublev-schet-i-rezultat-matcha-wow-cup-5-noyabrya-2026-2482929/"
       }
     ]
   },
@@ -1549,19 +1590,14 @@
     ],
     "standards": [
       {
-        "level": "BLOCK",
-        "area": "photos",
-        "msg": "Photo 2 captioned 'Water Cube' looks WRONG (shows Beijing National Aquatics Center (Water Cube) illuminated at night; asked for 'Beijing National Aquatics Center' but the photo comes from the page 'Water Cube'; The image clearly shows the famous Beijing National A). Replace or remove it in photos.yaml — see data/photo-review.md"
-      },
-      {
-        "level": "BLOCK",
-        "area": "photos",
-        "msg": "Only 1 picture(s). Rule: at least 2 relevant pictures (people in the story, venue, match card). Add free photos in photos.yaml, or use publish-anyway if no free photo exists"
-      },
-      {
         "level": "INFO",
         "area": "facts",
         "msg": "Strong claim 'debut': confirm it in a source before publishing"
+      },
+      {
+        "level": "WARN",
+        "area": "sources",
+        "msg": "Source link does not open (TimeoutError): https://www.olympics.com/en/news/world-aquatics-swimming-championships-25m-2026-beijing-schedule-results"
       }
     ],
     "lang_updated": {
@@ -1720,6 +1756,11 @@
         "level": "WARN",
         "area": "sources",
         "msg": "Newest source is 19 days older than the story (2026-11-16). Check for later developments before publishing"
+      },
+      {
+        "level": "INFO",
+        "area": "sources",
+        "msg": "Source blocks automatic checks (403), open it by hand: https://www.tntsports.co.uk/football/metfone-cambodian-league/calendar-results.shtml"
       }
     ],
     "updated_at": "2026-12-06T22:22:44+07:00",
@@ -2498,6 +2539,16 @@
         "level": "WARN",
         "area": "sources",
         "msg": "Newest source is 6 days older than the story (2026-11-28). Check for later developments before publishing"
+      },
+      {
+        "level": "INFO",
+        "area": "sources",
+        "msg": "Source blocks automatic checks (403), open it by hand: https://www.ittf.com/2026/11/28/everything-you-need-to-know-ittf-mixed-team-world-cup-chengdu-2026/"
+      },
+      {
+        "level": "INFO",
+        "area": "sources",
+        "msg": "Source blocks automatic checks (403), open it by hand: https://www.ittf.com/2026/11/19/teams-confirmed-for-ittf-mixed-team-world-cup-chengdu-2026/"
       }
     ],
     "updated_at": "2026-12-04T22:15:22+07:00",
@@ -3086,6 +3137,16 @@
         "level": "WARN",
         "area": "sources",
         "msg": "Newest source is 98 days older than the story (2026-08-28). Check for later developments before publishing"
+      },
+      {
+        "level": "INFO",
+        "area": "sources",
+        "msg": "Source blocks automatic checks (403), open it by hand: https://mb.com.ph/article/10947325/sports/span-stylecolor-rgb0-0-0-font-family-gilroy-font-size-15px-font-weight-400-text-align-start-white-space-normal-display-inline-importantalex-eala-ranks-12th-among-worlds-highest-paid-female-athletes-of-2026span"
+      },
+      {
+        "level": "INFO",
+        "area": "sources",
+        "msg": "Source blocks automatic checks (403), open it by hand: https://mb.com.ph/2026/08/28/what-to-expect-at-alex-ealas-homecoming-tennis-event"
       }
     ],
     "updated_at": "2026-12-04T21:36:44+07:00",
@@ -3587,9 +3648,9 @@
     ],
     "standards": [
       {
-        "level": "BLOCK",
+        "level": "INFO",
         "area": "photos",
-        "msg": "Only 1 picture(s). Rule: at least 2 relevant pictures (people in the story, venue, match card). Add free photos in photos.yaml, or use publish-anyway if no free photo exists"
+        "msg": "1 picture(s), accepted by the editor: accepted: no free photo"
       },
       {
         "level": "WARN",
@@ -4271,6 +4332,11 @@
         "level": "WARN",
         "area": "photos",
         "msg": "Photo 1 (cover) captioned 'Dango Ouattara': check it by eye (shows A football player arriving at a stadium wearing a durag and pullover; While it shows a contemporary footballer arriving at Brentford Community Stadium, it cannot be confirmed whether the individ) — data/photo-review.md"
+      },
+      {
+        "level": "INFO",
+        "area": "sources",
+        "msg": "Source blocks automatic checks (403), open it by hand: https://www.vanguardngr.com/2026/12/arsenal-have-suffered-more-refereeing-errors-arteta-insists/"
       }
     ],
     "region": "global",
@@ -4440,7 +4506,13 @@
         }
       }
     ],
-    "standards": [],
+    "standards": [
+      {
+        "level": "INFO",
+        "area": "sources",
+        "msg": "Source blocks automatic checks (403), open it by hand: https://vanguardngr.com/2026/12/premier-league-panel-backs-yoro-red-card-despite-fa-reversal"
+      }
+    ],
     "updated_at": "2026-12-02T21:56:18+07:00",
     "translated_at": "2026-12-02T21:56:18+07:00",
     "published_at": "2026-12-02T22:22:37+07:00"
@@ -4597,6 +4669,16 @@
         "level": "WARN",
         "area": "ethics",
         "msg": "Private-life or legal topic ('diagnosed'). Only include it if it is the news itself, confirmed by a major outlet, and stated neutrally"
+      },
+      {
+        "level": "WARN",
+        "area": "sources",
+        "msg": "Source link does not open (404): https://www.malaymail.com/news/sports/2026/12/02/japan-mma-organiser-vows-stronger-safety-measures-a"
+      },
+      {
+        "level": "INFO",
+        "area": "sources",
+        "msg": "Source blocks automatic checks (403), open it by hand: https://apnews.com/article/boxing-deaths-kotari-urakawa-japan-a9ac599b5ee1cb584f738085bc71c107"
       }
     ],
     "updated_at": "2026-12-02T21:55:44+07:00",
@@ -5235,6 +5317,11 @@
         "level": "WARN",
         "area": "ethics",
         "msg": "Private-life or legal topic ('police'). Only include it if it is the news itself, confirmed by a major outlet, and stated neutrally"
+      },
+      {
+        "level": "WARN",
+        "area": "sources",
+        "msg": "Source link does not open (404): https://www.zaobao.com.sg/realtime/china/story20261202-7901170"
       }
     ],
     "updated_at": "2026-12-02T16:31:55+07:00",
@@ -5835,6 +5922,21 @@
         "level": "INFO",
         "area": "facts",
         "msg": "Strong claim 'first team to': confirm it in a source before publishing"
+      },
+      {
+        "level": "WARN",
+        "area": "sources",
+        "msg": "Source link does not open (404): https://www.thepaper.cn/newsDetail_forward_34600199"
+      },
+      {
+        "level": "INFO",
+        "area": "sources",
+        "msg": "Source blocks automatic checks (403), open it by hand: https://www.ittf.com/2026/11/28/everything-you-need-to-know-ittf-mixed-team-world-cup-chengdu-2026/"
+      },
+      {
+        "level": "INFO",
+        "area": "sources",
+        "msg": "Source blocks automatic checks (403), open it by hand: https://www.ittf.com/2023/12/10/china-makes-history-as-first-ever-ittf-mixed-team-world-cup-champions/"
       }
     ],
     "updated_at": "2026-12-01T20:54:22+07:00",
@@ -6102,7 +6204,13 @@
         }
       }
     ],
-    "standards": [],
+    "standards": [
+      {
+        "level": "INFO",
+        "area": "sources",
+        "msg": "Source blocks automatic checks (403), open it by hand: https://www.thehawk.in/news/sports/athletics/fraser-pryce-farah-announced-as-ambassadors-for-2027-beijing-world-athletics-championships"
+      }
+    ],
     "updated_at": "2026-12-01T16:46:06+07:00",
     "translated_at": "2026-12-01T16:46:06+07:00",
     "published_at": "2026-12-01T16:47:16+07:00"
@@ -6478,7 +6586,38 @@
         }
       }
     ],
-    "standards": []
+    "standards": [
+      {
+        "level": "WARN",
+        "area": "sources",
+        "msg": "Draft is 6 days old. Update the facts or reject it"
+      },
+      {
+        "level": "WARN",
+        "area": "sources",
+        "msg": "Source link does not open (404): https://www.iskaworldhq.com/iska-champions-di-vara-and-panha-advance-to-k-1-world-max-2026-final-8"
+      },
+      {
+        "level": "INFO",
+        "area": "sources",
+        "msg": "Source blocks automatic checks (403), open it by hand: https://phnompenhpost.com/sport/lorn-panha-makes-history-first-cambodian-to-win-on-k-1-japan-stage/"
+      },
+      {
+        "level": "INFO",
+        "area": "sources",
+        "msg": "Source blocks automatic checks (403), open it by hand: https://www.khmertimeskh.com/502062245/k-1-victories-put-kun-khmer-on-global-map"
+      },
+      {
+        "level": "INFO",
+        "area": "sources",
+        "msg": "Source blocks automatic checks (403), open it by hand: https://phnompenhpost.com/sport/kun-khmer-k-1-make-history-with-japanese-partnership/"
+      },
+      {
+        "level": "INFO",
+        "area": "sources",
+        "msg": "Source blocks automatic checks (403), open it by hand: https://www.tapology.com/fightcenter/bouts/1127323-k-1-world-max-2026-in-melbourne-zack-blackie-chan-pankhurst-vs-preston-the-technician-temoni"
+      }
+    ]
   },
   {
     "id": "2026-11-30-news-2df5a7",
@@ -6935,6 +7074,16 @@
         "level": "INFO",
         "area": "facts",
         "msg": "Strong claim 'first team to': confirm it in a source before publishing"
+      },
+      {
+        "level": "INFO",
+        "area": "sources",
+        "msg": "Source blocks automatic checks (403), open it by hand: https://www.ittf.com/2026/11/29/drama-and-dominance-as-mixed-team-world-cup-chengdu-2026-gets-underway/"
+      },
+      {
+        "level": "INFO",
+        "area": "sources",
+        "msg": "Source blocks automatic checks (403), open it by hand: https://www.ittf.com/2026/11/28/everything-you-need-to-know-ittf-mixed-team-world-cup-chengdu-2026/"
       }
     ],
     "updated_at": "2026-11-30T22:25:20+07:00",
@@ -15888,11 +16037,6 @@
         "level": "WARN",
         "area": "sources",
         "msg": "Source link does not open (404): https://www.autosport.com/f1/news/haas-finally-announces-bearman-for-f1-2027/10676458/"
-      },
-      {
-        "level": "INFO",
-        "area": "sources",
-        "msg": "Source blocks automatic checks (403), open it by hand: https://www.kvue.com/article/syndication/associatedpress/haas-retains-oliver-bearman-for-2027-f1-season-after-contract-standoff/616-83732074-88ea-44da-823c-e5dacde6f486"
       }
     ],
     "published_at": "2026-11-26T18:48:24+07:00"
@@ -17489,16 +17633,6 @@
         "level": "INFO",
         "area": "facts",
         "msg": "Strong claim 'debut': confirm it in a source before publishing"
-      },
-      {
-        "level": "INFO",
-        "area": "sources",
-        "msg": "Source blocks automatic checks (403), open it by hand: https://www.tatlerasia.com/lifestyle/sports/deep-dive-joseph-schooling-on-life-post-swimming"
-      },
-      {
-        "level": "INFO",
-        "area": "sources",
-        "msg": "Source blocks automatic checks (403), open it by hand: https://www.tatlerasia.com/lifestyle/sports/deep-dive-joseph-schooling-on-life-post-swimming"
       }
     ],
     "published_at": "2026-11-25T21:51:08+07:00"
@@ -17892,6 +18026,11 @@
         "level": "WARN",
         "area": "sources",
         "msg": "Source link does not open (404): https://www.daviscup.com/en/news/334671.aspx"
+      },
+      {
+        "level": "INFO",
+        "area": "sources",
+        "msg": "Source blocks automatic checks (429), open it by hand: https://news.google.com/rss/articles/CBMibEFVX3lxTE1GdENqOTZ2MVgybDhVQnUtM0dqRnZsVGhMb2VVUGRHSVpUM1l2UkF6WnhRRTY4dVRlcnNsVnRHdjZXcTRGOE4xV1QwLWszNW55WVV4eXZoNGltWjE3UDhLaUpSTWxzOEx6elNXYw?oc=5"
       }
     ],
     "published_at": "2026-11-25T21:54:54+07:00"
@@ -18081,11 +18220,6 @@
         "level": "INFO",
         "area": "sources",
         "msg": "1 weaker source(s) (blog/social). Do not rely on them alone"
-      },
-      {
-        "level": "INFO",
-        "area": "sources",
-        "msg": "Source blocks automatic checks (403), open it by hand: https://www.tatlerasia.com/people/hoang-xuan-vinh-en"
       }
     ],
     "published_at": "2026-11-25T17:54:05+07:00"
@@ -18981,6 +19115,11 @@
         "level": "WARN",
         "area": "photos",
         "msg": "Cover photo is from 2014. Use the most recent free photo available (for example the latest title celebration), even if it is not from this event"
+      },
+      {
+        "level": "WARN",
+        "area": "sources",
+        "msg": "Source link does not open (URLError): https://news.laodong.vn/the-thao/tuyen-malaysia-co-huan-luyen-vien-moi-1806044.ldo"
       }
     ],
     "published_at": "2026-11-25T12:54:18+07:00"
@@ -19633,12 +19772,7 @@
       {
         "level": "WARN",
         "area": "sources",
-        "msg": "Source link does not open (404): https://sports.ifeng.com/c/8yJxtE0usxl"
-      },
-      {
-        "level": "INFO",
-        "area": "sources",
-        "msg": "Source blocks automatic checks (429), open it by hand: https://news.google.com/rss/articles/CBMiXkFVX3lxTFA3bXRjZkJyTWhOdWxDeWtDLWptQzY3OVNhRVhKU05IS1AwdkJqQ0hMaEQ0M2U3MGhnVUdsUElMckhSZFZSM01MQlhsQW5SZmQ1Nk9uSWpFNEk2TGVwRXc?oc=5"
+        "msg": "Source link does not open (410): https://sports.ifeng.com/c/8yJxtE0usxl"
       }
     ],
     "published_at": "2026-11-25T12:54:21+07:00"
@@ -19838,16 +19972,6 @@
         "level": "WARN",
         "area": "sources",
         "msg": "No major or official outlet among the sources (e.g. BBC, Reuters, AP, ESPN, the Guardian, FIFA/UEFA/AFC, the club or federation)"
-      },
-      {
-        "level": "INFO",
-        "area": "sources",
-        "msg": "Source blocks automatic checks (429), open it by hand: https://news.google.com/rss/articles/CBMinwFBVV95cUxOcHI0UjhEZjRkbkZ4Ti1ZaThueWprZXVINzRPdzFVS3FfbFVXdm9tQklnVEk2VWxJUGs0Z2lQRWh2MDZNYnN4emVTdUQwckkwVnk4SjBFTThidDdicEh3eV9VMHdrYXlfclh4eUp0OHVrYVlIbjc1V2VqX2h1bTRYMlJTcjNqeVM3X0stSi0xTHI1RWlxUzJqbk1qTjVOVFnSAaQBQVVfeXFMT2FCXzZpUkZnM2hHSUxveFZqb3RDRlVoSE1PZGluVXh1MGdlck1aRHpBREpaLUYzV2dYTmpteHIzOVZJdEFRYW9mbHdBRUhJVE9IUi1tajhqOEVlUEpIbTZTVzN3SHZmaXhiYUFUQVZTZ0lvQ0NWU3Zod1pkZFVoMDVwZUxqSjdVZmp6c0hnWlpwajdEQ3RpazZjWHd3ZTY5TVdiMnc?oc=5"
-      },
-      {
-        "level": "INFO",
-        "area": "sources",
-        "msg": "Source blocks automatic checks (429), open it by hand: https://news.google.com/rss/articles/CBMioAFBVV95cUxOcVFFNkhfYTk1RmZuR1ZMcVEwVTlteWNiM1FiTFdhMFQtU3V4ZTVad2RRUGtIMGlzN3FrWHZoZG50aGNqaXdOSFd2WGZfNnlGc0xyYWktZTJHXzJmNmotT3FrQkVFZEwyTlJ6akdUVjBvc2hjUW5YY2ZiS2gtRWpfVXJXM1U4Zll0TkRhZ2ZMQzVqUXFOM0w5ckVOVlNaLURB?oc=5"
       }
     ],
     "photos_override": "{\"mode\": \"add\", \"photos\": [{\"caption\": \"Humo Arena, Tashkent\", \"wikipedia\": \"Humo Arena\"}, {\"caption\": \"Tashkent, host city of the World Boxing Cup Finals\", \"wikipedia\": \"Tashkent\"}]}",
@@ -20343,11 +20467,6 @@
         "level": "INFO",
         "area": "sources",
         "msg": "Source blocks automatic checks (403), open it by hand: https://gornovosti.ru/news/krasnoyarka-mirra-andreeva-zarabotala-bolee-10-mln-dollarov-za-2026-god/"
-      },
-      {
-        "level": "INFO",
-        "area": "sources",
-        "msg": "Source blocks automatic checks (429), open it by hand: https://news.google.com/rss/articles/CBMic0FVX3lxTFBzM213ZjRVanJabEdNUkk4d0thWDNaZVh6Ui0wRVJuNFVPY0JFR1ROaTdmcW1sX2RId0lFLVVnbm1USS0xSk5DYlZPelhLRnA3a0dPb1V3eE1aaGZ4eTk2b3Vfc1dkak02Um5Zd3ZrZGxKbUU?oc=5"
       }
     ],
     "published_at": "2026-11-24T19:21:29+07:00"
@@ -20761,26 +20880,6 @@
         "level": "WARN",
         "area": "sources",
         "msg": "Source link does not open (404): https://worldboxing.org/world-boxing-congress-approves-key-decisions-on-road-to-la28/"
-      },
-      {
-        "level": "INFO",
-        "area": "sources",
-        "msg": "Source blocks automatic checks (429), open it by hand: https://news.google.com/rss/articles/CBMiTkFVX3lxTE5uNjdqejJSN055NXVvblduWGNfRFNid3I5VzV4Vjg2QTBkMWVoSXZQMXBEdXcwLXVKVnZ1LVFrVzh6UVZja2w4VENvd1pmd9IBU0FVX3lxTE9ZakE5LV8ybms0ZElhcU5pUEFzNDZ3WnFFRDhkM1JTU2hYSjlyOGcydWhTbjk0djVrWHlqdEhwdXRFbHpzY0RYVHBLdFFQcl90NTBj?oc=5"
-      },
-      {
-        "level": "INFO",
-        "area": "sources",
-        "msg": "Source blocks automatic checks (429), open it by hand: https://news.google.com/rss/articles/CBMiWEFVX3lxTE13Q3ZkbmtjNm9fVlg3LXZzZFhKVDZxNFZ0N2pwcWp4d25xN1Z5V1Q2bmM0U1MwRTNWVzByTmg5UkRta2ZRdnFPeks0Z1JjUnFtYzIwVllmdG4?oc=5"
-      },
-      {
-        "level": "INFO",
-        "area": "sources",
-        "msg": "Source blocks automatic checks (429), open it by hand: https://news.google.com/rss/articles/CBMipgFBVV95cUxOaFRJNTlwUWhhYWxnT1hZUUI3XzRmZXZVb1VtRDVEbXRhRWxhbFFOZngxWUV6Rm1vaFZPWmc3a18zaWJOU24yT3BuVDlrdk5BX3I3MTU3ZGNsUFZJSk9SNVpXRUY0SVQyODh2cENvWkhrRi0zSlM5YTV0YkZoNjdtazAyb2RVOE93MFN1bXRCYURrUHBvUmludlBqU3BTcmhxcHBGU0d3?oc=5"
-      },
-      {
-        "level": "INFO",
-        "area": "sources",
-        "msg": "Source blocks automatic checks (429), open it by hand: https://news.google.com/rss/articles/CBMisAFBVV95cUxNZ3o1RWZWLTlJNTc5ZS1wVFZHOHM2cGFsTFJXckdNSFI0YXlhZ1BLeGZsQzlwdW45NDhiNWhLVk4tV2l2NjRBRko2ZmtaMlAwRHBkbGJBZ3ZSMjBFRlQ4c2I0NnAtTllTUTg4RHRSeFhqRnYxSXg2REVTTGtoeXNEWWtaS0dvUkZCTzBVTkliTHhTQy11LWFiM2g1N0xTejRENWNCV3o2NGtxNTVDZllOVg?oc=5"
       }
     ],
     "photos_override": "{\"mode\": \"add\", \"photos\": [{\"caption\": \"Panama City, where the World Boxing congress voted\", \"wikipedia\": \"Panama City\"}]}",
@@ -21494,16 +21593,6 @@
         "level": "INFO",
         "area": "facts",
         "msg": "Strong claim 'undefeated': confirm it in a source before publishing"
-      },
-      {
-        "level": "INFO",
-        "area": "sources",
-        "msg": "Source blocks automatic checks (429), open it by hand: https://news.google.com/rss/articles/CBMihgFBVV95cUxPQ2VHekQzbFJGdndsN0FYaVVGT2I1NGlrbEpsNXZjdUtmb1RzeGZqbFVJUW9TSXJGbEZsZGkzRVFyM0JGNE5QcEQ5NVFkUXBXN19Ja1NhaThRTGRTakswNXpYYlFuNWp4ekVJU3J0cUdWUUN3a2xCeThmQkJpNDNza0oyZjREZw?oc=5"
-      },
-      {
-        "level": "INFO",
-        "area": "sources",
-        "msg": "Source blocks automatic checks (429), open it by hand: https://news.google.com/rss/articles/CBMigwFBVV95cUxOS21HYUg0MmYyWm9lQU1aSWc5TTJmTnRrY051U0w1QV9hUmZIQ1J0YVpnUHlYY2YxcV94cWRlQUUzaEZqM2M5NlhUT2EyejlEM01KUllseU1maWh1QlNFSF9qOW5lOVg5MjJ3TmRMbm42bXZLdy1oWGw4UFZBa0ZYWjdBUQ?oc=5"
       }
     ],
     "photos_override": "{\"mode\": \"add\", \"photos\": [{\"caption\": \"Lyon, host city of the PFL event on 19 December\", \"wikipedia\": \"Lyon\"}]}",
@@ -21974,6 +22063,11 @@
         "level": "INFO",
         "area": "sources",
         "msg": "Source blocks automatic checks (403), open it by hand: https://www.sport-express.ru/tennis/atp/news/karlos-alkaras-zavershil-sezon-2026-goda-s-47-pobedami-i-shestyu-titulami-on-vpervye-vyigral-itogovyy-turnir-atp-2477816/"
+      },
+      {
+        "level": "INFO",
+        "area": "sources",
+        "msg": "Source blocks automatic checks (429), open it by hand: https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZUNXQTRVQXJFaXZtSDZTY2dPcnJDSTg3VjJHb1Bha3A0bUZNUGwwMzdTQTE5LUt4SVNJeWN4dE1pdEpXNnZPSTc2Z3NpTFhNNWk3RENDTU1PYW1IT1N2d0pwdlVxOFBSZkR2VEFrWmR4R1N0WmYwQUljUk9OUndycmVjSXBCSldPUExURTRQakNRNGE1ZkZpenhEQzFGckFmN3N5akhtaUQzYVdSTVU2OVJoVnhnSllFdWVueDU1dWk2Zw?oc=5"
       }
     ],
     "published_at": "2026-11-23T23:57:14+07:00"
@@ -24315,6 +24409,16 @@
         "level": "INFO",
         "area": "sources",
         "msg": "Source blocks automatic checks (403), open it by hand: https://indianexpress.com/article/news-archive/print/magnus-opus-after-draw-in-game-10-carlsen-is-crowned-world-champion/"
+      },
+      {
+        "level": "INFO",
+        "area": "sources",
+        "msg": "Source blocks automatic checks (403), open it by hand: https://www.chess.com/article/view/carlsen-vs-anand-world-chess-championship-2013"
+      },
+      {
+        "level": "INFO",
+        "area": "sources",
+        "msg": "Source blocks automatic checks (403), open it by hand: https://www.chess.com/article/view/carlsen-vs-anand-world-chess-championship-2013"
       }
     ],
     "photos_override": "{\"mode\": \"replace\", \"photos\": [{\"caption\": \"Magnus Carlsen\", \"commons\": \"File:Magnus_Carlsen_Tata_2023_-_71_(cropped_v4).jpg\"}, {\"caption\": \"Viswanathan Anand\", \"commons\": \"File:Viswanathan_Anand_(2016)_(cropped).jpeg\"}]}",
@@ -24824,11 +24928,6 @@
         "level": "WARN",
         "area": "sources",
         "msg": "Source link does not open (404): https://www.utilitaarenacardiff.co.uk/all-events/boxxer-presents-sky-sports-fight-night-cardiff-tickets-ae1353792"
-      },
-      {
-        "level": "INFO",
-        "area": "sources",
-        "msg": "Source blocks automatic checks (429), open it by hand: https://news.google.com/rss/articles/CBMi-AFBVV95cUxQekN2eWZNRTV4NjgyLXFEcC05SHhOcldPSUZaMWlvYzlka1gzQ2Y2LUhYMzk1ZXBRS0hMNzUwUFMyZ0pCbnNqbUwyZ1l0akVSXzZTNkZwNlgzVmxaTGtBcWpVR1EyejRfOHVTMTR5Ylg5RW5NM3I1TVZQeXRjeDY1WTZNZHhqaTE3cmQ4bUc3NXdieEhwbUJJYV9PYzh1ZlVLRHE2SmswRV9KYWtQMHZiZHRRRmp2X3I5X2tlY05MMEc0NTlEc2N3TGVqU1B1S0ZncFRsZFJvbXI5MXluRHFUNG9XTXZtOGEwRUdlRHlWdjR5RFlVX1c0Ng?oc=5"
       }
     ],
     "published_at": "2026-11-22T14:56:03+07:00"
@@ -25083,6 +25182,16 @@
         "level": "INFO",
         "area": "facts",
         "msg": "Strong claim 'debut': confirm it in a source before publishing"
+      },
+      {
+        "level": "WARN",
+        "area": "sources",
+        "msg": "Source link does not open (404): https://www.realmadrid.com/en-US/about-real-madrid/history/football-legends/cristiano-ronaldo-dos-santos-aveiro"
+      },
+      {
+        "level": "INFO",
+        "area": "sources",
+        "msg": "Source blocks automatic checks (403), open it by hand: https://www.sofascore.com/football/player/cristiano-ronaldo/750"
       }
     ],
     "photos_override": "{\"mode\": \"replace\", \"photos\": [{\"max\": 4, \"wikipedia_all\": \"Cristiano Ronaldo\"}, {\"caption\": \"Estádio José Alvalade in Lisbon, home of Sporting CP, where Ronaldo turned professional\", \"wikipedia\": \"Estádio José Alvalade\"}, {\"caption\": \"Old Trafford, Manchester United's home, where Ronaldo won his first Ballon d'Or\", \"wikipedia\": \"Old Trafford\"}]}",
@@ -25532,16 +25641,6 @@
         "level": "INFO",
         "area": "sources",
         "msg": "Source blocks automatic checks (403), open it by hand: https://sports.ndtv.com/us/mma/alexander-volkanovski-backs-aljamain-sterling-over-jean-silva-for-title-shot-if-he-beats-kevin-vallejos-12251784"
-      },
-      {
-        "level": "INFO",
-        "area": "sources",
-        "msg": "Source blocks automatic checks (429), open it by hand: https://news.google.com/rss/articles/CBMi1AFBVV95cUxObHNrQi1BbUVPOUY5Y0d4dHZfSzVPTE1wa0M3eVR6dlRGcTB0UmhUV3FNUFYwOTUtNVZnZTl5ei0tbDRqSFNMQzN6QVhXYTBUNXFjbTh0dXd2dENkWUVOU2hEc2RfVWFoTFJCRnYwclBaUFZRM3IyRk1GOWlFa3FCWVdQclBxQ1B5U3I1dVkyQTNIQTNQUnJDSU9iSnFta1UwcHhsLTFXZWRscEdIbjYzcjV3TE5VWDFjNW1pOXBBblp3bkRxU0k5TUpqSHBLaEE4dlJERQ?oc=5"
-      },
-      {
-        "level": "INFO",
-        "area": "sources",
-        "msg": "Source blocks automatic checks (429), open it by hand: https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUGJlSTJXSndJWWppejZIWDVMR25aeXlLWU0tWC0tb0p5R0VGV1pUYVpwY01MRktYazZ1cVd1N0FGZEdWa1NqOENQTGkwV2lOUTVKUTFyLWZRNWRXZFpsQVFxSHRmX2ZRNkl0R3FhYnFnT0RuOXdjaUItOUlNczdIdnJVZTFnSnc1MmpUSW44dUxWYVFfVEpJSkVZNHI5VGNTTi1JdXhNVWpacmp0NHg4LXhOWGRQZ0Rr?oc=5"
       }
     ],
     "published_at": "2026-11-21T20:49:06+07:00"
@@ -26507,11 +26606,6 @@
         "level": "WARN",
         "area": "sources",
         "msg": "Source link does not open (404): https://aseanutdfc.com/news/jdt-bounce-back-to-down-cong-an-ha-noi-and-stay-perfect-in-shopee-cup"
-      },
-      {
-        "level": "INFO",
-        "area": "sources",
-        "msg": "Source blocks automatic checks (429), open it by hand: https://news.google.com/rss/articles/CBMiiwFBVV95cUxOa2hSZkZPNTNwSG9pUE1vZzc4T2R3LVc0VWNubjlNbGJfT05icEVkSVFXTXFqUVVhTHJrR3RkNU5vd09Wc3dQNjA2ZHEwRmlOUU82Z1RsYloyQ201b2RaTnp1RVY4SHp0R3EzOWZEOUd2N0VrNUREUGJhdDBid1VtaVJPcDh3emhPR2xR?oc=5"
       }
     ],
     "published_at": "2026-11-21T12:24:23+07:00",
