@@ -207,7 +207,7 @@
     "date": "2026-12-08",
     "created": "2026-12-08T13:27:53+07:00",
     "type": "news",
-    "status": "draft",
+    "status": "published",
     "model": "editor",
     "sport": "football",
     "tags": [
@@ -269,7 +269,16 @@
         "url": "https://www.cpl-cambodia.com/premier-league/standing"
       }
     ],
-    "published_to": [],
+    "published_to": [
+      {
+        "channel": "telegram-en",
+        "at": "2026-12-08T17:47:28+07:00"
+      },
+      {
+        "channel": "telegram-zh",
+        "at": "2026-12-08T17:47:28+07:00"
+      }
+    ],
     "en": {
       "headline": "Svay Rieng's Last Door Into Asia: Why Thursday in Hanoi Matters for Cambodia's Champions",
       "subheadline": "Out of the AFC Champions League Two on head-to-head, Preah Khan Reach Svay Rieng now have one continental competition left. They sit fourth in their Shopee Cup group, the last qualifying place, before two games in eight days.",
@@ -366,7 +375,8 @@
         "area": "sources",
         "msg": "Newest source is 22 days older than the story (2026-11-16). Check for later developments before publishing"
       }
-    ]
+    ],
+    "published_at": "2026-12-08T17:47:28+07:00"
   },
   {
     "id": "2026-12-07-news-7f30af",
