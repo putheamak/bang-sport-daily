@@ -1,27 +1,14 @@
-2026-12-08 06:27:05,422 INFO Importing editor's article: 2026-12-08-svay-rieng-shopee-cup-hanoi.md
-2026-12-08 06:27:05,422 INFO Adapting to zh ...
-2026-12-08 06:27:06,157 INFO Gemini models available: 26 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
-2026-12-08 06:27:53,734 INFO Photo check Morodok_Techno_Stadium_in_2021.png (Wikimedia Commons, 1073x631): OK, licence 'CC BY-SA 3.0'
-2026-12-08 06:27:53,919 INFO Photo check Hang_Day.jpg (Wikimedia Commons, 660x440): OK, licence 'CC BY-SA 4.0'
-2026-12-08 06:27:54,102 INFO Photo check Hanoi_skyline_with_Ba_Vi_Mountain.jpg (Wikimedia Commons, 2048x1093): OK, licence 'CC0'
-2026-12-08 06:27:54,107 INFO Importing editor's article: 2026-12-08-world-tour-finals-southeast-asia.md
-2026-12-08 06:27:54,107 INFO Adapting to zh ...
-2026-12-08 06:28:40,138 INFO Photo check Kunlavut_Vitidsarn_Indonesia_Masters_2025.jpg (Wikimedia Commons, 540x720): OK, licence 'CC BY 3.0'
-2026-12-08 06:28:40,319 INFO Photo check Ratchanok_Intanon_Indonesia_Masters_2025.jpg (Wikimedia Commons, 540x720): OK, licence 'CC BY 3.0'
-2026-12-08 06:28:40,502 INFO Photo check The_six_medallists_in_the_women's_doubles_(Pearly_Tan).jpg (Wikimedia Commons, 503x670): OK, licence 'CC BY-SA 4.0'
-2026-12-08 06:28:40,690 INFO Photo check Alwi_Farhan.jpg (Wikimedia Commons, 5149x3433): OK, licence 'CC BY 4.0'
-2026-12-08 06:28:40,754 INFO Cover photo of 2026-12-08-news-094508 changed: another story already uses that picture
-2026-12-08 06:28:47,476 INFO Photo check 2026-12-08-news-094508 #1 'Hanoi, where Svay Rieng play Công An Hà ': OK
-2026-12-08 06:28:55,929 INFO Photo check 2026-12-08-news-094508 #2 'Morodok Techo National Stadium in Phnom ': OK
-2026-12-08 06:29:02,199 INFO Photo check 2026-12-08-news-094508 #3 'Hàng Đẫy Stadium in Hanoi, home of Công ': OK
-2026-12-08 06:29:09,564 INFO Photo check 2026-12-08-news-880bab #1 "Kunlavut Vitidsarn, Thailand's men's sin": OK
-2026-12-08 06:29:16,639 INFO Photo check 2026-12-08-news-880bab #2 'Ratchanok Intanon, a four-time semi-fina': OK
-2026-12-08 06:29:23,314 INFO Photo check 2026-12-08-news-880bab #3 'Pearly Tan, who with Thinaah Muralithara': OK
-2026-12-08 06:29:30,732 INFO Photo check 2026-12-08-news-880bab #4 "Indonesia's Alwi Farhan, winner of two S": OK
-2026-12-08 06:29:31,068 INFO Exported 2 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-08
-2026-12-08 06:29:33,906 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
-2026-12-08 06:29:34,000 INFO Stories kept out of Google: 51
-2026-12-08 06:29:34,437 INFO IndexNow: 1 page(s) submitted (HTTP 200)
-2026-12-08 06:29:38,654 INFO Website built: 140 published stories, 453 pages
-2026-12-08 06:29:38,654 INFO Imported 2 editor's article(s): 2026-12-08-news-094508, 2026-12-08-news-880bab
-2026-12-08 06:29:38,657 INFO Gemini today (2026-12-07, Pacific): gemini-3.8-flash 30 ok / 0 failed (49,463 in / 54,476 out tokens) · estimated cost if billed: US$0.241
+2026-12-08 06:30:54,966 INFO Updating story 2026-12-08-news-880bab from inbox
+2026-12-08 06:30:54,966 INFO Adapting to zh ...
+2026-12-08 06:30:55,479 INFO Gemini models available: 26 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
+2026-12-08 06:31:36,155 INFO Photo check Kunlavut_Vitidsarn_Indonesia_Masters_2025.jpg (Wikimedia Commons, 540x720): OK, licence 'CC BY 3.0'
+2026-12-08 06:31:36,262 INFO Photo check Ratchanok_Intanon_Indonesia_Masters_2025.jpg (Wikimedia Commons, 540x720): OK, licence 'CC BY 3.0'
+2026-12-08 06:31:36,371 INFO Photo check The_six_medallists_in_the_women's_doubles_(Pearly_Tan).jpg (Wikimedia Commons, 503x670): OK, licence 'CC BY-SA 4.0'
+2026-12-08 06:31:36,489 INFO Photo check Alwi_Farhan.jpg (Wikimedia Commons, 5149x3433): OK, licence 'CC BY 4.0'
+2026-12-08 06:31:36,742 INFO Exported 2 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-08
+2026-12-08 06:31:37,818 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
+2026-12-08 06:31:37,917 INFO Stories kept out of Google: 51
+2026-12-08 06:31:37,919 INFO IndexNow: 1 page(s) waiting for the next run
+2026-12-08 06:31:40,273 INFO Website built: 140 published stories, 453 pages
+2026-12-08 06:31:40,274 INFO Imported 1 editor's article(s): 2026-12-08-news-880bab
+2026-12-08 06:31:40,276 INFO Gemini today (2026-12-07, Pacific): gemini-3.8-flash 31 ok / 0 failed (51,409 in / 58,418 out tokens) · estimated cost if billed: US$0.258
