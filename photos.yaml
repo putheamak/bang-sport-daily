@@ -490,3 +490,12 @@
 
 2026-12-03-news-dbb9b2:
   photo_waiver: "accepted: no free photo"   # editor-approved 7 Dec 2026: fewer than 2 pictures is OK for this story
+
+# 8 Dec 2026: the editor asked for the full fight video of Lorn Panha v Kazuki Matsumoto in Panha's section.
+# YouTube, privacy-enhanced player, loaded only on the reader's click (never copied).
+2026-12-01-news-2c3558:
+  embeds:
+    - url: "https://www.youtube.com/embed/hVHK3BJB5Oc"
+      caption:
+        en: "Full fight: Lorn Panha v Kazuki Matsumoto, K-1 World MAX 2026 Final 16, 12 September"
+        zh: "完整比赛：洛恩·潘哈对阵日本选手 Kazuki Matsumoto，K-1 World MAX 2026 十六强赛，9月12日"

@@ -608,11 +608,11 @@ def _body_photos(a, lang) -> str:
 
 
 EMBED_UI = {
-    "en": {"show_photo": "Show the photo", "by_photo": "Photo: {who}", "show": "Show the post", "note": "Loads {p}. {p} may set cookies.", "by": "Post by {who} on {p}",
+    "en": {"show_video": "Show the video", "watch_yt": "Watch on YouTube", "show_photo": "Show the photo", "by_photo": "Photo: {who}", "show": "Show the post", "note": "Loads {p}. {p} may set cookies.", "by": "Post by {who} on {p}",
            "kept": "embedded from the original post, not copied"},
-    "zh": {"show_photo": "显示图片", "by_photo": "图片：{who}", "show": "显示该帖子", "note": "将加载 {p}，{p} 可能会设置 Cookie。", "by": "{who} 在 {p} 上发布",
+    "zh": {"show_video": "显示视频", "watch_yt": "在 YouTube 观看", "show_photo": "显示图片", "by_photo": "图片：{who}", "show": "显示该帖子", "note": "将加载 {p}，{p} 可能会设置 Cookie。", "by": "{who} 在 {p} 上发布",
            "kept": "嵌入原帖，未复制图片"},
-    "ru": {"show_photo": "Показать фото", "by_photo": "Фото: {who}", "show": "Показать публикацию", "note": "Загрузится {p}; {p} может установить cookie.", "by": "Публикация {who} в {p}",
+    "ru": {"show_video": "Показать видео", "watch_yt": "Смотреть на YouTube", "show_photo": "Показать фото", "by_photo": "Фото: {who}", "show": "Показать публикацию", "note": "Загрузится {p}; {p} может установить cookie.", "by": "Публикация {who} в {p}",
            "kept": "встроено из оригинальной публикации, не скопировано"},
 }
 _EMBED_JS = ("var f=this.parentNode,i=document.createElement('iframe');i.src=f.dataset.src;i.height=f.dataset.h;"
@@ -629,6 +629,9 @@ def _embed(e: dict, lang: str) -> str:
     show = U["show_photo"] if photo else U["show"]
     by = U["by_photo"].format(who=who if "getty" in who.lower() else f"{who} / Getty Images") if photo \
         else U["by"].format(who=who, p=p)
+    if p == "YouTube":                                 # a video: "Show the video", credit the channel when known
+        show = U["show_video"]
+        by = U["by"].format(who=e["account"], p=p) if e.get("account") else U["watch_yt"]
     cap = e.get("caption") or ""
     if isinstance(cap, dict):
         cap = cap.get(lang) or cap.get("en") or ""

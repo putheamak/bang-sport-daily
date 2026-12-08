@@ -347,6 +347,7 @@ def apply_overrides(articles: list[dict], overrides: dict) -> int:
 EMBED_IG = re.compile(r"https?://(?:www\.)?instagram\.com/(?:[\w.]+/)?(p|reel|tv)/([\w-]+)", re.I)
 EMBED_FB = re.compile(r"https?://(?:www\.|m\.|web\.)?facebook\.com/\S+", re.I)
 EMBED_X = re.compile(r"https?://(?:www\.|mobile\.)?(?:x|twitter)\.com/([A-Za-z0-9_]+)/status(?:es)?/(\d+)", re.I)
+EMBED_YT = re.compile(r"(?:youtube(?:-nocookie)?\.com/(?:embed/|watch\?(?:\S*?&)?v=|shorts/)|youtu\.be/)([\w-]{11})", re.I)
 
 
 def _cap(c):
@@ -417,7 +418,17 @@ def parse_embed(e) -> dict | None:
         src = f"https://platform.twitter.com/embed/Tweet.html?id={sid}&dnt=true&theme=light"
         return {"platform": "X", "url": clean, "src": src, "caption": _cap(e.get("caption")),
                 "account": str(e.get("account", "") or "@" + user), "height": int(e.get("height", 720))}
-    log.warning("Embed %r skipped: only Instagram, Facebook, X and Getty Images are supported", url[:120])
+    m = EMBED_YT.search(url)                      # a YouTube video (editor, 8 Dec 2026): privacy-enhanced player,
+    if m:                                          # loaded only on the reader's click like the other embeds
+        vid = m.group(1)
+        short = "/shorts/" in url
+        out = {"platform": "YouTube", "url": f"https://www.youtube.com/watch?v={vid}",
+               "src": f"https://www.youtube-nocookie.com/embed/{vid}?rel=0", "caption": _cap(e.get("caption")),
+               "account": str(e.get("account", "")), "height": int(e.get("height", 476 if short else 304))}
+        if short:
+            out["vertical"] = True
+        return out
+    log.warning("Embed %r skipped: only Instagram, Facebook, X, YouTube and Getty Images are supported", url[:120])
     return None
 
 

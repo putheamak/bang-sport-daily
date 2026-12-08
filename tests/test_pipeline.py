@@ -1980,3 +1980,15 @@ def test_gemini_writing_is_paused_in_config():
     plan = yaml.safe_load(open("config.yaml"))["daily_plan"]
     assert plan["news"] == 0 and plan["history"] == 0 and plan["athlete_story"] == 0
     assert not plan["alternate_features"] and plan["features_per_week"] == 0
+
+
+def test_youtube_embed_is_click_to_load_privacy_mode():
+    from sportnews.images import parse_embed
+    from sportnews.site import _embed
+    e = parse_embed('<iframe src="https://www.youtube.com/embed/hVHK3BJB5Oc" title="x"></iframe>')
+    assert e["platform"] == "YouTube" and e["src"].startswith("https://www.youtube-nocookie.com/embed/hVHK3BJB5Oc")
+    assert e["url"] == "https://www.youtube.com/watch?v=hVHK3BJB5Oc" and not e.get("vertical")
+    assert parse_embed("https://youtu.be/hVHK3BJB5Oc")["src"] == e["src"]
+    assert parse_embed("https://www.youtube.com/shorts/hVHK3BJB5Oc").get("vertical")
+    html = _embed(e, "en")
+    assert "Show the video" in html and "Watch on YouTube" in html and "<iframe" not in html

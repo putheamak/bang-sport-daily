@@ -91,6 +91,8 @@ same colour or hook as the night before), the BANG logo stays. Vary the hook and
    License) **with credit**; logos only when public domain; our own score and fight cards.
 2. Official Instagram, Facebook and X posts and Getty Images photos only as **click-to-load embeds**, never copied
    and never the cover.
+   YouTube videos too (editor, 8 Dec 2026: Lorn Panha's K-1 fight video): privacy-enhanced player
+   (youtube-nocookie.com), loaded only on the reader's click, via `embeds:` in `photos.yaml`.
 3. Never use Google Images, club or league websites, agency photos, TV screenshots or match footage.
 4. The photo must show the right person or place. If the photo check says WRONG, remove it. Photo changes go in
    `photos.yaml`, never by editing images by hand.

@@ -294,6 +294,8 @@ figure.inline figcaption{font-size:11.5px}
 .embed-facebook .embed-load{background:linear-gradient(135deg,#0866ff,#1877f2 60%,#4a90f5)}
 .embed-x .embed-load{background:linear-gradient(135deg,#000,#16181c 60%,#2f3336)}
 .embed-x .embed-cta{color:#000}
+.embed-youtube .embed-load{background:linear-gradient(135deg,#c4302b,#e62117 60%,#ff4e45)}
+.embed-youtube .embed-load::before{border:0;border-radius:0;width:30px;height:34px;background:#fff;clip-path:polygon(0 0,100% 50%,0 100%)}
 .embed-getty-images .embed-load{background:linear-gradient(135deg,#1b1b1b,#333 60%,#4a4a4a)}
 .embed-getty-images .embed-load::before{border-radius:4px;background:linear-gradient(#fff,#fff) center/22px 3px no-repeat,linear-gradient(#fff,#fff) center 14px/22px 3px no-repeat}
 
