@@ -4,31 +4,6 @@ Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
-## 📝 DRAFT · Two Top Seeds, No Defending Champion: Southeast Asia's Nine Shots at the World Tour Finals
-`2026-12-08-news-880bab` · 2026-12-08
-
-<img src="https://upload.wikimedia.org/wikipedia/commons/c/c0/Kunlavut_Vitidsarn_Indonesia_Masters_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **Kunlavut Vitidsarn, Thailand's men's singles hope, opens against Lakshya Sen on Wednesday**<br>2025 · CC BY 3.0 · [source](https://commons.wikimedia.org/wiki/File:Kunlavut_Vitidsarn_Indonesia_Masters_2025.jpg)<br>AI sees: _Thai badminton player Kunlavut Vitidsarn holding a medal at Indonesia Masters_
-<br clear="left">
-
-<img src="https://upload.wikimedia.org/wikipedia/commons/0/04/Ratchanok_Intanon_Indonesia_Masters_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **Ratchanok Intanon, a four-time semi-finalist at the season finale**<br>2025 · CC BY 3.0 · [source](https://commons.wikimedia.org/wiki/File:Ratchanok_Intanon_Indonesia_Masters_2025.jpg)<br>AI sees: _Thai badminton player Ratchanok Intanon holding a winner's medal_
-<br clear="left">
-
-<img src="https://upload.wikimedia.org/wikipedia/commons/b/b2/The_six_medallists_in_the_women%27s_doubles_%28Pearly_Tan%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
-
-**3. 🟢 OK**<br>Caption: **Pearly Tan, who with Thinaah Muralitharan is top seed in the women's doubles**<br>2022 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:The_six_medallists_in_the_women%27s_doubles_(Pearly_Tan).jpg)<br>AI sees: _Badminton player Pearly Tan smiling in Malaysian team kit_
-<br clear="left">
-
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Alwi_Farhan.jpg/1280px-Alwi_Farhan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
-
-**4. 🟢 OK**<br>Caption: **Indonesia's Alwi Farhan, winner of two Super 500 titles in 2026**<br>2024 · CC BY 4.0 · [source](https://commons.wikimedia.org/wiki/File:Alwi_Farhan.jpg)<br>AI sees: _Indonesian badminton player Alwi Farhan playing at a tournament_
-<br clear="left">
-
----
-
 ## 📝 DRAFT · Svay Rieng's Last Door Into Asia: Why Thursday in Hanoi Matters for Cambodia's Champions
 `2026-12-08-news-094508` · 2026-12-08
 
@@ -85,6 +60,31 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Thoeun_Theara.jpg/1280px-Thoeun_Theara.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
 
 **3. 🟢 OK**<br>Caption: **Thoeun Theara**<br>2021 · CC BY-SA 2.0 · [source](https://commons.wikimedia.org/wiki/File:Thoeun_Theara.jpg)<br>AI sees: _Cambodian Kun Khmer fighter Thoeun Theara in a boxing ring_
+<br clear="left">
+
+---
+
+## ✅ live · Two Top Seeds, No Defending Champion: Southeast Asia's Nine Shots at the World Tour Finals
+`2026-12-08-news-880bab` · 2026-12-08
+
+<img src="../docs/photos/c/be4ead8dcccd99b9.jpg" width="240" align="left" hspace="10">
+
+**1. 🟢 OK** · cover<br>Caption: **Kunlavut Vitidsarn, Thailand's men's singles hope, opens against Lakshya Sen on Wednesday**<br>2025 · CC BY 3.0 · [source](https://commons.wikimedia.org/wiki/File:Kunlavut_Vitidsarn_Indonesia_Masters_2025.jpg)<br>AI sees: _Thai badminton player Kunlavut Vitidsarn holding a medal at Indonesia Masters_
+<br clear="left">
+
+<img src="../docs/photos/c/8c64691398572ee1.jpg" width="240" align="left" hspace="10">
+
+**2. 🟢 OK**<br>Caption: **Ratchanok Intanon, a four-time semi-finalist at the season finale**<br>2025 · CC BY 3.0 · [source](https://commons.wikimedia.org/wiki/File:Ratchanok_Intanon_Indonesia_Masters_2025.jpg)<br>AI sees: _Thai badminton player Ratchanok Intanon holding a winner's medal_
+<br clear="left">
+
+<img src="../docs/photos/c/c1f16b4d24741fb9.jpg" width="240" align="left" hspace="10">
+
+**3. 🟢 OK**<br>Caption: **Pearly Tan, who with Thinaah Muralitharan is top seed in the women's doubles**<br>2022 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:The_six_medallists_in_the_women%27s_doubles_(Pearly_Tan).jpg)<br>AI sees: _Badminton player Pearly Tan smiling in Malaysian team kit_
+<br clear="left">
+
+<img src="../docs/photos/c/40a6f9c4342f549f-640.jpg" width="240" align="left" hspace="10">
+
+**4. 🟢 OK**<br>Caption: **Indonesia's Alwi Farhan, winner of two Super 500 titles in 2026**<br>2024 · CC BY 4.0 · [source](https://commons.wikimedia.org/wiki/File:Alwi_Farhan.jpg)<br>AI sees: _Indonesian badminton player Alwi Farhan playing at a tournament_
 <br clear="left">
 
 ---
