@@ -49,7 +49,7 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 
 ---
 
-## ✅ live · Svay Rieng's Last Door Into Asia: Why Thursday in Hanoi Matters for Cambodia's Champions
+## ✅ live · Out of Asia, Still in ASEAN: Why Thursday in Hanoi Matters for Svay Rieng
 `2026-12-08-news-094508` · 2026-12-08
 
 <img src="../docs/photos/c/ea4d09ff419397a3-640.jpg" width="240" align="left" hspace="10">

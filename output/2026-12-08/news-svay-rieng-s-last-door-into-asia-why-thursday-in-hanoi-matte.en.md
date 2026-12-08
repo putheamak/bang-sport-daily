@@ -1,12 +1,12 @@
-# Svay Rieng's Last Door Into Asia: Why Thursday in Hanoi Matters for Cambodia's Champions
+# Out of Asia, Still in ASEAN: Why Thursday in Hanoi Matters for Svay Rieng
 
-*Out of the AFC Champions League Two on head-to-head, Preah Khan Reach Svay Rieng now have one continental competition left. They sit fourth in their Shopee Cup group, the last qualifying place, before two games in eight days.*
+*Out of the AFC Champions League Two on head-to-head, Preah Khan Reach Svay Rieng have one competition left outside Cambodia: the Shopee Cup, the club championship of the ASEAN nations. They sit fourth in their group, the last qualifying place, before two games in eight days.*
 
 **News** · 2026-12-08
 
-A week ago Preah Khan Reach Svay Rieng were knocked out of the AFC Champions League Two on the narrowest of margins: 10 points, level with Shanghai Shenhua, and out on head-to-head after a 1-0 defeat in China. On Thursday, 10 December, the Cambodian champions start again in the competition they have left. They play Công An Hà Nội away in Hanoi in the third round of the ASEAN Club Championship, the Shopee Cup.
+A week ago Preah Khan Reach Svay Rieng were knocked out of the AFC Champions League Two on the narrowest of margins: 10 points, level with Shanghai Shenhua, and out on head-to-head after a 1-0 defeat in China. On Thursday, 10 December, the Cambodian champions start again in the competition they have left. They play Công An Hà Nội away in Hanoi in the third round of the ASEAN Club Championship, the Shopee Cup, which brings together clubs from the ASEAN nations.
 
-It is now Svay Rieng's only way to stay in international football this season, and the next eight days decide a lot. After Hanoi they host Singapore's Lion City Sailors on 17 December. Then the group stage stops until the end of February.
+With the AFC campaign over, it is Svay Rieng's only competition outside Cambodia this season, and the next eight days decide a lot. After Hanoi they host Singapore's Lion City Sailors on 17 December. Then the group stage stops until the end of February.
 
 ## Where Svay Rieng stand
 
