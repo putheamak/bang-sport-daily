@@ -7360,7 +7360,21 @@
     "standards": [],
     "updated_at": "2026-12-08T21:10:19+07:00",
     "translated_at": "2026-12-08T21:10:19+07:00",
-    "published_at": "2026-12-08T17:59:19+07:00"
+    "published_at": "2026-12-08T17:59:19+07:00",
+    "embeds": [
+      {
+        "platform": "YouTube",
+        "url": "https://www.youtube.com/watch?v=hVHK3BJB5Oc",
+        "src": "https://www.youtube-nocookie.com/embed/hVHK3BJB5Oc?rel=0",
+        "caption": {
+          "en": "Full fight: Lorn Panha v Kazuki Matsumoto, K-1 World MAX 2026 Final 16, 12 September",
+          "zh": "完整比赛：洛恩·潘哈对阵日本选手 Kazuki Matsumoto，K-1 World MAX 2026 十六强赛，9月12日"
+        },
+        "account": "",
+        "height": 304
+      }
+    ],
+    "photos_override": "{\"embeds\": [{\"caption\": {\"en\": \"Full fight: Lorn Panha v Kazuki Matsumoto, K-1 World MAX 2026 Final 16, 12 September\", \"zh\": \"完整比赛：洛恩·潘哈对阵日本选手 Kazuki Matsumoto，K-1 World MAX 2026 十六强赛，9月12日\"}, \"url\": \"https://www.youtube.com/embed/hVHK3BJB5Oc\"}]}"
   },
   {
     "id": "2026-11-30-news-2df5a7",
