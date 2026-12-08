@@ -24,7 +24,7 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 
 ---
 
-## 📝 DRAFT · Lorn Panha's K-1 Shot Leads a Big International Window for Kun Khmer
+## 📝 DRAFT · From Carpenter to K-1's Last Eight: Lorn Panha Leads Kun Khmer's Big Winter Abroad
 `2026-12-01-news-2c3558` · 2026-12-01
 
 <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Lorn_Panh.jpg/1280px-Lorn_Panh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">

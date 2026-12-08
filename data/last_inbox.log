@@ -1,14 +1,10 @@
-2026-12-08 06:30:54,966 INFO Updating story 2026-12-08-news-880bab from inbox
-2026-12-08 06:30:54,966 INFO Adapting to zh ...
-2026-12-08 06:30:55,479 INFO Gemini models available: 26 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
-2026-12-08 06:31:36,155 INFO Photo check Kunlavut_Vitidsarn_Indonesia_Masters_2025.jpg (Wikimedia Commons, 540x720): OK, licence 'CC BY 3.0'
-2026-12-08 06:31:36,262 INFO Photo check Ratchanok_Intanon_Indonesia_Masters_2025.jpg (Wikimedia Commons, 540x720): OK, licence 'CC BY 3.0'
-2026-12-08 06:31:36,371 INFO Photo check The_six_medallists_in_the_women's_doubles_(Pearly_Tan).jpg (Wikimedia Commons, 503x670): OK, licence 'CC BY-SA 4.0'
-2026-12-08 06:31:36,489 INFO Photo check Alwi_Farhan.jpg (Wikimedia Commons, 5149x3433): OK, licence 'CC BY 4.0'
-2026-12-08 06:31:36,742 INFO Exported 2 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-08
-2026-12-08 06:31:37,818 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
-2026-12-08 06:31:37,917 INFO Stories kept out of Google: 51
-2026-12-08 06:31:37,919 INFO IndexNow: 1 page(s) waiting for the next run
-2026-12-08 06:31:40,273 INFO Website built: 140 published stories, 453 pages
-2026-12-08 06:31:40,274 INFO Imported 1 editor's article(s): 2026-12-08-news-880bab
-2026-12-08 06:31:40,276 INFO Gemini today (2026-12-07, Pacific): gemini-3.8-flash 31 ok / 0 failed (51,409 in / 58,418 out tokens) · estimated cost if billed: US$0.258
+2026-12-08 10:57:02,018 INFO Updating story 2026-12-01-news-2c3558 from inbox
+2026-12-08 10:57:02,018 INFO Adapting to zh ...
+2026-12-08 10:57:02,769 INFO Gemini models available: 26 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
+2026-12-08 10:57:49,036 INFO Exported 2 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-08
+2026-12-08 10:57:50,319 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
+2026-12-08 10:57:50,428 INFO Stories kept out of Google: 51
+2026-12-08 10:57:51,064 INFO IndexNow: 1 page(s) submitted (HTTP 200)
+2026-12-08 10:57:55,427 INFO Website built: 142 published stories, 457 pages
+2026-12-08 10:57:55,428 INFO Imported 1 editor's article(s): 2026-12-01-news-2c3558
+2026-12-08 10:57:55,430 INFO Gemini today (2026-12-08, Pacific): gemini-3.8-flash 1 ok / 0 failed (2,363 in / 4,145 out tokens) · estimated cost if billed: US$0.017
