@@ -1,4 +1,4 @@
-# Photo review — 2026-12-08
+# Photo review — 2026-12-09
 
 Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look at: 0**
 
@@ -136,38 +136,6 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 
 **2. 🟢 OK**<br>Caption: **Rio de Janeiro's Museum of Modern Art, venue of Friday's Women's World Cup draw**<br>2013 · CC BY-SA 3.0 · [source](https://commons.wikimedia.org/wiki/File:MAM_-_Museu_de_Arte_Moderna_do_Rio_de_Janeiro_02.jpg)<br>AI sees: _Museum of Modern Art (MAM) in Rio de Janeiro_
 <br clear="left">
-
----
-
-## ✅ live · Gan Ching Hwee Makes a Second World Final in 17 Months as Singapore's Distance Queen Keeps Climbing
-`2026-12-05-news-d4ac26` · 2026-12-05
-
-<img src="../docs/photos/c/98e78bd3977a597d-640.jpg" width="240" align="left" hspace="10">
-
-**1. ⚪ not checked** · cover<br>Caption: **Gan Ching Hwee**<br>2024 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:1_gan_ching_hwee_2024_(cropped).jpg)
-<br clear="left">
-
-<img src="../docs/photos/c/f8e22b00869bc182-640.jpg" width="240" align="left" hspace="10">
-
-**2. ⚪ not checked**<br>Caption: **The Beijing National Aquatics Centre (Water Cube), venue of the 2026 World Aquatics Swimming Championships (25m)**<br>2009 · Public domain · [source](https://commons.wikimedia.org/wiki/File:%E5%9B%BD%E5%AE%B6%E6%B8%B8%E6%B3%B3%E4%B8%AD%E5%BF%83%E5%A4%9C%E6%99%AF.jpg)
-<br clear="left">
-
----
-
-## ✅ live · Through in Asia, Struggling at Home: Why Phnom Penh Crown and Svay Rieng Are Living Opposite Seasons
-`2026-12-05-news-6976a2` · 2026-12-05
-
-<img src="../docs/photos/c/8e1d3d3196d6bb97-640.jpg" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **Smart RSN Stadium in Phnom Penh, Phnom Penh Crown's home ground**<br>Asked for: Smart RSN Stadium → got page: RSN Stadium<br>2024 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:RSN_Stadium_Pitch.jpg)<br>AI sees: _Smart RSN Stadium football pitch and Phu Cherlin Stand_
-<br clear="left">
-
-<img src="../docs/photos/c/084285315a90c207-640.jpg" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **Phnom Penh Olympic Stadium**<br>2023 · CC BY 3.0 · [source](https://commons.wikimedia.org/wiki/File:Olympic_Stadium_Phnom_Penh_SG2023.png)<br>AI sees: _Phnom Penh Olympic Stadium during the 2023 SEA Games football final_
-<br clear="left">
-
-🔗 Embedded post: [Cambodian Premier League](https://www.facebook.com/reel/1642526484586456/) — {'en': "Ewolo Ulrich Donovan scores Visakha's 86th-minute winner: NagaWorld 1-2 Visakha", 'zh': '埃沃洛·乌尔里希·多诺万第86分钟打进制胜球：NagaWorld 1-2 Visakha'}
 
 ---
 
