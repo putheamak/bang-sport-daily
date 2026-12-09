@@ -1,8 +1,10 @@
 name: Daily Bulletin video
 
-# Every night (Cloudflare scheduler at 23:00 Cambodia time; GitHub's own schedule as a late backup): a 60-second
-# clipping-style video of the day's PUBLISHED stories, English, AI voice (Charon). Nothing is posted: the video and
+# A 60-second clipping-style video of PUBLISHED stories, English, AI voice (Charon). Nothing is posted: the video and
 # its description wait in output/voice/ for the editor's approval (editor, 30 Nov 2026).
+# PAUSED (editor, 9 Dec 2026): no automatic nightly run. Made only when the editor asks: Actions > Daily Bulletin
+# video > Run workflow, and tick "Make the bulletin now". A run started without the tick (e.g. the Cloudflare
+# scheduler) does nothing and uses no Gemini.
 
 on:
   workflow_dispatch:
@@ -19,8 +21,10 @@ on:
         description: "One bulletin for the whole day (replaces the day's earlier bulletins)"
         type: boolean
         default: false
-  schedule:
-    - cron: "0 16 * * *"      # 23:00 Cambodia (backup; GitHub often starts late)
+      make:
+        description: "Make the bulletin now (the editor asked for it). Without this tick nothing is made."
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -31,6 +35,7 @@ concurrency:
 
 jobs:
   bulletin:
+    if: ${{ inputs.make }}       # paused 9 Dec 2026: only on the editor's request
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
