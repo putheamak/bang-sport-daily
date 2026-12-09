@@ -1,4 +1,4 @@
-# Photo review — 2026-12-09
+# Photo review — 2026-12-10
 
 Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look at: 0**
 
@@ -125,56 +125,6 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 <img src="../docs/photos/c/3169fd67a3ab75ec-640.jpg" width="240" align="left" hspace="10">
 
 **3. 🟢 OK**<br>Caption: **Don Bradman**<br>2018 · CC BY 2.0 · [source](https://commons.wikimedia.org/wiki/File:Don_Bradman_1930.jpg)<br>AI sees: _portrait of Australian cricketer Sir Donald Bradman_
-<br clear="left">
-
----
-
-## ✅ live · Abu Dhabi Is Locked In Until 2040. Southeast Asia Is Still Waiting for Its Turn
-`2026-12-06-news-f24187` · 2026-12-06
-
-<img src="../docs/photos/c/3a090daffc9453b9-640.jpg" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **Alex Albon, who races for Thailand with Williams**<br>2026 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Alex_Albon_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_(028A8626)_(cropped).jpg)<br>AI sees: _Alex Albon wearing Williams F1 team gear_
-<br clear="left">
-
-<img src="../docs/photos/c/a9c553768fd08f42-640.jpg" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **Yas Marina Circuit**<br>2021 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Yas_Marina_Circuit.png)<br>AI sees: _Track map diagram of the Yas Marina Circuit layout_
-<br clear="left">
-
-<img src="../docs/photos/c/77017d99bfa80e7c-640.jpg" width="240" align="left" hspace="10">
-
-**3. 🟢 OK**<br>Caption: **Max Verstappen, winner of the 2026 Bahrain Grand Prix at Sepang and of the last Malaysian Grand Prix in 2017**<br>2024 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:2024-08-25_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3973_by_Stepro_(medium_crop).jpg)<br>AI sees: _Max Verstappen in Red Bull Racing overalls on a podium_
-<br clear="left">
-
----
-
-## ✅ live · Two Tickets to Los Angeles: China Hand Puche the Olympic Job After a Record Year
-`2026-12-06-news-9f9e6d` · 2026-12-06
-
-<img src="../docs/photos/c/32702ed04ab17825-640.jpg" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **Toyota Stadium in Toyota, Aichi, where China beat Uzbekistan on penalties for Asian Games bronze in October**<br>Asked for: City of Toyota Stadium → got page: Toyota Stadium (Japan)<br>2010 · CC0 · [source](https://commons.wikimedia.org/wiki/File:Nagoya_Grampus_game_in_Toyota_Stadium_100814.JPG)<br>AI sees: _A football match inside Toyota Stadium in Toyota, Aichi_
-<br clear="left">
-
-<img src="../docs/photos/c/ef29c67cfaf9a283-640.jpg" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **Prince Abdullah Al-Faisal Sports City Stadium in Jeddah, venue of January's U-23 Asian Cup final**<br>Asked for: Prince Abdullah Al-Faisal Sports City → got page: Prince Abdullah Al-Faisal Sports City Stadium<br>2023 · CC BY-SA 2.5 · [source](https://commons.wikimedia.org/wiki/File:Prince_Abdullah_Al-Faisal_Sports_City.jpg)<br>AI sees: _interior view of Prince Abdullah Al-Faisal Sports City Stadium in Jeddah_
-<br clear="left">
-
----
-
-## ✅ live · Pot 4, With a Path: What Friday's World Cup Draw Could Mean for the Philippines
-`2026-12-06-news-3755be` · 2026-12-06
-
-<img src="../docs/photos/c/bb3ac7312e382b60-640.jpg" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **The Maracanã in Rio de Janeiro, one of the venues for the 2027 Women's World Cup**<br>2022 · CC BY-SA 3.0 de · [source](https://commons.wikimedia.org/wiki/File:Maracana_2022.jpg)<br>AI sees: _aerial view of the Maracanã Stadium in Rio de Janeiro_
-<br clear="left">
-
-<img src="../docs/photos/c/cd91478b8d7a281a-640.jpg" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **Rio de Janeiro's Museum of Modern Art, venue of Friday's Women's World Cup draw**<br>2013 · CC BY-SA 3.0 · [source](https://commons.wikimedia.org/wiki/File:MAM_-_Museu_de_Arte_Moderna_do_Rio_de_Janeiro_02.jpg)<br>AI sees: _Museum of Modern Art (MAM) in Rio de Janeiro_
 <br clear="left">
 
 ---
