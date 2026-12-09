@@ -1,10 +1,19 @@
-2026-12-08 14:09:38,988 INFO Updating story 2026-12-01-news-2c3558 from inbox
-2026-12-08 14:09:38,988 INFO Adapting to zh ...
-2026-12-08 14:09:40,542 INFO Gemini models available: 26 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
-2026-12-08 14:10:19,700 INFO Exported 2 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-08
-2026-12-08 14:10:24,388 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
-2026-12-08 14:10:24,478 INFO Stories kept out of Google: 54
-2026-12-08 14:10:25,074 INFO IndexNow: 3 page(s) submitted (HTTP 200)
-2026-12-08 14:10:29,514 INFO Website built: 143 published stories, 459 pages
-2026-12-08 14:10:29,514 INFO Imported 1 editor's article(s): 2026-12-01-news-2c3558
-2026-12-08 14:10:29,517 INFO Gemini today (2026-12-08, Pacific): gemini-3.8-flash 4 ok / 0 failed (9,209 in / 16,162 out tokens) · estimated cost if billed: US$0.068
+2026-12-09 07:33:27,934 INFO Importing editor's article: 2026-12-09-aliff-prajanchai-unification.md
+2026-12-09 07:33:27,935 INFO Adapting to zh ...
+2026-12-09 07:33:28,536 INFO Gemini models available: 27 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
+2026-12-09 07:34:00,539 INFO Looking up photos for 2026-12-09-news-dc9974: ['Aliff Sor.Dechapan', 'Prajanchai P.K.Saenchaimuaythaigym', 'Sam-A Gaiyanghadao', 'Lumpinee Boxing Stadium', 'Aliff Sor Dechapan', 'Prajanchai PK Saenchai']
+2026-12-09 07:34:01,209 INFO Photo check Prajanchai_Por._Petnamtong_5.jpg (Wikimedia Commons, 1728x3102): OK, licence 'CC BY-SA 3.0'
+2026-12-09 07:34:01,209 INFO Photo for 'Prajanchai P.K.Saenchaimuaythaigym': Prajanchai_Por._Petnamtong_5.jpg (B20180, CC BY-SA 3.0)
+2026-12-09 07:34:01,389 INFO Photo check Sam-A_Kaiyanghadaogym_5.jpg (Wikimedia Commons, 435x623): OK, licence 'CC BY-SA 3.0'
+2026-12-09 07:34:01,390 INFO Photo for 'Sam-A Gaiyanghadao': Sam-A_Kaiyanghadaogym_5.jpg (B20180, CC BY-SA 3.0)
+2026-12-09 07:34:01,568 INFO Photo check Bangkok_Lumpinee_Boxing_Stadium_1.jpg (Wikimedia Commons, 1498x902): OK, licence 'CC BY-SA 4.0'
+2026-12-09 07:34:01,569 INFO Photo for 'Lumpinee Boxing Stadium': Bangkok_Lumpinee_Boxing_Stadium_1.jpg (Mr.Sayompoo Setabhrahmana, CC BY-SA 4.0)
+2026-12-09 07:34:11,119 INFO Photo check 2026-12-09-news-dc9974 #1 'Prajanchai P.K.Saenchaimuaythaigym': OK
+2026-12-09 07:34:17,589 INFO Photo check 2026-12-09-news-dc9974 #2 'Sam-A Gaiyanghadao': OK
+2026-12-09 07:34:23,954 INFO Photo check 2026-12-09-news-dc9974 #3 'Lumpinee Boxing Stadium': OK
+2026-12-09 07:34:24,146 INFO Exported 1 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-09
+2026-12-09 07:34:25,391 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
+2026-12-09 07:34:25,495 INFO Stories kept out of Google: 55
+2026-12-09 07:34:28,877 INFO Website built: 143 published stories, 459 pages
+2026-12-09 07:34:28,877 INFO Imported 1 editor's article(s): 2026-12-09-news-dc9974
+2026-12-09 07:34:28,880 INFO Gemini today (2026-12-08, Pacific): gemini-3.8-flash 8 ok / 0 failed (15,615 in / 20,257 out tokens) · estimated cost if billed: US$0.088

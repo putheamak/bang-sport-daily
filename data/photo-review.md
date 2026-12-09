@@ -4,6 +4,26 @@ Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
+## 📝 DRAFT · From Kelantan to Lumpinee: Aliff Sor Dechapan Meets Prajanchai for Malaysia's First Undisputed ONE Title
+`2026-12-09-news-dc9974` · 2026-12-09
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Prajanchai_Por._Petnamtong_5.jpg/1280px-Prajanchai_Por._Petnamtong_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**1. 🟢 OK** · cover<br>Caption: **Prajanchai P.K.Saenchaimuaythaigym**<br>2012 · CC BY-SA 3.0 · [source](https://commons.wikimedia.org/wiki/File:Prajanchai_Por._Petnamtong_5.jpg)<br>AI sees: _Muay Thai fighter in a boxing ring wearing garlands_
+<br clear="left">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/6d/Sam-A_Kaiyanghadaogym_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+
+**2. 🟢 OK**<br>Caption: **Sam-A Gaiyanghadao**<br>2011 · CC BY-SA 3.0 · [source](https://commons.wikimedia.org/wiki/File:Sam-A_Kaiyanghadaogym_5.jpg)<br>AI sees: _Muay Thai fighter Sam-A Gaiyanghadao inside a ring wearing garlands and championship belt_
+<br clear="left">
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Bangkok_Lumpinee_Boxing_Stadium_1.jpg/1280px-Bangkok_Lumpinee_Boxing_Stadium_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**3. 🟢 OK**<br>Caption: **Lumpinee Boxing Stadium**<br>2015 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg)<br>AI sees: _Exterior of the new Lumpinee Boxing Stadium at night_
+<br clear="left">
+
+---
+
 ## 📝 DRAFT · Andrey Rublev Outlasts Daniil Medvedev to Claim Moscow WOW Cup Title
 `2026-12-06-news-377ef8` · 2026-12-06
 
