@@ -5,7 +5,7 @@
     "date": "2026-12-09",
     "created": "2026-12-09T14:34:00+07:00",
     "type": "news",
-    "status": "draft",
+    "status": "published",
     "model": "editor",
     "sport": "combat",
     "tags": [
@@ -70,7 +70,16 @@
         "url": "https://en.wikipedia.org/wiki/Prajanchai_P.K.Saenchaimuaythaigym"
       }
     ],
-    "published_to": [],
+    "published_to": [
+      {
+        "channel": "telegram-en",
+        "at": "2026-12-09T14:36:55+07:00"
+      },
+      {
+        "channel": "telegram-zh",
+        "at": "2026-12-09T14:36:56+07:00"
+      }
+    ],
     "en": {
       "headline": "From Kelantan to Lumpinee: Aliff Sor Dechapan Meets Prajanchai for Malaysia's First Undisputed ONE Title",
       "subheadline": "The 22-year-old from Kelantan became Malaysia's first ONE world titleholder by knocking out Sam-A in July. On 18 December in Bangkok he meets the champion who was injured when that belt was made, and the winner holds the only strawweight Muay Thai title.",
@@ -172,7 +181,8 @@
         "area": "sources",
         "msg": "Newest source is 141 days older than the story (2026-07-21). Check for later developments before publishing"
       }
-    ]
+    ],
+    "published_at": "2026-12-09T14:36:56+07:00"
   },
   {
     "id": "2026-12-08-news-880bab",
