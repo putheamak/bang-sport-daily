@@ -4,6 +4,26 @@ Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
+## 📝 DRAFT · Two Filipinos at Ally Pally: Nebrida and Perez Chase Southeast Asia's Best World Darts Run
+`2026-12-09-news-125f18` · 2026-12-09
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/APalace_1.jpg/1280px-APalace_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**1. 🟢 OK** · cover<br>Caption: **Alexandra Palace**<br>2021 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:APalace_1.jpg)<br>AI sees: _Aerial view of Alexandra Palace and surrounding park in London_
+<br clear="left">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/ad/Madars_Razma_2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+
+**2. 🟢 OK**<br>Caption: **Madars Razma**<br>2024 · CC BY 3.0 · [source](https://commons.wikimedia.org/wiki/File:Madars_Razma_2.png)<br>AI sees: _Madars Razma speaking at a PDC darts press conference_
+<br clear="left">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/51/Lourence_Ilagan_2025.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+
+**3. 🟢 OK**<br>Caption: **Lourence Ilagan**<br>2025 · CC BY 3.0 · [source](https://commons.wikimedia.org/wiki/File:Lourence_Ilagan_2025.png)<br>AI sees: _Lourence Ilagan at a darts media press conference_
+<br clear="left">
+
+---
+
 ## 📝 DRAFT · Andrey Rublev Outlasts Daniil Medvedev to Claim Moscow WOW Cup Title
 `2026-12-06-news-377ef8` · 2026-12-06
 
