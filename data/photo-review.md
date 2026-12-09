@@ -4,26 +4,6 @@ Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
-## 📝 DRAFT · Two Filipinos at Ally Pally: Nebrida and Perez Chase Southeast Asia's Best World Darts Run
-`2026-12-09-news-125f18` · 2026-12-09
-
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/APalace_1.jpg/1280px-APalace_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
-
-**1. ⚪ not checked** · cover<br>Caption: **Alexandra Palace in London, home of the PDC World Darts Championship from 11 December to 3 January**<br>2021 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:APalace_1.jpg)
-<br clear="left">
-
-<img src="https://upload.wikimedia.org/wikipedia/commons/a/ad/Madars_Razma_2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
-
-**2. ⚪ not checked**<br>Caption: **Latvia's Madars Razma, Paolo Nebrida's first-round opponent on 13 December**<br>2024 · CC BY 3.0 · [source](https://commons.wikimedia.org/wiki/File:Madars_Razma_2.png)
-<br clear="left">
-
-<img src="https://upload.wikimedia.org/wikipedia/commons/5/51/Lourence_Ilagan_2025.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
-
-**3. ⚪ not checked**<br>Caption: **Lourence Ilagan, the two-time PDC Asian champion, who is not in this year's field**<br>2025 · CC BY 3.0 · [source](https://commons.wikimedia.org/wiki/File:Lourence_Ilagan_2025.png)
-<br clear="left">
-
----
-
 ## 📝 DRAFT · Andrey Rublev Outlasts Daniil Medvedev to Claim Moscow WOW Cup Title
 `2026-12-06-news-377ef8` · 2026-12-06
 
@@ -60,6 +40,26 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 <img src="../docs/photos/c/eba10a07a506a959-640.jpg" width="240" align="left" hspace="10">
 
 **3. ⚪ not checked**<br>Caption: **Lumpinee Boxing Stadium in Bangkok, venue of the unification bout on 18 December**<br>2015 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg)
+<br clear="left">
+
+---
+
+## ✅ live · Two Filipinos at Ally Pally: Nebrida and Perez Chase Southeast Asia's Best World Darts Run
+`2026-12-09-news-125f18` · 2026-12-09
+
+<img src="../docs/photos/c/7106ad078d77ea79-640.jpg" width="240" align="left" hspace="10">
+
+**1. ⚪ not checked** · cover<br>Caption: **Alexandra Palace in London, home of the PDC World Darts Championship from 11 December to 3 January**<br>2021 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:APalace_1.jpg)
+<br clear="left">
+
+<img src="../docs/photos/c/d268b0ee4ef6a0ed.jpg" width="240" align="left" hspace="10">
+
+**2. ⚪ not checked**<br>Caption: **Latvia's Madars Razma, Paolo Nebrida's first-round opponent on 13 December**<br>2024 · CC BY 3.0 · [source](https://commons.wikimedia.org/wiki/File:Madars_Razma_2.png)
+<br clear="left">
+
+<img src="../docs/photos/c/f48b2f2cceea229b.jpg" width="240" align="left" hspace="10">
+
+**3. ⚪ not checked**<br>Caption: **Lourence Ilagan, the two-time PDC Asian champion, who is not in this year's field**<br>2025 · CC BY 3.0 · [source](https://commons.wikimedia.org/wiki/File:Lourence_Ilagan_2025.png)
 <br clear="left">
 
 ---

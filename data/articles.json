@@ -5,7 +5,7 @@
     "date": "2026-12-09",
     "created": "2026-12-09T14:42:32+07:00",
     "type": "news",
-    "status": "draft",
+    "status": "published",
     "model": "editor",
     "sport": "darts",
     "tags": [
@@ -70,7 +70,16 @@
         "url": "https://en.wikipedia.org/wiki/Madars_Razma"
       }
     ],
-    "published_to": [],
+    "published_to": [
+      {
+        "channel": "telegram-en",
+        "at": "2026-12-09T19:06:57+07:00"
+      },
+      {
+        "channel": "telegram-zh",
+        "at": "2026-12-09T19:06:58+07:00"
+      }
+    ],
     "en": {
       "headline": "Two Filipinos at Ally Pally: Nebrida and Perez Chase Southeast Asia's Best World Darts Run",
       "subheadline": "Paolo Nebrida and Christian Perez are the region's only players in the 128-strong field. Nebrida made Philippine history last year by reaching the last 32; here is what each faces, and when to watch from Southeast Asia.",
@@ -138,7 +147,8 @@
         "msg": "Strong claim 'for the first time': confirm it in a source before publishing"
       }
     ],
-    "photos_override": "{\"mode\": \"replace\", \"photos\": [{\"caption\": \"Alexandra Palace in London, home of the PDC World Darts Championship from 11 December to 3 January\", \"commons\": \"File:APalace_1.jpg\"}, {\"caption\": \"Latvia's Madars Razma, Paolo Nebrida's first-round opponent on 13 December\", \"commons\": \"File:Madars_Razma_2.png\"}, {\"caption\": \"Lourence Ilagan, the two-time PDC Asian champion, who is not in this year's field\", \"commons\": \"File:Lourence_Ilagan_2025.png\"}]}"
+    "photos_override": "{\"mode\": \"replace\", \"photos\": [{\"caption\": \"Alexandra Palace in London, home of the PDC World Darts Championship from 11 December to 3 January\", \"commons\": \"File:APalace_1.jpg\"}, {\"caption\": \"Latvia's Madars Razma, Paolo Nebrida's first-round opponent on 13 December\", \"commons\": \"File:Madars_Razma_2.png\"}, {\"caption\": \"Lourence Ilagan, the two-time PDC Asian champion, who is not in this year's field\", \"commons\": \"File:Lourence_Ilagan_2025.png\"}]}",
+    "published_at": "2026-12-09T19:06:58+07:00"
   },
   {
     "id": "2026-12-09-news-dc9974",
