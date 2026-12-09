@@ -1,0 +1,73 @@
+{
+ "date": "2026-12-09",
+ "paragraphs": [
+  {
+   "kind": "hook",
+   "caption": "Malaysia claim 2 top badminton seeds",
+   "spoken": "Malaysia claim 2 top badminton seeds. Badminton finals, Kun Khmer, Svay Rieng, and cricket. This is Bang Sport Daily.",
+   "ids": [
+    "2026-12-08-news-880bab"
+   ]
+  },
+  {
+   "kind": "story",
+   "caption": "Malaysia hold 2 top doubles seeds as Southeast Asia brings 9 entries to the World Tour Finals in Hangzhou, aiming to improve on last year.",
+   "spoken": "Malaysia hold 2 top doubles seeds as Southeast Asia brings 9 entries to the World Tour Finals in Hangzhou, aiming to improve on last year.",
+   "key": "Two top seeds",
+   "ids": [
+    "2026-12-08-news-880bab"
+   ],
+   "sport": "badminton",
+   "headline": "Two Top Seeds, No Defending Champion: Southeast Asia's Nine Shots at the World Tour Finals"
+  },
+  {
+   "kind": "story",
+   "caption": "Cambodia's first K-1 winner Lorn Panha enters the Yokohama final 8 on 29 December, needing 3 wins in 1 night for the title.",
+   "spoken": "Cambodia's first K-1 winner Lorn Panha enters the Yokohama final 8 on 29 December, needing 3 wins in 1 night for the title.",
+   "key": "K-1 final 8",
+   "ids": [
+    "2026-12-01-news-2c3558"
+   ],
+   "sport": "combat",
+   "headline": "From Carpenter to K-1's Last Eight: Lorn Panha Leads Kun Khmer's Big Winter Abroad"
+  },
+  {
+   "kind": "story",
+   "caption": "Knocked out of Asia, Svay Rieng visit Công An Hà Nội on Thursday, sitting 4th in Group B to stay in quarter-final contention.",
+   "spoken": "Knocked out of Asia, Svay Rieng visit Công An Hà Nội on Thursday, sitting 4th in Group B to stay in quarter-final contention.",
+   "key": "Shopee Cup clash",
+   "ids": [
+    "2026-12-08-news-094508"
+   ],
+   "sport": "football",
+   "headline": "Out of Asia, Still in ASEAN: Why Thursday in Hanoi Matters for Svay Rieng"
+  },
+  {
+   "kind": "story",
+   "caption": "In 1936, Australia's Jack Fingleton reached 100 against England, becoming the first cricketer in Test history to score centuries in 4 consecutive innings.",
+   "spoken": "In 1936, Australia's Jack Fingleton reached 100 against England, becoming the first cricketer in Test history to score centuries in 4 consecutive innings.",
+   "key": "Four straight centuries",
+   "ids": [
+    "2026-12-07-hist-3929ec"
+   ],
+   "sport": "Cricket",
+   "headline": "On This Day in 1936: Jack Fingleton Sets Test Cricket's First Four-Century Streak"
+  },
+  {
+   "kind": "outro",
+   "caption": "Full stories at bangsportdaily.com",
+   "spoken": "Full stories at bang sport daily dot com.",
+   "ids": []
+  }
+ ],
+ "style": {
+  "accent": "blue",
+  "hook": "slam",
+  "hook_bg": "accent",
+  "cap": 80,
+  "words": 2,
+  "cut": 2.8,
+  "zoom": 0.09,
+  "pattern": "stripes"
+ }
+}
