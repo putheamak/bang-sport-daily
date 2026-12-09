@@ -9,17 +9,17 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 
 <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/APalace_1.jpg/1280px-APalace_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
 
-**1. 🟢 OK** · cover<br>Caption: **Alexandra Palace**<br>2021 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:APalace_1.jpg)<br>AI sees: _Aerial view of Alexandra Palace and surrounding park in London_
+**1. ⚪ not checked** · cover<br>Caption: **Alexandra Palace in London, home of the PDC World Darts Championship from 11 December to 3 January**<br>2021 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:APalace_1.jpg)
 <br clear="left">
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/a/ad/Madars_Razma_2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
 
-**2. 🟢 OK**<br>Caption: **Madars Razma**<br>2024 · CC BY 3.0 · [source](https://commons.wikimedia.org/wiki/File:Madars_Razma_2.png)<br>AI sees: _Madars Razma speaking at a PDC darts press conference_
+**2. ⚪ not checked**<br>Caption: **Latvia's Madars Razma, Paolo Nebrida's first-round opponent on 13 December**<br>2024 · CC BY 3.0 · [source](https://commons.wikimedia.org/wiki/File:Madars_Razma_2.png)
 <br clear="left">
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/5/51/Lourence_Ilagan_2025.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
 
-**3. 🟢 OK**<br>Caption: **Lourence Ilagan**<br>2025 · CC BY 3.0 · [source](https://commons.wikimedia.org/wiki/File:Lourence_Ilagan_2025.png)<br>AI sees: _Lourence Ilagan at a darts media press conference_
+**3. ⚪ not checked**<br>Caption: **Lourence Ilagan, the two-time PDC Asian champion, who is not in this year's field**<br>2025 · CC BY 3.0 · [source](https://commons.wikimedia.org/wiki/File:Lourence_Ilagan_2025.png)
 <br clear="left">
 
 ---
@@ -49,17 +49,17 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 
 <img src="../docs/photos/c/06b67d2cf776c770-640.jpg" width="240" align="left" hspace="10">
 
-**1. 🟢 OK** · cover<br>Caption: **Prajanchai P.K.Saenchaimuaythaigym**<br>2012 · CC BY-SA 3.0 · [source](https://commons.wikimedia.org/wiki/File:Prajanchai_Por._Petnamtong_5.jpg)<br>AI sees: _Muay Thai fighter in a boxing ring wearing garlands_
+**1. ⚪ not checked** · cover<br>Caption: **Prajanchai, the ONE strawweight Muay Thai world champion, in an earlier bout**<br>2012 · CC BY-SA 3.0 · [source](https://commons.wikimedia.org/wiki/File:Prajanchai_Por._Petnamtong_5.jpg)
 <br clear="left">
 
 <img src="../docs/photos/c/9b578b18b58280e7.jpg" width="240" align="left" hspace="10">
 
-**2. 🟢 OK**<br>Caption: **Sam-A Gaiyanghadao**<br>2011 · CC BY-SA 3.0 · [source](https://commons.wikimedia.org/wiki/File:Sam-A_Kaiyanghadaogym_5.jpg)<br>AI sees: _Muay Thai fighter Sam-A Gaiyanghadao inside a ring wearing garlands and championship belt_
+**2. ⚪ not checked**<br>Caption: **Sam-A Gaiyanghadao, knocked out by Aliff in July in the fight for the interim title**<br>2011 · CC BY-SA 3.0 · [source](https://commons.wikimedia.org/wiki/File:Sam-A_Kaiyanghadaogym_5.jpg)
 <br clear="left">
 
 <img src="../docs/photos/c/eba10a07a506a959-640.jpg" width="240" align="left" hspace="10">
 
-**3. 🟢 OK**<br>Caption: **Lumpinee Boxing Stadium**<br>2015 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg)<br>AI sees: _Exterior of the new Lumpinee Boxing Stadium at night_
+**3. ⚪ not checked**<br>Caption: **Lumpinee Boxing Stadium in Bangkok, venue of the unification bout on 18 December**<br>2015 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg)
 <br clear="left">
 
 ---

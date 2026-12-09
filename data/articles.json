@@ -96,18 +96,8 @@
         "width": 1200,
         "height": 900,
         "year": 2021,
-        "subject": "Alexandra Palace",
-        "asked": "Alexandra Palace",
-        "page_title": "Alexandra Palace",
-        "check": {
-          "v": 2,
-          "key": "https://commons.wikimedia.org/wiki/file:apalace_1.jpg|Alexandra Palace",
-          "verdict": "ok",
-          "flags": [],
-          "shows": "Aerial view of Alexandra Palace and surrounding park in London",
-          "reason": "The image correctly shows Alexandra Palace ('Ally Pally'), the famous venue of the World Darts Championship.",
-          "by": "ai"
-        }
+        "subject": "Alexandra Palace in London, home of the PDC World Darts Championship from 11 December to 3 January",
+        "editor": true
       },
       {
         "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Madars_Razma_2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -119,18 +109,8 @@
         "width": 1200,
         "height": 1463,
         "year": 2024,
-        "subject": "Madars Razma",
-        "asked": "Madars Razma",
-        "page_title": "Madars Razma",
-        "check": {
-          "v": 2,
-          "key": "https://commons.wikimedia.org/wiki/file:madars_razma_2.png|Madars Razma",
-          "verdict": "ok",
-          "flags": [],
-          "shows": "Madars Razma speaking at a PDC darts press conference",
-          "reason": "The image shows Latvian professional darts player Madars Razma at a PDC press conference.",
-          "by": "ai"
-        }
+        "subject": "Latvia's Madars Razma, Paolo Nebrida's first-round opponent on 13 December",
+        "editor": true
       },
       {
         "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Lourence_Ilagan_2025.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -142,18 +122,8 @@
         "width": 1200,
         "height": 1585,
         "year": 2025,
-        "subject": "Lourence Ilagan",
-        "asked": "Lourence Ilagan",
-        "page_title": "Lourence Ilagan",
-        "check": {
-          "v": 2,
-          "key": "https://commons.wikimedia.org/wiki/file:lourence_ilagan_2025.png|Lourence Ilagan",
-          "verdict": "ok",
-          "flags": [],
-          "shows": "Lourence Ilagan at a darts media press conference",
-          "reason": "The image clearly shows Filipino professional darts player Lourence Ilagan in his darts jersey at a press conference.",
-          "by": "ai"
-        }
+        "subject": "Lourence Ilagan, the two-time PDC Asian champion, who is not in this year's field",
+        "editor": true
       }
     ],
     "standards": [
@@ -167,7 +137,8 @@
         "area": "facts",
         "msg": "Strong claim 'for the first time': confirm it in a source before publishing"
       }
-    ]
+    ],
+    "photos_override": "{\"mode\": \"replace\", \"photos\": [{\"caption\": \"Alexandra Palace in London, home of the PDC World Darts Championship from 11 December to 3 January\", \"commons\": \"File:APalace_1.jpg\"}, {\"caption\": \"Latvia's Madars Razma, Paolo Nebrida's first-round opponent on 13 December\", \"commons\": \"File:Madars_Razma_2.png\"}, {\"caption\": \"Lourence Ilagan, the two-time PDC Asian champion, who is not in this year's field\", \"commons\": \"File:Lourence_Ilagan_2025.png\"}]}"
   },
   {
     "id": "2026-12-09-news-dc9974",
@@ -275,18 +246,8 @@
         "width": 1200,
         "height": 2154,
         "year": 2012,
-        "subject": "Prajanchai P.K.Saenchaimuaythaigym",
-        "asked": "Prajanchai P.K.Saenchaimuaythaigym",
-        "page_title": "Prajanchai P.K.Saenchaimuaythaigym",
-        "check": {
-          "v": 2,
-          "key": "https://commons.wikimedia.org/wiki/file:prajanchai_por._petnamtong_5.jpg|Prajanchai P.K.Saenchaimuaythaigym",
-          "verdict": "ok",
-          "flags": [],
-          "shows": "Muay Thai fighter in a boxing ring wearing garlands",
-          "reason": "Plausibly shows a young Prajanchai (Por. Petnamtong) in a Muay Thai ring in Thailand circa 2012.",
-          "by": "ai"
-        }
+        "subject": "Prajanchai, the ONE strawweight Muay Thai world champion, in an earlier bout",
+        "editor": true
       },
       {
         "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Sam-A_Kaiyanghadaogym_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -298,18 +259,8 @@
         "width": 1200,
         "height": 1719,
         "year": 2011,
-        "subject": "Sam-A Gaiyanghadao",
-        "asked": "Sam-A Gaiyanghadao",
-        "page_title": "Sam-A Gaiyanghadao",
-        "check": {
-          "v": 2,
-          "key": "https://commons.wikimedia.org/wiki/file:sam-a_kaiyanghadaogym_5.jpg|Sam-A Gaiyanghadao",
-          "verdict": "ok",
-          "flags": [],
-          "shows": "Muay Thai fighter Sam-A Gaiyanghadao inside a ring wearing garlands and championship belt",
-          "reason": "The image correctly shows Sam-A Gaiyanghadao in a Muay Thai ring during a 2011 bout.",
-          "by": "ai"
-        }
+        "subject": "Sam-A Gaiyanghadao, knocked out by Aliff in July in the fight for the interim title",
+        "editor": true
       },
       {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Bangkok_Lumpinee_Boxing_Stadium_1.jpg/1280px-Bangkok_Lumpinee_Boxing_Stadium_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -321,18 +272,8 @@
         "width": 1200,
         "height": 723,
         "year": 2015,
-        "subject": "Lumpinee Boxing Stadium",
-        "asked": "Lumpinee Boxing Stadium",
-        "page_title": "Lumpinee Boxing Stadium",
-        "check": {
-          "v": 2,
-          "key": "https://commons.wikimedia.org/wiki/file:bangkok_lumpinee_boxing_stadium_1.jpg|Lumpinee Boxing Stadium",
-          "verdict": "ok",
-          "flags": [],
-          "shows": "Exterior of the new Lumpinee Boxing Stadium at night",
-          "reason": "The photo clearly shows the exterior of Lumpinee Boxing Stadium on Ram Inthra Road in Bangkok.",
-          "by": "ai"
-        }
+        "subject": "Lumpinee Boxing Stadium in Bangkok, venue of the unification bout on 18 December",
+        "editor": true
       }
     ],
     "standards": [
@@ -352,7 +293,8 @@
         "msg": "Newest source is 141 days older than the story (2026-07-21). Check for later developments before publishing"
       }
     ],
-    "published_at": "2026-12-09T14:36:56+07:00"
+    "published_at": "2026-12-09T14:36:56+07:00",
+    "photos_override": "{\"mode\": \"replace\", \"photos\": [{\"caption\": \"Prajanchai, the ONE strawweight Muay Thai world champion, in an earlier bout\", \"commons\": \"File:Prajanchai_Por._Petnamtong_5.jpg\"}, {\"caption\": \"Sam-A Gaiyanghadao, knocked out by Aliff in July in the fight for the interim title\", \"commons\": \"File:Sam-A_Kaiyanghadaogym_5.jpg\"}, {\"caption\": \"Lumpinee Boxing Stadium in Bangkok, venue of the unification bout on 18 December\", \"commons\": \"File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg\"}]}"
   },
   {
     "id": "2026-12-08-news-880bab",
