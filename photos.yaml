@@ -499,3 +499,25 @@
       caption:
         en: "Full fight: Lorn Panha v Kazuki Matsumoto, K-1 World MAX 2026 Final 16, 12 September"
         zh: "完整比赛：洛恩·潘哈对阵日本选手 Kazuki Matsumoto，K-1 World MAX 2026 十六强赛，9月12日"
+
+# 9 Dec 2026: the editor asked for photo captions on the Aliff v Prajanchai story (same free photos, now captioned).
+2026-12-09-news-dc9974:
+  mode: replace
+  photos:
+    - commons: "File:Prajanchai_Por._Petnamtong_5.jpg"
+      caption: "Prajanchai, the ONE strawweight Muay Thai world champion, in an earlier bout"
+    - commons: "File:Sam-A_Kaiyanghadaogym_5.jpg"
+      caption: "Sam-A Gaiyanghadao, knocked out by Aliff in July in the fight for the interim title"
+    - commons: "File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg"
+      caption: "Lumpinee Boxing Stadium in Bangkok, venue of the unification bout on 18 December"
+
+# 9 Dec 2026: captions for the Filipinos at the World Darts Championship story (editor).
+2026-12-09-news-125f18:
+  mode: replace
+  photos:
+    - commons: "File:APalace_1.jpg"
+      caption: "Alexandra Palace in London, home of the PDC World Darts Championship from 11 December to 3 January"
+    - commons: "File:Madars_Razma_2.png"
+      caption: "Latvia's Madars Razma, Paolo Nebrida's first-round opponent on 13 December"
+    - commons: "File:Lourence_Ilagan_2025.png"
+      caption: "Lourence Ilagan, the two-time PDC Asian champion, who is not in this year's field"
