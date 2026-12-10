@@ -7,9 +7,14 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 ## 📝 DRAFT · 31,128 Fans, Two Southeast Asian Stars: What the Eala-Tjen Night Meant for Manila and Jakarta
 `2026-12-10-news-0bd00e` · 2026-12-10
 
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Alex_Eala.jpg/1280px-Alex_Eala.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**1. ⚪ not checked** · cover<br>Caption: **Alex Eala, now world No. 15, ended her 2026 season with an exhibition win at home in the Philippines**<br>2022 · Public domain · [source](https://commons.wikimedia.org/wiki/File:Alex_Eala.jpg)
+<br clear="left">
+
 <img src="https://upload.wikimedia.org/wikipedia/commons/6/6e/Ealas_and_Patrick_Gregorio_%28cropped_Alexandra_Eala%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
 
-**1. 🟢 OK** · cover<br>Caption: **Alex Eala, world No. 15, ended her 2026 season with an exhibition win at home in the Philippines**<br>2025 · Public domain · [source](https://commons.wikimedia.org/wiki/File:Ealas_and_Patrick_Gregorio_(cropped_Alexandra_Eala).jpg)<br>AI sees: _Alexandra Eala smiling in official Philippine delegation attire_
+**2. ⚪ not checked**<br>Caption: **Eala at the 2025 SEA Games in Thailand, where she won the Philippines' first women's singles gold in 26 years**<br>2025 · Public domain · [source](https://commons.wikimedia.org/wiki/File:Ealas_and_Patrick_Gregorio_(cropped_Alexandra_Eala).jpg)
 <br clear="left">
 
 ---

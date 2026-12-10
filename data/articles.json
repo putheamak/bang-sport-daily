@@ -97,6 +97,19 @@
     "region": "sea",
     "images": [
       {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Alex_Eala.jpg/1280px-Alex_Eala.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Alex_Eala.jpg",
+        "artist": "an anonymous member of the Philippine Sports Commission",
+        "license": "Public domain",
+        "license_url": "",
+        "description": "Filipino tennis player Alex Eala arrives in Manila from the 2021 Southeast Asian Games in Hanoi , Vietnam, on May 23, 2022, where she won three bronze medals in the competition's tennis tournaments .",
+        "width": 1200,
+        "height": 800,
+        "year": 2022,
+        "subject": "Alex Eala, now world No. 15, ended her 2026 season with an exhibition win at home in the Philippines",
+        "editor": true
+      },
+      {
         "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Ealas_and_Patrick_Gregorio_%28cropped_Alexandra_Eala%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
         "page": "https://commons.wikimedia.org/wiki/File:Ealas_and_Patrick_Gregorio_(cropped_Alexandra_Eala).jpg",
         "artist": "Philippine Sports Commission",
@@ -106,18 +119,8 @@
         "width": 1200,
         "height": 1741,
         "year": 2025,
-        "subject": "Alex Eala, world No. 15, ended her 2026 season with an exhibition win at home in the Philippines",
-        "asked": "Alexandra Eala",
-        "page_title": "Alexandra Eala",
-        "check": {
-          "v": 2,
-          "key": "https://commons.wikimedia.org/wiki/file:ealas_and_patrick_gregorio_(cropped_alexandra_eala).jpg|Alex Eala, world No. 15, ended her 2026 season with an exhibition win at home in the Philippines",
-          "verdict": "ok",
-          "flags": [],
-          "shows": "Alexandra Eala smiling in official Philippine delegation attire",
-          "reason": "The photo clearly shows tennis player Alex Eala, matching the captioned subject.",
-          "by": "ai"
-        }
+        "subject": "Eala at the 2025 SEA Games in Thailand, where she won the Philippines' first women's singles gold in 26 years",
+        "editor": true
       }
     ],
     "zh": {
@@ -142,7 +145,8 @@
         "area": "facts",
         "msg": "Strong claim 'world record': confirm it in a source before publishing"
       }
-    ]
+    ],
+    "photos_override": "{\"mode\": \"replace\", \"photos\": [{\"caption\": \"Alex Eala, now world No. 15, ended her 2026 season with an exhibition win at home in the Philippines\", \"commons\": \"File:Alex Eala.jpg\"}, {\"caption\": \"Eala at the 2025 SEA Games in Thailand, where she won the Philippines' first women's singles gold in 26 years\", \"commons\": \"File:Ealas and Patrick Gregorio (cropped Alexandra Eala).jpg\"}, {\"caption\": \"The Philippine Arena in Bocaue, Bulacan, where 31,128 fans watched Eala and Tjen\", \"wikipedia\": \"Philippine Arena\"}]}"
   },
   {
     "id": "2026-12-09-news-125f18",
