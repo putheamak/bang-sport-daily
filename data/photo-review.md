@@ -1,4 +1,4 @@
-# Photo review — 2026-12-10
+# Photo review — 2026-12-11
 
 Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look at: 0**
 
@@ -137,26 +137,6 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 <img src="../docs/photos/c/1d22d0d99c21b370-640.jpg" width="240" align="left" hspace="10">
 
 **3. 🟢 OK**<br>Caption: **Hàng Đẫy Stadium in Hanoi, home of Công An Hà Nội**<br>2018 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Hang_Day.jpg)<br>AI sees: _Hàng Đẫy Stadium in Hanoi_
-<br clear="left">
-
----
-
-## ✅ live · On This Day in 1936: Jack Fingleton Sets Test Cricket's First Four-Century Streak
-`2026-12-07-hist-3929ec` · 2026-12-07
-
-<img src="../docs/photos/c/b64f8edae7f588c8-640.jpg" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **Jack Fingleton**<br>2018 · Public domain · [source](https://commons.wikimedia.org/wiki/File:Jack_Fingleton.jpg)<br>AI sees: _Vintage black-and-white portrait of cricketer Jack Fingleton_
-<br clear="left">
-
-<img src="../docs/photos/c/a015f181329dde07-640.jpg" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **The Gabba**<br>2012 · CC BY 2.0 · [source](https://commons.wikimedia.org/wiki/File:The_Gabba_Panorama.jpg)<br>AI sees: _A panoramic view of a cricket match at The Gabba_
-<br clear="left">
-
-<img src="../docs/photos/c/3169fd67a3ab75ec-640.jpg" width="240" align="left" hspace="10">
-
-**3. 🟢 OK**<br>Caption: **Don Bradman**<br>2018 · CC BY 2.0 · [source](https://commons.wikimedia.org/wiki/File:Don_Bradman_1930.jpg)<br>AI sees: _portrait of Australian cricketer Sir Donald Bradman_
 <br clear="left">
 
 ---
