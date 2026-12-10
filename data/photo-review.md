@@ -37,6 +37,8 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 **2. 🟢 OK**<br>Caption: **Morodok Techo National Stadium in Phnom Penh, where Svay Rieng host Lion City Sailors on 17 December**<br>2021 · CC BY-SA 3.0 · [source](https://commons.wikimedia.org/wiki/File:Morodok_Techno_Stadium_in_2021.png)<br>AI sees: _Morodok Techo National Stadium in Phnom Penh_
 <br clear="left">
 
+🔗 Embedded post: [ASEAN United FC (official Shopee Cup account)](https://www.facebook.com/reel/1190403653499940/) — {'en': 'Official highlights: Công An Hà Nội 1-1 PKR Svay Rieng, Shopee Cup Group B, Hanoi', 'zh': '官方集锦：河内公安 1-1 柴桢，东盟俱乐部锦标赛B组，河内'}
+
 ---
 
 ## ✅ live · 31,128 Fans, Two Southeast Asian Stars: What the Eala-Tjen Night Meant for Manila and Jakarta

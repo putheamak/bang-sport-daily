@@ -148,7 +148,22 @@
         "msg": "Private-life or legal topic ('Police'). Only include it if it is the news itself, confirmed by a major outlet, and stated neutrally"
       }
     ],
-    "published_at": "2026-12-10T22:02:10+07:00"
+    "published_at": "2026-12-10T22:02:10+07:00",
+    "embeds": [
+      {
+        "platform": "Facebook",
+        "url": "https://www.facebook.com/reel/1190403653499940/",
+        "src": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1190403653499940%2F&show_text=true&width=267&height=476",
+        "caption": {
+          "en": "Official highlights: Công An Hà Nội 1-1 PKR Svay Rieng, Shopee Cup Group B, Hanoi",
+          "zh": "官方集锦：河内公安 1-1 柴桢，东盟俱乐部锦标赛B组，河内"
+        },
+        "account": "ASEAN United FC (official Shopee Cup account)",
+        "height": 591,
+        "vertical": true
+      }
+    ],
+    "photos_override": "{\"embeds\": [{\"account\": \"ASEAN United FC (official Shopee Cup account)\", \"caption\": {\"en\": \"Official highlights: Công An Hà Nội 1-1 PKR Svay Rieng, Shopee Cup Group B, Hanoi\", \"zh\": \"官方集锦：河内公安 1-1 柴桢，东盟俱乐部锦标赛B组，河内\"}, \"url\": \"https://www.facebook.com/reel/1190403653499940/\"}]}"
   },
   {
     "id": "2026-12-10-news-0bd00e",
