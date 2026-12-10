@@ -521,3 +521,14 @@
       caption: "Latvia's Madars Razma, Paolo Nebrida's first-round opponent on 13 December"
     - commons: "File:Lourence_Ilagan_2025.png"
       caption: "Lourence Ilagan, the two-time PDC Asian champion, who is not in this year's field"
+
+# 10 Dec 2026: Eala v Tjen story. Import found 1 photo, and it was a reused cover; new cover plus a second Eala photo and the venue.
+2026-12-10-news-0bd00e:
+  mode: replace
+  photos:
+    - commons: "File:Alex Eala.jpg"
+      caption: "Alex Eala, now world No. 15, ended her 2026 season with an exhibition win at home in the Philippines"
+    - commons: "File:Ealas and Patrick Gregorio (cropped Alexandra Eala).jpg"
+      caption: "Eala at the 2025 SEA Games in Thailand, where she won the Philippines' first women's singles gold in 26 years"
+    - wikipedia: "Philippine Arena"
+      caption: "The Philippine Arena in Bocaue, Bulacan, where 31,128 fans watched Eala and Tjen"
