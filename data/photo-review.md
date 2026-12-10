@@ -4,6 +4,16 @@ Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
+## 📝 DRAFT · 31,128 Fans, Two Southeast Asian Stars: What the Eala-Tjen Night Meant for Manila and Jakarta
+`2026-12-10-news-0bd00e` · 2026-12-10
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/6e/Ealas_and_Patrick_Gregorio_%28cropped_Alexandra_Eala%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+
+**1. 🟢 OK** · cover<br>Caption: **Alex Eala, world No. 15, ended her 2026 season with an exhibition win at home in the Philippines**<br>2025 · Public domain · [source](https://commons.wikimedia.org/wiki/File:Ealas_and_Patrick_Gregorio_(cropped_Alexandra_Eala).jpg)<br>AI sees: _Alexandra Eala smiling in official Philippine delegation attire_
+<br clear="left">
+
+---
+
 ## 📝 DRAFT · Andrey Rublev Outlasts Daniil Medvedev to Claim Moscow WOW Cup Title
 `2026-12-06-news-377ef8` · 2026-12-06
 

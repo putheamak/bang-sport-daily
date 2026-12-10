@@ -1,22 +1,14 @@
-2026-12-09 07:42:02,685 INFO Importing editor's article: 2026-12-09-filipinos-world-darts-championship.md
-2026-12-09 07:42:02,685 INFO Adapting to zh ...
-2026-12-09 07:42:03,555 INFO Gemini models available: 27 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
-2026-12-09 07:42:32,596 INFO Looking up photos for 2026-12-09-news-125f18: ['Paolo Nebrida', 'Christian Perez (darts player)', 'Alexandra Palace', 'Madars Razma', 'Christian Perez', 'Lourence Ilagan']
-2026-12-09 07:42:32,942 INFO Photo check Paolo_Nebrida_-_22.12.2024.png (Wikimedia Commons, 331x445): REFUSED, smaller than 400 px wide (licence 'CC BY 3.0' is fine)
-2026-12-09 07:42:32,942 WARNING No free-licence photo for 'Paolo Nebrida' (Paolo_Nebrida_-_22.12.2024.png)
-2026-12-09 07:42:33,950 INFO Photo check APalace_1.jpg (Wikimedia Commons, 3985x2989): OK, licence 'CC BY-SA 4.0'
-2026-12-09 07:42:33,950 INFO Photo for 'Alexandra Palace': APalace_1.jpg (Jack Rose, CC BY-SA 4.0)
-2026-12-09 07:42:34,236 INFO Photo check Madars_Razma_2.png (Wikimedia Commons, 576x702): OK, licence 'CC BY 3.0'
-2026-12-09 07:42:34,236 INFO Photo for 'Madars Razma': Madars_Razma_2.png (DARTS NOW, CC BY 3.0)
-2026-12-09 07:42:35,060 INFO Photo check Lourence_Ilagan_2025.png (Wikimedia Commons, 611x807): OK, licence 'CC BY 3.0'
-2026-12-09 07:42:35,060 INFO Photo for 'Lourence Ilagan': Lourence_Ilagan_2025.png (DARTS NOW, CC BY 3.0)
-2026-12-09 07:42:42,488 INFO Photo check 2026-12-09-news-125f18 #1 'Alexandra Palace': OK
-2026-12-09 07:42:49,047 INFO Photo check 2026-12-09-news-125f18 #2 'Madars Razma': OK
-2026-12-09 07:42:55,947 INFO Photo check 2026-12-09-news-125f18 #3 'Lourence Ilagan': OK
-2026-12-09 07:42:56,136 INFO Exported 2 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-09
-2026-12-09 07:42:57,778 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
-2026-12-09 07:42:57,820 INFO Stories kept out of Google: 55
-2026-12-09 07:42:57,822 INFO IndexNow: 2 page(s) waiting for the next run
-2026-12-09 07:43:00,774 INFO Website built: 144 published stories, 461 pages
-2026-12-09 07:43:00,774 INFO Imported 1 editor's article(s): 2026-12-09-news-125f18
-2026-12-09 07:43:00,776 INFO Gemini today (2026-12-08, Pacific): gemini-3.8-flash 12 ok / 0 failed (21,755 in / 24,040 out tokens) · estimated cost if billed: US$0.106
+2026-12-10 06:56:48,663 INFO Importing editor's article: 2026-12-10-eala-tjen-philippine-arena.md
+2026-12-10 06:56:48,663 INFO Adapting to zh ...
+2026-12-10 06:56:49,532 INFO Gemini models available: 27 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
+2026-12-10 06:57:17,554 INFO Photo check Ealas_and_Patrick_Gregorio_(cropped_Alexandra_Eala).jpg (Wikimedia Commons, 313x454): OK, licence 'Public domain'
+2026-12-10 06:57:17,772 WARNING No free-licence lead photo for Wikipedia article 'Janice Tjen'
+2026-12-10 06:57:17,940 INFO Photo check Philippine_Arena_drone_2_(Bocaue,_Bulacan;_08-22-2026).jpg (English Wikipedia only, 4000x3000): REFUSED, licence 'CC-BY-SA-4.0' (a file kept only on Wikipedia must be public domain)
+2026-12-10 06:57:17,940 WARNING No free-licence lead photo for Wikipedia article 'Philippine Arena'
+2026-12-10 06:57:24,148 INFO Photo check 2026-12-10-news-0bd00e #1 'Alex Eala, world No. 15, ended her 2026 ': OK
+2026-12-10 06:57:24,428 INFO Exported 1 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-10
+2026-12-10 06:57:25,660 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
+2026-12-10 06:57:25,758 INFO Stories kept out of Google: 58
+2026-12-10 06:57:30,475 INFO Website built: 145 published stories, 463 pages
+2026-12-10 06:57:30,476 INFO Imported 1 editor's article(s): 2026-12-10-news-0bd00e
+2026-12-10 06:57:30,478 INFO Gemini today (2026-12-09, Pacific): gemini-3.8-flash 2 ok / 0 failed (2,987 in / 3,161 out tokens) · estimated cost if billed: US$0.014
