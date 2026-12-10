@@ -5,7 +5,7 @@
     "date": "2026-12-10",
     "created": "2026-12-10T21:57:37+07:00",
     "type": "news",
-    "status": "draft",
+    "status": "published",
     "model": "editor",
     "sport": "football",
     "tags": [
@@ -59,7 +59,16 @@
         "url": "https://aseanutdfc.com/asean-club-championship"
       }
     ],
-    "published_to": [],
+    "published_to": [
+      {
+        "channel": "telegram-en",
+        "at": "2026-12-10T22:02:09+07:00"
+      },
+      {
+        "channel": "telegram-zh",
+        "at": "2026-12-10T22:02:10+07:00"
+      }
+    ],
     "en": {
       "headline": "Ten-Man Svay Rieng Hold Out Until the 91st Minute in Hanoi as Lion City Shake Up Shopee Cup Group B",
       "subheadline": "Svay Rieng led for almost 80 minutes, 72 of them a man down, before Công An Hà Nội equalised in stoppage time. Lion City Sailors beat Persib 3-0 and Johor stay perfect.",
@@ -138,7 +147,8 @@
         "area": "ethics",
         "msg": "Private-life or legal topic ('Police'). Only include it if it is the news itself, confirmed by a major outlet, and stated neutrally"
       }
-    ]
+    ],
+    "published_at": "2026-12-10T22:02:10+07:00"
   },
   {
     "id": "2026-12-10-news-0bd00e",
