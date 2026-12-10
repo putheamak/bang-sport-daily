@@ -4,6 +4,21 @@ Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
+## 📝 DRAFT · Ten-Man Svay Rieng Hold Out Until the 91st Minute in Hanoi as Lion City Shake Up Shopee Cup Group B
+`2026-12-10-news-4fa147` · 2026-12-10
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/13/Hang_Day.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+
+**1. 🟢 OK** · cover<br>Caption: **Hàng Đẫy Stadium in Hanoi, where Svay Rieng drew 1-1 with Công An Hà Nội**<br>2018 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Hang_Day.jpg)<br>AI sees: _Hàng Đẫy Stadium in Hanoi_
+<br clear="left">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5b/Morodok_Techno_Stadium_in_2021.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+
+**2. 🟢 OK**<br>Caption: **Morodok Techo National Stadium in Phnom Penh, where Svay Rieng host Lion City Sailors on 17 December**<br>2021 · CC BY-SA 3.0 · [source](https://commons.wikimedia.org/wiki/File:Morodok_Techno_Stadium_in_2021.png)<br>AI sees: _Morodok Techo National Stadium in Phnom Penh_
+<br clear="left">
+
+---
+
 ## 📝 DRAFT · Andrey Rublev Outlasts Daniil Medvedev to Claim Moscow WOW Cup Title
 `2026-12-06-news-377ef8` · 2026-12-06
 

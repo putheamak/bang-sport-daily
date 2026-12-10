@@ -1,14 +1,13 @@
-2026-12-10 06:56:48,663 INFO Importing editor's article: 2026-12-10-eala-tjen-philippine-arena.md
-2026-12-10 06:56:48,663 INFO Adapting to zh ...
-2026-12-10 06:56:49,532 INFO Gemini models available: 27 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
-2026-12-10 06:57:17,554 INFO Photo check Ealas_and_Patrick_Gregorio_(cropped_Alexandra_Eala).jpg (Wikimedia Commons, 313x454): OK, licence 'Public domain'
-2026-12-10 06:57:17,772 WARNING No free-licence lead photo for Wikipedia article 'Janice Tjen'
-2026-12-10 06:57:17,940 INFO Photo check Philippine_Arena_drone_2_(Bocaue,_Bulacan;_08-22-2026).jpg (English Wikipedia only, 4000x3000): REFUSED, licence 'CC-BY-SA-4.0' (a file kept only on Wikipedia must be public domain)
-2026-12-10 06:57:17,940 WARNING No free-licence lead photo for Wikipedia article 'Philippine Arena'
-2026-12-10 06:57:24,148 INFO Photo check 2026-12-10-news-0bd00e #1 'Alex Eala, world No. 15, ended her 2026 ': OK
-2026-12-10 06:57:24,428 INFO Exported 1 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-10
-2026-12-10 06:57:25,660 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
-2026-12-10 06:57:25,758 INFO Stories kept out of Google: 58
-2026-12-10 06:57:30,475 INFO Website built: 145 published stories, 463 pages
-2026-12-10 06:57:30,476 INFO Imported 1 editor's article(s): 2026-12-10-news-0bd00e
-2026-12-10 06:57:30,478 INFO Gemini today (2026-12-09, Pacific): gemini-3.8-flash 2 ok / 0 failed (2,987 in / 3,161 out tokens) · estimated cost if billed: US$0.014
+2026-12-10 14:57:10,724 INFO Importing editor's article: 2026-12-10-shopee-cup-svay-rieng-hanoi.md
+2026-12-10 14:57:10,724 INFO Adapting to zh ...
+2026-12-10 14:57:11,169 INFO Gemini models available: 27 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
+2026-12-10 14:57:37,481 INFO Photo check Hang_Day.jpg (Wikimedia Commons, 660x440): OK, licence 'CC BY-SA 4.0'
+2026-12-10 14:57:37,605 INFO Photo check Morodok_Techno_Stadium_in_2021.png (Wikimedia Commons, 1073x631): OK, licence 'CC BY-SA 3.0'
+2026-12-10 14:57:44,785 INFO Photo check 2026-12-10-news-4fa147 #1 'Hàng Đẫy Stadium in Hanoi, where Svay Ri': OK
+2026-12-10 14:57:52,385 INFO Photo check 2026-12-10-news-4fa147 #2 'Morodok Techo National Stadium in Phnom ': OK
+2026-12-10 14:57:52,550 INFO Exported 2 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-10
+2026-12-10 14:57:53,611 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
+2026-12-10 14:57:53,711 INFO Stories kept out of Google: 60
+2026-12-10 14:57:56,400 INFO Website built: 146 published stories, 465 pages
+2026-12-10 14:57:56,400 INFO Imported 1 editor's article(s): 2026-12-10-news-4fa147
+2026-12-10 14:57:56,403 INFO Gemini today (2026-12-10, Pacific): gemini-3.8-flash 3 ok / 0 failed (4,574 in / 3,176 out tokens) · estimated cost if billed: US$0.015
