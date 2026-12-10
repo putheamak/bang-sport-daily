@@ -29,7 +29,7 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 
 <img src="../docs/photos/c/f8cd80b16d6cae07-640.jpg" width="240" align="left" hspace="10">
 
-**1. ⚪ not checked** · cover<br>Caption: **Alex Eala, now world No. 15, ended her 2026 season with an exhibition win at home in the Philippines**<br>2022 · Public domain · [source](https://commons.wikimedia.org/wiki/File:Alex_Eala.jpg)
+**1. ⚪ not checked** · cover<br>Caption: **Alex Eala back in Manila from the 2021 SEA Games in Hanoi, in May 2022. She ends 2026 as world No. 15**<br>2022 · Public domain · [source](https://commons.wikimedia.org/wiki/File:Alex_Eala.jpg)
 <br clear="left">
 
 <img src="../docs/photos/c/c7d38392820be851.jpg" width="240" align="left" hspace="10">
