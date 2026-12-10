@@ -4,21 +4,6 @@ Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
-## 📝 DRAFT · 31,128 Fans, Two Southeast Asian Stars: What the Eala-Tjen Night Meant for Manila and Jakarta
-`2026-12-10-news-0bd00e` · 2026-12-10
-
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Alex_Eala.jpg/1280px-Alex_Eala.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
-
-**1. ⚪ not checked** · cover<br>Caption: **Alex Eala, now world No. 15, ended her 2026 season with an exhibition win at home in the Philippines**<br>2022 · Public domain · [source](https://commons.wikimedia.org/wiki/File:Alex_Eala.jpg)
-<br clear="left">
-
-<img src="https://upload.wikimedia.org/wikipedia/commons/6/6e/Ealas_and_Patrick_Gregorio_%28cropped_Alexandra_Eala%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
-
-**2. ⚪ not checked**<br>Caption: **Eala at the 2025 SEA Games in Thailand, where she won the Philippines' first women's singles gold in 26 years**<br>2025 · Public domain · [source](https://commons.wikimedia.org/wiki/File:Ealas_and_Patrick_Gregorio_(cropped_Alexandra_Eala).jpg)
-<br clear="left">
-
----
-
 ## 📝 DRAFT · Andrey Rublev Outlasts Daniil Medvedev to Claim Moscow WOW Cup Title
 `2026-12-06-news-377ef8` · 2026-12-06
 
@@ -35,6 +20,21 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Anna_Kalinskaya_%282025_DC_Open%29_01_%28cropped%29.jpg/1280px-Anna_Kalinskaya_%282025_DC_Open%29_01_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
 
 **3. 🟢 OK**<br>Caption: **Anna Kalinskaya**<br>2025 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Anna_Kalinskaya_(2025_DC_Open)_01_(cropped).jpg)<br>AI sees: _Anna Kalinskaya in tennis kit and visor_
+<br clear="left">
+
+---
+
+## ✅ live · 31,128 Fans, Two Southeast Asian Stars: What the Eala-Tjen Night Meant for Manila and Jakarta
+`2026-12-10-news-0bd00e` · 2026-12-10
+
+<img src="../docs/photos/c/f8cd80b16d6cae07-640.jpg" width="240" align="left" hspace="10">
+
+**1. ⚪ not checked** · cover<br>Caption: **Alex Eala, now world No. 15, ended her 2026 season with an exhibition win at home in the Philippines**<br>2022 · Public domain · [source](https://commons.wikimedia.org/wiki/File:Alex_Eala.jpg)
+<br clear="left">
+
+<img src="../docs/photos/c/c7d38392820be851.jpg" width="240" align="left" hspace="10">
+
+**2. ⚪ not checked**<br>Caption: **Eala at the 2025 SEA Games in Thailand, where she won the Philippines' first women's singles gold in 26 years**<br>2025 · Public domain · [source](https://commons.wikimedia.org/wiki/File:Ealas_and_Patrick_Gregorio_(cropped_Alexandra_Eala).jpg)
 <br clear="left">
 
 ---

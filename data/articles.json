@@ -5,7 +5,7 @@
     "date": "2026-12-10",
     "created": "2026-12-10T13:57:17+07:00",
     "type": "news",
-    "status": "draft",
+    "status": "published",
     "model": "editor",
     "sport": "tennis",
     "tags": [
@@ -86,7 +86,16 @@
         "url": "https://en.wikipedia.org/wiki/Janice_Tjen"
       }
     ],
-    "published_to": [],
+    "published_to": [
+      {
+        "channel": "telegram-en",
+        "at": "2026-12-10T14:39:25+07:00"
+      },
+      {
+        "channel": "telegram-zh",
+        "at": "2026-12-10T14:39:26+07:00"
+      }
+    ],
     "en": {
       "headline": "31,128 Fans, Two Southeast Asian Stars: What the Eala-Tjen Night Meant for Manila and Jakarta",
       "subheadline": "Alex Eala beat Janice Tjen 17-15 on games before the biggest tennis crowd in Philippine history. For both players, and both countries, the result mattered less than the stage.",
@@ -131,14 +140,9 @@
     },
     "standards": [
       {
-        "level": "BLOCK",
+        "level": "WARN",
         "area": "photos",
-        "msg": "Only 1 picture(s). Rule: at least 2 relevant pictures (people in the story, venue, match card). Add free photos in photos.yaml, or use publish-anyway if no free photo exists"
-      },
-      {
-        "level": "BLOCK",
-        "area": "photos",
-        "msg": "The cover photo is already the cover of another recent story. Choose a different free photo in photos.yaml (a person in the story, another view of the venue), or use publish-anyway if none exists"
+        "msg": "Cover photo is from 2022. Use the most recent free photo available (for example the latest title celebration), even if it is not from this event"
       },
       {
         "level": "INFO",
@@ -146,7 +150,8 @@
         "msg": "Strong claim 'world record': confirm it in a source before publishing"
       }
     ],
-    "photos_override": "{\"mode\": \"replace\", \"photos\": [{\"caption\": \"Alex Eala, now world No. 15, ended her 2026 season with an exhibition win at home in the Philippines\", \"commons\": \"File:Alex Eala.jpg\"}, {\"caption\": \"Eala at the 2025 SEA Games in Thailand, where she won the Philippines' first women's singles gold in 26 years\", \"commons\": \"File:Ealas and Patrick Gregorio (cropped Alexandra Eala).jpg\"}, {\"caption\": \"The Philippine Arena in Bocaue, Bulacan, where 31,128 fans watched Eala and Tjen\", \"wikipedia\": \"Philippine Arena\"}]}"
+    "photos_override": "{\"mode\": \"replace\", \"photos\": [{\"caption\": \"Alex Eala, now world No. 15, ended her 2026 season with an exhibition win at home in the Philippines\", \"commons\": \"File:Alex Eala.jpg\"}, {\"caption\": \"Eala at the 2025 SEA Games in Thailand, where she won the Philippines' first women's singles gold in 26 years\", \"commons\": \"File:Ealas and Patrick Gregorio (cropped Alexandra Eala).jpg\"}, {\"caption\": \"The Philippine Arena in Bocaue, Bulacan, where 31,128 fans watched Eala and Tjen\", \"wikipedia\": \"Philippine Arena\"}]}",
+    "published_at": "2026-12-10T14:39:26+07:00"
   },
   {
     "id": "2026-12-09-news-125f18",
