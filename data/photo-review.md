@@ -4,6 +4,16 @@ Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
+## 📝 DRAFT · A Record Nobody Can Break: Indonesia Enter Guinness World Records as the First FIFA ASEAN Cup Winners
+`2026-12-11-news-293d30` · 2026-12-11
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b6/Emil_Audero%2C_2023_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+
+**1. 🟢 OK** · cover<br>Caption: **Emil Audero**<br>2023 · CC BY 3.0 · [source](https://commons.wikimedia.org/wiki/File:Emil_Audero,_2023_(cropped).png)<br>AI sees: _portrait of football goalkeeper Emil Audero smiling outdoors_
+<br clear="left">
+
+---
+
 ## 📝 DRAFT · Andrey Rublev Outlasts Daniil Medvedev to Claim Moscow WOW Cup Title
 `2026-12-06-news-377ef8` · 2026-12-06
 
