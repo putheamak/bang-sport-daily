@@ -5,7 +5,7 @@
     "date": "2026-12-11",
     "created": "2026-12-11T16:25:44+07:00",
     "type": "news",
-    "status": "draft",
+    "status": "published",
     "model": "editor",
     "sport": "football",
     "tags": [
@@ -69,7 +69,16 @@
         "url": "https://bandung.viva.co.id/bola/60131-timnas-indonesia-siapkan-laga-kandang-di-fifa-matchday-maret-2027"
       }
     ],
-    "published_to": [],
+    "published_to": [
+      {
+        "channel": "telegram-en",
+        "at": "2026-12-11T20:02:11+07:00"
+      },
+      {
+        "channel": "telegram-zh",
+        "at": "2026-12-11T20:02:11+07:00"
+      }
+    ],
     "en": {
       "headline": "Singapore's First Asian Cup on Merit Was Next Month. Now the Lions Wait Almost a Year",
       "subheadline": "The Asian Cup has moved to December 2027. Singapore's coach now has a contract that ends before the tournament starts, and World Cup qualifiers come first.",
@@ -168,7 +177,8 @@
       }
     ],
     "updated_at": "2026-12-11T16:28:14+07:00",
-    "translated_at": "2026-12-11T16:28:14+07:00"
+    "translated_at": "2026-12-11T16:28:14+07:00",
+    "published_at": "2026-12-11T20:02:11+07:00"
   },
   {
     "id": "2026-12-11-news-293d30",
