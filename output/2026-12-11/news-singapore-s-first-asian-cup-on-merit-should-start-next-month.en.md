@@ -1,40 +1,28 @@
-# Singapore's First Asian Cup on Merit Should Start Next Month. Now the Lions Wait Almost Another Year
+# Singapore's First Asian Cup on Merit Was Next Month. Now the Lions Wait Almost a Year
 
-*The Asian Cup in Saudi Arabia has moved from January 2027 to December 2027. For Singapore, back for the first time since hosting in 1984, that means a coach's contract to rethink, a 31-man camp this week and a World Cup qualifying campaign first.*
+*The Asian Cup has moved to December 2027. Singapore's coach now has a contract that ends before the tournament starts, and World Cup qualifiers come first.*
 
 **News** · 2026-12-11
 
-Next month should have been the biggest of Singapore's football life. The Lions qualified for the AFC Asian Cup on merit for the first time, and the tournament in Saudi Arabia was due to start on 7 January 2027. Instead it will start on 23 December 2027 and run to 21 January 2028. The Asian Football Confederation moved it on 3 November, citing "exceptional circumstances" in the region and the travel problems they cause. The new dates still need FIFA's approval.
+Singapore were due to play their first Asian Cup earned on the pitch next month. They will now wait almost a year. On 3 November the Asian Football Confederation moved the tournament in Saudi Arabia from 7 January–5 February 2027 to 23 December 2027–21 January 2028, citing security and travel problems in the region. FIFA still has to approve the new dates.
 
-Singapore's only previous Asian Cup was in 1984, when they qualified as hosts, ESPN noted. They sealed this place with a win in Hong Kong in November 2025. The wait for a first Asian Cup earned on the pitch has become almost a year longer.
+The Lions' only previous Asian Cup was in 1984, when they qualified as hosts. They earned this place with a win in Hong Kong in November 2025.
 
-## A coach whose contract no longer fits
+## The coach's contract no longer fits
 
-The delay landed hardest on the bench. Gavin Lee, 36, was made permanent head coach in November 2025 on an 18-month deal that was meant to run through the Asian Cup, CNA and ESPN reported. With the tournament now in December 2027, the contract ends before it begins.
+Gavin Lee, 36, became permanent head coach in November 2025 on an 18-month deal meant to run through the Asian Cup, CNA and ESPN reported. It now ends before the tournament starts. Lee confirmed talks with the Football Association of Singapore in November. "It is what it is. It's not in our control," he said. No decision has been announced.
 
-Lee confirmed in November that he had spoken to the Football Association of Singapore's executive committee. "It is what it is. It's not in our control," he said of the postponement, adding that both sides would "evaluate what has been done" and that an announcement would come in due time. No decision has been announced.
+## A camp with no match
 
-## Thirty-one players in camp this week
+Lee has 31 players in a training camp from 7 to 15 December, Little Big Red Dot reported. Four are new to the senior squad, and 13 have no senior cap. The coach wants a wider pool ready for March, when Singapore start qualifying for the 2030 World Cup. That campaign now comes before the Asian Cup, not after it.
 
-Lee is using the empty month in his own way. Singapore are in a centralised training camp from 7 to 15 December, with 31 players and no match planned, Little Big Red Dot reported. Four are new to the senior squad: Balestier Khalsa defender Bill Mamadou, Hougang United winger Khairin Nadim and the Young Lions pair Iryan Fandi and Ikram Mikhail. Thirteen of the 31 have no senior cap. Experienced names include Faris Ramli (93 caps), goalkeeper Izwan Mahbud (85) and Shah Shahiran (52).
+## Four Southeast Asian teams waiting
 
-The coach said the aim was to keep continuity between the November and March international windows and to build "a wider pool of players" who know his principles. March matters for another reason: it is when Singapore's first-round qualifying for the 2030 World Cup begins. Those qualifiers will now come before the Asian Cup, not after it.
+- **Singapore:** Group D with Australia, Iraq and Tajikistan.
+- **Vietnam:** Group E with South Korea, the UAE and Yemen.
+- **Thailand and Indonesia:** Group F with Japan and Qatar, a rematch of October's FIFA ASEAN Cup final.
 
-## Four Southeast Asian teams, one long wait
-
-Singapore are not alone. Thailand, Vietnam and Indonesia also qualified, making four Southeast Asian teams in the 24-team finals. Each had shaped 2026 around a January tournament.
-
-- **Singapore** are in Group D with Australia, Iraq and Tajikistan.
-- **Vietnam** are in Group E with South Korea, the United Arab Emirates and Yemen.
-- **Thailand and Indonesia** are together in Group F with Japan and Qatar, a rematch of this year's first FIFA ASEAN Cup final.
-
-Indonesia have already felt the knock-on effects. A planned November friendly in Jordan was dropped over the security situation, and PSSI is now looking for a home match in March instead, VIVA reported.
-
-## What happens next
-
-The fixture list for the new dates has not been published, and the eight stadiums in Riyadh, Jeddah and Al Khobar remain the venues for now. Tickets already sold stay valid, with refunds available until 5 January 2027, according to Football360.
-
-The new window also falls over Christmas and New Year, the busiest period of the European club season, which could make it harder to release players based in Europe. For Singapore, whose current camp squad comes mostly from home clubs, that matters less than the clock. Lee's side now have a year to grow rather than a month, and a contract question to settle first.
+The revised fixtures have not been published. The new window also falls in Europe's Christmas and New Year club schedule, which could make player release harder. For Singapore, the more pressing question is who will be in charge when the tournament starts.
 
 ---
 **Sources**
