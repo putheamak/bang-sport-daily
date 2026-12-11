@@ -1,4 +1,4 @@
-# Photo review — 2026-12-11
+# Photo review — 2026-12-12
 
 Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look at: 0**
 
@@ -132,51 +132,6 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 <img src="../docs/photos/c/f48b2f2cceea229b.jpg" width="240" align="left" hspace="10">
 
 **3. ⚪ not checked**<br>Caption: **Lourence Ilagan, the two-time PDC Asian champion, who is not in this year's field**<br>2025 · CC BY 3.0 · [source](https://commons.wikimedia.org/wiki/File:Lourence_Ilagan_2025.png)
-<br clear="left">
-
----
-
-## ✅ live · Two Top Seeds, No Defending Champion: Southeast Asia's Nine Shots at the World Tour Finals
-`2026-12-08-news-880bab` · 2026-12-08
-
-<img src="../docs/photos/c/be4ead8dcccd99b9.jpg" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **Kunlavut Vitidsarn, Thailand's men's singles hope, opens against Lakshya Sen on Wednesday**<br>2025 · CC BY 3.0 · [source](https://commons.wikimedia.org/wiki/File:Kunlavut_Vitidsarn_Indonesia_Masters_2025.jpg)<br>AI sees: _Thai badminton player Kunlavut Vitidsarn holding a medal at Indonesia Masters_
-<br clear="left">
-
-<img src="../docs/photos/c/8c64691398572ee1.jpg" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **Ratchanok Intanon, a four-time semi-finalist at the season finale**<br>2025 · CC BY 3.0 · [source](https://commons.wikimedia.org/wiki/File:Ratchanok_Intanon_Indonesia_Masters_2025.jpg)<br>AI sees: _Thai badminton player Ratchanok Intanon holding a winner's medal_
-<br clear="left">
-
-<img src="../docs/photos/c/c1f16b4d24741fb9.jpg" width="240" align="left" hspace="10">
-
-**3. 🟢 OK**<br>Caption: **Pearly Tan, who with Thinaah Muralitharan is top seed in the women's doubles**<br>2022 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:The_six_medallists_in_the_women%27s_doubles_(Pearly_Tan).jpg)<br>AI sees: _Badminton player Pearly Tan smiling in Malaysian team kit_
-<br clear="left">
-
-<img src="../docs/photos/c/40a6f9c4342f549f-640.jpg" width="240" align="left" hspace="10">
-
-**4. 🟢 OK**<br>Caption: **Indonesia's Alwi Farhan, winner of two Super 500 titles in 2026**<br>2024 · CC BY 4.0 · [source](https://commons.wikimedia.org/wiki/File:Alwi_Farhan.jpg)<br>AI sees: _Indonesian badminton player Alwi Farhan playing at a tournament_
-<br clear="left">
-
----
-
-## ✅ live · Out of Asia, Still in ASEAN: Why Thursday in Hanoi Matters for Svay Rieng
-`2026-12-08-news-094508` · 2026-12-08
-
-<img src="../docs/photos/c/ea4d09ff419397a3-640.jpg" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **Hanoi, where Svay Rieng play Công An Hà Nội on Thursday**<br>2025 · CC0 · [source](https://commons.wikimedia.org/wiki/File:Hanoi_skyline_with_Ba_Vi_Mountain.jpg)<br>AI sees: _Hanoi skyline at sunset with Ba Vi mountain range in background_
-<br clear="left">
-
-<img src="../docs/photos/c/d297230cb6db425d-640.jpg" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **Morodok Techo National Stadium in Phnom Penh, where Svay Rieng beat Port 4-1 and host Lion City Sailors on 17 December**<br>2021 · CC BY-SA 3.0 · [source](https://commons.wikimedia.org/wiki/File:Morodok_Techno_Stadium_in_2021.png)<br>AI sees: _Morodok Techo National Stadium in Phnom Penh_
-<br clear="left">
-
-<img src="../docs/photos/c/1d22d0d99c21b370-640.jpg" width="240" align="left" hspace="10">
-
-**3. 🟢 OK**<br>Caption: **Hàng Đẫy Stadium in Hanoi, home of Công An Hà Nội**<br>2018 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Hang_Day.jpg)<br>AI sees: _Hàng Đẫy Stadium in Hanoi_
 <br clear="left">
 
 ---
