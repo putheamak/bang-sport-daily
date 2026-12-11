@@ -1,3 +1,7 @@
-2026-12-10 15:47:09,058 INFO Stories kept out of Google: 61
-2026-12-10 15:47:09,687 INFO IndexNow: 2 page(s) submitted (HTTP 200)
-2026-12-10 15:47:12,879 INFO Website built: 147 published stories, 467 pages
+2026-12-11 09:21:01,276 INFO Photo check Asian_Games_2018_GBK_Stadium_10.jpg (English Wikipedia only, 6000x3856): REFUSED, licence 'CC-BY-SA-4.0' (a file kept only on Wikipedia must be public domain)
+2026-12-11 09:21:01,276 WARNING No free-licence lead photo for Wikipedia article 'Gelora Bung Karno Main Stadium'
+2026-12-11 09:21:01,418 INFO Photo check Group_photo_of_Indonesia_national_football_team.jpg (Wikimedia Commons, 2560x1664): OK, licence 'Public domain'
+2026-12-11 09:21:01,692 INFO Photo check John_Herdman_WC2022.jpg (Wikimedia Commons, 384x528): OK, licence 'CC BY 4.0'
+2026-12-11 09:21:01,693 INFO Photos for 2026-12-11-news-293d30 set from photos.yaml (3 photo(s))
+2026-12-11 09:21:01,874 INFO Stories kept out of Google: 62
+2026-12-11 09:21:06,553 INFO Website built: 147 published stories, 467 pages

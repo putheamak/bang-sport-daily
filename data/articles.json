@@ -88,6 +88,34 @@
     },
     "images": [
       {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Group_photo_of_Indonesia_national_football_team.jpg/1280px-Group_photo_of_Indonesia_national_football_team.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Group_photo_of_Indonesia_national_football_team.jpg",
+        "artist": "BPMI Sekretariat Presiden/Muchlis Jr",
+        "license": "Public domain",
+        "license_url": "",
+        "description": "President Prabowo Subianto said that the Indonesia national football team's victory against the People's Republic of China (PRC) on the Asian Qualification for the 2026 FIFA World Cup was a big step f",
+        "width": 1200,
+        "height": 780,
+        "year": 2025,
+        "subject": "Indonesia's squad after beating China in 2026 World Cup qualifying, June 2025",
+        "editor": true
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/John_Herdman_WC2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File:John_Herdman_WC2022.jpg",
+        "artist": "Hossein Zohrevand",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "description": "Canadian football coach John Herdman with the national Canadian football team on the world cup 2022 in Qatar. First game against Belgium.",
+        "width": 1200,
+        "height": 1650,
+        "year": 2022,
+        "subject": "John Herdman, Indonesia's head coach, who received the Guinness certificate with PSSI chairman Erick Thohir",
+        "asked": "John Herdman",
+        "page_title": "John Herdman",
+        "editor": false
+      },
+      {
         "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Emil_Audero%2C_2023_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
         "page": "https://commons.wikimedia.org/wiki/File:Emil_Audero,_2023_(cropped).png",
         "artist": "Corner Sampdoriano",
@@ -122,7 +150,8 @@
         "area": "facts",
         "msg": "Strong claim 'unbeaten': confirm it in a source before publishing"
       }
-    ]
+    ],
+    "photos_override": "{\"mode\": \"add\", \"photos\": [{\"caption\": \"Gelora Bung Karno Stadium in Jakarta, where Indonesia beat Thailand on penalties in the first FIFA ASEAN Cup final on 5 October\", \"wikipedia\": \"Gelora Bung Karno Main Stadium\"}, {\"caption\": \"Indonesia's squad after beating China in 2026 World Cup qualifying, June 2025\", \"commons\": \"Group photo of Indonesia national football team.jpg\"}, {\"caption\": \"John Herdman, Indonesia's head coach, who received the Guinness certificate with PSSI chairman Erick Thohir\", \"wikipedia\": \"John Herdman\"}]}"
   },
   {
     "id": "2026-12-10-news-4fa147",
