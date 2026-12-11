@@ -4,6 +4,26 @@ Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
+## 📝 DRAFT · Singapore's First Asian Cup on Merit Should Start Next Month. Now the Lions Wait Almost Another Year
+`2026-12-11-news-100336` · 2026-12-11
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Singapore_Singapore-Sports-Hub-with-National-Stadium-01.jpg/1280px-Singapore_Singapore-Sports-Hub-with-National-Stadium-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**1. 🟢 OK** · cover<br>Caption: **National Stadium, Singapore**<br>2015 · CC BY-SA 3.0 · [source](https://commons.wikimedia.org/wiki/File:Singapore_Singapore-Sports-Hub-with-National-Stadium-01.jpg)<br>AI sees: _Singapore National Stadium at the Singapore Sports Hub_
+<br clear="left">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ee/Faris_Ramli%2C_2014_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+
+**2. 🟢 OK**<br>Caption: **Faris Ramli**<br>2014 · CC BY-SA 3.0 · [source](https://commons.wikimedia.org/wiki/File:Faris_Ramli,_2014_(cropped).jpg)<br>AI sees: _Faris Ramli in a LionsXII football jersey_
+<br clear="left">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/94/1_izwan_mahbud_2014_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+
+**3. 🟢 OK**<br>Caption: **Izwan Mahbud**<br>2014 · CC BY-SA 3.0 · [source](https://commons.wikimedia.org/wiki/File:1_izwan_mahbud_2014_(cropped).jpg)<br>AI sees: _Izwan Mahbud playing goalkeeper for LionsXII_
+<br clear="left">
+
+---
+
 ## 📝 DRAFT · Andrey Rublev Outlasts Daniil Medvedev to Claim Moscow WOW Cup Title
 `2026-12-06-news-377ef8` · 2026-12-06
 

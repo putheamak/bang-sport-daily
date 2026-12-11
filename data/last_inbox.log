@@ -1,19 +1,20 @@
-2026-12-11 09:15:47,768 INFO Importing editor's article: 2026-12-11-indonesia-guinness-fifa-asean-cup.md
-2026-12-11 09:15:47,768 INFO Adapting to zh ...
-2026-12-11 09:15:48,475 INFO Gemini models available: 27 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
-2026-12-11 09:16:17,122 INFO Looking up photos for 2026-12-11-news-293d30: ['Gelora Bung Karno Stadium', 'John Herdman', 'Erick Thohir', 'Emil Audero']
-2026-12-11 09:16:17,585 INFO Photo check Asian_Games_2018_GBK_Stadium_10.jpg (English Wikipedia only, 6000x3856): REFUSED, licence 'CC-BY-SA-4.0' (a file kept only on Wikipedia must be public domain)
-2026-12-11 09:16:17,585 WARNING No free-licence photo for 'Gelora Bung Karno Stadium' (Asian_Games_2018_GBK_Stadium_10.jpg)
-2026-12-11 09:16:17,873 INFO Photo check John_Herdman_WC2022.jpg (Wikimedia Commons, 384x528): REFUSED, smaller than 400 px wide (licence 'CC BY 4.0' is fine)
-2026-12-11 09:16:17,873 WARNING No free-licence photo for 'John Herdman' (John_Herdman_WC2022.jpg)
-2026-12-11 09:16:18,169 INFO Photo check Erick_Thohir,_Menteri_BUMN.png (Wikimedia Commons, 278x359): REFUSED, smaller than 400 px wide (licence 'Public domain' is fine)
-2026-12-11 09:16:18,169 WARNING No free-licence photo for 'Erick Thohir' (Erick_Thohir,_Menteri_BUMN.png)
-2026-12-11 09:16:18,453 INFO Photo check Emil_Audero,_2023_(cropped).png (Wikimedia Commons, 474x632): OK, licence 'CC BY 3.0'
-2026-12-11 09:16:18,453 INFO Photo for 'Emil Audero': Emil_Audero,_2023_(cropped).png (Corner Sampdoriano, CC BY 3.0)
-2026-12-11 09:16:27,259 INFO Photo check 2026-12-11-news-293d30 #1 'Emil Audero': OK
-2026-12-11 09:16:27,459 INFO Exported 1 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-11
-2026-12-11 09:16:29,209 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
-2026-12-11 09:16:29,255 INFO Stories kept out of Google: 62
-2026-12-11 09:16:32,352 INFO Website built: 147 published stories, 467 pages
-2026-12-11 09:16:32,352 INFO Imported 1 editor's article(s): 2026-12-11-news-293d30
-2026-12-11 09:16:32,354 INFO Gemini today (2026-12-11, Pacific): gemini-3.8-flash 2 ok / 0 failed (2,906 in / 3,194 out tokens) · estimated cost if billed: US$0.014
+2026-12-11 09:25:10,965 INFO Importing editor's article: 2026-12-11-singapore-asian-cup-wait.md
+2026-12-11 09:25:10,966 INFO Adapting to zh ...
+2026-12-11 09:25:11,532 INFO Gemini models available: 27 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
+2026-12-11 09:25:44,639 INFO Looking up photos for 2026-12-11-news-100336: ['National Stadium, Singapore', 'Faris Ramli', 'Izwan Mahbud', 'King Fahd International Stadium', 'Gavin Lee', 'Shah Shahiran']
+2026-12-11 09:25:44,898 INFO Photo check Singapore_Singapore-Sports-Hub-with-National-Stadium-01.jpg (Wikimedia Commons, 5666x3267): OK, licence 'CC BY-SA 3.0'
+2026-12-11 09:25:44,899 INFO Photo for 'National Stadium, Singapore': Singapore_Singapore-Sports-Hub-with-National-Stadium-01.jpg (CEphoto, Uwe Aranas, CC BY-SA 3.0)
+2026-12-11 09:25:45,085 INFO Photo check Faris_Ramli,_2014_(cropped).jpg (Wikimedia Commons, 1033x1377): OK, licence 'CC BY-SA 3.0'
+2026-12-11 09:25:45,085 INFO Photo for 'Faris Ramli': Faris_Ramli,_2014_(cropped).jpg (Chensiyuan, CC BY-SA 3.0)
+2026-12-11 09:25:45,308 INFO Photo check 1_izwan_mahbud_2014_(cropped).jpg (Wikimedia Commons, 1059x1476): OK, licence 'CC BY-SA 3.0'
+2026-12-11 09:25:45,308 INFO Photo for 'Izwan Mahbud': 1_izwan_mahbud_2014_(cropped).jpg (Chensiyuan, CC BY-SA 3.0)
+2026-12-11 09:25:51,553 INFO Photo check 2026-12-11-news-100336 #1 'National Stadium, Singapore': OK
+2026-12-11 09:25:58,097 INFO Photo check 2026-12-11-news-100336 #2 'Faris Ramli': OK
+2026-12-11 09:26:05,030 INFO Photo check 2026-12-11-news-100336 #3 'Izwan Mahbud': OK
+2026-12-11 09:26:05,245 INFO Exported 2 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-11
+2026-12-11 09:26:10,942 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
+2026-12-11 09:26:11,124 INFO Stories kept out of Google: 62
+2026-12-11 09:26:11,127 INFO IndexNow: 1 page(s) waiting for the next run
+2026-12-11 09:26:14,479 INFO Website built: 148 published stories, 469 pages
+2026-12-11 09:26:14,479 INFO Imported 1 editor's article(s): 2026-12-11-news-100336
+2026-12-11 09:26:14,482 INFO Gemini today (2026-12-11, Pacific): gemini-3.8-flash 6 ok / 0 failed (8,842 in / 6,745 out tokens) · estimated cost if billed: US$0.032
