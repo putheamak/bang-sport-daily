@@ -156,6 +156,20 @@ same colour or hook as the night before), the BANG logo stays. Vary the hook and
    a world championship, a title decider, a record, a major transfer or retirement), not routine results.
    Once the editor picks one, the agent researches it, writes it as an editor's article in `inbox/`, and publishes
    only on the editor's word. Gemini still does the small jobs (Chinese translation on import, photo checks, radar).
+   **Pitches and editor's articles (editor, 11 Dec 2026):**
+   - Stories are **short and sharp**: about 300-400 words, a clear headline, the news and the outcome first, no
+     padding (minimum 250 words for news still applies). Pitches are short too: numbered, verified facts with links,
+     ending "Reply with the number(s) you want written."
+   - Every pitch must be genuinely different from the big outlets. A global event alone is not enough (Fury v Joshua
+     was turned down): find the Southeast Asian or Cambodian side, or a story reported mainly in another language
+     (e.g. Indonesia's Guinness record, from Indonesian outlets). If the editor finds no pitch interesting, research
+     again later the same day with fresh topics, never re-pitch the rejected ones.
+   - "Post now" from the editor means publish the article as soon as it passes the checks, without sending the
+     text for review first. "Post tonight" means import it as a draft now and publish in the evening, between the
+     18:37 and 21:37 runs (e.g. 20:00), after a quick check for new developments; if the facts have changed, hold it
+     and tell the editor. A story that cannot be ready for review in time is dropped, not rushed.
+   - After publishing, the editor may ask for captions: one per story, a hook line, 2-3 facts from the story only,
+     the story link, and hashtags.
 5. Keep `COMPLIANCE.md` and this file up to date when a rule changes, with the date and the reason.
 
 ## Languages and Google (editor, 1 Dec 2026)

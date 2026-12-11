@@ -135,3 +135,12 @@ outlets' headlines, with links. To stay within Google's rules:
     editor's Telegram list and the writer). Every published fact is cited to the original outlet.
   - **Before applying for AdSense:** replace the remaining Google News searches (Kun Khmer, Cambodia, Southeast
     Asia, Chinese and Russian combat) with direct feeds or official sources where possible.
+
+## Editor's articles: length, pitches, publishing words (11 Dec 2026)
+- Reason: with Gemini writing paused (7 Dec), the editor reviews every pitch and article himself and wants less to
+  read and more value per story. Details in AGENTS.md rule 5 ("Pitches and editor's articles").
+- Short and sharp: about 300-400 words, outcome first; the 250-word news minimum still applies.
+- Pitches must differ from the big outlets (Southeast Asian/Cambodian angle or non-English reporting); a global
+  event alone is not enough.
+- "Post now" = publish once the checks pass, without pre-review; "post tonight" = draft now, publish about 20:00
+  after re-checking the facts. Still only on the editor's word for that story (rule 1).
