@@ -4,21 +4,6 @@ Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
-## 📝 DRAFT · Vietnam Keep Kim Sang-sik for a Year That Ends Against His Own Country
-`2026-12-12-news-cb7244` · 2026-12-12
-
-<img src="https://upload.wikimedia.org/wikipedia/commons/3/32/My_dinh_stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **Mỹ Đình National Stadium**<br>Asked for: My Dinh National Stadium → got page: Mỹ Đình National Stadium<br>2008 · Public domain · [source](https://commons.wikimedia.org/wiki/File:My_dinh_stadium.jpg)<br>AI sees: _Exterior of Mỹ Đình National Stadium in Hanoi_
-<br clear="left">
-
-<img src="https://upload.wikimedia.org/wikipedia/commons/a/aa/Park_Hang-seo_1_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **Park Hang-seo**<br>2018 · CC BY 3.0 · [source](https://commons.wikimedia.org/wiki/File:Park_Hang-seo_1_(cropped).JPG)<br>AI sees: _portrait of football manager Park Hang-seo_
-<br clear="left">
-
----
-
 ## 📝 DRAFT · Andrey Rublev Outlasts Daniil Medvedev to Claim Moscow WOW Cup Title
 `2026-12-06-news-377ef8` · 2026-12-06
 
@@ -35,6 +20,21 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Anna_Kalinskaya_%282025_DC_Open%29_01_%28cropped%29.jpg/1280px-Anna_Kalinskaya_%282025_DC_Open%29_01_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
 
 **3. 🟢 OK**<br>Caption: **Anna Kalinskaya**<br>2025 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Anna_Kalinskaya_(2025_DC_Open)_01_(cropped).jpg)<br>AI sees: _Anna Kalinskaya in tennis kit and visor_
+<br clear="left">
+
+---
+
+## ✅ live · Vietnam Keep Kim Sang-sik for a Year That Ends Against His Own Country
+`2026-12-12-news-cb7244` · 2026-12-12
+
+<img src="../docs/photos/c/7d38da5b7ae2938a.jpg" width="240" align="left" hspace="10">
+
+**1. 🟢 OK** · cover<br>Caption: **Mỹ Đình National Stadium**<br>Asked for: My Dinh National Stadium → got page: Mỹ Đình National Stadium<br>2008 · Public domain · [source](https://commons.wikimedia.org/wiki/File:My_dinh_stadium.jpg)<br>AI sees: _Exterior of Mỹ Đình National Stadium in Hanoi_
+<br clear="left">
+
+<img src="../docs/photos/c/9f28d60b978193a5-640.jpg" width="240" align="left" hspace="10">
+
+**2. 🟢 OK**<br>Caption: **Park Hang-seo**<br>2018 · CC BY 3.0 · [source](https://commons.wikimedia.org/wiki/File:Park_Hang-seo_1_(cropped).JPG)<br>AI sees: _portrait of football manager Park Hang-seo_
 <br clear="left">
 
 ---

@@ -5,7 +5,7 @@
     "date": "2026-12-12",
     "created": "2026-12-12T14:46:28+07:00",
     "type": "news",
-    "status": "draft",
+    "status": "published",
     "model": "editor",
     "sport": "football",
     "tags": [
@@ -65,7 +65,16 @@
         "url": "https://en.wikipedia.org/wiki/2027_SEA_Games"
       }
     ],
-    "published_to": [],
+    "published_to": [
+      {
+        "channel": "telegram-en",
+        "at": "2026-12-12T15:50:25+07:00"
+      },
+      {
+        "channel": "telegram-zh",
+        "at": "2026-12-12T15:50:26+07:00"
+      }
+    ],
     "en": {
       "headline": "Vietnam Keep Kim Sang-sik for a Year That Ends Against His Own Country",
       "subheadline": "The Vietnam Football Federation has agreed new terms with its Korean coach. The deal is not yet signed, its length is still unclear, and 2027 brings World Cup qualifiers, a SEA Games defence and an Asian Cup group with South Korea.",
@@ -139,7 +148,8 @@
         "area": "sources",
         "msg": "No major or official outlet among the sources (e.g. BBC, Reuters, AP, ESPN, the Guardian, FIFA/UEFA/AFC, the club or federation)"
       }
-    ]
+    ],
+    "published_at": "2026-12-12T15:50:26+07:00"
   },
   {
     "id": "2026-12-11-news-100336",
