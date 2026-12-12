@@ -1,19 +1,20 @@
-2026-12-12 07:46:08,791 INFO Importing editor's article: 2026-12-12-kim-sang-sik-vietnam-contract.md
-2026-12-12 07:46:08,791 INFO Adapting to zh ...
-2026-12-12 07:46:09,396 INFO Gemini models available: 27 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
-2026-12-12 07:46:28,278 INFO Looking up photos for 2026-12-12-news-cb7244: ['Kim Sang-sik', 'Vietnam national football team', 'My Dinh National Stadium', 'Park Hang-seo']
-2026-12-12 07:46:28,532 INFO Photo check Kim_Sang_Sik_in_December_2024.png (Wikimedia Commons, 211x281): REFUSED, smaller than 400 px wide (licence 'CC BY-SA 3.0' is fine)
-2026-12-12 07:46:28,532 WARNING No free-licence photo for 'Kim Sang-sik' (Kim_Sang_Sik_in_December_2024.png)
-2026-12-12 07:46:28,633 WARNING No free-licence photo for 'Vietnam national football team' (Flag_of_Vietnam.svg)
-2026-12-12 07:46:28,826 INFO Photo check My_dinh_stadium.jpg (Wikimedia Commons, 600x409): OK, licence 'Public domain'
-2026-12-12 07:46:28,827 INFO Photo for 'My Dinh National Stadium': My_dinh_stadium.jpg (Mr Vinx, Public domain)
-2026-12-12 07:46:29,034 INFO Photo check Park_Hang-seo_1_(cropped).JPG (Wikimedia Commons, 1006x1346): OK, licence 'CC BY 3.0'
-2026-12-12 07:46:29,034 INFO Photo for 'Park Hang-seo': Park_Hang-seo_1_(cropped).JPG (DangTungDuong at Vietnamese Wikipedia, CC BY 3.0)
-2026-12-12 07:46:35,288 INFO Photo check 2026-12-12-news-cb7244 #1 'Mỹ Đình National Stadium': OK
-2026-12-12 07:46:41,918 INFO Photo check 2026-12-12-news-cb7244 #2 'Park Hang-seo': OK
-2026-12-12 07:46:42,112 INFO Exported 1 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-12
-2026-12-12 07:46:42,909 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
-2026-12-12 07:46:43,017 INFO Stories kept out of Google: 65
-2026-12-12 07:46:46,689 INFO Website built: 149 published stories, 471 pages
-2026-12-12 07:46:46,689 INFO Imported 1 editor's article(s): 2026-12-12-news-cb7244
-2026-12-12 07:46:46,692 INFO Gemini today (2026-12-11, Pacific): gemini-3.8-flash 10 ok / 0 failed (13,863 in / 11,606 out tokens) · estimated cost if billed: US$0.054
+2026-12-12 09:10:32,019 INFO Importing editor's article: 2026-12-12-joshua-fury-cardiff.md
+2026-12-12 09:10:32,020 INFO Adapting to zh ...
+2026-12-12 09:10:32,708 INFO Gemini models available: 27 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
+2026-12-12 09:10:52,064 INFO Looking up photos for 2026-12-12-news-216019: ['Anthony Joshua', 'Tyson Fury', 'Principality Stadium', 'Martin Bakole', 'Deontay Wilder', 'Murat Gassiev']
+2026-12-12 09:10:52,362 INFO Photo check Anthony_Joshua_Press_Conference_(cropped).jpg (Wikimedia Commons, 2478x2934): OK, licence 'CC BY-SA 4.0'
+2026-12-12 09:10:52,362 INFO Photo for 'Anthony Joshua': Anthony_Joshua_Press_Conference_(cropped).jpg (JazzyJoeyD, CC BY-SA 4.0)
+2026-12-12 09:10:52,673 INFO Photo check Tyson_Fury_at_Place_Bell,_Laval_Quebec,_Canada_-_Dec_16_2017_(cropped).jpg (Wikimedia Commons, 781x945): OK, licence 'CC BY-SA 4.0'
+2026-12-12 09:10:52,673 INFO Photo for 'Tyson Fury': Tyson_Fury_at_Place_Bell,_Laval_Quebec,_Canada_-_Dec_16_2017_(cropped).jpg (Mike DiDomizio, CC BY-SA 4.0)
+2026-12-12 09:10:52,958 INFO Photo check Principality_Stadium_May_3,_2016.jpg (Wikimedia Commons, 2496x1664): OK, licence 'CC BY 2.0'
+2026-12-12 09:10:52,958 INFO Photo for 'Principality Stadium': Principality_Stadium_May_3,_2016.jpg (Clint Budd from About 15 miles North of , CC BY 2.0)
+2026-12-12 09:11:00,632 INFO Photo check 2026-12-12-news-216019 #1 'Anthony Joshua': OK
+2026-12-12 09:11:06,735 INFO Photo check 2026-12-12-news-216019 #2 'Tyson Fury': OK
+2026-12-12 09:11:13,463 INFO Photo check 2026-12-12-news-216019 #3 'Millennium Stadium': WRONG — asked for 'Principality Stadium' but the photo comes from the page 'Millennium Stadium'
+2026-12-12 09:11:13,642 INFO Exported 2 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-12
+2026-12-12 09:11:14,643 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
+2026-12-12 09:11:14,685 INFO Stories kept out of Google: 65
+2026-12-12 09:11:15,212 INFO IndexNow: 1 page(s) submitted (HTTP 200)
+2026-12-12 09:11:18,254 INFO Website built: 150 published stories, 473 pages
+2026-12-12 09:11:18,254 INFO Imported 1 editor's article(s): 2026-12-12-news-216019
+2026-12-12 09:11:18,257 INFO Gemini today (2026-12-12, Pacific): gemini-3.8-flash 4 ok / 0 failed (5,674 in / 2,676 out tokens) · estimated cost if billed: US$0.014

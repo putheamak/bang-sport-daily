@@ -1,8 +1,28 @@
 # Photo review — 2026-12-12
 
-Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look at: 0**
+Drafts and stories published in the last 3 days. **🔴 wrong: 1 · 🟠 to look at: 0**
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
+
+## 📝 DRAFT · Joshua Beats Fury on a Majority Decision as 74,000 in Cardiff Boo a Fight Years in the Making
+`2026-12-12-news-216019` · 2026-12-12
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Anthony_Joshua_Press_Conference_%28cropped%29.jpg/1280px-Anthony_Joshua_Press_Conference_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**1. 🟢 OK** · cover<br>Caption: **Anthony Joshua**<br>2019 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Anthony_Joshua_Press_Conference_(cropped).jpg)<br>AI sees: _boxer Anthony Joshua speaking at a press conference_
+<br clear="left">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/8d/Tyson_Fury_at_Place_Bell%2C_Laval_Quebec%2C_Canada_-_Dec_16_2017_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+
+**2. 🟢 OK**<br>Caption: **Tyson Fury**<br>2017 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Tyson_Fury_at_Place_Bell,_Laval_Quebec,_Canada_-_Dec_16_2017_(cropped).jpg)<br>AI sees: _boxer Tyson Fury ringside at a boxing match_
+<br clear="left">
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Principality_Stadium_May_3%2C_2016.jpg/1280px-Principality_Stadium_May_3%2C_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**3. 🔴 WRONG**<br>Caption: **Millennium Stadium**<br>Asked for: Principality Stadium → got page: Millennium Stadium<br>2016 · CC BY 2.0 · [source](https://commons.wikimedia.org/wiki/File:Principality_Stadium_May_3,_2016.jpg)<br>AI sees: _Aerial view of Millennium Stadium in Cardiff_<br>Why: The photo clearly shows the Millennium Stadium (Principality Stadium) in Cardiff next to the River Taff.<br>⚑ asked for 'Principality Stadium' but the photo comes from the page 'Millennium Stadium'
+<br clear="left">
+
+---
 
 ## 📝 DRAFT · Andrey Rublev Outlasts Daniil Medvedev to Claim Moscow WOW Cup Title
 `2026-12-06-news-377ef8` · 2026-12-06
