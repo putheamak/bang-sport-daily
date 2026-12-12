@@ -1,10 +1,19 @@
-2026-12-11 09:27:46,883 INFO Updating story 2026-12-11-news-100336 from inbox
-2026-12-11 09:27:46,883 INFO Adapting to zh ...
-2026-12-11 09:27:48,451 INFO Gemini models available: 27 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
-2026-12-11 09:28:14,851 INFO Exported 2 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-11
-2026-12-11 09:28:15,738 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
-2026-12-11 09:28:15,852 INFO Stories kept out of Google: 62
-2026-12-11 09:28:15,855 INFO IndexNow: 1 page(s) waiting for the next run
-2026-12-11 09:28:19,624 INFO Website built: 148 published stories, 469 pages
-2026-12-11 09:28:19,624 INFO Imported 1 editor's article(s): 2026-12-11-news-100336
-2026-12-11 09:28:19,627 INFO Gemini today (2026-12-11, Pacific): gemini-3.8-flash 7 ok / 0 failed (9,773 in / 9,096 out tokens) · estimated cost if billed: US$0.041
+2026-12-12 07:46:08,791 INFO Importing editor's article: 2026-12-12-kim-sang-sik-vietnam-contract.md
+2026-12-12 07:46:08,791 INFO Adapting to zh ...
+2026-12-12 07:46:09,396 INFO Gemini models available: 27 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
+2026-12-12 07:46:28,278 INFO Looking up photos for 2026-12-12-news-cb7244: ['Kim Sang-sik', 'Vietnam national football team', 'My Dinh National Stadium', 'Park Hang-seo']
+2026-12-12 07:46:28,532 INFO Photo check Kim_Sang_Sik_in_December_2024.png (Wikimedia Commons, 211x281): REFUSED, smaller than 400 px wide (licence 'CC BY-SA 3.0' is fine)
+2026-12-12 07:46:28,532 WARNING No free-licence photo for 'Kim Sang-sik' (Kim_Sang_Sik_in_December_2024.png)
+2026-12-12 07:46:28,633 WARNING No free-licence photo for 'Vietnam national football team' (Flag_of_Vietnam.svg)
+2026-12-12 07:46:28,826 INFO Photo check My_dinh_stadium.jpg (Wikimedia Commons, 600x409): OK, licence 'Public domain'
+2026-12-12 07:46:28,827 INFO Photo for 'My Dinh National Stadium': My_dinh_stadium.jpg (Mr Vinx, Public domain)
+2026-12-12 07:46:29,034 INFO Photo check Park_Hang-seo_1_(cropped).JPG (Wikimedia Commons, 1006x1346): OK, licence 'CC BY 3.0'
+2026-12-12 07:46:29,034 INFO Photo for 'Park Hang-seo': Park_Hang-seo_1_(cropped).JPG (DangTungDuong at Vietnamese Wikipedia, CC BY 3.0)
+2026-12-12 07:46:35,288 INFO Photo check 2026-12-12-news-cb7244 #1 'Mỹ Đình National Stadium': OK
+2026-12-12 07:46:41,918 INFO Photo check 2026-12-12-news-cb7244 #2 'Park Hang-seo': OK
+2026-12-12 07:46:42,112 INFO Exported 1 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-12
+2026-12-12 07:46:42,909 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
+2026-12-12 07:46:43,017 INFO Stories kept out of Google: 65
+2026-12-12 07:46:46,689 INFO Website built: 149 published stories, 471 pages
+2026-12-12 07:46:46,689 INFO Imported 1 editor's article(s): 2026-12-12-news-cb7244
+2026-12-12 07:46:46,692 INFO Gemini today (2026-12-11, Pacific): gemini-3.8-flash 10 ok / 0 failed (13,863 in / 11,606 out tokens) · estimated cost if billed: US$0.054
