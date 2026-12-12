@@ -1,4 +1,4 @@
-# Photo review — 2026-12-12
+# Photo review — 2026-12-13
 
 Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look at: 0**
 
@@ -122,46 +122,6 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 <img src="../docs/photos/c/c7d38392820be851.jpg" width="240" align="left" hspace="10">
 
 **2. ⚪ not checked**<br>Caption: **Eala at the 2025 SEA Games in Thailand, where she won the Philippines' first women's singles gold in 26 years**<br>2025 · Public domain · [source](https://commons.wikimedia.org/wiki/File:Ealas_and_Patrick_Gregorio_(cropped_Alexandra_Eala).jpg)
-<br clear="left">
-
----
-
-## ✅ live · From Kelantan to Lumpinee: Aliff Sor Dechapan Meets Prajanchai for Malaysia's First Undisputed ONE Title
-`2026-12-09-news-dc9974` · 2026-12-09
-
-<img src="../docs/photos/c/06b67d2cf776c770-640.jpg" width="240" align="left" hspace="10">
-
-**1. ⚪ not checked** · cover<br>Caption: **Prajanchai, the ONE strawweight Muay Thai world champion, in an earlier bout**<br>2012 · CC BY-SA 3.0 · [source](https://commons.wikimedia.org/wiki/File:Prajanchai_Por._Petnamtong_5.jpg)
-<br clear="left">
-
-<img src="../docs/photos/c/9b578b18b58280e7.jpg" width="240" align="left" hspace="10">
-
-**2. ⚪ not checked**<br>Caption: **Sam-A Gaiyanghadao, knocked out by Aliff in July in the fight for the interim title**<br>2011 · CC BY-SA 3.0 · [source](https://commons.wikimedia.org/wiki/File:Sam-A_Kaiyanghadaogym_5.jpg)
-<br clear="left">
-
-<img src="../docs/photos/c/eba10a07a506a959-640.jpg" width="240" align="left" hspace="10">
-
-**3. ⚪ not checked**<br>Caption: **Lumpinee Boxing Stadium in Bangkok, venue of the unification bout on 18 December**<br>2015 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Bangkok_Lumpinee_Boxing_Stadium_1.jpg)
-<br clear="left">
-
----
-
-## ✅ live · Two Filipinos at Ally Pally: Nebrida and Perez Chase Southeast Asia's Best World Darts Run
-`2026-12-09-news-125f18` · 2026-12-09
-
-<img src="../docs/photos/c/7106ad078d77ea79-640.jpg" width="240" align="left" hspace="10">
-
-**1. ⚪ not checked** · cover<br>Caption: **Alexandra Palace in London, home of the PDC World Darts Championship from 11 December to 3 January**<br>2021 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:APalace_1.jpg)
-<br clear="left">
-
-<img src="../docs/photos/c/d268b0ee4ef6a0ed.jpg" width="240" align="left" hspace="10">
-
-**2. ⚪ not checked**<br>Caption: **Latvia's Madars Razma, Paolo Nebrida's first-round opponent on 13 December**<br>2024 · CC BY 3.0 · [source](https://commons.wikimedia.org/wiki/File:Madars_Razma_2.png)
-<br clear="left">
-
-<img src="../docs/photos/c/f48b2f2cceea229b.jpg" width="240" align="left" hspace="10">
-
-**3. ⚪ not checked**<br>Caption: **Lourence Ilagan, the two-time PDC Asian champion, who is not in this year's field**<br>2025 · CC BY 3.0 · [source](https://commons.wikimedia.org/wiki/File:Lourence_Ilagan_2025.png)
 <br clear="left">
 
 ---
