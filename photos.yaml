@@ -552,3 +552,12 @@
       caption: "Indonesia's squad after beating China in 2026 World Cup qualifying, June 2025"
     - wikipedia: "John Herdman"
       caption: "John Herdman, Indonesia's head coach, who received the Guinness certificate with PSSI chairman Erick Thohir"
+
+# 12 Dec 2026: stadium photo flagged WRONG by the photo check (caption mismatch); removed, the two fighters kept.
+2026-12-12-news-216019:
+  mode: replace
+  photos:
+    - commons: "File:Anthony_Joshua_Press_Conference_(cropped).jpg"
+      caption: "Anthony Joshua, who beat Tyson Fury on a majority decision in Cardiff"
+    - commons: "File:Tyson_Fury_at_Place_Bell,_Laval_Quebec,_Canada_-_Dec_16_2017_(cropped).jpg"
+      caption: "Tyson Fury, who lost to Anthony Joshua in Cardiff"
