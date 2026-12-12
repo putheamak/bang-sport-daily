@@ -5,7 +5,7 @@
     "date": "2026-12-12",
     "created": "2026-12-12T16:10:52+07:00",
     "type": "news",
-    "status": "draft",
+    "status": "published",
     "model": "editor",
     "sport": "boxing",
     "tags": [
@@ -51,7 +51,16 @@
         "url": "https://sports.yahoo.com/boxing/live/tyson-fury-vs-anthony-joshua-live-results-round-by-round-updates-ring-walks-for-todays-netflix-fight-140000082.html"
       }
     ],
-    "published_to": [],
+    "published_to": [
+      {
+        "channel": "telegram-en",
+        "at": "2026-12-12T16:17:04+07:00"
+      },
+      {
+        "channel": "telegram-zh",
+        "at": "2026-12-12T16:17:04+07:00"
+      }
+    ],
     "en": {
       "headline": "Joshua Beats Fury on a Majority Decision as 74,000 in Cardiff Boo a Fight Years in the Making",
       "subheadline": "Anthony Joshua took the WBA 'super' heavyweight title with two 116-112 cards and one draw. No knockdowns, a referee urging action, and Murat Gassiev already named as his mandatory challenger. Martin Bakole stopped Deontay Wilder in the co-main event.",
@@ -96,17 +105,13 @@
     ],
     "standards": [
       {
-        "level": "BLOCK",
-        "area": "photos",
-        "msg": "Photo 3 captioned 'Millennium Stadium' looks WRONG (shows Aerial view of Millennium Stadium in Cardiff; asked for 'Principality Stadium' but the photo comes from the page 'Millennium Stadium'; The photo clearly shows the Millennium Stadium (Principality Stadium) in Cardif). Replace or remove it in photos.yaml — see data/photo-review.md"
-      },
-      {
         "level": "WARN",
         "area": "photos",
         "msg": "Cover photo is from 2019. Use the most recent free photo available (for example the latest title celebration), even if it is not from this event"
       }
     ],
-    "photos_override": "{\"mode\": \"replace\", \"photos\": [{\"caption\": \"Anthony Joshua, who beat Tyson Fury on a majority decision in Cardiff\", \"commons\": \"File:Anthony_Joshua_Press_Conference_(cropped).jpg\"}, {\"caption\": \"Tyson Fury, who lost to Anthony Joshua in Cardiff\", \"commons\": \"File:Tyson_Fury_at_Place_Bell,_Laval_Quebec,_Canada_-_Dec_16_2017_(cropped).jpg\"}]}"
+    "photos_override": "{\"mode\": \"replace\", \"photos\": [{\"caption\": \"Anthony Joshua, who beat Tyson Fury on a majority decision in Cardiff\", \"commons\": \"File:Anthony_Joshua_Press_Conference_(cropped).jpg\"}, {\"caption\": \"Tyson Fury, who lost to Anthony Joshua in Cardiff\", \"commons\": \"File:Tyson_Fury_at_Place_Bell,_Laval_Quebec,_Canada_-_Dec_16_2017_(cropped).jpg\"}]}",
+    "published_at": "2026-12-12T16:17:04+07:00"
   },
   {
     "id": "2026-12-12-news-cb7244",
