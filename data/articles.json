@@ -77,18 +77,8 @@
         "width": 1200,
         "height": 1421,
         "year": 2019,
-        "subject": "Anthony Joshua",
-        "asked": "Anthony Joshua",
-        "page_title": "Anthony Joshua",
-        "check": {
-          "v": 2,
-          "key": "https://commons.wikimedia.org/wiki/file:anthony_joshua_press_conference_(cropped).jpg|Anthony Joshua",
-          "verdict": "ok",
-          "flags": [],
-          "shows": "boxer Anthony Joshua speaking at a press conference",
-          "reason": "The photo clearly shows Anthony Joshua at a boxing press conference, matching the caption.",
-          "by": "ai"
-        }
+        "subject": "Anthony Joshua, who beat Tyson Fury on a majority decision in Cardiff",
+        "editor": true
       },
       {
         "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Tyson_Fury_at_Place_Bell%2C_Laval_Quebec%2C_Canada_-_Dec_16_2017_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -100,43 +90,8 @@
         "width": 1200,
         "height": 1452,
         "year": 2017,
-        "subject": "Tyson Fury",
-        "asked": "Tyson Fury",
-        "page_title": "Tyson Fury",
-        "check": {
-          "v": 2,
-          "key": "https://commons.wikimedia.org/wiki/file:tyson_fury_at_place_bell,_laval_quebec,_canada_-_dec_16_2017_(cropped).jpg|Tyson Fury",
-          "verdict": "ok",
-          "flags": [],
-          "shows": "boxer Tyson Fury ringside at a boxing match",
-          "reason": "The image clearly shows heavyweight boxer Tyson Fury at a boxing event.",
-          "by": "ai"
-        }
-      },
-      {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Principality_Stadium_May_3%2C_2016.jpg/1280px-Principality_Stadium_May_3%2C_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "page": "https://commons.wikimedia.org/wiki/File:Principality_Stadium_May_3,_2016.jpg",
-        "artist": "Clint Budd from About 15 miles North of Swansea, Wales",
-        "license": "CC BY 2.0",
-        "license_url": "https://creativecommons.org/licenses/by/2.0",
-        "description": "Millennium Stadium & Cardiff Central - TROML - 1350",
-        "width": 1200,
-        "height": 800,
-        "year": 2016,
-        "subject": "Millennium Stadium",
-        "asked": "Principality Stadium",
-        "page_title": "Millennium Stadium",
-        "check": {
-          "v": 2,
-          "key": "https://commons.wikimedia.org/wiki/file:principality_stadium_may_3,_2016.jpg|Millennium Stadium",
-          "verdict": "wrong",
-          "flags": [
-            "asked for 'Principality Stadium' but the photo comes from the page 'Millennium Stadium'"
-          ],
-          "shows": "Aerial view of Millennium Stadium in Cardiff",
-          "reason": "The photo clearly shows the Millennium Stadium (Principality Stadium) in Cardiff next to the River Taff.",
-          "by": "ai"
-        }
+        "subject": "Tyson Fury, who lost to Anthony Joshua in Cardiff",
+        "editor": true
       }
     ],
     "standards": [
@@ -150,7 +105,8 @@
         "area": "photos",
         "msg": "Cover photo is from 2019. Use the most recent free photo available (for example the latest title celebration), even if it is not from this event"
       }
-    ]
+    ],
+    "photos_override": "{\"mode\": \"replace\", \"photos\": [{\"caption\": \"Anthony Joshua, who beat Tyson Fury on a majority decision in Cardiff\", \"commons\": \"File:Anthony_Joshua_Press_Conference_(cropped).jpg\"}, {\"caption\": \"Tyson Fury, who lost to Anthony Joshua in Cardiff\", \"commons\": \"File:Tyson_Fury_at_Place_Bell,_Laval_Quebec,_Canada_-_Dec_16_2017_(cropped).jpg\"}]}"
   },
   {
     "id": "2026-12-12-news-cb7244",
