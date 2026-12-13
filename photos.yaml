@@ -561,3 +561,15 @@
       caption: "Anthony Joshua, who beat Tyson Fury on a majority decision in Cardiff"
     - commons: "File:Tyson_Fury_at_Place_Bell,_Laval_Quebec,_Canada_-_Dec_16_2017_(cropped).jpg"
       caption: "Tyson Fury, who lost to Anthony Joshua in Cardiff"
+
+# 13 Dec 2026: editor's request. New cover: Pich Sambath with his Krud belt; the Pacquiao photo in the text;
+# the old cover (Kampong Speu) moved lower. Both new files are on Commons under CC0 (checked by reel-photos run 49125085134).
+2026-12-13-athl-26d57d:
+  mode: replace
+  photos:
+    - commons: "File:Pich_Sambath_Wins_A_New_Krud_Kun_Khmer_60Kg_Title_Champion_-Nov_16_2024.jpg"
+      caption: "Pich Sambath with the Krud Kun Khmer 60 kg belt after beating Ncedo Gomba on 16 November 2024"
+    - commons: "File:Pichsambathmanny_KunKhmer.jpg"
+      caption: "Pich Sambath (right) with his coach Pich Sophann (left) and Manny Pacquiao"
+    - wikipedia: "Kampong Speu province"
+      caption: "Kampong Speu province, where Pich Sambath was born"
