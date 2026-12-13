@@ -1,4 +1,4 @@
-# Photo review — 2026-12-13
+# Photo review — 2026-12-14
 
 Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look at: 0**
 
@@ -125,38 +125,6 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 <img src="../docs/photos/c/f4a42714a75ed0e8-640.jpg" width="240" align="left" hspace="10">
 
 **3. 🟢 OK**<br>Caption: **Izwan Mahbud**<br>2014 · CC BY-SA 3.0 · [source](https://commons.wikimedia.org/wiki/File:1_izwan_mahbud_2014_(cropped).jpg)<br>AI sees: _Izwan Mahbud playing goalkeeper for LionsXII_
-<br clear="left">
-
----
-
-## ✅ live · Ten-Man Svay Rieng Hold Out Until the 91st Minute in Hanoi as Lion City Shake Up Shopee Cup Group B
-`2026-12-10-news-4fa147` · 2026-12-10
-
-<img src="../docs/photos/c/1d22d0d99c21b370-640.jpg" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **Hàng Đẫy Stadium in Hanoi, where Svay Rieng drew 1-1 with Công An Hà Nội**<br>2018 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Hang_Day.jpg)<br>AI sees: _Hàng Đẫy Stadium in Hanoi_
-<br clear="left">
-
-<img src="../docs/photos/c/d297230cb6db425d-640.jpg" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **Morodok Techo National Stadium in Phnom Penh, where Svay Rieng host Lion City Sailors on 17 December**<br>2021 · CC BY-SA 3.0 · [source](https://commons.wikimedia.org/wiki/File:Morodok_Techno_Stadium_in_2021.png)<br>AI sees: _Morodok Techo National Stadium in Phnom Penh_
-<br clear="left">
-
-🔗 Embedded post: [ASEAN United FC (official Shopee Cup account)](https://www.facebook.com/reel/1190403653499940/) — {'en': 'Official highlights: Công An Hà Nội 1-1 PKR Svay Rieng, Shopee Cup Group B, Hanoi', 'zh': '官方集锦：河内公安 1-1 柴桢，东盟俱乐部锦标赛B组，河内'}
-
----
-
-## ✅ live · 31,128 Fans, Two Southeast Asian Stars: What the Eala-Tjen Night Meant for Manila and Jakarta
-`2026-12-10-news-0bd00e` · 2026-12-10
-
-<img src="../docs/photos/c/f8cd80b16d6cae07-640.jpg" width="240" align="left" hspace="10">
-
-**1. ⚪ not checked** · cover<br>Caption: **Alex Eala back in Manila from the 2021 SEA Games in Hanoi, in May 2022. She ends 2026 as world No. 15**<br>2022 · Public domain · [source](https://commons.wikimedia.org/wiki/File:Alex_Eala.jpg)
-<br clear="left">
-
-<img src="../docs/photos/c/c7d38392820be851.jpg" width="240" align="left" hspace="10">
-
-**2. ⚪ not checked**<br>Caption: **Eala at the 2025 SEA Games in Thailand, where she won the Philippines' first women's singles gold in 26 years**<br>2025 · Public domain · [source](https://commons.wikimedia.org/wiki/File:Ealas_and_Patrick_Gregorio_(cropped_Alexandra_Eala).jpg)
 <br clear="left">
 
 ---
