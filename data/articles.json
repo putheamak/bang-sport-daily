@@ -178,6 +178,32 @@
     "region": "cambodia",
     "images": [
       {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Pich_Sambath_Wins_A_New_Krud_Kun_Khmer_60Kg_Title_Champion_-Nov_16_2024.jpg/1280px-Pich_Sambath_Wins_A_New_Krud_Kun_Khmer_60Kg_Title_Champion_-Nov_16_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Pich_Sambath_Wins_A_New_Krud_Kun_Khmer_60Kg_Title_Champion_-Nov_16_2024.jpg",
+        "artist": "Lenkhmer",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "description": "Pich Sambath Wins A New Krud Kun Khmer 60Kg Title Champion -Nov 16 2024",
+        "width": 1200,
+        "height": 1799,
+        "year": 2024,
+        "subject": "Pich Sambath with the Krud Kun Khmer 60 kg belt after beating Ncedo Gomba on 16 November 2024",
+        "editor": true
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Pichsambathmanny_KunKhmer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File:Pichsambathmanny_KunKhmer.jpg",
+        "artist": "Sungsanhustle",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "description": "Coach Pich Sophann, Manny Pacquiao, and Pich Sambath after a Kun Khmer show.",
+        "width": 1200,
+        "height": 823,
+        "year": 2024,
+        "subject": "Pich Sambath (right) with his coach Pich Sophann (left) and Manny Pacquiao",
+        "editor": true
+      },
+      {
         "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Kampong_Speu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
         "page": "https://commons.wikimedia.org/wiki/File:Kampong_Speu.jpg",
         "artist": "nicolas pascarel",
@@ -190,38 +216,7 @@
         "subject": "Kampong Speu province, where Pich Sambath was born",
         "asked": "Kampong Speu province",
         "page_title": "Kampong Speu province",
-        "check": {
-          "v": 2,
-          "key": "https://commons.wikimedia.org/wiki/file:kampong_speu.jpg|Kampong Speu province, where Pich Sambath was born",
-          "verdict": "ok",
-          "flags": [],
-          "shows": "A flooded rural landscape in Cambodia with sugar palm trees and wooden houses",
-          "reason": "The image plausibly shows Kampong Speu province, matching the caption illustrating the fighter's birthplace.",
-          "by": "ai"
-        }
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Kneestrike_kun_khmer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "page": "https://commons.wikimedia.org/wiki/File:Kneestrike_kun_khmer.jpg",
-        "artist": "AlexaForward",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "description": "A knee strike in a pradal serey(Kun Khmer boxing) match. Khim Bora(right) uses a knee strike against Pich Sambath(left).",
-        "width": 1200,
-        "height": 751,
-        "year": 2023,
-        "subject": "Kun Khmer, the Cambodian martial art in which Pich Sambath has won more than 100 fights",
-        "asked": "Kun Khmer",
-        "page_title": "Kun Khmer",
-        "check": {
-          "v": 2,
-          "key": "https://commons.wikimedia.org/wiki/file:kneestrike_kun_khmer.jpg|Kun Khmer, the Cambodian martial art in which Pich Sambath has won more than 100 fights",
-          "verdict": "ok",
-          "flags": [],
-          "shows": "Kun Khmer boxing match between Pich Sambath and Khim Bora",
-          "reason": "The photo accurately shows Kun Khmer fighter Pich Sambath competing in a match.",
-          "by": "ai"
-        }
+        "editor": false
       }
     ],
     "zh": {
@@ -231,7 +226,8 @@
       "social_post": "人送外号“野牛”！来自柬埔寨实居省的皮奇·桑巴特年仅24岁，已狂揽111场职业胜绩（71次KO），从巴黎、东京一路打到悉尼。一起走进这位高棉拳超级新星的硬核故事。#高棉拳 #柬埔寨格斗 #站立格斗 #皮奇桑巴特"
     },
     "standards": [],
-    "published_at": "2026-12-13T20:01:38+07:00"
+    "published_at": "2026-12-13T20:01:38+07:00",
+    "photos_override": "{\"mode\": \"replace\", \"photos\": [{\"caption\": \"Pich Sambath with the Krud Kun Khmer 60 kg belt after beating Ncedo Gomba on 16 November 2024\", \"commons\": \"File:Pich_Sambath_Wins_A_New_Krud_Kun_Khmer_60Kg_Title_Champion_-Nov_16_2024.jpg\"}, {\"caption\": \"Pich Sambath (right) with his coach Pich Sophann (left) and Manny Pacquiao\", \"commons\": \"File:Pichsambathmanny_KunKhmer.jpg\"}, {\"caption\": \"Kampong Speu province, where Pich Sambath was born\", \"wikipedia\": \"Kampong Speu province\"}]}"
   },
   {
     "id": "2026-12-12-news-216019",

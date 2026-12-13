@@ -42,14 +42,19 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 ## ✅ live · The Wild Buffalo: Pich Sambath, the Kampong Speu Fighter With 111 Wins in Kun Khmer
 `2026-12-13-athl-26d57d` · 2026-12-13
 
-<img src="../docs/photos/c/fc9f8e200d983f28-640.jpg" width="240" align="left" hspace="10">
+<img src="../docs/photos/c/9f46ec9c44aa93c1-640.jpg" width="240" align="left" hspace="10">
 
-**1. 🟢 OK** · cover<br>Caption: **Kampong Speu province, where Pich Sambath was born**<br>2000 · CC BY 2.0 · [source](https://commons.wikimedia.org/wiki/File:Kampong_Speu.jpg)<br>AI sees: _A flooded rural landscape in Cambodia with sugar palm trees and wooden houses_
+**1. ⚪ not checked** · cover<br>Caption: **Pich Sambath with the Krud Kun Khmer 60 kg belt after beating Ncedo Gomba on 16 November 2024**<br>2024 · CC0 · [source](https://commons.wikimedia.org/wiki/File:Pich_Sambath_Wins_A_New_Krud_Kun_Khmer_60Kg_Title_Champion_-Nov_16_2024.jpg)
 <br clear="left">
 
-<img src="../docs/photos/c/d274d17a5100b244-640.jpg" width="240" align="left" hspace="10">
+<img src="../docs/photos/c/d14f69a9a5c68b6b-640.jpg" width="240" align="left" hspace="10">
 
-**2. 🟢 OK**<br>Caption: **Kun Khmer, the Cambodian martial art in which Pich Sambath has won more than 100 fights**<br>2023 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Kneestrike_kun_khmer.jpg)<br>AI sees: _Kun Khmer boxing match between Pich Sambath and Khim Bora_
+**2. ⚪ not checked**<br>Caption: **Pich Sambath (right) with his coach Pich Sophann (left) and Manny Pacquiao**<br>2024 · CC0 · [source](https://commons.wikimedia.org/wiki/File:Pichsambathmanny_KunKhmer.jpg)
+<br clear="left">
+
+<img src="../docs/photos/c/fc9f8e200d983f28-640.jpg" width="240" align="left" hspace="10">
+
+**3. ⚪ not checked**<br>Caption: **Kampong Speu province, where Pich Sambath was born**<br>2000 · CC BY 2.0 · [source](https://commons.wikimedia.org/wiki/File:Kampong_Speu.jpg)
 <br clear="left">
 
 ---
