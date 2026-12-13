@@ -4,6 +4,36 @@ Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
+## 📝 DRAFT · Soh Wooi Yik Retires at 28: What Next for Aaron Chia and Malaysia's Road to Los Angeles
+`2026-12-13-news-e2fcef` · 2026-12-13
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/63/Soh_Wooi_Yik_PMO2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+
+**1. 🟢 OK** · cover<br>Caption: **Soh Wooi Yik at the 2025 Malaysia Open**<br>2025 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Soh_Wooi_Yik_PMO2025.jpg)<br>AI sees: _Malaysian badminton player Soh Wooi Yik_
+<br clear="left">
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Aaron_Chia_PMO2025.jpg/1280px-Aaron_Chia_PMO2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**2. 🟢 OK**<br>Caption: **Aaron Chia, Soh's partner since their junior days, at the 2025 Malaysia Open**<br>2025 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Aaron_Chia_PMO2025.jpg)<br>AI sees: _Malaysian badminton player Aaron Chia in national team kit_
+<br clear="left">
+
+---
+
+## 📝 DRAFT · The Wild Buffalo: Pich Sambath, the Kampong Speu Fighter With 111 Wins in Kun Khmer
+`2026-12-13-athl-26d57d` · 2026-12-13
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/10/Kampong_Speu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+
+**1. 🟢 OK** · cover<br>Caption: **Kampong Speu province, where Pich Sambath was born**<br>2000 · CC BY 2.0 · [source](https://commons.wikimedia.org/wiki/File:Kampong_Speu.jpg)<br>AI sees: _A flooded rural landscape in Cambodia with sugar palm trees and wooden houses_
+<br clear="left">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/65/Kneestrike_kun_khmer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+
+**2. 🟢 OK**<br>Caption: **Kun Khmer, the Cambodian martial art in which Pich Sambath has won more than 100 fights**<br>2023 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Kneestrike_kun_khmer.jpg)<br>AI sees: _Kun Khmer boxing match between Pich Sambath and Khim Bora_
+<br clear="left">
+
+---
+
 ## 📝 DRAFT · Andrey Rublev Outlasts Daniil Medvedev to Claim Moscow WOW Cup Title
 `2026-12-06-news-377ef8` · 2026-12-06
 

@@ -1,20 +1,20 @@
-2026-12-12 09:10:32,019 INFO Importing editor's article: 2026-12-12-joshua-fury-cardiff.md
-2026-12-12 09:10:32,020 INFO Adapting to zh ...
-2026-12-12 09:10:32,708 INFO Gemini models available: 27 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
-2026-12-12 09:10:52,064 INFO Looking up photos for 2026-12-12-news-216019: ['Anthony Joshua', 'Tyson Fury', 'Principality Stadium', 'Martin Bakole', 'Deontay Wilder', 'Murat Gassiev']
-2026-12-12 09:10:52,362 INFO Photo check Anthony_Joshua_Press_Conference_(cropped).jpg (Wikimedia Commons, 2478x2934): OK, licence 'CC BY-SA 4.0'
-2026-12-12 09:10:52,362 INFO Photo for 'Anthony Joshua': Anthony_Joshua_Press_Conference_(cropped).jpg (JazzyJoeyD, CC BY-SA 4.0)
-2026-12-12 09:10:52,673 INFO Photo check Tyson_Fury_at_Place_Bell,_Laval_Quebec,_Canada_-_Dec_16_2017_(cropped).jpg (Wikimedia Commons, 781x945): OK, licence 'CC BY-SA 4.0'
-2026-12-12 09:10:52,673 INFO Photo for 'Tyson Fury': Tyson_Fury_at_Place_Bell,_Laval_Quebec,_Canada_-_Dec_16_2017_(cropped).jpg (Mike DiDomizio, CC BY-SA 4.0)
-2026-12-12 09:10:52,958 INFO Photo check Principality_Stadium_May_3,_2016.jpg (Wikimedia Commons, 2496x1664): OK, licence 'CC BY 2.0'
-2026-12-12 09:10:52,958 INFO Photo for 'Principality Stadium': Principality_Stadium_May_3,_2016.jpg (Clint Budd from About 15 miles North of , CC BY 2.0)
-2026-12-12 09:11:00,632 INFO Photo check 2026-12-12-news-216019 #1 'Anthony Joshua': OK
-2026-12-12 09:11:06,735 INFO Photo check 2026-12-12-news-216019 #2 'Tyson Fury': OK
-2026-12-12 09:11:13,463 INFO Photo check 2026-12-12-news-216019 #3 'Millennium Stadium': WRONG — asked for 'Principality Stadium' but the photo comes from the page 'Millennium Stadium'
-2026-12-12 09:11:13,642 INFO Exported 2 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-12
-2026-12-12 09:11:14,643 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
-2026-12-12 09:11:14,685 INFO Stories kept out of Google: 65
-2026-12-12 09:11:15,212 INFO IndexNow: 1 page(s) submitted (HTTP 200)
-2026-12-12 09:11:18,254 INFO Website built: 150 published stories, 473 pages
-2026-12-12 09:11:18,254 INFO Imported 1 editor's article(s): 2026-12-12-news-216019
-2026-12-12 09:11:18,257 INFO Gemini today (2026-12-12, Pacific): gemini-3.8-flash 4 ok / 0 failed (5,674 in / 2,676 out tokens) · estimated cost if billed: US$0.014
+2026-12-13 09:21:52,126 INFO Importing editor's article: 2026-12-13-pich-sambath-life-story.md
+2026-12-13 09:21:52,126 INFO Adapting to zh ...
+2026-12-13 09:21:52,695 INFO Gemini models available: 27 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
+2026-12-13 09:22:16,811 INFO Photo check Kneestrike_kun_khmer.jpg (Wikimedia Commons, 1267x793): OK, licence 'CC BY-SA 4.0'
+2026-12-13 09:22:16,984 INFO Photo check Kampong_Speu.jpg (Wikimedia Commons, 1024x850): OK, licence 'CC BY 2.0'
+2026-12-13 09:22:16,987 INFO Importing editor's article: 2026-12-13-soh-wooi-yik-retires.md
+2026-12-13 09:22:16,987 INFO Adapting to zh ...
+2026-12-13 09:22:34,891 INFO Photo check Soh_Wooi_Yik_PMO2025.jpg (Wikimedia Commons, 1118x1491): OK, licence 'CC BY-SA 4.0'
+2026-12-13 09:22:35,066 INFO Photo check Aaron_Chia_PMO2025.jpg (Wikimedia Commons, 1371x1828): OK, licence 'CC BY-SA 4.0'
+2026-12-13 09:22:35,119 INFO Cover photo of 2026-12-13-athl-26d57d changed: another story already uses that picture
+2026-12-13 09:22:41,802 INFO Photo check 2026-12-13-athl-26d57d #1 'Kampong Speu province, where Pich Sambat': OK
+2026-12-13 09:22:48,612 INFO Photo check 2026-12-13-athl-26d57d #2 'Kun Khmer, the Cambodian martial art in ': OK
+2026-12-13 09:22:58,114 INFO Photo check 2026-12-13-news-e2fcef #1 'Soh Wooi Yik at the 2025 Malaysia Open': OK
+2026-12-13 09:23:03,865 INFO Photo check 2026-12-13-news-e2fcef #2 "Aaron Chia, Soh's partner since their ju": OK
+2026-12-13 09:23:04,128 INFO Exported 2 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-13
+2026-12-13 09:23:05,525 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
+2026-12-13 09:23:05,634 INFO Stories kept out of Google: 69
+2026-12-13 09:23:09,389 INFO Website built: 151 published stories, 475 pages
+2026-12-13 09:23:09,389 INFO Imported 2 editor's article(s): 2026-12-13-athl-26d57d, 2026-12-13-news-e2fcef
+2026-12-13 09:23:09,392 INFO Gemini today (2026-12-13, Pacific): gemini-3.8-flash 6 ok / 0 failed (8,546 in / 6,202 out tokens) · estimated cost if billed: US$0.030
