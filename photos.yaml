@@ -578,6 +578,13 @@
 # Sent by the editor as a /reel/ link, but the video is horizontal (FB's own embed code: 560x314), so the watch link
 # is used to get a wide box.
 2026-12-14-news-61ecee:
+  # Editor, 14 Dec 2026: old photos (2014 Svay Rieng Stadium, Morodok Techo) replaced by the Olympic Stadium and Crown's stadium.
+  mode: replace
+  photos:
+    - commons: "Olympic_Stadium_Phnom_Penh_SG2023.png"
+      caption: "The National Olympic Stadium in Phnom Penh, during the 2023 SEA Games"
+    - commons: "RSN_Stadium_Pitch.jpg"
+      caption: "Phnom Penh Crown Stadium (Smart RSN Stadium), home of Phnom Penh Crown"
   embeds:
     - url: "https://www.facebook.com/watch/?v=1714164490192723"
       height: 430
