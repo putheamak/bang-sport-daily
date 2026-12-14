@@ -4,6 +4,26 @@ Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
+## 📝 DRAFT · Calderano Wins the WTT Finals in Hong Kong as China's Men Miss the Final for a Second Year
+`2026-12-14-news-3f1569` · 2026-12-14
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/03/Calderano_em_2021_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+
+**1. 🟢 OK** · cover<br>Caption: **Hugo Calderano of Brazil, the 2026 WTT Finals men's champion**<br>2021 · CC BY 3.0 br · [source](https://commons.wikimedia.org/wiki/File:Calderano_em_2021_(cropped).jpg)<br>AI sees: _Hugo Calderano playing table tennis in Brazil team kit_
+<br clear="left">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/16/Sun_Yingsha.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+
+**2. 🟢 OK**<br>Caption: **Sun Yingsha, who won the women's singles and the mixed doubles in Hong Kong**<br>2024 · CC BY 3.0 · [source](https://commons.wikimedia.org/wiki/File:Sun_Yingsha.png)<br>AI sees: _Sun Yingsha speaking into a microphone in Team China Olympic kit_
+<br clear="left">
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Table_tennis_at_the_2018_Summer_Youth_Olympics_%E2%80%93_Men%27s_Singles_Gold_Medal_Match_068_%28cropped%29.jpg/1280px-Table_tennis_at_the_2018_Summer_Youth_Olympics_%E2%80%93_Men%27s_Singles_Gold_Medal_Match_068_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**3. 🟢 OK**<br>Caption: **Wang Chuqin, beaten by Calderano in a seven-game semi-final**<br>2018 · CC BY-SA 3.0 · [source](https://commons.wikimedia.org/wiki/File:Table_tennis_at_the_2018_Summer_Youth_Olympics_%E2%80%93_Men%27s_Singles_Gold_Medal_Match_068_(cropped).jpg)<br>AI sees: _Chinese table tennis player Wang Chuqin holding a paddle_
+<br clear="left">
+
+---
+
 ## 📝 DRAFT · Alwi Farhan's First World Tour Finals Ends in a Heavy Defeat, but Indonesia Have Found Their Next Leader
 `2026-12-14-news-119696` · 2026-12-14
 
