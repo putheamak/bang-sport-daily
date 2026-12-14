@@ -1,20 +1,16 @@
-2026-12-13 09:21:52,126 INFO Importing editor's article: 2026-12-13-pich-sambath-life-story.md
-2026-12-13 09:21:52,126 INFO Adapting to zh ...
-2026-12-13 09:21:52,695 INFO Gemini models available: 27 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
-2026-12-13 09:22:16,811 INFO Photo check Kneestrike_kun_khmer.jpg (Wikimedia Commons, 1267x793): OK, licence 'CC BY-SA 4.0'
-2026-12-13 09:22:16,984 INFO Photo check Kampong_Speu.jpg (Wikimedia Commons, 1024x850): OK, licence 'CC BY 2.0'
-2026-12-13 09:22:16,987 INFO Importing editor's article: 2026-12-13-soh-wooi-yik-retires.md
-2026-12-13 09:22:16,987 INFO Adapting to zh ...
-2026-12-13 09:22:34,891 INFO Photo check Soh_Wooi_Yik_PMO2025.jpg (Wikimedia Commons, 1118x1491): OK, licence 'CC BY-SA 4.0'
-2026-12-13 09:22:35,066 INFO Photo check Aaron_Chia_PMO2025.jpg (Wikimedia Commons, 1371x1828): OK, licence 'CC BY-SA 4.0'
-2026-12-13 09:22:35,119 INFO Cover photo of 2026-12-13-athl-26d57d changed: another story already uses that picture
-2026-12-13 09:22:41,802 INFO Photo check 2026-12-13-athl-26d57d #1 'Kampong Speu province, where Pich Sambat': OK
-2026-12-13 09:22:48,612 INFO Photo check 2026-12-13-athl-26d57d #2 'Kun Khmer, the Cambodian martial art in ': OK
-2026-12-13 09:22:58,114 INFO Photo check 2026-12-13-news-e2fcef #1 'Soh Wooi Yik at the 2025 Malaysia Open': OK
-2026-12-13 09:23:03,865 INFO Photo check 2026-12-13-news-e2fcef #2 "Aaron Chia, Soh's partner since their ju": OK
-2026-12-13 09:23:04,128 INFO Exported 2 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-13
-2026-12-13 09:23:05,525 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
-2026-12-13 09:23:05,634 INFO Stories kept out of Google: 69
-2026-12-13 09:23:09,389 INFO Website built: 151 published stories, 475 pages
-2026-12-13 09:23:09,389 INFO Imported 2 editor's article(s): 2026-12-13-athl-26d57d, 2026-12-13-news-e2fcef
-2026-12-13 09:23:09,392 INFO Gemini today (2026-12-13, Pacific): gemini-3.8-flash 6 ok / 0 failed (8,546 in / 6,202 out tokens) · estimated cost if billed: US$0.030
+2026-12-14 08:08:14,026 INFO Importing editor's article: 2026-12-14-cpl-title-race.md
+2026-12-14 08:08:14,026 INFO Adapting to zh ...
+2026-12-14 08:08:14,850 INFO Gemini models available: 27 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
+2026-12-14 08:08:33,029 INFO Looking up photos for 2026-12-14-news-61ecee: ['Svay Rieng Stadium', 'Visakha FC', 'Morodok Techo National Stadium']
+2026-12-14 08:08:33,425 INFO Photo check SVR11.jpg (Wikimedia Commons, 960x406): OK, licence 'CC BY-SA 4.0'
+2026-12-14 08:08:33,426 INFO Photo for 'Svay Rieng Stadium': SVR11.jpg (Ly Saroth, CC BY-SA 4.0)
+2026-12-14 08:08:34,235 INFO Photo check Morodok_Techno_Stadium_in_2021.png (Wikimedia Commons, 1073x631): OK, licence 'CC BY-SA 3.0'
+2026-12-14 08:08:34,235 INFO Photo for 'Morodok Techo National Stadium': Morodok_Techno_Stadium_in_2021.png (中国新闻社, CC BY-SA 3.0)
+2026-12-14 08:08:41,451 INFO Photo check 2026-12-14-news-61ecee #1 'Svay Rieng Stadium': OK
+2026-12-14 08:08:48,181 INFO Photo check 2026-12-14-news-61ecee #2 'Morodok Techo National Stadium': OK
+2026-12-14 08:08:48,426 INFO Exported 1 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-14
+2026-12-14 08:08:49,167 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
+2026-12-14 08:08:49,262 INFO Stories kept out of Google: 72
+2026-12-14 08:08:54,541 INFO Website built: 153 published stories, 479 pages
+2026-12-14 08:08:54,541 INFO Imported 1 editor's article(s): 2026-12-14-news-61ecee
+2026-12-14 08:08:54,543 INFO Gemini today (2026-12-14, Pacific): gemini-3.8-flash 3 ok / 0 failed (4,080 in / 2,488 out tokens) · estimated cost if billed: US$0.012
