@@ -4,6 +4,21 @@ Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
+## 📝 DRAFT · Alwi Farhan's First World Tour Finals Ends in a Heavy Defeat, but Indonesia Have Found Their Next Leader
+`2026-12-14-news-119696` · 2026-12-14
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Alwi_Farhan.jpg/1280px-Alwi_Farhan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**1. 🟢 OK** · cover<br>Caption: **Alwi Farhan, Indonesia's 21-year-old men's singles player**<br>2024 · CC BY 4.0 · [source](https://commons.wikimedia.org/wiki/File:Alwi_Farhan.jpg)<br>AI sees: _Badminton player Alwi Farhan competing for Indonesia at the Kaohsiung Masters_
+<br clear="left">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/9c/Anders_Antonsen_%28cr.ploybuster%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+
+**2. 🟢 OK**<br>Caption: **Anders Antonsen of Denmark, the 2026 World Tour Finals champion**<br>2021 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Anders_Antonsen_(cr.ploybuster).jpg)<br>AI sees: _Danish badminton player Anders Antonsen during a post-match interview_
+<br clear="left">
+
+---
+
 ## 📝 DRAFT · Andrey Rublev Outlasts Daniil Medvedev to Claim Moscow WOW Cup Title
 `2026-12-06-news-377ef8` · 2026-12-06
 
