@@ -1,4 +1,4 @@
-# Photo review — 2026-12-14
+# Photo review — 2026-12-15
 
 Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look at: 0**
 
@@ -137,46 +137,6 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 <img src="../docs/photos/c/bfffff1eb7433ca6-640.jpg" width="240" align="left" hspace="10">
 
 **2. ⚪ not checked**<br>Caption: **Tyson Fury, who lost to Anthony Joshua in Cardiff**<br>2017 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Tyson_Fury_at_Place_Bell,_Laval_Quebec,_Canada_-_Dec_16_2017_(cropped).jpg)
-<br clear="left">
-
----
-
-## ✅ live · A Record Nobody Can Break: Indonesia Enter Guinness World Records as the First FIFA ASEAN Cup Winners
-`2026-12-11-news-293d30` · 2026-12-11
-
-<img src="../docs/photos/c/b54799bd78db1ec7-640.jpg" width="240" align="left" hspace="10">
-
-**1. ⚪ not checked** · cover<br>Caption: **Indonesia's squad after beating China in 2026 World Cup qualifying, June 2025**<br>2025 · Public domain · [source](https://commons.wikimedia.org/wiki/File:Group_photo_of_Indonesia_national_football_team.jpg)
-<br clear="left">
-
-<img src="../docs/photos/c/d4a568cd4c136ca5.jpg" width="240" align="left" hspace="10">
-
-**2. ⚪ not checked**<br>Caption: **John Herdman, Indonesia's head coach, who received the Guinness certificate with PSSI chairman Erick Thohir**<br>2022 · CC BY 4.0 · [source](https://commons.wikimedia.org/wiki/File:John_Herdman_WC2022.jpg)
-<br clear="left">
-
-<img src="../docs/photos/c/4b89d97691c114bc.jpg" width="240" align="left" hspace="10">
-
-**3. 🟢 OK**<br>Caption: **Emil Audero**<br>2023 · CC BY 3.0 · [source](https://commons.wikimedia.org/wiki/File:Emil_Audero,_2023_(cropped).png)<br>AI sees: _portrait of football goalkeeper Emil Audero smiling outdoors_
-<br clear="left">
-
----
-
-## ✅ live · Singapore's First Asian Cup on Merit Was Next Month. Now the Lions Wait Almost a Year
-`2026-12-11-news-100336` · 2026-12-11
-
-<img src="../docs/photos/c/c7f7be68e1f1eadc-640.jpg" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **National Stadium, Singapore**<br>2015 · CC BY-SA 3.0 · [source](https://commons.wikimedia.org/wiki/File:Singapore_Singapore-Sports-Hub-with-National-Stadium-01.jpg)<br>AI sees: _Singapore National Stadium at the Singapore Sports Hub_
-<br clear="left">
-
-<img src="../docs/photos/c/52485a9cfc4bccc0-640.jpg" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **Faris Ramli**<br>2014 · CC BY-SA 3.0 · [source](https://commons.wikimedia.org/wiki/File:Faris_Ramli,_2014_(cropped).jpg)<br>AI sees: _Faris Ramli in a LionsXII football jersey_
-<br clear="left">
-
-<img src="../docs/photos/c/f4a42714a75ed0e8-640.jpg" width="240" align="left" hspace="10">
-
-**3. 🟢 OK**<br>Caption: **Izwan Mahbud**<br>2014 · CC BY-SA 3.0 · [source](https://commons.wikimedia.org/wiki/File:1_izwan_mahbud_2014_(cropped).jpg)<br>AI sees: _Izwan Mahbud playing goalkeeper for LionsXII_
 <br clear="left">
 
 ---
