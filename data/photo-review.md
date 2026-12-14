@@ -4,41 +4,6 @@ Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
-## 📝 DRAFT · Calderano Becomes the First WTT Finals Champion From Outside Asia as China's Men Miss the Final Again
-`2026-12-14-news-3f1569` · 2026-12-14
-
-<img src="https://upload.wikimedia.org/wikipedia/commons/0/03/Calderano_em_2021_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **Hugo Calderano of Brazil, the 2026 WTT Finals men's champion**<br>2021 · CC BY 3.0 br · [source](https://commons.wikimedia.org/wiki/File:Calderano_em_2021_(cropped).jpg)<br>AI sees: _Hugo Calderano playing table tennis in Brazil team kit_
-<br clear="left">
-
-<img src="https://upload.wikimedia.org/wikipedia/commons/1/16/Sun_Yingsha.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **Sun Yingsha, who won the women's singles and the mixed doubles in Hong Kong**<br>2024 · CC BY 3.0 · [source](https://commons.wikimedia.org/wiki/File:Sun_Yingsha.png)<br>AI sees: _Sun Yingsha speaking into a microphone in Team China Olympic kit_
-<br clear="left">
-
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Table_tennis_at_the_2018_Summer_Youth_Olympics_%E2%80%93_Men%27s_Singles_Gold_Medal_Match_068_%28cropped%29.jpg/1280px-Table_tennis_at_the_2018_Summer_Youth_Olympics_%E2%80%93_Men%27s_Singles_Gold_Medal_Match_068_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
-
-**3. 🟢 OK**<br>Caption: **Wang Chuqin, beaten by Calderano in a seven-game semi-final**<br>2018 · CC BY-SA 3.0 · [source](https://commons.wikimedia.org/wiki/File:Table_tennis_at_the_2018_Summer_Youth_Olympics_%E2%80%93_Men%27s_Singles_Gold_Medal_Match_068_(cropped).jpg)<br>AI sees: _Chinese table tennis player Wang Chuqin holding a paddle_
-<br clear="left">
-
----
-
-## 📝 DRAFT · Alwi Farhan's First World Tour Finals Ends in a Heavy Defeat, but Indonesia Have Found Their Next Leader
-`2026-12-14-news-119696` · 2026-12-14
-
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Alwi_Farhan.jpg/1280px-Alwi_Farhan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **Alwi Farhan, Indonesia's 21-year-old men's singles player**<br>2024 · CC BY 4.0 · [source](https://commons.wikimedia.org/wiki/File:Alwi_Farhan.jpg)<br>AI sees: _Badminton player Alwi Farhan competing for Indonesia at the Kaohsiung Masters_
-<br clear="left">
-
-<img src="https://upload.wikimedia.org/wikipedia/commons/9/9c/Anders_Antonsen_%28cr.ploybuster%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **Anders Antonsen of Denmark, the 2026 World Tour Finals champion**<br>2021 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Anders_Antonsen_(cr.ploybuster).jpg)<br>AI sees: _Danish badminton player Anders Antonsen during a post-match interview_
-<br clear="left">
-
----
-
 ## 📝 DRAFT · Andrey Rublev Outlasts Daniil Medvedev to Claim Moscow WOW Cup Title
 `2026-12-06-news-377ef8` · 2026-12-06
 
@@ -73,6 +38,41 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 <br clear="left">
 
 🔗 Embedded post: [BTV Sports (Facebook)](https://www.facebook.com/watch/?v=1714164490192723) — {'en': 'BTV Sports highlights: Phnom Penh Crown 1-3 Visakha and Svay Rieng 1-1 MOI Kompong Dewa', 'zh': 'BTV体育集锦：金边皇冠1比3维萨卡，柴桢1比1内政部磅德瓦'}
+
+---
+
+## ✅ live · Calderano Becomes the First WTT Finals Champion From Outside Asia as China's Men Miss the Final Again
+`2026-12-14-news-3f1569` · 2026-12-14
+
+<img src="../docs/photos/c/6bae6a7fe233c1a3.jpg" width="240" align="left" hspace="10">
+
+**1. 🟢 OK** · cover<br>Caption: **Hugo Calderano of Brazil, the 2026 WTT Finals men's champion**<br>2021 · CC BY 3.0 br · [source](https://commons.wikimedia.org/wiki/File:Calderano_em_2021_(cropped).jpg)<br>AI sees: _Hugo Calderano playing table tennis in Brazil team kit_
+<br clear="left">
+
+<img src="../docs/photos/c/cf621032a5cb10ad.jpg" width="240" align="left" hspace="10">
+
+**2. 🟢 OK**<br>Caption: **Sun Yingsha, who won the women's singles and the mixed doubles in Hong Kong**<br>2024 · CC BY 3.0 · [source](https://commons.wikimedia.org/wiki/File:Sun_Yingsha.png)<br>AI sees: _Sun Yingsha speaking into a microphone in Team China Olympic kit_
+<br clear="left">
+
+<img src="../docs/photos/c/764de36619c305f6-640.jpg" width="240" align="left" hspace="10">
+
+**3. 🟢 OK**<br>Caption: **Wang Chuqin, beaten by Calderano in a seven-game semi-final**<br>2018 · CC BY-SA 3.0 · [source](https://commons.wikimedia.org/wiki/File:Table_tennis_at_the_2018_Summer_Youth_Olympics_%E2%80%93_Men%27s_Singles_Gold_Medal_Match_068_(cropped).jpg)<br>AI sees: _Chinese table tennis player Wang Chuqin holding a paddle_
+<br clear="left">
+
+---
+
+## ✅ live · Alwi Farhan's First World Tour Finals Ends in a Heavy Defeat, but Indonesia Have Found Their Next Leader
+`2026-12-14-news-119696` · 2026-12-14
+
+<img src="../docs/photos/c/40a6f9c4342f549f-640.jpg" width="240" align="left" hspace="10">
+
+**1. 🟢 OK** · cover<br>Caption: **Alwi Farhan, Indonesia's 21-year-old men's singles player**<br>2024 · CC BY 4.0 · [source](https://commons.wikimedia.org/wiki/File:Alwi_Farhan.jpg)<br>AI sees: _Badminton player Alwi Farhan competing for Indonesia at the Kaohsiung Masters_
+<br clear="left">
+
+<img src="../docs/photos/c/3ec29cbe0e57ccfe-640.jpg" width="240" align="left" hspace="10">
+
+**2. 🟢 OK**<br>Caption: **Anders Antonsen of Denmark, the 2026 World Tour Finals champion**<br>2021 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Anders_Antonsen_(cr.ploybuster).jpg)<br>AI sees: _Danish badminton player Anders Antonsen during a post-match interview_
+<br clear="left">
 
 ---
 

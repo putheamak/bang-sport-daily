@@ -5,7 +5,7 @@
     "date": "2026-12-14",
     "created": "2026-12-14T17:25:12+07:00",
     "type": "news",
-    "status": "draft",
+    "status": "published",
     "model": "editor",
     "sport": "table tennis",
     "tags": [
@@ -72,7 +72,16 @@
         "url": "https://en.wikipedia.org/wiki/Wang_Chuqin"
       }
     ],
-    "published_to": [],
+    "published_to": [
+      {
+        "channel": "telegram-en",
+        "at": "2026-12-14T20:54:46+07:00"
+      },
+      {
+        "channel": "telegram-zh",
+        "at": "2026-12-14T20:54:47+07:00"
+      }
+    ],
     "en": {
       "headline": "Calderano Becomes the First WTT Finals Champion From Outside Asia as China's Men Miss the Final Again",
       "subheadline": "Brazil's Hugo Calderano is the first singles champion from outside Asia in the event's history. He beat Wang Chuqin and Japan's Shunsuke Togami, both in seven games, while Sun Yingsha won a record fourth women's title.",
@@ -171,7 +180,8 @@
       }
     ],
     "updated_at": "2026-12-14T20:46:47+07:00",
-    "translated_at": "2026-12-14T20:46:47+07:00"
+    "translated_at": "2026-12-14T20:46:47+07:00",
+    "published_at": "2026-12-14T20:54:47+07:00"
   },
   {
     "id": "2026-12-14-news-119696",
@@ -179,7 +189,7 @@
     "date": "2026-12-14",
     "created": "2026-12-14T15:14:50+07:00",
     "type": "news",
-    "status": "draft",
+    "status": "published",
     "model": "editor",
     "sport": "badminton",
     "tags": [
@@ -235,7 +245,16 @@
         "url": "https://en.wikipedia.org/wiki/Alwi_Farhan"
       }
     ],
-    "published_to": [],
+    "published_to": [
+      {
+        "channel": "telegram-en",
+        "at": "2026-12-14T20:54:45+07:00"
+      },
+      {
+        "channel": "telegram-zh",
+        "at": "2026-12-14T20:54:45+07:00"
+      }
+    ],
     "en": {
       "headline": "Alwi Farhan's First World Tour Finals Ends in a Heavy Defeat, but Indonesia Have Found Their Next Leader",
       "subheadline": "The 21-year-old from Surakarta lost the final to Anders Antonsen 21-9, 21-9 in Hangzhou. Before that he beat the world's best to get there, in a year that already brought two big titles.",
@@ -309,7 +328,8 @@
         "area": "sources",
         "msg": "No major or official outlet among the sources (e.g. BBC, Reuters, AP, ESPN, the Guardian, FIFA/UEFA/AFC, the club or federation)"
       }
-    ]
+    ],
+    "published_at": "2026-12-14T20:54:45+07:00"
   },
   {
     "id": "2026-12-14-news-61ecee",
