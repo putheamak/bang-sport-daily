@@ -416,50 +416,30 @@
     },
     "images": [
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/SVR11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "page": "https://commons.wikimedia.org/wiki/File:SVR11.jpg",
-        "artist": "Ly Saroth",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "description": "Svay Rieng Stadium",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Olympic_Stadium_Phnom_Penh_SG2023.png/1280px-Olympic_Stadium_Phnom_Penh_SG2023.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Olympic_Stadium_Phnom_Penh_SG2023.png",
+        "artist": "EAKHFootball",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "description": "The National Olympic Stadium (Phnom Penh) in the final match of 2023 Southeast Asian Games' men's football tournament",
         "width": 1200,
-        "height": 508,
-        "year": 2015,
-        "subject": "Svay Rieng Stadium",
-        "asked": "Svay Rieng Stadium",
-        "page_title": "Svay Rieng Stadium",
-        "check": {
-          "v": 2,
-          "key": "https://commons.wikimedia.org/wiki/file:svr11.jpg|Svay Rieng Stadium",
-          "verdict": "ok",
-          "flags": [],
-          "shows": "Svay Rieng Stadium grandstand and pitch",
-          "reason": "The photo accurately shows the grandstand, floodlights, and pitch of Svay Rieng Stadium in Cambodia.",
-          "by": "ai"
-        }
+        "height": 675,
+        "year": 2023,
+        "subject": "The National Olympic Stadium in Phnom Penh, during the 2023 SEA Games",
+        "editor": true
       },
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Morodok_Techno_Stadium_in_2021.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "page": "https://commons.wikimedia.org/wiki/File:Morodok_Techno_Stadium_in_2021.png",
-        "artist": "中国新闻社",
-        "license": "CC BY-SA 3.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-        "description": "Morodok Techno Stadium in 2021",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/RSN_Stadium_Pitch.jpg/1280px-RSN_Stadium_Pitch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:RSN_Stadium_Pitch.jpg",
+        "artist": "កូនប្រចៀវ",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "View of RSN Stadium",
         "width": 1200,
-        "height": 706,
-        "year": 2021,
-        "subject": "Morodok Techo National Stadium",
-        "asked": "Morodok Techo National Stadium",
-        "page_title": "Morodok Techo National Stadium",
-        "check": {
-          "v": 2,
-          "key": "https://commons.wikimedia.org/wiki/file:morodok_techno_stadium_in_2021.png|Morodok Techo National Stadium",
-          "verdict": "ok",
-          "flags": [],
-          "shows": "interior of Morodok Techo National Stadium with running track and iconic pylon",
-          "reason": "The distinctive sail-like cable pylon and seating match Morodok Techo National Stadium in Cambodia.",
-          "by": "ai"
-        }
+        "height": 900,
+        "year": 2024,
+        "subject": "Phnom Penh Crown Stadium (Smart RSN Stadium), home of Phnom Penh Crown",
+        "editor": true
       }
     ],
     "standards": [
@@ -492,7 +472,7 @@
         "height": 430
       }
     ],
-    "photos_override": "{\"embeds\": [{\"account\": \"BTV Sports (Facebook)\", \"caption\": {\"en\": \"BTV Sports highlights: Phnom Penh Crown 1-3 Visakha and Svay Rieng 1-1 MOI Kompong Dewa\", \"zh\": \"BTV体育集锦：金边皇冠1比3维萨卡，柴桢1比1内政部磅德瓦\"}, \"height\": 430, \"url\": \"https://www.facebook.com/watch/?v=1714164490192723\"}]}",
+    "photos_override": "{\"embeds\": [{\"account\": \"BTV Sports (Facebook)\", \"caption\": {\"en\": \"BTV Sports highlights: Phnom Penh Crown 1-3 Visakha and Svay Rieng 1-1 MOI Kompong Dewa\", \"zh\": \"BTV体育集锦：金边皇冠1比3维萨卡，柴桢1比1内政部磅德瓦\"}, \"height\": 430, \"url\": \"https://www.facebook.com/watch/?v=1714164490192723\"}], \"mode\": \"replace\", \"photos\": [{\"caption\": \"The National Olympic Stadium in Phnom Penh, during the 2023 SEA Games\", \"commons\": \"Olympic_Stadium_Phnom_Penh_SG2023.png\"}, {\"caption\": \"Phnom Penh Crown Stadium (Smart RSN Stadium), home of Phnom Penh Crown\", \"commons\": \"RSN_Stadium_Pitch.jpg\"}]}",
     "published_at": "2026-12-14T15:11:04+07:00"
   },
   {
