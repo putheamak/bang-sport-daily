@@ -24,17 +24,17 @@ photos:
     caption: "Wang Chuqin, beaten by Calderano in a seven-game semi-final"
 social_post: "Hugo Calderano is the WTT Finals champion. The Brazilian beat Wang Chuqin and Japan's Shunsuke Togami, both 4-3, in Hong Kong. For the second year running no Chinese man reached the final. Sun Yingsha won a record fourth women's title. #TableTennis #WTTFinals #Calderano #SunYingsha"
 ---
-Hugo Calderano is the WTT Finals champion. The Brazilian beat Japan's Shunsuke Togami 4-3 in Sunday's final at Kai Tak Arena in Hong Kong, taking the seventh game 11-2, Xinhua and ES Brasil reported. He is the first Brazilian to reach the final of the season-ending event, Brazilian outlets noted, and now the first to win it.
+Hugo Calderano is the WTT Finals champion. The Brazilian beat Japan's Shunsuke Togami 4-3 in Sunday's final at Kai Tak Arena in Hong Kong, taking the seventh game 11-2, Xinhua and ES Brasil reported. He is the first WTT Finals singles champion, man or woman, from outside Asia since the event began in 2021, as Chinese outlet Sina noted. Every earlier title went to a Chinese player or, last year, to Japan's Tomokazu Harimoto.
 
 ## The semi-final that knocked China out
 
-Calderano's hardest match came on Saturday against China's Wang Chuqin. He led 3-1, Wang levelled at 3-3, and in the deciding game Calderano went 10-5 up. Wang saved four match points before Calderano closed it 11-9 on his fifth, Xinhua and SpaceMoney reported. Wang left with bronze.
+Calderano, world No. 5, had his hardest match on Saturday against world No. 3 Wang Chuqin, who won this title three years in a row from 2022 to 2024. He led 3-1, Wang levelled at 3-3, and in the deciding game Calderano went 10-5 up. Wang saved four match points before Calderano closed it 11-9 on his fifth, Xinhua and SpaceMoney reported. Wang left with bronze.
 
-That made it two years in a row without a Chinese man in the WTT Finals men's final. In 2025, Japan's Tomokazu Harimoto beat Sweden's Truls Moregard for the title, The Standard reported. This time Lin Shidong, world No. 9, went out in the round of 16, beaten 4-1 by Togami in under 41 minutes, the South China Morning Post reported.
+That made it two years in a row without a Chinese man in the WTT Finals men's final. In 2025, Harimoto beat Sweden's Truls Moregard in the final, The Standard reported. This time Lin Shidong, world No. 9, went out in the round of 16, beaten 4-1 by Togami in under 41 minutes, the South China Morning Post reported.
 
 ## Japan's new name
 
-Togami, ranked 12th, had a week to remember: he beat Lin, then Harimoto 4-3 in the quarter-finals, then Moregard in the semi-finals. Calderano, ranked seventh, had led their head-to-head 4-3 before the final, SpaceMoney reported.
+Togami, ranked 12th, had a week to remember: he beat Lin, then Harimoto 4-3 in the quarter-finals, then Moregard in the semi-finals. Calderano had led their head-to-head 4-3 before the final, SpaceMoney reported.
 
 ## China's women still rule
 
