@@ -1,20 +1,20 @@
-# Calderano Wins the WTT Finals in Hong Kong as China's Men Miss the Final for a Second Year
+# Calderano Becomes the First WTT Finals Champion From Outside Asia as China's Men Miss the Final Again
 
-*Brazil's Hugo Calderano beat Wang Chuqin and Japan's Shunsuke Togami, both in seven games. Sun Yingsha won the women's title and the mixed doubles, so China still left with two trophies.*
+*Brazil's Hugo Calderano is the first singles champion from outside Asia in the event's history. He beat Wang Chuqin and Japan's Shunsuke Togami, both in seven games, while Sun Yingsha won a record fourth women's title.*
 
 **News** · 2026-12-14
 
-Hugo Calderano is the WTT Finals champion. The Brazilian beat Japan's Shunsuke Togami 4-3 in Sunday's final at Kai Tak Arena in Hong Kong, taking the seventh game 11-2, Xinhua and ES Brasil reported. He is the first Brazilian to reach the final of the season-ending event, Brazilian outlets noted, and now the first to win it.
+Hugo Calderano is the WTT Finals champion. The Brazilian beat Japan's Shunsuke Togami 4-3 in Sunday's final at Kai Tak Arena in Hong Kong, taking the seventh game 11-2, Xinhua and ES Brasil reported. He is the first WTT Finals singles champion, man or woman, from outside Asia since the event began in 2021, as Chinese outlet Sina noted. Every earlier title went to a Chinese player or, last year, to Japan's Tomokazu Harimoto.
 
 ## The semi-final that knocked China out
 
-Calderano's hardest match came on Saturday against China's Wang Chuqin. He led 3-1, Wang levelled at 3-3, and in the deciding game Calderano went 10-5 up. Wang saved four match points before Calderano closed it 11-9 on his fifth, Xinhua and SpaceMoney reported. Wang left with bronze.
+Calderano, world No. 5, had his hardest match on Saturday against world No. 3 Wang Chuqin, who won this title three years in a row from 2022 to 2024. He led 3-1, Wang levelled at 3-3, and in the deciding game Calderano went 10-5 up. Wang saved four match points before Calderano closed it 11-9 on his fifth, Xinhua and SpaceMoney reported. Wang left with bronze.
 
-That made it two years in a row without a Chinese man in the WTT Finals men's final. In 2025, Japan's Tomokazu Harimoto beat Sweden's Truls Moregard for the title, The Standard reported. This time Lin Shidong, world No. 9, went out in the round of 16, beaten 4-1 by Togami in under 41 minutes, the South China Morning Post reported.
+That made it two years in a row without a Chinese man in the WTT Finals men's final. In 2025, Harimoto beat Sweden's Truls Moregard in the final, The Standard reported. This time Lin Shidong, world No. 9, went out in the round of 16, beaten 4-1 by Togami in under 41 minutes, the South China Morning Post reported.
 
 ## Japan's new name
 
-Togami, ranked 12th, had a week to remember: he beat Lin, then Harimoto 4-3 in the quarter-finals, then Moregard in the semi-finals. Calderano, ranked seventh, had led their head-to-head 4-3 before the final, SpaceMoney reported.
+Togami, ranked 12th, had a week to remember: he beat Lin, then Harimoto 4-3 in the quarter-finals, then Moregard in the semi-finals. Calderano had led their head-to-head 4-3 before the final, SpaceMoney reported.
 
 ## China's women still rule
 
@@ -34,3 +34,6 @@ At 30, Calderano is no longer a surprise winner. He won the World Cup in Macao i
 - [TT Vibe: WTT Finals Hong Kong 2026, results and draws](https://ttvibe.org/events/3255)
 - [The Standard: Tomokazu Harimoto wins men's singles title at WTT HK Finals (15 Dec 2025)](https://www.thestandard.com.hk/sports-updates/article/319300/Tomokazu-Harimoto-wins-mens-singles-title-at-WTT-HK-Finals)
 - [Wikipedia: Hugo Calderano](https://en.wikipedia.org/wiki/Hugo_Calderano)
+- [Sina Sports: 雨果4-3险胜户上隼辅，创历史夺WTT总决赛冠军 (14 Dec 2026)](https://k.sina.cn/article_7879995911_1d5af3207068039ofk.html)
+- [HK01: WTT香港總決賽2025 王曼昱挫蒯曼衛冕 張本智和男單首度封王 (Dec 2025)](https://www.hk01.com/即時體育/60301166/wtt香港總決賽2025-免費直播時間表-總決賽賽程賽果更新)
+- [Wikipedia: Wang Chuqin](https://en.wikipedia.org/wiki/Wang_Chuqin)

@@ -4,7 +4,7 @@ Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
-## 📝 DRAFT · Calderano Wins the WTT Finals in Hong Kong as China's Men Miss the Final for a Second Year
+## 📝 DRAFT · Calderano Becomes the First WTT Finals Champion From Outside Asia as China's Men Miss the Final Again
 `2026-12-14-news-3f1569` · 2026-12-14
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/0/03/Calderano_em_2021_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">

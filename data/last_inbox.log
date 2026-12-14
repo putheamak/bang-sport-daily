@@ -1,15 +1,9 @@
-2026-12-14 10:24:49,750 INFO Importing editor's article: 2026-12-14-calderano-wtt-finals-hong-kong.md
-2026-12-14 10:24:49,750 INFO Adapting to zh ...
-2026-12-14 10:24:50,502 INFO Gemini models available: 27 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
-2026-12-14 10:25:12,837 INFO Photo check Calderano_em_2021_(cropped).jpg (Wikimedia Commons, 390x520): OK, licence 'CC BY 3.0 br'
-2026-12-14 10:25:12,949 INFO Photo check Sun_Yingsha.png (Wikimedia Commons, 498x648): OK, licence 'CC BY 3.0'
-2026-12-14 10:25:13,070 INFO Photo check Table_tennis_at_the_2018_Summer_Youth_Olympics_–_Men's_Singles_Gold_Medal_Match_068_(cropped).jpg (Wikimedia Commons, 1964x2328): OK, licence 'CC BY-SA 3.0'
-2026-12-14 10:25:20,306 INFO Photo check 2026-12-14-news-3f1569 #1 'Hugo Calderano of Brazil, the 2026 WTT F': OK
-2026-12-14 10:25:26,590 INFO Photo check 2026-12-14-news-3f1569 #2 "Sun Yingsha, who won the women's singles": OK
-2026-12-14 10:25:32,795 INFO Photo check 2026-12-14-news-3f1569 #3 'Wang Chuqin, beaten by Calderano in a se': OK
-2026-12-14 10:25:33,021 INFO Exported 3 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-14
-2026-12-14 10:25:33,668 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
-2026-12-14 10:25:33,783 INFO Stories kept out of Google: 73
-2026-12-14 10:25:37,826 INFO Website built: 154 published stories, 481 pages
-2026-12-14 10:25:37,826 INFO Imported 1 editor's article(s): 2026-12-14-news-3f1569
-2026-12-14 10:25:37,829 INFO Gemini today (2026-12-14, Pacific): gemini-3.8-flash 10 ok / 0 failed (14,009 in / 8,126 out tokens) · estimated cost if billed: US$0.041
+2026-12-14 13:46:25,614 INFO Updating story 2026-12-14-news-3f1569 from inbox
+2026-12-14 13:46:25,614 INFO Adapting to zh ...
+2026-12-14 13:46:26,263 INFO Gemini models available: 27 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
+2026-12-14 13:46:48,350 INFO Exported 3 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-14
+2026-12-14 13:46:49,042 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
+2026-12-14 13:46:49,134 INFO Stories kept out of Google: 73
+2026-12-14 13:46:54,362 INFO Website built: 154 published stories, 481 pages
+2026-12-14 13:46:54,362 INFO Imported 1 editor's article(s): 2026-12-14-news-3f1569
+2026-12-14 13:46:54,365 INFO Gemini today (2026-12-14, Pacific): gemini-3.8-flash 11 ok / 0 failed (15,158 in / 11,001 out tokens) · estimated cost if billed: US$0.053
