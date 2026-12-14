@@ -1,11 +1,92 @@
-# Standards audit — 2026-12-07
+# Standards audit — 2026-12-14
 
-Published stories: 140 · Drafts waiting: 2
+Published stories: 156 · Drafts waiting: 1
 
-Totals: ⛔ 0 · ⚠️ 145 · ℹ️ 221 · broken links: 68
+Totals: ⛔ 1 · ⚠️ 175 · ℹ️ 234 · broken links: 81
 
-Regional balance (last 7 days): Global 30% (target 30%) · China 25% (target 20%) · Russia 0% (target 0%) · Southeast Asia 30% (target 30%) · Cambodia 15% (target 20%)
+Regional balance (last 7 days): Global 6% (target 30%) · China 6% (target 20%) · Russia 0% (target 0%) · Southeast Asia 60% (target 30%) · Cambodia 26% (target 20%)
 Levels: ⛔ BLOCK = fix now · ⚠️ WARN = check by hand · ℹ️ INFO = note
+
+## Calderano Becomes the First WTT Finals Champion From Outside Asia as China's Men Miss the Final Again
+`2026-12-14-news-3f1569` · published · 2026-12-14
+
+- ⚠️ WARN [photos] Cover photo is from 2021. Use the most recent free photo available (for example the latest title celebration), even if it is not from this event
+- ⚠️ WARN [ethics] 1 first-person word(s) (I/my/we/us) outside quotes. Journalism style is third person; never publish personal lines you did not write yourself
+- ⚠️ WARN [sources] Source link does not open (UnicodeEncodeError): https://www.hk01.com/即時體育/60301166/wtt香港總決賽2025-免費直播時間表-總決賽賽程賽果更新
+- ℹ️ INFO [sources] Source blocks automatic checks (403), open it by hand: https://www.spacemoney.com.br/esportes/hugo-calderano-final-wtt-finals
+
+## Alwi Farhan's First World Tour Finals Ends in a Heavy Defeat, but Indonesia Have Found Their Next Leader
+`2026-12-14-news-119696` · published · 2026-12-14
+
+- ⚠️ WARN [sources] No major or official outlet among the sources (e.g. BBC, Reuters, AP, ESPN, the Guardian, FIFA/UEFA/AFC, the club or federation)
+- ℹ️ INFO [facts] Strong claim 'debut': confirm it in a source before publishing
+
+## Visakha Top the CPL at Halfway, but Svay Rieng Hold a Game in Hand After a 1-1 Draw With Kompong Dewa
+`2026-12-14-news-61ecee` · published · 2026-12-14
+
+- ⛔ BLOCK [photos] The cover photo is already the cover of another recent story. Choose a different free photo in photos.yaml (a person in the story, another view of the venue), or use publish-anyway if none exists
+- ⚠️ WARN [sources] 1 source(s) are homepages, not articles: https://www.cpl-cambodia.com/
+- ⚠️ WARN [sources] Source link does not open (404): https://www.soccerway.com/game/phnom-penh-crown-65FkANOd/visakha-4YJw843C/
+- ⚠️ WARN [sources] Source link does not open (TimeoutError): https://www.aseanfootball.org/v3/thy-double-sees-lion-city-down-persib-bandung-as-jdt-move-clear-in-group-b/
+- ℹ️ INFO [facts] Strong claim 'unbeaten': confirm it in a source before publishing
+
+## Joshua Beats Fury on a Majority Decision as 74,000 in Cardiff Boo a Fight Years in the Making
+`2026-12-12-news-216019` · published · 2026-12-12
+
+- ⚠️ WARN [photos] Cover photo is from 2019. Use the most recent free photo available (for example the latest title celebration), even if it is not from this event
+- ℹ️ INFO [sources] Source blocks automatic checks (403), open it by hand: https://www.forbes.com/sites/brianmazique/2026/12/11/anthony-joshua-outclassed-tyson-fury-ignore-the-terrible-scorecard-and-the-casuals/
+
+## Vietnam Keep Kim Sang-sik for a Year That Ends Against His Own Country
+`2026-12-12-news-cb7244` · published · 2026-12-12
+
+- ⚠️ WARN [photos] Cover photo is from 2008. Use the most recent free photo available (for example the latest title celebration), even if it is not from this event
+- ⚠️ WARN [sources] No major or official outlet among the sources (e.g. BBC, Reuters, AP, ESPN, the Guardian, FIFA/UEFA/AFC, the club or federation)
+
+## Singapore's First Asian Cup on Merit Was Next Month. Now the Lions Wait Almost a Year
+`2026-12-11-news-100336` · published · 2026-12-11
+
+- ⚠️ WARN [photos] Cover photo is from 2015. Use the most recent free photo available (for example the latest title celebration), even if it is not from this event
+- ⚠️ WARN [sources] Newest source is 38 days older than the story (2026-11-03). Check for later developments before publishing
+
+## A Record Nobody Can Break: Indonesia Enter Guinness World Records as the First FIFA ASEAN Cup Winners
+`2026-12-11-news-293d30` · published · 2026-12-11
+
+- ℹ️ INFO [facts] Strong claim 'unbeaten': confirm it in a source before publishing
+
+## Ten-Man Svay Rieng Hold Out Until the 91st Minute in Hanoi as Lion City Shake Up Shopee Cup Group B
+`2026-12-10-news-4fa147` · published · 2026-12-10
+
+- ⚠️ WARN [photos] Cover photo is from 2018. Use the most recent free photo available (for example the latest title celebration), even if it is not from this event
+- ⚠️ WARN [ethics] 1 first-person word(s) (I/my/we/us) outside quotes. Journalism style is third person; never publish personal lines you did not write yourself
+- ⚠️ WARN [ethics] Private-life or legal topic ('Police'). Only include it if it is the news itself, confirmed by a major outlet, and stated neutrally
+- ℹ️ INFO [sources] Source blocks automatic checks (403), open it by hand: https://danviet.vn/viet-anh-lap-cong-clb-cahn-thoat-thua-truoc-svay-rieng-d1481722.html
+- ℹ️ INFO [sources] Source blocks automatic checks (403), open it by hand: https://www.theborneopost.com/2026/12/10/etame-hat-trick-fires-kuching-city-to-first-shopee-cup-victory-with-4-0-win/
+
+## 31,128 Fans, Two Southeast Asian Stars: What the Eala-Tjen Night Meant for Manila and Jakarta
+`2026-12-10-news-0bd00e` · published · 2026-12-10
+
+- ⚠️ WARN [photos] Cover photo is from 2022. Use the most recent free photo available (for example the latest title celebration), even if it is not from this event
+- ℹ️ INFO [facts] Strong claim 'world record': confirm it in a source before publishing
+
+## Two Filipinos at Ally Pally: Nebrida and Perez Chase Southeast Asia's Best World Darts Run
+`2026-12-09-news-125f18` · published · 2026-12-09
+
+- ⚠️ WARN [photos] Cover photo is from 2021. Use the most recent free photo available (for example the latest title celebration), even if it is not from this event
+- ⚠️ WARN [sources] Source link does not open (URLError): https://help.pdc.tv/news/2026/november/30/2026-27-paddy-power-world-darts-championship-field-confirmed
+- ℹ️ INFO [facts] Strong claim 'for the first time': confirm it in a source before publishing
+
+## From Kelantan to Lumpinee: Aliff Sor Dechapan Meets Prajanchai for Malaysia's First Undisputed ONE Title
+`2026-12-09-news-dc9974` · published · 2026-12-09
+
+- ⚠️ WARN [photos] Cover photo is from 2012. Use the most recent free photo available (for example the latest title celebration), even if it is not from this event
+- ⚠️ WARN [sources] Newest source is 141 days older than the story (2026-07-21). Check for later developments before publishing
+- ℹ️ INFO [facts] Strong claim 'for the first time': confirm it in a source before publishing
+
+## Out of Asia, Still in ASEAN: Why Thursday in Hanoi Matters for Svay Rieng
+`2026-12-08-news-094508` · published · 2026-12-08
+
+- ⚠️ WARN [sources] Newest source is 22 days older than the story (2026-11-16). Check for later developments before publishing
+- ℹ️ INFO [facts] Strong claim 'unbeaten': confirm it in a source before publishing
 
 ## On This Day in 1936: Jack Fingleton Sets Test Cricket's First Four-Century Streak
 `2026-12-07-hist-3929ec` · published · 2026-12-07
@@ -20,7 +101,6 @@ Levels: ⛔ BLOCK = fix now · ⚠️ WARN = check by hand · ℹ️ INFO = note
 - ⚠️ WARN [photos] Cover photo is from 2022. Use the most recent free photo available (for example the latest title celebration), even if it is not from this event
 - ⚠️ WARN [sources] Newest source is 7 days older than the story (2026-11-29). Check for later developments before publishing
 - ⚠️ WARN [sources] Source link does not open (404): https://www.foxsports.com/articles/motor/philippines-beats-uzbekistan-20-in-an-asian-playoff-to-secure-a-womens-world-cup-spot
-- ℹ️ INFO [sources] Source blocks automatic checks (403), open it by hand: https://sports.inquirer.net/673614/rising-filipinas-eye-competitive-fifa-world-cup-campaign
 
 ## Abu Dhabi Is Locked In Until 2040. Southeast Asia Is Still Waiting for Its Turn
 `2026-12-06-news-f24187` · published · 2026-12-06
@@ -98,6 +178,7 @@ Levels: ⛔ BLOCK = fix now · ⚠️ WARN = check by hand · ℹ️ INFO = note
 
 - ⚠️ WARN [ethics] Private-life or legal topic ('diagnosed'). Only include it if it is the news itself, confirmed by a major outlet, and stated neutrally
 - ⚠️ WARN [sources] Source link does not open (404): https://www.malaymail.com/news/sports/2026/12/02/japan-mma-organiser-vows-stronger-safety-measures-a
+- ⚠️ WARN [sources] Source link does not open (404): https://news.yahoo.co.jp/articles/c70bc7c4902d3493d631aedc66df7ef1a0d5da8c
 - ℹ️ INFO [sources] Source blocks automatic checks (403), open it by hand: https://apnews.com/article/boxing-deaths-kotari-urakawa-japan-a9ac599b5ee1cb584f738085bc71c107
 
 ## China Drops 'Gold Medals Above All', Sets 2029 Deadline to Rebuild Football, Basketball and Volleyball
@@ -124,7 +205,16 @@ Levels: ⛔ BLOCK = fix now · ⚠️ WARN = check by hand · ℹ️ INFO = note
 ## Fraser-Pryce and Farah Appointed Ambassadors for Beijing 2027 World Championships
 `2026-12-01-news-57c37a` · published · 2026-12-01
 
+- ⚠️ WARN [sources] Source link does not open (404): https://worldathletics.org/competitions/world-athletics-championships/beijing27/news/press-releases/fraser-pryce-farah-ambassadors-world-championships-beijing-27
 - ℹ️ INFO [sources] Source blocks automatic checks (403), open it by hand: https://www.thehawk.in/news/sports/athletics/fraser-pryce-farah-announced-as-ambassadors-for-2027-beijing-world-athletics-championships
+
+## From Carpenter to K-1's Last Eight: Lorn Panha Leads Kun Khmer's Big Winter Abroad
+`2026-12-01-news-2c3558` · published · 2026-12-01
+
+- ℹ️ INFO [sources] Source blocks automatic checks (403), open it by hand: https://phnompenhpost.com/sport/lorn-panha-makes-history-first-cambodian-to-win-on-k-1-japan-stage/
+- ℹ️ INFO [sources] Source blocks automatic checks (403), open it by hand: https://www.khmertimeskh.com/502062245/k-1-victories-put-kun-khmer-on-global-map
+- ℹ️ INFO [sources] Source blocks automatic checks (403), open it by hand: https://phnompenhpost.com/sport/kun-khmer-k-1-make-history-with-japanese-partnership/
+- ℹ️ INFO [sources] Source blocks automatic checks (403), open it by hand: https://www.tapology.com/fightcenter/bouts/1127323-k-1-world-max-2026-in-melbourne-zack-blackie-chan-pankhurst-vs-preston-the-technician-temoni
 
 ## China Beat Hong Kong 8-1 for Third Straight Win at ITTF Mixed Team World Cup
 `2026-11-30-news-aa1a94` · published · 2026-11-30
@@ -155,7 +245,6 @@ Levels: ⛔ BLOCK = fix now · ⚠️ WARN = check by hand · ℹ️ INFO = note
 
 - ⚠️ WARN [sources] Source link does not open (404): https://www.biathlonworld.com/news/kontiolahti-women-sprint-oeberg/29112026
 - ⚠️ WARN [sources] Source link does not open (404): https://www.biathlonworld.com/news/kontiolahti-men-sprint-perrot/29112026
-- ℹ️ INFO [sources] Source blocks automatic checks (403), open it by hand: https://www.sport-express.ru/biathlon/news/kubok-mira-po-biatlonu-rezultaty-zhenskogo-sprinta-v-kontiolahti-29-noyabrya-2026-2480484/
 
 ## Diana Shnaider Names Wins Over Pegula, Sabalenka and Chwalinska as Highlights of Her 2026 Season
 `2026-11-29-news-d41980` · published · 2026-11-29
@@ -168,7 +257,6 @@ Levels: ⛔ BLOCK = fix now · ⚠️ WARN = check by hand · ℹ️ INFO = note
 - ⚠️ WARN [photos] Cover photo is from 2021. Use the most recent free photo available (for example the latest title celebration), even if it is not from this event
 - ⚠️ WARN [sources] Source link does not open (404): https://www.foxsports.com/stories/boxing/agit-kabayel-retains-wbc-heavyweight-title-after-early-injury-to-nelson-hysa
 - ℹ️ INFO [facts] Strong claim 'unbeaten': confirm it in a source before publishing
-- ℹ️ INFO [sources] Source blocks automatic checks (403), open it by hand: https://sports.inquirer.net/709224/agit-kabayel-retains-wbc-heavyweight-title-after-injury-to-nelson-hysa
 
 ## Baisangur Susurkaev Out of UFC 335 Fight With Damian Pinas After Breaking Foot
 `2026-11-29-news-f7e5e6` · published · 2026-11-29
@@ -201,6 +289,7 @@ Levels: ⛔ BLOCK = fix now · ⚠️ WARN = check by hand · ℹ️ INFO = note
 - ℹ️ INFO [sources] Source blocks automatic checks (403), open it by hand: https://news.abs-cbn.com/sports/2026/11/27/fiba-scorching-hot-gilas-pilipinas-deals-syria-39-pt-beating-as-boatwright-debuts-2144
 - ℹ️ INFO [sources] Source blocks automatic checks (403), open it by hand: http://news.abs-cbn.com/sports/basketball/2026/11/27/fiba-scorching-hot-gilas-pilipinas-deals-syria-39-pt-beating-2144
 - ℹ️ INFO [sources] Source blocks automatic checks (403), open it by hand: https://www.pba.ph/news/hot-shooting-gilas-whips-syria
+- ℹ️ INFO [sources] Source blocks automatic checks (429), open it by hand: https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMVNXaFdmZFVNc00yR05YQ1gwUEV3TXVUZElrSUZPbk5WUGdlTlhYOWpEUE5KdFJRbkhrbDNMM1A4X3RsZDJDT0pWUElRa1dUdm5HSkhUc3JQS0NoRG1HX3lOZTRsTm5mSGFDbUIwSmh4LWRsX2t4ek83UHh6VXpzSUdLSjNhX3RmVTAyUnptbEtzS2VZczRFRUE0UEhSRmRRQk83Rk9oa1JJRzA?oc=5
 
 ## Saudi Arabia Beat China 82-80 in FIBA World Cup Qualifiers for First Win in 33 Years
 `2026-11-27-news-7bb2d2` · published · 2026-11-27
@@ -211,6 +300,7 @@ Levels: ⛔ BLOCK = fix now · ⚠️ WARN = check by hand · ℹ️ INFO = note
 ## Dortmund Lead Bundesliga by Two Points as Kane Injury Leaves Bayern Short
 `2026-11-27-news-ae7ce9` · published · 2026-11-27
 
+- ⚠️ WARN [sources] Source link does not open (404): https://lethbridgeherald.com/sports/national-sports/2026/11/27/bayern-injury-crisis-bites-with-michael-olise-joining-harry-kane-on-injured-forwards-list/
 - ℹ️ INFO [facts] Strong claim 'unbeaten': confirm it in a source before publishing
 
 ## Marc Marquez Announces MotoGP Retirement Days After Winning Record-Equalling Eighth Title
@@ -226,11 +316,14 @@ Levels: ⛔ BLOCK = fix now · ⚠️ WARN = check by hand · ℹ️ INFO = note
 ## United States and West Indies Lined Up as Preferred Co-Hosts for 2034 Men's T20 World Cup
 `2026-11-27-news-67c902` · published · 2026-11-27
 
+- ℹ️ INFO [sources] Source blocks automatic checks (403), open it by hand: https://www.icc-cricket.com/media-releases/icc-unveils-global-events-roadmap-and-qualification-pathways
+- ℹ️ INFO [sources] Source blocks automatic checks (403), open it by hand: https://www.icc-cricket.com/news/icc-board-and-committee-meetings-commence-in-bali
 - ℹ️ INFO [sources] Source blocks automatic checks (403), open it by hand: https://www.espncricinfo.com/story/icc-suspends-usa-cricket-1504210
 
 ## Svay Rieng Stun Machida as Crown Fall in Kuching: ACL Two Matchday 5 Round-Up
 `2026-11-27-news-cbc2c5` · published · 2026-11-27
 
+- ⚠️ WARN [sources] Source link does not open (TimeoutError): https://utusansarawak.com.my/acl2-the-cats-menang-bergaya-3-0-ke-atas-phnom-penh-crown-fc/
 - ℹ️ INFO [sources] Source blocks automatic checks (403), open it by hand: https://phnompenhpost.com/sport/svay-rieng-make-history-against-japanese-as-crown-suffer-heavy-defeat-in-malaysia/
 
 ## From a Paper Napkin to 47 Trophies: The Life and Legacy of Lionel Messi
@@ -250,7 +343,6 @@ Levels: ⛔ BLOCK = fix now · ⚠️ WARN = check by hand · ℹ️ INFO = note
 `2026-11-26-news-6daa79` · published · 2026-11-26
 
 - ℹ️ INFO [facts] Strong claim 'debut': confirm it in a source before publishing
-- ℹ️ INFO [sources] Source blocks automatic checks (403), open it by hand: https://sports.inquirer.net/708469/bennie-boatwright-excited-for-gilas-debut-after-long-process
 
 ## Daniel Dubois to Defend WBO Heavyweight Title Against Joseph Parker in Manchester
 `2026-11-26-news-90b9af` · published · 2026-11-26
@@ -258,6 +350,7 @@ Levels: ⛔ BLOCK = fix now · ⚠️ WARN = check by hand · ℹ️ INFO = note
 - ⚠️ WARN [sources] Source link does not open (404): https://www.si.com/fannation/boxing/daniel-dubois-set-to-defend-wbo-heavyweight-title-against-former-champion-01kax72f8sva
 - ⚠️ WARN [sources] Source link does not open (404): https://www.the42.ie/daniel-dubois-joseph-parker-heavyweight-title-6878347-Nov2026/
 - ℹ️ INFO [sources] Source blocks automatic checks (403), open it by hand: https://operativmm.az/en/post/dubois-to-defend-wbo-heavyweight-title-against-parker/88722
+- ℹ️ INFO [sources] Source blocks automatic checks (429), open it by hand: https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYXpFeUlvaVNWWHZJemYzcWFxYU55S1dPeVRqdXJxam8wMUZyWXA3YTZUdWxKZ3BZWWRaUC1iVWtpaG5uSURwN3pNOGJ1NXJmN0JaNVA5ZGtBVUNvVTFsbVpjSmNuUUhrWEdYd2dJQ1dFWVRYUmlZUWp2MGtfMkhmNFEtY3IzQ2I2TXBwMGpSWTlsVTd6VFJ0Z01oQ0pZbmJqZVFmOW9OQUdCU0c4dUlycFV3Ym1yeDk0UWxR?oc=5
 
 ## Oliver Bearman Signs Haas Contract Extension for 2027 Season
 `2026-11-26-news-0b230b` · published · 2026-11-26
@@ -265,6 +358,7 @@ Levels: ⛔ BLOCK = fix now · ⚠️ WARN = check by hand · ℹ️ INFO = note
 - ⚠️ WARN [sources] Source link does not open (404): https://www.formula1.com/en/latest/article/bearman-to-continue-with-haas-for-2027-as-he-completes-next-years-grid.AUZIYQGfr--85tRnCwmIknxsEd3Z5riJDGQ1gH7wFC3mmNPZ-TAByx6qdhLC0_jG2WpJ9AfVuzyiolRu14lmlidflIgHAup-8hU4zGcRgGkBzIyreB0Mt8ujIqXVZZhUTWhQ-kg1bVTV7ZHfDSrld31xRLB1U6Qz6iwTIO5PtQlkNO243yiM8Wlh__5s9DeY95q5rSBCD0MumXMROZWib6gEG5Ve1-eMYGM0PYivo-zEhHPE9NFRzYFVf1Tt9S8nh4IA
 - ⚠️ WARN [sources] Source link does not open (404): https://www.autosport.com/f1/news/haas-finally-announces-bearman-for-f1-2027/10676458/
 - ℹ️ INFO [sources] Source blocks automatic checks (403), open it by hand: https://apnews.com/article/haas-retains-oliver-bearman-2027-f1-season-contract-standoff
+- ℹ️ INFO [sources] Source blocks automatic checks (403), open it by hand: https://www.kvue.com/article/syndication/associatedpress/haas-retains-oliver-bearman-for-2027-f1-season-after-contract-standoff/616-83732074-88ea-44da-823c-e5dacde6f486
 
 ## On This Day in 1917: How an Owner Feud Birthed the National Hockey League
 `2026-11-26-hist-9bf47d` · published · 2026-11-26
@@ -278,13 +372,12 @@ Levels: ⛔ BLOCK = fix now · ⚠️ WARN = check by hand · ℹ️ INFO = note
 - ⚠️ WARN [sources] No major or official outlet among the sources (e.g. BBC, Reuters, AP, ESPN, the Guardian, FIFA/UEFA/AFC, the club or federation)
 - ⚠️ WARN [sources] Source link does not open (404): https://www.asiaone.com/singapore/what-honour-david-beckhams-arrival-singapore-delights-mp-shawn-huang-surprises-young-footballers
 - ℹ️ INFO [sources] 2 weaker source(s) (blog/social). Do not rely on them alone
-- ℹ️ INFO [sources] Source blocks automatic checks (403), open it by hand: https://www.ggrasia.com/marina-bay-sands-backs-youth-football-initiative-in-singapore/
-- ℹ️ INFO [sources] Source blocks automatic checks (403), open it by hand: https://www.ggrasia.com/marina-bay-sands-backs-youth-football-initiative-in-singapore
 
 ## Jannik Sinner Withdrawn From 2027 Australian Open Following Right Knee Surgery
 `2026-11-26-news-cfdcd3` · published · 2026-11-26
 
 - ⚠️ WARN [sources] Source link does not open (TimeoutError): https://www.washingtonpost.com/sports/tennis/2026/11/25/jannik-sinner-australian-open-knee-surgery/4e8442a8-abb0-11f1-a185-3bcff7a0322b_story.html
+- ⚠️ WARN [sources] Source link does not open (404): https://www.yourvalley.net/stories/australian-open-says-jannik-sinner-wont-play-the-first-grand-slam-tennis-tournament-of-2027,744306
 
 ## Chan Vathanaka: The Kampot Prodigy Who Put Cambodian Football on the Regional Map
 `2026-11-25-athl-077aa4` · published · 2026-11-25
@@ -308,6 +401,7 @@ Levels: ⛔ BLOCK = fix now · ⚠️ WARN = check by hand · ℹ️ INFO = note
 ## Jayson Tatum Pours in 41 Points as Celtics Hold Off Wizards 131-116 to Snap Four-Game Skid
 `2026-11-25-news-c4f690` · published · 2026-11-25
 
+- ⚠️ WARN [sources] Source link does not open (404): https://abcnews.com/Sports/wireStory/tatum-scores-41-celtics-snap-4-game-skid-138431079
 - ℹ️ INFO [facts] Strong claim 'unbeaten': confirm it in a source before publishing
 
 ## Joseph Schooling's Journey: From Childhood Dream to Singapore's First Olympic Gold
@@ -329,7 +423,6 @@ Levels: ⛔ BLOCK = fix now · ⚠️ WARN = check by hand · ℹ️ INFO = note
 - ⚠️ WARN [sources] Source link does not open (404): https://www.cbc.ca/sports/tennis/davis-cup-finals-canada-czech-republic-nov-24-1.7391949
 - ⚠️ WARN [sources] Source link does not open (404): https://www.daviscup.com/en/news/334671.aspx
 - ℹ️ INFO [facts] Verify: Confirmed that the doubles rubber between Czechia and Canada was omitted once the tie reached an unassailable 2-0 lead.
-- ℹ️ INFO [sources] Source blocks automatic checks (429), open it by hand: https://news.google.com/rss/articles/CBMibEFVX3lxTE1GdENqOTZ2MVgybDhVQnUtM0dqRnZsVGhMb2VVUGRHSVpUM1l2UkF6WnhRRTY4dVRlcnNsVnRHdjZXcTRGOE4xV1QwLWszNW55WVV4eXZoNGltWjE3UDhLaUpSTWxzOEx6elNXYw?oc=5
 
 ## From Heartbreak in London to History in Rio: The Life of Hoang Xuan Vinh
 `2026-11-25-athl-9fb3af` · published · 2026-11-25
@@ -391,7 +484,6 @@ Levels: ⛔ BLOCK = fix now · ⚠️ WARN = check by hand · ℹ️ INFO = note
 - ⚠️ WARN [sources] Source link does not open (404): https://legalbet.ru/news/andreeva-voshla-v-top-5-tennisistov-mira-po-prizovim-za-2026-god/
 - ℹ️ INFO [facts] Strong claim 'undefeated': confirm it in a source before publishing
 - ℹ️ INFO [sources] Source blocks automatic checks (403), open it by hand: https://www.tennisworldusa.org/tennis/news/Tennis_Stories/171624/alexander-zverev-tops-2026-atp-prize-money-list-as-djokovic-earns-over-4-million/
-- ℹ️ INFO [sources] Source blocks automatic checks (403), open it by hand: https://gornovosti.ru/news/krasnoyarka-mirra-andreeva-zarabotala-bolee-10-mln-dollarov-za-2026-god/
 
 ## Russian Boxing Federation Voted In as Full World Boxing Member in Panama
 `2026-11-24-news-4177ff` · published · 2026-11-24
@@ -405,12 +497,20 @@ Levels: ⛔ BLOCK = fix now · ⚠️ WARN = check by hand · ℹ️ INFO = note
 `2026-11-24-news-95243b` · published · 2026-11-24
 
 - ⚠️ WARN [sources] No major or official outlet among the sources (e.g. BBC, Reuters, AP, ESPN, the Guardian, FIFA/UEFA/AFC, the club or federation)
+- ⚠️ WARN [sources] Source link does not open (URLError): https://www.yzwb.net/news/ty/202611/t20261124_415394.html
+- ⚠️ WARN [sources] Source link does not open (TimeoutError): https://m.sohu.com/a/1105625979_121019331?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334
 - ℹ️ INFO [photos] 1 picture(s), accepted by the editor: accepted: no free photo
+
+## Kun Khmer champion Chhut Serey Vannthong outpoints Riki at K-1 Revenge II in Tokyo
+`2026-11-24-news-928d27` · published · 2026-11-24
+
+- ℹ️ INFO [sources] Source blocks automatic checks (403), open it by hand: https://mediadogs.jp/2026/11/24/verdonk-kim-hyunjun-k1-extension-win
 
 ## PFL Confirms 14-Fight Lyon Card Headlined by Lapilus vs McKee Title Bout
 `2026-11-24-news-f01fca` · published · 2026-11-24
 
 - ℹ️ INFO [facts] Strong claim 'undefeated': confirm it in a source before publishing
+- ℹ️ INFO [sources] Source blocks automatic checks (429), open it by hand: https://news.google.com/rss/articles/CBMiigFBVV95cUxNd3QwX001V0VhNmNYZ1hXVjItdVNHNlgyaHI0cGo0aVd2elpGcHBaQURFN2s5RHctcjdYT3BhdzlzdERiUjRJQllJY0ZkTW9IblVLLUtNSXN0cmRBQ1hma1R4QU5zWWtETEI3MTdOU3UtZ1V3TXFpTUFJWnlhR2gyamJscHhfdXpOclE?oc=5
 
 ## Vietnam Earn Historic First U17 World Cup Point in 3-3 Thriller Against New Zealand
 `2026-11-24-news-98e731` · published · 2026-11-24
@@ -418,6 +518,7 @@ Levels: ⛔ BLOCK = fix now · ⚠️ WARN = check by hand · ℹ️ INFO = note
 - ℹ️ INFO [photos] 1 picture(s), accepted by the editor: accepted: no free photo
 - ℹ️ INFO [sources] Source blocks automatic checks (403), open it by hand: https://www.xscores.com/soccer/match/international/vietnam-vs-new-zealand-u17/2026/2791526
 - ℹ️ INFO [sources] Source blocks automatic checks (403), open it by hand: https://www.sofascore.com/football/team/vietnam-u17/468404
+- ℹ️ INFO [sources] Source blocks automatic checks (429), open it by hand: https://news.google.com/rss/articles/CBMiUkFVX3lxTE5nQkZOSzBIWWVyeHdXal82b1hueUpJM1Iwa1ZYbkh6U25qbk5vcXJDRWo5bVVfODdYQm1vR1ZWcEFwbXVDTFZHY3hGUE10WXNENXc?oc=5
 
 ## Carlos Alcaraz Defeats Alexander Zverev in Turin to Claim Maiden ATP Finals Title
 `2026-11-23-news-dbb56e` · published · 2026-11-23
@@ -425,6 +526,7 @@ Levels: ⛔ BLOCK = fix now · ⚠️ WARN = check by hand · ℹ️ INFO = note
 - ℹ️ INFO [facts] Strong claim 'for the first time': confirm it in a source before publishing
 - ℹ️ INFO [sources] 2 weaker source(s) (blog/social). Do not rely on them alone
 - ℹ️ INFO [sources] Source blocks automatic checks (403), open it by hand: https://www.sport-express.ru/tennis/atp/news/karlos-alkaras-zavershil-sezon-2026-goda-s-47-pobedami-i-shestyu-titulami-on-vpervye-vyigral-itogovyy-turnir-atp-2477816/
+- ℹ️ INFO [sources] Source blocks automatic checks (429), open it by hand: https://news.google.com/rss/articles/CBMiVEFVX3lxTE5SOXdUaWFLMFhHX1IzTjF3NUJwa1lDR2xLbjR3WERfZk9tNVIzVXNOcVJKUnFJN09UdEtMV2ctdGRhRmpYLUtqQTVFc3dacVA3TWllcQ?oc=5
 - ℹ️ INFO [sources] Source blocks automatic checks (429), open it by hand: https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZUNXQTRVQXJFaXZtSDZTY2dPcnJDSTg3VjJHb1Bha3A0bUZNUGwwMzdTQTE5LUt4SVNJeWN4dE1pdEpXNnZPSTc2Z3NpTFhNNWk3RENDTU1PYW1IT1N2d0pwdlVxOFBSZkR2VEFrWmR4R1N0WmYwQUljUk9OUndycmVjSXBCSldPUExURTRQakNRNGE1ZkZpenhEQzFGckFmN3N5akhtaUQzYVdSTVU2OVJoVnhnSllFdWVueDU1dWk2Zw?oc=5
 
 ## Svay Rieng and Phnom Penh Crown chase a historic AFC Champions League Two double
@@ -448,6 +550,7 @@ Levels: ⛔ BLOCK = fix now · ⚠️ WARN = check by hand · ℹ️ INFO = note
 - ℹ️ INFO [sources] Source blocks automatic checks (403), open it by hand: https://www.sport-express.ru/olympics/summer/handball/news/trefilov-o-shansah-zhenskoy-sbornoy-po-gandbolu-na-medali-olimpiady-2028-dengi-i-pobedy-lyubyat-tishinu-2477786/
 - ℹ️ INFO [sources] Source blocks automatic checks (401), open it by hand: https://sport24.ru/other/news-709841-trefilov-prizval-izmenit-otnosheniye-k-gandbolu-v-rossii-napomniv-o-pobede-na-olimpiade
 - ℹ️ INFO [sources] Source blocks automatic checks (403), open it by hand: https://www.sport-express.ru/handball/news/shishkarev-ya-vam-obeschayu-sbornaya-rossii-po-gandbolu-budet-na-pedestale-na-olimpiade-2028-v-los-andzhelese-2477157/
+- ℹ️ INFO [sources] Source blocks automatic checks (429), open it by hand: https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaVRWVzZqZFAyUVNMUk9hd3dkOEdkci1lY0E3RnhBUzdMOXlPbnI5VHhUTGthWmVRVDVvZlZyNUpoQ1ZtLTZTT3QwOFI4SEVMV0dVcGFrNjdFbFhRQVY4QmxnSDB2bEZaOFJSQzhPSV96S25MTUh1c2lLbEdqcWlidnF2NUFFWEdFMTAzWXJDTE0xSXVkX0c5MTRGcUtHQTJmYVlGUF9QOWdnSkY1TS1Xb0Jnek5fZldJVGFNNkRuRk9JbUVfbFd5aEJBNGE0R1dudG90S3Jn?oc=5
 
 ## From Middle-School Backup to 9.83 Seconds: The Life and Science of Su Bingtian
 `2026-11-23-athl-db5356` · published · 2026-11-23
@@ -455,6 +558,7 @@ Levels: ⛔ BLOCK = fix now · ⚠️ WARN = check by hand · ℹ️ INFO = note
 - ⚠️ WARN [sources] Source link does not open (404): https://worldathletics.org/news/news/su-bingtian-retirement
 - ⚠️ WARN [sources] Source link does not open (404): https://english.news.cn/20251226/8966bfcb3bb748a38db4dbef0dbe7d7c/c.html
 - ⚠️ WARN [sources] Source link does not open (TimeoutError): https://www.olympics.com/en/news/chinese-sprinting-icon-su-bingtian-announces-retirement
+- ⚠️ WARN [sources] Source link does not open (404): https://worldathletics.org/news/news/su-bingtian-china-100m-retirement
 - ℹ️ INFO [facts] Verify: Confirmation of Su Bingtian's official retirement date on 9 December 2025 following the 15th National Games of China in Guangzhou on 20 November 2025.
 - ℹ️ INFO [facts] Verify: Official medal reallocation date (19 May 2022) by the IOC for the Tokyo 2020 men's 4x100m relay bronze, and physical ceremony date (4 October 2023 in Hangzhou).
 - ℹ️ INFO [sources] 2 weaker source(s) (blog/social). Do not rely on them alone
@@ -530,7 +634,6 @@ Levels: ⛔ BLOCK = fix now · ⚠️ WARN = check by hand · ℹ️ INFO = note
 
 - ⚠️ WARN [photos] Cover photo is from 2018. Use the most recent free photo available (for example the latest title celebration), even if it is not from this event
 - ℹ️ INFO [sources] 1 weaker source(s) (blog/social). Do not rely on them alone
-- ℹ️ INFO [sources] Source blocks automatic checks (429), open it by hand: https://kimonofighter.blogspot.com/2026/11/aljamain-sterling-seeks-quick-finish.html
 - ℹ️ INFO [sources] Source blocks automatic checks (403), open it by hand: https://sports.ndtv.com/us/mma/alexander-volkanovski-backs-aljamain-sterling-over-jean-silva-for-title-shot-if-he-beats-kevin-vallejos-12251784
 
 ## Khabib Nurmagomedov's Path From the Dagestan Mountains to 29-0 MMA Perfection
@@ -568,7 +671,10 @@ Levels: ⛔ BLOCK = fix now · ⚠️ WARN = check by hand · ℹ️ INFO = note
 - ⚠️ WARN [photos] Cover photo is from 2019. Use the most recent free photo available (for example the latest title celebration), even if it is not from this event
 - ⚠️ WARN [sources] Source link does not open (404): https://aseanutdfc.com/news/shopee-cup-group-b-pkr-svay-rieng-fc-4-1-port-fc
 - ⚠️ WARN [sources] Source link does not open (404): https://aseanutdfc.com/news/jdt-bounce-back-to-down-cong-an-ha-noi-and-stay-perfect-in-shopee-cup
+- ⚠️ WARN [sources] Source link does not open (TimeoutError): https://www.aseanfootball.org/v3/jdt-bounce-back-to-down-cong-an-ha-noi-and-stay-perfect-in-shopee-cup/
+- ⚠️ WARN [sources] Source link does not open (TimeoutError): https://www.aseanfootball.org/v3/jdt-bounce-back-to-down-cong-an-ha-noi-and-stay-perfect-in-shopee-cup/
 - ℹ️ INFO [facts] Verify: Port FC goalscorer is spelled Issam Al Sabhi in AFF match reports and Essam Al-Subhi in AFC/transfer records.
+- ℹ️ INFO [sources] Source blocks automatic checks (429), open it by hand: https://news.google.com/rss/articles/CBMiiwFBVV95cUxOa2hSZkZPNTNwSG9pUE1vZzc4T2R3LVc0VWNubjlNbGJfT05icEVkSVFXTXFqUVVhTHJrR3RkNU5vd09Wc3dQNjA2ZHEwRmlOUU82Z1RsYloyQ201b2RaTnp1RVY4SHp0R3EzOWZEOUd2N0VrNUREUGJhdDBid1VtaVJPcDh3emhPR2xR?oc=5
 
 ## Khabib Nurmagomedov Rejects Jake Paul's $200 Million Offer for MMA Return
 `2026-11-20-news-64c370` · published · 2026-11-20
@@ -603,7 +709,6 @@ Levels: ⛔ BLOCK = fix now · ⚠️ WARN = check by hand · ℹ️ INFO = note
 ## Alexander Volkov Signs a New UFC Contract as Talks on a Title Fight Begin
 `2026-11-17-news-b168e0` · published · 2026-11-17
 
-- ⚠️ WARN [sources] Source link does not open (404): https://www.championat.com/boxing/news-5785086-aleksandr-volkov-podpisal-novyj-kontrakt-s-ufc.html
 - ℹ️ INFO [facts] Strong claim 'debut': confirm it in a source before publishing
 - ℹ️ INFO [facts] Verify: Specific duration of the new contract
 - ℹ️ INFO [facts] Verify: Financial terms of the agreement
@@ -647,7 +752,6 @@ Levels: ⛔ BLOCK = fix now · ⚠️ WARN = check by hand · ℹ️ INFO = note
 `2026-11-15-athl-5534d0` · published · 2026-11-15
 
 - ℹ️ INFO [sources] 1 weaker source(s) (blog/social). Do not rely on them alone
-- ℹ️ INFO [sources] Source blocks automatic checks (429), open it by hand: https://ki-media.blogspot.com/2011/10/cambodias-muhammad-ali-fights-for.html
 
 ## Gane Hands Hokit His First Defeat and Harrison Submits Nunes at UFC 334
 `2026-11-15-news-e91063` · published · 2026-11-15
@@ -742,7 +846,7 @@ Levels: ⛔ BLOCK = fix now · ⚠️ WARN = check by hand · ℹ️ INFO = note
 
 - ⚠️ WARN [photos] Cover photo is from 2022. Use the most recent free photo available (for example the latest title celebration), even if it is not from this event
 - ⚠️ WARN [sources] No major or official outlet among the sources (e.g. BBC, Reuters, AP, ESPN, the Guardian, FIFA/UEFA/AFC, the club or federation)
-- ⚠️ WARN [sources] Source link does not open (URLError): https://fanat1k.ru/news-365287-golovin-i-umyarov-ne-prinimayut-uchastiya-v-trenirovke-sbornoy-rossii.php
+- ⚠️ WARN [sources] Source link does not open (RemoteDisconnected): https://fanat1k.ru/news-365287-golovin-i-umyarov-ne-prinimayut-uchastiya-v-trenirovke-sbornoy-rossii.php
 - ⚠️ WARN [sources] Source link does not open (404): https://rsport.ria.ru/20261111/umyarov-1981123456.html
 - ℹ️ INFO [facts] Strong claim 'debut': confirm it in a source before publishing
 - ℹ️ INFO [facts] Verify: Verify the specific opponent and exact match dates for the November fixtures in Tashkent.
@@ -879,17 +983,9 @@ Levels: ⛔ BLOCK = fix now · ⚠️ WARN = check by hand · ℹ️ INFO = note
 `2026-12-06-news-377ef8` · draft · 2026-12-06
 
 - ⚠️ WARN [sources] 4 source(s) are homepages, not articles: https://www.sport-express.ru, https://ria.ru, https://sportmail.ru
+- ⚠️ WARN [sources] Draft is 8 days old. Update the facts or reject it
 - ℹ️ INFO [facts] Strong claim 'unbeaten': confirm it in a source before publishing
 - ℹ️ INFO [facts] Verify: Official attendance figures at Dynamo Volleyball Arena were not released in post-match wire reports.
+- ℹ️ INFO [sources] Source blocks automatic checks (403), open it by hand: https://ru.tennistemple.com/actu/%D0%9C%D0%B5%D0%B4%D0%B2%D0%B5%D0%B4%D0%B5%D0%B2-%D0%B8-%D0%A0%D1%83%D0%B1%D0%BB%D1%91%D0%B2-%D0%B2%D0%BE%D0%B7%D0%B2%D1%80%D0%B0%D1%89%D0%B0%D1%8E%D1%82%D1%81%D1%8F-%D0%B2-%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8E-%D0%B2-%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D0%B5/wkHc
 - ℹ️ INFO [sources] Source blocks automatic checks (403), open it by hand: https://www.sport-express.ru/tennis/atp/news/daniil-medvedev-andrey-rublev-schet-i-rezultat-matcha-wow-cup-5-noyabrya-2026-2482929/
-
-## Lorn Panha's K-1 Shot Leads a Big International Window for Kun Khmer
-`2026-12-01-news-2c3558` · draft · 2026-12-01
-
-- ⚠️ WARN [sources] Draft is 6 days old. Update the facts or reject it
-- ⚠️ WARN [sources] Source link does not open (404): https://www.iskaworldhq.com/iska-champions-di-vara-and-panha-advance-to-k-1-world-max-2026-final-8
-- ℹ️ INFO [sources] Source blocks automatic checks (403), open it by hand: https://phnompenhpost.com/sport/lorn-panha-makes-history-first-cambodian-to-win-on-k-1-japan-stage/
-- ℹ️ INFO [sources] Source blocks automatic checks (403), open it by hand: https://www.khmertimeskh.com/502062245/k-1-victories-put-kun-khmer-on-global-map
-- ℹ️ INFO [sources] Source blocks automatic checks (403), open it by hand: https://phnompenhpost.com/sport/kun-khmer-k-1-make-history-with-japanese-partnership/
-- ℹ️ INFO [sources] Source blocks automatic checks (403), open it by hand: https://www.tapology.com/fightcenter/bouts/1127323-k-1-world-max-2026-in-melbourne-zack-blackie-chan-pankhurst-vs-preston-the-technician-temoni
 
