@@ -573,3 +573,15 @@
       caption: "Pich Sambath (right) with his coach Pich Sophann (left) and Manny Pacquiao"
     - wikipedia: "Kampong Speu province"
       caption: "Kampong Speu province, where Pich Sambath was born"
+
+# 14 Dec 2026: editor's choice, BTV Sports' Facebook highlights video of both week-11 matches, loaded on click.
+# Sent by the editor as a /reel/ link, but the video is horizontal (FB's own embed code: 560x314), so the watch link
+# is used to get a wide box.
+2026-12-14-news-61ecee:
+  embeds:
+    - url: "https://www.facebook.com/watch/?v=1714164490192723"
+      height: 430
+      account: "BTV Sports (Facebook)"
+      caption:
+        en: "BTV Sports highlights: Phnom Penh Crown 1-3 Visakha and Svay Rieng 1-1 MOI Kompong Dewa"
+        zh: "BTV体育集锦：金边皇冠1比3维萨卡，柴桢1比1内政部磅德瓦"
