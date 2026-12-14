@@ -4,21 +4,6 @@ Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
-## 📝 DRAFT · Visakha Top the CPL at Halfway, but Svay Rieng Hold a Game in Hand After a 1-1 Draw With Kompong Dewa
-`2026-12-14-news-61ecee` · 2026-12-14
-
-<img src="https://upload.wikimedia.org/wikipedia/commons/6/6d/SVR11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **Svay Rieng Stadium**<br>2015 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:SVR11.jpg)<br>AI sees: _Svay Rieng Stadium grandstand and pitch_
-<br clear="left">
-
-<img src="https://upload.wikimedia.org/wikipedia/commons/5/5b/Morodok_Techno_Stadium_in_2021.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **Morodok Techo National Stadium**<br>2021 · CC BY-SA 3.0 · [source](https://commons.wikimedia.org/wiki/File:Morodok_Techno_Stadium_in_2021.png)<br>AI sees: _interior of Morodok Techo National Stadium with running track and iconic pylon_
-<br clear="left">
-
----
-
 ## 📝 DRAFT · Andrey Rublev Outlasts Daniil Medvedev to Claim Moscow WOW Cup Title
 `2026-12-06-news-377ef8` · 2026-12-06
 
@@ -36,6 +21,23 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 
 **3. 🟢 OK**<br>Caption: **Anna Kalinskaya**<br>2025 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Anna_Kalinskaya_(2025_DC_Open)_01_(cropped).jpg)<br>AI sees: _Anna Kalinskaya in tennis kit and visor_
 <br clear="left">
+
+---
+
+## ✅ live · Visakha Top the CPL at Halfway, but Svay Rieng Hold a Game in Hand After a 1-1 Draw With Kompong Dewa
+`2026-12-14-news-61ecee` · 2026-12-14
+
+<img src="../docs/photos/c/1659c0f56faf6981-640.jpg" width="240" align="left" hspace="10">
+
+**1. 🟢 OK** · cover<br>Caption: **Svay Rieng Stadium**<br>2015 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:SVR11.jpg)<br>AI sees: _Svay Rieng Stadium grandstand and pitch_
+<br clear="left">
+
+<img src="../docs/photos/c/d297230cb6db425d-640.jpg" width="240" align="left" hspace="10">
+
+**2. 🟢 OK**<br>Caption: **Morodok Techo National Stadium**<br>2021 · CC BY-SA 3.0 · [source](https://commons.wikimedia.org/wiki/File:Morodok_Techno_Stadium_in_2021.png)<br>AI sees: _interior of Morodok Techo National Stadium with running track and iconic pylon_
+<br clear="left">
+
+🔗 Embedded post: [BTV Sports (Facebook)](https://www.facebook.com/watch/?v=1714164490192723) — {'en': 'BTV Sports highlights: Phnom Penh Crown 1-3 Visakha and Svay Rieng 1-1 MOI Kompong Dewa', 'zh': 'BTV体育集锦：金边皇冠1比3维萨卡，柴桢1比1内政部磅德瓦'}
 
 ---
 

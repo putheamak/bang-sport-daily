@@ -5,7 +5,7 @@
     "date": "2026-12-14",
     "created": "2026-12-14T15:08:33+07:00",
     "type": "news",
-    "status": "draft",
+    "status": "published",
     "model": "editor",
     "sport": "football",
     "tags": [
@@ -58,7 +58,16 @@
         "url": "https://www.aseanfootball.org/v3/thy-double-sees-lion-city-down-persib-bandung-as-jdt-move-clear-in-group-b/"
       }
     ],
-    "published_to": [],
+    "published_to": [
+      {
+        "channel": "telegram-en",
+        "at": "2026-12-14T15:11:03+07:00"
+      },
+      {
+        "channel": "telegram-zh",
+        "at": "2026-12-14T15:11:04+07:00"
+      }
+    ],
     "en": {
       "headline": "Visakha Top the CPL at Halfway, but Svay Rieng Hold a Game in Hand After a 1-1 Draw With Kompong Dewa",
       "subheadline": "Visakha won 3-1 at Phnom Penh Crown to go two points clear. The three-time champions were held at home and have a match to spare. Three points cover the top three as Round 2 starts on 19 December.",
@@ -137,7 +146,22 @@
         "area": "sources",
         "msg": "1 source(s) are homepages, not articles: https://www.cpl-cambodia.com/"
       }
-    ]
+    ],
+    "embeds": [
+      {
+        "platform": "Facebook",
+        "url": "https://www.facebook.com/watch/?v=1714164490192723",
+        "src": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1714164490192723&show_text=true&width=500",
+        "caption": {
+          "en": "BTV Sports highlights: Phnom Penh Crown 1-3 Visakha and Svay Rieng 1-1 MOI Kompong Dewa",
+          "zh": "BTV体育集锦：金边皇冠1比3维萨卡，柴桢1比1内政部磅德瓦"
+        },
+        "account": "BTV Sports (Facebook)",
+        "height": 430
+      }
+    ],
+    "photos_override": "{\"embeds\": [{\"account\": \"BTV Sports (Facebook)\", \"caption\": {\"en\": \"BTV Sports highlights: Phnom Penh Crown 1-3 Visakha and Svay Rieng 1-1 MOI Kompong Dewa\", \"zh\": \"BTV体育集锦：金边皇冠1比3维萨卡，柴桢1比1内政部磅德瓦\"}, \"height\": 430, \"url\": \"https://www.facebook.com/watch/?v=1714164490192723\"}]}",
+    "published_at": "2026-12-14T15:11:04+07:00"
   },
   {
     "id": "2026-12-13-news-e2fcef",
