@@ -4,21 +4,6 @@ Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
-## 📝 DRAFT · Six in a Row: Hataw Pilipinas Rule East Asian Baseball Again, and Now the Road Leads Towards LA 2028
-`2026-12-15-news-28a897` · 2026-12-15
-
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Rizal_Memorial_Baseball_Stadium_-_aerial_view_-_December_13%2C_2026.jpg/1280px-Rizal_Memorial_Baseball_Stadium_-_aerial_view_-_December_13%2C_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **Rizal Memorial Baseball Stadium**<br>2026 · CC BY-SA 2.0 · [source](https://commons.wikimedia.org/wiki/File:Rizal_Memorial_Baseball_Stadium_-_aerial_view_-_December_13,_2026.jpg)<br>AI sees: _an aerial view of a baseball stadium lit up at night during a game_
-<br clear="left">
-
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Rizal_Memorial_Sports_Complex_birdseye.jpg/1280px-Rizal_Memorial_Sports_Complex_birdseye.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **Rizal Memorial Sports Complex**<br>2015 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Rizal_Memorial_Sports_Complex_birdseye.jpg)<br>AI sees: _aerial view of the Rizal Memorial Sports Complex_
-<br clear="left">
-
----
-
 ## 📝 DRAFT · Andrey Rublev Outlasts Daniil Medvedev to Claim Moscow WOW Cup Title
 `2026-12-06-news-377ef8` · 2026-12-06
 
@@ -35,6 +20,21 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Anna_Kalinskaya_%282025_DC_Open%29_01_%28cropped%29.jpg/1280px-Anna_Kalinskaya_%282025_DC_Open%29_01_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
 
 **3. 🟢 OK**<br>Caption: **Anna Kalinskaya**<br>2025 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Anna_Kalinskaya_(2025_DC_Open)_01_(cropped).jpg)<br>AI sees: _Anna Kalinskaya in tennis kit and visor_
+<br clear="left">
+
+---
+
+## ✅ live · Six in a Row: Hataw Pilipinas Rule East Asian Baseball Again, and Now the Road Leads Towards LA 2028
+`2026-12-15-news-28a897` · 2026-12-15
+
+<img src="../docs/photos/c/6491fd9441103c45-640.jpg" width="240" align="left" hspace="10">
+
+**1. 🟢 OK** · cover<br>Caption: **Rizal Memorial Baseball Stadium**<br>2026 · CC BY-SA 2.0 · [source](https://commons.wikimedia.org/wiki/File:Rizal_Memorial_Baseball_Stadium_-_aerial_view_-_December_13,_2026.jpg)<br>AI sees: _an aerial view of a baseball stadium lit up at night during a game_
+<br clear="left">
+
+<img src="../docs/photos/c/0b9a54514ccacf1a-640.jpg" width="240" align="left" hspace="10">
+
+**2. 🟢 OK**<br>Caption: **Rizal Memorial Sports Complex**<br>2015 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Rizal_Memorial_Sports_Complex_birdseye.jpg)<br>AI sees: _aerial view of the Rizal Memorial Sports Complex_
 <br clear="left">
 
 ---

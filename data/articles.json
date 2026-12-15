@@ -5,7 +5,7 @@
     "date": "2026-12-15",
     "created": "2026-12-15T15:31:16+07:00",
     "type": "news",
-    "status": "draft",
+    "status": "published",
     "model": "editor",
     "sport": "baseball",
     "tags": [
@@ -58,7 +58,16 @@
         "url": "https://en.wikipedia.org/wiki/Baseball_at_the_2028_Summer_Olympics"
       }
     ],
-    "published_to": [],
+    "published_to": [
+      {
+        "channel": "telegram-en",
+        "at": "2026-12-15T15:33:35+07:00"
+      },
+      {
+        "channel": "telegram-zh",
+        "at": "2026-12-15T15:33:36+07:00"
+      }
+    ],
     "en": {
       "headline": "Six in a Row: Hataw Pilipinas Rule East Asian Baseball Again, and Now the Road Leads Towards LA 2028",
       "subheadline": "The Philippines came from two runs down in the 10th inning to beat Hong Kong 11-10 in Manila for a sixth straight East Asia Cup title. The win also earns a place at the 2027 Asian Baseball Championship, the first step on the Olympic path.",
@@ -127,7 +136,8 @@
         "area": "sources",
         "msg": "No major or official outlet among the sources (e.g. BBC, Reuters, AP, ESPN, the Guardian, FIFA/UEFA/AFC, the club or federation)"
       }
-    ]
+    ],
+    "published_at": "2026-12-15T15:33:36+07:00"
   },
   {
     "id": "2026-12-14-news-3f1569",
