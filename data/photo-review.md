@@ -1,4 +1,4 @@
-# Photo review — 2026-12-15
+# Photo review — 2026-12-16
 
 Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look at: 0**
 
@@ -142,36 +142,6 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 <img src="../docs/photos/c/fc9f8e200d983f28-640.jpg" width="240" align="left" hspace="10">
 
 **3. ⚪ not checked**<br>Caption: **Kampong Speu province, where Pich Sambath was born**<br>2000 · CC BY 2.0 · [source](https://commons.wikimedia.org/wiki/File:Kampong_Speu.jpg)
-<br clear="left">
-
----
-
-## ✅ live · Vietnam Keep Kim Sang-sik for a Year That Ends Against His Own Country
-`2026-12-12-news-cb7244` · 2026-12-12
-
-<img src="../docs/photos/c/7d38da5b7ae2938a.jpg" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **Mỹ Đình National Stadium**<br>Asked for: My Dinh National Stadium → got page: Mỹ Đình National Stadium<br>2008 · Public domain · [source](https://commons.wikimedia.org/wiki/File:My_dinh_stadium.jpg)<br>AI sees: _Exterior of Mỹ Đình National Stadium in Hanoi_
-<br clear="left">
-
-<img src="../docs/photos/c/9f28d60b978193a5-640.jpg" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **Park Hang-seo**<br>2018 · CC BY 3.0 · [source](https://commons.wikimedia.org/wiki/File:Park_Hang-seo_1_(cropped).JPG)<br>AI sees: _portrait of football manager Park Hang-seo_
-<br clear="left">
-
----
-
-## ✅ live · Joshua Beats Fury on a Majority Decision as 74,000 in Cardiff Boo a Fight Years in the Making
-`2026-12-12-news-216019` · 2026-12-12
-
-<img src="../docs/photos/c/dd303cf10e044d9a-640.jpg" width="240" align="left" hspace="10">
-
-**1. ⚪ not checked** · cover<br>Caption: **Anthony Joshua, who beat Tyson Fury on a majority decision in Cardiff**<br>2019 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Anthony_Joshua_Press_Conference_(cropped).jpg)
-<br clear="left">
-
-<img src="../docs/photos/c/bfffff1eb7433ca6-640.jpg" width="240" align="left" hspace="10">
-
-**2. ⚪ not checked**<br>Caption: **Tyson Fury, who lost to Anthony Joshua in Cardiff**<br>2017 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Tyson_Fury_at_Place_Bell,_Laval_Quebec,_Canada_-_Dec_16_2017_(cropped).jpg)
 <br clear="left">
 
 ---
