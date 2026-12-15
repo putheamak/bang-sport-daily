@@ -4,6 +4,26 @@ Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
+## 📝 DRAFT · UFC Heads to Kazakhstan for the First Time and Back to Japan After Almost a Decade
+`2026-12-15-news-96cb90` · 2026-12-15
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Almaty_K%C3%B6k_T%C3%B6be.jpg/1280px-Almaty_K%C3%B6k_T%C3%B6be.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**1. 🟢 OK** · cover<br>Caption: **Almaty**<br>2026 · CC0 · [source](https://commons.wikimedia.org/wiki/File:Almaty_K%C3%B6k_T%C3%B6be.jpg)<br>AI sees: _Skyline of Almaty, Kazakhstan_
+<br clear="left">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ed/Shavkat_Rakhmonov_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+
+**2. 🟢 OK**<br>Caption: **Shavkat Rakhmonov**<br>2024 · CC0 · [source](https://commons.wikimedia.org/wiki/File:Shavkat_Rakhmonov_(cropped).jpg)<br>AI sees: _Shavkat Rakhmonov_
+<br clear="left">
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Saitama_Super_Arena_02.jpg/1280px-Saitama_Super_Arena_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**3. 🟢 OK**<br>Caption: **Saitama Super Arena**<br>2018 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Saitama_Super_Arena_02.jpg)<br>AI sees: _exterior of Saitama Super Arena in Japan_
+<br clear="left">
+
+---
+
 ## 📝 DRAFT · Andrey Rublev Outlasts Daniil Medvedev to Claim Moscow WOW Cup Title
 `2026-12-06-news-377ef8` · 2026-12-06
 
