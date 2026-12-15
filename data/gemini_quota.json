@@ -1,13 +1,13 @@
 {
-  "day": "2026-12-14",
+  "day": "2026-12-15",
   "exhausted": [],
   "no_search": false,
   "usage": {
     "gemini-3.8-flash": {
-      "ok": 11,
+      "ok": 3,
       "fail": 0,
-      "in": 15158,
-      "out": 11001
+      "in": 4175,
+      "out": 2960
     }
   }
 }

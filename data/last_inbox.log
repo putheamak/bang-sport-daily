@@ -1,9 +1,18 @@
-2026-12-14 13:46:25,614 INFO Updating story 2026-12-14-news-3f1569 from inbox
-2026-12-14 13:46:25,614 INFO Adapting to zh ...
-2026-12-14 13:46:26,263 INFO Gemini models available: 27 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
-2026-12-14 13:46:48,350 INFO Exported 3 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-14
-2026-12-14 13:46:49,042 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
-2026-12-14 13:46:49,134 INFO Stories kept out of Google: 73
-2026-12-14 13:46:54,362 INFO Website built: 154 published stories, 481 pages
-2026-12-14 13:46:54,362 INFO Imported 1 editor's article(s): 2026-12-14-news-3f1569
-2026-12-14 13:46:54,365 INFO Gemini today (2026-12-14, Pacific): gemini-3.8-flash 11 ok / 0 failed (15,158 in / 11,001 out tokens) · estimated cost if billed: US$0.053
+2026-12-15 08:30:54,001 INFO Importing editor's article: 2026-12-15-hataw-pilipinas-six-peat.md
+2026-12-15 08:30:54,001 INFO Adapting to zh ...
+2026-12-15 08:30:54,728 INFO Gemini models available: 27 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
+2026-12-15 08:31:16,055 INFO Looking up photos for 2026-12-15-news-28a897: ['Rizal Memorial Baseball Stadium', 'Rizal Memorial Sports Complex', 'Philippines national baseball team']
+2026-12-15 08:31:16,565 INFO Photo check Rizal_Memorial_Baseball_Stadium_-_aerial_view_-_December_13,_2026.jpg (Wikimedia Commons, 3264x2448): OK, licence 'CC BY-SA 2.0'
+2026-12-15 08:31:16,565 INFO Photo for 'Rizal Memorial Baseball Stadium': Rizal_Memorial_Baseball_Stadium_-_aerial_view_-_December_13,_2026.jpg (OnewithThePeople, CC BY-SA 2.0)
+2026-12-15 08:31:16,877 INFO Photo check Rizal_Memorial_Sports_Complex_birdseye.jpg (Wikimedia Commons, 3212x1492): OK, licence 'CC BY-SA 4.0'
+2026-12-15 08:31:16,878 INFO Photo for 'Rizal Memorial Sports Complex': Rizal_Memorial_Sports_Complex_birdseye.jpg (Patrick Roque ( Patrickroque01 ), CC BY-SA 4.0)
+2026-12-15 08:31:17,339 INFO Photo check Philippine_baseball_team_text.png (English Wikipedia only, 152x62): REFUSED, smaller than 400 px wide (licence 'PD' is fine)
+2026-12-15 08:31:17,339 WARNING No free-licence photo for 'Philippines national baseball team' (Philippine_baseball_team_text.png)
+2026-12-15 08:31:25,135 INFO Photo check 2026-12-15-news-28a897 #1 'Rizal Memorial Baseball Stadium': OK
+2026-12-15 08:31:33,055 INFO Photo check 2026-12-15-news-28a897 #2 'Rizal Memorial Sports Complex': OK
+2026-12-15 08:31:33,308 INFO Exported 1 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-15
+2026-12-15 08:31:34,251 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
+2026-12-15 08:31:34,350 INFO Stories kept out of Google: 73
+2026-12-15 08:31:39,943 INFO Website built: 156 published stories, 485 pages
+2026-12-15 08:31:39,943 INFO Imported 1 editor's article(s): 2026-12-15-news-28a897
+2026-12-15 08:31:39,946 INFO Gemini today (2026-12-15, Pacific): gemini-3.8-flash 3 ok / 0 failed (4,175 in / 2,960 out tokens) · estimated cost if billed: US$0.014
