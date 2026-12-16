@@ -1,19 +1,21 @@
-2026-12-15 13:46:37,198 INFO Importing editor's article: 2026-12-15-ufc-kazakhstan-japan.md
-2026-12-15 13:46:37,199 INFO Adapting to zh ...
-2026-12-15 13:46:37,707 INFO Gemini models available: 27 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
-2026-12-15 13:46:56,071 INFO Looking up photos for 2026-12-15-news-96cb90: ['Almaty', 'Shavkat Rakhmonov', 'Saitama Super Arena']
-2026-12-15 13:46:56,306 INFO Photo check Almaty_Kök_Töbe.jpg (Wikimedia Commons, 5861x3907): OK, licence 'CC0'
-2026-12-15 13:46:56,306 INFO Photo for 'Almaty': Almaty_Kök_Töbe.jpg (Dauren Nabijan, CC0)
-2026-12-15 13:46:56,485 INFO Photo check Shavkat_Rakhmonov_(cropped).jpg (Wikimedia Commons, 483x721): OK, licence 'CC0'
-2026-12-15 13:46:56,485 INFO Photo for 'Shavkat Rakhmonov': Shavkat_Rakhmonov_(cropped).jpg (Ruslankyrykbayev, CC0)
-2026-12-15 13:46:56,671 INFO Photo check Saitama_Super_Arena_02.jpg (Wikimedia Commons, 2500x1716): OK, licence 'CC BY-SA 4.0'
-2026-12-15 13:46:56,671 INFO Photo for 'Saitama Super Arena': Saitama_Super_Arena_02.jpg (Kakidai, CC BY-SA 4.0)
-2026-12-15 13:47:02,463 INFO Photo check 2026-12-15-news-96cb90 #1 'Almaty': OK
-2026-12-15 13:47:09,180 INFO Photo check 2026-12-15-news-96cb90 #2 'Shavkat Rakhmonov': OK
-2026-12-15 13:47:16,286 INFO Photo check 2026-12-15-news-96cb90 #3 'Saitama Super Arena': OK
-2026-12-15 13:47:16,458 INFO Exported 2 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-15
-2026-12-15 13:47:17,187 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
-2026-12-15 13:47:17,291 INFO Stories kept out of Google: 74
-2026-12-15 13:47:20,538 INFO Website built: 157 published stories, 487 pages
-2026-12-15 13:47:20,538 INFO Imported 1 editor's article(s): 2026-12-15-news-96cb90
-2026-12-15 13:47:20,541 INFO Gemini today (2026-12-15, Pacific): gemini-3.8-flash 7 ok / 0 failed (9,866 in / 5,521 out tokens) · estimated cost if billed: US$0.028
+2026-12-16 08:16:49,178 INFO Importing editor's article: 2026-12-16-buriram-four-coaches-manila.md
+2026-12-16 08:16:49,178 INFO Adapting to zh ...
+2026-12-16 08:16:50,381 INFO Gemini models available: 27 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
+2026-12-16 08:17:20,612 INFO Looking up photos for 2026-12-16-news-460683: ['Buriram City Stadium', 'Héctor Bidoglio', 'Buriram United F.C.', 'Raúl Caneda', 'Mário Silva', 'Mark Jackson']
+2026-12-16 08:17:20,847 INFO Photo check Khao_Kradong_Stadion.jpg (Wikimedia Commons, 740x506): REFUSED, licence 'Copyrighted free use' is not a free licence
+2026-12-16 08:17:20,848 WARNING No free-licence photo for 'Buriram City Stadium' (Khao_Kradong_Stadion.jpg)
+2026-12-16 08:17:21,026 INFO Photo check Johor_Darul_Ta'zim_v_Lion_City_Sailors_63.jpg (Wikimedia Commons, 2048x3072): OK, licence 'CC BY-SA 4.0'
+2026-12-16 08:17:21,026 INFO Photo for 'Héctor Bidoglio': Johor_Darul_Ta'zim_v_Lion_City_Sailors_63.jpg (Pangalau, CC BY-SA 4.0)
+2026-12-16 08:17:21,633 INFO Photo check Raul_Caneda2.jpg (Wikimedia Commons, 560x362): OK, licence 'CC BY-SA 4.0'
+2026-12-16 08:17:21,633 INFO Photo for 'Raúl Caneda': Raul_Caneda2.jpg (Raul Caneda, CC BY-SA 4.0)
+2026-12-16 08:17:22,191 INFO Photo check Mark_Jackson_2013_(cropped).jpg (Wikimedia Commons, 867x1260): OK, licence 'CC BY 2.0'
+2026-12-16 08:17:22,191 INFO Photo for 'Mark Jackson': Mark_Jackson_2013_(cropped).jpg (Matthew Addie, CC BY 2.0)
+2026-12-16 08:17:30,134 INFO Photo check 2026-12-16-news-460683 #1 'Héctor Bidoglio': OK
+2026-12-16 08:17:36,407 INFO Photo check 2026-12-16-news-460683 #2 'Raúl Caneda': OK
+2026-12-16 08:17:43,156 INFO Photo check 2026-12-16-news-460683 #3 'Mark Jackson': WRONG
+2026-12-16 08:17:43,407 INFO Exported 1 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-16
+2026-12-16 08:17:44,262 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
+2026-12-16 08:17:44,374 INFO Stories kept out of Google: 74
+2026-12-16 08:17:50,053 INFO Website built: 158 published stories, 489 pages
+2026-12-16 08:17:50,053 INFO Imported 1 editor's article(s): 2026-12-16-news-460683
+2026-12-16 08:17:50,055 INFO Gemini today (2026-12-16, Pacific): gemini-3.8-flash 4 ok / 0 failed (5,535 in / 4,296 out tokens) · estimated cost if billed: US$0.020
