@@ -5,7 +5,7 @@
     "date": "2026-12-16",
     "created": "2026-12-16T15:17:20+07:00",
     "type": "news",
-    "status": "draft",
+    "status": "published",
     "model": "editor",
     "sport": "football",
     "tags": [
@@ -76,7 +76,16 @@
         "url": "https://en.wikipedia.org/wiki/H%C3%A9ctor_Bidoglio"
       }
     ],
-    "published_to": [],
+    "published_to": [
+      {
+        "channel": "telegram-en",
+        "at": "2026-12-16T15:23:55+07:00"
+      },
+      {
+        "channel": "telegram-zh",
+        "at": "2026-12-16T15:23:56+07:00"
+      }
+    ],
     "en": {
       "headline": "Two-Time Champions, Four Coaches, No Win: Buriram Need Points in Manila to Rescue Their Shopee Cup Defence",
       "subheadline": "Buriram United won the first two ASEAN Club Championships. This season they have one point from two group games and are on their fourth head coach since September. Tonight they play bottom side Manila Digger.",
@@ -136,11 +145,6 @@
     ],
     "standards": [
       {
-        "level": "BLOCK",
-        "area": "photos",
-        "msg": "Photo 3 captioned 'Mark Jackson' looks WRONG (shows former NBA basketball coach Mark Jackson; The story is about association football, but the image shows American basketball coach Mark Jackson, a completely different person.). Replace or remove it in photos.yaml — see data/photo-review.md"
-      },
-      {
         "level": "INFO",
         "area": "facts",
         "msg": "Strong claim 'unbeaten': confirm it in a source before publishing"
@@ -151,7 +155,8 @@
         "msg": "Newest source is 27 days older than the story (2026-11-19). Check for later developments before publishing"
       }
     ],
-    "photos_override": "{\"mode\": \"replace\", \"photos\": [{\"caption\": \"Héctor Bidoglio, then Johor Darul Ta'zim coach, in April 2024. He took charge of Buriram United on 30 November 2026\", \"commons\": \"File:Johor_Darul_Ta'zim_v_Lion_City_Sailors_63.jpg\"}, {\"caption\": \"Raúl Caneda, who left Buriram United in late November after less than a month in charge\", \"commons\": \"File:Raul_Caneda2.jpg\"}, {\"caption\": \"Buriram Stadium, home of Buriram United\", \"wikipedia\": \"Buriram Stadium\"}]}"
+    "photos_override": "{\"mode\": \"replace\", \"photos\": [{\"caption\": \"Héctor Bidoglio, then Johor Darul Ta'zim coach, in April 2024. He took charge of Buriram United on 30 November 2026\", \"commons\": \"File:Johor_Darul_Ta'zim_v_Lion_City_Sailors_63.jpg\"}, {\"caption\": \"Raúl Caneda, who left Buriram United in late November after less than a month in charge\", \"commons\": \"File:Raul_Caneda2.jpg\"}, {\"caption\": \"Buriram Stadium, home of Buriram United\", \"wikipedia\": \"Buriram Stadium\"}]}",
+    "published_at": "2026-12-16T15:23:56+07:00"
   },
   {
     "id": "2026-12-15-news-96cb90",
