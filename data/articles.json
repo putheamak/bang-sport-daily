@@ -102,18 +102,8 @@
         "width": 1200,
         "height": 1800,
         "year": 2024,
-        "subject": "Héctor Bidoglio",
-        "asked": "Héctor Bidoglio",
-        "page_title": "Héctor Bidoglio",
-        "check": {
-          "v": 2,
-          "key": "https://commons.wikimedia.org/wiki/file:johor_darul_ta%27zim_v_lion_city_sailors_63.jpg|Héctor Bidoglio",
-          "verdict": "ok",
-          "flags": [],
-          "shows": "Football manager Héctor Bidoglio in a Johor Darul Ta'zim team shirt",
-          "reason": "The photo clearly shows Héctor Bidoglio, who was the head coach of Johor Darul Ta'zim in 2024.",
-          "by": "ai"
-        }
+        "subject": "Héctor Bidoglio, then Johor Darul Ta'zim coach, in April 2024. He took charge of Buriram United on 30 November 2026",
+        "editor": true
       },
       {
         "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Raul_Caneda2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -125,41 +115,23 @@
         "width": 1200,
         "height": 776,
         "year": 2012,
-        "subject": "Raúl Caneda",
-        "asked": "Raúl Caneda",
-        "page_title": "Raúl Caneda",
-        "check": {
-          "v": 2,
-          "key": "https://commons.wikimedia.org/wiki/file:raul_caneda2.jpg|Raúl Caneda",
-          "verdict": "ok",
-          "flags": [],
-          "shows": "Raúl Caneda coaching Al-Ittihad",
-          "reason": "The image correctly shows football coach Raúl Caneda during his tenure at Al-Ittihad in 2012.",
-          "by": "ai"
-        }
+        "subject": "Raúl Caneda, who left Buriram United in late November after less than a month in charge",
+        "editor": true
       },
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Mark_Jackson_2013_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "page": "https://commons.wikimedia.org/wiki/File:Mark_Jackson_2013_(cropped).jpg",
-        "artist": "Matthew Addie",
-        "license": "CC BY 2.0",
-        "license_url": "https://creativecommons.org/licenses/by/2.0",
-        "description": "Rudy Gay and Mark Jackson, Toronto Raptors at Golden State Warriors March 4, 2013",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/%E0%B8%8A%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B8%AD%E0%B8%B2%E0%B8%A3%E0%B8%B5%E0%B8%99%E0%B9%88%E0%B8%B2_%E0%B8%AD.%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87_%E0%B8%88.%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5%E0%B8%A3%E0%B8%B1%E0%B8%A1%E0%B8%A2%E0%B9%8C_Chang_Arena%2CBuriram%2CThailand_%2810%29.jpg/1280px-%E0%B8%8A%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B8%AD%E0%B8%B2%E0%B8%A3%E0%B8%B5%E0%B8%99%E0%B9%88%E0%B8%B2_%E0%B8%AD.%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87_%E0%B8%88.%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5%E0%B8%A3%E0%B8%B1%E0%B8%A1%E0%B8%A2%E0%B9%8C_Chang_Arena%2CBuriram%2CThailand_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:%E0%B8%8A%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B8%AD%E0%B8%B2%E0%B8%A3%E0%B8%B5%E0%B8%99%E0%B9%88%E0%B8%B2_%E0%B8%AD.%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87_%E0%B8%88.%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5%E0%B8%A3%E0%B8%B1%E0%B8%A1%E0%B8%A2%E0%B9%8C_Chang_Arena,Buriram,Thailand_(10).jpg",
+        "artist": "กสิณธร ราชโอรส",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "",
         "width": 1200,
-        "height": 1744,
-        "year": 2013,
-        "subject": "Mark Jackson",
-        "asked": "Mark Jackson",
-        "page_title": "Mark Jackson",
-        "check": {
-          "v": 2,
-          "key": "https://commons.wikimedia.org/wiki/file:mark_jackson_2013_(cropped).jpg|Mark Jackson",
-          "verdict": "wrong",
-          "flags": [],
-          "shows": "former NBA basketball coach Mark Jackson",
-          "reason": "The story is about association football, but the image shows American basketball coach Mark Jackson, a completely different person.",
-          "by": "ai"
-        }
+        "height": 283,
+        "year": 2019,
+        "subject": "Buriram Stadium, home of Buriram United",
+        "asked": "Buriram Stadium",
+        "page_title": "Buriram Stadium",
+        "editor": false
       }
     ],
     "standards": [
@@ -178,7 +150,8 @@
         "area": "sources",
         "msg": "Newest source is 27 days older than the story (2026-11-19). Check for later developments before publishing"
       }
-    ]
+    ],
+    "photos_override": "{\"mode\": \"replace\", \"photos\": [{\"caption\": \"Héctor Bidoglio, then Johor Darul Ta'zim coach, in April 2024. He took charge of Buriram United on 30 November 2026\", \"commons\": \"File:Johor_Darul_Ta'zim_v_Lion_City_Sailors_63.jpg\"}, {\"caption\": \"Raúl Caneda, who left Buriram United in late November after less than a month in charge\", \"commons\": \"File:Raul_Caneda2.jpg\"}, {\"caption\": \"Buriram Stadium, home of Buriram United\", \"wikipedia\": \"Buriram Stadium\"}]}"
   },
   {
     "id": "2026-12-15-news-96cb90",

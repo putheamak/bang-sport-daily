@@ -1,6 +1,6 @@
 # Photo review — 2026-12-16
 
-Drafts and stories published in the last 3 days. **🔴 wrong: 1 · 🟠 to look at: 0**
+Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look at: 0**
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
@@ -9,17 +9,17 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 
 <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Johor_Darul_Ta%27zim_v_Lion_City_Sailors_63.jpg/1280px-Johor_Darul_Ta%27zim_v_Lion_City_Sailors_63.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
 
-**1. 🟢 OK** · cover<br>Caption: **Héctor Bidoglio**<br>2024 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Johor_Darul_Ta%27zim_v_Lion_City_Sailors_63.jpg)<br>AI sees: _Football manager Héctor Bidoglio in a Johor Darul Ta'zim team shirt_
+**1. ⚪ not checked** · cover<br>Caption: **Héctor Bidoglio, then Johor Darul Ta'zim coach, in April 2024. He took charge of Buriram United on 30 November 2026**<br>2024 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Johor_Darul_Ta%27zim_v_Lion_City_Sailors_63.jpg)
 <br clear="left">
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/1/1f/Raul_Caneda2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
 
-**2. 🟢 OK**<br>Caption: **Raúl Caneda**<br>2012 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Raul_Caneda2.jpg)<br>AI sees: _Raúl Caneda coaching Al-Ittihad_
+**2. ⚪ not checked**<br>Caption: **Raúl Caneda, who left Buriram United in late November after less than a month in charge**<br>2012 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Raul_Caneda2.jpg)
 <br clear="left">
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/4/4a/Mark_Jackson_2013_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/%E0%B8%8A%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B8%AD%E0%B8%B2%E0%B8%A3%E0%B8%B5%E0%B8%99%E0%B9%88%E0%B8%B2_%E0%B8%AD.%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87_%E0%B8%88.%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5%E0%B8%A3%E0%B8%B1%E0%B8%A1%E0%B8%A2%E0%B9%8C_Chang_Arena%2CBuriram%2CThailand_%2810%29.jpg/1280px-%E0%B8%8A%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B8%AD%E0%B8%B2%E0%B8%A3%E0%B8%B5%E0%B8%99%E0%B9%88%E0%B8%B2_%E0%B8%AD.%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87_%E0%B8%88.%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5%E0%B8%A3%E0%B8%B1%E0%B8%A1%E0%B8%A2%E0%B9%8C_Chang_Arena%2CBuriram%2CThailand_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
 
-**3. 🔴 WRONG**<br>Caption: **Mark Jackson**<br>2013 · CC BY 2.0 · [source](https://commons.wikimedia.org/wiki/File:Mark_Jackson_2013_(cropped).jpg)<br>AI sees: _former NBA basketball coach Mark Jackson_<br>Why: The story is about association football, but the image shows American basketball coach Mark Jackson, a completely different person.
+**3. ⚪ not checked**<br>Caption: **Buriram Stadium, home of Buriram United**<br>2019 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:%E0%B8%8A%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B8%AD%E0%B8%B2%E0%B8%A3%E0%B8%B5%E0%B8%99%E0%B9%88%E0%B8%B2_%E0%B8%AD.%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87_%E0%B8%88.%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5%E0%B8%A3%E0%B8%B1%E0%B8%A1%E0%B8%A2%E0%B9%8C_Chang_Arena,Buriram,Thailand_(10).jpg)
 <br clear="left">
 
 ---
