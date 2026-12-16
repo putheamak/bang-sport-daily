@@ -592,3 +592,15 @@
       caption:
         en: "BTV Sports highlights: Phnom Penh Crown 1-3 Visakha and Svay Rieng 1-1 MOI Kompong Dewa"
         zh: "BTV体育集锦：金边皇冠1比3维萨卡，柴桢1比1内政部磅德瓦"
+
+# 16 Dec 2026: Buriram story (editor's article, Mak: publish this afternoon). The photo check found the automatic
+# "Mark Jackson" photo WRONG (an American basketball coach), so it is removed; Bidoglio and Caneda stay, plus the stadium.
+2026-12-16-news-460683:
+  mode: replace
+  photos:
+    - commons: "File:Johor_Darul_Ta'zim_v_Lion_City_Sailors_63.jpg"
+      caption: "Héctor Bidoglio, then Johor Darul Ta'zim coach, in April 2024. He took charge of Buriram United on 30 November 2026"
+    - commons: "File:Raul_Caneda2.jpg"
+      caption: "Raúl Caneda, who left Buriram United in late November after less than a month in charge"
+    - wikipedia: "Buriram Stadium"
+      caption: "Buriram Stadium, home of Buriram United"
