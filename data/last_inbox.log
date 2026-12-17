@@ -1,21 +1,19 @@
-2026-12-16 08:16:49,178 INFO Importing editor's article: 2026-12-16-buriram-four-coaches-manila.md
-2026-12-16 08:16:49,178 INFO Adapting to zh ...
-2026-12-16 08:16:50,381 INFO Gemini models available: 27 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
-2026-12-16 08:17:20,612 INFO Looking up photos for 2026-12-16-news-460683: ['Buriram City Stadium', 'Héctor Bidoglio', 'Buriram United F.C.', 'Raúl Caneda', 'Mário Silva', 'Mark Jackson']
-2026-12-16 08:17:20,847 INFO Photo check Khao_Kradong_Stadion.jpg (Wikimedia Commons, 740x506): REFUSED, licence 'Copyrighted free use' is not a free licence
-2026-12-16 08:17:20,848 WARNING No free-licence photo for 'Buriram City Stadium' (Khao_Kradong_Stadion.jpg)
-2026-12-16 08:17:21,026 INFO Photo check Johor_Darul_Ta'zim_v_Lion_City_Sailors_63.jpg (Wikimedia Commons, 2048x3072): OK, licence 'CC BY-SA 4.0'
-2026-12-16 08:17:21,026 INFO Photo for 'Héctor Bidoglio': Johor_Darul_Ta'zim_v_Lion_City_Sailors_63.jpg (Pangalau, CC BY-SA 4.0)
-2026-12-16 08:17:21,633 INFO Photo check Raul_Caneda2.jpg (Wikimedia Commons, 560x362): OK, licence 'CC BY-SA 4.0'
-2026-12-16 08:17:21,633 INFO Photo for 'Raúl Caneda': Raul_Caneda2.jpg (Raul Caneda, CC BY-SA 4.0)
-2026-12-16 08:17:22,191 INFO Photo check Mark_Jackson_2013_(cropped).jpg (Wikimedia Commons, 867x1260): OK, licence 'CC BY 2.0'
-2026-12-16 08:17:22,191 INFO Photo for 'Mark Jackson': Mark_Jackson_2013_(cropped).jpg (Matthew Addie, CC BY 2.0)
-2026-12-16 08:17:30,134 INFO Photo check 2026-12-16-news-460683 #1 'Héctor Bidoglio': OK
-2026-12-16 08:17:36,407 INFO Photo check 2026-12-16-news-460683 #2 'Raúl Caneda': OK
-2026-12-16 08:17:43,156 INFO Photo check 2026-12-16-news-460683 #3 'Mark Jackson': WRONG
-2026-12-16 08:17:43,407 INFO Exported 1 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-16
-2026-12-16 08:17:44,262 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
-2026-12-16 08:17:44,374 INFO Stories kept out of Google: 74
-2026-12-16 08:17:50,053 INFO Website built: 158 published stories, 489 pages
-2026-12-16 08:17:50,053 INFO Imported 1 editor's article(s): 2026-12-16-news-460683
-2026-12-16 08:17:50,055 INFO Gemini today (2026-12-16, Pacific): gemini-3.8-flash 4 ok / 0 failed (5,535 in / 4,296 out tokens) · estimated cost if billed: US$0.020
+2026-12-17 08:02:07,852 INFO Importing editor's article: 2026-12-17-commonwealth-2030-sports-return-sea.md
+2026-12-17 08:02:07,853 INFO Adapting to zh ...
+2026-12-17 08:02:08,766 INFO Gemini models available: 27 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
+2026-12-17 08:02:28,651 INFO Looking up photos for 2026-12-17-news-541ca4: ['Pearly Tan', 'Thinaah Muralitharan', 'Ng Tze Yong', 'Badminton at the 2022 Commonwealth Games', 'Donald Rukare']
+2026-12-17 08:02:28,900 INFO Photo check The_six_medallists_in_the_women's_doubles_(Pearly_Tan).jpg (Wikimedia Commons, 503x670): OK, licence 'CC BY-SA 4.0'
+2026-12-17 08:02:28,900 INFO Photo for 'Pearly Tan': The_six_medallists_in_the_women's_doubles_(Pearly_Tan).jpg (In Vitrio, CC BY-SA 4.0)
+2026-12-17 08:02:29,077 INFO Photo check The_six_medallists_in_the_women's_doubles_(Thinaah_Muralitharan).jpg (Wikimedia Commons, 687x916): OK, licence 'CC BY-SA 4.0'
+2026-12-17 08:02:29,077 INFO Photo for 'Thinaah Muralitharan': The_six_medallists_in_the_women's_doubles_(Thinaah_Muralitharan).jpg (In Vitrio, CC BY-SA 4.0)
+2026-12-17 08:02:29,264 INFO Photo check Ng_Tze_Yong_Singapore_Open_2022.jpg (Wikimedia Commons, 1852x2778): OK, licence 'CC BY-SA 4.0'
+2026-12-17 08:02:29,264 INFO Photo for 'Ng Tze Yong': Ng_Tze_Yong_Singapore_Open_2022.jpg (Aquilaa1, CC BY-SA 4.0)
+2026-12-17 08:02:36,368 INFO Photo check 2026-12-17-news-541ca4 #1 'Pearly Tan': OK
+2026-12-17 08:02:44,480 INFO Photo check 2026-12-17-news-541ca4 #2 'Thinaah Muralitharan': OK
+2026-12-17 08:02:51,215 INFO Photo check 2026-12-17-news-541ca4 #3 'Ng Tze Yong': OK
+2026-12-17 08:02:51,422 INFO Exported 1 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-17
+2026-12-17 08:02:52,250 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
+2026-12-17 08:02:52,366 INFO Stories kept out of Google: 75
+2026-12-17 08:02:56,983 INFO Website built: 159 published stories, 491 pages
+2026-12-17 08:02:56,983 INFO Imported 1 editor's article(s): 2026-12-17-news-541ca4
+2026-12-17 08:02:56,985 INFO Gemini today (2026-12-17, Pacific): gemini-3.8-flash 4 ok / 0 failed (5,639 in / 2,872 out tokens) · estimated cost if billed: US$0.015
