@@ -4,21 +4,6 @@ Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
-## 📝 DRAFT · Four Goals Before Half-Time: Svay Rieng Hold Lion City Sailors 2-2 and End Their 12-Game Winning Run
-`2026-12-17-news-54f655` · 2026-12-17
-
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Bishan_Stadium_and_Sports_Hall.JPG/1280px-Bishan_Stadium_and_Sports_Hall.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
-
-**1. ⚪ not checked** · cover<br>Caption: **Bishan Stadium in Singapore, home of Lion City Sailors, whose 12-game winning run ended in Phnom Penh**<br>2006 · CC BY 2.5 · [source](https://commons.wikimedia.org/wiki/File:Bishan_Stadium_and_Sports_Hall.JPG)
-<br clear="left">
-
-<img src="https://upload.wikimedia.org/wikipedia/commons/5/5b/Morodok_Techno_Stadium_in_2021.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
-
-**2. ⚪ not checked**<br>Caption: **Morodok Techo National Stadium in Phnom Penh, where Svay Rieng and Lion City Sailors drew 2-2**<br>2021 · CC BY-SA 3.0 · [source](https://commons.wikimedia.org/wiki/File:Morodok_Techno_Stadium_in_2021.png)
-<br clear="left">
-
----
-
 ## 📝 DRAFT · Andrey Rublev Outlasts Daniil Medvedev to Claim Moscow WOW Cup Title
 `2026-12-06-news-377ef8` · 2026-12-06
 
@@ -55,6 +40,21 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 <img src="../docs/photos/c/3eb4003e477e79d9-640.jpg" width="240" align="left" hspace="10">
 
 **3. 🟢 OK**<br>Caption: **Ng Tze Yong**<br>2022 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Ng_Tze_Yong_Singapore_Open_2022.jpg)<br>AI sees: _Malaysian badminton player Ng Tze Yong playing at a badminton tournament_
+<br clear="left">
+
+---
+
+## ✅ live · Four Goals Before Half-Time: Svay Rieng Hold Lion City Sailors 2-2 and End Their 12-Game Winning Run
+`2026-12-17-news-54f655` · 2026-12-17
+
+<img src="../docs/photos/c/08780e54b95b5746-640.jpg" width="240" align="left" hspace="10">
+
+**1. ⚪ not checked** · cover<br>Caption: **Bishan Stadium in Singapore, home of Lion City Sailors, whose 12-game winning run ended in Phnom Penh**<br>2006 · CC BY 2.5 · [source](https://commons.wikimedia.org/wiki/File:Bishan_Stadium_and_Sports_Hall.JPG)
+<br clear="left">
+
+<img src="../docs/photos/c/d297230cb6db425d-640.jpg" width="240" align="left" hspace="10">
+
+**2. ⚪ not checked**<br>Caption: **Morodok Techo National Stadium in Phnom Penh, where Svay Rieng and Lion City Sailors drew 2-2**<br>2021 · CC BY-SA 3.0 · [source](https://commons.wikimedia.org/wiki/File:Morodok_Techno_Stadium_in_2021.png)
 <br clear="left">
 
 ---

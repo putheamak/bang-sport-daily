@@ -5,7 +5,7 @@
     "date": "2026-12-17",
     "created": "2026-12-17T21:29:59+07:00",
     "type": "news",
-    "status": "draft",
+    "status": "published",
     "model": "editor",
     "sport": "football",
     "tags": [
@@ -60,7 +60,16 @@
         "url": "https://cambodianess.com/article/mcconkey-hails-big-jump-in-cambodian-football-after-svay-riengs-shopee-cup-performance"
       }
     ],
-    "published_to": [],
+    "published_to": [
+      {
+        "channel": "telegram-en",
+        "at": "2026-12-17T21:44:08+07:00"
+      },
+      {
+        "channel": "telegram-zh",
+        "at": "2026-12-17T21:44:09+07:00"
+      }
+    ],
     "en": {
       "headline": "Four Goals Before Half-Time: Svay Rieng Hold Lion City Sailors 2-2 and End Their 12-Game Winning Run",
       "subheadline": "Martins Júnior scored twice for the Cambodian champions at Morodok Techo and Lennart Thy twice for the Singaporeans. Both sides now wait until late February to play again in the Shopee Cup.",
@@ -107,15 +116,11 @@
       {
         "level": "WARN",
         "area": "photos",
-        "msg": "Cover photo is from 2021. Use the most recent free photo available (for example the latest title celebration), even if it is not from this event"
-      },
-      {
-        "level": "BLOCK",
-        "area": "photos",
-        "msg": "The cover photo is already the cover of another recent story. Choose a different free photo in photos.yaml (a person in the story, another view of the venue), or use publish-anyway if none exists"
+        "msg": "Cover photo is from 2006. Use the most recent free photo available (for example the latest title celebration), even if it is not from this event"
       }
     ],
-    "photos_override": "{\"mode\": \"replace\", \"photos\": [{\"caption\": \"Bishan Stadium in Singapore, home of Lion City Sailors, whose 12-game winning run ended in Phnom Penh\", \"commons\": \"File:Bishan_Stadium_and_Sports_Hall.JPG\"}, {\"caption\": \"Morodok Techo National Stadium in Phnom Penh, where Svay Rieng and Lion City Sailors drew 2-2\", \"commons\": \"File:Morodok_Techno_Stadium_in_2021.png\"}]}"
+    "photos_override": "{\"mode\": \"replace\", \"photos\": [{\"caption\": \"Bishan Stadium in Singapore, home of Lion City Sailors, whose 12-game winning run ended in Phnom Penh\", \"commons\": \"File:Bishan_Stadium_and_Sports_Hall.JPG\"}, {\"caption\": \"Morodok Techo National Stadium in Phnom Penh, where Svay Rieng and Lion City Sailors drew 2-2\", \"commons\": \"File:Morodok_Techno_Stadium_in_2021.png\"}]}",
+    "published_at": "2026-12-17T21:44:09+07:00"
   },
   {
     "id": "2026-12-17-news-91cc4d",
