@@ -1,8 +1,19 @@
-2026-12-17 07:38:18,843 INFO Updating story 2026-12-16-news-460683 from inbox
-2026-12-17 07:38:18,843 INFO Adapting to zh ...
-2026-12-17 07:38:19,379 INFO Gemini models available: 27 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
-2026-12-17 07:38:43,538 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
-2026-12-17 07:38:43,655 INFO Stories kept out of Google: 75
-2026-12-17 07:38:48,092 INFO Website built: 159 published stories, 491 pages
-2026-12-17 07:38:48,092 INFO Imported 1 editor's article(s): 2026-12-16-news-460683
-2026-12-17 07:38:48,095 INFO Gemini today (2026-12-16, Pacific): gemini-3.8-flash 5 ok / 0 failed (6,557 in / 6,955 out tokens) · estimated cost if billed: US$0.031
+2026-12-17 09:01:49,794 INFO Importing editor's article: 2026-12-17-commonwealth-2030-sports-return-sea.md
+2026-12-17 09:01:49,794 INFO Adapting to zh ...
+2026-12-17 09:01:50,637 INFO Gemini models available: 27 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
+2026-12-17 09:02:13,247 INFO Looking up photos for 2026-12-17-news-91cc4d: ['Pearly Tan', 'Thinaah Muralitharan', 'Ng Tze Yong', 'Badminton at the 2022 Commonwealth Games', 'Donald Rukare']
+2026-12-17 09:02:13,570 INFO Photo check The_six_medallists_in_the_women's_doubles_(Pearly_Tan).jpg (Wikimedia Commons, 503x670): OK, licence 'CC BY-SA 4.0'
+2026-12-17 09:02:13,570 INFO Photo for 'Pearly Tan': The_six_medallists_in_the_women's_doubles_(Pearly_Tan).jpg (In Vitrio, CC BY-SA 4.0)
+2026-12-17 09:02:13,783 INFO Photo check The_six_medallists_in_the_women's_doubles_(Thinaah_Muralitharan).jpg (Wikimedia Commons, 687x916): OK, licence 'CC BY-SA 4.0'
+2026-12-17 09:02:13,784 INFO Photo for 'Thinaah Muralitharan': The_six_medallists_in_the_women's_doubles_(Thinaah_Muralitharan).jpg (In Vitrio, CC BY-SA 4.0)
+2026-12-17 09:02:14,008 INFO Photo check Ng_Tze_Yong_Singapore_Open_2022.jpg (Wikimedia Commons, 1852x2778): OK, licence 'CC BY-SA 4.0'
+2026-12-17 09:02:14,008 INFO Photo for 'Ng Tze Yong': Ng_Tze_Yong_Singapore_Open_2022.jpg (Aquilaa1, CC BY-SA 4.0)
+2026-12-17 09:02:20,572 INFO Photo check 2026-12-17-news-91cc4d #1 'Pearly Tan': OK
+2026-12-17 09:02:26,585 INFO Photo check 2026-12-17-news-91cc4d #2 'Thinaah Muralitharan': OK
+2026-12-17 09:02:35,910 INFO Photo check 2026-12-17-news-91cc4d #3 'Ng Tze Yong': OK
+2026-12-17 09:02:36,153 INFO Exported 1 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-17
+2026-12-17 09:02:36,816 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
+2026-12-17 09:02:36,947 INFO Stories kept out of Google: 75
+2026-12-17 09:02:42,128 INFO Website built: 159 published stories, 491 pages
+2026-12-17 09:02:42,128 INFO Imported 1 editor's article(s): 2026-12-17-news-91cc4d
+2026-12-17 09:02:42,131 INFO Gemini today (2026-12-17, Pacific): gemini-3.8-flash 4 ok / 0 failed (5,639 in / 3,362 out tokens) · estimated cost if billed: US$0.017
