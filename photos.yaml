@@ -604,3 +604,14 @@
       caption: "Raúl Caneda, who left Buriram United in late November after less than a month in charge"
     - wikipedia: "Buriram Stadium"
       caption: "Buriram Stadium, home of Buriram United"
+
+# 17 Dec 2026: Svay Rieng 2-2 Lion City Sailors (editor's article, Mak: post now). The photo check found the automatic
+# "Martins Júnior" (a 19th-century doctor) and "Mark Jackson" (the American basketball coach) photos WRONG: removed.
+# Lennart Thy's Commons photo is too small (261 px). Stadium photos of both clubs instead.
+2026-12-17-news-54f655:
+  mode: replace
+  photos:
+    - commons: "File:Morodok_Techno_Stadium_in_2021.png"
+      caption: "Morodok Techo National Stadium in Phnom Penh, where Svay Rieng and Lion City Sailors drew 2-2"
+    - commons: "File:Bishan_Stadium_and_Sports_Hall.JPG"
+      caption: "Bishan Stadium in Singapore, home of Lion City Sailors"
