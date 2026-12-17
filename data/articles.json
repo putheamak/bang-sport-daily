@@ -77,31 +77,6 @@
     },
     "images": [
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Dr._Martins_Junior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "page": "https://commons.wikimedia.org/wiki/File:Dr._Martins_Junior.jpg",
-        "artist": "Unknown author Unknown author",
-        "license": "Public domain",
-        "license_url": "",
-        "description": "Dr. Martins Junior",
-        "width": 1200,
-        "height": 1525,
-        "year": 2019,
-        "subject": "Martins Júnior",
-        "asked": "Martins Júnior",
-        "page_title": "Martins Júnior",
-        "check": {
-          "v": 2,
-          "key": "https://commons.wikimedia.org/wiki/file:dr._martins_junior.jpg|Martins Júnior",
-          "verdict": "wrong",
-          "flags": [
-            "looks like a drawing / old portrait (Dr.)"
-          ],
-          "shows": "A vintage portrait sketch of a 19th-century man with spectacles",
-          "reason": "This is a historical drawing of a 19th-century person, not a modern football player.",
-          "by": "ai"
-        }
-      },
-      {
         "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Morodok_Techno_Stadium_in_2021.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
         "page": "https://commons.wikimedia.org/wiki/File:Morodok_Techno_Stadium_in_2021.png",
         "artist": "中国新闻社",
@@ -111,41 +86,21 @@
         "width": 1200,
         "height": 706,
         "year": 2021,
-        "subject": "Morodok Techo National Stadium",
-        "asked": "Morodok Techo National Stadium",
-        "page_title": "Morodok Techo National Stadium",
-        "check": {
-          "v": 2,
-          "key": "https://commons.wikimedia.org/wiki/file:morodok_techno_stadium_in_2021.png|Morodok Techo National Stadium",
-          "verdict": "ok",
-          "flags": [],
-          "shows": "interior of Morodok Techo National Stadium in Cambodia",
-          "reason": "The image accurately shows the distinctive design, pylons, and running track of Morodok Techo National Stadium.",
-          "by": "ai"
-        }
+        "subject": "Morodok Techo National Stadium in Phnom Penh, where Svay Rieng and Lion City Sailors drew 2-2",
+        "editor": true
       },
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Mark_Jackson_2013_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "page": "https://commons.wikimedia.org/wiki/File:Mark_Jackson_2013_(cropped).jpg",
-        "artist": "Matthew Addie",
-        "license": "CC BY 2.0",
-        "license_url": "https://creativecommons.org/licenses/by/2.0",
-        "description": "Rudy Gay and Mark Jackson, Toronto Raptors at Golden State Warriors March 4, 2013",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Bishan_Stadium_and_Sports_Hall.JPG/1280px-Bishan_Stadium_and_Sports_Hall.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Bishan_Stadium_and_Sports_Hall.JPG",
+        "artist": "Terence Ong",
+        "license": "CC BY 2.5",
+        "license_url": "https://creativecommons.org/licenses/by/2.5",
+        "description": "Bishan Stadium and Sports hall.",
         "width": 1200,
-        "height": 1744,
-        "year": 2013,
-        "subject": "Mark Jackson",
-        "asked": "Mark Jackson",
-        "page_title": "Mark Jackson",
-        "check": {
-          "v": 2,
-          "key": "https://commons.wikimedia.org/wiki/file:mark_jackson_2013_(cropped).jpg|Mark Jackson",
-          "verdict": "wrong",
-          "flags": [],
-          "shows": "former NBA basketball coach Mark Jackson",
-          "reason": "The story is about association football, but the photo shows the American basketball player and coach Mark Jackson.",
-          "by": "ai"
-        }
+        "height": 900,
+        "year": 2006,
+        "subject": "Bishan Stadium in Singapore, home of Lion City Sailors",
+        "editor": true
       }
     ],
     "standards": [
@@ -169,7 +124,8 @@
         "area": "photos",
         "msg": "Cover photo is from 2019. Use the most recent free photo available (for example the latest title celebration), even if it is not from this event"
       }
-    ]
+    ],
+    "photos_override": "{\"mode\": \"replace\", \"photos\": [{\"caption\": \"Morodok Techo National Stadium in Phnom Penh, where Svay Rieng and Lion City Sailors drew 2-2\", \"commons\": \"File:Morodok_Techno_Stadium_in_2021.png\"}, {\"caption\": \"Bishan Stadium in Singapore, home of Lion City Sailors\", \"commons\": \"File:Bishan_Stadium_and_Sports_Hall.JPG\"}]}"
   },
   {
     "id": "2026-12-17-news-91cc4d",

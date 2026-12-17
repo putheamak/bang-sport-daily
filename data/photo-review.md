@@ -1,25 +1,20 @@
 # Photo review — 2026-12-17
 
-Drafts and stories published in the last 3 days. **🔴 wrong: 2 · 🟠 to look at: 0**
+Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look at: 0**
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
 ## 📝 DRAFT · Four Goals Before Half-Time: Svay Rieng Hold Lion City Sailors 2-2 and End Their 12-Game Winning Run
 `2026-12-17-news-54f655` · 2026-12-17
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/2/27/Dr._Martins_Junior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
-
-**1. 🔴 WRONG** · cover<br>Caption: **Martins Júnior**<br>2019 · Public domain · [source](https://commons.wikimedia.org/wiki/File:Dr._Martins_Junior.jpg)<br>AI sees: _A vintage portrait sketch of a 19th-century man with spectacles_<br>Why: This is a historical drawing of a 19th-century person, not a modern football player.<br>⚑ looks like a drawing / old portrait (Dr.)
-<br clear="left">
-
 <img src="https://upload.wikimedia.org/wikipedia/commons/5/5b/Morodok_Techno_Stadium_in_2021.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
 
-**2. 🟢 OK**<br>Caption: **Morodok Techo National Stadium**<br>2021 · CC BY-SA 3.0 · [source](https://commons.wikimedia.org/wiki/File:Morodok_Techno_Stadium_in_2021.png)<br>AI sees: _interior of Morodok Techo National Stadium in Cambodia_
+**1. ⚪ not checked** · cover<br>Caption: **Morodok Techo National Stadium in Phnom Penh, where Svay Rieng and Lion City Sailors drew 2-2**<br>2021 · CC BY-SA 3.0 · [source](https://commons.wikimedia.org/wiki/File:Morodok_Techno_Stadium_in_2021.png)
 <br clear="left">
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/4/4a/Mark_Jackson_2013_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Bishan_Stadium_and_Sports_Hall.JPG/1280px-Bishan_Stadium_and_Sports_Hall.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
 
-**3. 🔴 WRONG**<br>Caption: **Mark Jackson**<br>2013 · CC BY 2.0 · [source](https://commons.wikimedia.org/wiki/File:Mark_Jackson_2013_(cropped).jpg)<br>AI sees: _former NBA basketball coach Mark Jackson_<br>Why: The story is about association football, but the photo shows the American basketball player and coach Mark Jackson.
+**2. ⚪ not checked**<br>Caption: **Bishan Stadium in Singapore, home of Lion City Sailors**<br>2006 · CC BY 2.5 · [source](https://commons.wikimedia.org/wiki/File:Bishan_Stadium_and_Sports_Hall.JPG)
 <br clear="left">
 
 ---
