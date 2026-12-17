@@ -24,7 +24,7 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 
 ---
 
-## ✅ live · Two-Time Champions, Four Coaches, No Win: Buriram Need Points in Manila to Rescue Their Shopee Cup Defence
+## ✅ live · Two-Time Champions, Four Coaches, First Win: Moya Keeps Buriram's Shopee Cup Defence Alive in Manila
 `2026-12-16-news-460683` · 2026-12-16
 
 <img src="../docs/photos/c/82228783253ca155-640.jpg" width="240" align="left" hspace="10">

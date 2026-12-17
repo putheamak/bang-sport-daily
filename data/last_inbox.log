@@ -1,21 +1,8 @@
-2026-12-16 08:16:49,178 INFO Importing editor's article: 2026-12-16-buriram-four-coaches-manila.md
-2026-12-16 08:16:49,178 INFO Adapting to zh ...
-2026-12-16 08:16:50,381 INFO Gemini models available: 27 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
-2026-12-16 08:17:20,612 INFO Looking up photos for 2026-12-16-news-460683: ['Buriram City Stadium', 'Héctor Bidoglio', 'Buriram United F.C.', 'Raúl Caneda', 'Mário Silva', 'Mark Jackson']
-2026-12-16 08:17:20,847 INFO Photo check Khao_Kradong_Stadion.jpg (Wikimedia Commons, 740x506): REFUSED, licence 'Copyrighted free use' is not a free licence
-2026-12-16 08:17:20,848 WARNING No free-licence photo for 'Buriram City Stadium' (Khao_Kradong_Stadion.jpg)
-2026-12-16 08:17:21,026 INFO Photo check Johor_Darul_Ta'zim_v_Lion_City_Sailors_63.jpg (Wikimedia Commons, 2048x3072): OK, licence 'CC BY-SA 4.0'
-2026-12-16 08:17:21,026 INFO Photo for 'Héctor Bidoglio': Johor_Darul_Ta'zim_v_Lion_City_Sailors_63.jpg (Pangalau, CC BY-SA 4.0)
-2026-12-16 08:17:21,633 INFO Photo check Raul_Caneda2.jpg (Wikimedia Commons, 560x362): OK, licence 'CC BY-SA 4.0'
-2026-12-16 08:17:21,633 INFO Photo for 'Raúl Caneda': Raul_Caneda2.jpg (Raul Caneda, CC BY-SA 4.0)
-2026-12-16 08:17:22,191 INFO Photo check Mark_Jackson_2013_(cropped).jpg (Wikimedia Commons, 867x1260): OK, licence 'CC BY 2.0'
-2026-12-16 08:17:22,191 INFO Photo for 'Mark Jackson': Mark_Jackson_2013_(cropped).jpg (Matthew Addie, CC BY 2.0)
-2026-12-16 08:17:30,134 INFO Photo check 2026-12-16-news-460683 #1 'Héctor Bidoglio': OK
-2026-12-16 08:17:36,407 INFO Photo check 2026-12-16-news-460683 #2 'Raúl Caneda': OK
-2026-12-16 08:17:43,156 INFO Photo check 2026-12-16-news-460683 #3 'Mark Jackson': WRONG
-2026-12-16 08:17:43,407 INFO Exported 1 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-16
-2026-12-16 08:17:44,262 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
-2026-12-16 08:17:44,374 INFO Stories kept out of Google: 74
-2026-12-16 08:17:50,053 INFO Website built: 158 published stories, 489 pages
-2026-12-16 08:17:50,053 INFO Imported 1 editor's article(s): 2026-12-16-news-460683
-2026-12-16 08:17:50,055 INFO Gemini today (2026-12-16, Pacific): gemini-3.8-flash 4 ok / 0 failed (5,535 in / 4,296 out tokens) · estimated cost if billed: US$0.020
+2026-12-17 07:38:18,843 INFO Updating story 2026-12-16-news-460683 from inbox
+2026-12-17 07:38:18,843 INFO Adapting to zh ...
+2026-12-17 07:38:19,379 INFO Gemini models available: 27 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
+2026-12-17 07:38:43,538 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
+2026-12-17 07:38:43,655 INFO Stories kept out of Google: 75
+2026-12-17 07:38:48,092 INFO Website built: 159 published stories, 491 pages
+2026-12-17 07:38:48,092 INFO Imported 1 editor's article(s): 2026-12-16-news-460683
+2026-12-17 07:38:48,095 INFO Gemini today (2026-12-16, Pacific): gemini-3.8-flash 5 ok / 0 failed (6,557 in / 6,955 out tokens) · estimated cost if billed: US$0.031
