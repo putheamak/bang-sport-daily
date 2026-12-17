@@ -1,19 +1,22 @@
-2026-12-17 09:01:49,794 INFO Importing editor's article: 2026-12-17-commonwealth-2030-sports-return-sea.md
-2026-12-17 09:01:49,794 INFO Adapting to zh ...
-2026-12-17 09:01:50,637 INFO Gemini models available: 27 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
-2026-12-17 09:02:13,247 INFO Looking up photos for 2026-12-17-news-91cc4d: ['Pearly Tan', 'Thinaah Muralitharan', 'Ng Tze Yong', 'Badminton at the 2022 Commonwealth Games', 'Donald Rukare']
-2026-12-17 09:02:13,570 INFO Photo check The_six_medallists_in_the_women's_doubles_(Pearly_Tan).jpg (Wikimedia Commons, 503x670): OK, licence 'CC BY-SA 4.0'
-2026-12-17 09:02:13,570 INFO Photo for 'Pearly Tan': The_six_medallists_in_the_women's_doubles_(Pearly_Tan).jpg (In Vitrio, CC BY-SA 4.0)
-2026-12-17 09:02:13,783 INFO Photo check The_six_medallists_in_the_women's_doubles_(Thinaah_Muralitharan).jpg (Wikimedia Commons, 687x916): OK, licence 'CC BY-SA 4.0'
-2026-12-17 09:02:13,784 INFO Photo for 'Thinaah Muralitharan': The_six_medallists_in_the_women's_doubles_(Thinaah_Muralitharan).jpg (In Vitrio, CC BY-SA 4.0)
-2026-12-17 09:02:14,008 INFO Photo check Ng_Tze_Yong_Singapore_Open_2022.jpg (Wikimedia Commons, 1852x2778): OK, licence 'CC BY-SA 4.0'
-2026-12-17 09:02:14,008 INFO Photo for 'Ng Tze Yong': Ng_Tze_Yong_Singapore_Open_2022.jpg (Aquilaa1, CC BY-SA 4.0)
-2026-12-17 09:02:20,572 INFO Photo check 2026-12-17-news-91cc4d #1 'Pearly Tan': OK
-2026-12-17 09:02:26,585 INFO Photo check 2026-12-17-news-91cc4d #2 'Thinaah Muralitharan': OK
-2026-12-17 09:02:35,910 INFO Photo check 2026-12-17-news-91cc4d #3 'Ng Tze Yong': OK
-2026-12-17 09:02:36,153 INFO Exported 1 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-17
-2026-12-17 09:02:36,816 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
-2026-12-17 09:02:36,947 INFO Stories kept out of Google: 75
-2026-12-17 09:02:42,128 INFO Website built: 159 published stories, 491 pages
-2026-12-17 09:02:42,128 INFO Imported 1 editor's article(s): 2026-12-17-news-91cc4d
-2026-12-17 09:02:42,131 INFO Gemini today (2026-12-17, Pacific): gemini-3.8-flash 4 ok / 0 failed (5,639 in / 3,362 out tokens) · estimated cost if billed: US$0.017
+2026-12-17 14:29:38,791 INFO Importing editor's article: 2026-12-17-svay-rieng-lion-city-draw.md
+2026-12-17 14:29:38,791 INFO Adapting to zh ...
+2026-12-17 14:29:39,521 INFO Gemini models available: 27 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
+2026-12-17 14:29:59,948 INFO Looking up photos for 2026-12-17-news-54f655: ['Morodok Techo National Stadium', 'Lennart Thy', 'Lion City Sailors F.C.', 'Martins Júnior', 'Matthew McConkey', 'Mark Jackson']
+2026-12-17 14:30:00,073 INFO Photo check Morodok_Techno_Stadium_in_2021.png (Wikimedia Commons, 1073x631): OK, licence 'CC BY-SA 3.0'
+2026-12-17 14:30:00,073 INFO Photo for 'Morodok Techo National Stadium': Morodok_Techno_Stadium_in_2021.png (中国新闻社, CC BY-SA 3.0)
+2026-12-17 14:30:00,180 INFO Photo check LennartThy10Dec2026.jpg (Wikimedia Commons, 261x264): REFUSED, smaller than 400 px wide (licence 'CC BY-SA 4.0' is fine)
+2026-12-17 14:30:00,180 WARNING No free-licence photo for 'Lennart Thy' (LennartThy10Dec2026.jpg)
+2026-12-17 14:30:00,684 INFO Photo check Dr._Martins_Junior.jpg (Wikimedia Commons, 573x728): OK, licence 'Public domain'
+2026-12-17 14:30:00,684 INFO Photo for 'Martins Júnior': Dr._Martins_Junior.jpg (Unknown author Unknown author, Public domain)
+2026-12-17 14:30:01,031 INFO Photo check Mark_Jackson_2013_(cropped).jpg (Wikimedia Commons, 867x1260): OK, licence 'CC BY 2.0'
+2026-12-17 14:30:01,032 INFO Photo for 'Mark Jackson': Mark_Jackson_2013_(cropped).jpg (Matthew Addie, CC BY 2.0)
+2026-12-17 14:30:01,089 INFO Cover photo of 2026-12-17-news-54f655 changed: another story already uses that picture
+2026-12-17 14:30:07,755 INFO Photo check 2026-12-17-news-54f655 #1 'Martins Júnior': WRONG — looks like a drawing / old portrait (Dr.)
+2026-12-17 14:30:14,773 INFO Photo check 2026-12-17-news-54f655 #2 'Morodok Techo National Stadium': OK
+2026-12-17 14:30:22,254 INFO Photo check 2026-12-17-news-54f655 #3 'Mark Jackson': WRONG
+2026-12-17 14:30:22,518 INFO Exported 2 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-17
+2026-12-17 14:30:23,243 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
+2026-12-17 14:30:23,366 INFO Stories kept out of Google: 76
+2026-12-17 14:30:27,731 INFO Website built: 160 published stories, 493 pages
+2026-12-17 14:30:27,731 INFO Imported 1 editor's article(s): 2026-12-17-news-54f655
+2026-12-17 14:30:27,734 INFO Gemini today (2026-12-17, Pacific): gemini-3.8-flash 8 ok / 0 failed (11,139 in / 6,466 out tokens) · estimated cost if billed: US$0.033
