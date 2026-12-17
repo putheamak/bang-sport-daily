@@ -105,24 +105,14 @@
     ],
     "standards": [
       {
-        "level": "BLOCK",
-        "area": "photos",
-        "msg": "Photo 1 (cover) captioned 'Martins Júnior' looks WRONG (shows A vintage portrait sketch of a 19th-century man with spectacles; looks like a drawing / old portrait (Dr.); This is a historical drawing of a 19th-century person, not a modern football player.). Replace or remove it in photos.yaml — see data/photo-review.md"
-      },
-      {
-        "level": "BLOCK",
-        "area": "photos",
-        "msg": "Photo 3 captioned 'Mark Jackson' looks WRONG (shows former NBA basketball coach Mark Jackson; The story is about association football, but the photo shows the American basketball player and coach Mark Jackson.). Replace or remove it in photos.yaml — see data/photo-review.md"
-      },
-      {
-        "level": "BLOCK",
-        "area": "photos",
-        "msg": "Only 1 picture(s). Rule: at least 2 relevant pictures (people in the story, venue, match card). Add free photos in photos.yaml, or use publish-anyway if no free photo exists"
-      },
-      {
         "level": "WARN",
         "area": "photos",
-        "msg": "Cover photo is from 2019. Use the most recent free photo available (for example the latest title celebration), even if it is not from this event"
+        "msg": "Cover photo is from 2021. Use the most recent free photo available (for example the latest title celebration), even if it is not from this event"
+      },
+      {
+        "level": "BLOCK",
+        "area": "photos",
+        "msg": "The cover photo is already the cover of another recent story. Choose a different free photo in photos.yaml (a person in the story, another view of the venue), or use publish-anyway if none exists"
       }
     ],
     "photos_override": "{\"mode\": \"replace\", \"photos\": [{\"caption\": \"Morodok Techo National Stadium in Phnom Penh, where Svay Rieng and Lion City Sailors drew 2-2\", \"commons\": \"File:Morodok_Techno_Stadium_in_2021.png\"}, {\"caption\": \"Bishan Stadium in Singapore, home of Lion City Sailors\", \"commons\": \"File:Bishan_Stadium_and_Sports_Hall.JPG\"}]}"
