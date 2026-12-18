@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T05:43:01+00:00",
+  "updated": "2026-12-18T07:14:38+00:00",
   "stories": [
     {
       "key": "82f1613b1e",
@@ -7,11 +7,11 @@
       "summary": "Dana White Questions Whether Conor McGregor Still Has the Hunger for Another UFC Comeback MMA Sucka",
       "lang": "en",
       "sport": "combat",
-      "outlets": 12,
-      "growth": 1,
-      "heat": 29.69,
+      "outlets": 11,
+      "growth": -1,
+      "heat": 26.45,
       "published": "2026-12-18T02:18:24+00:00",
-      "latest": "2026-12-18T04:07:21+00:00",
+      "latest": "2026-12-18T06:48:00+00:00",
       "refs": [
         {
           "source": "MMA Sucka",
@@ -34,11 +34,6 @@
           "title": "Dana White unsure Conor McGregor can find 'that head space' for another UFC comeback"
         },
         {
-          "source": "Sports Illustrated",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOa2VDZC1feDdEUGU0SE1EQm1mRDktRmRITzd4UG93V3N5UnZQdjlBRXRFNWpXR2l3QjUzS1FPcHo5OHdLR0tlTGxuckpILVNzYjQ2YXJ5c3NycktvNmJWUjVVWnZnUDJ3MUkxWEVNTmY0cnpkMXZIRnBGbV9WNnotVDlGU2lWTERPUlhUdTRJT0UzMDMwOHFhSll6S3pFdXN5cnRJ?oc=5",
-          "title": "Will Conor McGregor Fight in the UFC Again? Dana White Isn't Sure"
-        },
-        {
           "source": "MMA Fighting",
           "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVmUwRkh2MGlsX0RiUkNkX0RmNnBIcFBURlN1QXMyYlladmRuUmJWUm42dzNfOE15bi1seHhSX01lWVdhdU16ZGdjMl9Caktlci0zMGRvZnhYZWh2R09Nc0ZPc2toZVFSb1J0bXRheFYyYndIRUlvbHJkQXJ4VzRXUGgxU1lhVGxIcUZ2RWlUU1dpZEpwaVZjVU02QzQwcmU4QU5JcVZmWUh6X1c2Y2dVcFZNcw?oc=5",
           "title": "Dana White: ‘I’m anti-everything’ Josh Hokit does ‘except for the way he fights’"
@@ -49,6 +44,11 @@
           "title": "Dana White: ‘I’m anti-everything’ Josh Hokit does ‘except for the way he fights’"
         },
         {
+          "source": "Sports Illustrated",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOa2VDZC1feDdEUGU0SE1EQm1mRDktRmRITzd4UG93V3N5UnZQdjlBRXRFNWpXR2l3QjUzS1FPcHo5OHdLR0tlTGxuckpILVNzYjQ2YXJ5c3NycktvNmJWUjVVWnZnUDJ3MUkxWEVNTmY0cnpkMXZIRnBGbV9WNnotVDlGU2lWTERPUlhUdTRJT0UzMDMwOHFhSll6S3pFdXN5cnRJ?oc=5",
+          "title": "Will Conor McGregor Fight in the UFC Again? Dana White Isn't Sure"
+        },
+        {
           "source": "Heavy.com",
           "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE90WjFNeElUM0xKcFJRZFUyb0kwLTJZZHdNUHBpeVhuNHZCU2FOejZnWUQzOWZ6dTNzd29VOXNaaWVDMFJPVkVZc00yVUNoMEZ3VFJLLVVWd3dPVmVDVDk0bldOVEtzUUVoeXdTSkUwX2otR0RXM1pmLWFGQQ?oc=5",
           "title": "Dana White Shares Honest Thoughts on Canadian Fans Ahead of UFC 336"
@@ -57,127 +57,147 @@
       "first_seen": "2026-12-18T01:43:42+00:00"
     },
     {
-      "key": "fe363353f0",
-      "title": "Fleetwood Town's unlikely cup run brought to an end by Premier League team Everton",
-      "summary": "Fleetwood Town's unlikely cup run brought to an end by Premier League team Everton Chron",
+      "key": "59e5125717",
+      "title": "The all-time record Alexander Zverev would break if he won the 2027 Australian Open",
+      "summary": "Alexander Zverev will hope to replicate his 2026 campaign next year and potentially go even further. The German had, by far, his best season on...",
       "lang": "en",
-      "sport": "football",
-      "outlets": 8,
+      "sport": "tennis",
+      "outlets": 10,
       "growth": 0,
-      "heat": 20.72,
-      "published": "2026-12-18T05:24:54+00:00",
-      "latest": "2026-12-18T05:24:54+00:00",
+      "heat": 24.32,
+      "published": "2026-12-18T01:00:00+00:00",
+      "latest": "2026-12-18T06:59:10+00:00",
       "refs": [
         {
-          "source": "Chron",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeUxNUzRYaTg2cHMwU1N3cFF5ckgwVGdxZlR1UDdtbE51WEp4R1kza3Q0a3ZtcVhPc0k3bkZUaElISG9POTNXa2dVUFJEWFc4Qy1NZzVuYU1IcjBDdUhXaDRXMXQzTk0yN1BseXFJNHpyOWp2elFkS1hBMTFONmFhczhyb184d1AyeHNranVZbWx6YUplRVc0eFhreVVjUQ?oc=5",
-          "title": "Fleetwood Town's unlikely cup run brought to an end by Premier League team Everton"
+          "source": "Yahoo Sports – Tennis",
+          "link": "https://sports.yahoo.com/tennis/articles/time-record-alexander-zverev-break-010000409.html",
+          "title": "The all-time record Alexander Zverev would break if he won the 2027 Australian Open"
         },
         {
-          "source": "The Killeen Daily Herald",
-          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNeFZVclVBdmZiaTZ6QTNlcHp1TzZXX0hHV3paZGYwcnZUclQtdDA4QU9Jam1BRkJtT0RvbUJuMFlveUxCVmpVS1dtS2xMRzlSd3FCQU4wWEpBMlJENmo5UEZUamRSOThzOEU0bk1ENEtxaEZZeXRLQnRBd2FVZGZJd1lvcGRkZ1h5SDhLRGN0amJzR2FXbXJlYTU0a0dhTWhZazhzRHZxZjBUNTlNQ0d2RmY5bGw4VHVlNmJrVEZYYjR3akRUMmpsY19EajBzMUpxc2lJRXpUTlN4M19SRENuX2hUdk1GTi0zX3RWSFB1X0poZGN3NWRKUg?oc=5",
-          "title": "Fleetwood Town's unlikely cup run brought to an end by Premier League team Everton"
+          "source": "Yahoo Sports",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX29jVUJJck5oNTVtY1psTWpZWTY0TVZ0RGF6N09kNFBwTVF5Y1NrU1lZeVc3S3Z1YWxFU1E4UFVvdGFoM1FNS1dQbUU0cmN1TExZZVRyS1NQQ3JnM0g1am0zQzVocW1WWHdJUVNja3dGU1hxU1F6X1VnOWxDbzNDTTJRUnNjSkJDZXdURzBpYVZWdi11?oc=5",
+          "title": "The all-time record Alexander Zverev would break if he won the 2027 Australian Open"
         },
         {
-          "source": "Bozeman Daily Chronicle",
-          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOV2lNak5UWmswY25GNlBkZTFGZEQya1lxdnNCU1AxR3VWLUt3OF92aE5Ib0hBQUVZejRtanIxMWU3WVpHeDZOcXFrUmZQSnpjMHJVbmFPd3JieWFCSl9VTHRpbjdiNlQwX3pRZTZuQk9UZ2xFV2t0YUk5d2c2SFNrb05tdUprN2lSN0RLLU9sYzZLek5RY1p0YjJXZkt1YzR3LU92akRRRE1Vbm05c0VFZEhPdkdCZWlHYzFyN1dleVZwcGtVelVHaW5zYXZLR29lRzl4a1k3aFRaSkd1Y3kwSXhBZTVnalBlbk9HZjh2UG1BamVLc09ZQXNPakJRazg3ZmtNcHhFTUg?oc=5",
-          "title": "Fleetwood Town's unlikely cup run brought to an by Premier League team Everton"
-        },
-        {
-          "source": "The Guardian Sport",
-          "link": "https://www.theguardian.com/football/2026/dec/17/fleetwood-everton-carabao-cup-quarter-final-match-report",
-          "title": "Barry at the double as dominant Everton end Fleetwood’s Carabao Cup adventure"
-        },
-        {
-          "source": "Malay Mail – Sports",
-          "link": "https://www.malaymail.com/news/sports/2026/12/18/everton-dare-to-dream-again-after-four-goal-rout-ends-fleetwoods-league-cup-fairytale/247619",
-          "title": "Everton dare to dream again after four-goal rout ends Fleetwood’s League Cup fairytale"
+          "source": "Tennishead",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQc3ZROFRGLTBtNERIOE41ME96Y05fY1JjMUhERnNfTzRzV3FMS1dUVWVINjlfazY1aEFRMmNoTkFzdDR6OWhIZWFTVVg0ZjY0dmFYRmVCTUh3azJ0cVVMQzI2OVZIc1FwWEF0TlU2SWZvRFU4NFJBNTE0enZJTVdxenFWcGE0ZzljQ2VDRkJJOFZxVVdja0RoZjZVc0JURjRETldOcmZNdURZSVZCY2tCeFI5aExjVXM?oc=5",
+          "title": "Andrea Petkovic defends Alexander Zverev from critics after his career-best year in 2026"
         },
         {
           "source": "The Straits Times – Sport",
-          "link": "https://www.straitstimes.com/sport/football/everton-end-fleetwoods-league-cup-dream-to-reach-semi-finals",
-          "title": "Everton end Fleetwood’s League Cup dream to reach semi-finals"
+          "link": "https://www.straitstimes.com/sport/tennis/marketa-vondrousova-fumes-over-ban-from-australian-open-as-fan",
+          "title": "Marketa Vondrousova fumes over ban from Australian Open as fan"
         },
         {
-          "source": "Yahoo Sports – Soccer",
-          "link": "https://sports.yahoo.com/soccer/articles/fleetwood-fairytale-carabao-cup-run-220424965.html",
-          "title": "Fleetwood’s fairytale Carabao Cup run brought to crashing end by Everton"
+          "source": "The Guardian Sport",
+          "link": "https://www.theguardian.com/sport/2026/dec/18/marketa-vondrousova-doping-ban-barred-from-attending-australian-open-2027",
+          "title": "Wimbledon champion Marketa Vondrousova barred from Australian Open as a fan"
         },
         {
-          "source": "The Independent – Sport",
-          "link": "https://www.independent.co.uk/sport/football/fleetwood-everton-score-result-carabao-cup-b3104913.html",
-          "title": "Fleetwood’s fairytale Carabao Cup run brought to crashing end by Everton"
+          "source": "Mathrubhumi English",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObUJkWk1Lb0UtOFNnWkYtd09XX1lIMDlRSGFmdEpwOHVBYmxsZDJKU2NIblB4cllfYWV0WmxKVGEyYkJLY1QydWdhWmlOcEY0aHF6cUxmV1UzTXN4TWh5U2RWZy1oWjVCMDQ5VDZreWJGRXk0VDFBQ29NNGZ5dGdmcFJWQ281M0VkdTN6SjNIOG1yZHFQQzZLa2VDWGprQnVnWkE2SnB5eTNTVUZuUFNHU0QxQy1hQ08xM2JfWTFkOXdoS01yMk9ac2JLTnhWVDjSAdQBQVVfeXFMUFozNVlCUlRTeTY1TUEtQ1ZFVGctTDFnTkFyNFdKeVpvdHZQbzBpZTIxYVdqQU1qVkZFX0IzcDVsRnJ5MjRMYVBCVE9janVpeTZ1SXRpMDdiQU40R3F3Z3R5ZEM4SnhoWWI2Y0pJRG9mNDRfNHNHemlMQVJDaUJGU19oSlo4VzNyUGplYzc3bkloeXZISFAtSjd4OHQ1Z1Q0dm5TYkt3bmhYV1ppQndRZFFvaTl2MW9tVVBtX1h6a3JObWJySFhzbXAyc1loaUNneEJjMS0?oc=5",
+          "title": "No Australian Open 2027 Wildcard for Nick Kyrgios"
+        },
+        {
+          "source": "EssentiallySports",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORGJ2N0ZZV1ZIbkpNLXlPODU5YTJmTTZod2tvYk9uX1FHSW9JZHVWdzZXejdHajBxUVZJdVZfSWJrNzk0OXNHUHc4OGJpb2lXaG9meVVuU2daNXlYNVE4NVdnRTFPWU41TW5fa3N0SnhBSTR2aG9uYUxldmZTc2gtVFVzaXdHdERxdlpOdkpIVVNkNmJfZzN2Z1p2Rk1VOWR2YnpuOGdZU0UwaXBKTEdCNkVZYkpCeThfSFZXTDdPcUJnMEN6c0tFa2htaTlNdw?oc=5",
+          "title": "Nick Kyrgios’ Australian Open Singles Comeback in Doubt After Unusual Wildcard Decision"
+        },
+        {
+          "source": "Malay Mail – Sports",
+          "link": "https://www.malaymail.com/news/sports/2026/12/18/kyrgios-misses-australian-open-singles-wildcard-door-remains-open-for-serena-williams-return/247675",
+          "title": "Kyrgios misses Australian Open singles wildcard, door remains open for Serena Williams return"
         }
       ],
       "first_seen": "2026-12-18T05:43:01+00:00"
     },
     {
-      "key": "3d21fa6b0f",
-      "title": "How NBA expansion teams Las Vegas and Seattle will build their rosters",
-      "summary": "How NBA expansion teams Las Vegas and Seattle will build their rosters ESPN",
+      "key": "ac3785f4d2",
+      "title": "South Africa v England: first men’s cricket Test, day two – live",
+      "summary": "Updates from day two, 8am GMT start in Johannesburg Sign up for The Spin | Share your thoughts with Tanya Good morning! Well isn’t this Test series coming up lovely – a pinch-yourself patient 173-run opening partnership between Duckett and Gay, a wayward South African attack, an impressive, measured debut fifty from Asa Tribe – then screech! handbreak turn – Nortje pawing the earth, chasing the sc",
       "lang": "en",
-      "sport": "basketball",
-      "outlets": 8,
+      "sport": "cricket",
+      "outlets": 10,
       "growth": 0,
-      "heat": 20.62,
-      "published": "2026-12-17T22:32:26+00:00",
-      "latest": "2026-12-18T04:41:00+00:00",
+      "heat": 23.77,
+      "published": "2026-12-18T06:45:02+00:00",
+      "latest": "2026-12-18T06:45:02+00:00",
       "refs": [
-        {
-          "source": "ESPN",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNV24zU0UxSk51X29VMkRjOV9PYml4WWItaVRKdnZjX3RpNDl6YnB4ekZYaEpGRFVCS2RIRWZkRV9WZ0VnVjRseEJHU3B4WjlQUHpyYkZ4Mk81MXVNazZIc0ZiY0t3OUFUb2Z2NGNfelVCcEhvRDNjR1gwdlBtbjk1MHZiY3VKVWJ4UEpCTXVSaFVzWGdiMEoyWlZMWm4xLTlIUWJNTGhYOEdJYzg?oc=5",
-          "title": "How NBA expansion teams Las Vegas and Seattle will build their rosters"
-        },
-        {
-          "source": "Inquirer Sports",
-          "link": "https://sports.inquirer.net/711822/nba-expected-to-add-expansion-teams-in-vegas-and-seattle",
-          "title": "NBA expected to add expansion teams in Vegas and Seattle"
-        },
-        {
-          "source": "The Straits Times – Sport",
-          "link": "https://www.straitstimes.com/sport/basketball/nba-expected-to-add-expansion-teams-in-las-vegas-and-seattle-report",
-          "title": "NBA expected to add expansion teams in Las Vegas and Seattle: Report"
-        },
         {
           "source": "The Guardian Sport",
-          "link": "https://www.theguardian.com/sport/2026/dec/16/nba-expansion-las-vegas-seattle-supersonics-2029",
-          "title": "NBA expected to award expansion teams to Las Vegas and Seattle in $21bn deal"
+          "link": "https://www.theguardian.com/sport/live/2026/dec/18/south-africa-v-england-first-cricket-test-day-two-live-score-updates",
+          "title": "South Africa v England: first men’s cricket Test, day two – live"
         },
         {
-          "source": "Eurohoops",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYWsxS2xEaE5sV2lCSDk1UVl3UlN4RVhDdFA1a1JWeEI3S2U4cEQ4NldVN0ZBa3BYZl9zalFvMVI2cE1kQ3BtYzUxSTQ0b0hIQ1J6LTVfVXAzMEZCU0hHejd4UnEwdkdhMEVkb1hrcjdnRG5GaHo1bjQ4VmNJdDB1aTRDWWVKc2FVZmJlaHJiRUdfYTBqSWpF?oc=5",
-          "title": "NBA expansion draft rules for Seattle, Las Vegas arrival"
+          "source": "Sky Sports",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQU0RMS0lnWkgwaDdYZHZVbWVaVGpJc2ZhUlF4ekhkNkpacTRacmtTYXFrRWJ4cE5JaW1XX1RwQ1BEY1ZFaWFGbjBlVE5MMFZZSkJnazJsY2lCdWNhekdCOHFYeWd5M1E5eGVrYjgzbm1zdXMxUG1aVXBkaW5TVFJjRWtacnhhR0JLTjFQUjVWR3ZKMXJyM0hLMWc0Q0VmMEQtaVdUcA?oc=5",
+          "title": "South Africa vs England first Test - Day one highlights"
         },
         {
-          "source": "Bleacher Report",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcGw4ckdiYmVEbVlHQlplZmRhN3pOVEtRM0tXVHlrMEtkRzdpNjZtc2Ewd3JMdEp4UXdHMnJ0ZVl6YkR3T2JTRDI2WE5tTmVybk9HTkhUeUNxVUZsRjFNSV94MzNOaGYtZFdZS09HZmxKU2ZVUHE3UzlfY1M5SFM2Z2pXUTZUdlQzTS1DNDE4a195TGdpLTA1WA?oc=5",
-          "title": "Mock NBA Expansion Draft For Las Vegas, Seattle Teams"
+          "source": "The Guardian",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdzVNc203eTdlQjJUNy1jSEJ6OW5VMmE2VUZpcDF3aDRYR3V5Ny1wLVprOVpvSHBQNWg5cTZTTllIcTJiZTZUYm1GVDZEUV8wYUYzUko3N3FVVUdHY3dRMktMLVpjcVM2OXQ1Y2s1YXNHRHJON2ZmdWFIc3FnWmY4UDdxa09OZzlWU3lsOUljN0NfTFdFYloyRnRkdjQ0NU9PV21SNGU1VnduSFJGUEVYMnBXLXpQSmxlZUFaeGo5RQ?oc=5",
+          "title": "Asa Tribe ‘enjoying every minute’ of remarkable England debut in South Africa"
         },
         {
-          "source": "CBS Sports",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPV1RXSjFLdUx3aGtFR0J1M0RSSVRycUlIOEhDOXA3RGgxRHFVYTV1ZFI5bHczZ0JjcTR6M29yNVRldjBhVHpkNi13eThtVDZtQlJjNGlRSlpzMkQ1Y3BleW1HN3ltVmlCS0x5VGtBa2ZKWDkteXVkYVN3cEYtMm9aTmFRUmR4VkUzaVpYRU9wSDNudHhoRG92X0FZTVQ3UDVO?oc=5",
-          "title": "NBA expansion: Explaining new draft, roster-building proposals as votes on Las Vegas, Seattle franchises near"
+          "source": "Yahoo",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNENUTWFzU18tYkJOZHlQaG1namxQaTVwdUJuMGhYSGhwVjFvWnNoUTBOV3lDcHA0MGh1YThOdGYwVlVONE1SWVN0T0RlR1dHUWNodm9MamtsNFF2QW43M2xCcHB2RVF6UVd6M0sxTFBnWlJWdktCbjFKSVRDQVFCelNEYmZHS29f?oc=5",
+          "title": "'Bayern isn't like clubs in England!' - Vincent Kompany defends lucrative Africa trip before Bremen clash"
         },
         {
-          "source": "Sports Illustrated",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVjBOZW5GbTUxMjU3Z3k2dVNqRFhFbnJPTjdsQjVLdmdqNU5PRk1Lc3VBbFU3TExrVHBVSUktbkVKcEFBZzlWaFhMWnVydTQtWXRZN280V2ZCOWtocjZscFFDZzdoVk5FQ3lLUi1Ea1VyTmdnN21ySWJrM0tGMUFqa3ZpODUtc01mS0dtWQ?oc=5",
-          "title": "10 Questions and Answers About the NBA’s Expansion to Las Vegas, Seattle"
+          "source": "Yahoo Sports",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQLWg1NDJ2ZWdwZnJGd1BfbU5TazUzSnYtd1hScjlCNVVKMWVNZjdNZWhsQV9pdVdJZG9qbnlQbkQxM05GaXBZc0tULTRzQXJ4OGNzUWV3b0plUXVKd181blZnc0Nwa0VuRndPZFpDa3VZbEtybG80WnNIOVB6S3VVZ2NhZ29sLUsyc1lYQg?oc=5",
+          "title": "Did CSA block Marco Jansen's PSL move? Report says South Africa all-rounder never requested an NOC"
+        },
+        {
+          "source": "The Independent – Sport",
+          "link": "https://www.independent.co.uk/sport/cricket/england-south-africa-jamie-smith-tribe-b3104822.html",
+          "title": "Asa Tribe all smiles after battling for debut fifty against South Africa"
+        },
+        {
+          "source": "The New York Times",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdGZ5WTR3R2hvU2lFUWJPaWtrSUxDMko3aldEQ0dHWnpjR0N1eUNMVTJnOVQ2WVV6a0lETUpjTWoyQnpzelZRUE0zZWF2cW9rZTZEV19aQ2M5UjdWZ3JBWklmSW9RaHVtRnIzY1RJNzBDUnVoMHVwV0lHV2RkSExWRUdKSE5uQTJmZHFHX1JHZjZ3RkhOTm8wSWo0Q0V5ejF6RG5STGdR?oc=5",
+          "title": "The Cricket Briefing: England sprint out the blocks, but Anrich Nortje and South Africa haul them in"
+        },
+        {
+          "source": "BBC Sport – Cricket",
+          "link": "https://www.bbc.co.uk/sport/cricket/articles/c980y7n38qro?at_medium=RSS&at_campaign=rss",
+          "title": "Which England player has had the most Test team-mates?"
         }
       ],
-      "first_seen": "2026-12-18T01:43:42+00:00"
+      "first_seen": "2026-12-18T07:14:38+00:00"
     },
     {
-      "key": "6209a4f3e3",
-      "title": "В Челябинске стартует чемпионат России по фигурному катанию на коньках",
-      "summary": "В Челябинске стартует чемпионат России по фигурному катанию на коньках Газета Настроение",
+      "key": "0feb75a386",
+      "title": "Расписание чемпионата России по фигурному катанию на 18 декабря",
+      "summary": "Во второй день турнира выступят женщины и мужчины.",
       "lang": "ru",
       "sport": "olympic",
-      "outlets": 5,
+      "outlets": 6,
       "growth": 0,
-      "heat": 14.46,
-      "published": "2026-12-18T03:54:04+00:00",
-      "latest": "2026-12-18T03:54:04+00:00",
+      "heat": 17.18,
+      "published": "2026-12-18T07:00:00+00:00",
+      "latest": "2026-12-18T07:00:00+00:00",
       "refs": [
+        {
+          "source": "Спорт-Экспресс",
+          "link": "https://www.sport-express.ru/figure-skating/chempionat-rossii/news/chempionat-rossii-po-figurnomu-kataniyu-2027-raspisanie-sorevnovaniy-na-18-dekabrya-2026-goda-2487339/",
+          "title": "Расписание чемпионата России по фигурному катанию на 18 декабря"
+        },
+        {
+          "source": "sport-express.net",
+          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQZU1pZ0RuVHpyd0V6SHhQTExIMUFqU2RIYTJpRmxNT0MwQXpuX09HQmZPZFI4VFpneDM1WW44WG1zSE1ncWdFVVBsVXU5QjNuZkZjbHVvSzZRTTNhcVRwaGFLWnRPWHFRT2pWajFuU0tONVAxN0dYUUxwREVtTV9jbWFtc25PZVBqNlZVSkU1VTNOWHBxOGFUNGhSaU9XZmEwWHJLRzJCckJQdmxMWDFWMHo2c3JPeWpoeDFmY1JFZXNscjdyX253alU2WVgwSU10aHV2YkNmQ2V4WG5aOVFBb3ZFc21FbzFLTlhRV2RwaTctdFNfUzZwVnpvYkprVjA?oc=5",
+          "title": "Расписание чемпионата России по фигурному катанию на 18 декабря"
+        },
+        {
+          "source": "Советский спорт",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWWpTa1QxVjBnZWVCM3VRbE1UQUE0YU50RjU1eFA0dnhGUTRqX3ozS1ZSTHZhdk5qVEJrTHFGcVVzMHcxUldRbFMtZWFSZXl6a0s0R1VZT1NvUU5ra0RMVXlCQUdjeTZMR3ZuNWhyV3M2NTQtaVlMb2psUlBKTXRwdlJ6WmpiUDI3MnBlYnc0Skc4emR0ekxkcV9Lc2JEdkZtNXltVmdTUFk5Q0Z3NE4tZ3NWb01GUnc?oc=5",
+          "title": "Чемпионат России по фигурному катанию – 2027, расписание соревнований 18 декабря"
+        },
+        {
+          "source": "Championat",
+          "link": "https://www.championat.com/basketball/news-6745018-raspisanie-matchej-basketbolnoj-evroligi-2026-2027-na-18-dekabrya.html",
+          "title": "Евролига: расписание матчей на 18 декабря"
+        },
         {
           "source": "Газета Настроение",
           "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTzBkSzFHS1MwaEx1Q2JDMUk3MnBNYnBEMFZteU9IbmF6R29TRE9FX1MyNEVtNE1YaWNENDhNYUhDNzNMNFhRQ2Rfb3c1VTVpdl9LZ0taQ3ZhekhQbUNna0d1Y040cXNfNU4wQ09qZXRhZXQ4YmprNmpsZldWWWEtdFFGX0ZFaU94WnBjb3o5VTZPNTVDREVXUVNZTElPODBZcHVfaA?oc=5",
@@ -187,375 +207,62 @@
           "source": "Sport24.ru",
           "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbVRjbnVZdHJiZjFRNDRHOE9ubUNQQ1JyX3J1bEphUXRWRlJNeWNiMVk2Q2FHNFBnSDh2c2FJeEtaRHo3R3BaeVBydU9NblNUalBRMElBQy1aaTY1QjhzRnl2R0pZNUktcDFLaFBTRUp6Z3U5ZnNiN0NXUFhFbmxVU01HT2p4bU9HYVdBVXhHaGdoZXRNZXc2UVpTWklaREEtNnRtS0xFWDlHWGc0djh6WnkzZjMxd9IBuwFBVV95cUxOdU1iN2NoYVNITXNwZlZMWHZfUEROcWtPa1lhMVRtSV9oLTZwVzV4UXlscENhb3NZZkJHUC1JVDkzMjFaODBnQjhZVEFqbHNhVG11SWZpWDNodHdVTlo0SXUwWUxORXhYZEFCVFh3T3pVdXAxVjY5RVkwd2Nqa3NweUhYb1BoYkdTeUIwVDVYMV9SOTJFRUFVdTE5aVZtMTBrX0FuT1pId2xQcGRLWkhub3pUMUttaXpNSEk0?oc=5",
           "title": "Чемпионат России по фигурному катанию 2027: расписание на 18 декабря"
+        }
+      ],
+      "first_seen": "2026-12-18T07:14:38+00:00"
+    },
+    {
+      "key": "7083f7e69a",
+      "title": "«Локомотив-Кубань» обыграл «Зенит» и одержал 11-ю победу подряд",
+      "summary": "«Локомотив-Кубань» на выезде одержал победу над «Зенитом» в матче регулярного чемпионата Единой лиги ВТБ — 90:72.",
+      "lang": "ru",
+      "sport": null,
+      "outlets": 7,
+      "growth": 0,
+      "heat": 14.88,
+      "published": "2026-12-17T18:15:01+00:00",
+      "latest": "2026-12-17T19:33:14+00:00",
+      "refs": [
+        {
+          "source": "Спорт-Экспресс",
+          "link": "https://www.sport-express.ru/basketball/vtb-league/news/zenit-lokomotiv-kuban-rezultat-matcha-regulyarnogo-chempionata-edinoy-ligi-vtb-17-dekabrya-2026-2487400/",
+          "title": "«Локомотив-Кубань» обыграл «Зенит» и одержал 11-ю победу подряд"
         },
         {
-          "source": "UGRA-NEWS.RU",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPR2J0azRzUmsweUo5VlQyT2Etb0NBQ0dHMlRZQnB4UTNsUnlKWXRhazVuQWFfLXdaSnFJX29lUGRWQk96RFlzdDRpdUNxV2ZycVBCbHQxY0pBVzJIa2xpd1M1d0VKTGVRRUpkRUpPYXJEbnlObmNDNWZLRW5qRENUaE84bjRZbFVwMnlZS1FoZHBwdVFnN3pBLUJScDhTXzM4UVVmQ2NlcF9aTm5nTlFhM2lFMTVyM0ZBUHc?oc=5",
-          "title": "Челябинск открыл чемпионат России по фигурному катанию под флагом Культурной столицы"
+          "source": "sport-express.net",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPM1dmbTJjUzFEeWlsRF9ZVm1zbHpnZERrVTdoTFBfOFo3N2lGQ0l4NDcyRS1nbTlkOTRVS0FVblJIY2ltblRxOUZqN1hGdjNlU0RMc1lRMUJiT3l6bXdxSXlERHNXWWJvSHlqR0F2b09Za3F3VXM0d2FCNGpBSktvVVh2SW1COHNwLXpGaE1DRWhrSGx0eTZBc1pKbHhHR2ZXMTk2b1ZOcHdVNEFRRlRyVFpfaGxNSlpxenl5LS15dlFGYUtveHNySVdEMEx1dmY5VlJQQkhlb0dMUHdTWlA0SnJHazlxa2VSdXVXZFVKeVJORG8?oc=5",
+          "title": "«Локомотив-Кубань» обыграл «Зенит» и одержал 11-ю победу подряд"
+        },
+        {
+          "source": "Sport24.ru",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSXlwYkRaWlY1M0ZwLXB1V3BoSnNqZEg3SHdnQ0Y3cTNOOGh1YjNLdnJIMjBtWXNELUdpb28xT1BJeDRJTVFjTlpRb0xtWU9Xd191OWVSWEhkTHkyaHBEMHZHYmdXQ2VQTGlBbndYVGpZZU5ITDZfekZXSk1ka0R3LTZJdTZCTVVRSW51eTgzV2w3MXJsUG1CeFh4dlN4d29qSEkzVnJ1T1pTZ0d6dDBvbG43dVpYVERKNE01d1Y3bXBodFBNQzdrcdIBzgFBVV95cUxNXzI1dE54SGxHaEVOYnZxTlY4U2lYbHRjYnpsV1V5cEJHWkdmaG1YY1o3eHJxeExmVUc3QmFqVnpuY3JoTVNvOXgweEpuRHU3Z25yZVVVNEF3U01GXzVKaXh0aXNad0VwTjVaNjNvZFN6MkJSZ3VEMWZnMVNrUzdPUHJIeWZBVWZxRF9paGpMdWNZSVRTVkZjWjRETjJ6TW54Rk1OdjFjTmpIQWNteVdibTRzNXBrel8wcm1faUgwT2oxNXlJbUk0T1NJOHVFZw?oc=5",
+          "title": "«Локомотив-Кубань» уверенно обыграл «Зенит», одержав 11-ю победу подряд в Единой лиге ВТБ"
         },
         {
           "source": "https://www.championat.ru/",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUmF2R2RkUHgwMk04XzVWb3U1RG5EaDJUWXVpODNZTG5ySkRzdTVUaUhzU2NHdW1rQXdQWnNROWljM0FkRHdSY243WW94V1BKZW02czhNZUdnMnJtU0FBXzd4LU1yaWtSN1pwa0w1a256ZVBsclltT2g3TktmVDNCbDJCWUpyZmdaNEZiS3RTSDdaREhXZzJXZnFtd3hTbmtqbkxmWlVlMmRhaV9NTkg5MWJmcnNOTzFONnJyd2xqTEFFU1BjR0R5OGJBbUR2bE1XeTNmSjQtRHhiQnZs?oc=5",
-          "title": "Чемпионат России по фигурному катанию 2027 в Челябинске: результаты 17 декабря 2026"
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVC1OeUVJNUhqNkhMdU1lSHJreGIybnhtcEVUWlJJQnNRcnNDM3BsMHNCcnNUNWxpYlBEMWxTRWRqU2JvVzlvUDFYdmJTaHh0VE9ycWdobjFNV2p1V2pPTmQ3VktKR3lzV3VsMzdBN21Pa0g3WUNRWEdPQjdOdUoyODJ2UjNrRXhpVmE5VmthY21oRGlMM3o5aUF0eEwzWExHWTN6cWdRYkNXVXMzdWI4eUNKd0ZTWl9pWVlaZlItcllsVHRYT1duSmpLVzNXZl9qZXVFdkVEUlA1ZmJtTFVrMjlB?oc=5",
+          "title": "«Локомотив» с разницей в 18 очков обыграл «Зенит» и одержал 11-ю победу кряду в ЕЛ"
         },
         {
-          "source": "kursdela.biz",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaEdsTEZhcS1pSHlWaTVBWVh3d0ZfeHBKU0QxdEwyZXI3OVVNRlJOdE9QQ2p1ck9XUTRVTHZKQ3EzSzBUZGx1Z1Q2Ny1OV0FSaUVYNUl1bzVtX0syY2tYSW9TODBlQzB4dkdZWENXWUxqSncyOHVrazNYN1JIWUJfZzBRSFNGcVZ2bThKTVRLRWlZUXp4d3MzSHlHUGVGeU5PM3U5dkZvbFpOWk9zM0tCcEpiVnRwUzd6bVRKN0pGb1ZnQQ?oc=5",
-          "title": "В Челябинске открыли чемпионат России по фигурному катанию на арене «Трактор»"
-        }
-      ],
-      "first_seen": "2026-12-18T05:43:01+00:00"
-    },
-    {
-      "key": "1095dfd591",
-      "title": "Авербух против возможного перехода российского фигурного катания в Азию: «Мы — часть Европы»",
-      "summary": "Серебряный призер Олимпиады-2002, чемпион мира и Европы в танцах на льду Илья Авербух в разговоре с «СЭ» поделился мнением о возможном переходе российского фигурного катания в Азию.",
-      "lang": "ru",
-      "sport": "olympic",
-      "outlets": 6,
-      "growth": 0,
-      "heat": 14.29,
-      "published": "2026-12-17T18:10:01+00:00",
-      "latest": "2026-12-17T20:33:31+00:00",
-      "refs": [
-        {
-          "source": "Спорт-Экспресс",
-          "link": "https://www.sport-express.ru/figure-skating/news/averbuh-protiv-vozmozhnogo-perehoda-rossiyskogo-figurnogo-kataniya-v-aziyu-my-chast-evropy-2487399/",
-          "title": "Авербух против возможного перехода российского фигурного катания в Азию: «Мы — часть Европы»"
-        },
-        {
-          "source": "sport-express.net",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPWlNOWmNvQzJDTVBNekx3R0dhNXNsRkZTLWE2ZFdQaEEzakpFamFYQVhXaTNmQ0luZVFQd3YybHVOU29BRTFMVzlRcTRFRlNVaG1BRGpObm5JX0RtMTlJV1FNd25HeVlmdUFMU2RCc0NZdVhVT3V1SlAxZUI2cUViYVZOejcxa20wSU9jVDNUOGVPWGo5bDRWdUdPdWd4MlJKUEhGV1RuZ3pIRjBpZUVLWWFtUjI0ZG9ybDBTNi0wVkVfX19CbGx0dW1qeVpzN0U4SGNLQkpmdmN3SzJMelhZMDk0cw?oc=5",
-          "title": "Авербух против возможного перехода российского фигурного катания в Азию: «Мы — часть Европы»"
-        },
-        {
-          "source": "Sport.ru",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObFV1UUpEMTZlYW9XNEFQcnZRaWppNDlMbW5MNUQ1UmJjcUVEQ3lsMnlGZ25YeUMxNkUwdHRsYUsxRTRoQVV4OGRxQnNPY25PTDRoWVFfRFNmbGIwS21LZDBhRXVTeVVEM2trcGJ0RWJpWG05V1pwaG1PczBlY0tSbUN2aDQ2VmZpTFBxUlJpdUVWcDRjSThwdC1RM3V2ZUUybGhMUTJEUkpmSnBtNTZGdW1YemlnWkcyQzFSSEJ0UWVocnc?oc=5",
-          "title": "Роднина поддержала идею перехода российского фигурного катания в Азию"
-        },
-        {
-          "source": "Спорт Mail",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8yZ1VFOHZ6R282M3VTTk15ZWVGRjJwTTVfbE1pZ1BZVmxwUTlpN2g0Ni10dGpnWEhwVXpaUnNoUVphSWdRaFpUUXJEclFtS1IzQlZSemRDWUs2dkFkMVNBaGJRaw?oc=5",
-          "title": "Илья Авербух объяснил, почему переход российского фигурного катания в Азию пока бессмысленен"
+          "source": "Sportbox",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOS3IwU2tPTE9pSElUdXhqbTJBdU9FUE9fRmJjakp1aXZlZVhWM0hESHhXdlpDMDVXNWl1bWZnYWJoaDdBZzhNWjBfU19Zc1hkWFF3MTI3VndiWlJ6NzJKU3BRXzdzODU5TDBpVUdka19qbnJSTjk0aDA2Y0M3ZTR0MDVUajBvNkhqOTVKMjVwSEFLVmRUdjE4Q0c3ZEdMUG9rOFZPNUI4VkltMkhqVm1aazVxWHBTQTF5QXhMdnZybGJqTGU2ZUhFdzZKaGluSnI5dTFTbE15LXZDQ2ZMTENNUGoxd0J2ZmsyMW11RQ?oc=5",
+          "title": "Аллей-уп Мартюка (видео). Зенит - Локомотив-Кубань. Единая лига ВТБ. Баскетбол"
         },
         {
           "source": "LiveResult",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQUTZJX2x6YUl3a2NJSzd3a25LWGkyZDc2M3h5RjNLOWt5U3U5R1RyRXIzaHhWLWFnN1hBM1FPdVFvX2RmWWlxWUQxc19RQjN4clVGNHF6ajJPLTZKSWF5MnZHSlZCX3dkVm9aejdiNVFyWTF4dWZ2VldmUlN4dno3NHFmdHptM09BaGpFV0UtX2hLVjJONmtMTjkwczRwTHRVdTJBcHlEb3REcFZ3bGxYQ29XZ3hwdlNuWE1URDBIU25lZEF3ZTNoaEJwVS1CbEk?oc=5",
-          "title": "Авербух высказался о возможном переходе российского фигурного катания в Азию"
-        },
-        {
-          "source": "Sport24.ru",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOQlI1VFg3S09pRzdsRXRZS3RFRjBJNWw2WnVyZVJtT0RXeW9HaXAyZGhvbnBMNXEzZEdvc3ZoeFQtZTZlRlV6Z19VNm1tZG1jdVdxaE1RdURWU0NLRlRVRkgycDFPSzFaRmR2cWVYMDJRTEVzbWpRUEk4Y0cxMDJmdzItWlE4Rld3cDNBRzBDM1FOdkVlM3YwTFpMamo3SWstcXpxMU9vb0lYSnNLMkt0OXc2QnNnN1hGLW1SbVQ2TG1XRi1pYVVOY0NMaDRyYnppbDJEcVR3d3FtbVE4YTI2VGhWdjhLN0lOcW0w0gHwAUFVX3lxTFA5WWtHYnNHWC12RGtZQXEtbUxKU05lZklBQ2g5VU5oVHRhb3Zha2Y2dDBGN0dhVzVfSkpuZ0pVUWVhQW5vMlY2MGJXdmpmMkNiQUhfa2pZRFlTUjNqMWFQRk5MZkV0Rl9qOEhTQXd5d2dZc3ZTTmZ3Nk5EcEM5TWZHS3ZqWnBiQUg1N3hETWl4bzhDQkhBZ0FRTC1pZkZ3T3ZqWE5YQWluZFBnUEl3X2RYc2s3bGgtR1BqdWNBdEVSSGh6V0FzZEt6bmd4QllVVktueVkxWXhzXzlzVHJtdTF3Y3lCSUxtS05mdGRiWW5DcA?oc=5",
-          "title": "Авербух: «Нет смысла обсуждать переход нашего фигурного катания в Азию. Чтобы он случился, нужно лет пять»"
-        }
-      ],
-      "first_seen": "2026-12-18T01:43:42+00:00"
-    }
-  ],
-  "known": {
-    "6f0addeedb": {
-      "key": "6f0addeedb",
-      "title": "Алекс Перейра обошел Александра Волкова в обновленном рейтинге UFC",
-      "summary": "Алекс Перейра обошел Александра Волкова в обновленном рейтинге UFC SuperKarate",
-      "lang": "ru",
-      "sport": "combat",
-      "outlets": 6,
-      "growth": 0,
-      "heat": 15.35,
-      "kun_khmer": false,
-      "needs_source": false,
-      "published": "2026-12-16T06:47:32+00:00",
-      "refs": [
-        {
-          "source": "SuperKarate",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQ0xWU3FSMk1URUhNdE5iNFVfYlNaeGVVNDFtXzBGZVNEZF9NUE53Yjlhb3dvamM2emZ0RmVKQlFQZGRKSGw4NXFRWWJaMnJ0VGh3VnQ0MWVueDF3Q2lGaWtGRmpkUndQam1TUEFNYVVpbGVaU29NWGU4NTlQYjN1Rm9FTGhidy1Na1gyN3VrRThHVHhTY1lpb3czT2N3VXJ5QjROeU0tcmxPUQ?oc=5",
-          "title": "Алекс Перейра обошел Александра Волкова в обновленном рейтинге UFC"
-        },
-        {
-          "source": "Allboxing",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRjlFNlB5blhJYTZiRWtJQnZuUkZGS1RXWFM4ZGJtZnh6NW5HYXhtWTVzQ3lldFo3eFhMSWM3aXpBNmVUZFZkdWNDUllYNWdDNS11dUZLU19NQUMxQ2czMUQ0X0VPdFE3dlRsajJWOGVxVk5fMm5NYTJxdFlvSVBOY0dQblNzcW9sMm1nLTc3WndKT0FWbk81aVoxaVJ1VDVpY2c?oc=5",
-          "title": "Перейра обошел Волкова в рейтинге UFC, Лопес выше Царукяна"
-        },
-        {
-          "source": "Спорт-Экспресс",
-          "link": "https://www.sport-express.ru/martial/mma/ufc/news/aleks-pereyra-oboshel-aleksandra-volkova-v-reytinge-tyazhelovesov-ufc-posle-pobedy-nad-sergeem-pavlovichem-na-ufc-335-2486576/",
-          "title": "Перейра обошел Волкова в рейтинге тяжеловесов UFC"
-        },
-        {
-          "source": "sport-express.net",
-          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPVUhFTmJtckh1blBJUldjMjNKWWhyTUk1WDBlRmZzcXVYTmtHRHBkc2NueW1MQzlxRGd2enNUZjJoU0pVU0V0dVRVZWxrRk14S2lka1JnZVRNRTlLQVJZcUFzb1NYbzFOaFR0YXd0V1JoSDdtdWhLanVRQkZsbnNuZ3lmcXRLcXlkdjBFVWFWUTJrc3paeUZlSGlNZTVSZm1SbENXZGZLQjRsQWJzNGdJNk9ENGxvVEZ0ekNieWVHNl9WRlpJQXlJUXM5NzNTZkRqUmpVQWxWVHJWNWlaZXhLaDRTZF9xQ2dIWF8yWllKRTFra0F5RmxOOU03TlFHVmo3dlBxcVQ3Q1M?oc=5",
-          "title": "Перейра обошел Волкова в рейтинге тяжеловесов UFC"
-        },
-        {
-          "source": "Спорт Mail",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5xNXRHVk8tU2NKZ1QtT0tKOFkzVFV5TVM3R1NyUG9GLUVhcC1WLTY0WkRXUFp1VktndGZrREZRdzJTdDRDSkVWYVNvelltZWxJdXFUag?oc=5",
-          "title": "Алекс Перейра обошел Волкова, а Диего Лопес возглавил рейтинг легковесов UFC"
-        },
-        {
-          "source": "Sport24.ru",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMmhRQ2dMdWZmWkdfaU51OWJVOW85RHZTMU9vU3JLZEpEWVp5VkJJR1dSYlctanJfYXp4NVJ6a1NZejlQZ0JmQUNxb0tzb2xiTTY2MWp5eWE5cGhJUjJIVFRsTUJ5c3BFV2RnNUdSV3d3U3ljNkpkQ3ZqN2hsMV8tMWFLb0RpejAtRkFpZTU5TFBtbnNiSDFoZC1IeUdqMWZZNGfSAacBQVVfeXFMUDFPM0k0MWY1ek9hSWJFS3kxeVN6R0k1cFZJOHgyXzJ4WXVXYUowMWtma3lqNERrZkQzMW5xcGhQcFlKX3VlQVFBOWxkNl92NnhpZmN4bDdIVm84dXJPa3RjMGFGaURhUWVfLXlXdHJFOHo0N2I0SFJZTXdBb2x4VU1rMmRRaDB5MFhhRUZvYU82S25WX1M4U1RoRG1iU0otMG5VRDBJRWM?oc=5",
-          "title": "Лопес возглавил рейтинг легкого веса UFC, Перейра обошел Волкова"
-        }
-      ],
-      "first_seen": "2026-12-16T09:43:30+00:00"
-    },
-    "05edcf5f13": {
-      "key": "05edcf5f13",
-      "title": "В возрасте 88 лет умер тренер и судья по боксу международной категории Шавкат Байков",
-      "summary": "В возрасте 88 лет умер тренер и судья по боксу международной категории Шавкат Байков Meta MMA",
-      "lang": "ru",
-      "sport": "combat",
-      "outlets": 6,
-      "growth": 0,
-      "heat": 15.0,
-      "kun_khmer": false,
-      "needs_source": false,
-      "published": "2026-12-16T08:25:08+00:00",
-      "refs": [
-        {
-          "source": "Meta MMA",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSnNHUnRtd2ZYazkwMlQwQ19rX2VtMGM0VndtYkhyX29vUm1fVVJ1YmhRSkY3b1YwQTVHV1pnZ3dESWIzcHFack85d1owUmc2azJOb0lHQmI1ZEVVUTJPV3JWalE1NzVNM1l2aFZiYVdEMU5RSk9kZm9xcDBzVXAzX0lrb0kwd0ZZVTlQazZmLUFNcDUxUWdkS3Y0NFk4TzcyRG83WWxkYW1DN1oxZFJrbVdHTEp6c25oMTdxZS1NNFU2MzRQ?oc=5",
-          "title": "В возрасте 88 лет умер тренер и судья по боксу международной категории Шавкат Байков"
-        },
-        {
-          "source": "Sport24.ru",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObmlKdXVrZVRteEVBQWlpYUpPMWM3MjdZWmtQVGZhQ3FCZnU3NHJpc3JlWnZoVGZqUWwzYThNZEFtNlFMUnRHSWNodTZhb0s3bHkzOVZ1RUlSWFVHbzgzVkREY1NsSVhZTk40cVVHQ05rd0ctNGMySlJQZFludzRtcUd4QldiRl81M2x6OHI0aDZ4YkZLNVk2dXRGeHNnbFhMMXByOE5JMHd1TE9adEhFazhuQXRNZ1U30gG-AUFVX3lxTE1hZVA4aUs0RF83MGRZendrenktVkJ1MXFfd0JwU3IxVUFwMVRVOHdwQTBLUGtydzB0OUpJNENjNmZ4RXdsWWJiMzZnUlZobWRNOXhST2dLVW5KdHVTUjVJU3puaE4xVG1pZzFqMUd0NkFWemJ4UDU0a2FwUHpKR1Q5a0dKV2lhT0ZPeWM3UVozY1VVSmdHTktzWjlCUU1JcEoyUTg5Ti02SU9JUUZYUVZVdy05NDlMODB5R0FSOWc?oc=5",
-          "title": "Ушел из жизни тренер по боксу и судья международной категории Шавкат Байков"
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZUhqWS1fTmpsc3pMcXNyVGRPV2w3WUhaQjRZZm1zNXpWQlAydGJlRUQtWHpvVlRBTHNfTFBhTFN6S0FscXpnOGNZVjVMRG1UaXNhSElyMTJicjB5S2o1YUxwY2NKZ2hnMTdEOFlnQksyS0NTck9JT0lRM21TNkpJY1ctVXd2UEVQRXgza2ZXY2FmMWtPa1N5Y2ctS2RYUGxXeXZvcUl3?oc=5",
+          "title": "«Локомотив-Кубань» разобрался с «Зенитом» в Единой лиге ВТБ"
         },
         {
           "source": "Матч ТВ",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbUY5ZWoxYXF0T1NwZmgxMjdNVU1XTWVyWUI1MjVpRTR2WFZjdVlHSUxpM2dVNWVSR2ZnLXRQN0tzVU1ycEhBS05SMW9nZTJkcGo5ajhOUi1NdlV3ZGJGUTR0TERTS2hkTDRMV05pcmFPc3ZkU3JzWWIzWVJRSk5ZeU45WVJmR095ZGVJbmQ2eTREQ25neDJMeDVYcHBlMEU3RTJ3amktc2RzUGNHbVlsQmQ0T1RHcFU?oc=5",
-          "title": "Умер тренер и судья международной категории по боксу Шавкат Байков"
-        },
-        {
-          "source": "Newslab",
-          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1aVElVeGtlbW1TS0ZhN3AyMXRFOUNNX3JSYzFBa0hoQnE0ZTZZU3cxTVZaWlJLUWdfY3h6bHhFVHQ2Y2JZLXfSAVpBVV95cUxQTzNnenB1OXZ5OW1CRWxJZzVGNXlCUHh3SGJDcmtzZTU0YnF2eFVyQXlwMkQ0QXJYNVdZN0EweS1XMkJ2Qkktc1Z1S0tBNXZjY1dFV215SlRweFE?oc=5",
-          "title": "Умер известный красноярский тренер по боксу Шавкат Байков"
-        },
-        {
-          "source": "Спорт-Экспресс",
-          "link": "https://www.sport-express.ru/martial/boxing/news/umer-trener-po-boksu-i-sudya-mezhdunarodnoy-kategorii-shavkat-baykov-2486579/",
-          "title": "Умер тренер по боксу и судья международной категории Шавкат Байков"
-        },
-        {
-          "source": "Городские Новости Красноярск",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPM01zdVZjMVNNUEs3bUpDTFhWX3NodjdxUlpyam1yTVZOR3I3M2VuclphMk1PUlFUQTlFcy1tZDhCOGhpM19xN1kzdWcyOVBPSzNOSG9mbmVEWXpCY1B0U3dmWXJiQjBpN1NDS3pic1AtSW9VcTlMeDlRUjg5Ml90SXN5T2hUWnNhTEk4VWpHZzJHX3ZmOU56MWxBU0I4RERCSjVueWw3YXBGUEVaSk54VzBqSQ?oc=5",
-          "title": "Стала известна дата прощания с красноярским тренером по боксу Шавкатом Байковым"
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbHQ4eE52Q3ZvbTNPanZkbm5UR1hEei1DSGJCbk9CSHhPbGhOMVdTM0F0S2cwMTN4ZlJFYU1ZRXhTRmdwUVZiQ0xQSHhCNFlDcFhKNkhLdXl6SV9EMkhXaS1XVUMwVmNtVW5sd0pUaTVmQlRUSWloU0lRZUs1S2JrT1NPTkR6VHNQbHI3LTlGRmJQeGpYRFc5SUVCaF95SjZRR3VFZE1ZNGFyX0xEQUhmUWhsSEhSZw?oc=5",
+          "title": "«Локомотив‑Кубань» в гостях победил «Зенит» в матче Единой лиги ВТБ"
         }
       ],
-      "first_seen": "2026-12-16T09:43:30+00:00"
-    },
-    "d8bacc9170": {
-      "key": "d8bacc9170",
-      "title": "Тренер Рахмонова раскрыл дату первого турнира UFC в Казахстане",
-      "summary": "Тренер Рахмонова раскрыл дату первого турнира UFC в Казахстане Meta MMA",
-      "lang": "ru",
-      "sport": "combat",
-      "outlets": 6,
-      "growth": 0,
-      "heat": 15.33,
-      "kun_khmer": false,
-      "needs_source": false,
-      "published": "2026-12-16T09:34:00+00:00",
-      "refs": [
-        {
-          "source": "Meta MMA",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONklIeXE4VTE5RXdsUTlhTnQ3RHE0QXBVdkxoanBFb0Y5eTB1QmF6czhHcDlNUS1vdnJRMmR0NVdyb0FvQkd4bnlfa2FqQXVhQmxwLURaWDRWa19JM0liaFh3cmpYaHkzWjRBUGlxMGg4aWQtcGp4NlZmQ1RwbDFoNF92U0hIZHFyOTN2SWtyb3l4Tm5fQkVuQndXM0M2cUdBWktNV3hlOA?oc=5",
-          "title": "Тренер Рахмонова раскрыл дату первого турнира UFC в Казахстане"
-        },
-        {
-          "source": "vRINGe.com",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV3lZbDFpTURhZVE1RmVhYkNteUFrelU1MEZmYkhBNkV0cFV3YVdmM0xIOHAyb0VOX0JBa1hKVjdNZXBpVzVodXJLVlJacnJwZnJ1X2VnNmRsWV9SNWJuNEwtVnhhQ01tRWstbk5EZHZFcDJvOUhPU1UwVGpQalVVOXNDc3BrNFJJZW1V?oc=5",
-          "title": "Тренер Рахмонова назвал дату первого турнира UFC в Алматы: 1 мая"
-        },
-        {
-          "source": "Vesti.kz",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPLU1yWXo4Q3pVNUpsQ3B1aUViSW1WcDZ1SkVXZnpqanUtU2NrclVrRDllbk42UVpJRnFpVnloZS1EcUlZQkZaR3VEXzItMkVPci1td0N2U1FiT1lIMEswdEYyOGJaNVBkbE5leFIxRklzNnFPeVcwRHVJc1oyZ0Ixd0lLaW5QdnVOY1hQNlBEd9IBlAFBVV95cUxPS1lFYzFLcXRTTjBvUjU1aTY5aXVzZWl6Mm9OR1RmTGhoU21CT1ZQNlBEbF9GTFVNSThiOW9sWGxZT2lUbmlWSUdRdDFwR09rT2EwdHBSYVA1SndNMWNsREZ0T1QwbjlFN2lRaFFBVnhtd3BVVWRyTk8xOHhTSHQ0YUQtVWVzTHV1alFsZHh5bzgwSGJt?oc=5",
-          "title": "Тренер Шавката Рахмонова назвал дату первого турнира UFC в Алматы"
-        },
-        {
-          "source": "The World Inform",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMUdsbF9QMmlka2lxbVpmbXF1SWNBNndPNWhZZG5ERllyazBELXlJRjRPMjBmbHJUQ1N5Wm5MYnBkLS1oNWh3V1IwbU1DZXN1bVVTel8tVXZuRzZJZlgyX3hWc2RfSy1ZTGpyT2JwYkpuVmdyZTNqTWFqYUM5OUlzSXhqYXp3QW03RG5Pa08xYzZSQ083MDB4N1FkMFY1X1VsT2I3UkIzNHp6ZDkyQnlmTW51OE5yMjBESWYwbWRxMFhTMlI3Yk9MaEhONA?oc=5",
-          "title": "Тренер Рахмонова заявил, что первый турнир UFC в Казахстане может пройти 1 мая 2027 года"
-        },
-        {
-          "source": "Спорт-Экспресс",
-          "link": "https://www.sport-express.ru/martial/mma/ufc/news/trener-rahmonova-zayavil-chto-pervyy-turnir-ufc-v-kazahstane-mozhet-proyti-1-maya-2027-goda-2486830/",
-          "title": "Тренер Рахмонова заявил, что первый турнир UFC в Казахстане может пройти 1 мая 2027 года"
-        },
-        {
-          "source": "Sportarena.kz",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZy1Na2Q0SUVURGpfdmpPdlB0cXROeVdWalJ0MGxQSDF2OWZOUkxsZWxOVC1Cb2tkdlhsa2tYalduMUJzZmhuX0dLSmtRTUstbjg1aVJZbXRfTTYwS3B2ZXBacnlNb0ZaRVFXN0ZuY0pJWk9hdEQ5a3RHSEdadUd6NUU0ZzFvNzd0NEtZamZER2hjSnRaRmRwS201enZwSXlvZnIyNTJRTGFseE9TbFlObEFyd3RpRW1VZ0k0VjBLYVJ3UdIBxwFBVV95cUxQRUtPeUo3S3ZRMGtuTFlWdDZZQmxpQzNHVUF2WTdLS3lTdVdZUXlaSEh1cFhhcUtQUmU4czZIZnl1QzBRN2pzRklPdnlXSF9KREUweWJPUF92c3FmRjM5RXMxckpxc2NsOUZJM1NRQ3Q4eHlpN2poODgxWWtqdDBGbzhzZENaUmtuOXRyRE0ydjFzNG5Pc2d2MlZnS0IzbTFCRWFiWHFBcUFiZFVGQkY5d09yOURKQVdWVEtlTjFtMUtjZmlUNmFJ?oc=5",
-          "title": "Иэн Гэрри обратился к Шавкату Рахмонову после анонса турнира UFC в Казахстане"
-        }
-      ],
-      "first_seen": "2026-12-16T09:43:30+00:00"
-    },
-    "4737dd61e2": {
-      "key": "4737dd61e2",
-      "title": "Trail Blazers point guard Damian Lillard undergoing NBA medical evaluation for potential right calf blood clot",
-      "summary": "Trail Blazers point guard Damian Lillard undergoing NBA medical evaluation for potential right calf blood clot 95.3 X95",
-      "lang": "en",
-      "sport": "basketball",
-      "outlets": 13,
-      "growth": 0,
-      "heat": 30.67,
-      "published": "2026-12-16T12:31:20+00:00",
-      "latest": "2026-12-16T14:00:06+00:00",
-      "refs": [
-        {
-          "source": "95.3 X95",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPUjJzWHdiZm93cGgzRXppdExJdUszUXpraVM2VkxxMTNad25xZlBoU3JBWWdQS19PY3VwaFZDMHJfWnAyajR0V056X05JVGpaV3laQTV1R2tldGRWemhBYWphOTBpMnYyUjVrNUhrakd3MmFnN19XSHVwT2RGZHE4TmhXZURsYlJOWDlDTVJyQmVzalZLUzNjSjNHREtGRmZsT2VNeWhyVEFQaFBLZXZoeVY5LWJoOVpjYUxjVjZEdDkzTzZ4NXNqMmk0YjZoVjJ6WjFTQWp6ZjhCOXNZeDZoMQ?oc=5",
-          "title": "Trail Blazers point guard Damian Lillard undergoing NBA medical evaluation for potential right calf blood clot"
-        },
-        {
-          "source": "Yahoo Sports",
-          "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPNm80a2RjdGRJV0x5N2hzV3lsQzZhSG56ZV9SZFdSdWRZZmxPYm05RFN0ZmJHZW5xLVViVW9rOVViaG9oNDg2RkEzYzVRR1NHdjRkWVlSZk5YeXFERGRLUmxncUhoMVRKOGVjRjhYUW5LdzdwZ1o1UHZoTW1aSGJpRm1kbERpY19mUHBrY0NDSlpqazEyYkx2Y000TTZnU0x1bDNFU18yc0w5WnBzdmdpS3VXTm5pRWpCZ1dyLUh1TnByck1QbFV3RWJCYkl1NmZTNElCVkFXMno5Mk1DUERaZkpIZFFlb0lzZDE5SDduVm43VDVmX2k2WEE3VWRObDdqU0JKTGN3?oc=5",
-          "title": "Damian Lillard reportedly 'frustrated' with NBA medical review for a potential new blood clot in his right calf"
-        },
-        {
-          "source": "CBS Sports",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRXBPb0MwN0V1WmMxbXZKbXFRTi1YdVJ3YkRzZlVoWHhZVGFsSXYyWjU5eFgtY2FsdGdsRHpKNFNudTlGV1Q2S2dmdnVNOFB0UXF1X2E3MDBKSy1URFhwbGVQZXhWMUwtLTkwOWlxSmhxMXFxREtqWThTQjJxTDRLMjlFYnJPcDNIN2RBUGFGUmxqTnFjYmhsMWFTUDlpeVE?oc=5",
-          "title": "Blazers star Damian Lillard under NBA medical review for possibility of new blood clot in calf, per report"
-        },
-        {
-          "source": "Inquirer Sports",
-          "link": "https://sports.inquirer.net/711462/nba-blazers-damian-lillard-says-he-doesnt-have-blood-clot",
-          "title": "NBA: Blazers’ Damian Lillard says he doesn’t have blood clot"
-        },
-        {
-          "source": "KGW",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNdVZyMjFVTUZ5alFBMEJIM2Z5eFFEbXdKLTItSzV5cTk4ekNoVnlsbmp0ZUJvNlgtRmFXRjcycTNwSl9ZeWd2MmlFUkxGcnNYWlY5Q1hfdENGSmU3OTAzS044WmI2YzRhV0c1RmQzbE8xTnJ3TVNsUWQwNnVjS3pxNGQ3aF9YM2wzZ1RvQlpCdFlsX2R6dWROVVJETzdGMEROOEZramV2S0xISFVXOHVfbUlpOTlkd0czUzVybUVQa2hDNWxiYzV6dy1FTVJsaE9iZk1nMzMxZWhUODJ3ZWczZmlkVQ?oc=5",
-          "title": "Damian Lillard frustrated as he waits for NBA to clear him to play, says he doesn't have a blood clot"
-        },
-        {
-          "source": "Fox News",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWktvWjhTUWRhTjBBNDFjSGMxUVhseXBNWHB2WFd0R3hUNjhHbndwRllUWWZyQjRZbEx2dHhZRFJFWWkzeXc0R3k2eDM5ZzN2c1JzYzVUMXB0UGx6eW1LQmpmb3ZPdGVzenpQZGRaM3lSMVpjeWRMU0FLRXYwMWZnSEwydHBHTVJ0dGZOSnpWVmZqOG9janVGWXdkRkRmMVBsUnl1aUEzZEtGSUFjckMya0RwZ0lSemJma0QxSXdrUVVnNTQ?oc=5",
-          "title": "NBA panel reviews Damian Lillard's status as possible new blood clots raise concerns: report"
-        },
-        {
-          "source": "ESPN",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUkFjS1ZvdVRFM3JjOVRzUnZpVWN2S05iVGlWQUUzOGw1VFVDYXVBN1NCOEhHcll0dFRvUmpYOHYwUUs4YmpfQ1hyQVNsZkdxX2YwUzVYSVJaNGhhMzN0dVBneGkxT1M1ODlydHQxSVdzWG5qTmZJZUpYc29hb1J0TFZyYW10d2VSdVFHb3RoSEY2RkJUbnJEQ0lEbFc0SzQzOXp5WkVLR1Y?oc=5",
-          "title": "Sources: NBA fitness panel reviewing Damian Lillard over possible new blood clot"
-        },
-        {
-          "source": "BasketballNews.com",
-          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOMENrTldsd08yaTlwdTUyVE4zdG5uNWlhUmxlTV9oamdMQjhNd1VsYWVmQkRhbXVNS3BubG42NUVJbkw0YXpjZDR2U2x2QjRoajB4Z3dDb2RJQjRpaEo3bUtLLXRLQzBMNVFKNDByTXgyblpodjJyVEw4cTlCcGUxM05CQTlBeHhGbl9pejVycUNmcWlUZzBrZXltaG4tc0JQSDAwNDF1d2w2Mzd5VG15Qlc0blFYcXlfb1czNG1CeFB0c2UyV0dXb19qNDhXZDMxQ1FYeXZQUDZ1QlZORmhRMWU1OV9FRy1iTWpMbGVpdkNYQjFYVjNzaw?oc=5",
-          "title": "Damian Lillard Addresses NBA Investigation and Career-Threatening Injury in Frustrated Revelation"
-        }
-      ],
-      "first_seen": "2026-12-16T13:43:16+00:00"
-    },
-    "93dc16e8dc": {
-      "key": "93dc16e8dc",
-      "title": "Alex Eala wins Singles Fan Favorite, WTA 500 Moment awards",
-      "summary": "MANILA, Philippines–Filipino tennis ace Alex Eala was recognized in two categories at the year-end WTA Fan Awards released on Wednesday. Eala won the Singles Fan Favorite award, a fitting recognition of her meteoric rise and growing popularity following a breakthrough 2026 season on the WTA Tour. READ: Alex Eala’s fairytale 2026: From Wimbledon history to",
-      "lang": "en",
-      "sport": "tennis",
-      "outlets": 8,
-      "growth": -2,
-      "heat": 21.84,
-      "published": "2026-12-16T20:55:37+00:00",
-      "latest": "2026-12-17T05:10:08+00:00",
-      "refs": [
-        {
-          "source": "Inquirer Sports",
-          "link": "https://sports.inquirer.net/711554/alex-eala-wins-singles-fan-favorite-wta-500-moment-awards",
-          "title": "Alex Eala wins Singles Fan Favorite, WTA 500 Moment awards"
-        },
-        {
-          "source": "Facebook",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWkZXQWRJSDhydVA5TzRseTFpc0JDV19paE9FaHdOY0hfREhVZlN4TWNyb3lVRXl5QjlMSndSeE1ub3NxOFdmcllnUVg2VmYtdFpoX0VKbm9nWTYtVzE3QWpmR3h3cm10ZGVzTzUzVnEyM0dHbWtkVFpTTkJxbWJQTTBGSGZHZjVwOWlqMXlNYTEtUjR3Zy14dmV1ckRvQ1N2WmxYNVNGUHF5OTdUUnNqTkhCLTMzd3BYLWlHTjdCUTNoNWtOSDhLQ09GN2YxSzMxYlppZEFlSQ?oc=5",
-          "title": "World No. 15 Alex Eala wraps up a milestone 2026 with three new international tennis honors, including the WTA Singles Fan Favorite, WTA Best WTA 500 Moment and Tennis Channel Impact Award. Link to full story in the comments."
-        },
-        {
-          "source": "Inquirer.net",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTUJUOHpJVWtEQVYxYnFCRFphUTVmVlVBNWhCZjJ4cTBYM1hlVmY3MEtGQVhsUnVyUldvbTlrQzhHdlE1QzJjdWFMUXpVYnhRSlk4c0xGdm9ienJWSjJvTlQ4ZkdNR1pNUkgteWdpdmRoOTlId1ZyeFJrdlYzUlVhemZOd3pkdVlfUmNmeXBEYl83czdGSnR2RtIBngFBVV95cUxNcVE5TUlkMDh6QURpNWdZTVZIeFVXQnBSUlB2NS02T210VmFleVZsRUUwSGJVZmRfNnlrZElQYU5xQU96blJQQXg5Mml5ZkEwQUdMOG5TNXJVTHhNVjA2cnB5VVcxR2wycDNnS3pkLVpLRUJ4Wi1mTmRIY3QwNFlkcG9fUXBwUzR3WlNWWXpwQnIzU3dRYlhtdGtPSk1fQQ?oc=5",
-          "title": "Tennis fetes Alex Eala popularity–and NZ event validates honors"
-        },
-        {
-          "source": "Yahoo Sports – Tennis",
-          "link": "https://sports.yahoo.com/tennis/articles/andrea-petkovic-picks-made-bigger-020000231.html",
-          "title": "Andrea Petkovic picks who made the bigger impact in 2026 between Alex Eala and Coco Gauff"
-        },
-        {
-          "source": "Yahoo Sports",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYmdyaVJYblN6YUZyM19xeXBCWjVNMU5vclRob2VUck9nRlByWXBFVDd6aXBZYzJ1U2t5VDNBenZvNVBrV0FGWjVSVDdlTkhMUDZiVFNzVFltUHVIVGRQZzUyMlhqOVZhNlV4TUdpTjd6bE5sMjBlUHNILXAwZEpKb1R0YWN3a1VmR1Z3eHJmb2JqeWM?oc=5",
-          "title": "Andrea Petkovic picks who made the bigger impact in 2026 between Alex Eala and Coco Gauff"
-        },
-        {
-          "source": "Tennis365",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNakNnVlBGZ2VXdjRiYlJTcWk2NjMzMm80ZUNBOVZqNjlRMlhST2hlalJibmEzTDlkNloxQUZ1QjdXR3BwbG1BSjQ4ZC03b0ZHeUJwcFF3Tmc4UTQ2ZVVmbmVFWGE1NXFERDFVNE5DS3l4aHVXZGxfU0t6d25ER3dKbHo3d1FxdHp6R3E2dTdhRTlFOG9yYkVTZEJTbw?oc=5",
-          "title": "Alex Eala hailed for one of the 'most impactful' moments of 2026: 'I've never seen anything like it'"
-        },
-        {
-          "source": "DZRH",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaWNOSjJMOFc0SlI5aDVoOG1rNWRnUDdKc1lkMWtWR2I1YnN4bGZfWVNLSk80cUl2RVM5dDU3dUtiYWhaekZnTVZzdzdpbFNIX2xpcmRiX3J6Q3Z1aUJ4MVZQQTdkXzFTMEdvRG5IcF9wV19PRFFTWmRQU2dfS2lEc2F4TUtZMUhFMmItVXp4M1A4Qnhm?oc=5",
-          "title": "Alex Eala bags 3 international honors from WTA, Tennis Channel"
-        },
-        {
-          "source": "SPORTbible",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbG43dG9nd0hGME16QnlaVG9Lclp3Vk5xQTJzM1ZrWHdGZ0lJVHhUblZwcVJXdXRkYlJURjRIWW9LNTdzVzh2RDh4WUJNcDkzdWhtbWxfRXhrNG50X2g5MkF1SzB0bnpCLXdqRDFkUG8zc0tHSnFYX2UwTEdhNVlCMWxpbW1ROE5NTGNnS0VQRENYMWJ4ZGxNUXhPMjk?oc=5",
-          "title": "Alex Eala tops WTA tennis awards as stunning rise continues"
-        }
-      ],
-      "first_seen": "2026-12-16T13:43:16+00:00"
-    },
-    "de345d89f6": {
-      "key": "de345d89f6",
-      "title": "高尔夫、马术、现代五项等面临2032年布里斯班奥运会出局风险",
-      "summary": "高尔夫、马术、现代五项等面临2032年布里斯班奥运会出局风险 Sohu",
-      "lang": "zh",
-      "sport": "olympic",
-      "outlets": 9,
-      "growth": 0,
-      "heat": 22.48,
-      "published": "2026-12-16T04:19:02+00:00",
-      "latest": "2026-12-16T11:56:29+00:00",
-      "refs": [
-        {
-          "source": "Sohu",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOc2UzVTlFVkZDRzF3N0xmZHFwMnRBVWo3WmtlVjg5ZUg1VUtGS0tBZjc3WWhPN3VFbWpnV0xlWHBVaEdpSzducUFKR2JsS2hhRS1lWFhhSHlMN3B6dkU0OE5EMWVfNV8xTl90X0k4bVJmR2NDejAyX09LZTMyaW9lSVVRMFhXMUFYcnRMXw?oc=5",
-          "title": "高尔夫、马术、现代五项等面临2032年布里斯班奥运会出局风险"
-        },
-        {
-          "source": "新湖南",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE81VnRaRHpmdjhpd0xCUVp3YjNPM0lDUmEtOG53SVdDaWdCdmdHY1h5RzFTQm1lTHVBMlFFdmtudzhldGQzakE1Y083U2s0azVkRWRkc2M4Y2hPUDVBWVNjcjUxTnhpZw?oc=5",
-          "title": "高尔夫、马术、现代五项等面临2032年奥运会出局风险"
-        },
-        {
-          "source": "观海新闻",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xZE1tUEZuVFVZU0pnRGpjTmVVaXg5VzRVU0ZRQ0ZaZWhhTWYwZncxR0lOS2VaQlhYZkpVRUR4SlJXRzIwQm4ySXdkMGlDRGplaUE?oc=5",
-          "title": "高尔夫、马术、现代五项等面临2032年布里斯班奥运会出局风险"
-        },
-        {
-          "source": "凤凰网",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE40QjdCZVRwZ2xybFVMQmJXV05hSmVkX08xVlZyLV9fLVNWaHllQ2U0aEVnSXlxWWVVZnEtSDlYNzJ5TUh5aEJrSmNHUF9fOG8?oc=5",
-          "title": "高尔夫、马术、现代五项等面临2032年奥运会出局风险"
-        },
-        {
-          "source": "中国新闻网 体育",
-          "link": "https://www.chinanews.com.cn/ty/2026/12-16/10749959.shtml",
-          "title": "马术、高尔夫、现代五项等或被逐出奥运会 奥运项目改革未来已来"
-        },
-        {
-          "source": "紫牛新闻",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1KVlJOWFhWUm1iZThETTV1MmhVU1NxYmJXTWZ2UVdyRms4NTRCZ1JzQUc4SHV2MWlFTkZuVXNKam9rdGwxYXFLM191b3JOekpLczFvaDlPcWF0cXdnZURseTRMZUFGZlZMLUE?oc=5",
-          "title": "马术、高尔夫、现代五项等或被逐出奥运会 奥运项目改革未来已来"
-        },
-        {
-          "source": "企鹅体育",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBPUlhIRVRHSllQS09RX3pHNUNsbnB0dDBhMUhEeDdKX3NxMHlWMFREMDJaSkh5UlpBWHhIRDR6MU4xZGdMNlZFVnEzdnF5YjdkdHpjMjdsRmxtSk9KV2Njaw?oc=5",
-          "title": "国际奥委会：布里斯班奥运会已有38个分项 另有18个项目竞争9席"
-        },
-        {
-          "source": "北京日报",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRlpRNGgwWll0OWZIeFFXb2tjaHBGYTNIRzd6bmhkci1pRU1iNV9nS3ZBZXRyRHZiUi1QLUV1blk2cTNKYjdPTFlnejhhdVppWnNOUHp3WlZNMWlDME11bmRFQXY3TlVVTUJqS19reUEybEJEb2VoZ3BSX3p6WTZabFFPc0lKQVBTelI5c3BXQ1QyN1Zzd2NVMG5TOGQ3dHltOUYtaEJJM2JGNGQ5aXc?oc=5",
-          "title": "布里斯班奥运会首批建议纳入分项名单公布 小轮车竞速、高尔夫、现代五项等面临出局风险"
-        }
-      ],
-      "first_seen": "2026-12-16T13:43:16+00:00"
-    },
+      "first_seen": "2026-12-18T07:14:38+00:00"
+    }
+  ],
+  "known": {
     "eb5e9090f3": {
       "key": "eb5e9090f3",
       "title": "2026年全国乒乓球锦标赛（团体和单打）在福州开赛",
@@ -3374,9 +3081,9 @@
       "summary": "Video: Israel Adesanya shares emotional reaction after 5th straight loss at UFC Saudi Arabia, eyes next opponent MMA Fighting",
       "lang": "en",
       "sport": "combat",
-      "outlets": 7,
-      "growth": 0,
-      "heat": 16.36,
+      "outlets": 8,
+      "growth": 1,
+      "heat": 20.0,
       "kun_khmer": false,
       "needs_source": false,
       "published": "2026-12-17T20:00:00+00:00",
@@ -3384,6 +3091,11 @@
         {
           "source": "MMA Fighting",
           "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOSm9aY1lNZFFfNU5fREI4UnlfUDZYSXJRNk91RWQ1dVlCMGphTUZMOHJUTVdqMXV1MnE5aGVmN3h5TnpEWDgwZV8zSnhkTTA1dThOSUJhUV9PeVprSVdhREM0WEZvNkxHWVpwMEYzS1drQzJvWG9lXzl0ZkwzLU13V29IekJrT205WF9EM0hDZ3FQVnRMVFhRM09CVzA4Q19TbWNDRXZaLV9KNzZ2Wjc4WWtVcktTUWxmVHUtdk1Gc3lyQndkS0w5M3BOSzBWR2JoaXFfY2k2OExXM2h5SDZYbGc3Yw?oc=5",
+          "title": "Video: Israel Adesanya shares emotional reaction after 5th straight loss at UFC Saudi Arabia, eyes next opponent"
+        },
+        {
+          "source": "Yahoo Sports",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQjFwd1Z0UnplNm96NG9kNWZsUzFhd2lJUWJyb1NIOXlGVGpSdDVGU1dJSGpadUM3a2lFaFRxUmVQTjAwdXpDRWRaMEFsMVh0NThFUzY0WnhkRTRsMk1LMkZLcFdNbUVPQlNzNTFNWjY4b0VsUmFLdFA0RXlQOTRmZlhrdENpTnJPMnlQVkNYM1lnelFWVnc?oc=5",
           "title": "Video: Israel Adesanya shares emotional reaction after 5th straight loss at UFC Saudi Arabia, eyes next opponent"
         },
         {
@@ -3468,7 +3180,7 @@
       "sport": "combat",
       "outlets": 6,
       "growth": 0,
-      "heat": 15.3,
+      "heat": 15.15,
       "kun_khmer": false,
       "needs_source": false,
       "published": "2026-12-18T02:18:24+00:00",
@@ -4057,9 +3769,9 @@
       "summary": "Ilia Topuria admits he was ‘throwing punches blind’ during UFC White House loss to Justin Gaethje Yahoo Sports",
       "lang": "en",
       "sport": "combat",
-      "outlets": 7,
-      "growth": 0,
-      "heat": 16.15,
+      "outlets": 6,
+      "growth": -1,
+      "heat": 14.0,
       "kun_khmer": false,
       "needs_source": false,
       "published": "2026-12-17T15:03:54+00:00",
@@ -4083,11 +3795,6 @@
           "source": "Sherdog",
           "link": "https://www.sherdog.com/news/news/I-was-throwing-punches-blind-Ilia-Topuria-details-Justin-Gaethje-fight-injuries-204043",
           "title": "'I was throwing punches blind': Ilia Topuria details Justin Gaethje fight injuries"
-        },
-        {
-          "source": "Last Word On Sports",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5uV1Vwak51czB4dW8tVXJsdDZMNENDa0pVMjc4Mkc0eUpwcE9LUUFiSUNNaGhsOWtoMC1pbGJvUnN5SVF5akVpeGdmYUlFX012VTNucmlHS1BHa2tZRlNZR3NDa1hYZjI5TlNrZjBOSHFadnlzWk1vSm1WdXl4QQ?oc=5",
-          "title": "Ilia Topuria Reveals Terrifying UFC Freedom 250 Experience After Fighting Blind and Unable to Breathe"
         },
         {
           "source": "MMA Sucka",
@@ -4142,6 +3849,308 @@
         }
       ],
       "first_seen": "2026-12-18T05:43:01+00:00"
+    },
+    "59e5125717": {
+      "key": "59e5125717",
+      "title": "The all-time record Alexander Zverev would break if he won the 2027 Australian Open",
+      "summary": "Alexander Zverev will hope to replicate his 2026 campaign next year and potentially go even further. The German had, by far, his best season on...",
+      "lang": "en",
+      "sport": "tennis",
+      "outlets": 10,
+      "growth": 0,
+      "heat": 24.32,
+      "published": "2026-12-18T01:00:00+00:00",
+      "latest": "2026-12-18T06:59:10+00:00",
+      "refs": [
+        {
+          "source": "Yahoo Sports – Tennis",
+          "link": "https://sports.yahoo.com/tennis/articles/time-record-alexander-zverev-break-010000409.html",
+          "title": "The all-time record Alexander Zverev would break if he won the 2027 Australian Open"
+        },
+        {
+          "source": "Yahoo Sports",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX29jVUJJck5oNTVtY1psTWpZWTY0TVZ0RGF6N09kNFBwTVF5Y1NrU1lZeVc3S3Z1YWxFU1E4UFVvdGFoM1FNS1dQbUU0cmN1TExZZVRyS1NQQ3JnM0g1am0zQzVocW1WWHdJUVNja3dGU1hxU1F6X1VnOWxDbzNDTTJRUnNjSkJDZXdURzBpYVZWdi11?oc=5",
+          "title": "The all-time record Alexander Zverev would break if he won the 2027 Australian Open"
+        },
+        {
+          "source": "Tennishead",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQc3ZROFRGLTBtNERIOE41ME96Y05fY1JjMUhERnNfTzRzV3FMS1dUVWVINjlfazY1aEFRMmNoTkFzdDR6OWhIZWFTVVg0ZjY0dmFYRmVCTUh3azJ0cVVMQzI2OVZIc1FwWEF0TlU2SWZvRFU4NFJBNTE0enZJTVdxenFWcGE0ZzljQ2VDRkJJOFZxVVdja0RoZjZVc0JURjRETldOcmZNdURZSVZCY2tCeFI5aExjVXM?oc=5",
+          "title": "Andrea Petkovic defends Alexander Zverev from critics after his career-best year in 2026"
+        },
+        {
+          "source": "The Straits Times – Sport",
+          "link": "https://www.straitstimes.com/sport/tennis/marketa-vondrousova-fumes-over-ban-from-australian-open-as-fan",
+          "title": "Marketa Vondrousova fumes over ban from Australian Open as fan"
+        },
+        {
+          "source": "The Guardian Sport",
+          "link": "https://www.theguardian.com/sport/2026/dec/18/marketa-vondrousova-doping-ban-barred-from-attending-australian-open-2027",
+          "title": "Wimbledon champion Marketa Vondrousova barred from Australian Open as a fan"
+        },
+        {
+          "source": "Mathrubhumi English",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObUJkWk1Lb0UtOFNnWkYtd09XX1lIMDlRSGFmdEpwOHVBYmxsZDJKU2NIblB4cllfYWV0WmxKVGEyYkJLY1QydWdhWmlOcEY0aHF6cUxmV1UzTXN4TWh5U2RWZy1oWjVCMDQ5VDZreWJGRXk0VDFBQ29NNGZ5dGdmcFJWQ281M0VkdTN6SjNIOG1yZHFQQzZLa2VDWGprQnVnWkE2SnB5eTNTVUZuUFNHU0QxQy1hQ08xM2JfWTFkOXdoS01yMk9ac2JLTnhWVDjSAdQBQVVfeXFMUFozNVlCUlRTeTY1TUEtQ1ZFVGctTDFnTkFyNFdKeVpvdHZQbzBpZTIxYVdqQU1qVkZFX0IzcDVsRnJ5MjRMYVBCVE9janVpeTZ1SXRpMDdiQU40R3F3Z3R5ZEM4SnhoWWI2Y0pJRG9mNDRfNHNHemlMQVJDaUJGU19oSlo4VzNyUGplYzc3bkloeXZISFAtSjd4OHQ1Z1Q0dm5TYkt3bmhYV1ppQndRZFFvaTl2MW9tVVBtX1h6a3JObWJySFhzbXAyc1loaUNneEJjMS0?oc=5",
+          "title": "No Australian Open 2027 Wildcard for Nick Kyrgios"
+        },
+        {
+          "source": "EssentiallySports",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORGJ2N0ZZV1ZIbkpNLXlPODU5YTJmTTZod2tvYk9uX1FHSW9JZHVWdzZXejdHajBxUVZJdVZfSWJrNzk0OXNHUHc4OGJpb2lXaG9meVVuU2daNXlYNVE4NVdnRTFPWU41TW5fa3N0SnhBSTR2aG9uYUxldmZTc2gtVFVzaXdHdERxdlpOdkpIVVNkNmJfZzN2Z1p2Rk1VOWR2YnpuOGdZU0UwaXBKTEdCNkVZYkpCeThfSFZXTDdPcUJnMEN6c0tFa2htaTlNdw?oc=5",
+          "title": "Nick Kyrgios’ Australian Open Singles Comeback in Doubt After Unusual Wildcard Decision"
+        },
+        {
+          "source": "Malay Mail – Sports",
+          "link": "https://www.malaymail.com/news/sports/2026/12/18/kyrgios-misses-australian-open-singles-wildcard-door-remains-open-for-serena-williams-return/247675",
+          "title": "Kyrgios misses Australian Open singles wildcard, door remains open for Serena Williams return"
+        }
+      ],
+      "first_seen": "2026-12-18T05:43:01+00:00"
+    },
+    "ac3785f4d2": {
+      "key": "ac3785f4d2",
+      "title": "South Africa v England: first men’s cricket Test, day two – live",
+      "summary": "Updates from day two, 8am GMT start in Johannesburg Sign up for The Spin | Share your thoughts with Tanya Good morning! Well isn’t this Test series coming up lovely – a pinch-yourself patient 173-run opening partnership between Duckett and Gay, a wayward South African attack, an impressive, measured debut fifty from Asa Tribe – then screech! handbreak turn – Nortje pawing the earth, chasing the sc",
+      "lang": "en",
+      "sport": "cricket",
+      "outlets": 10,
+      "growth": 0,
+      "heat": 23.77,
+      "published": "2026-12-18T06:45:02+00:00",
+      "latest": "2026-12-18T06:45:02+00:00",
+      "refs": [
+        {
+          "source": "The Guardian Sport",
+          "link": "https://www.theguardian.com/sport/live/2026/dec/18/south-africa-v-england-first-cricket-test-day-two-live-score-updates",
+          "title": "South Africa v England: first men’s cricket Test, day two – live"
+        },
+        {
+          "source": "Sky Sports",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQU0RMS0lnWkgwaDdYZHZVbWVaVGpJc2ZhUlF4ekhkNkpacTRacmtTYXFrRWJ4cE5JaW1XX1RwQ1BEY1ZFaWFGbjBlVE5MMFZZSkJnazJsY2lCdWNhekdCOHFYeWd5M1E5eGVrYjgzbm1zdXMxUG1aVXBkaW5TVFJjRWtacnhhR0JLTjFQUjVWR3ZKMXJyM0hLMWc0Q0VmMEQtaVdUcA?oc=5",
+          "title": "South Africa vs England first Test - Day one highlights"
+        },
+        {
+          "source": "The Guardian",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdzVNc203eTdlQjJUNy1jSEJ6OW5VMmE2VUZpcDF3aDRYR3V5Ny1wLVprOVpvSHBQNWg5cTZTTllIcTJiZTZUYm1GVDZEUV8wYUYzUko3N3FVVUdHY3dRMktMLVpjcVM2OXQ1Y2s1YXNHRHJON2ZmdWFIc3FnWmY4UDdxa09OZzlWU3lsOUljN0NfTFdFYloyRnRkdjQ0NU9PV21SNGU1VnduSFJGUEVYMnBXLXpQSmxlZUFaeGo5RQ?oc=5",
+          "title": "Asa Tribe ‘enjoying every minute’ of remarkable England debut in South Africa"
+        },
+        {
+          "source": "Yahoo",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNENUTWFzU18tYkJOZHlQaG1namxQaTVwdUJuMGhYSGhwVjFvWnNoUTBOV3lDcHA0MGh1YThOdGYwVlVONE1SWVN0T0RlR1dHUWNodm9MamtsNFF2QW43M2xCcHB2RVF6UVd6M0sxTFBnWlJWdktCbjFKSVRDQVFCelNEYmZHS29f?oc=5",
+          "title": "'Bayern isn't like clubs in England!' - Vincent Kompany defends lucrative Africa trip before Bremen clash"
+        },
+        {
+          "source": "Yahoo Sports",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQLWg1NDJ2ZWdwZnJGd1BfbU5TazUzSnYtd1hScjlCNVVKMWVNZjdNZWhsQV9pdVdJZG9qbnlQbkQxM05GaXBZc0tULTRzQXJ4OGNzUWV3b0plUXVKd181blZnc0Nwa0VuRndPZFpDa3VZbEtybG80WnNIOVB6S3VVZ2NhZ29sLUsyc1lYQg?oc=5",
+          "title": "Did CSA block Marco Jansen's PSL move? Report says South Africa all-rounder never requested an NOC"
+        },
+        {
+          "source": "The Independent – Sport",
+          "link": "https://www.independent.co.uk/sport/cricket/england-south-africa-jamie-smith-tribe-b3104822.html",
+          "title": "Asa Tribe all smiles after battling for debut fifty against South Africa"
+        },
+        {
+          "source": "The New York Times",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdGZ5WTR3R2hvU2lFUWJPaWtrSUxDMko3aldEQ0dHWnpjR0N1eUNMVTJnOVQ2WVV6a0lETUpjTWoyQnpzelZRUE0zZWF2cW9rZTZEV19aQ2M5UjdWZ3JBWklmSW9RaHVtRnIzY1RJNzBDUnVoMHVwV0lHV2RkSExWRUdKSE5uQTJmZHFHX1JHZjZ3RkhOTm8wSWo0Q0V5ejF6RG5STGdR?oc=5",
+          "title": "The Cricket Briefing: England sprint out the blocks, but Anrich Nortje and South Africa haul them in"
+        },
+        {
+          "source": "BBC Sport – Cricket",
+          "link": "https://www.bbc.co.uk/sport/cricket/articles/c980y7n38qro?at_medium=RSS&at_campaign=rss",
+          "title": "Which England player has had the most Test team-mates?"
+        }
+      ],
+      "first_seen": "2026-12-18T07:14:38+00:00"
+    },
+    "0feb75a386": {
+      "key": "0feb75a386",
+      "title": "Расписание чемпионата России по фигурному катанию на 18 декабря",
+      "summary": "Во второй день турнира выступят женщины и мужчины.",
+      "lang": "ru",
+      "sport": "olympic",
+      "outlets": 6,
+      "growth": 0,
+      "heat": 17.18,
+      "published": "2026-12-18T07:00:00+00:00",
+      "latest": "2026-12-18T07:00:00+00:00",
+      "refs": [
+        {
+          "source": "Спорт-Экспресс",
+          "link": "https://www.sport-express.ru/figure-skating/chempionat-rossii/news/chempionat-rossii-po-figurnomu-kataniyu-2027-raspisanie-sorevnovaniy-na-18-dekabrya-2026-goda-2487339/",
+          "title": "Расписание чемпионата России по фигурному катанию на 18 декабря"
+        },
+        {
+          "source": "sport-express.net",
+          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQZU1pZ0RuVHpyd0V6SHhQTExIMUFqU2RIYTJpRmxNT0MwQXpuX09HQmZPZFI4VFpneDM1WW44WG1zSE1ncWdFVVBsVXU5QjNuZkZjbHVvSzZRTTNhcVRwaGFLWnRPWHFRT2pWajFuU0tONVAxN0dYUUxwREVtTV9jbWFtc25PZVBqNlZVSkU1VTNOWHBxOGFUNGhSaU9XZmEwWHJLRzJCckJQdmxMWDFWMHo2c3JPeWpoeDFmY1JFZXNscjdyX253alU2WVgwSU10aHV2YkNmQ2V4WG5aOVFBb3ZFc21FbzFLTlhRV2RwaTctdFNfUzZwVnpvYkprVjA?oc=5",
+          "title": "Расписание чемпионата России по фигурному катанию на 18 декабря"
+        },
+        {
+          "source": "Советский спорт",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWWpTa1QxVjBnZWVCM3VRbE1UQUE0YU50RjU1eFA0dnhGUTRqX3ozS1ZSTHZhdk5qVEJrTHFGcVVzMHcxUldRbFMtZWFSZXl6a0s0R1VZT1NvUU5ra0RMVXlCQUdjeTZMR3ZuNWhyV3M2NTQtaVlMb2psUlBKTXRwdlJ6WmpiUDI3MnBlYnc0Skc4emR0ekxkcV9Lc2JEdkZtNXltVmdTUFk5Q0Z3NE4tZ3NWb01GUnc?oc=5",
+          "title": "Чемпионат России по фигурному катанию – 2027, расписание соревнований 18 декабря"
+        },
+        {
+          "source": "Championat",
+          "link": "https://www.championat.com/basketball/news-6745018-raspisanie-matchej-basketbolnoj-evroligi-2026-2027-na-18-dekabrya.html",
+          "title": "Евролига: расписание матчей на 18 декабря"
+        },
+        {
+          "source": "Газета Настроение",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTzBkSzFHS1MwaEx1Q2JDMUk3MnBNYnBEMFZteU9IbmF6R29TRE9FX1MyNEVtNE1YaWNENDhNYUhDNzNMNFhRQ2Rfb3c1VTVpdl9LZ0taQ3ZhekhQbUNna0d1Y040cXNfNU4wQ09qZXRhZXQ4YmprNmpsZldWWWEtdFFGX0ZFaU94WnBjb3o5VTZPNTVDREVXUVNZTElPODBZcHVfaA?oc=5",
+          "title": "В Челябинске стартует чемпионат России по фигурному катанию на коньках"
+        },
+        {
+          "source": "Sport24.ru",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbVRjbnVZdHJiZjFRNDRHOE9ubUNQQ1JyX3J1bEphUXRWRlJNeWNiMVk2Q2FHNFBnSDh2c2FJeEtaRHo3R3BaeVBydU9NblNUalBRMElBQy1aaTY1QjhzRnl2R0pZNUktcDFLaFBTRUp6Z3U5ZnNiN0NXUFhFbmxVU01HT2p4bU9HYVdBVXhHaGdoZXRNZXc2UVpTWklaREEtNnRtS0xFWDlHWGc0djh6WnkzZjMxd9IBuwFBVV95cUxOdU1iN2NoYVNITXNwZlZMWHZfUEROcWtPa1lhMVRtSV9oLTZwVzV4UXlscENhb3NZZkJHUC1JVDkzMjFaODBnQjhZVEFqbHNhVG11SWZpWDNodHdVTlo0SXUwWUxORXhYZEFCVFh3T3pVdXAxVjY5RVkwd2Nqa3NweUhYb1BoYkdTeUIwVDVYMV9SOTJFRUFVdTE5aVZtMTBrX0FuT1pId2xQcGRLWkhub3pUMUttaXpNSEk0?oc=5",
+          "title": "Чемпионат России по фигурному катанию 2027: расписание на 18 декабря"
+        }
+      ],
+      "first_seen": "2026-12-18T07:14:38+00:00"
+    },
+    "7083f7e69a": {
+      "key": "7083f7e69a",
+      "title": "«Локомотив-Кубань» обыграл «Зенит» и одержал 11-ю победу подряд",
+      "summary": "«Локомотив-Кубань» на выезде одержал победу над «Зенитом» в матче регулярного чемпионата Единой лиги ВТБ — 90:72.",
+      "lang": "ru",
+      "sport": null,
+      "outlets": 7,
+      "growth": 0,
+      "heat": 14.88,
+      "published": "2026-12-17T18:15:01+00:00",
+      "latest": "2026-12-17T19:33:14+00:00",
+      "refs": [
+        {
+          "source": "Спорт-Экспресс",
+          "link": "https://www.sport-express.ru/basketball/vtb-league/news/zenit-lokomotiv-kuban-rezultat-matcha-regulyarnogo-chempionata-edinoy-ligi-vtb-17-dekabrya-2026-2487400/",
+          "title": "«Локомотив-Кубань» обыграл «Зенит» и одержал 11-ю победу подряд"
+        },
+        {
+          "source": "sport-express.net",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPM1dmbTJjUzFEeWlsRF9ZVm1zbHpnZERrVTdoTFBfOFo3N2lGQ0l4NDcyRS1nbTlkOTRVS0FVblJIY2ltblRxOUZqN1hGdjNlU0RMc1lRMUJiT3l6bXdxSXlERHNXWWJvSHlqR0F2b09Za3F3VXM0d2FCNGpBSktvVVh2SW1COHNwLXpGaE1DRWhrSGx0eTZBc1pKbHhHR2ZXMTk2b1ZOcHdVNEFRRlRyVFpfaGxNSlpxenl5LS15dlFGYUtveHNySVdEMEx1dmY5VlJQQkhlb0dMUHdTWlA0SnJHazlxa2VSdXVXZFVKeVJORG8?oc=5",
+          "title": "«Локомотив-Кубань» обыграл «Зенит» и одержал 11-ю победу подряд"
+        },
+        {
+          "source": "Sport24.ru",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSXlwYkRaWlY1M0ZwLXB1V3BoSnNqZEg3SHdnQ0Y3cTNOOGh1YjNLdnJIMjBtWXNELUdpb28xT1BJeDRJTVFjTlpRb0xtWU9Xd191OWVSWEhkTHkyaHBEMHZHYmdXQ2VQTGlBbndYVGpZZU5ITDZfekZXSk1ka0R3LTZJdTZCTVVRSW51eTgzV2w3MXJsUG1CeFh4dlN4d29qSEkzVnJ1T1pTZ0d6dDBvbG43dVpYVERKNE01d1Y3bXBodFBNQzdrcdIBzgFBVV95cUxNXzI1dE54SGxHaEVOYnZxTlY4U2lYbHRjYnpsV1V5cEJHWkdmaG1YY1o3eHJxeExmVUc3QmFqVnpuY3JoTVNvOXgweEpuRHU3Z25yZVVVNEF3U01GXzVKaXh0aXNad0VwTjVaNjNvZFN6MkJSZ3VEMWZnMVNrUzdPUHJIeWZBVWZxRF9paGpMdWNZSVRTVkZjWjRETjJ6TW54Rk1OdjFjTmpIQWNteVdibTRzNXBrel8wcm1faUgwT2oxNXlJbUk0T1NJOHVFZw?oc=5",
+          "title": "«Локомотив-Кубань» уверенно обыграл «Зенит», одержав 11-ю победу подряд в Единой лиге ВТБ"
+        },
+        {
+          "source": "https://www.championat.ru/",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVC1OeUVJNUhqNkhMdU1lSHJreGIybnhtcEVUWlJJQnNRcnNDM3BsMHNCcnNUNWxpYlBEMWxTRWRqU2JvVzlvUDFYdmJTaHh0VE9ycWdobjFNV2p1V2pPTmQ3VktKR3lzV3VsMzdBN21Pa0g3WUNRWEdPQjdOdUoyODJ2UjNrRXhpVmE5VmthY21oRGlMM3o5aUF0eEwzWExHWTN6cWdRYkNXVXMzdWI4eUNKd0ZTWl9pWVlaZlItcllsVHRYT1duSmpLVzNXZl9qZXVFdkVEUlA1ZmJtTFVrMjlB?oc=5",
+          "title": "«Локомотив» с разницей в 18 очков обыграл «Зенит» и одержал 11-ю победу кряду в ЕЛ"
+        },
+        {
+          "source": "Sportbox",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOS3IwU2tPTE9pSElUdXhqbTJBdU9FUE9fRmJjakp1aXZlZVhWM0hESHhXdlpDMDVXNWl1bWZnYWJoaDdBZzhNWjBfU19Zc1hkWFF3MTI3VndiWlJ6NzJKU3BRXzdzODU5TDBpVUdka19qbnJSTjk0aDA2Y0M3ZTR0MDVUajBvNkhqOTVKMjVwSEFLVmRUdjE4Q0c3ZEdMUG9rOFZPNUI4VkltMkhqVm1aazVxWHBTQTF5QXhMdnZybGJqTGU2ZUhFdzZKaGluSnI5dTFTbE15LXZDQ2ZMTENNUGoxd0J2ZmsyMW11RQ?oc=5",
+          "title": "Аллей-уп Мартюка (видео). Зенит - Локомотив-Кубань. Единая лига ВТБ. Баскетбол"
+        },
+        {
+          "source": "LiveResult",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZUhqWS1fTmpsc3pMcXNyVGRPV2w3WUhaQjRZZm1zNXpWQlAydGJlRUQtWHpvVlRBTHNfTFBhTFN6S0FscXpnOGNZVjVMRG1UaXNhSElyMTJicjB5S2o1YUxwY2NKZ2hnMTdEOFlnQksyS0NTck9JT0lRM21TNkpJY1ctVXd2UEVQRXgza2ZXY2FmMWtPa1N5Y2ctS2RYUGxXeXZvcUl3?oc=5",
+          "title": "«Локомотив-Кубань» разобрался с «Зенитом» в Единой лиге ВТБ"
+        },
+        {
+          "source": "Матч ТВ",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbHQ4eE52Q3ZvbTNPanZkbm5UR1hEei1DSGJCbk9CSHhPbGhOMVdTM0F0S2cwMTN4ZlJFYU1ZRXhTRmdwUVZiQ0xQSHhCNFlDcFhKNkhLdXl6SV9EMkhXaS1XVUMwVmNtVW5sd0pUaTVmQlRUSWloU0lRZUs1S2JrT1NPTkR6VHNQbHI3LTlGRmJQeGpYRFc5SUVCaF95SjZRR3VFZE1ZNGFyX0xEQUhmUWhsSEhSZw?oc=5",
+          "title": "«Локомотив‑Кубань» в гостях победил «Зенит» в матче Единой лиги ВТБ"
+        }
+      ],
+      "first_seen": "2026-12-18T07:14:38+00:00"
+    },
+    "d4fa37f6f0": {
+      "key": "d4fa37f6f0",
+      "title": "Khamzat Chimaev Rejects Backup Fighter Role for Sean Strickland vs. Nassourdine Imavov at UFC 337",
+      "summary": "Khamzat Chimaev Rejects Backup Fighter Role for Sean Strickland vs. Nassourdine Imavov at UFC 337 Last Word On Sports",
+      "lang": "en",
+      "sport": "combat",
+      "outlets": 8,
+      "growth": 0,
+      "heat": 20.17,
+      "kun_khmer": false,
+      "needs_source": false,
+      "published": "2026-12-18T06:27:35+00:00",
+      "refs": [
+        {
+          "source": "Last Word On Sports",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdTByeFU3UkI4b0V2WDJFSDM0Rkdlb0VCdUU0TExuSUhWTkNvYlQxQXNsOG5UQ1Y2ZDRCY3lZdEZtN3BhNzZ2TmhPajRrOWtFbzZtdWF2dTZ3VjBlcE5SZHZySEQ3NlZqal9TYVo4cWU1X0h2TUhYN0kwUUNXb1dQcQ?oc=5",
+          "title": "Khamzat Chimaev Rejects Backup Fighter Role for Sean Strickland vs. Nassourdine Imavov at UFC 337"
+        },
+        {
+          "source": "Yahoo Sports – MMA",
+          "link": "https://sports.yahoo.com/mma/articles/khamzat-chimaev-rejects-backup-fighter-062709387.html",
+          "title": "Khamzat Chimaev Rejects Backup Fighter Role for Sean Strickland vs. Nassourdine Imavov at UFC 337"
+        },
+        {
+          "source": "MMA Sucka",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcVpYN0J3blNIbWNBY2QxWFdZQVpZM0ZQUHFmLUx0cEdaM0JmRFdXRXNPU2MwWlhveUlKeFhNS1p2QWdvZmdMSUtsVDFFUV9FS0JrdHMyTzJ3SUJic2NsWWRKcFVsQXBNTVBNM281bmVDeEVZOW1hZ2JnZkpDMUJUNGxTLTl4UjdTNURLX1ktUkxwV1M5bmtnMVo3bWc2QlQy?oc=5",
+          "title": "UFC vet previews Sean Strickland vs. Nassourdine Imavov bout"
+        },
+        {
+          "source": "MMA Fighting",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUGtVOFR5Q2dGalZkeUlaZlVmLV83Q2dDY0l1Z3A5V3ZHcVY0bXFfaGstWjJNOXRYZzNzemNmVnZ1NXdzOHZWeXpfSkRPNHdBeUVybUJIRWhOTW1kc1BJMmdRdkp1RkM3VzRjYTMtZmozRWlFUjBEMmZ3NTAzTHJsNFNSOHFINkNuaWhlVGk5QUM4Q3F1NXRpRTZjcEtScmdWNjBhWEwzQkk1TTVrNmJ1Z3IzTGoxUXlmMzdOQ3RKaE94UmpMZWVONFVwZFRTZw?oc=5",
+          "title": "Khamzat Chimaev not interested in UFC 337 backup role for Strickland vs. Imavov 2: ‘That’s my belt’"
+        },
+        {
+          "source": "MMA Fighting – latest",
+          "link": "https://www.mmafighting.com/ufc/526867/khamzat-chimaev-not-interested-in-ufc-337-backup-role-for-strickland-vs-imavov-2-thats-my-belt",
+          "title": "Khamzat Chimaev not interested in UFC 337 backup role for Strickland vs. Imavov 2: ‘That’s my belt’"
+        },
+        {
+          "source": "Bloody Elbow",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOd2xMSW9mMG1UUnYtNGxidWk2dmY2TVktbUg3SzdIRldJbS1OMGcyUjRUOHZwblFmOUZoRmh5cFlhb3dJcmYyNnJibmpnR1lTcERiVEZhU2xHczBEWmtST003QXdDT2FHMU0wWW1ZRlpiOE1ndVVTZnRPZjVNelpCWEZtMFEwN1FUZ0F6RVhYclpSTDF3ejI0enpKZm5PSnM5MVdGNmpQd1RqWU9LaVRCS3dQSmxDNkxqN1NHb0F5QWF1QQ?oc=5",
+          "title": "Khamzat Chimaev confirms he WON’T attend Sean Strickland vs Nassourdine Imavov at UFC 337"
+        },
+        {
+          "source": "Sherdog",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWWpZcjJPbXVTSXQ3UV9oUDM2Y3lScVY4cjNNbjFKSDE1d2JTYkNDRW5VeDZFZFZXNm9sOC1TY2dUTlNIZ216cXA3X3p5eGJNNU5CemZCLW1ZbmpLVzQ5aklzd2RhOUR1ZWl2TXBlTkUzeUpHOTFNNlRVLVN4OGdsSkNJVWl4NWtYQ1FNcmRINWY4R3BBRWF2MjJPU1gwSm9DbkY5MlpMOFVVX0HSAbABQVVfeXFMTlZoWFhvUmpQeGtpRWNadzU1SVZkaVVkQVhZUEltNDJjczEyRHdQRmN4NWV3YzhLV2VxeW9RZ3Jwak5IUkhCU3ZCLXJIM2dVcG05RHlSbEI4N2dYaVJXN2NfZmc5ZTVoTXREaUVYUXVoM0M2UlY1anhWNVJqYmFqaGVkcnlJZVF0Y3ZUS1BGREl5OHc1aXVWajFfeG8yMTJIVEJGODFmdDBZME5EUWY4Vnk?oc=5",
+          "title": "Khamzat Chimaev on Bo Nickal before Pyfer bout: ‘He’s not on my level’"
+        },
+        {
+          "source": "CBS Sports",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVkFyTzFmSTZoV3RNWm93dFd5YVlFUi1YbkU0RGJiMHN3Nkp2Q3BjSjFXem1VblA4MUNNZ3RuWWItcmVXVnRaVU1KZXROQll6TUFKV25Nbkc2WHBaNjljRXJKbHJJRjdFVGxOYVBqeDRySUdzR04xTEpoSzVoMkg5alVXUy0tNmtoOE4zUVN2dUZYOEZwMTRWVU1ybUk3dmZ0MEZhQ0RvQ2VwN1oyUEJVTkw0MHE4c3ZGYy1CUnBXRQ?oc=5",
+          "title": "UFC event schedule 2027: Joshua Van vs. Manel Kape, Sean Strickland vs. Nassourdine Imavov set to begin year"
+        }
+      ],
+      "first_seen": "2026-12-18T07:14:38+00:00"
+    },
+    "7a8f4958a4": {
+      "key": "7a8f4958a4",
+      "title": "Dana White is 'anti everything Josh Hokit does except for the way he fights'",
+      "summary": "Dana White is 'anti everything Josh Hokit does except for the way he fights' Yahoo Sports",
+      "lang": "en",
+      "sport": "combat",
+      "outlets": 5,
+      "growth": 0,
+      "heat": 13.3,
+      "kun_khmer": false,
+      "needs_source": false,
+      "published": "2026-12-18T06:48:00+00:00",
+      "refs": [
+        {
+          "source": "Yahoo Sports",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOFYxRkhLekY0NzBwT1hSSUphemgxbUJhRVFBcjZRMWNzb1FqNk1lSTVzYTF2OGs1NXZXdEhVRF9oUUhvLV9jTVdEZHkyYmdGbDM1S04tNkJoMHhubUc4Mm1LdGcxWkpTdmlPY3F0Rk1Lak9zYzlfcVVyRDZWY1ZqX3pDSVg1c25iUXRvNw?oc=5",
+          "title": "Dana White is 'anti everything Josh Hokit does except for the way he fights'"
+        },
+        {
+          "source": "MMA Fighting",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVmUwRkh2MGlsX0RiUkNkX0RmNnBIcFBURlN1QXMyYlladmRuUmJWUm42dzNfOE15bi1seHhSX01lWVdhdU16ZGdjMl9Caktlci0zMGRvZnhYZWh2R09Nc0ZPc2toZVFSb1J0bXRheFYyYndIRUlvbHJkQXJ4VzRXUGgxU1lhVGxIcUZ2RWlUU1dpZEpwaVZjVU02QzQwcmU4QU5JcVZmWUh6X1c2Y2dVcFZNcw?oc=5",
+          "title": "Dana White: ‘I’m anti-everything’ Josh Hokit does ‘except for the way he fights’"
+        },
+        {
+          "source": "MMA Fighting – latest",
+          "link": "https://www.mmafighting.com/ufc/526753/dana-white-im-anti-everything-josh-hokit-does-except-for-the-way-he-fights",
+          "title": "Dana White: ‘I’m anti-everything’ Josh Hokit does ‘except for the way he fights’"
+        },
+        {
+          "source": "Yahoo Sports – MMA",
+          "link": "https://sports.yahoo.com/mma/articles/dana-white-praises-josh-hokit-025749379.html",
+          "title": "Dana White Praises Josh Hokit the Fighter, But Not the Person"
+        },
+        {
+          "source": "Sherdog",
+          "link": "https://www.sherdog.com/news/news/Bo-Nickal-credits-Josh-Hokits-fearless-mindset-for-UFC-success-204041",
+          "title": "Bo Nickal credits Josh Hokit's ‘fearless’ mindset for UFC success"
+        }
+      ],
+      "first_seen": "2026-12-18T07:14:38+00:00"
     }
   },
   "sent": [
@@ -4415,18 +4424,33 @@
   "tg_offset": 360028013,
   "combat": [
     {
-      "key": "551bb5fb9a",
-      "title": "Khamzat Chimaev not interested in UFC 337 backup role for Strickland vs. Imavov 2: ‘That’s my belt’",
-      "summary": "Khamzat Chimaev not interested in UFC 337 backup role for Strickland vs. Imavov 2: ‘That’s my belt’ MMA Fighting",
+      "key": "d4fa37f6f0",
+      "title": "Khamzat Chimaev Rejects Backup Fighter Role for Sean Strickland vs. Nassourdine Imavov at UFC 337",
+      "summary": "Khamzat Chimaev Rejects Backup Fighter Role for Sean Strickland vs. Nassourdine Imavov at UFC 337 Last Word On Sports",
       "lang": "en",
       "sport": "combat",
-      "outlets": 7,
+      "outlets": 8,
       "growth": 0,
-      "heat": 16.46,
+      "heat": 20.17,
       "kun_khmer": false,
       "needs_source": false,
-      "published": "2026-12-17T21:00:00+00:00",
+      "published": "2026-12-18T06:27:35+00:00",
       "refs": [
+        {
+          "source": "Last Word On Sports",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdTByeFU3UkI4b0V2WDJFSDM0Rkdlb0VCdUU0TExuSUhWTkNvYlQxQXNsOG5UQ1Y2ZDRCY3lZdEZtN3BhNzZ2TmhPajRrOWtFbzZtdWF2dTZ3VjBlcE5SZHZySEQ3NlZqal9TYVo4cWU1X0h2TUhYN0kwUUNXb1dQcQ?oc=5",
+          "title": "Khamzat Chimaev Rejects Backup Fighter Role for Sean Strickland vs. Nassourdine Imavov at UFC 337"
+        },
+        {
+          "source": "Yahoo Sports – MMA",
+          "link": "https://sports.yahoo.com/mma/articles/khamzat-chimaev-rejects-backup-fighter-062709387.html",
+          "title": "Khamzat Chimaev Rejects Backup Fighter Role for Sean Strickland vs. Nassourdine Imavov at UFC 337"
+        },
+        {
+          "source": "MMA Sucka",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcVpYN0J3blNIbWNBY2QxWFdZQVpZM0ZQUHFmLUx0cEdaM0JmRFdXRXNPU2MwWlhveUlKeFhNS1p2QWdvZmdMSUtsVDFFUV9FS0JrdHMyTzJ3SUJic2NsWWRKcFVsQXBNTVBNM281bmVDeEVZOW1hZ2JnZkpDMUJUNGxTLTl4UjdTNURLX1ktUkxwV1M5bmtnMVo3bWc2QlQy?oc=5",
+          "title": "UFC vet previews Sean Strickland vs. Nassourdine Imavov bout"
+        },
         {
           "source": "MMA Fighting",
           "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUGtVOFR5Q2dGalZkeUlaZlVmLV83Q2dDY0l1Z3A5V3ZHcVY0bXFfaGstWjJNOXRYZzNzemNmVnZ1NXdzOHZWeXpfSkRPNHdBeUVybUJIRWhOTW1kc1BJMmdRdkp1RkM3VzRjYTMtZmozRWlFUjBEMmZ3NTAzTHJsNFNSOHFINkNuaWhlVGk5QUM4Q3F1NXRpRTZjcEtScmdWNjBhWEwzQkk1TTVrNmJ1Z3IzTGoxUXlmMzdOQ3RKaE94UmpMZWVONFVwZFRTZw?oc=5",
@@ -4438,9 +4462,9 @@
           "title": "Khamzat Chimaev not interested in UFC 337 backup role for Strickland vs. Imavov 2: ‘That’s my belt’"
         },
         {
-          "source": "Yahoo Sports – MMA",
-          "link": "https://sports.yahoo.com/mma/articles/khamzat-chimaev-not-interested-ufc-210000872.html",
-          "title": "Khamzat Chimaev not interested in UFC 337 backup role for Strickland vs. Imavov 2: ‘That’s my belt’"
+          "source": "Bloody Elbow",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOd2xMSW9mMG1UUnYtNGxidWk2dmY2TVktbUg3SzdIRldJbS1OMGcyUjRUOHZwblFmOUZoRmh5cFlhb3dJcmYyNnJibmpnR1lTcERiVEZhU2xHczBEWmtST003QXdDT2FHMU0wWW1ZRlpiOE1ndVVTZnRPZjVNelpCWEZtMFEwN1FUZ0F6RVhYclpSTDF3ejI0enpKZm5PSnM5MVdGNmpQd1RqWU9LaVRCS3dQSmxDNkxqN1NHb0F5QWF1QQ?oc=5",
+          "title": "Khamzat Chimaev confirms he WON’T attend Sean Strickland vs Nassourdine Imavov at UFC 337"
         },
         {
           "source": "Sherdog",
@@ -4448,22 +4472,12 @@
           "title": "Khamzat Chimaev on Bo Nickal before Pyfer bout: ‘He’s not on my level’"
         },
         {
-          "source": "MMA Sucka",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcVpYN0J3blNIbWNBY2QxWFdZQVpZM0ZQUHFmLUx0cEdaM0JmRFdXRXNPU2MwWlhveUlKeFhNS1p2QWdvZmdMSUtsVDFFUV9FS0JrdHMyTzJ3SUJic2NsWWRKcFVsQXBNTVBNM281bmVDeEVZOW1hZ2JnZkpDMUJUNGxTLTl4UjdTNURLX1ktUkxwV1M5bmtnMVo3bWc2QlQy?oc=5",
-          "title": "Kenny Florian Shares his Pick for Sean Strickland vs. Nassourdine Imavov Fight at UFC 337"
-        },
-        {
-          "source": "Bloody Elbow",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOd2xMSW9mMG1UUnYtNGxidWk2dmY2TVktbUg3SzdIRldJbS1OMGcyUjRUOHZwblFmOUZoRmh5cFlhb3dJcmYyNnJibmpnR1lTcERiVEZhU2xHczBEWmtST003QXdDT2FHMU0wWW1ZRlpiOE1ndVVTZnRPZjVNelpCWEZtMFEwN1FUZ0F6RVhYclpSTDF3ejI0enpKZm5PSnM5MVdGNmpQd1RqWU9LaVRCS3dQSmxDNkxqN1NHb0F5QWF1QQ?oc=5",
-          "title": "Khamzat Chimaev confirms he WON’T attend Sean Strickland vs Nassourdine Imavov at UFC 337"
-        },
-        {
           "source": "CBS Sports",
           "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVkFyTzFmSTZoV3RNWm93dFd5YVlFUi1YbkU0RGJiMHN3Nkp2Q3BjSjFXem1VblA4MUNNZ3RuWWItcmVXVnRaVU1KZXROQll6TUFKV25Nbkc2WHBaNjljRXJKbHJJRjdFVGxOYVBqeDRySUdzR04xTEpoSzVoMkg5alVXUy0tNmtoOE4zUVN2dUZYOEZwMTRWVU1ybUk3dmZ0MEZhQ0RvQ2VwN1oyUEJVTkw0MHE4c3ZGYy1CUnBXRQ?oc=5",
           "title": "UFC event schedule 2027: Joshua Van vs. Manel Kape, Sean Strickland vs. Nassourdine Imavov set to begin year"
         }
       ],
-      "first_seen": "2026-12-18T05:43:01+00:00"
+      "first_seen": "2026-12-18T07:14:38+00:00"
     },
     {
       "key": "bf87e0ed47",
@@ -4471,9 +4485,9 @@
       "summary": "Video: Israel Adesanya shares emotional reaction after 5th straight loss at UFC Saudi Arabia, eyes next opponent MMA Fighting",
       "lang": "en",
       "sport": "combat",
-      "outlets": 7,
-      "growth": 0,
-      "heat": 16.36,
+      "outlets": 8,
+      "growth": 1,
+      "heat": 20.0,
       "kun_khmer": false,
       "needs_source": false,
       "published": "2026-12-17T20:00:00+00:00",
@@ -4481,6 +4495,11 @@
         {
           "source": "MMA Fighting",
           "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOSm9aY1lNZFFfNU5fREI4UnlfUDZYSXJRNk91RWQ1dVlCMGphTUZMOHJUTVdqMXV1MnE5aGVmN3h5TnpEWDgwZV8zSnhkTTA1dThOSUJhUV9PeVprSVdhREM0WEZvNkxHWVpwMEYzS1drQzJvWG9lXzl0ZkwzLU13V29IekJrT205WF9EM0hDZ3FQVnRMVFhRM09CVzA4Q19TbWNDRXZaLV9KNzZ2Wjc4WWtVcktTUWxmVHUtdk1Gc3lyQndkS0w5M3BOSzBWR2JoaXFfY2k2OExXM2h5SDZYbGc3Yw?oc=5",
+          "title": "Video: Israel Adesanya shares emotional reaction after 5th straight loss at UFC Saudi Arabia, eyes next opponent"
+        },
+        {
+          "source": "Yahoo Sports",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQjFwd1Z0UnplNm96NG9kNWZsUzFhd2lJUWJyb1NIOXlGVGpSdDVGU1dJSGpadUM3a2lFaFRxUmVQTjAwdXpDRWRaMEFsMVh0NThFUzY0WnhkRTRsMk1LMkZLcFdNbUVPQlNzNTFNWjY4b0VsUmFLdFA0RXlQOTRmZlhrdENpTnJPMnlQVkNYM1lnelFWVnc?oc=5",
           "title": "Video: Israel Adesanya shares emotional reaction after 5th straight loss at UFC Saudi Arabia, eyes next opponent"
         },
         {
@@ -4517,57 +4536,6 @@
       "first_seen": "2026-12-17T21:31:32+00:00"
     },
     {
-      "key": "9466af6e0a",
-      "title": "Ilia Topuria admits he was ‘throwing punches blind’ during UFC White House loss to Justin Gaethje",
-      "summary": "Ilia Topuria admits he was ‘throwing punches blind’ during UFC White House loss to Justin Gaethje Yahoo Sports",
-      "lang": "en",
-      "sport": "combat",
-      "outlets": 7,
-      "growth": 0,
-      "heat": 16.15,
-      "kun_khmer": false,
-      "needs_source": false,
-      "published": "2026-12-17T15:03:54+00:00",
-      "refs": [
-        {
-          "source": "Yahoo Sports",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOajRSWEVFdUdZSkpHU1RKenR2cDlxNVowaUxCaWxTUlZWVTM4VWdoNHRMMmlTNXZjY0N3TkwyMFg5ZHkzb0lRa0RmTUJxQXNGU2VwRGUtLUw4cXRPQVhkYUZrNWR1bWZXdWtmckxBZzdMWGlidndDendIclJFcGxKeDVmYWdoZXVKbFcwemRzb2VIUzA?oc=5",
-          "title": "Ilia Topuria admits he was ‘throwing punches blind’ during UFC White House loss to Justin Gaethje"
-        },
-        {
-          "source": "MMA Fighting",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWUlwSkZGcEdxZXhEeEVyTVRwQV9kVlNlblZuQThzZkdRZUw3S0ZadVJLN2dQT05rSVE3Y1VHclIwUEtUcUVFeGxyN19KamZkbDBodWpCb19xeUg3cUtISVI1TUI3NXRBbExCSjlQQWJ2d29MSEZRTERETHVGY2I3Y2dzME1Bc2ZCb2RWLXB2aFJINFgxZEkwMWVReGk0aWRGclR3QktVT2pZNVZfVXJHT3V2Z3FrMTNlQUFndWZqWHkxQ3M0ZzlHekY5U3pJemc?oc=5",
-          "title": "Ilia Topuria admits he was ‘throwing punches blind’ during UFC White House loss to Justin Gaethje"
-        },
-        {
-          "source": "MMA Fighting – latest",
-          "link": "https://www.mmafighting.com/ufc/526810/ilia-topuria-admits-he-was-throwing-punches-blind-during-ufc-white-house-loss-to-justin-gaethje",
-          "title": "Ilia Topuria admits he was ‘throwing punches blind’ during UFC White House loss to Justin Gaethje"
-        },
-        {
-          "source": "Sherdog",
-          "link": "https://www.sherdog.com/news/news/I-was-throwing-punches-blind-Ilia-Topuria-details-Justin-Gaethje-fight-injuries-204043",
-          "title": "'I was throwing punches blind': Ilia Topuria details Justin Gaethje fight injuries"
-        },
-        {
-          "source": "Last Word On Sports",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5uV1Vwak51czB4dW8tVXJsdDZMNENDa0pVMjc4Mkc0eUpwcE9LUUFiSUNNaGhsOWtoMC1pbGJvUnN5SVF5akVpeGdmYUlFX012VTNucmlHS1BHa2tZRlNZR3NDa1hYZjI5TlNrZjBOSHFadnlzWk1vSm1WdXl4QQ?oc=5",
-          "title": "Ilia Topuria Reveals Terrifying UFC Freedom 250 Experience After Fighting Blind and Unable to Breathe"
-        },
-        {
-          "source": "MMA Sucka",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRmxaSVl5aFdWT2ZtMkJyb0xzYzNrUVl5Wk00RTkxN19VTmtuNkdYMlYyek1xZFJMRXRSZXNEc21yUThTU1FqakVOS3hLWU9QX1JXcHJkcDBpakZ5UUtEdnRlcTdPckV3amo0dXc5c0MtaHB0bERybUt0MF9Kc3VsWkgzamhLMTZtYmJVUXU0bkVMaVRmWXc?oc=5",
-          "title": "UFC Star Ilia Topuria Drops Wild Pregnancy Analogy Over Chasing Fast Money"
-        },
-        {
-          "source": "CBS Sports",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdlZGZHBmU3Bmb0w4SHVoREJvSkhHRFJMV0tXdWd5NGNvckhoNjBRdzd5TVg5czBOUXloSHljRXNPTjlHOTNxemdTUWNkZk1Ta2tsalFZMjZkWmtXSXgxeGhraWZsSkJPcXhqUFFFSWVpbVg0N2ZHNU5sNmkyNHQzb2ZRMTZVWXNhTG9uMXBrMTBrMEx5R19uc0puajdjeFh4SVFr?oc=5",
-          "title": "Best of UFC 2026: Justin Gaethje vs. Ilia Topuria earn Fight of the Year honors for incredible battle"
-        }
-      ],
-      "first_seen": "2026-12-18T05:43:01+00:00"
-    },
-    {
       "key": "82f1613b1e",
       "title": "Dana White Questions Whether Conor McGregor Still Has the Hunger for Another UFC Comeback",
       "summary": "Dana White Questions Whether Conor McGregor Still Has the Hunger for Another UFC Comeback MMA Sucka",
@@ -4575,7 +4543,7 @@
       "sport": "combat",
       "outlets": 6,
       "growth": 0,
-      "heat": 15.3,
+      "heat": 15.15,
       "kun_khmer": false,
       "needs_source": false,
       "published": "2026-12-18T02:18:24+00:00",
@@ -4614,45 +4582,91 @@
       "first_seen": "2026-12-18T01:43:42+00:00"
     },
     {
-      "key": "a1d92e082f",
-      "title": "英国网红拳击赛，选手假发被一拳击飞，对手笑到打不下去",
-      "summary": "英国网红拳击赛，选手假发被一拳击飞，对手笑到打不下去 yeeyi",
-      "lang": "zh",
+      "key": "9466af6e0a",
+      "title": "Ilia Topuria admits he was ‘throwing punches blind’ during UFC White House loss to Justin Gaethje",
+      "summary": "Ilia Topuria admits he was ‘throwing punches blind’ during UFC White House loss to Justin Gaethje Yahoo Sports",
+      "lang": "en",
       "sport": "combat",
-      "outlets": 5,
-      "growth": 0,
-      "heat": 12.5,
+      "outlets": 6,
+      "growth": -1,
+      "heat": 14.0,
       "kun_khmer": false,
       "needs_source": false,
-      "published": "2026-12-18T03:16:20+00:00",
+      "published": "2026-12-17T15:03:54+00:00",
       "refs": [
         {
-          "source": "yeeyi",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE03RlQ1cEwwUHhnY3dmQ1hibEEweENOTVhWSmdqVW1uOTNPaVZBV3VqMVJzSU5WRmVQS0ttVjk1UzlyYXJfQzFzVFVWazlHaTV2ZUNxMGdB?oc=5",
-          "title": "英国网红拳击赛，选手假发被一拳击飞，对手笑到打不下去"
+          "source": "Yahoo Sports",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOajRSWEVFdUdZSkpHU1RKenR2cDlxNVowaUxCaWxTUlZWVTM4VWdoNHRMMmlTNXZjY0N3TkwyMFg5ZHkzb0lRa0RmTUJxQXNGU2VwRGUtLUw4cXRPQVhkYUZrNWR1bWZXdWtmckxBZzdMWGlidndDendIclJFcGxKeDVmYWdoZXVKbFcwemRzb2VIUzA?oc=5",
+          "title": "Ilia Topuria admits he was ‘throwing punches blind’ during UFC White House loss to Justin Gaethje"
         },
         {
-          "source": "ThePaper.cn",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE56RmdpZHpjOTltemdmWG9GUUhtV0Y1QUVORGRtWWZkdmFhcGp3S0lEdkEzSjIyLVVQX2pHM3Q1ZXptMjU1QkliRmhOZnBCbkRxQ2JrclNYV3dfeTlnYVk3Vw?oc=5",
-          "title": "英国拳击赛惊现“假发哥”，被对手一拳打飞假发，谢顶暴露后全场笑翻，对手笑得手都放下了"
+          "source": "MMA Fighting",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWUlwSkZGcEdxZXhEeEVyTVRwQV9kVlNlblZuQThzZkdRZUw3S0ZadVJLN2dQT05rSVE3Y1VHclIwUEtUcUVFeGxyN19KamZkbDBodWpCb19xeUg3cUtISVI1TUI3NXRBbExCSjlQQWJ2d29MSEZRTERETHVGY2I3Y2dzME1Bc2ZCb2RWLXB2aFJINFgxZEkwMWVReGk0aWRGclR3QktVT2pZNVZfVXJHT3V2Z3FrMTNlQUFndWZqWHkxQ3M0ZzlHekY5U3pJemc?oc=5",
+          "title": "Ilia Topuria admits he was ‘throwing punches blind’ during UFC White House loss to Justin Gaethje"
         },
         {
-          "source": "아시아경제",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5TbmhzQWdfZHRyelh0T25tRVN6QzlGSnlJYnU3Wjg4TFRrcGhCaUxWQVh3TUd1VVNHZmdZcmdNRW5rNVZKUjJJWVFkemU2TFZsUDZvY1lnMlY2NjdoT0NvVXJIUm8?oc=5",
-          "title": "英国拳击赛中假发被对手一拳打飞，视频播放量破3000万次- 阿视亚经济"
+          "source": "MMA Fighting – latest",
+          "link": "https://www.mmafighting.com/ufc/526810/ilia-topuria-admits-he-was-throwing-punches-blind-during-ufc-white-house-loss-to-justin-gaethje",
+          "title": "Ilia Topuria admits he was ‘throwing punches blind’ during UFC White House loss to Justin Gaethje"
         },
         {
-          "source": "马来西亚东方日报",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8xRXp0Zm51NEVDdzBaVFpRb18yalB5SDNiZDA5V1hxZXo3eG1CSnVvazdLYWtLbURnNFNibVhhRU5CS1Jub3ctd2NPYTROVkpQbkl3emZIVk90Zm5UdUhDTUxoRE5STnJLeWVKQw?oc=5",
-          "title": "英国网红拳手假发遭重拳击飞爆笑画面疯传| 世界万象| 東方網馬來西亞東方日報"
+          "source": "Sherdog",
+          "link": "https://www.sherdog.com/news/news/I-was-throwing-punches-blind-Ilia-Topuria-details-Justin-Gaethje-fight-injuries-204043",
+          "title": "'I was throwing punches blind': Ilia Topuria details Justin Gaethje fight injuries"
         },
         {
-          "source": "香港01",
-          "link": "https://news.google.com/rss/articles/CBMizANBVV95cUxORXJyN2YtSWxmUno0cms2bVBrQ21pMmtRa1JwUHVwLU1MVVdoNWZFSXI5X0gxNTRybC1pcVM2LWh3YktnQ0t2Zkw3VUk1T2VpdGFyNHpMZ2VxSGIwakowMHJ1cUFKblhtZkp2Q3JaM1ZRVGRZaEZRcFVnM0lEVUMwMnVlZkJDa2VSV0dOQUlGVjV4Z09PZkFBeTh5dXMzdWlzMjZxbXJXcE5GV3BTNFI1a1N5M0tEa1Z2WmR4REV4algzdTJoWjF3N3BOcm5lbm9Ndk9wOWZXTzhBNFlfVkNCeFRSbG9iRmw2M1VKdGZBVW96Znc5Q3VhUUh4dUluWV93Vm1YeEU1ejZPeTFpMHZUWFRGWUJTUks3RnVVTzRnSUxkR3dpWWN3QUswQTc4Zm1NMlkzRDEySG4zc1JsemE4aENyNXdFUkctZWpTeGZWNWotdzhXSTFjTzZNeTN1TmpZaG9VbHYtSTBoOWlSNlVnSTlIeGNVbTl3dGt4Yllwc0hFQ3N1VWpLNUNvcGw3aE1nSHpsNG13TTBVRG95X3U1VTRISU5wcGgyTGE2cXNZRzlKVlhiaUp4dHR2N1VrLWZIblVnT203ekpqS2VO?oc=5",
-          "title": "英国网红拳手假发遭重拳击飞 爆笑画面疯传 赛后急找发型师加固"
+          "source": "MMA Sucka",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRmxaSVl5aFdWT2ZtMkJyb0xzYzNrUVl5Wk00RTkxN19VTmtuNkdYMlYyek1xZFJMRXRSZXNEc21yUThTU1FqakVOS3hLWU9QX1JXcHJkcDBpakZ5UUtEdnRlcTdPckV3amo0dXc5c0MtaHB0bERybUt0MF9Kc3VsWkgzamhLMTZtYmJVUXU0bkVMaVRmWXc?oc=5",
+          "title": "UFC Star Ilia Topuria Drops Wild Pregnancy Analogy Over Chasing Fast Money"
+        },
+        {
+          "source": "CBS Sports",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdlZGZHBmU3Bmb0w4SHVoREJvSkhHRFJMV0tXdWd5NGNvckhoNjBRdzd5TVg5czBOUXloSHljRXNPTjlHOTNxemdTUWNkZk1Ta2tsalFZMjZkWmtXSXgxeGhraWZsSkJPcXhqUFFFSWVpbVg0N2ZHNU5sNmkyNHQzb2ZRMTZVWXNhTG9uMXBrMTBrMEx5R19uc0puajdjeFh4SVFr?oc=5",
+          "title": "Best of UFC 2026: Justin Gaethje vs. Ilia Topuria earn Fight of the Year honors for incredible battle"
         }
       ],
       "first_seen": "2026-12-18T05:43:01+00:00"
+    },
+    {
+      "key": "7a8f4958a4",
+      "title": "Dana White is 'anti everything Josh Hokit does except for the way he fights'",
+      "summary": "Dana White is 'anti everything Josh Hokit does except for the way he fights' Yahoo Sports",
+      "lang": "en",
+      "sport": "combat",
+      "outlets": 5,
+      "growth": 0,
+      "heat": 13.3,
+      "kun_khmer": false,
+      "needs_source": false,
+      "published": "2026-12-18T06:48:00+00:00",
+      "refs": [
+        {
+          "source": "Yahoo Sports",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOFYxRkhLekY0NzBwT1hSSUphemgxbUJhRVFBcjZRMWNzb1FqNk1lSTVzYTF2OGs1NXZXdEhVRF9oUUhvLV9jTVdEZHkyYmdGbDM1S04tNkJoMHhubUc4Mm1LdGcxWkpTdmlPY3F0Rk1Lak9zYzlfcVVyRDZWY1ZqX3pDSVg1c25iUXRvNw?oc=5",
+          "title": "Dana White is 'anti everything Josh Hokit does except for the way he fights'"
+        },
+        {
+          "source": "MMA Fighting",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVmUwRkh2MGlsX0RiUkNkX0RmNnBIcFBURlN1QXMyYlladmRuUmJWUm42dzNfOE15bi1seHhSX01lWVdhdU16ZGdjMl9Caktlci0zMGRvZnhYZWh2R09Nc0ZPc2toZVFSb1J0bXRheFYyYndIRUlvbHJkQXJ4VzRXUGgxU1lhVGxIcUZ2RWlUU1dpZEpwaVZjVU02QzQwcmU4QU5JcVZmWUh6X1c2Y2dVcFZNcw?oc=5",
+          "title": "Dana White: ‘I’m anti-everything’ Josh Hokit does ‘except for the way he fights’"
+        },
+        {
+          "source": "MMA Fighting – latest",
+          "link": "https://www.mmafighting.com/ufc/526753/dana-white-im-anti-everything-josh-hokit-does-except-for-the-way-he-fights",
+          "title": "Dana White: ‘I’m anti-everything’ Josh Hokit does ‘except for the way he fights’"
+        },
+        {
+          "source": "Yahoo Sports – MMA",
+          "link": "https://sports.yahoo.com/mma/articles/dana-white-praises-josh-hokit-025749379.html",
+          "title": "Dana White Praises Josh Hokit the Fighter, But Not the Person"
+        },
+        {
+          "source": "Sherdog",
+          "link": "https://www.sherdog.com/news/news/Bo-Nickal-credits-Josh-Hokits-fearless-mindset-for-UFC-success-204041",
+          "title": "Bo Nickal credits Josh Hokit's ‘fearless’ mindset for UFC success"
+        }
+      ],
+      "first_seen": "2026-12-18T07:14:38+00:00"
     }
   ],
   "combat_sent": [
@@ -4893,24 +4907,6 @@
     }
   ],
   "first_seen": {
-    "4910ea7b56": "2026-12-16T05:43:10+00:00",
-    "f53743d121": "2026-12-16T05:43:10+00:00",
-    "6244d90f8c": "2026-12-16T05:43:10+00:00",
-    "3ac9745326": "2026-12-16T05:43:10+00:00",
-    "de51cefa31": "2026-12-16T05:43:10+00:00",
-    "abaea5563f": "2026-12-16T05:43:10+00:00",
-    "0fa7eff972": "2026-12-16T05:43:10+00:00",
-    "32a1c98fb2": "2026-12-16T05:43:10+00:00",
-    "06ca597cf5": "2026-12-16T05:43:10+00:00",
-    "81cbd64403": "2026-12-16T05:43:10+00:00",
-    "92368e72a6": "2026-12-16T09:43:30+00:00",
-    "6f0addeedb": "2026-12-16T09:43:30+00:00",
-    "05edcf5f13": "2026-12-16T09:43:30+00:00",
-    "d8bacc9170": "2026-12-16T09:43:30+00:00",
-    "3101f95353": "2026-12-16T09:43:30+00:00",
-    "a8bb23e4f5": "2026-12-16T09:43:30+00:00",
-    "d552c1798a": "2026-12-16T09:43:30+00:00",
-    "3559895644": "2026-12-16T09:43:30+00:00",
     "6e63a9eb59": "2026-12-16T09:43:30+00:00",
     "61e73dd4d4": "2026-12-16T09:43:30+00:00",
     "540f5404d6": "2026-12-16T09:43:30+00:00",
@@ -5192,7 +5188,25 @@
     "ae6a87c5e6": "2026-12-18T05:43:01+00:00",
     "7d35d72035": "2026-12-18T05:43:01+00:00",
     "53527f18f2": "2026-12-18T05:43:01+00:00",
-    "3f18559262": "2026-12-18T05:43:01+00:00"
+    "3f18559262": "2026-12-18T05:43:01+00:00",
+    "ac3785f4d2": "2026-12-18T07:14:38+00:00",
+    "0feb75a386": "2026-12-18T07:14:38+00:00",
+    "7083f7e69a": "2026-12-18T07:14:38+00:00",
+    "d4fa37f6f0": "2026-12-18T07:14:38+00:00",
+    "7a8f4958a4": "2026-12-18T07:14:38+00:00",
+    "72d41d90e0": "2026-12-18T07:14:38+00:00",
+    "f9cb022017": "2026-12-18T07:14:38+00:00",
+    "e093bc17cd": "2026-12-18T07:14:38+00:00",
+    "f89c35c37e": "2026-12-18T07:14:38+00:00",
+    "7bcf08ac07": "2026-12-18T07:14:38+00:00",
+    "eae6149044": "2026-12-18T07:14:38+00:00",
+    "50627f21e0": "2026-12-18T07:14:38+00:00",
+    "4da35036a5": "2026-12-18T07:14:38+00:00",
+    "49f204bca2": "2026-12-18T07:14:38+00:00",
+    "d31d7c56b1": "2026-12-18T07:14:38+00:00",
+    "24213d73f6": "2026-12-18T07:14:38+00:00",
+    "f6b4eecddf": "2026-12-18T07:14:38+00:00",
+    "b539283b8b": "2026-12-18T07:14:38+00:00"
   },
   "board": {
     "en": [
@@ -5203,8 +5217,8 @@
         "lang": "en",
         "sport": "tennis",
         "outlets": 4,
-        "growth": 0,
-        "heat": 16.28,
+        "growth": -4,
+        "heat": 15.87,
         "published": "2026-12-18T01:00:00+00:00",
         "latest": "2026-12-18T05:11:37+00:00",
         "refs": [
@@ -5240,7 +5254,7 @@
         "sport": "football",
         "outlets": 6,
         "growth": 0,
-        "heat": 15.21,
+        "heat": 14.8,
         "published": "2026-12-17T21:57:43+00:00",
         "latest": "2026-12-18T01:45:00+00:00",
         "refs": [
@@ -5279,6 +5293,83 @@
         "headline_own": "Barry strikes twice as Everton eliminate Fleetwood to make EFL Cup last four"
       },
       {
+        "key": "72d41d90e0",
+        "title": "Barcelona president takes cheeky dig at Real Madrid and Mourinho over ‘hidden cats’: ‘To those who are looking…’",
+        "summary": "Hansi Flick’s Barcelona have maintained an unstoppable pace in La Liga but have often been subjected to sly remarks by Real Madrid manager Jose Mourinho.The Portuguese tactician has found a way to b...",
+        "lang": "en",
+        "sport": "football",
+        "outlets": 5,
+        "growth": 0,
+        "heat": 13.83,
+        "published": "2026-12-18T07:00:00+00:00",
+        "latest": "2026-12-18T07:00:00+00:00",
+        "refs": [
+          {
+            "source": "Yahoo Sports – Soccer",
+            "link": "https://sports.yahoo.com/soccer/articles/barcelona-president-takes-cheeky-dig-070000867.html",
+            "title": "Barcelona president takes cheeky dig at Real Madrid and Mourinho over ‘hidden cats’: ‘To those who are looking…’"
+          },
+          {
+            "source": "Malay Mail – Sports",
+            "link": "https://www.malaymail.com/news/sports/2026/12/18/real-madrid-avoid-copa-del-rey-upset-athletic-bilbao-hit-granada-for-six/247651",
+            "title": "Real Madrid avoid Copa del Rey upset, Athletic Bilbao hit Granada for six"
+          },
+          {
+            "source": "The Independent – Sport",
+            "link": "https://www.independent.co.uk/sport/football/kylian-mbappe-mao-zedong-china-real-madrid-laliga-b3104764.html",
+            "title": "LaLiga hoping to resolve Real Madrid’s TV blackout in China this month after Kylian Mbappe controversy"
+          },
+          {
+            "source": "The Straits Times – Sport",
+            "link": "https://www.straitstimes.com/sport/football/tebas-optimistic-real-madrids-china-tv-blackout-can-end-this-month",
+            "title": "Javier Tebas optimistic Real Madrid’s China TV blackout can end in December"
+          },
+          {
+            "source": "Sky Sports – Football",
+            "link": "https://www.skysports.com/football/live-blog/11095/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
+            "title": "Euro latest: Endrick reasserts desire to leave Real Madrid after cup win"
+          }
+        ],
+        "first_seen": "2026-12-18T07:14:38+00:00",
+        "headline_own": "LaLiga hopes to end Real Madrid's television blackout in China during December"
+      },
+      {
+        "key": "ac3785f4d2",
+        "title": "South Africa v England: first men’s cricket Test, day two – live",
+        "summary": "Updates from day two, 8am GMT start in Johannesburg Sign up for The Spin | Share your thoughts with Tanya Good morning! Well isn’t this Test series coming up lovely – a pinch-yourself patient 173-run opening partnership between Duckett and Gay, a wayward South African attack, an impressive, measured debut fifty from Asa Tribe – then screech! handbreak turn – Nortje pawing the earth, chasing the sc",
+        "lang": "en",
+        "sport": "cricket",
+        "outlets": 4,
+        "growth": -5,
+        "heat": 13.77,
+        "published": "2026-12-18T06:45:02+00:00",
+        "latest": "2026-12-18T06:45:02+00:00",
+        "refs": [
+          {
+            "source": "The Guardian Sport",
+            "link": "https://www.theguardian.com/sport/live/2026/dec/18/south-africa-v-england-first-cricket-test-day-two-live-score-updates",
+            "title": "South Africa v England: first men’s cricket Test, day two – live"
+          },
+          {
+            "source": "The Independent – Sport",
+            "link": "https://www.independent.co.uk/sport/cricket/england-south-africa-jamie-smith-tribe-b3104822.html",
+            "title": "Asa Tribe all smiles after battling for debut fifty against South Africa"
+          },
+          {
+            "source": "BBC Sport – Cricket",
+            "link": "https://www.bbc.co.uk/sport/cricket/articles/c980y7n38qro?at_medium=RSS&at_campaign=rss",
+            "title": "Which England player has had the most Test team-mates?"
+          },
+          {
+            "source": "The Straits Times – Sport",
+            "link": "https://www.straitstimes.com/sport/england-chose-to-bat-in-first-test-against-south-africa",
+            "title": "Nortje takes six wickets as South Africa fight back against England"
+          }
+        ],
+        "first_seen": "2026-12-18T07:14:38+00:00",
+        "headline_own": "Nortje claims six wickets as South Africa mount fightback against England"
+      },
+      {
         "key": "2ae9bd4f1f",
         "title": "Panathinaikos 1-1 Brighton, Ajax 1-2 Getafe: Conference League: league phase finale – as it happened",
         "summary": "Brighton qualify for the last 16, while Hearts finish 24th to make the playoffs The Conference League is not the only bit of football happening this evening, Fleetwood Town are taking on Everton in an EFL Cup quarter-final. You can keep up to date: Kuopion Palloseura (KuPS) are the only club who have already been knocked out of the Conference League as they have just one point, making it mathemati",
@@ -5286,7 +5377,7 @@
         "sport": "football",
         "outlets": 5,
         "growth": 0,
-        "heat": 13.43,
+        "heat": 13.02,
         "published": "2026-12-17T22:22:46+00:00",
         "latest": "2026-12-18T02:35:00+00:00",
         "refs": [
@@ -5320,138 +5411,30 @@
         "headline_own": "Brighton advance to Conference League round of 16 following Panathinaikos tie"
       },
       {
-        "key": "19c6f73544",
-        "title": "Dumfries Gets 8.5, Espi With 8 | Real Madrid Players Rated In Impressive Win Vs Real Avila",
-        "summary": "Real Madrid will clash heads with Real Avila at the Adolfo Suarez Stadium earlier tonight as they hoped to secure a good result on the road in La Liga. Los Blancos made a bright start to the game and ...",
+        "key": "f9cb022017",
+        "title": "NBA: Cooper Flagg gets first career triple-double impresses LeBron",
+        "summary": "PHILADELPHIA — LeBron James sized up the much younger man who tried to guard him just outside the 3-point line and took a step to his left, then zipped off. James blew by 19-year-old Cooper Flagg — a teenager for just a few more days — and made an easy layup. READ: NBA: 76ers top",
         "lang": "en",
-        "sport": "football",
-        "outlets": 5,
-        "growth": 0,
-        "heat": 13.21,
-        "published": "2026-12-17T22:31:00+00:00",
-        "latest": "2026-12-18T03:31:00+00:00",
-        "refs": [
-          {
-            "source": "Yahoo Sports – Soccer",
-            "link": "https://sports.yahoo.com/soccer/articles/dumfries-gets-8-5-espi-223100243.html",
-            "title": "Dumfries Gets 8.5, Espi With 8 | Real Madrid Players Rated In Impressive Win Vs Real Avila"
-          },
-          {
-            "source": "Malay Mail – Sports",
-            "link": "https://www.malaymail.com/news/sports/2026/12/18/real-madrid-avoid-copa-del-rey-upset-athletic-bilbao-hit-granada-for-six/247651",
-            "title": "Real Madrid avoid Copa del Rey upset, Athletic Bilbao hit Granada for six"
-          },
-          {
-            "source": "The Independent – Sport",
-            "link": "https://www.independent.co.uk/sport/football/kylian-mbappe-mao-zedong-china-real-madrid-laliga-b3104764.html",
-            "title": "LaLiga hoping to resolve Real Madrid’s TV blackout in China this month after Kylian Mbappe controversy"
-          },
-          {
-            "source": "The Straits Times – Sport",
-            "link": "https://www.straitstimes.com/sport/football/tebas-optimistic-real-madrids-china-tv-blackout-can-end-this-month",
-            "title": "Javier Tebas optimistic Real Madrid’s China TV blackout can end in December"
-          },
-          {
-            "source": "Sky Sports – Football",
-            "link": "https://www.skysports.com/football/live-blog/11095/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
-            "title": "Euro latest: Endrick reasserts desire to leave Real Madrid after cup win"
-          }
-        ],
-        "first_seen": "2026-12-18T05:43:01+00:00",
-        "headline_own": "Real Madrid advances in Copa del Rey as Endrick repeats intent to depart"
-      },
-      {
-        "key": "06d0a0e097",
-        "title": "Joao Pedro nears Chelsea return in timely boost for Alonso ahead of Aston Villa clash",
-        "summary": "LONDON, Dec 18 — Joao Pedro could return for Chelsea when they face Aston Villa on Monday, according to manager Xabi Alo...",
-        "lang": "en",
-        "sport": null,
-        "outlets": 5,
-        "growth": 0,
-        "heat": 13.03,
-        "published": "2026-12-18T03:15:00+00:00",
-        "latest": "2026-12-18T03:15:00+00:00",
-        "refs": [
-          {
-            "source": "Malay Mail – Sports",
-            "link": "https://www.malaymail.com/news/sports/2026/12/18/joao-pedro-nears-chelsea-return-in-timely-boost-for-alonso-ahead-of-aston-villa-clash/247647",
-            "title": "Joao Pedro nears Chelsea return in timely boost for Alonso ahead of Aston Villa clash"
-          },
-          {
-            "source": "Yahoo Sports – Soccer",
-            "link": "https://sports.yahoo.com/soccer/articles/xabi-alonso-drops-huge-joao-205000566.html",
-            "title": "Xabi Alonso drops huge Joao Pedro update ahead of Aston Villa clash"
-          },
-          {
-            "source": "The Straits Times – Sport",
-            "link": "https://www.straitstimes.com/sport/football/alonso-optimistic-of-pedros-return-for-chelseas-clash-against-villa",
-            "title": "Alonso optimistic of Pedro's return for Chelsea's clash against Villa"
-          },
-          {
-            "source": "Sky Sports",
-            "link": "https://www.skysports.com/football/live-blog/12040/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-            "title": "Aston Villa latest: 'PL financial rules not fit for purpose,' says Prince of Wales"
-          },
-          {
-            "source": "The Independent – Sport",
-            "link": "https://www.independent.co.uk/sport/football/joao-pedro-injury-update-chelsea-xabi-alonso-b3104635.html",
-            "title": "Chelsea boss Xabi Alonso provides ‘optimistic’ update on Joao Pedro injury"
-          }
-        ],
-        "first_seen": "2026-12-17T16:04:58+00:00",
-        "headline_own": "Alonso hopeful over Joao Pedro's fitness before Aston Villa match"
-      },
-      {
-        "key": "32bff2af8e",
-        "title": "Talksport commentator Nicholas apologises for suicide remark",
-        "summary": "Talksport commentator Mark Nicholas apologises after making a reference to suicide on the opening day of England's first Test in South Africa.",
-        "lang": "en",
-        "sport": "cricket",
+        "sport": "basketball",
         "outlets": 2,
         "growth": 0,
-        "heat": 12.3,
-        "published": "2026-12-17T22:05:43+00:00",
-        "latest": "2026-12-17T22:05:43+00:00",
+        "heat": 12.57,
+        "published": "2026-12-18T14:30:54+00:00",
+        "latest": "2026-12-18T14:30:54+00:00",
         "refs": [
           {
-            "source": "BBC Sport",
-            "link": "https://www.bbc.co.uk/sport/cricket/articles/c9m2jjklrxe6o?at_medium=RSS&at_campaign=rss",
-            "title": "Talksport commentator Nicholas apologises for suicide remark"
+            "source": "Inquirer Sports",
+            "link": "https://sports.inquirer.net/711887/nba-cooper-flagg-gets-first-career-triple-double-impresses-lebron",
+            "title": "NBA: Cooper Flagg gets first career triple-double impresses LeBron"
           },
           {
-            "source": "The Independent – Sport",
-            "link": "https://www.independent.co.uk/sport/cricket/mark-nicholas-suicide-comment-talksport-commentary-england-south-africa-b3104644.html",
-            "title": "Talksport apologises after Mark Nicholas’ ‘suicide’ remark on cricket commentary"
+            "source": "Yahoo Sports – NBA",
+            "link": "https://sports.yahoo.com/nba/breaking-news/article/cooper-flagg-posts-first-career-triple-double-at-age-19-but-mavericks-fall-to-sixers-in-jaylen-browns-return-022916691.html",
+            "title": "Cooper Flagg posts first career triple-double at age 19, but Mavericks fall to Sixers in Jaylen Brown's return"
           }
         ],
-        "first_seen": "2026-12-18T01:43:42+00:00",
-        "headline_own": "Cricket broadcaster Mark Nicholas issues apology for suicide comment on air"
-      },
-      {
-        "key": "7925c7a799",
-        "title": "Dana White Teases What’s Next for Paddy Pimblett in 2027",
-        "summary": "UFC president Dana White teased what's next for UFC lightweight contender Paddy Pimblett when he returns to the Octagon in 2027. The post Dana White Teases What’s Next for Paddy Pimblett in 2027 appeared first on HEAVY.",
-        "lang": "en",
-        "sport": "combat",
-        "outlets": 2,
-        "growth": 0,
-        "heat": 11.62,
-        "published": "2026-12-18T04:07:21+00:00",
-        "latest": "2026-12-18T04:07:21+00:00",
-        "refs": [
-          {
-            "source": "Yahoo Sports – MMA",
-            "link": "https://sports.yahoo.com/mma/articles/dana-white-teases-next-paddy-040721658.html",
-            "title": "Dana White Teases What’s Next for Paddy Pimblett in 2027"
-          },
-          {
-            "source": "Sherdog",
-            "link": "https://www.sherdog.com/news/news/Dana-White-criticizes-Josh-Hokits-persona-gives-him-credit-for-fighting-204048",
-            "title": "Dana White criticizes Josh Hokit’s persona, gives him credit for fighting"
-          }
-        ],
-        "first_seen": "2026-12-18T05:43:01+00:00",
-        "headline_own": "Dana White hints at 2027 plans for Paddy Pimblett and assesses Josh Hokit"
+        "first_seen": "2026-12-18T07:14:38+00:00",
+        "headline_own": "Cooper Flagg records first triple-double at 19 as Mavericks lose to Sixers"
       },
       {
         "key": "f8a204f453",
@@ -5461,7 +5444,7 @@
         "sport": "tennis",
         "outlets": 2,
         "growth": 0,
-        "heat": 10.78,
+        "heat": 10.37,
         "published": "2026-12-18T01:00:00+00:00",
         "latest": "2026-12-18T01:00:00+00:00",
         "refs": [
@@ -5480,6 +5463,58 @@
         "headline_own": "Alex Eala collects WTA Fan Favorite and 500 Moment honors"
       },
       {
+        "key": "e093bc17cd",
+        "title": "NBA: 76ers’ Joel Embiid tries to shut down swirling trade rumors",
+        "summary": "PHILADELPHIA— Joel Embiid wants to finish his NBA career with the 76ers. That means the 32-year-old two-time NBA scoring champion and a league MVP will have to finish this season with Philadelphia. He doesn’t want to go anywhere — even as his name is mentioned in so-far unfounded trade speculation. READ: NBA: Joel Embiid has",
+        "lang": "en",
+        "sport": "basketball",
+        "outlets": 2,
+        "growth": 0,
+        "heat": 9.81,
+        "published": "2026-12-18T14:33:56+00:00",
+        "latest": "2026-12-18T14:33:56+00:00",
+        "refs": [
+          {
+            "source": "Inquirer Sports",
+            "link": "https://sports.inquirer.net/711891/nba-76ers-joel-embiid-tries-to-shut-down-swirling-trade-rumors",
+            "title": "NBA: 76ers’ Joel Embiid tries to shut down swirling trade rumors"
+          },
+          {
+            "source": "Yahoo Sports – NBA",
+            "link": "https://sports.yahoo.com/nba/articles/joel-embiid-denies-wrongdoing-name-023635550.html",
+            "title": "Joel Embiid denies wrongdoing after his name surfaces in human trafficking case"
+          }
+        ],
+        "first_seen": "2026-12-18T07:14:38+00:00",
+        "headline_own": "Joel Embiid attempts to dismiss trade speculation and refutes wrongdoing"
+      },
+      {
+        "key": "f89c35c37e",
+        "title": "NBA: Alexander-Walker scores 32, Hawks rally to beat Nuggets",
+        "summary": "READ: NBA Scores, News, Schedules DENVER— Nickeil Alexander-Walker scored 32 points, rookie Kingston Flemings had 19 points, and the Atlanta Hawks rallied from a 19-point deficit to beat the short-handed Denver Nuggets 122-115 in the NBA on Thursday night. Denver was playing 24 hours after trading Aaron Gordon, Zeke Nnaji and two draft picks to",
+        "lang": "en",
+        "sport": "basketball",
+        "outlets": 2,
+        "growth": 0,
+        "heat": 9.78,
+        "published": "2026-12-18T14:27:25+00:00",
+        "latest": "2026-12-18T14:27:25+00:00",
+        "refs": [
+          {
+            "source": "Inquirer Sports",
+            "link": "https://sports.inquirer.net/711884/nba-alexander-walker-scores-32-hawks-rally-to-beat-nuggets",
+            "title": "NBA: Alexander-Walker scores 32, Hawks rally to beat Nuggets"
+          },
+          {
+            "source": "Yahoo Sports – NBA",
+            "link": "https://sports.yahoo.com/nba/articles/hawks-rally-down-19-points-043512254.html",
+            "title": "Hawks rally down 19 points to defeat Nuggets 122-115"
+          }
+        ],
+        "first_seen": "2026-12-18T07:14:38+00:00",
+        "headline_own": "Hawks overcome 19-point deficit to defeat Nuggets behind Alexander-Walker"
+      },
+      {
         "key": "2fc07758b1",
         "title": "RB Leipzig chief insists Arsenal transfer target Antonio Nusa is going nowhere in January",
         "summary": "Arsenal are expected to push for reinforcements in the final third of the pitch when the transfer window opens next month",
@@ -5487,7 +5522,7 @@
         "sport": null,
         "outlets": 4,
         "growth": 0,
-        "heat": 10.09,
+        "heat": 9.68,
         "published": "2026-12-17T21:45:43+00:00",
         "latest": "2026-12-17T22:58:00+00:00",
         "refs": [
@@ -5514,71 +5549,65 @@
         ],
         "first_seen": "2026-12-18T05:43:01+00:00",
         "headline_own": "RB Leipzig plans to reject winter bids from Arsenal for Antonio Nusa"
-      },
-      {
-        "key": "c3171988af",
-        "title": "When Tyrese Maxey shoots like this, the 76ers look like real NBA title contenders",
-        "summary": "Tyrese Maxey had been stuck in the worst shooting slump of his career, making just 1-of-20 3-point attempts during the 76ers' four-game losing streak.",
-        "lang": "en",
-        "sport": "basketball",
-        "outlets": 2,
-        "growth": 0,
-        "heat": 10.07,
-        "published": "2026-12-18T04:07:13+00:00",
-        "latest": "2026-12-18T05:11:00+00:00",
-        "refs": [
-          {
-            "source": "Yahoo Sports – NBA",
-            "link": "https://sports.yahoo.com/nba/articles/tyrese-maxey-shoots-76ers-look-040713722.html",
-            "title": "When Tyrese Maxey shoots like this, the 76ers look like real NBA title contenders"
-          },
-          {
-            "source": "The Straits Times – Sport",
-            "link": "https://www.straitstimes.com/sport/basketball/tyrese-maxey-puts-on-marvel-ous-show-for-76ers-to-seal-mavericks-doom-in-nba-clash",
-            "title": "Tyrese Maxey puts on Marvel-ous show for 76ers to seal Mavericks’ doom in NBA clash"
-          }
-        ],
-        "first_seen": "2026-12-18T05:43:01+00:00",
-        "headline_own": "Tyrese Maxey leads the 76ers past the Mavericks in NBA play"
       }
     ],
     "zh": [],
     "ru": [
       {
-        "key": "5b8317a0a2",
-        "title": "Передача Подколзина помогла \"Эдмонтону\" обыграть \"Даллас\"",
-        "summary": "",
+        "key": "0feb75a386",
+        "title": "Расписание чемпионата России по фигурному катанию на 18 декабря",
+        "summary": "Во второй день турнира выступят женщины и мужчины.",
         "lang": "ru",
-        "sport": "hockey",
-        "outlets": 4,
+        "sport": "olympic",
+        "outlets": 2,
         "growth": 0,
-        "heat": 11.7,
-        "published": "2026-12-18T04:47:48+00:00",
-        "latest": "2026-12-18T04:53:00+00:00",
+        "heat": 17.18,
+        "published": "2026-12-18T07:00:00+00:00",
+        "latest": "2026-12-18T07:00:00+00:00",
         "refs": [
           {
+            "source": "Спорт-Экспресс",
+            "link": "https://www.sport-express.ru/figure-skating/chempionat-rossii/news/chempionat-rossii-po-figurnomu-kataniyu-2027-raspisanie-sorevnovaniy-na-18-dekabrya-2026-goda-2487339/",
+            "title": "Расписание чемпионата России по фигурному катанию на 18 декабря"
+          },
+          {
+            "source": "Championat",
+            "link": "https://www.championat.com/basketball/news-6745018-raspisanie-matchej-basketbolnoj-evroligi-2026-2027-na-18-dekabrya.html",
+            "title": "Евролига: расписание матчей на 18 декабря"
+          }
+        ],
+        "first_seen": "2026-12-18T07:14:38+00:00",
+        "headline_own": "Опубликован график соревнований чемпионата России и Евролиги на 18 декабря"
+      },
+      {
+        "key": "7bcf08ac07",
+        "title": "Филипе Луис оценил результаты «Монако» на общем этапе Лиги конференций",
+        "summary": "Главный тренер французского «Монако» Филипе Луис высказался о выступлении на общем этапе Лиги конференций.",
+        "lang": "ru",
+        "sport": null,
+        "outlets": 3,
+        "growth": 0,
+        "heat": 9.46,
+        "published": "2026-12-18T06:50:03+00:00",
+        "latest": "2026-12-18T06:50:03+00:00",
+        "refs": [
+          {
+            "source": "Championat",
+            "link": "https://www.championat.com/football/news-6745014-filipe-luis-ocenil-rezultaty-monako-na-obschem-etape-ligi-konferencij.html",
+            "title": "Филипе Луис оценил результаты «Монако» на общем этапе Лиги конференций"
+          },
+          {
             "source": "РИА Новости Спорт",
-            "link": "https://ria.ru/20261218/khokkey-2139348384.html",
-            "title": "Передача Подколзина помогла \"Эдмонтону\" обыграть \"Даллас\""
+            "link": "https://ria.ru/20261218/monako-2139320397.html",
+            "title": "\"Монако\" вышел в плей-офф Лиги конференций с первого места"
           },
           {
             "source": "Спорт-Экспресс",
-            "link": "https://www.sport-express.ru/hockey/nhl/news/edmonton-dallas-schet-5-1-rezultat-matcha-regulyarnogo-chempionata-nhl-18-dekabrya-2026-goda-2487528/",
-            "title": "«Эдмонтон» обыграл «Даллас», Подколзин сделал голевую передачу"
-          },
-          {
-            "source": "Sports.ru",
-            "link": "https://www.sports.ru/hockey/1117474372-nxl-vashington-primet-detrojt-pittsburg-sygraet-s-los-andzhelesom-nyu-.html",
-            "title": "НХЛ. «Вашингтон» проиграл «Детройту», «Каролина» уступила «Юте», «Тампа» одолела «Калгари», «Эдмонтон» забросил 5 шайб «Далласу»"
-          },
-          {
-            "source": "Чемпионат – Хоккей",
-            "link": "https://www.championat.com/hockey/news-6744890-edmonton-ojlerz-dallas-starz-rezultat-matcha-18-dekabrya-2026-schyot-5-1-regulyarnyj-chempionat-nhl-2026-2027.html",
-            "title": "«Эдмонтон» крупно победил «Даллас» в НХЛ. У Макдэвида — 2+1, у Подколзина — ассист"
+            "link": "https://www.sport-express.ru/football/liga-konferencij/news/tvente-kayrat-schet-1-0-rezultat-matcha-obschego-etapa-ligi-konferenciy-17-dekabrya-2026-goda-2487490/",
+            "title": "«Кайрат» на выезде проиграл «Твенте» и не вышел в плей-офф Лиги конференций"
           }
         ],
-        "first_seen": "2026-12-18T05:43:01+00:00",
-        "headline_own": "«Эдмонтон» обыграл «Даллас» благодаря результативной передаче Подколзина"
+        "first_seen": "2026-12-18T07:14:38+00:00"
       },
       {
         "key": "4e8b68f02e",
@@ -5588,12 +5617,12 @@
         "sport": "hockey",
         "outlets": 3,
         "growth": 0,
-        "heat": 9.95,
+        "heat": 9.3,
         "published": "2026-12-18T04:46:21+00:00",
         "latest": "2026-12-18T04:54:34+00:00",
         "refs": [
           {
-            "source": "Championat",
+            "source": "Чемпионат – Хоккей",
             "link": "https://www.championat.com/hockey/news-6744932-yuta-mammot-karolina-harrikejnz-rezultat-matcha-18-dekabrya-2026-schyot-1-0-regulyarnyj-chempionat-nhl-2026-2027.html",
             "title": "Передача Сергачёва помогла «Юте» обыграть «Каролину»"
           },
@@ -5612,145 +5641,92 @@
         "headline_own": "Передачи Сергачёва и Кучерова принесли победы «Юте» и «Тампе»"
       },
       {
-        "key": "0b57d7e22a",
-        "title": "Заявление Эндрика об уходе из «Реала», Кучеров вернулся после травмы. Главное к утру",
-        "summary": "Бразильский форвард «Реала» Эндрик заявил о желании покинуть клуб, «Тампа-Бэй Лайтнинг» обыграла «Калгари Флэймз» — российский форвард Никита Кучеров вернулся и отдал пас, ХК ЦСКА прервал победную серию, проиграв в гостях «Торпедо» в КХЛ.",
+        "key": "5b8317a0a2",
+        "title": "Передача Подколзина помогла \"Эдмонтону\" обыграть \"Даллас\"",
+        "summary": "",
         "lang": "ru",
         "sport": "hockey",
         "outlets": 3,
         "growth": 0,
-        "heat": 9.87,
-        "published": "2026-12-18T05:30:16+00:00",
-        "latest": "2026-12-18T05:30:16+00:00",
+        "heat": 9.27,
+        "published": "2026-12-18T04:47:48+00:00",
+        "latest": "2026-12-18T04:47:48+00:00",
         "refs": [
-          {
-            "source": "Championat",
-            "link": "https://www.championat.com/football/news-6744916-18-dekabrya-glavnye-novosti-sporta-futbol-kubok-ispanii-hokkej-nhl-khl-rezultaty.html",
-            "title": "Заявление Эндрика об уходе из «Реала», Кучеров вернулся после травмы. Главное к утру"
-          },
           {
             "source": "РИА Новости Спорт",
-            "link": "https://ria.ru/20261218/endrik-2139323737.html",
-            "title": "Эндрик заявил о желании уйти из \"Реала\" зимой"
+            "link": "https://ria.ru/20261218/khokkey-2139348384.html",
+            "title": "Передача Подколзина помогла \"Эдмонтону\" обыграть \"Даллас\""
           },
           {
             "source": "Спорт-Экспресс",
-            "link": "https://www.sport-express.ru/football/spain/news/endrik-zayavil-o-zhelanii-uyti-iz-reala-2487492/",
-            "title": "Эндрик заявил о желании уйти из «Реала»"
+            "link": "https://www.sport-express.ru/hockey/nhl/news/edmonton-dallas-schet-5-1-rezultat-matcha-regulyarnogo-chempionata-nhl-18-dekabrya-2026-goda-2487528/",
+            "title": "«Эдмонтон» обыграл «Даллас», Подколзин сделал голевую передачу"
+          },
+          {
+            "source": "Чемпионат – Хоккей",
+            "link": "https://www.championat.com/hockey/news-6744890-edmonton-ojlerz-dallas-starz-rezultat-matcha-18-dekabrya-2026-schyot-5-1-regulyarnyj-chempionat-nhl-2026-2027.html",
+            "title": "«Эдмонтон» крупно победил «Даллас» в НХЛ. У Макдэвида — 2+1, у Подколзина — ассист"
           }
         ],
         "first_seen": "2026-12-18T05:43:01+00:00",
-        "headline_own": "Эндрик объявил о желании покинуть «Реал»"
+        "headline_own": "«Эдмонтон» обыграл «Даллас» благодаря результативной передаче Подколзина"
       },
       {
-        "key": "41e0635f73",
-        "title": "Шварц назвал Тюкавина лучшим игроком России 2026 года. Бителло, Данил Глебов, Осипенко, Рикардо – в топ-5",
-        "summary": "Стало известно, как Сандро Шварц проголосовал в опросе за лучшего футболиста 2026 года в России. Главный тренер « Динамо » поставил на первое место нападающего бело-голубых Константина Тюкавина . Также в его пятерку вошли еще четыре представителя « Динамо »: Бителло , Данил Глебов , Максим Осипенко , Дэвид Рикардо .",
+        "key": "eae6149044",
+        "title": "Карри не исключил выступления за сборную США на Олимпиаде-2028",
+        "summary": "Разыгрывающий «Голден Стэйт» Стефен Карри заявил, что пока не принял решение об участии в Олимпийских играх 2028 года в Лос-Анджелесе.",
+        "lang": "ru",
+        "sport": "olympic",
+        "outlets": 2,
+        "growth": 0,
+        "heat": 8.4,
+        "published": "2026-12-18T06:51:00+00:00",
+        "latest": "2026-12-18T06:51:00+00:00",
+        "refs": [
+          {
+            "source": "Спорт-Экспресс",
+            "link": "https://www.sport-express.ru/olympics/news/karri-ne-isklyuchil-vystupleniya-za-sbornuyu-ssha-na-olimpiade-2028-2487569/",
+            "title": "Карри не исключил выступления за сборную США на Олимпиаде-2028"
+          },
+          {
+            "source": "Sports.ru",
+            "link": "https://www.sports.ru/basketball/1117476085-karri-ne-isklyuchil-vozvrashheniya-v-sbornuyu-ssha-na-olimpiadu-2028-n.html",
+            "title": "Карри не исключил возвращения в сборную США на Олимпиаду-2028: «Никогда не говори никогда»"
+          }
+        ],
+        "first_seen": "2026-12-18T07:14:38+00:00",
+        "headline_own": "Стефен Карри допускает возможность участия в Олимпийских играх 2028 года"
+      },
+      {
+        "key": "50627f21e0",
+        "title": "Расписание матчей 16-го тура чемпионата Англии",
+        "summary": "«Арсенал» сыграет с «Манчестер Юнайтед», а «Ливерпуль» встретится с «Тоттенхэмом».",
         "lang": "ru",
         "sport": "football",
         "outlets": 2,
         "growth": 0,
-        "heat": 7.95,
-        "published": "2026-12-18T04:14:00+00:00",
-        "latest": "2026-12-18T04:14:00+00:00",
-        "refs": [
-          {
-            "source": "Sports.ru",
-            "link": "https://www.sports.ru/football/1117475906-shvarcz-nazval-tyukavina-luchshim-igrokom-rossii-2026-goda-bitello-dan.html",
-            "title": "Шварц назвал Тюкавина лучшим игроком России 2026 года. Бителло, Данил Глебов, Осипенко, Рикардо – в топ-5"
-          },
-          {
-            "source": "Спорт-Экспресс",
-            "link": "https://www.sport-express.ru/football/rfpl/news/semak-nazval-glushenkova-luchshim-igrokom-rossii-2026-goda-2487359/",
-            "title": "Семак назвал Глушенкова лучшим игроком России 2026 года"
-          }
-        ],
-        "first_seen": "2026-12-18T05:43:01+00:00",
-        "headline_own": "Шварц и Семак выбрали лучших футболистов России 2026 года"
-      },
-      {
-        "key": "2b715a6679",
-        "title": "Бывший главный тренер ЦСКА Димитрис Итудис объявил об уходе из «Хапоэля»",
-        "summary": "56-летний греческий специалист Димитрис Итудис объявил об уходе с поста главного тренера израильского баскетбольного клуба «Хапоэль» из Тель-Авива, опубликовав прощальное обращение в социальных сетях.",
-        "lang": "ru",
-        "sport": "basketball",
-        "outlets": 2,
-        "growth": 0,
-        "heat": 7.68,
-        "published": "2026-12-18T04:44:00+00:00",
-        "latest": "2026-12-18T05:08:00+00:00",
-        "refs": [
-          {
-            "source": "Championat",
-            "link": "https://www.championat.com/basketball/news-6744930-byvshij-glavnyj-trener-cska-dimitris-itudis-obyavil-ob-uhode-iz-hapoelya.html",
-            "title": "Бывший главный тренер ЦСКА Димитрис Итудис объявил об уходе из «Хапоэля»"
-          },
-          {
-            "source": "Sports.ru",
-            "link": "https://www.sports.ru/basketball/1117475963-dimitris-itudis-pokinul-xapoel-tel-aviv.html",
-            "title": "Димитрис Итудис покинул «Хапоэль Тель-Авив»"
-          }
-        ],
-        "first_seen": "2026-12-18T05:43:01+00:00",
-        "headline_own": "Димитрис Итудис ушел с поста главного тренера «Хапоэля»"
-      },
-      {
-        "key": "dafa9f5c3a",
-        "title": "«Барселона» ловила кайф, а у мадридцев не было комбинаций». Гришин — о Кубке Испании",
-        "summary": "Бывший футболист ЦСКА Александр Гришин в эфире сравнил игру «Реала» и «Барселоны» в 1/16 финала Кубка Испании.",
-        "lang": "ru",
-        "sport": "football",
-        "outlets": 2,
-        "growth": 0,
-        "heat": 7.6,
-        "published": "2026-12-18T04:37:05+00:00",
-        "latest": "2026-12-18T04:37:05+00:00",
-        "refs": [
-          {
-            "source": "Championat",
-            "link": "https://www.championat.com/football/news-6744902-barselona-lovila-kajf-a-u-madridcev-ne-bylo-kombinacij-grishin-o-kubke-ispanii.html",
-            "title": "«Барселона» ловила кайф, а у мадридцев не было комбинаций». Гришин — о Кубке Испании"
-          },
-          {
-            "source": "Спорт-Экспресс",
-            "link": "https://www.sport-express.ru/football/spain/news/mourinyu-ocenil-sostoyanie-vinisiusa-pered-matchem-reala-v-kubke-ispanii-2487063/",
-            "title": "Моуринью оценил состояние Винисиуса перед матчем «Реала» в Кубке Испании"
-          }
-        ],
-        "first_seen": "2026-12-18T05:43:01+00:00",
-        "headline_own": "Эксперты высказались об игре грандов и форме Винисиуса в Кубке Испании"
-      },
-      {
-        "key": "d184bb297a",
-        "title": "Сын Семака сравнил «Газпром» и «Лукойл» с домами из «Игры престолов»",
-        "summary": "Сын главного тренера «Зенита» Сергея Семака Семен сравнил спонсоров петербургской команды и «Спартака» с домами из сериала «Игра престолов».",
-        "lang": "ru",
-        "sport": null,
-        "outlets": 2,
-        "growth": 0,
-        "heat": 7.59,
-        "published": "2026-12-18T05:20:00+00:00",
-        "latest": "2026-12-18T05:20:00+00:00",
+        "heat": 8.28,
+        "published": "2026-12-18T07:00:01+00:00",
+        "latest": "2026-12-18T07:00:01+00:00",
         "refs": [
           {
             "source": "Спорт-Экспресс",
-            "link": "https://www.sport-express.ru/football/rfpl/news/syn-semaka-sravnil-gazprom-i-lukoyl-s-domami-iz-igry-prestolov-2487543/",
-            "title": "Сын Семака сравнил «Газпром» и «Лукойл» с домами из «Игры престолов»"
+            "link": "https://www.sport-express.ru/football/england/news/apl-sezona-2026-27-raspisanie-matchey-i-translyaciy-16-go-tura-chempionata-anglii-19-21-dekabrya-2026-goda-2487344/",
+            "title": "Расписание матчей 16-го тура чемпионата Англии"
           },
           {
             "source": "Championat",
-            "link": "https://www.championat.com/football/news-6744938-syn-semaka-sravnil-sponsorov-zenita-i-spartaka-s-velikimi-domami-iz-igry-prestolov.html",
-            "title": "Сын Семака сравнил спонсоров «Зенита» и «Спартака» с великими домами из «Игры престолов»"
+            "link": "https://www.championat.com/football/news-6744982-raspisanie-matchej-14-go-tura-chempionata-germanii-2026-2027-po-futbolu.html",
+            "title": "Расписание матчей 14-го тура чемпионата Германии — 2026/2027 по футболу"
           }
         ],
-        "first_seen": "2026-12-18T05:43:01+00:00",
-        "headline_own": "Сын Семака провел параллель между «Газпромом», «Лукойлом» и «Игрой престолов»"
+        "first_seen": "2026-12-18T07:14:38+00:00",
+        "headline_own": "Представлено расписание матчей футбольных чемпионатов Англии и Германии"
       }
     ]
   },
   "spotlight_history": {
     "en": [
-      "tennis",
       "combat",
       "football",
       "tennis",
@@ -5759,10 +5735,10 @@
       "tennis",
       "football",
       "basketball",
-      "tennis"
+      "tennis",
+      "football"
     ],
     "ru": [
-      "olympic",
       "tennis",
       "hockey",
       "olympic",
@@ -5771,7 +5747,8 @@
       "hockey",
       "olympic",
       "tennis",
-      "hockey"
+      "hockey",
+      "olympic"
     ],
     "zh": [
       "olympic",
@@ -5779,177 +5756,294 @@
     ]
   },
   "spotlight": {
-    "en": {},
-    "zh": {},
-    "ru": {
-      "sport": "hockey",
+    "en": {
+      "sport": "football",
       "total": 14,
       "items": [
         {
-          "key": "a35c0ed44c",
-          "title": "Малкин стал четвертым российским хоккеистом, сыгравшим 1300 матчей в НХЛ",
-          "summary": "Российский нападающий «Питтсбурга» Евгений Малкин принял участие в матче регулярного чемпионата НХЛ против «Лос-Анджелеса».",
-          "lang": "ru",
-          "sport": "hockey",
-          "outlets": 3,
+          "key": "06d0a0e097",
+          "title": "Alonso optimistic of Pedro's return for Chelsea's clash against Villa",
+          "summary": "Dec 17 - Chelsea forward Joao Pedro could return from injury for Monday's Premier League home clash against Aston Villa, manager Xabi Alonso said on Thursday.",
+          "lang": "en",
+          "sport": "football",
+          "outlets": 5,
           "growth": 0,
-          "heat": 8.98,
-          "published": "2026-12-18T01:17:00+00:00",
-          "latest": "2026-12-18T01:17:00+00:00",
+          "heat": 12.59,
+          "published": "2026-12-17T14:47:36+00:00",
+          "latest": "2026-12-18T03:15:00+00:00",
           "refs": [
             {
-              "source": "Спорт-Экспресс",
-              "link": "https://www.sport-express.ru/hockey/nhl/news/malkin-stal-chetvertym-rossiyskim-hokkeistom-sygravshim-1300-matchey-v-nhl-2487510/",
-              "title": "Малкин стал четвертым российским хоккеистом, сыгравшим 1300 матчей в НХЛ"
+              "source": "The Straits Times – Sport",
+              "link": "https://www.straitstimes.com/sport/football/alonso-optimistic-of-pedros-return-for-chelseas-clash-against-villa",
+              "title": "Alonso optimistic of Pedro's return for Chelsea's clash against Villa"
             },
             {
-              "source": "Чемпионат – Хоккей",
-              "link": "https://www.championat.com/hockey/news-6744812-malkin-stal-chetvyortym-rossiyaninom-sygravshim-1300-matchej-v-regulyarnyh-chempionatah-nhl.html",
-              "title": "Малкин стал четвёртым россиянином, сыгравшим 1300 матчей в регулярных чемпионатах НХЛ"
+              "source": "Malay Mail – Sports",
+              "link": "https://www.malaymail.com/news/sports/2026/12/18/joao-pedro-nears-chelsea-return-in-timely-boost-for-alonso-ahead-of-aston-villa-clash/247647",
+              "title": "Joao Pedro nears Chelsea return in timely boost for Alonso ahead of Aston Villa clash"
             },
             {
-              "source": "РИА Новости Спорт",
-              "link": "https://ria.ru/20261218/khokkey-2139328110.html",
-              "title": "Малкин стал четвертым российским игроком, кто провел 1300 матчей в НХЛ"
+              "source": "Yahoo Sports – Soccer",
+              "link": "https://sports.yahoo.com/soccer/articles/xabi-alonso-tells-chelsea-target-215000404.html",
+              "title": "Xabi Alonso tells Chelsea to target two new signings in 2027"
+            },
+            {
+              "source": "The Independent – Sport",
+              "link": "https://www.independent.co.uk/sport/football/joao-pedro-injury-update-chelsea-xabi-alonso-b3104635.html",
+              "title": "Chelsea boss Xabi Alonso provides ‘optimistic’ update on Joao Pedro injury"
+            },
+            {
+              "source": "Sky Sports – Football",
+              "link": "https://www.skysports.com/football/news/11095/13624917/chelsea-transfer-news-xabi-alonso-insists-the-blues-do-not-need-a-new-striker-in-january-and-he-does-not-regret-letting-nicolas-jackson-leave",
+              "title": "Alonso: Chelsea don't need a new striker - and I don't regret selling Jackson"
+            }
+          ],
+          "first_seen": "2026-12-17T16:04:58+00:00",
+          "headline_own": "Alonso hopeful over Joao Pedro's fitness before Aston Villa match"
+        },
+        {
+          "key": "4da35036a5",
+          "title": "Arsenal look to pile misery on Manchester United as Liverpool aim to improve home form",
+          "summary": "United need to better Palace's result this weekend or they will be rock bottom at Christmas.",
+          "lang": "en",
+          "sport": "football",
+          "outlets": 4,
+          "growth": 0,
+          "heat": 12.12,
+          "published": "2026-12-18T06:24:00+00:00",
+          "latest": "2026-12-18T06:24:00+00:00",
+          "refs": [
+            {
+              "source": "The Straits Times – Sport",
+              "link": "https://www.straitstimes.com/sport/football/arsenal-look-to-pile-misery-on-manchester-united-as-liverpool-aim-to-improve-home-form",
+              "title": "Arsenal look to pile misery on Manchester United as Liverpool aim to improve home form"
+            },
+            {
+              "source": "Bangkok Post – Sports",
+              "link": "https://www.bangkokpost.com/sports/3374655/arsenal-look-to-pile-misery-on-man-utd",
+              "title": "Arsenal look to pile misery on Man Utd"
+            },
+            {
+              "source": "Yahoo Sports – Soccer",
+              "link": "https://sports.yahoo.com/soccer/articles/manchester-united-january-plan-19m-214500967.html",
+              "title": "Manchester United Have A January Plan For This £19m Defender: Can He Solve Their Left-Back Problem?"
+            },
+            {
+              "source": "The Guardian Sport",
+              "link": "https://www.theguardian.com/football/2026/dec/17/manchester-united-target-al-nassr-mohamed-simakan-transfer",
+              "title": "Manchester United target Al-Nassr’s £45m centre-back Mohamed Simakan"
+            }
+          ],
+          "first_seen": "2026-12-18T07:14:38+00:00",
+          "headline_own": "Manchester United consider defensive options ahead of January window"
+        },
+        {
+          "key": "09ec816c30",
+          "title": "Netflix seals US rights for 2030 and 2034 World Cups",
+          "summary": "The deal was widely reported last week and has now been confirmed by Fifa",
+          "lang": "en",
+          "sport": "football",
+          "outlets": 3,
+          "growth": 0,
+          "heat": 12.0,
+          "published": "2026-12-17T23:15:04+00:00",
+          "latest": "2026-12-17T23:15:04+00:00",
+          "refs": [
+            {
+              "source": "Yahoo Sports – Soccer",
+              "link": "https://sports.yahoo.com/soccer/articles/gianni-infantino-hails-landmark-agreement-221603336.html",
+              "title": "Netflix seals US rights for 2030 and 2034 World Cups"
+            },
+            {
+              "source": "The Independent – Sport",
+              "link": "https://www.independent.co.uk/sport/football/netflix-fifa-world-cup-usa-rights-deal-infantino-b3104918.html",
+              "title": "Netflix seals US rights for 2030 and 2034 World Cups"
+            },
+            {
+              "source": "BBC Sport",
+              "link": "https://www.bbc.co.uk/sport/football/articles/cmy9771elvwjo?at_medium=RSS&at_campaign=rss",
+              "title": "Netflix wins US rights for 2030 & 2034 World Cups"
             }
           ],
           "first_seen": "2026-12-18T01:43:42+00:00",
-          "headline_own": "Малкин провел 1300-й поединок в рамках чемпионатов НХЛ"
+          "headline_own": "Netflix secures American broadcast rights for the 2030 and 2034 World Cups"
         },
         {
-          "key": "ae6a87c5e6",
-          "title": "Драйзайтль первым в сезоне НХЛ забросил 30 шайб",
-          "summary": "Форвард «Эдмонтона» Леон Драйзайтль сделал дубль и две результативные передачи в матче регулярного чемпионата НХЛ с «Далласом».",
-          "lang": "ru",
-          "sport": "hockey",
-          "outlets": 2,
+          "key": "49f204bca2",
+          "title": "Netflix confirms deal for World Cup US broadcasting rights",
+          "summary": "Netflix confirmed on Thursday it had won the U.S. broadcasting rights for the next two FIFA World Cup tournaments in a deal reportedly worth up to US$4 billion.",
+          "lang": "en",
+          "sport": "football",
+          "outlets": 3,
           "growth": 0,
-          "heat": 7.95,
-          "published": "2026-12-18T04:54:16+00:00",
-          "latest": "2026-12-18T04:54:16+00:00",
+          "heat": 9.92,
+          "published": "2026-12-18T02:17:28+00:00",
+          "latest": "2026-12-18T02:17:28+00:00",
           "refs": [
             {
-              "source": "Championat",
-              "link": "https://www.championat.com/hockey/news-6744934-drajzajtl-pervym-v-sezone-nhl-zabrosil-30-shajb.html",
-              "title": "Драйзайтль первым в сезоне НХЛ забросил 30 шайб"
+              "source": "VnExpress – Sports",
+              "link": "https://e.vnexpress.net/news/sports/football/netflix-confirms-deal-for-world-cup-us-broadcasting-rights-5157455.html",
+              "title": "Netflix confirms deal for World Cup US broadcasting rights"
             },
             {
-              "source": "Спорт-Экспресс",
-              "link": "https://www.sport-express.ru/hockey/nhl/news/drayzaytl-pervym-v-sezone-zabrosil-30-shayb-2487512/",
-              "title": "Драйзайтль первым в сезоне забросил 30 шайб"
-            }
-          ],
-          "first_seen": "2026-12-18T05:43:01+00:00",
-          "headline_own": "Леон Драйзайтль достиг отметки в 30 голов раньше всех в сезоне НХЛ"
-        },
-        {
-          "key": "7d35d72035",
-          "title": "Торопченко признан первой звездой матча «Бостон» — «Сент-Луис»",
-          "summary": "Российский нападающий «Сент-Луиса» Алексей Торопченко был признан первой звездой гостевого матча регулярного чемпионата НХЛ с «Бостоном» (5:3).",
-          "lang": "ru",
-          "sport": "hockey",
-          "outlets": 2,
-          "growth": 0,
-          "heat": 7.63,
-          "published": "2026-12-18T03:39:00+00:00",
-          "latest": "2026-12-18T04:41:00+00:00",
-          "refs": [
-            {
-              "source": "Спорт-Экспресс",
-              "link": "https://www.sport-express.ru/hockey/nhl/news/napadayuschiy-aleksey-toropchenko-priznan-pervoy-zvezdoy-matcha-boston-sent-luis-2487526/",
-              "title": "Торопченко признан первой звездой матча «Бостон» — «Сент-Луис»"
+              "source": "Bangkok Post – Sports",
+              "link": "https://www.bangkokpost.com/sports/3374660/netflix-confirms-deal-for-world-cup-us-broadcasting-rights",
+              "title": "Netflix confirms deal for World Cup US broadcasting rights"
             },
             {
-              "source": "Чемпионат – Хоккей",
-              "link": "https://www.championat.com/hockey/news-6744878-boston-bryuinz-sent-luis-blyuz-rezultat-matcha-18-dekabrya-2026-schyot-3-5-regulyarnyj-chempionat-nhl-2026-2027.html",
-              "title": "«Сент-Луис» переиграл «Бостон». У Торопченко — гол и передача"
+              "source": "The Straits Times – Sport",
+              "link": "https://www.straitstimes.com/sport/football/netflix-wins-us-rights-for-2030-and-2034-world-cup-fifa-confirms",
+              "title": "Netflix wins US rights for 2030 and 2034 World Cup, FIFA confirms"
             }
           ],
-          "first_seen": "2026-12-18T05:43:01+00:00",
-          "headline_own": "Торопченко набрал два очка и стал первой звездой игры с «Бостоном»"
+          "first_seen": "2026-12-18T07:14:38+00:00"
         },
         {
-          "key": "53527f18f2",
-          "title": "Мурашов отразил 43 из 46 бросков в матче с «Лос-Анджелесом». Вратарь «Питтсбурга» стал 1-й звездой, несмотря на поражение в овертайме",
-          "summary": "Вратарь « Питтсбурга » Сергей Мурашов вышел в старте на матч регулярного чемпионата НХЛ с « Лос-Анджелесом » (2:3 ОТ, 14:46 по броскам в створ). 22-летний россиянин отразил 43 из 46 бросков (93,5%) и был признан первой звездой встречи, несмотря на поражение в овертайме. В текущем сезоне Мурашов провел 15 игр – 6 побед и 9 поражений (7 – в основное время), 89,7% сэйвов, коэффициент надежности 3,04.",
+          "key": "d31d7c56b1",
+          "title": "Two men charged after Tottenham player Udogie allegedly threatened with fake gun",
+          "summary": "Police said an investigation was launched in September 2025 after an incident in north London.",
+          "lang": "en",
+          "sport": "football",
+          "outlets": 3,
+          "growth": 0,
+          "heat": 9.24,
+          "published": "2026-12-17T23:45:00+00:00",
+          "latest": "2026-12-17T23:45:00+00:00",
+          "refs": [
+            {
+              "source": "The Straits Times – Sport",
+              "link": "https://www.straitstimes.com/sport/two-men-charged-after-tottenham-player-udogie-allegedly-threatened-with-fake-gun",
+              "title": "Two men charged after Tottenham player Udogie allegedly threatened with fake gun"
+            },
+            {
+              "source": "BBC Sport",
+              "link": "https://www.bbc.co.uk/sport/football/articles/cr894483je4eo?at_medium=RSS&at_campaign=rss",
+              "title": "Two men charged as Spurs' Udogie allegedly threatened with gun"
+            },
+            {
+              "source": "The Independent – Sport",
+              "link": "https://www.independent.co.uk/news/uk/crime/destiny-udogie-gun-threat-toby-alabi-phillip-dsouza-blackmail-b3104784.html",
+              "title": "Two men charged after Tottenham star Destiny Udogie ‘threatened with gun by football agent’"
+            }
+          ],
+          "first_seen": "2026-12-18T07:14:38+00:00",
+          "headline_own": "Two men face charges over alleged firearm threat against Destiny Udogie"
+        },
+        {
+          "key": "7d92849f5d",
+          "title": "Ince charged with assaulting police officer and motoring offences",
+          "summary": "Former footballer Paul Ince has been charged with assaulting a police officer and motoring offences.",
+          "lang": "en",
+          "sport": "football",
+          "outlets": 3,
+          "growth": 0,
+          "heat": 8.72,
+          "published": "2026-12-17T20:08:00+00:00",
+          "latest": "2026-12-17T20:08:00+00:00",
+          "refs": [
+            {
+              "source": "Sky Sports",
+              "link": "https://www.skysports.com/football/news/12040/13625052/paul-ince-former-england-midfielder-charged-with-assaulting-police-officer-and-motoring-offences",
+              "title": "Ince charged with assaulting police officer and motoring offences"
+            },
+            {
+              "source": "The Guardian Sport",
+              "link": "https://www.theguardian.com/uk-news/2026/dec/17/paul-ince-charged-with-assaulting-a-police-officer-and-motoring-offences",
+              "title": "Paul Ince charged with assaulting a police officer and motoring offences"
+            },
+            {
+              "source": "BBC Sport",
+              "link": "https://www.bbc.co.uk/news/articles/cm78224qvzq5o?at_medium=RSS&at_campaign=rss",
+              "title": "Ex-England star Ince charged with assaulting police officer"
+            }
+          ],
+          "first_seen": "2026-12-17T21:31:32+00:00",
+          "headline_own": "Former England player Ince faces driving and police assault charges"
+        }
+      ]
+    },
+    "zh": {},
+    "ru": {
+      "sport": "olympic",
+      "total": 9,
+      "items": [
+        {
+          "key": "24213d73f6",
+          "title": "Авербух о победе Мишиной и Галлямова в короткой программе на ЧР по фигурному катанию: «Результат закономерен»",
+          "summary": "Серебряный призер Олимпиады-2002, чемпион мира и Европы в танцах на льду Илья Авербух в поделился с «СЭ» мнением о победе Анастасии Мишиной и Александра Галлямова в короткой программе в соревнованиях спортивных пар на чемпионате России по фигурному катанию в Челябинске. Дуэт набрал 81,62 балла.",
           "lang": "ru",
-          "sport": "hockey",
+          "sport": "olympic",
           "outlets": 2,
           "growth": 0,
-          "heat": 7.45,
-          "published": "2026-12-18T04:50:00+00:00",
-          "latest": "2026-12-18T04:50:00+00:00",
+          "heat": 7.58,
+          "published": "2026-12-17T12:29:00+00:00",
+          "latest": "2026-12-18T06:10:00+00:00",
           "refs": [
+            {
+              "source": "Спорт-Экспресс",
+              "link": "https://www.sport-express.ru/figure-skating/chempionat-rossii/news/averbuh-o-pobede-mishinoy-i-gallyamova-v-korotkoy-programme-na-chr-po-figurnomu-kataniyu-rezultat-zakonomeren-2487278/",
+              "title": "Авербух о победе Мишиной и Галлямова в короткой программе на ЧР по фигурному катанию: «Результат закономерен»"
+            },
             {
               "source": "Sports.ru",
-              "link": "https://www.sports.ru/hockey/1117475948-murashov-otrazil-43-iz-46-broskov-v-matche-s-los-andzhelesom-vratar-pi.html",
-              "title": "Мурашов отразил 43 из 46 бросков в матче с «Лос-Анджелесом». Вратарь «Питтсбурга» стал 1-й звездой, несмотря на поражение в овертайме"
-            },
-            {
-              "source": "Спорт-Экспресс",
-              "link": "https://www.sport-express.ru/hockey/nhl/news/nhl-raspisanie-rezultaty-i-video-golov-18-dekabrya-2026-vashington-detroyt-pittsburg-los-andzheles-2487149/",
-              "title": "НХЛ, результаты и видео голов 18 декабря: «Вашингтон» проиграл «Детройту», «Питтсбург» уступил «Лос-Анджелесу». Все матчи"
+              "link": "https://www.sports.ru/football/1117475519-novye-sankczii-es-protiv-rossijskogo-sporta-pobedy-reala-ska-dinamo-mi.html",
+              "title": "Новые санкции ЕС против российского спорта, победы «Реала», СКА, «Динамо», Мишиной и Галлямова, призы для Генича и Шварца, новое ограбление Кунде и другие новости"
             }
           ],
-          "first_seen": "2026-12-18T05:43:01+00:00",
-          "headline_own": "Вратарь «Питтсбурга» Мурашов отразил 43 броска в матче с «Лос-Анджелесом»"
+          "first_seen": "2026-12-18T07:14:38+00:00",
+          "headline_own": "Мишина и Галлямов выиграли короткую программу на чемпионате России"
         },
         {
-          "key": "0d838d1501",
-          "title": "Дубль Уила помог московскому \"Динамо\" обыграть \"Металлург\" в матче КХЛ",
-          "summary": "",
+          "key": "f6b4eecddf",
+          "title": "«Вашингтон» проиграл дома «Детройту» после пяти гостевых побед подряд. Овечкин — без очков",
+          "summary": "В ночь с 17 на 18 декабря в Вашингтоне на стадионе «Кэпитал Уан-Арена» завершился очередной матч регулярного чемпионата Национальной хоккейной лиги, в котором «Вашингтон Кэпиталз» принимал «Детройт Ред Уингз».",
           "lang": "ru",
-          "sport": "hockey",
+          "sport": "olympic",
           "outlets": 2,
           "growth": 0,
-          "heat": 7.35,
-          "published": "2026-12-17T18:59:53+00:00",
-          "latest": "2026-12-17T20:12:00+00:00",
+          "heat": 6.82,
+          "published": "2026-12-18T02:40:29+00:00",
+          "latest": "2026-12-18T02:40:29+00:00",
           "refs": [
-            {
-              "source": "РИА Новости Спорт",
-              "link": "https://ria.ru/20261217/dinamo-2139305857.html",
-              "title": "Дубль Уила помог московскому \"Динамо\" обыграть \"Металлург\" в матче КХЛ"
-            },
-            {
-              "source": "Спорт-Экспресс",
-              "link": "https://www.sport-express.ru/hockey/khl/news/forvard-metallurga-malcev-ob-igre-s-dinamo-gol-v-razdevalku-vsegda-vliyaet-na-komandu-2487453/",
-              "title": "Форвард «Металлурга» Мальцев — об игре с «Динамо»: «Гол в раздевалку всегда влияет на команду»"
-            }
-          ],
-          "first_seen": "2026-12-18T01:43:42+00:00",
-          "headline_own": "Две шайбы Уила принесли московскому «Динамо» победу над «Металлургом»"
-        },
-        {
-          "key": "3f18559262",
-          "title": "Ткачев: «Торпедо» удалось держать необходимый темп весь матч с ЦСКА»",
-          "summary": "Нападающий и капитан «Торпедо» Владимир Ткачев прокомментировал победу над ЦСКА (3:0) в домашнем матче FONBET Чемпионата КХЛ.",
-          "lang": "ru",
-          "sport": "hockey",
-          "outlets": 3,
-          "growth": 0,
-          "heat": 7.21,
-          "published": "2026-12-17T20:28:00+00:00",
-          "latest": "2026-12-17T20:28:39+00:00",
-          "refs": [
-            {
-              "source": "Спорт-Экспресс",
-              "link": "https://www.sport-express.ru/hockey/khl/news/vladimir-tkachev-rasskazal-chto-pomoglo-torpedo-obygrat-cska-2487456/",
-              "title": "Ткачев: «Торпедо» удалось держать необходимый темп весь матч с ЦСКА»"
-            },
             {
               "source": "Чемпионат – Хоккей",
-              "link": "https://www.championat.com/hockey/news-6744692-rob-hemilton-o-porazhenii-cska-torpedo-igralo-ochen-agressivno-a-my-ne-byli-gotovy.html",
-              "title": "Роб Хэмилтон — о поражении ЦСКА: «Торпедо» играло очень агрессивно, а мы не были готовы"
+              "link": "https://www.championat.com/hockey/news-6744854-vashington-kepitalz-detrojt-red-uingz-rezultat-matcha-18-dekabrya-2026-schet-1-4-regulyarnyj-chempionat-nhl-2026-2027.html",
+              "title": "«Вашингтон» проиграл дома «Детройту» после пяти гостевых побед подряд. Овечкин — без очков"
+            },
+            {
+              "source": "Спорт-Экспресс",
+              "link": "https://www.sport-express.ru/hockey/nhl/news/vashington-detroyt-schet-1-4-rezultat-matcha-regulyarnogo-chempionata-nhl-18-dekabrya-2026-goda-2487515/",
+              "title": "«Вашингтон» дома проиграл «Детройту», Овечкин не набрал очков"
+            }
+          ],
+          "first_seen": "2026-12-18T07:14:38+00:00",
+          "headline_own": "«Вашингтон» уступил «Детройту» на своем льду, прервав победную серию"
+        },
+        {
+          "key": "b539283b8b",
+          "title": "«Питтсбург» проиграл «Лос-Анджелесу» в НХЛ. Кросби забил, у Панарина — ассист",
+          "summary": "В ночь с 17 на 18 декабря в Питтсбурге на стадионе «Пи-Пи-Джи Пэйнтс-Арена» завершился очередной матч регулярного чемпионата Национальной хоккейной лиги, в котором «Питтсбург Пингвинз» принимал «Лос-Анджелес Кингз».",
+          "lang": "ru",
+          "sport": "olympic",
+          "outlets": 2,
+          "growth": 0,
+          "heat": 6.61,
+          "published": "2026-12-18T02:59:28+00:00",
+          "latest": "2026-12-18T02:59:28+00:00",
+          "refs": [
+            {
+              "source": "Чемпионат – Хоккей",
+              "link": "https://www.championat.com/hockey/news-6744862-pittsburg-pingvinz-los-andzheles-kingz-rezultat-matcha-18-dekabrya-2026-schet-2-3-otregulyarnyj-chempionat-nhl-2026-2027.html",
+              "title": "«Питтсбург» проиграл «Лос-Анджелесу» в НХЛ. Кросби забил, у Панарина — ассист"
             },
             {
               "source": "РИА Новости Спорт",
-              "link": "https://ria.ru/20261217/tsska-2139306611.html",
-              "title": "ЦСКА всухую уступил \"Торпедо\""
+              "link": "https://ria.ru/20261218/khokkey-2139337520.html",
+              "title": "\"Питтсбург\" проиграл клубу Панарина в юбилейном матче Малкина"
             }
           ],
-          "first_seen": "2026-12-18T05:43:01+00:00",
-          "headline_own": "«Торпедо» обыграло ЦСКА с сухим счетом"
+          "first_seen": "2026-12-18T07:14:38+00:00",
+          "headline_own": "«Питтсбург» потерпел поражение от «Лос-Анджелеса» в матче НХЛ"
         }
       ]
     }
@@ -5960,19 +6054,6 @@
     "ru": []
   },
   "own_headlines": {
-    "ru:96f1a5e5a3": "Россияне Лешуков и Стояновский первенствовали на этапе Мирового тура в Бразилии",
-    "ru:1eb882ecda": "Диего Лопес нокаутировал Чарльза Оливейру в главном событии турнира UFC 335",
-    "ru:8b8079b541": "Андрей Рублев одолел Лео Борга и занял пятое место на турнире UTS в Гетеборге",
-    "ru:d530a6d87c": "«Астон Вилла» проявляет интерес к хавбеку «Тоттенхэма» Галлахеру",
-    "ru:05a1be9fd8": "«Каролина» переиграла «Бостон», несмотря на заброшенную шайбу Хуснутдинова",
-    "ru:77f5f386e6": "Форвард Мэттьюс побил клубный рекорд «Торонто» по открывающим голам в НХЛ",
-    "ru:249a4602c5": "«Вашингтон» взял верх над «Колорадо», Протас высказался о вратаре Набокове",
-    "en:8faab68330": "Fred Vasseur departs Ferrari after leading the team for four years",
-    "en:e7d47dbfd3": "Manchester City's appeal over financial rule violation findings begins",
-    "en:da1ca9f4e2": "Beauden Barrett agrees to two-year contract with Bristol Bears",
-    "en:678767297c": "Brydon Carse earns England recall for upcoming South Africa tour",
-    "en:2cb8e14c21": "Martin Landaluce matches Carlos Alcaraz by claiming Next Gen crown",
-    "en:518ae3c2e4": "Lindsey Vonn undergoes operation to remove eyelid cancer",
     "en:e21d4a221e": "Cain Velasquez and Ciryl Gane scheduled for RAF 18 bout in Fresno",
     "en:78e7d12d1a": "Dana White discusses early departure from Fury-Joshua card",
     "ru:47e5e49b83": "Пятеро представителей «Зенита» попали в команду группового этапа Кубка страны",
@@ -6359,6 +6440,19 @@
     "ru:ae6a87c5e6": "Леон Драйзайтль достиг отметки в 30 голов раньше всех в сезоне НХЛ",
     "ru:7d35d72035": "Торопченко набрал два очка и стал первой звездой игры с «Бостоном»",
     "ru:53527f18f2": "Вратарь «Питтсбурга» Мурашов отразил 43 броска в матче с «Лос-Анджелесом»",
-    "ru:3f18559262": "«Торпедо» обыграло ЦСКА с сухим счетом"
+    "ru:3f18559262": "«Торпедо» обыграло ЦСКА с сухим счетом",
+    "en:72d41d90e0": "LaLiga hopes to end Real Madrid's television blackout in China during December",
+    "en:ac3785f4d2": "Nortje claims six wickets as South Africa mount fightback against England",
+    "en:f9cb022017": "Cooper Flagg records first triple-double at 19 as Mavericks lose to Sixers",
+    "en:e093bc17cd": "Joel Embiid attempts to dismiss trade speculation and refutes wrongdoing",
+    "en:f89c35c37e": "Hawks overcome 19-point deficit to defeat Nuggets behind Alexander-Walker",
+    "en:4da35036a5": "Manchester United consider defensive options ahead of January window",
+    "en:d31d7c56b1": "Two men face charges over alleged firearm threat against Destiny Udogie",
+    "ru:0feb75a386": "Опубликован график соревнований чемпионата России и Евролиги на 18 декабря",
+    "ru:eae6149044": "Стефен Карри допускает возможность участия в Олимпийских играх 2028 года",
+    "ru:50627f21e0": "Представлено расписание матчей футбольных чемпионатов Англии и Германии",
+    "ru:24213d73f6": "Мишина и Галлямов выиграли короткую программу на чемпионате России",
+    "ru:f6b4eecddf": "«Вашингтон» уступил «Детройту» на своем льду, прервав победную серию",
+    "ru:b539283b8b": "«Питтсбург» потерпел поражение от «Лос-Анджелеса» в матче НХЛ"
   }
 }
