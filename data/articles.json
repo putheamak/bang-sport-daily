@@ -5,7 +5,7 @@
     "date": "2026-12-18",
     "created": "2026-12-18T16:32:21+07:00",
     "type": "news",
-    "status": "draft",
+    "status": "published",
     "model": "editor",
     "sport": "football",
     "tags": [
@@ -61,7 +61,16 @@
         "url": "https://www.goal.com/en/news/bowing-to-the-storm-real-madrid-issues-official-apology-to-china/blte93b8bf621325443"
       }
     ],
-    "published_to": [],
+    "published_to": [
+      {
+        "channel": "telegram-en",
+        "at": "2026-12-18T16:34:36+07:00"
+      },
+      {
+        "channel": "telegram-zh",
+        "at": "2026-12-18T16:34:37+07:00"
+      }
+    ],
     "en": {
       "headline": "LaLiga Expects to Return to CCTV Soon, but Real Madrid's China Blackout Needs a Deal of Its Own",
       "subheadline": "China's state broadcaster has shown no LaLiga football since late October. Javier Tebas says that is about to change, while Real Madrid, kept off every Chinese platform, are still negotiating their own way back.",
@@ -153,7 +162,8 @@
         "area": "sources",
         "msg": "Newest source is 51 days older than the story (2026-10-28). Check for later developments before publishing"
       }
-    ]
+    ],
+    "published_at": "2026-12-18T16:34:37+07:00"
   },
   {
     "id": "2026-12-17-news-54f655",
