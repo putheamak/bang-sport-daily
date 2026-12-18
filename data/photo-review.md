@@ -1,4 +1,4 @@
-# Photo review — 2026-12-18
+# Photo review — 2026-12-19
 
 Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look at: 0**
 
@@ -95,41 +95,6 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 <img src="../docs/photos/c/88841a5fc2611c01-640.jpg" width="240" align="left" hspace="10">
 
 **3. ⚪ not checked**<br>Caption: **Buriram Stadium, home of Buriram United**<br>2019 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:%E0%B8%8A%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B8%AD%E0%B8%B2%E0%B8%A3%E0%B8%B5%E0%B8%99%E0%B9%88%E0%B8%B2_%E0%B8%AD.%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87_%E0%B8%88.%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5%E0%B8%A3%E0%B8%B1%E0%B8%A1%E0%B8%A2%E0%B9%8C_Chang_Arena,Buriram,Thailand_(10).jpg)
-<br clear="left">
-
----
-
-## ✅ live · UFC Heads to Kazakhstan for the First Time and Back to Japan After Almost a Decade
-`2026-12-15-news-96cb90` · 2026-12-15
-
-<img src="../docs/photos/c/57558f5d474e26ad-640.jpg" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **Almaty**<br>2026 · CC0 · [source](https://commons.wikimedia.org/wiki/File:Almaty_K%C3%B6k_T%C3%B6be.jpg)<br>AI sees: _Skyline of Almaty, Kazakhstan_
-<br clear="left">
-
-<img src="../docs/photos/c/ec851648d56aa1fd.jpg" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **Shavkat Rakhmonov**<br>2024 · CC0 · [source](https://commons.wikimedia.org/wiki/File:Shavkat_Rakhmonov_(cropped).jpg)<br>AI sees: _Shavkat Rakhmonov_
-<br clear="left">
-
-<img src="../docs/photos/c/ebc30f1b6c73b666-640.jpg" width="240" align="left" hspace="10">
-
-**3. 🟢 OK**<br>Caption: **Saitama Super Arena**<br>2018 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Saitama_Super_Arena_02.jpg)<br>AI sees: _exterior of Saitama Super Arena in Japan_
-<br clear="left">
-
----
-
-## ✅ live · Six in a Row: Hataw Pilipinas Rule East Asian Baseball Again, and Now the Road Leads Towards LA 2028
-`2026-12-15-news-28a897` · 2026-12-15
-
-<img src="../docs/photos/c/6491fd9441103c45-640.jpg" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **Rizal Memorial Baseball Stadium**<br>2026 · CC BY-SA 2.0 · [source](https://commons.wikimedia.org/wiki/File:Rizal_Memorial_Baseball_Stadium_-_aerial_view_-_December_13,_2026.jpg)<br>AI sees: _an aerial view of a baseball stadium lit up at night during a game_
-<br clear="left">
-
-<img src="../docs/photos/c/0b9a54514ccacf1a-640.jpg" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **Rizal Memorial Sports Complex**<br>2015 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Rizal_Memorial_Sports_Complex_birdseye.jpg)<br>AI sees: _aerial view of the Rizal Memorial Sports Complex_
 <br clear="left">
 
 ---
