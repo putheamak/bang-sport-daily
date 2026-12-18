@@ -1,22 +1,19 @@
-2026-12-17 14:29:38,791 INFO Importing editor's article: 2026-12-17-svay-rieng-lion-city-draw.md
-2026-12-17 14:29:38,791 INFO Adapting to zh ...
-2026-12-17 14:29:39,521 INFO Gemini models available: 27 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
-2026-12-17 14:29:59,948 INFO Looking up photos for 2026-12-17-news-54f655: ['Morodok Techo National Stadium', 'Lennart Thy', 'Lion City Sailors F.C.', 'Martins Júnior', 'Matthew McConkey', 'Mark Jackson']
-2026-12-17 14:30:00,073 INFO Photo check Morodok_Techno_Stadium_in_2021.png (Wikimedia Commons, 1073x631): OK, licence 'CC BY-SA 3.0'
-2026-12-17 14:30:00,073 INFO Photo for 'Morodok Techo National Stadium': Morodok_Techno_Stadium_in_2021.png (中国新闻社, CC BY-SA 3.0)
-2026-12-17 14:30:00,180 INFO Photo check LennartThy10Dec2026.jpg (Wikimedia Commons, 261x264): REFUSED, smaller than 400 px wide (licence 'CC BY-SA 4.0' is fine)
-2026-12-17 14:30:00,180 WARNING No free-licence photo for 'Lennart Thy' (LennartThy10Dec2026.jpg)
-2026-12-17 14:30:00,684 INFO Photo check Dr._Martins_Junior.jpg (Wikimedia Commons, 573x728): OK, licence 'Public domain'
-2026-12-17 14:30:00,684 INFO Photo for 'Martins Júnior': Dr._Martins_Junior.jpg (Unknown author Unknown author, Public domain)
-2026-12-17 14:30:01,031 INFO Photo check Mark_Jackson_2013_(cropped).jpg (Wikimedia Commons, 867x1260): OK, licence 'CC BY 2.0'
-2026-12-17 14:30:01,032 INFO Photo for 'Mark Jackson': Mark_Jackson_2013_(cropped).jpg (Matthew Addie, CC BY 2.0)
-2026-12-17 14:30:01,089 INFO Cover photo of 2026-12-17-news-54f655 changed: another story already uses that picture
-2026-12-17 14:30:07,755 INFO Photo check 2026-12-17-news-54f655 #1 'Martins Júnior': WRONG — looks like a drawing / old portrait (Dr.)
-2026-12-17 14:30:14,773 INFO Photo check 2026-12-17-news-54f655 #2 'Morodok Techo National Stadium': OK
-2026-12-17 14:30:22,254 INFO Photo check 2026-12-17-news-54f655 #3 'Mark Jackson': WRONG
-2026-12-17 14:30:22,518 INFO Exported 2 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-17
-2026-12-17 14:30:23,243 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
-2026-12-17 14:30:23,366 INFO Stories kept out of Google: 76
-2026-12-17 14:30:27,731 INFO Website built: 160 published stories, 493 pages
-2026-12-17 14:30:27,731 INFO Imported 1 editor's article(s): 2026-12-17-news-54f655
-2026-12-17 14:30:27,734 INFO Gemini today (2026-12-17, Pacific): gemini-3.8-flash 8 ok / 0 failed (11,139 in / 6,466 out tokens) · estimated cost if billed: US$0.033
+2026-12-18 09:31:58,273 INFO Importing editor's article: 2026-12-18-laliga-cctv-real-madrid-blackout.md
+2026-12-18 09:31:58,273 INFO Adapting to zh ...
+2026-12-18 09:31:58,946 INFO Gemini models available: 30 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
+2026-12-18 09:32:21,523 INFO Looking up photos for 2026-12-18-news-9e1274: ['Santiago Bernabéu Stadium', 'Javier Tebas', 'Kylian Mbappé']
+2026-12-18 09:32:21,658 INFO Photo check Estadio_Santiago_Bernabéu_-_Real_Madrid-Real_Sociedad.jpg (Wikimedia Commons, 8160x6120): OK, licence 'CC0'
+2026-12-18 09:32:21,659 INFO Photo for 'Santiago Bernabéu Stadium': Estadio_Santiago_Bernabéu_-_Real_Madrid-Real_Sociedad.jpg (Badefa, CC0)
+2026-12-18 09:32:21,737 INFO Photo check Javier_Tebas_en_2024.jpg (Wikimedia Commons, 3164x4221): OK, licence 'CC BY-SA 4.0'
+2026-12-18 09:32:21,737 INFO Photo for 'Javier Tebas': Javier_Tebas_en_2024.jpg (Rafa Aparicio FotosLaLiga, CC BY-SA 4.0)
+2026-12-18 09:32:21,840 INFO Photo check Kylian_Mbappe_France_v_Senegal_16_June_2026-391_(cropped).jpg (Wikimedia Commons, 2201x3301): OK, licence 'CC BY-SA 4.0'
+2026-12-18 09:32:21,840 INFO Photo for 'Kylian Mbappé': Kylian_Mbappe_France_v_Senegal_16_June_2026-391_(cropped).jpg (Bryan Berlin, CC BY-SA 4.0)
+2026-12-18 09:32:28,161 INFO Photo check 2026-12-18-news-9e1274 #1 'Bernabéu (stadium)': OK
+2026-12-18 09:32:34,654 INFO Photo check 2026-12-18-news-9e1274 #2 'Javier Tebas': OK
+2026-12-18 09:32:41,814 INFO Photo check 2026-12-18-news-9e1274 #3 'Kylian Mbappé': OK
+2026-12-18 09:32:42,058 INFO Exported 1 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-18
+2026-12-18 09:32:42,671 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
+2026-12-18 09:32:42,774 INFO Stories kept out of Google: 76
+2026-12-18 09:32:48,344 INFO Website built: 161 published stories, 495 pages
+2026-12-18 09:32:48,345 INFO Imported 1 editor's article(s): 2026-12-18-news-9e1274
+2026-12-18 09:32:48,347 INFO Gemini today (2026-12-18, Pacific): gemini-3.8-flash 4 ok / 0 failed (5,620 in / 2,991 out tokens) · estimated cost if billed: US$0.015
