@@ -4,6 +4,31 @@ Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
+## 📝 DRAFT · Silver for Malaysia: Egypt Win the World Squash Team Final, but Sivasangari's Side End a 12-Year Wait
+`2026-12-19-news-cf0710` · 2026-12-19
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Nour_El_Sherbini_at_the_2023-24_PSA_World_Tour_Finals-4_%28cropped%29.jpg/1280px-Nour_El_Sherbini_at_the_2023-24_PSA_World_Tour_Finals-4_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**1. 🟢 OK** · cover<br>Caption: **Nour El Sherbini**<br>2024 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Nour_El_Sherbini_at_the_2023-24_PSA_World_Tour_Finals-4_(cropped).jpg)<br>AI sees: _Nour El Sherbini playing squash_
+<br clear="left">
+
+---
+
+## 📝 DRAFT · JDT Clear, Five Clubs Packed Behind Ratchaburi: Where the Shopee Cup Stands Before Its Break Until February
+`2026-12-19-news-2ce610` · 2026-12-19
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Gelora_Bandung_Lautan_Api.JPG/1280px-Gelora_Bandung_Lautan_Api.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**1. 🟢 OK** · cover<br>Caption: **Gelora Bandung Lautan Api Stadium**<br>2013 · CC BY-SA 3.0 · [source](https://commons.wikimedia.org/wiki/File:Gelora_Bandung_Lautan_Api.JPG)<br>AI sees: _Gelora Bandung Lautan Api Stadium interior_
+<br clear="left">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/e0/Aerial_view_of_Sultan_Ibrahim_Stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+
+**2. 🟢 OK**<br>Caption: **Sultan Ibrahim Stadium**<br>2020 · CC BY 3.0 · [source](https://commons.wikimedia.org/wiki/File:Aerial_view_of_Sultan_Ibrahim_Stadium.jpg)<br>AI sees: _aerial view of Sultan Ibrahim Stadium_
+<br clear="left">
+
+---
+
 ## 📝 DRAFT · Andrey Rublev Outlasts Daniil Medvedev to Claim Moscow WOW Cup Title
 `2026-12-06-news-377ef8` · 2026-12-06
 
