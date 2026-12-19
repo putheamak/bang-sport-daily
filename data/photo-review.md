@@ -1,4 +1,4 @@
-# Photo review — 2026-12-19
+# Photo review — 2026-12-20
 
 Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look at: 0**
 
@@ -105,26 +105,6 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 <img src="../docs/photos/c/d297230cb6db425d-640.jpg" width="240" align="left" hspace="10">
 
 **2. ⚪ not checked**<br>Caption: **Morodok Techo National Stadium in Phnom Penh, where Svay Rieng and Lion City Sailors drew 2-2**<br>2021 · CC BY-SA 3.0 · [source](https://commons.wikimedia.org/wiki/File:Morodok_Techno_Stadium_in_2021.png)
-<br clear="left">
-
----
-
-## ✅ live · Two-Time Champions, Four Coaches, First Win: Moya Keeps Buriram's Shopee Cup Defence Alive in Manila
-`2026-12-16-news-460683` · 2026-12-16
-
-<img src="../docs/photos/c/82228783253ca155-640.jpg" width="240" align="left" hspace="10">
-
-**1. ⚪ not checked** · cover<br>Caption: **Héctor Bidoglio, then Johor Darul Ta'zim coach, in April 2024. He took charge of Buriram United on 30 November 2026**<br>2024 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Johor_Darul_Ta%27zim_v_Lion_City_Sailors_63.jpg)
-<br clear="left">
-
-<img src="../docs/photos/c/56c1411319d4d23a.jpg" width="240" align="left" hspace="10">
-
-**2. ⚪ not checked**<br>Caption: **Raúl Caneda, who left Buriram United in late November after less than a month in charge**<br>2012 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Raul_Caneda2.jpg)
-<br clear="left">
-
-<img src="../docs/photos/c/88841a5fc2611c01-640.jpg" width="240" align="left" hspace="10">
-
-**3. ⚪ not checked**<br>Caption: **Buriram Stadium, home of Buriram United**<br>2019 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:%E0%B8%8A%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B8%AD%E0%B8%B2%E0%B8%A3%E0%B8%B5%E0%B8%99%E0%B9%88%E0%B8%B2_%E0%B8%AD.%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87_%E0%B8%88.%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5%E0%B8%A3%E0%B8%B1%E0%B8%A1%E0%B8%A2%E0%B9%8C_Chang_Arena,Buriram,Thailand_(10).jpg)
 <br clear="left">
 
 ---
