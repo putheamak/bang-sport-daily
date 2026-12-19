@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T13:45:28+00:00",
+  "updated": "2026-12-19T15:12:41+00:00",
   "stories": [
     {
       "key": "13b1bc160b",
@@ -7,11 +7,11 @@
       "summary": "Ислам Махачев подписал контракт с американской лигой вольной борьбы RAF БО Спорт",
       "lang": "ru",
       "sport": "combat",
-      "outlets": 11,
-      "growth": 0,
-      "heat": 27.29,
+      "outlets": 12,
+      "growth": 1,
+      "heat": 30.92,
       "published": "2026-12-19T10:17:00+00:00",
-      "latest": "2026-12-19T11:47:10+00:00",
+      "latest": "2026-12-19T15:04:00+00:00",
       "refs": [
         {
           "source": "БО Спорт",
@@ -49,40 +49,80 @@
           "title": "Чемпион UFC Ислам Махачев подписал контракт с борцовской лигой RAF"
         },
         {
-          "source": "Спорт-Экспресс",
-          "link": "https://www.sport-express.ru/martial/wrestling/freestyle/news/mahachev-podpisal-kontrakt-s-ligoy-raf-2487816/",
-          "title": "Махачев подписал контракт с лигой RAF"
+          "source": "Meta MMA",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWExZdU1nRG0yUUFwbVRJcmNrUnZKZUxBUXljNFNEVlVJVVVZdGNqdDI0dTJFUG1YZ09DbHdZeEZHXzJadGZ1QlVwT3B0N2xQQXNVZ1kxRThscE1PajdMVGRDaHh6UDJMM3VNeG50WmU2OUxINXZrY2R2NHZzX1htUHFhbDF4RUJIM2hKTE1tRkpUSmtONVlxckw1RnY2bWw5OXhmRnJDaDJ5SDltaGhSLTJvQ1VFQ1gwV0JKakMzMW9DSDNlUzlqUlFUempPa2kyWFlWb1lxRC1jQTZYaXc?oc=5",
+          "title": "Ислам Махачев подписал контракт с RAF, кто может стать его соперником"
         }
       ],
       "first_seen": "2026-12-19T13:45:28+00:00"
     },
     {
-      "key": "ff34d08faa",
-      "title": "Man City vs. Hull City LIVE: Premier League score, updates and commentary",
-      "summary": "Man City vs. Hull City LIVE: Premier League score, updates and commentary ESPN",
+      "key": "1ca3762101",
+      "title": "Newcastle run riot against Brentford after Caoimhin Kelleher red card",
+      "summary": "Brentford 1-4 Newcastle: Goalkeeper Kelleher was sent off in the first half with the home side 1-0 up",
       "lang": "en",
       "sport": "football",
-      "outlets": 11,
+      "outlets": 12,
       "growth": 0,
-      "heat": 27.22,
-      "published": "2026-12-19T13:38:23+00:00",
-      "latest": "2026-12-19T13:38:23+00:00",
+      "heat": 30.12,
+      "published": "2026-12-19T14:50:49+00:00",
+      "latest": "2026-12-19T15:06:10+00:00",
       "refs": [
         {
-          "source": "ESPN",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVEFvVTJSOEowWE9MS3dZMGVoSlFaRjFWbGEtVXQ5OFRacXBqMUVUMWw1NTE2RkVJX01GV0dBdHpSRjNmX1JEY0I1a2U1al95UUx6MEd0N2tJTDNVdzVPcGNIaHFtdk5WX2dPOEp1RnhjZEd4SzhEMWt3bkx4MFkzWFh2YmcyVndWU2hBckcza1lEMzdMZi12TjIyV3NBQ0dOajI2ak9oNUw?oc=5",
-          "title": "Man City vs. Hull City LIVE: Premier League score, updates and commentary"
+          "source": "The Independent – Sport",
+          "link": "https://www.independent.co.uk/sport/football/brentford-newcastle-premier-league-goals-kelleher-red-card-b3105701.html",
+          "title": "Newcastle run riot against Brentford after Caoimhin Kelleher red card"
         },
         {
-          "source": "CNET",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNenlvNERvZHUwSnBkdzh0eFJEUG9oTU54TGlBQ2ZBRUV0Yzcxa3JURS1UYzNaOTRNZFNYdG5HZ19CeE5UZzZDTDI5N1BkdzBNT2lGN2tFZkxCdTNQMlB6Y1R0RzdDWndVUG1RZ0VDMzBSYzFIOEVNQ0JsYWdmN0htQlNNS2JidDJnLW5CVFB3WXNWOXhVOVE?oc=5",
-          "title": "Premier League Soccer: Stream Man City vs. Hull Live From Anywhere"
+          "source": "Yahoo Sports – Soccer",
+          "link": "https://sports.yahoo.com/soccer/articles/brentford-dealt-double-blow-caoimhin-132033727.html",
+          "title": "Brentford dealt double blow after Caoimhin Kelleher red card"
+        },
+        {
+          "source": "The Guardian Sport",
+          "link": "https://www.theguardian.com/football/2026/dec/19/brentford-newcastle-premier-league-match-report",
+          "title": "Newcastle hit four to crush Brentford after costly Caoimhín Kelleher red card"
         },
         {
           "source": "Sky Sports",
-          "link": "https://www.skysports.com/football/manchester-city-vs-hull-city/live/559601",
-          "title": "Man City vs Hull City LIVE!"
+          "link": "https://www.skysports.com/football/brentford-vs-newcastle-united/report/559596",
+          "title": "Barnes hits double as Newcastle run riot at 10-man Brentford after Kelleher red"
         },
+        {
+          "source": "The Killeen Daily Herald",
+          "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOdmpRcmhtbVJhTEZZa1F3di1XNmQ2ZjZwQzZZdnpJdk1XN2V6VmVuM0xMN2p4ZGV4SHhZalpobW14MEwzY2lINWpkaWpEZU0wdnFkOGRsN05yWU9CaWM5RTNKeV9ZWjhtX1E3YmgwbnhteFFvR1g2ejdNRWJHUEc5dkVEN3BwaDdJUUNFb0pCU1p6c0p5V2Vfb1lPNzlKd0dGYVdYdEZiSjBIZXFINU91MllUTjJReWhkWnp2dVZPVzkwOTFIS0RqLU01aTVlTWdRMDV6cWF4bzdaY3Uzei1VbGllZnN0WmVOc1Q1LWJEdWRLWWEtU2ZCc3hxLVNCNlhmOG5SRTYwZTBJdGlN?oc=5",
+          "title": "Premier League's highest-scoring fixture delivers again as Newcastle powers past 10-man Brentford"
+        },
+        {
+          "source": "WFTV",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5sRnJFQlpPYjhQTWVrMEpfakpJM1dlcFlLNVRWTUFOQVJodnF1VlRmbTJFLUZMdFB3R0ZZNm9aU2FnZWdON2QzMFFscG5FU3A2SHRRWGpJRUl6aldnMnFJTzRsWVZ5RkdueGZ0WE05N3NNdjlleEZMOHdJSdIBjwFBVV95cUxOSWVCNGpFbTBRcFVCUUE5eDJ4djhPQTUyQ1BQaklkcnJWb1poVTg4UG1EdFhoa0lPVFBnb1A0bHFKV3hNRFlWcWpQSl9TS1NpZms0end5azg4WDlHYWNRODg3R3BQTkNDZENtbFRlVUZzZDZxamxBTldkV01ZbnhqUDB6SUZIeG41b0xjanFLNA?oc=5",
+          "title": "Premier League's highest-scoring fixture delivers again as Newcastle powers past 10-man Brentford"
+        },
+        {
+          "source": "Corsicana Daily Sun",
+          "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQeHBoV3AzNU9laEU3QXo5dTM3eXBfSW9IdEdHclpXaTd1S3dGVUkxQi1qMThJZXRrbkF1V1lLY25rbTNCd3BkTzB2VzU1ZWZfV0Ywd2dJQkhwMEdyNEJ2dlRwMFNkQ1NCeVNWWUpZb1ZRU1l5c1FUZklkcXRKSzloUjRTNGVRS1NYV0lWSFdxQWNPY2d1RGthTU1tcHk1dGIwd3NIOVdVWk1HRld3YTJoRnlpM21TSzJMRVNtbUlqUUhTczBjZHF4NDRrVkROU0VINmhBNjZkaFpkWlhnMlk3bHBOWmQtTkpGU1E0LWFjeEwtOTVybUpqdlZ2cVIwTnNhSl8tQmdYeGlaclJuRk5RZ0Nrc0dYYk8zb2JKblZPXzh1YS1zQnljY09VOA?oc=5",
+          "title": "Premier League's highest-scoring fixture delivers again as Newcastle powers past 10-man Brentford"
+        },
+        {
+          "source": "Premier League",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1rUzhsQTB1ejgxZHpRbGlfdlRkRlJTOVNJME53UDNWR3ZrcEpXWFBtRy1jZ1BBOUNkOFBSaWI4a2s3YkRTc29sREY0czhpY1JjcXBSbmZoQlU?oc=5",
+          "title": "Premier League statement"
+        }
+      ],
+      "first_seen": "2026-12-19T15:12:41+00:00"
+    },
+    {
+      "key": "b695d3055e",
+      "title": "English Soccer Regulator Launches Investigation Into Premier League's Hull City",
+      "summary": "English Soccer Regulator Launches Investigation Into Premier League's Hull City Bleacher Report",
+      "lang": "en",
+      "sport": "football",
+      "outlets": 12,
+      "growth": 0,
+      "heat": 28.86,
+      "published": "2026-12-18T20:01:46+00:00",
+      "latest": "2026-12-19T15:04:33+00:00",
+      "refs": [
         {
           "source": "Bleacher Report",
           "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQUs4dXIybWE4VHZUd1JOUUE3Wk91ZHFBMlJaeUR5WHh5VlJXWWVTQjdNV1FzQzZxQlFDREJYQ2RhT2hVTC13TU03Qi1GMV9mNGFfMmxrWWdkWEJvaEljY3V6eFRKeGxwVEZmYXB0Mnp4N1ZRMXlLaW9uWjE0ZGFPZmJxMjBfQ2FTWXJXOVdESHBwNDZHQy0xM19mRy0tY29sOExJa2RYZ2N6ZExjaHpwb3ltanZKS19YYnc?oc=5",
@@ -104,25 +144,50 @@
           "title": "English soccer regulator launches investigation into Premier League's Hull City"
         },
         {
-          "source": "The Guardian Sport",
+          "source": "The Guardian – Football",
           "link": "https://www.theguardian.com/football/live/2026/dec/19/manchester-city-hull-leeds-fulham-bournemouth-coventry-premier-league-updates",
           "title": "Manchester City v Hull, Leeds v Fulham: Premier League, EFL and more – live"
+        },
+        {
+          "source": "Yahoo Sports – Soccer",
+          "link": "https://sports.yahoo.com/soccer/articles/confirmed-line-ups-manchester-city-134500084.html",
+          "title": "Confirmed Line-Ups: Manchester City vs Hull City (Premier League)"
+        },
+        {
+          "source": "ESPN",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNGpjMWJ0d0wxUTJsbjhIMk5xd0JObVhqRzJPZ0diLThnX3NRR0Q5TXhWdmZXRVVaR3gyRmw4Y1lxbDlqZU9JdUJNVjg2QXgxREYzNWpkQ21UZ3JIUHlDQmlQd1ZZZHJqQk44UlFneFNVLXExRzJMZThpQ3JuR0NVZEppV0lQVk81NzRzWUlsWW1xR3dxeEU3Z1Zsa1pIa19EUnpWUklYWl8wQQ?oc=5",
+          "title": "Man City vs. Hull City LIVE: Premier League score, updates and commentary"
+        },
+        {
+          "source": "Sky Sports – Football",
+          "link": "https://www.skysports.com/football/manchester-city-vs-hull-city/live/559601",
+          "title": "Man City vs Hull City LIVE!"
         }
       ],
-      "first_seen": "2026-12-19T13:45:28+00:00"
+      "first_seen": "2026-12-19T09:43:00+00:00"
     },
     {
-      "key": "622a0bc641",
-      "title": "Berrettini withdraws from the Australian Open",
-      "summary": "Berrettini withdraws from the Australian Open ATP Tour",
+      "key": "ea52ca540b",
+      "title": "Nick Kyrgios misses Australian Open wildcard, door open for Serena",
+      "summary": "Nick Kyrgios will not feature in the men’s singles draw at next month’s Australian Open after missing out when the final wildcards for the first Grand Slam tournament of 2027 were announced on Friday. But organizers left one wildcard available in the women’s singles, keeping the door open for a return by the 45-year-old Serena",
       "lang": "en",
       "sport": "tennis",
       "outlets": 11,
-      "growth": -3,
-      "heat": 26.44,
-      "published": "2026-12-18T20:17:34+00:00",
-      "latest": "2026-12-19T13:01:29+00:00",
+      "growth": 0,
+      "heat": 28.36,
+      "published": "2026-12-19T22:07:15+00:00",
+      "latest": "2026-12-19T22:07:15+00:00",
       "refs": [
+        {
+          "source": "Inquirer Sports",
+          "link": "https://sports.inquirer.net/712212/nick-kyrgios-misses-australian-open-wildcard-door-open-for-serena",
+          "title": "Nick Kyrgios misses Australian Open wildcard, door open for Serena"
+        },
+        {
+          "source": "Malay Mail – Sports",
+          "link": "https://www.malaymail.com/news/sports/2026/12/18/kyrgios-misses-australian-open-singles-wildcard-door-remains-open-for-serena-williams-return/247675",
+          "title": "Kyrgios misses Australian Open singles wildcard, door remains open for Serena Williams return"
+        },
         {
           "source": "ATP Tour",
           "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBQTDFXU001Q1FqbmZHdmwxY2VpVDBwVEFTbWRYRTlBSmNlS3pvYlZvZjNBaG53YmJkNlBMZ002QUV4ZjZRM3BuVEp5bFNpYlI4SXN1akw1SVhBRXRDSFcteXVLdi1ib3dJZ1E3dEpUcU1OTk5YVWZQMnZZcW5NVEU?oc=5",
@@ -149,353 +214,65 @@
           "title": "Matteo Berrettini releases statement as he withdraws from the 2027 Australian Open"
         },
         {
-          "source": "NewsBreak: Local News & Alerts",
-          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPTVB0bG1qZ3N2dGhLU3l0RlFnV2p0dlNGQko2Tk5BQndiLUFqQ0p5bkpsTnRrTkt1UnhveEFZQ0ljRUJRUXV1bEN6M1BLdkNSUmNPR1JJV3pCMWh1VDQ4Nk5Scl9zTmhjMC1lNFg5Y2NTYllsS1dtSXpaR0NvVmE4TGJzckZHcE41U2dITFNZZWgxYzVZcVdiTHJNRXlTUmd6Rkx0cDljREhvUEZYNENCc1JEZGhBT1BwU0VjUVlaQWRqX3BnaVVQcnJZMWdQNUpnUUF1ajhtTkVJQ1hXcXU5MGFOVXllX1VkZWxuajFfUjhLOW5MQVM0R2syU2NBUQ?oc=5",
-          "title": "Two-Time Grand Slam Champion Earns Major Recognition Days After Son Secures Australian Open Wildcard"
-        },
-        {
-          "source": "The Guardian",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeFM2MVBWcFZiZmtFWjZSVG1vRlZ1R09KSmFkSW9PY09XS0p2S0pUa1Jlc3Jud2VZOVFXOVdFby1hY19KSnhoQVZWV08tblozTy11MkF6Ml9mQ3N4VWRraUVRa0JrZWVVNXZjRmFwQlFlN002RjdqX1p0VzMwemN0RW1jNlJ6aENkb25iZlZ0YnpkSHMxSEpGdmRnV0JMN1QxR1VmNE9jUkdxYU5JM0Vld0RzNFZ5WWZZeHEw?oc=5",
-          "title": "Wimbledon champion Marketa Vondrousova barred from Australian Open as a fan"
-        },
-        {
-          "source": "www.tennismajors.com",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPc3pZTFVWU285SUdvSm1lbXNVWGVwVllaOHFHajd5R0htMW1oN2txNktobmJXUy1GcS1uYlRsNWhOaFhzdGVMcHAzMWtNdHh0MzNZMjlsRy1VQW1RMnJwQlp0Q1FlMzJRVUp3clMtT042NE9KcmhBSHRtZ09KSkJqTV9icE5KUWRHZkNxWWRxbVo4VU9GMlRkWG15MnExR05UWkY4XzB4Q2FWdjg0SWUyN2hrbG13dEJCYmt3RnEta0dRTHVHSUJYZkdxWUJuNjlYVG1DeFYtSEw?oc=5",
-          "title": "Kyrgios misses out as Dellavedova, Schoolkate, Inglis and Micic get Australian Open 2027 wildcards"
+          "source": "The New York Times",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYm9FOUc1R2RQWVVsZTNaU0pocFZyel9zbFNOb1JhNjl2b2NneDJSWUZ2Nmd0THRuWW5JamdCQnlMLWZlYVA2aWsyWWI0TFpHMmJ5N3BSNklWWXllcGl0SkdqV3VWZEZTbFFObHRDQ1Nxai1KcVM0YVRVUHRXY0dMVXhxZm42VVVldWh6UkhMc3dZUVJxQ2N1di0zeUhwRktoUHRvcHdzZVZOQQ?oc=5",
+          "title": "Australian Open wild cards: No Nick Kyrgios as 111 wins earn Matthew Dellavedova Grand Slam debut"
         }
       ],
-      "first_seen": "2026-12-18T21:22:14+00:00"
+      "first_seen": "2026-12-19T15:12:41+00:00"
     },
     {
-      "key": "4845c456a1",
-      "title": "UFC champion Islam Makhachev signs for RAF amid welterweight title limbo",
-      "summary": "Makhachev opted against defending his belt in January 2027, which resulted in the sanctioning of an interim title fight",
-      "lang": "en",
-      "sport": "combat",
-      "outlets": 10,
-      "growth": 0,
-      "heat": 25.2,
-      "published": "2026-12-19T10:12:14+00:00",
-      "latest": "2026-12-19T10:12:14+00:00",
-      "refs": [
-        {
-          "source": "Yahoo Sports – MMA",
-          "link": "https://sports.yahoo.com/mma/articles/ufc-champion-islam-makhachev-signs-101214165.html",
-          "title": "UFC champion Islam Makhachev signs for RAF amid welterweight title limbo"
-        },
-        {
-          "source": "The Independent – Sport",
-          "link": "https://www.independent.co.uk/sport/ufc/islam-makhachev-next-fight-ufc-raf-b3105640.html",
-          "title": "UFC champion Islam Makhachev signs for RAF amid welterweight title limbo"
-        },
-        {
-          "source": "The Independent",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNGFxcnIzeU5fV0RhWnlXUnZybGNTcTY2ZWJHZFVBbHpURlpQSUo4N3JSMzF0ZF9PNURKQzN3eUtlWmdiOVZka1NfQURVeHZSamZoc1ZPVXFQdnF2UEdDMjAtZkw0YlVOVEZ1X3hHQ1N4a19rVjBHaWRDUEdnLTRrVnhkdUZoVE9rM0xiTko1M0FDdw?oc=5",
-          "title": "UFC champion Makhachev signs for RAF amid welterweight title limbo"
-        },
-        {
-          "source": "AzerNews",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE05ZGRJbXBCYUpDOXUwS0YwVXdvbDZTM01qbm1QekN5ak82b3EwTmRsVktMZG5ZWlc5WjU3SmFBTTBydDRZaHhpVkxrNWN4YnpxZTZaMg?oc=5",
-          "title": "UFC champion Islam Makhachev signs contract with US wrestling league RAF"
-        },
-        {
-          "source": "Yahoo Sports",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQnlpb1BNR185X2JCMVJWVE1QaXd3N1hPT0hMc25UUzlDRzE4bzQtbjc3dlZ5NGotSjFHMnY5T0h1YTlKYzRFRmd5TTJTaTFzQVQ0Z2hWNG03Y3FXX2doOGw0QXpSLVdlcjg5UEdKS2UtSVpxNzd4SExvNy1NUkw3N25vNEF3XzdG?oc=5",
-          "title": "RAF signs UFC champion Islam Makhachev"
-        },
-        {
-          "source": "EssentiallySports",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQc3djM3kwVTNHNktfVXVycjVqNTRNaUxzcF9JQ1c3S3ZhVUp4VG0xVnFnTUt5MFF2ckFIanNHZ3NQZEVEQXIyZWZfWTY4bFoydVB6NnlBQ3RpRWk4ZUl2WnYyTzIweU9VVUxkVXg5WnlhNTB6Q1VfMGpWOFZ6aXR5aXNuVk55Q185cHIxb2E0Mm1idmRFSVVfanBmQ2UwNXAwV2xKdlI1dnZiUGoxYU9EZG0tcw?oc=5",
-          "title": "Islam Makhachev Signs With RAF While His UFC Welterweight Title Defense Awaits"
-        },
-        {
-          "source": "MMA Sucka",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNlJDTDVnS0hPYkVadmctcDduUnB5azV1amZCTThfak4wSVRBdURQSEFSUkY0MGR3NmcyQlgtQ0VnSlRqZ3dDanAwdnMzd09LRHpkSV9EOTJ5MzdQMUMzM196cWNFbzlDd1NMX0Q5TGU5OW5KYzFrVnI0VW9DeGlUckl5MUJyVWVQWmswc1BucEJPNXJLNk1zRVFrVXplNkZFcFVOYWZR?oc=5",
-          "title": "UFC Welterweight Champion Islam Makhachev Signs With Real American Freestyle"
-        },
-        {
-          "source": "MMA Mania",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOUhtVGVaVGlmd3Z1bEQ3UDUtaktuZlRhMTlzcEl3WlpWYnA5RnAwZm5jOUdsWDZ1Y2dJamtZRlJ4LW9ELUpEZzV4aUFQdGQyQ2xnR0V2QlNyRjkwVHdaSGlFMFplZnIySlZvRC1jODZSN3NySFZtQXBscVdYTVRBU2cydENoRktaQ1lJcWJ0cmJrUUh1VXY5ZmE3a190Q1RVOHRqNWZYOGg2OHY5Zzc5WTB3?oc=5",
-          "title": "Real Dagestani Freestyle? UFC champion Islam Makhachev signs with RAF"
-        }
-      ],
-      "first_seen": "2026-12-19T13:45:28+00:00"
-    },
-    {
-      "key": "66df59b001",
-      "title": "Резцова выиграла гонку преследования Кубка России по биатлону в Уфе",
-      "summary": "Резцова выиграла гонку преследования Кубка России по биатлону в Уфе Rusbiathlon",
+      "key": "8fc360b395",
+      "title": "Мирра Андреева вошла в топ-10 самых высокооплачиваемых спортсменок Forbes с доходом $15,6 млн",
+      "summary": "Мирра Андреева вошла в топ-10 самых высокооплачиваемых спортсменок Forbes с доходом $15,6 млн Спорт Mail",
       "lang": "ru",
-      "sport": null,
-      "outlets": 10,
+      "sport": "tennis",
+      "outlets": 7,
       "growth": 0,
-      "heat": 24.42,
-      "published": "2026-12-19T12:27:48+00:00",
-      "latest": "2026-12-19T12:27:48+00:00",
+      "heat": 17.84,
+      "published": "2026-12-18T21:20:15+00:00",
+      "latest": "2026-12-19T14:30:53+00:00",
       "refs": [
         {
-          "source": "Rusbiathlon",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE95Szl0V09ueWVqMUFOaGZsUGthWVV0LUZiamRjQjQ2TkduUm1wTHJyeEY5RXJUS1FmWEVIUmhhbTdwbGZ4NnpEUm9lYWtnT0c0dTdsanFpc01GZw?oc=5",
-          "title": "Резцова выиграла гонку преследования Кубка России по биатлону в Уфе"
+          "source": "Спорт Mail",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBqLThtZlIwSDZBTnd1Xy1oQy1KRXh2SUY4VUVGUzBGTlFuQ2swdVhHeEI2N01MTWRwMU5QVUdTLVJmRnZycXNZVF9qU1JOWkl4RjhsQmcyRE4?oc=5",
+          "title": "Мирра Андреева вошла в топ-10 самых высокооплачиваемых спортсменок Forbes с доходом $15,6 млн"
         },
         {
-          "source": "LiveResult",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQd1lUalNScWVPc1Z2ejhsNnk0SERYUzM2V3NaOGVkRFRJcm9vd2VadkNxZzFadkNZMktKZTMxeU1WMDBSWjlPOTdfSUlBWkpLUGFEY1NJcDliS29PTWpveVQxdms2QXA5QjdsSjNwdlZSdWNvLTUycnczNEtPZko4X2p0aDE5dTFxUjRFS2FfanpzdnBxWmcza01iMkV4MWVwMUQ2RUZyVW80WWU2Vlpj?oc=5",
-          "title": "Резцова выиграла пасьют на этапе Кубка России по биатлону в Уфе"
+          "source": "Сноб",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdkdhdDNwdmgtcU5ER3dtalJFUVJzZW0tTm5Qdm1HbFFHOU1OSjliZ1RBVGl2Mi1HLVVXcHBnbXc5Sl80dUw0NVY1SnRIMzRfVi1aTjkySkEtUFZHeXZaVFNlNlBseFluNlJCN0RCN3pGUVBYWm9Yd0NlWDZ5bDdnWVJpY2Jaa3liZzNWTkpxUi16V0psVjZOODZoeEJqMmNubFHSAUJBVV95cUxQRFM4azl2SnloMW9VUDFIbTFsRjBmZXRpUmoxTFVDTGE1X3FIQlBMdjBVNTloUVZHVE1wYXlZRDgxQ0E?oc=5",
+          "title": "Мирра Андреева попала в рейтинг Forbes самых высокооплачиваемых спортсменок"
         },
         {
-          "source": "Советский спорт",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeFZTeDBtNVBzekF5UWxENUl0eEg0Q3IxUE1FZjBvMzIzb3pUcFFRVDA5NmRpUmc2ZjhiX0xVU2hXZENjaU9oNFpsTWdseTctN1hHN0swNGhpQk9yZkpZNlpraXVnWmxPQVNmb1lpS3Q0TGZwYlpoRGtKVHBRcGFmbW1lVF9fY1NDUW5wVmVZc0tJdDJadEZ4SDNVUTQ2NTM2VVBJMUZQSmVkVEVDVm8zWGdWQQ?oc=5",
-          "title": "Кристина Резцова выиграла гонку преследования на этапе Кубка России в Уфе"
+          "source": "Правила жизни",
+          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNUWt3WEFwWE9MTUViNlo4cFdxVTA5SXVVNGRobmlpQnRqY2tCQnEwM1Q3MzQyeXI4d2NYRXp4bjFWX0psYnhIQTFHa18yNlpablRpTDN5THZTeE9iT25CRUxHQklsNmZIRkRlN0VaTUpKSmtMb25WRExwc1NvZ0xSRjBmV05lX3lHRzFMQndCMThWR2o5LWNvcVVHNTJWUi16Q0VHV3RoVm9lNTNTZ2pRM210Tk8xMHZkb1h5MG9FMWlxNE00ek82aWpkWmd5X20ybHVkUW5heGsyak5ZYUZtbmNoVzk2dEFHUnNuTmhQaXFHd2VtSnhXYW55TQ?oc=5",
+          "title": "Российская теннисистка Мирра Андреева вошла в топ-10 Forbes самых высокооплачиваемых спортсменок года"
         },
         {
-          "source": "Спорт-Экспресс",
-          "link": "https://www.sport-express.ru/biathlon/news/biatlon-kubok-rossii-3-y-etap-v-ufe-kristina-rezcova-vyigrala-zhenskuyu-gonku-presledovaniya-rezultaty-gonki-19-dekabrya-2026-2487962/",
-          "title": "Резцова выиграла гонку преследования на этапе Кубка России в Уфе"
+          "source": "Чемпионат – Теннис",
+          "link": "https://www.championat.com/tennis/news-6746602-hochu-ustroit-den-kogda-mozhno-est-vsyo-podryad-andreeva-o-rozhdestvenskom-zhelanii.html",
+          "title": "Мирра Андреева раскрыла, о каком подарке на Рождество мечтает как теннисистка"
         },
         {
-          "source": "sport-express.net",
-          "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQYjZwZjY2UE13N2FOSjJCTWZUUkN1dmJZNHNyclNZRFFnbnNRU1l1X0phN1JSUlR6WE5DWkhGandsSnQ2dmh4a2Y5cDF5MnFDd3VvM3pSUVVLcGRvLS1TNHJQMldUQTRaeDZUWkVyS2RsbnVjQW5pWGNiZmhncTZ0OFo4NV9FQXo5VGRFc3R5Q3VDU3hIYXppX2JaUWVLeHI0RW5JaXZzM28yQjNSYTJJNzV6NkVtZTVJTlJsQ1MwNEpSOElaejRLVFB1VVdNNTFXS1hzN1Q3YWltRFJlcGxwdWk1dUd1ZERnY2JBdVhaenh1M1lIZldjdjgxQ29iV09NYzBWbVpsQ1VLUQ?oc=5",
-          "title": "Резцова выиграла гонку преследования на этапе Кубка России в Уфе"
+          "source": "Sport5.by",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOTBuTXJIRWRCWE5ZZi1EOEhZUkNlVXNPV0dKbzQ2SUtGVFlTMVlBQ0dYNTJocE5GSWs3LTRhTUxWSk5yOXJ1WF8xdnhId0JnYW5YRmYtYVRqR1R2aERHRU9UcXpKMXlUUVRfU2VFRGNCeXlqMlFrOHhuYU5TdUIzZFg4cFB1SG05ZGdYdFYtZWE?oc=5",
+          "title": "Мирра Андреева рассказала, что хотела бы сделать в Рождество"
         },
         {
-          "source": "Sportbox",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWjZMLXNhSWNVRGlZTXRxOEVLcDRlRncxQ3FDeXdQdmVPengzaDFPc0FrMnpCSVVxTUlvN0lWZlBPVUZoSmhhdGNEX2R5RDIzYVFhdVVYRzA0WDhENWtUenpoX1Y3TDMxclR4Y1pfZ1ZrU0J5a1pHVWRWT1FwMENMMkM2VGdxMmE5VXR1Q1dKY1kyNUZlVi1waHNfT0Q2NXYzaU5XQllLaWNqUHFNdXk5LUtORXVGMDNzRUFLS2dPbUs3emZtckEzLUlMRndFNjI2Z0F1NnBqc3Q?oc=5",
-          "title": "Биатлонистка Резцова выиграла гонку преследования на этапе Кубка России в Уфе"
+          "source": "GoTennis.ru",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRXZ5TWtTck5NMUMwLXl5Z25aNXo2TmIzOFkxdmRmZXp2NkJQR2xaTnVGN1RDQ3hIU08xMTZkLW5SWmhLX2FqOVVJSVNFcVlUSUNUUTdsZG04QURWT3RmbkhSQ212V2g2Q1RuSXFGcnZpZnlzMzU5aVZ6LUFTbFMzV1pVaklKMGE2NTRfSEdudmVxSDFZeU9TNDNUZ0E4NTRfU3g3eWk2SDM0a1BfLVl3RFBycDBxRk9YbWltYlExemhzSjJoRkdHaDFHUHJEc1Nu?oc=5",
+          "title": "Прошла жеребьёвка выставочного турнира в Инчхоне, где сыграют Мирра Андреева, Елена Рыбакина и Арина Соболенко"
         },
         {
-          "source": "РИА Новости Спорт",
-          "link": "https://ria.ru/20261219/reztsova-2139699038.html",
-          "title": "Резцова выиграла пасьют на третьем этапе Кубка России в Уфе"
-        },
-        {
-          "source": "Olympteka.ru",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE82dldSUDd3RGkwcGs1UTJyRTRLMDI4MHZXandUN1FEMEJpSTd6T2x2RXhWNmhod0l6U1ZzM1RMUV9kQUQ3SzhiX1RqcHcxU1NVbkpuSUtsTzlGMDhtdXZzVg?oc=5",
-          "title": "Дубль Кристины Резцовой на Кубке России в Уфе: биатлонистка выиграла гонку преследования"
+          "source": "Спорт уик-энд",
+          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQRm10Smd4c1MtQnE2NlpEdGMzVmxaa19fNlhxc1BUN0ZXUFVzSjFOSUpMSjZzdk9kb3NHR1ZIcHlyTkppRjZodmxQYkZtTGs1Y1VTNzVJNW9pREQtS1FGNUxsNFl4RHlkSFJvQTJXUkNwQlpvZWZJQ0xUbW9qQWdZMGpYVHl2MWMwamQ3czh1M0VvVmw5N3I2cWhHSFBOMm05MlhlZW5ReF82YmpKYXJSSXNSaGNhYlZZa2hhUEFxdmZlaHBYbkdkZFlwYkRjaFVnUFJBV1J2SGM2cXA5NVJNdkUxSkNJemNMczdaY1pVS2RwemdhcXBFRGFzR2owQzFRWjZtTA?oc=5",
+          "title": "Мирра Андреева решила уже в январе попытаться взять титул первой ракетки мира. Расклад непростой, но шансы есть. КАЛЕНДАРЬ-2027"
         }
       ],
-      "first_seen": "2026-12-19T13:45:28+00:00"
+      "first_seen": "2026-12-19T15:12:41+00:00"
     }
   ],
   "known": {
-    "3074f056b4": {
-      "key": "3074f056b4",
-      "title": "Manchester United playing the right tune to be the Premier League’s Christmas No 20 | Max Rushden",
-      "summary": "Manchester United playing the right tune to be the Premier League’s Christmas No 20 | Max Rushden The Guardian",
-      "lang": "en",
-      "sport": "football",
-      "outlets": 8,
-      "growth": 0,
-      "heat": 20.59,
-      "published": "2026-12-17T18:48:00+00:00",
-      "latest": "2026-12-17T20:53:00+00:00",
-      "refs": [
-        {
-          "source": "The Guardian",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQLWVvcE5UVDF0ZzA4MGdGNFh1dzByb3lnUUc0VnlpUGp0dDBZcElDN1J4VFNrLXVSNG5fdXFOQURFQTNmd3hUZlRTUWRNS1laMnMzMWlHUHJzSnVuOHdpT0ZMSG9fQi1MTzNNNk80dmhRTTlBLTdZVXFBbTZab0tKVXB5VFF0S05jMDE0YUZuSFdYNWstWmZxakxBTHl1eVFVQ2ZtRjM5eTd4UllhbURUQWU4RkVjTTBWXzh3OXlRU3JyUQ?oc=5",
-          "title": "Manchester United playing the right tune to be the Premier League’s Christmas No 20 | Max Rushden"
-        },
-        {
-          "source": "The Guardian Sport",
-          "link": "https://www.theguardian.com/football/2026/dec/17/manchester-united-premier-league-christmas-bottom-table-mauricio-pochettino",
-          "title": "Manchester United playing the right tune to be the Premier League’s Christmas No 20 | Max Rushden"
-        },
-        {
-          "source": "Yahoo Sports",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdzA0SWIyYmRubWdmYTdXUWkybkdZU0xaR2VFV3AzVTl2cTR6cXNDbE44ZXNHT0FiSDh3cXBZR2ctM0MwODhkbDNhQzFIZ3FTWnZZRFZaSC12QmVTSkFydzllV0E1eDFtYWJKQTVkc3NKa3RjdGtqYXcxOGNJbzM1NU42Mkx4SGx2SmtZS210SGNKeEZ3bjlfYWhfdw?oc=5",
-          "title": "Brother of Manchester City Goalkeeper Would \"Love\" Reunion at Premier League Club"
-        },
-        {
-          "source": "Yahoo Sports – Soccer",
-          "link": "https://sports.yahoo.com/soccer/articles/brother-manchester-city-goalkeeper-love-203000322.html",
-          "title": "Brother of Manchester City Goalkeeper Would \"Love\" Reunion at Premier League Club"
-        },
-        {
-          "source": "Dave.Sport",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE16eUxuckJ6U2twWGthMWl5Tm9yMG00VFI0TmM0U1ZzMVltUjdGM05NT3d1dWxRMjlRTFltMGRNbmN0NlU0VUtsRmhXOHp0dGprdFZYOVJIWWRBU1R5NlpsUmRKeWpRbU5ndWRzbE9TeGlGYjhoc2c?oc=5",
-          "title": "Premier League News Today: Lampard Opens Up, Liverpool Bans and Simakan’s Fit at United"
-        },
-        {
-          "source": "Diario AS",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZ0xuWnF2QUdNWGw2Zjd0UmJQVEpSTEpXa2NRZUZFb09GR25UN1B5aU5zVGpPV1lQVnFGOGtCSmxCUURmcnNvM0RzUmFvRlZrYlZLYWNmLUM1bmFZa0NhNFRRUE9PcjZURm8zaXdTTzBXSWdqaTRiM1N5Z0tpMzRDNDhYaEJxNDVrbzZQak8xMG9fSTNoNlpNTWhyNEQzRDlfcEstVFMtR2p1TnhSbEpxQ3hqUWJ5YWdZN1dhczk5TjdsbFJIZEHSAdoBQVVfeXFMTnNXVU1SR3JZN2lZaVpqUm9FQkgzaWZQWjlYc2E2UVFvWEFTanFnLWVNaGZpTnp0ZlhmeVhBeUVTcG51cF84cHl1dDM1dFVMRzUwc2x3eXR5c2xaSE1sLTlwY1VnQUZXLXFJM0hmbzd0RTJ6RExlOEtnQ1ItOXJaYi1uQWQ0b0VvOGJCTHJVVkt4VlRxTzJWbk54VlZBcEgteGhTUmluMWpuaTdTRGRrcjZVeTZyZV9GR2VGQmNkUkNjLUZNcWtmWF9kTS1oR2oybWFkVGotRnJFX3c?oc=5",
-          "title": "Manchester United’s Premier League relegation chances: Where the numbers stand after 15 games"
-        },
-        {
-          "source": "The New York Times",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVXV3VmxnaDFFQmJwRl80YWwxYjlnT3NFM0t6M0Y2UXpYV1ZvM3RUaURZMU1YNE9kd2xCbUFlQXM1c3JqaV9JMGFWWXlMT2E2N2lOUkRNZlhvc1JFTzc1ekJBMHROdTFQWEVGNlF2R1ZRNDFPS093Ri1iR29QcUdwVFNZSllhRUdfV1lwblBfNnU?oc=5",
-          "title": "Ranking the 50 best players in the Premier League this season – and still none from Man United - The Athletic"
-        },
-        {
-          "source": "BBC Sport – Football",
-          "link": "https://www.bbc.co.uk/sport/football/articles/cwr5gy9ne006o?at_medium=RSS&at_campaign=rss",
-          "title": "Does being bottom of Premiership at Christmas mean you're doomed?"
-        }
-      ],
-      "first_seen": "2026-12-17T21:31:32+00:00"
-    },
-    "669ce9db3c": {
-      "key": "669ce9db3c",
-      "title": "CBA常规赛第14轮：浙江队客场胜广东队 豪取六连胜",
-      "summary": "中新社广东东莞12月17日电 (记者 张璐)2026-2027赛季中国男子篮球职业联赛(CBA)常规赛第14轮比赛17日晚在广东东莞进行。浙江稠州金租队(简称“浙江队”)客场以79:55战胜广东东阳光队(简称“广东队”)，豪取六连胜的同时终结对手三连胜。",
-      "lang": "zh",
-      "sport": "basketball",
-      "outlets": 4,
-      "growth": 0,
-      "heat": 10.69,
-      "published": "2026-12-17T15:47:48+00:00",
-      "latest": "2026-12-17T15:47:48+00:00",
-      "refs": [
-        {
-          "source": "中国新闻网 体育",
-          "link": "https://www.chinanews.com.cn/ty/2026/12-17/10750728.shtml",
-          "title": "CBA常规赛第14轮：浙江队客场胜广东队 豪取六连胜"
-        },
-        {
-          "source": "中国新闻网",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5fNGNqLUVMaG1tV3FNRUFzYWNpeEJjaDlHRUotYXItQWtvSkhKU2gwYUg3elk3Z1IxRmJWbzZqSTZtVGtuOUZ1bWtHTnNLbnFXN29HaDJJUXh6aHVRTWdQVFJxLVRMdVpq?oc=5",
-          "title": "CBA常规赛第14轮：浙江队客场胜广东队 豪取六连胜"
-        },
-        {
-          "source": "Sina Sports",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONDlGdW1ibS0wUGM4VXg3aUY3T2FFTHJ0a1lsTjdkVTc3OF9NRFlKODRTNVJTNTF0bFh5RW5nZDBhYmRhc0gwbzJmX1QyT2FSanZVVndNWVV5UUVjMm9pdU56bVFrZHhBbE9fd29USVBDNVQwLThtMTY3MmZ1NnozUk9xWnc?oc=5",
-          "title": "CBA常规赛第14轮：广东不敌浙江 上海险胜宁波 北京击败辽宁"
-        },
-        {
-          "source": "虎扑体育网",
-          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE0wN1VnWmtRLWFrTzU3djVBeVQ2aU1rWVFJRC1nV3JiZUpxN005MFF0Vk9CSXhqSGp4bm9KNC1OWWN0NS01eVVn?oc=5",
-          "title": "[流言板]CBA官方分享常规赛第14轮排名：北京、上海、北控分列前三"
-        }
-      ],
-      "first_seen": "2026-12-17T21:31:32+00:00"
-    },
-    "23b1b32daf": {
-      "key": "23b1b32daf",
-      "title": "White Questions Conor McGregor’s Hunger for UFC Return",
-      "summary": "White Questions Conor McGregor’s Hunger for UFC Return MMA Sucka",
-      "lang": "en",
-      "sport": "combat",
-      "outlets": 6,
-      "growth": 0,
-      "heat": 15.22,
-      "kun_khmer": false,
-      "needs_source": false,
-      "published": "2026-12-17T20:18:25+00:00",
-      "refs": [
-        {
-          "source": "MMA Sucka",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVV93SzExOHpwdzlRVy1sWlNOMmYta2lkTkhYYVM5VUZBNi1Td1RZRXppWXZBdS0zaDZjeWlNVG5VWnBoMy1VZXZ5cDhYRjg3d3hMdHpQck9aYk1tX0lGT25UTEk1OHVHcW42dlFYNkFBV1NiS2hjd2JVX0NUR3RadUpHaUd4elJHbTdOTWFWX1RvbXVmNjZQX2p3dnFFMmFmcWVUMEVmVks4cGZXZ21FNE5rLWpST0E?oc=5",
-          "title": "White Questions Conor McGregor’s Hunger for UFC Return"
-        },
-        {
-          "source": "Sherdog",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPX3VIb0RocWpVcGRQMTFzZld5Wko0RDdqMDJwNURxMmFKZ1pCVjd0YjROdkYyR0h5SG1DbkU4V3RPRGJQZHJEaE53TXFzc3A5cV9mOUJlRENxMWZIY3g5ZDM2emtQSU45YkhNYV9ZWUE0SmlaNExFQ25pU2tTcER1dVljS1lqbWdaZWl6aXBVejNicE0xZ0JGV2w1Vlp0TTJGdDVQU1ZRY2ZiTGE1ZEF6Q0tfTdIBuAFBVV95cUxOVEd1QkZJdUJTTVBHTU1ZOUVkX0NBOXdZaWgxUG93Q1FtM0p2VGwzWUNieUtUMzZvWE42c3doTnplbXNUWTd0d1Z5RXZxTm9faVNzY2NCVzFENl8wZklad2lEdk1yMFRDanM1RG5hTy01d2xUUk5aQ3pDYzhJYkFTNl9jSTlsT1U2WTlZTU9aQ0Z0eGNWaTlDeVVjV0hfWDg5NGVDZUdhX2NNSGZxQ2w1ZTI4aHY5OXoy?oc=5",
-          "title": "Dana White questions whether Conor McGregor can gear up for a UFC return"
-        },
-        {
-          "source": "Yahoo Sports",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOS0ZiaXVpX2FLTXZnejVEc1VOVGNydTRVMHg5OUxzWG5YUjhmWTA4bGJYRjZJTFhEMzRNYjRzN3RHSnVmdmVQdUpqYnZpZ0hjT0R4LW1oXzJoM3Y2TW81NjBuVm1Qd1lJdXNrclUzZEpRTnoyU3F0Q0dJUmhTaDZId2xsR3g0Tlh3ZzhZMnAxZmQ?oc=5",
-          "title": "Dana White questions whether Conor McGregor can gear up for a UFC return"
-        },
-        {
-          "source": "Yahoo Sports – MMA",
-          "link": "https://sports.yahoo.com/mma/articles/dana-white-unsure-conor-mcgregor-160059153.html",
-          "title": "Dana White unsure Conor McGregor can find 'that head space' for another UFC comeback"
-        },
-        {
-          "source": "MMA Junkie",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNcnNaZG1SSnFXb3czRi1mWU5fd0JRc05pcTg0czFlUlBOSElBbHRXS0t3RDE1S1dIRDdWNTZLY3kzYTFSLTZCZnhWZ1F1ZWNKWTBHamxCZTVzOVliUGNKdW1wZXFPQXRGdmN2bnUyTnltWTh6RnNLM1EzYVIwc1JCVERSUXNoTWVpSjJUSHFKam9xVkxkU3NWQmlVWmxKZFY4MlJqdWJLcFZlR19IU3FoR1JhVnlXUGp4NHNoVFFvLUQ0MDJaU282R04yUU9GbzBudGpXMHU4cXk?oc=5",
-          "title": "Dana White unsure Conor McGregor can find 'that head space' for another UFC comeback"
-        },
-        {
-          "source": "Boxing Social",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWUJwdl80c3J2SWNVTUhRdXFMdnh1MzVHSy1fZVB6cXZPMTBfRzhmVDZLSEZ2SFREdGRQbGJ6bHVtUGJ1NmhaOGo3OTByMWc5cEs4RWpyZGxwZ1hRRWM3U25ZM0N2MnZuTmJWdVVYSFpaUVhBajJpYUxGTlRETU5qZ3ZIeUlNUkNrVGN3c0dsNzJ0R2FDY3dKQ3NQOVhlVGVZXzdodExhYmJXY0N3cFpqNVV3Uk9Mdw?oc=5",
-          "title": "‘Conor would have edged him out’: UFC 205 version of McGregor gets huge Khabib verdict"
-        }
-      ],
-      "first_seen": "2026-12-17T21:31:32+00:00"
-    },
-    "bf87e0ed47": {
-      "key": "bf87e0ed47",
-      "title": "Video: Israel Adesanya shares emotional reaction after 5th straight loss at UFC Saudi Arabia, eyes next opponent",
-      "summary": "Video: Israel Adesanya shares emotional reaction after 5th straight loss at UFC Saudi Arabia, eyes next opponent MMA Fighting",
-      "lang": "en",
-      "sport": "combat",
-      "outlets": 5,
-      "growth": -1,
-      "heat": 11.13,
-      "kun_khmer": false,
-      "needs_source": false,
-      "published": "2026-12-17T20:00:00+00:00",
-      "refs": [
-        {
-          "source": "MMA Fighting",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOSm9aY1lNZFFfNU5fREI4UnlfUDZYSXJRNk91RWQ1dVlCMGphTUZMOHJUTVdqMXV1MnE5aGVmN3h5TnpEWDgwZV8zSnhkTTA1dThOSUJhUV9PeVprSVdhREM0WEZvNkxHWVpwMEYzS1drQzJvWG9lXzl0ZkwzLU13V29IekJrT205WF9EM0hDZ3FQVnRMVFhRM09CVzA4Q19TbWNDRXZaLV9KNzZ2Wjc4WWtVcktTUWxmVHUtdk1Gc3lyQndkS0w5M3BOSzBWR2JoaXFfY2k2OExXM2h5SDZYbGc3Yw?oc=5",
-          "title": "Video: Israel Adesanya shares emotional reaction after 5th straight loss at UFC Saudi Arabia, eyes next opponent"
-        },
-        {
-          "source": "MMA Fighting – latest",
-          "link": "https://www.mmafighting.com/ufc/526826/video-israel-adesanya-shares-emotional-reaction-after-5th-straight-loss-at-ufc-saudi-arabia-eyes-next-opponent",
-          "title": "Video: Israel Adesanya shares emotional reaction after 5th straight loss at UFC Saudi Arabia, eyes next opponent"
-        },
-        {
-          "source": "Yahoo Sports – MMA",
-          "link": "https://sports.yahoo.com/mma/articles/video-israel-adesanya-shares-emotional-200000105.html",
-          "title": "Video: Israel Adesanya shares emotional reaction after 5th straight loss at UFC Saudi Arabia, eyes next opponent"
-        },
-        {
-          "source": "MMA Mania",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNd3kzUXY4QzlrZmVzeHZNSnMxYktqbGRUbnBYVkk2YTM5dE1fQ2JNeVptaTBqNEFaQVBQRE4wTDZFVWNPTmxFRU1TZzVxb05vV3VXcTNJU3pLQlZIMDNVaUxVcHlkbVIxUFlOZGJjMWtFWldJY1BNMEFxWHpIQzNIc1I4XzZUeS1lWWpodm1qekdTZl9paFZnb3ZNVjNpME45VG5PMml6dXJNaHRJN0JFV1d5UzIxZlJJR0xRVnlYd19UdDFvdkRDWA?oc=5",
-          "title": "‘F—k legacy!’ Israel Adesanya refuses to retire to protect his UFC record — ‘I ain’t no b*tch’"
-        },
-        {
-          "source": "Sports Illustrated",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQ25KZUl0VmQyd09yZUlWc1ZhNEl0OHFvWnUtOTBwblA2ZllxcXE0TGZwYjBhTWhNNzQyM0h6Rm55M2JTSnk4NlI0WmZzNlVROEZUTU5zLUFZRlI2ekEyeUVjNW9ia2FuWXo4a3ZaWUY5amF0bm0xQjZzclVfdzllTEtYdFBRX21sRTVOWkduamI5RW11SEFsX0VsVnVWRmc2em5xNWtNdFRTbmtDaWx0YlRYSW5aRDlB?oc=5",
-          "title": "Ex-UFC Champion Israel Adesanya Targets Next Opponent to End 5-Fight Losing Streak"
-        }
-      ],
-      "first_seen": "2026-12-17T21:31:32+00:00"
-    },
-    "675bb54367": {
-      "key": "675bb54367",
-      "title": "Ilia Topuria Reveals He Fought Without Sight or Breath in Brutal UFC White House Loss to Justin Gaethje",
-      "summary": "Ilia Topuria Reveals He Fought Without Sight or Breath in Brutal UFC White House Loss to Justin Gaethje NY Fights",
-      "lang": "en",
-      "sport": "combat",
-      "outlets": 5,
-      "growth": 0,
-      "heat": 13.11,
-      "kun_khmer": false,
-      "needs_source": false,
-      "published": "2026-12-17T19:12:12+00:00",
-      "refs": [
-        {
-          "source": "NY Fights",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSlU1TXdKZ1FaYkJhTkRLNkZ6WlRqVU5CcUVjcDJhX0hVYWo1RGN5SEVRczM1NWloUzlGMk9qT0pmTl8zbGI1TUE5UkJCUGlWaElIT3NCOGlFZXloeGdEb0ZrTDlzbU1JaUQ4ekVLMzd3MjVGdkttQzVocm9SSXctQklja1ZGM2NNd0VKQ2ZPTXJXWVpRSlE?oc=5",
-          "title": "Ilia Topuria Reveals He Fought Without Sight or Breath in Brutal UFC White House Loss to Justin Gaethje"
-        },
-        {
-          "source": "MMA Fighting",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWUlwSkZGcEdxZXhEeEVyTVRwQV9kVlNlblZuQThzZkdRZUw3S0ZadVJLN2dQT05rSVE3Y1VHclIwUEtUcUVFeGxyN19KamZkbDBodWpCb19xeUg3cUtISVI1TUI3NXRBbExCSjlQQWJ2d29MSEZRTERETHVGY2I3Y2dzME1Bc2ZCb2RWLXB2aFJINFgxZEkwMWVReGk0aWRGclR3QktVT2pZNVZfVXJHT3V2Z3FrMTNlQUFndWZqWHkxQ3M0ZzlHekY5U3pJemc?oc=5",
-          "title": "Ilia Topuria admits he was ‘throwing punches blind’ during UFC White House loss to Justin Gaethje"
-        },
-        {
-          "source": "MMA Fighting – latest",
-          "link": "https://www.mmafighting.com/ufc/526810/ilia-topuria-admits-he-was-throwing-punches-blind-during-ufc-white-house-loss-to-justin-gaethje",
-          "title": "Ilia Topuria admits he was ‘throwing punches blind’ during UFC White House loss to Justin Gaethje"
-        },
-        {
-          "source": "MMA Sucka",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRmxaSVl5aFdWT2ZtMkJyb0xzYzNrUVl5Wk00RTkxN19VTmtuNkdYMlYyek1xZFJMRXRSZXNEc21yUThTU1FqakVOS3hLWU9QX1JXcHJkcDBpakZ5UUtEdnRlcTdPckV3amo0dXc5c0MtaHB0bERybUt0MF9Kc3VsWkgzamhLMTZtYmJVUXU0bkVMaVRmWXc?oc=5",
-          "title": "UFC Star Ilia Topuria Likens Pregnancy to Chasing Money"
-        },
-        {
-          "source": "CBS Sports",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdlZGZHBmU3Bmb0w4SHVoREJvSkhHRFJMV0tXdWd5NGNvckhoNjBRdzd5TVg5czBOUXloSHljRXNPTjlHOTNxemdTUWNkZk1Ta2tsalFZMjZkWmtXSXgxeGhraWZsSkJPcXhqUFFFSWVpbVg0N2ZHNU5sNmkyNHQzb2ZRMTZVWXNhTG9uMXBrMTBrMEx5R19uc0puajdjeFh4SVFr?oc=5",
-          "title": "Best of UFC 2026: Justin Gaethje vs. Ilia Topuria earn Fight of the Year honors for incredible battle"
-        }
-      ],
-      "first_seen": "2026-12-17T21:31:32+00:00"
-    },
     "82f1613b1e": {
       "key": "82f1613b1e",
       "title": "Dana White Questions Whether Conor McGregor Still Has the Hunger for Another UFC Comeback",
@@ -3640,11 +3417,11 @@
       "summary": "English Soccer Regulator Launches Investigation Into Premier League's Hull City Bleacher Report",
       "lang": "en",
       "sport": "football",
-      "outlets": 10,
+      "outlets": 12,
       "growth": 0,
-      "heat": 25.74,
+      "heat": 28.86,
       "published": "2026-12-18T20:01:46+00:00",
-      "latest": "2026-12-19T09:06:45+00:00",
+      "latest": "2026-12-19T15:04:33+00:00",
       "refs": [
         {
           "source": "Bleacher Report",
@@ -3667,24 +3444,24 @@
           "title": "English soccer regulator launches investigation into Premier League's Hull City"
         },
         {
-          "source": "BBC Sport",
-          "link": "https://www.bbc.co.uk/sport/football/articles/cj3vgvk9g54zo?at_medium=RSS&at_campaign=rss",
-          "title": "Football regulator opens investigation into Hull City"
+          "source": "The Guardian – Football",
+          "link": "https://www.theguardian.com/football/live/2026/dec/19/manchester-city-hull-leeds-fulham-bournemouth-coventry-premier-league-updates",
+          "title": "Manchester City v Hull, Leeds v Fulham: Premier League, EFL and more – live"
         },
         {
           "source": "Yahoo Sports – Soccer",
-          "link": "https://sports.yahoo.com/soccer/articles/manchester-city-vs-hull-city-063000666.html",
-          "title": "Manchester City vs Hull City: Today’s match looms as a crucial one for Enzo Maresca’s side"
+          "link": "https://sports.yahoo.com/soccer/articles/confirmed-line-ups-manchester-city-134500084.html",
+          "title": "Confirmed Line-Ups: Manchester City vs Hull City (Premier League)"
         },
         {
-          "source": "Sky Sports",
-          "link": "https://www.skysports.com/football/news/12040/13625403/hull-city-under-investigation-by-independent-football-regulator-over-potential-rule-breach",
-          "title": "Hull City under investigation by Independent Football Regulator"
+          "source": "ESPN",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNGpjMWJ0d0wxUTJsbjhIMk5xd0JObVhqRzJPZ0diLThnX3NRR0Q5TXhWdmZXRVVaR3gyRmw4Y1lxbDlqZU9JdUJNVjg2QXgxREYzNWpkQ21UZ3JIUHlDQmlQd1ZZZHJqQk44UlFneFNVLXExRzJMZThpQ3JuR0NVZEppV0lQVk81NzRzWUlsWW1xR3dxeEU3Z1Zsa1pIa19EUnpWUklYWl8wQQ?oc=5",
+          "title": "Man City vs. Hull City LIVE: Premier League score, updates and commentary"
         },
         {
-          "source": "The Independent – Sport",
-          "link": "https://www.independent.co.uk/sport/football/hull-city-investigation-rule-infringement-premier-league-penalty-b3105417.html",
-          "title": "Hull City under investigation by regulator over possible rule ‘infringement’"
+          "source": "Sky Sports – Football",
+          "link": "https://www.skysports.com/football/manchester-city-vs-hull-city/live/559601",
+          "title": "Man City vs Hull City LIVE!"
         }
       ],
       "first_seen": "2026-12-19T09:43:00+00:00"
@@ -3837,9 +3614,9 @@
       "summary": "Ислам Махачев подписал контракт с американской лигой вольной борьбы RAF БО Спорт",
       "lang": "ru",
       "sport": "combat",
-      "outlets": 8,
-      "growth": 0,
-      "heat": 20.49,
+      "outlets": 7,
+      "growth": -1,
+      "heat": 18.05,
       "kun_khmer": false,
       "needs_source": false,
       "published": "2026-12-19T10:17:00+00:00",
@@ -3878,11 +3655,6 @@
           "source": "ВФокусе Mail",
           "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQkZkUzdzOVppNXQxbHVqUDhuLUNKaUh1Z0ROenpxZi0tZ1ZLSktoNHFMWEZhQXJKQ1JLZHFTSzVtd2p6TzA5THpxejU5akUybEVrWVNzenZwVEJHdXIzN2hmRnBVdEthQXlxcS1DeHdER3NQaDhlVm5fZ0diSW1VVDEzTm5WM3hXeFNCTVZBd0RJalZLUGVGQXFYc0dKUm9raUpxNWpEOE8xb3Fk?oc=5",
           "title": "Чемпион UFC Ислам Махачев подписал контракт с борцовской лигой RAF"
-        },
-        {
-          "source": "Спорт-Экспресс",
-          "link": "https://www.sport-express.ru/martial/wrestling/freestyle/news/mahachev-podpisal-kontrakt-s-ligoy-raf-2487816/",
-          "title": "Махачев подписал контракт с лигой RAF"
         }
       ],
       "first_seen": "2026-12-19T13:45:28+00:00"
@@ -3948,21 +3720,21 @@
       "summary": "Makhachev opted against defending his belt in January 2027, which resulted in the sanctioning of an interim title fight",
       "lang": "en",
       "sport": "combat",
-      "outlets": 10,
-      "growth": 0,
-      "heat": 24.79,
+      "outlets": 8,
+      "growth": -2,
+      "heat": 20.52,
       "kun_khmer": false,
       "needs_source": false,
-      "published": "2026-12-19T10:12:14+00:00",
+      "published": "2026-12-19T14:54:27+00:00",
       "refs": [
-        {
-          "source": "Yahoo Sports – MMA",
-          "link": "https://sports.yahoo.com/mma/articles/ufc-champion-islam-makhachev-signs-101214165.html",
-          "title": "UFC champion Islam Makhachev signs for RAF amid welterweight title limbo"
-        },
         {
           "source": "The Independent – Sport",
           "link": "https://www.independent.co.uk/sport/ufc/islam-makhachev-next-fight-ufc-raf-b3105640.html",
+          "title": "UFC champion Islam Makhachev signs for RAF amid welterweight title limbo"
+        },
+        {
+          "source": "Yahoo Sports – MMA",
+          "link": "https://sports.yahoo.com/mma/articles/ufc-champion-islam-makhachev-signs-101214165.html",
           "title": "UFC champion Islam Makhachev signs for RAF amid welterweight title limbo"
         },
         {
@@ -3981,19 +3753,19 @@
           "title": "RAF signs UFC champion Islam Makhachev"
         },
         {
-          "source": "EssentiallySports",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQc3djM3kwVTNHNktfVXVycjVqNTRNaUxzcF9JQ1c3S3ZhVUp4VG0xVnFnTUt5MFF2ckFIanNHZ3NQZEVEQXIyZWZfWTY4bFoydVB6NnlBQ3RpRWk4ZUl2WnYyTzIweU9VVUxkVXg5WnlhNTB6Q1VfMGpWOFZ6aXR5aXNuVk55Q185cHIxb2E0Mm1idmRFSVVfanBmQ2UwNXAwV2xKdlI1dnZiUGoxYU9EZG0tcw?oc=5",
-          "title": "Islam Makhachev Signs With RAF While His UFC Welterweight Title Defense Awaits"
-        },
-        {
           "source": "MMA Sucka",
           "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNlJDTDVnS0hPYkVadmctcDduUnB5azV1amZCTThfak4wSVRBdURQSEFSUkY0MGR3NmcyQlgtQ0VnSlRqZ3dDanAwdnMzd09LRHpkSV9EOTJ5MzdQMUMzM196cWNFbzlDd1NMX0Q5TGU5OW5KYzFrVnI0VW9DeGlUckl5MUJyVWVQWmswc1BucEJPNXJLNk1zRVFrVXplNkZFcFVOYWZR?oc=5",
           "title": "UFC Welterweight Champion Islam Makhachev Signs With Real American Freestyle"
         },
         {
-          "source": "MMA Mania",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOUhtVGVaVGlmd3Z1bEQ3UDUtaktuZlRhMTlzcEl3WlpWYnA5RnAwZm5jOUdsWDZ1Y2dJamtZRlJ4LW9ELUpEZzV4aUFQdGQyQ2xnR0V2QlNyRjkwVHdaSGlFMFplZnIySlZvRC1jODZSN3NySFZtQXBscVdYTVRBU2cydENoRktaQ1lJcWJ0cmJrUUh1VXY5ZmE3a190Q1RVOHRqNWZYOGg2OHY5Zzc5WTB3?oc=5",
-          "title": "Real Dagestani Freestyle? UFC champion Islam Makhachev signs with RAF"
+          "source": "MMA Fighting",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaGY5b3JYYmhuSFY4bWY3QWlsV3FPSGpYc25SbjRySGl5V3h6Y2I0XzJXdGxiMlczMWtKTEhqRlFvRlpOdEFZZHV3LVdOVm5CS1JpaEVVVFZqWGZWc3poOHcxZGJQUVBxMFliQnZTY3dwc3BLangtVm03TUY4S2RWTnR5Vk8wY0tpeGFXZng5QmE?oc=5",
+          "title": "RAF signs UFC champion Islam Makhachev"
+        },
+        {
+          "source": "Bloody Elbow",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPd0pxcWMyLTE1ZmlDbXJtLXQ2OWJPcWhYZTZOdXMzbVJxWWZxMkdzRHZEbTlzVHdHY1NnaDViTVBtTnBGREVNYTk3LXhFNUcwbFhJRHlUTEJaTWxOMV9IUUhWRFIzWXU1NU9aNXp6NWRReWV2U25jRjRTUnVIdHpnczhQc3l5VHdNSWVFTkkzMURxTlpIdzR5LXdPRVI0NzR2M0FEblVNNmU3UQ?oc=5",
+          "title": "Islam Makhachev becomes latest UFC champion to sign with RAF Wrestling"
         }
       ],
       "first_seen": "2026-12-19T13:45:28+00:00"
@@ -4102,7 +3874,7 @@
       "sport": "combat",
       "outlets": 5,
       "growth": 0,
-      "heat": 12.84,
+      "heat": 12.69,
       "kun_khmer": false,
       "needs_source": false,
       "published": "2026-12-19T05:50:00+00:00",
@@ -4170,6 +3942,243 @@
         }
       ],
       "first_seen": "2026-12-19T13:45:28+00:00"
+    },
+    "1ca3762101": {
+      "key": "1ca3762101",
+      "title": "Newcastle run riot against Brentford after Caoimhin Kelleher red card",
+      "summary": "Brentford 1-4 Newcastle: Goalkeeper Kelleher was sent off in the first half with the home side 1-0 up",
+      "lang": "en",
+      "sport": "football",
+      "outlets": 12,
+      "growth": 0,
+      "heat": 30.12,
+      "published": "2026-12-19T14:50:49+00:00",
+      "latest": "2026-12-19T15:06:10+00:00",
+      "refs": [
+        {
+          "source": "The Independent – Sport",
+          "link": "https://www.independent.co.uk/sport/football/brentford-newcastle-premier-league-goals-kelleher-red-card-b3105701.html",
+          "title": "Newcastle run riot against Brentford after Caoimhin Kelleher red card"
+        },
+        {
+          "source": "Yahoo Sports – Soccer",
+          "link": "https://sports.yahoo.com/soccer/articles/brentford-dealt-double-blow-caoimhin-132033727.html",
+          "title": "Brentford dealt double blow after Caoimhin Kelleher red card"
+        },
+        {
+          "source": "The Guardian Sport",
+          "link": "https://www.theguardian.com/football/2026/dec/19/brentford-newcastle-premier-league-match-report",
+          "title": "Newcastle hit four to crush Brentford after costly Caoimhín Kelleher red card"
+        },
+        {
+          "source": "Sky Sports",
+          "link": "https://www.skysports.com/football/brentford-vs-newcastle-united/report/559596",
+          "title": "Barnes hits double as Newcastle run riot at 10-man Brentford after Kelleher red"
+        },
+        {
+          "source": "The Killeen Daily Herald",
+          "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOdmpRcmhtbVJhTEZZa1F3di1XNmQ2ZjZwQzZZdnpJdk1XN2V6VmVuM0xMN2p4ZGV4SHhZalpobW14MEwzY2lINWpkaWpEZU0wdnFkOGRsN05yWU9CaWM5RTNKeV9ZWjhtX1E3YmgwbnhteFFvR1g2ejdNRWJHUEc5dkVEN3BwaDdJUUNFb0pCU1p6c0p5V2Vfb1lPNzlKd0dGYVdYdEZiSjBIZXFINU91MllUTjJReWhkWnp2dVZPVzkwOTFIS0RqLU01aTVlTWdRMDV6cWF4bzdaY3Uzei1VbGllZnN0WmVOc1Q1LWJEdWRLWWEtU2ZCc3hxLVNCNlhmOG5SRTYwZTBJdGlN?oc=5",
+          "title": "Premier League's highest-scoring fixture delivers again as Newcastle powers past 10-man Brentford"
+        },
+        {
+          "source": "WFTV",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5sRnJFQlpPYjhQTWVrMEpfakpJM1dlcFlLNVRWTUFOQVJodnF1VlRmbTJFLUZMdFB3R0ZZNm9aU2FnZWdON2QzMFFscG5FU3A2SHRRWGpJRUl6aldnMnFJTzRsWVZ5RkdueGZ0WE05N3NNdjlleEZMOHdJSdIBjwFBVV95cUxOSWVCNGpFbTBRcFVCUUE5eDJ4djhPQTUyQ1BQaklkcnJWb1poVTg4UG1EdFhoa0lPVFBnb1A0bHFKV3hNRFlWcWpQSl9TS1NpZms0end5azg4WDlHYWNRODg3R3BQTkNDZENtbFRlVUZzZDZxamxBTldkV01ZbnhqUDB6SUZIeG41b0xjanFLNA?oc=5",
+          "title": "Premier League's highest-scoring fixture delivers again as Newcastle powers past 10-man Brentford"
+        },
+        {
+          "source": "Corsicana Daily Sun",
+          "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQeHBoV3AzNU9laEU3QXo5dTM3eXBfSW9IdEdHclpXaTd1S3dGVUkxQi1qMThJZXRrbkF1V1lLY25rbTNCd3BkTzB2VzU1ZWZfV0Ywd2dJQkhwMEdyNEJ2dlRwMFNkQ1NCeVNWWUpZb1ZRU1l5c1FUZklkcXRKSzloUjRTNGVRS1NYV0lWSFdxQWNPY2d1RGthTU1tcHk1dGIwd3NIOVdVWk1HRld3YTJoRnlpM21TSzJMRVNtbUlqUUhTczBjZHF4NDRrVkROU0VINmhBNjZkaFpkWlhnMlk3bHBOWmQtTkpGU1E0LWFjeEwtOTVybUpqdlZ2cVIwTnNhSl8tQmdYeGlaclJuRk5RZ0Nrc0dYYk8zb2JKblZPXzh1YS1zQnljY09VOA?oc=5",
+          "title": "Premier League's highest-scoring fixture delivers again as Newcastle powers past 10-man Brentford"
+        },
+        {
+          "source": "Premier League",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1rUzhsQTB1ejgxZHpRbGlfdlRkRlJTOVNJME53UDNWR3ZrcEpXWFBtRy1jZ1BBOUNkOFBSaWI4a2s3YkRTc29sREY0czhpY1JjcXBSbmZoQlU?oc=5",
+          "title": "Premier League statement"
+        }
+      ],
+      "first_seen": "2026-12-19T15:12:41+00:00"
+    },
+    "ea52ca540b": {
+      "key": "ea52ca540b",
+      "title": "Nick Kyrgios misses Australian Open wildcard, door open for Serena",
+      "summary": "Nick Kyrgios will not feature in the men’s singles draw at next month’s Australian Open after missing out when the final wildcards for the first Grand Slam tournament of 2027 were announced on Friday. But organizers left one wildcard available in the women’s singles, keeping the door open for a return by the 45-year-old Serena",
+      "lang": "en",
+      "sport": "tennis",
+      "outlets": 11,
+      "growth": 0,
+      "heat": 28.36,
+      "published": "2026-12-19T22:07:15+00:00",
+      "latest": "2026-12-19T22:07:15+00:00",
+      "refs": [
+        {
+          "source": "Inquirer Sports",
+          "link": "https://sports.inquirer.net/712212/nick-kyrgios-misses-australian-open-wildcard-door-open-for-serena",
+          "title": "Nick Kyrgios misses Australian Open wildcard, door open for Serena"
+        },
+        {
+          "source": "Malay Mail – Sports",
+          "link": "https://www.malaymail.com/news/sports/2026/12/18/kyrgios-misses-australian-open-singles-wildcard-door-remains-open-for-serena-williams-return/247675",
+          "title": "Kyrgios misses Australian Open singles wildcard, door remains open for Serena Williams return"
+        },
+        {
+          "source": "ATP Tour",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBQTDFXU001Q1FqbmZHdmwxY2VpVDBwVEFTbWRYRTlBSmNlS3pvYlZvZjNBaG53YmJkNlBMZ002QUV4ZjZRM3BuVEp5bFNpYlI4SXN1akw1SVhBRXRDSFcteXVLdi1ib3dJZ1E3dEpUcU1OTk5YVWZQMnZZcW5NVEU?oc=5",
+          "title": "Berrettini withdraws from the Australian Open"
+        },
+        {
+          "source": "The Straits Times – Sport",
+          "link": "https://www.straitstimes.com/sport/tennis/italys-berrettini-withdraws-from-australian-open",
+          "title": "Italy's Berrettini withdraws from Australian Open"
+        },
+        {
+          "source": "Reuters",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaDZqVGp5MVphU2szSHptaHU3NlJheVVQUENkQmFKRFE5djVObWRPc01KOEdfRHNvb04zNzZhZ190bDJDYTk2Z3Fab0ZTTXlMNVVjcG5yT1hwSWJ0Q1BnNHZYNGJMMy04dmhLWldEV2plOF9DeTdhQzJlVHB1MENCd2J6c3B3R3VYVkFadlIzeF8yNUdGSzVaWA?oc=5",
+          "title": "Italy's Berrettini withdraws from Australian Open"
+        },
+        {
+          "source": "Yahoo Sports – Tennis",
+          "link": "https://sports.yahoo.com/tennis/articles/matteo-berrettini-releases-statement-withdraws-120025871.html",
+          "title": "Matteo Berrettini releases statement as he withdraws from the 2027 Australian Open"
+        },
+        {
+          "source": "Tennishead",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNV1I4ckxOSHJBU284SzdiRWlZeFBrajRTM0haUzF2V3NQQ3NQU3lTVE9JamNBSGMwV21RQkE5VWRqekFBOXBkQ3EyLTAwc0c2aHM3TXhraUMyNE4zYThwWGt2X2s2eGxtTlVraGJCdjJDeWFGdl91bFgwRER3VHdIbkFFNVlmWE11eGxyQTZIZmMxbHJsa2F5Y3haVGJXdl9VUVNvbE1qT3AwUQ?oc=5",
+          "title": "Matteo Berrettini releases statement as he withdraws from the 2027 Australian Open"
+        },
+        {
+          "source": "The New York Times",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYm9FOUc1R2RQWVVsZTNaU0pocFZyel9zbFNOb1JhNjl2b2NneDJSWUZ2Nmd0THRuWW5JamdCQnlMLWZlYVA2aWsyWWI0TFpHMmJ5N3BSNklWWXllcGl0SkdqV3VWZEZTbFFObHRDQ1Nxai1KcVM0YVRVUHRXY0dMVXhxZm42VVVldWh6UkhMc3dZUVJxQ2N1di0zeUhwRktoUHRvcHdzZVZOQQ?oc=5",
+          "title": "Australian Open wild cards: No Nick Kyrgios as 111 wins earn Matthew Dellavedova Grand Slam debut"
+        }
+      ],
+      "first_seen": "2026-12-19T15:12:41+00:00"
+    },
+    "8fc360b395": {
+      "key": "8fc360b395",
+      "title": "Мирра Андреева вошла в топ-10 самых высокооплачиваемых спортсменок Forbes с доходом $15,6 млн",
+      "summary": "Мирра Андреева вошла в топ-10 самых высокооплачиваемых спортсменок Forbes с доходом $15,6 млн Спорт Mail",
+      "lang": "ru",
+      "sport": "tennis",
+      "outlets": 7,
+      "growth": 0,
+      "heat": 17.84,
+      "published": "2026-12-18T21:20:15+00:00",
+      "latest": "2026-12-19T14:30:53+00:00",
+      "refs": [
+        {
+          "source": "Спорт Mail",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBqLThtZlIwSDZBTnd1Xy1oQy1KRXh2SUY4VUVGUzBGTlFuQ2swdVhHeEI2N01MTWRwMU5QVUdTLVJmRnZycXNZVF9qU1JOWkl4RjhsQmcyRE4?oc=5",
+          "title": "Мирра Андреева вошла в топ-10 самых высокооплачиваемых спортсменок Forbes с доходом $15,6 млн"
+        },
+        {
+          "source": "Сноб",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdkdhdDNwdmgtcU5ER3dtalJFUVJzZW0tTm5Qdm1HbFFHOU1OSjliZ1RBVGl2Mi1HLVVXcHBnbXc5Sl80dUw0NVY1SnRIMzRfVi1aTjkySkEtUFZHeXZaVFNlNlBseFluNlJCN0RCN3pGUVBYWm9Yd0NlWDZ5bDdnWVJpY2Jaa3liZzNWTkpxUi16V0psVjZOODZoeEJqMmNubFHSAUJBVV95cUxQRFM4azl2SnloMW9VUDFIbTFsRjBmZXRpUmoxTFVDTGE1X3FIQlBMdjBVNTloUVZHVE1wYXlZRDgxQ0E?oc=5",
+          "title": "Мирра Андреева попала в рейтинг Forbes самых высокооплачиваемых спортсменок"
+        },
+        {
+          "source": "Правила жизни",
+          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNUWt3WEFwWE9MTUViNlo4cFdxVTA5SXVVNGRobmlpQnRqY2tCQnEwM1Q3MzQyeXI4d2NYRXp4bjFWX0psYnhIQTFHa18yNlpablRpTDN5THZTeE9iT25CRUxHQklsNmZIRkRlN0VaTUpKSmtMb25WRExwc1NvZ0xSRjBmV05lX3lHRzFMQndCMThWR2o5LWNvcVVHNTJWUi16Q0VHV3RoVm9lNTNTZ2pRM210Tk8xMHZkb1h5MG9FMWlxNE00ek82aWpkWmd5X20ybHVkUW5heGsyak5ZYUZtbmNoVzk2dEFHUnNuTmhQaXFHd2VtSnhXYW55TQ?oc=5",
+          "title": "Российская теннисистка Мирра Андреева вошла в топ-10 Forbes самых высокооплачиваемых спортсменок года"
+        },
+        {
+          "source": "Чемпионат – Теннис",
+          "link": "https://www.championat.com/tennis/news-6746602-hochu-ustroit-den-kogda-mozhno-est-vsyo-podryad-andreeva-o-rozhdestvenskom-zhelanii.html",
+          "title": "Мирра Андреева раскрыла, о каком подарке на Рождество мечтает как теннисистка"
+        },
+        {
+          "source": "Sport5.by",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOTBuTXJIRWRCWE5ZZi1EOEhZUkNlVXNPV0dKbzQ2SUtGVFlTMVlBQ0dYNTJocE5GSWs3LTRhTUxWSk5yOXJ1WF8xdnhId0JnYW5YRmYtYVRqR1R2aERHRU9UcXpKMXlUUVRfU2VFRGNCeXlqMlFrOHhuYU5TdUIzZFg4cFB1SG05ZGdYdFYtZWE?oc=5",
+          "title": "Мирра Андреева рассказала, что хотела бы сделать в Рождество"
+        },
+        {
+          "source": "GoTennis.ru",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRXZ5TWtTck5NMUMwLXl5Z25aNXo2TmIzOFkxdmRmZXp2NkJQR2xaTnVGN1RDQ3hIU08xMTZkLW5SWmhLX2FqOVVJSVNFcVlUSUNUUTdsZG04QURWT3RmbkhSQ212V2g2Q1RuSXFGcnZpZnlzMzU5aVZ6LUFTbFMzV1pVaklKMGE2NTRfSEdudmVxSDFZeU9TNDNUZ0E4NTRfU3g3eWk2SDM0a1BfLVl3RFBycDBxRk9YbWltYlExemhzSjJoRkdHaDFHUHJEc1Nu?oc=5",
+          "title": "Прошла жеребьёвка выставочного турнира в Инчхоне, где сыграют Мирра Андреева, Елена Рыбакина и Арина Соболенко"
+        },
+        {
+          "source": "Спорт уик-энд",
+          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQRm10Smd4c1MtQnE2NlpEdGMzVmxaa19fNlhxc1BUN0ZXUFVzSjFOSUpMSjZzdk9kb3NHR1ZIcHlyTkppRjZodmxQYkZtTGs1Y1VTNzVJNW9pREQtS1FGNUxsNFl4RHlkSFJvQTJXUkNwQlpvZWZJQ0xUbW9qQWdZMGpYVHl2MWMwamQ3czh1M0VvVmw5N3I2cWhHSFBOMm05MlhlZW5ReF82YmpKYXJSSXNSaGNhYlZZa2hhUEFxdmZlaHBYbkdkZFlwYkRjaFVnUFJBV1J2SGM2cXA5NVJNdkUxSkNJemNMczdaY1pVS2RwemdhcXBFRGFzR2owQzFRWjZtTA?oc=5",
+          "title": "Мирра Андреева решила уже в январе попытаться взять титул первой ракетки мира. Расклад непростой, но шансы есть. КАЛЕНДАРЬ-2027"
+        }
+      ],
+      "first_seen": "2026-12-19T15:12:41+00:00"
+    },
+    "35a379714c": {
+      "key": "35a379714c",
+      "title": "PFL Lyon: Lapilus vs. McKee Results",
+      "summary": "PFL Lyon: Lapilus vs. McKee Results Cageside Press",
+      "lang": "en",
+      "sport": "combat",
+      "outlets": 5,
+      "growth": 0,
+      "heat": 12.93,
+      "kun_khmer": false,
+      "needs_source": false,
+      "published": "2026-12-19T14:00:32+00:00",
+      "refs": [
+        {
+          "source": "Cageside Press",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ZUFlYZFVMQVNMVzhTd2YtV2JsUWpxaEdXeDVZY2p2WllGeUxYMzIyTllKY254YnVhTXpINDVSdlZtRk1lYkRhSUN5UjlMY3BfUExlZi05c1RrQlRLYmNRb1UzRlowXy0ySDZvUmtGLXp5S21jRUtoaDZIRQ?oc=5",
+          "title": "PFL Lyon: Lapilus vs. McKee Results"
+        },
+        {
+          "source": "MyMMANews",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBFdzlDSXFDTENRNDdDa21zYzhqWnI0RGRzbE5Bb2JYYlM2bk56Uy1xc2dXUGFJa2JNb0MzMm93TGZtY043c2lRZUdFT2lSbTAwVzRtNlNoUm5CUUVEckhpdldFRVZUWENPbC1ISXZmbms0OVE?oc=5",
+          "title": "PFL Lyon weigh-in results – Lapilus vs. McKee"
+        },
+        {
+          "source": "Sherdog",
+          "link": "https://www.sherdog.com/news/news/PFL-Lyon-Lapilus-vs-McKee-playbyplay-results-round-scoring-204067",
+          "title": "PFL Lyon ‘Lapilus vs. McKee’ play-by-play, results & round scoring"
+        },
+        {
+          "source": "MMA Fighting",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVFZnWEU3aGtwZDlGQ3I2YXRRLXVaNzJaNnBpMllvajFkLU1fdkVEOXQzcVQzTHpPaWxHWVNOdXhlOGNDSmxiYmFlWUtqNjBNcGNtVUs0TG91YXh0TFozeWhZZ25NYi1sLWNRamxYeXR6TmY1aXlIVDE2RE16RVZjUmR6WERsaV9YcjktQ2lnQzVzMWdqVUM0dGtlbjhNdnJVS3pLWldQRDh2aXJjMFR2am5pNEdiRmwyZ1EzZmdCU0xqT3M3?oc=5",
+          "title": "Taylor Lapilus promises ‘big show’ against ‘boring’ wrestling style in PFL Lyon title fight"
+        },
+        {
+          "source": "MMA Fighting – latest",
+          "link": "https://www.mmafighting.com/pfl/526705/taylor-lapilus-promises-big-show-against-boring-wrestling-style-in-pfl-lyon-title-fight",
+          "title": "Taylor Lapilus promises ‘big show’ against ‘boring’ wrestling style in PFL Lyon title fight"
+        }
+      ],
+      "first_seen": "2026-12-19T15:12:41+00:00"
+    },
+    "b2da874354": {
+      "key": "b2da874354",
+      "title": "47-летний Андрей Орловский проиграл раздельным решением на турнире Misfits Boxing",
+      "summary": "47-летний Андрей Орловский проиграл раздельным решением на турнире Misfits Boxing https://www.championat.ru/",
+      "lang": "ru",
+      "sport": "combat",
+      "outlets": 4,
+      "growth": 0,
+      "heat": 10.81,
+      "kun_khmer": false,
+      "needs_source": false,
+      "published": "2026-12-19T09:57:40+00:00",
+      "refs": [
+        {
+          "source": "https://www.championat.ru/",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNc1U4dzhNSkFySVNKOHY3Q1lSNFBlNFpOdDZUU25Bd2VFbm5XZkltaHZPaURvblFrcDZ6allheFJrdlp3VDZHN1JaZzhiel9lQzZnaVA5cVAyaFFaODRIQXM2RUotNGdkS0R2VDFMLXN3aTA4eGJDaDBCVlV6Y3ZIVF9MNU1ZT3RUYkFFbHJnemFuWlRkNzJSaENkSjZHYkdvYy1rZGFnMW9JS3VUZVlLTFp5dU1BNWpBRTB3TVM2U1BxNkdIOEQ2bHgtNDE?oc=5",
+          "title": "47-летний Андрей Орловский проиграл раздельным решением на турнире Misfits Boxing"
+        },
+        {
+          "source": "Sport24.ru",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPV1g5WFFqQ25mVzU0dWlMTHRlUkotanpYLU5pM1MtRldZUnhTMnUwVUNJQW16N21Ea2VWcUZnTVlnSnR3WV8yRGNiN2V1ZlkyR0g4X2Vsd1poMHBKS1Y0dUYyblJuZ1ZteDBZR2JUS2VDY3ZoQ3N3MGV3X3h4YmJuT3dQSWhDRkpDczdjanhxUmlKSW1xeTJBUmVBSEVrM2FFa1FlYm9fV0E0NExHUnpRWVl5cHNxTXU3emfSAb8BQVVfeXFMTXU1dWJncldXLUM2anA0QXJITnVlZlBaR0o1QkRqS09lUmZ5d3MyTHpFQVdqUG41SzB6alFBeEJRUXduakZYV1BGZG9BcE4yRFNCX2d1aGxqb282MXRsZ1JmNnkxSkE2ejh6SDFrNUhwa1V3Y3pfRUFXSmYyUHpYNG1ROE4yMlhYd1FJeU5uYm52ZmE0azdSaHRxVnYycFp3SnpLZXNkU3RlTl9LSFBvLTRGWFdXU1NsbEJmLVlCUlk?oc=5",
+          "title": "Орловский проиграл раздельным решением в титульном поединке лиги Misfits Boxing"
+        },
+        {
+          "source": "vRINGe.com",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPM2dqbGVEMTI4QWJ3dlpjSE0xZl9iVmFFRFpPYWJ4b05nM1N6ejlyTEFLYko2N3R3Und2YlhGSkE4aXdmV2FXZHpiRmpIcFhwcHgzVm1kUGQ3U2VMRUJvUENHNFVyYTZaZTZ6bU5JZm5FNEQ2X19adTlJYVpjSnpKcE1WU3BHY1k?oc=5",
+          "title": "Орловский проиграл ДеМуру раздельным решением в Нэшвилле"
+        },
+        {
+          "source": "Спорт Mail",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBJN1RuOFFJSUNkRFYydC1GUUgtQXBweFNLQzZhaGJBWmZfZWx3Rmp4Q3kxSXFlQUJndE1acmxiaVJhWTRYYVlxYk5DWFZxazJGbk1ZYQ?oc=5",
+          "title": "Андрей Орловский проиграл чемпионский бой в Misfits Boxing: результат поединка с Чейзом Демуром, счет судей"
+        }
+      ],
+      "first_seen": "2026-12-19T15:12:41+00:00"
     }
   },
   "sent": [
@@ -4458,21 +4467,21 @@
       "summary": "Makhachev opted against defending his belt in January 2027, which resulted in the sanctioning of an interim title fight",
       "lang": "en",
       "sport": "combat",
-      "outlets": 10,
-      "growth": 0,
-      "heat": 24.79,
+      "outlets": 8,
+      "growth": -2,
+      "heat": 20.52,
       "kun_khmer": false,
       "needs_source": false,
-      "published": "2026-12-19T10:12:14+00:00",
+      "published": "2026-12-19T14:54:27+00:00",
       "refs": [
-        {
-          "source": "Yahoo Sports – MMA",
-          "link": "https://sports.yahoo.com/mma/articles/ufc-champion-islam-makhachev-signs-101214165.html",
-          "title": "UFC champion Islam Makhachev signs for RAF amid welterweight title limbo"
-        },
         {
           "source": "The Independent – Sport",
           "link": "https://www.independent.co.uk/sport/ufc/islam-makhachev-next-fight-ufc-raf-b3105640.html",
+          "title": "UFC champion Islam Makhachev signs for RAF amid welterweight title limbo"
+        },
+        {
+          "source": "Yahoo Sports – MMA",
+          "link": "https://sports.yahoo.com/mma/articles/ufc-champion-islam-makhachev-signs-101214165.html",
           "title": "UFC champion Islam Makhachev signs for RAF amid welterweight title limbo"
         },
         {
@@ -4491,19 +4500,19 @@
           "title": "RAF signs UFC champion Islam Makhachev"
         },
         {
-          "source": "EssentiallySports",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQc3djM3kwVTNHNktfVXVycjVqNTRNaUxzcF9JQ1c3S3ZhVUp4VG0xVnFnTUt5MFF2ckFIanNHZ3NQZEVEQXIyZWZfWTY4bFoydVB6NnlBQ3RpRWk4ZUl2WnYyTzIweU9VVUxkVXg5WnlhNTB6Q1VfMGpWOFZ6aXR5aXNuVk55Q185cHIxb2E0Mm1idmRFSVVfanBmQ2UwNXAwV2xKdlI1dnZiUGoxYU9EZG0tcw?oc=5",
-          "title": "Islam Makhachev Signs With RAF While His UFC Welterweight Title Defense Awaits"
-        },
-        {
           "source": "MMA Sucka",
           "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNlJDTDVnS0hPYkVadmctcDduUnB5azV1amZCTThfak4wSVRBdURQSEFSUkY0MGR3NmcyQlgtQ0VnSlRqZ3dDanAwdnMzd09LRHpkSV9EOTJ5MzdQMUMzM196cWNFbzlDd1NMX0Q5TGU5OW5KYzFrVnI0VW9DeGlUckl5MUJyVWVQWmswc1BucEJPNXJLNk1zRVFrVXplNkZFcFVOYWZR?oc=5",
           "title": "UFC Welterweight Champion Islam Makhachev Signs With Real American Freestyle"
         },
         {
-          "source": "MMA Mania",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOUhtVGVaVGlmd3Z1bEQ3UDUtaktuZlRhMTlzcEl3WlpWYnA5RnAwZm5jOUdsWDZ1Y2dJamtZRlJ4LW9ELUpEZzV4aUFQdGQyQ2xnR0V2QlNyRjkwVHdaSGlFMFplZnIySlZvRC1jODZSN3NySFZtQXBscVdYTVRBU2cydENoRktaQ1lJcWJ0cmJrUUh1VXY5ZmE3a190Q1RVOHRqNWZYOGg2OHY5Zzc5WTB3?oc=5",
-          "title": "Real Dagestani Freestyle? UFC champion Islam Makhachev signs with RAF"
+          "source": "MMA Fighting",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaGY5b3JYYmhuSFY4bWY3QWlsV3FPSGpYc25SbjRySGl5V3h6Y2I0XzJXdGxiMlczMWtKTEhqRlFvRlpOdEFZZHV3LVdOVm5CS1JpaEVVVFZqWGZWc3poOHcxZGJQUVBxMFliQnZTY3dwc3BLangtVm03TUY4S2RWTnR5Vk8wY0tpeGFXZng5QmE?oc=5",
+          "title": "RAF signs UFC champion Islam Makhachev"
+        },
+        {
+          "source": "Bloody Elbow",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPd0pxcWMyLTE1ZmlDbXJtLXQ2OWJPcWhYZTZOdXMzbVJxWWZxMkdzRHZEbTlzVHdHY1NnaDViTVBtTnBGREVNYTk3LXhFNUcwbFhJRHlUTEJaTWxOMV9IUUhWRFIzWXU1NU9aNXp6NWRReWV2U25jRjRTUnVIdHpnczhQc3l5VHdNSWVFTkkzMURxTlpIdzR5LXdPRVI0NzR2M0FEblVNNmU3UQ?oc=5",
+          "title": "Islam Makhachev becomes latest UFC champion to sign with RAF Wrestling"
         }
       ],
       "first_seen": "2026-12-19T13:45:28+00:00"
@@ -4514,9 +4523,9 @@
       "summary": "Ислам Махачев подписал контракт с американской лигой вольной борьбы RAF БО Спорт",
       "lang": "ru",
       "sport": "combat",
-      "outlets": 8,
-      "growth": 0,
-      "heat": 20.49,
+      "outlets": 7,
+      "growth": -1,
+      "heat": 18.05,
       "kun_khmer": false,
       "needs_source": false,
       "published": "2026-12-19T10:17:00+00:00",
@@ -4555,55 +4564,50 @@
           "source": "ВФокусе Mail",
           "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQkZkUzdzOVppNXQxbHVqUDhuLUNKaUh1Z0ROenpxZi0tZ1ZLSktoNHFMWEZhQXJKQ1JLZHFTSzVtd2p6TzA5THpxejU5akUybEVrWVNzenZwVEJHdXIzN2hmRnBVdEthQXlxcS1DeHdER3NQaDhlVm5fZ0diSW1VVDEzTm5WM3hXeFNCTVZBd0RJalZLUGVGQXFYc0dKUm9raUpxNWpEOE8xb3Fk?oc=5",
           "title": "Чемпион UFC Ислам Махачев подписал контракт с борцовской лигой RAF"
-        },
-        {
-          "source": "Спорт-Экспресс",
-          "link": "https://www.sport-express.ru/martial/wrestling/freestyle/news/mahachev-podpisal-kontrakt-s-ligoy-raf-2487816/",
-          "title": "Махачев подписал контракт с лигой RAF"
         }
       ],
       "first_seen": "2026-12-19T13:45:28+00:00"
     },
     {
-      "key": "d421d761d0",
-      "title": "Ricardo Bravo Stuns Kouyate in ONE Fight Night 50 Main Event",
-      "summary": "Ricardo Bravo Stuns Kouyate in ONE Fight Night 50 Main Event MMA Sucka",
+      "key": "35a379714c",
+      "title": "PFL Lyon: Lapilus vs. McKee Results",
+      "summary": "PFL Lyon: Lapilus vs. McKee Results Cageside Press",
       "lang": "en",
       "sport": "combat",
       "outlets": 5,
       "growth": 0,
-      "heat": 13.24,
+      "heat": 12.93,
       "kun_khmer": false,
       "needs_source": false,
-      "published": "2026-12-19T12:38:39+00:00",
+      "published": "2026-12-19T14:00:32+00:00",
       "refs": [
         {
-          "source": "MMA Sucka",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUnFKVVk1TUFhN1pzMEVQc2Jxdk5yX1ZyRXI4UktYWWtkRUlnRjh6R003RldZRHhWQjJPNzBHMGFOdzd2dy1vbFBDZE92bnNiUmtHM1ZXeGpQYkE2S2VINE5uR2ZSS2lZNFpZT2JXRGwtb0V1ZnRyaEZ5NEZScnJpMVpCNzM?oc=5",
-          "title": "Ricardo Bravo Stuns Kouyate in ONE Fight Night 50 Main Event"
+          "source": "Cageside Press",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ZUFlYZFVMQVNMVzhTd2YtV2JsUWpxaEdXeDVZY2p2WllGeUxYMzIyTllKY254YnVhTXpINDVSdlZtRk1lYkRhSUN5UjlMY3BfUExlZi05c1RrQlRLYmNRb1UzRlowXy0ySDZvUmtGLXp5S21jRUtoaDZIRQ?oc=5",
+          "title": "PFL Lyon: Lapilus vs. McKee Results"
         },
         {
-          "source": "ONE Championship",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE45OXp2VXN6TWlycnNBZWVWQl9JUlNxejBOd2NTRTNoTFVWSzc1dzR1WjdrdXJieFotOEwwaWtOUVBKbTB0eGhiR29QZXpWN0VyeGpfNWUwdWFyQmtXUmZNZ0RxRVNkUHBLTFdpMWdrYVVtZndzSThn?oc=5",
-          "title": "ONE Fight Night 50: Bravo vs. Kouyate"
+          "source": "MyMMANews",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBFdzlDSXFDTENRNDdDa21zYzhqWnI0RGRzbE5Bb2JYYlM2bk56Uy1xc2dXUGFJa2JNb0MzMm93TGZtY043c2lRZUdFT2lSbTAwVzRtNlNoUm5CUUVEckhpdldFRVZUWENPbC1ISXZmbms0OVE?oc=5",
+          "title": "PFL Lyon weigh-in results – Lapilus vs. McKee"
         },
         {
-          "source": "Yahoo Sports",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPX0R3aTlnS0kxdHJNM0JQYnQtUEJsTmJkV3BCcHlqekoySFdmcXNZN1BlcW9Ed3RQWWo2cHdEcVF3Y2ZON3JSVWpmRmo2ZU5BOHZETEktVEdXSGdiOVRPSlNIbVN3SkZXVkFVZVlvV0ZIcTVJYlNyZG4wR2JMOGQ0YWRn?oc=5",
-          "title": "ONE Fight Night 50 Main Event Result: Ricardo Bravo Stops Bampara Kouyate Via Third-Round TKO"
+          "source": "Sherdog",
+          "link": "https://www.sherdog.com/news/news/PFL-Lyon-Lapilus-vs-McKee-playbyplay-results-round-scoring-204067",
+          "title": "PFL Lyon ‘Lapilus vs. McKee’ play-by-play, results & round scoring"
         },
         {
-          "source": "Yahoo Sports – MMA",
-          "link": "https://sports.yahoo.com/mma/articles/ufc-announcer-bruce-buffer-confirms-154051005.html",
-          "title": "UFC Announcer Bruce Buffer Confirms Rare UFC Fight Night Appearance for 2027 Event"
+          "source": "MMA Fighting",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVFZnWEU3aGtwZDlGQ3I2YXRRLXVaNzJaNnBpMllvajFkLU1fdkVEOXQzcVQzTHpPaWxHWVNOdXhlOGNDSmxiYmFlWUtqNjBNcGNtVUs0TG91YXh0TFozeWhZZ25NYi1sLWNRamxYeXR6TmY1aXlIVDE2RE16RVZjUmR6WERsaV9YcjktQ2lnQzVzMWdqVUM0dGtlbjhNdnJVS3pLWldQRDh2aXJjMFR2am5pNEdiRmwyZ1EzZmdCU0xqT3M3?oc=5",
+          "title": "Taylor Lapilus promises ‘big show’ against ‘boring’ wrestling style in PFL Lyon title fight"
         },
         {
-          "source": "Bangkok Post – Sports",
-          "link": "https://www.bangkokpost.com/sports/3374685/one-championship-suablack-kouyate-among-three-weight-misses-at-fight-night-50-mma-bout-scrapped",
-          "title": "ONE Championship: Suablack, Kouyate among three weight misses at Fight Night 50, MMA bout scrapped"
+          "source": "MMA Fighting – latest",
+          "link": "https://www.mmafighting.com/pfl/526705/taylor-lapilus-promises-big-show-against-boring-wrestling-style-in-pfl-lyon-title-fight",
+          "title": "Taylor Lapilus promises ‘big show’ against ‘boring’ wrestling style in PFL Lyon title fight"
         }
       ],
-      "first_seen": "2026-12-19T13:45:28+00:00"
+      "first_seen": "2026-12-19T15:12:41+00:00"
     },
     {
       "key": "09a69037ee",
@@ -4613,7 +4617,7 @@
       "sport": "combat",
       "outlets": 5,
       "growth": 0,
-      "heat": 12.84,
+      "heat": 12.69,
       "kun_khmer": false,
       "needs_source": false,
       "published": "2026-12-19T05:50:00+00:00",
@@ -4647,40 +4651,40 @@
       "first_seen": "2026-12-19T13:45:28+00:00"
     },
     {
-      "key": "9d1167af68",
-      "title": "PFL Lyon Results: Lapilus vs. McKee",
-      "summary": "PFL Lyon Results: Lapilus vs. McKee MMA Fighting",
-      "lang": "en",
+      "key": "b2da874354",
+      "title": "47-летний Андрей Орловский проиграл раздельным решением на турнире Misfits Boxing",
+      "summary": "47-летний Андрей Орловский проиграл раздельным решением на турнире Misfits Boxing https://www.championat.ru/",
+      "lang": "ru",
       "sport": "combat",
       "outlets": 4,
       "growth": 0,
-      "heat": 11.07,
+      "heat": 10.81,
       "kun_khmer": false,
       "needs_source": false,
-      "published": "2026-12-19T11:00:24+00:00",
+      "published": "2026-12-19T09:57:40+00:00",
       "refs": [
         {
-          "source": "MMA Fighting",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBtU3Q2UFZkaHZJZ19uYWVHeW5FMng5UmtYZXpCN29pemY0dFRMZnJaVXlLV0lfZ0g1dnhmRi1XbTNBX0NqMmEwVjl0X1U5dWZfZUdjdUJsZkozSjc1UEZIVktoVW5HZXZrUjltMU5LR1JVanlJXzY4cVM4LXU?oc=5",
-          "title": "PFL Lyon Results: Lapilus vs. McKee"
+          "source": "https://www.championat.ru/",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNc1U4dzhNSkFySVNKOHY3Q1lSNFBlNFpOdDZUU25Bd2VFbm5XZkltaHZPaURvblFrcDZ6allheFJrdlp3VDZHN1JaZzhiel9lQzZnaVA5cVAyaFFaODRIQXM2RUotNGdkS0R2VDFMLXN3aTA4eGJDaDBCVlV6Y3ZIVF9MNU1ZT3RUYkFFbHJnemFuWlRkNzJSaENkSjZHYkdvYy1rZGFnMW9JS3VUZVlLTFp5dU1BNWpBRTB3TVM2U1BxNkdIOEQ2bHgtNDE?oc=5",
+          "title": "47-летний Андрей Орловский проиграл раздельным решением на турнире Misfits Boxing"
         },
         {
-          "source": "MMA Fighting – latest",
-          "link": "https://www.mmafighting.com/pfl/527009/pfl-lyon-results-lapilus-vs-mckee",
-          "title": "PFL Lyon Results: Lapilus vs. McKee"
+          "source": "Sport24.ru",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPV1g5WFFqQ25mVzU0dWlMTHRlUkotanpYLU5pM1MtRldZUnhTMnUwVUNJQW16N21Ea2VWcUZnTVlnSnR3WV8yRGNiN2V1ZlkyR0g4X2Vsd1poMHBKS1Y0dUYyblJuZ1ZteDBZR2JUS2VDY3ZoQ3N3MGV3X3h4YmJuT3dQSWhDRkpDczdjanhxUmlKSW1xeTJBUmVBSEVrM2FFa1FlYm9fV0E0NExHUnpRWVl5cHNxTXU3emfSAb8BQVVfeXFMTXU1dWJncldXLUM2anA0QXJITnVlZlBaR0o1QkRqS09lUmZ5d3MyTHpFQVdqUG41SzB6alFBeEJRUXduakZYV1BGZG9BcE4yRFNCX2d1aGxqb282MXRsZ1JmNnkxSkE2ejh6SDFrNUhwa1V3Y3pfRUFXSmYyUHpYNG1ROE4yMlhYd1FJeU5uYm52ZmE0azdSaHRxVnYycFp3SnpLZXNkU3RlTl9LSFBvLTRGWFdXU1NsbEJmLVlCUlk?oc=5",
+          "title": "Орловский проиграл раздельным решением в титульном поединке лиги Misfits Boxing"
         },
         {
-          "source": "MyMMANews",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBFdzlDSXFDTENRNDdDa21zYzhqWnI0RGRzbE5Bb2JYYlM2bk56Uy1xc2dXUGFJa2JNb0MzMm93TGZtY043c2lRZUdFT2lSbTAwVzRtNlNoUm5CUUVEckhpdldFRVZUWENPbC1ISXZmbms0OVE?oc=5",
-          "title": "PFL Lyon weigh-in results – Lapilus vs. McKee"
+          "source": "vRINGe.com",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPM2dqbGVEMTI4QWJ3dlpjSE0xZl9iVmFFRFpPYWJ4b05nM1N6ejlyTEFLYko2N3R3Und2YlhGSkE4aXdmV2FXZHpiRmpIcFhwcHgzVm1kUGQ3U2VMRUJvUENHNFVyYTZaZTZ6bU5JZm5FNEQ2X19adTlJYVpjSnpKcE1WU3BHY1k?oc=5",
+          "title": "Орловский проиграл ДеМуру раздельным решением в Нэшвилле"
         },
         {
-          "source": "Sherdog",
-          "link": "https://www.sherdog.com/news/news/PFL-Lyon-Lapilus-vs-McKee-playbyplay-results-round-scoring-204067",
-          "title": "PFL Lyon ‘Lapilus vs. McKee’ play-by-play, results & round scoring"
+          "source": "Спорт Mail",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBJN1RuOFFJSUNkRFYydC1GUUgtQXBweFNLQzZhaGJBWmZfZWx3Rmp4Q3kxSXFlQUJndE1acmxiaVJhWTRYYVlxYk5DWFZxazJGbk1ZYQ?oc=5",
+          "title": "Андрей Орловский проиграл чемпионский бой в Misfits Boxing: результат поединка с Чейзом Демуром, счет судей"
         }
       ],
-      "first_seen": "2026-12-19T13:45:28+00:00"
+      "first_seen": "2026-12-19T15:12:41+00:00"
     }
   ],
   "combat_sent": [
@@ -4916,23 +4920,6 @@
     }
   ],
   "first_seen": {
-    "656a1e56b0": "2026-12-17T13:43:16+00:00",
-    "9e7c89e20a": "2026-12-17T13:43:16+00:00",
-    "24d2082fd3": "2026-12-17T13:43:16+00:00",
-    "2ca281be84": "2026-12-17T13:43:16+00:00",
-    "8650c37487": "2026-12-17T13:43:16+00:00",
-    "dfa399216f": "2026-12-17T16:04:58+00:00",
-    "be4048ed16": "2026-12-17T16:04:58+00:00",
-    "a2a28d3af3": "2026-12-17T16:04:58+00:00",
-    "5f4352075c": "2026-12-17T16:04:58+00:00",
-    "79330b5567": "2026-12-17T16:04:58+00:00",
-    "a8ec9fe729": "2026-12-17T16:04:58+00:00",
-    "06d0a0e097": "2026-12-17T16:04:58+00:00",
-    "c2196bd3f7": "2026-12-17T16:04:58+00:00",
-    "e15f45f2f6": "2026-12-17T16:04:58+00:00",
-    "cdf4886c48": "2026-12-17T16:04:58+00:00",
-    "41d29609f4": "2026-12-17T16:04:58+00:00",
-    "a4f0b446ce": "2026-12-17T16:04:58+00:00",
     "268252c2d3": "2026-12-17T16:04:58+00:00",
     "f7672b4f81": "2026-12-17T16:04:58+00:00",
     "27d76145ce": "2026-12-17T16:04:58+00:00",
@@ -5215,10 +5202,68 @@
     "c56074c21e": "2026-12-19T13:45:28+00:00",
     "9698efdea5": "2026-12-19T13:45:28+00:00",
     "7f65d667e9": "2026-12-19T13:45:28+00:00",
-    "93aa0fdfad": "2026-12-19T13:45:28+00:00"
+    "93aa0fdfad": "2026-12-19T13:45:28+00:00",
+    "1ca3762101": "2026-12-19T15:12:41+00:00",
+    "ea52ca540b": "2026-12-19T15:12:41+00:00",
+    "8fc360b395": "2026-12-19T15:12:41+00:00",
+    "35a379714c": "2026-12-19T15:12:41+00:00",
+    "b2da874354": "2026-12-19T15:12:41+00:00",
+    "75b704b191": "2026-12-19T15:12:41+00:00",
+    "d0650ea5f7": "2026-12-19T15:12:41+00:00",
+    "8b131536f2": "2026-12-19T15:12:41+00:00",
+    "62931aabb6": "2026-12-19T15:12:41+00:00",
+    "7b0c3ac7f6": "2026-12-19T15:12:41+00:00",
+    "41dc0ad188": "2026-12-19T15:12:41+00:00",
+    "79d68acb53": "2026-12-19T15:12:41+00:00",
+    "9cfd377cf7": "2026-12-19T15:12:41+00:00",
+    "ccc5c0971e": "2026-12-19T15:12:41+00:00",
+    "104279cdc5": "2026-12-19T15:12:41+00:00",
+    "4a9ee61f7d": "2026-12-19T15:12:41+00:00",
+    "35414550a6": "2026-12-19T15:12:41+00:00"
   },
   "board": {
     "en": [
+      {
+        "key": "1ca3762101",
+        "title": "Newcastle run riot against Brentford after Caoimhin Kelleher red card",
+        "summary": "Brentford 1-4 Newcastle: Goalkeeper Kelleher was sent off in the first half with the home side 1-0 up",
+        "lang": "en",
+        "sport": "football",
+        "outlets": 5,
+        "growth": -4,
+        "heat": 22.12,
+        "published": "2026-12-19T14:50:49+00:00",
+        "latest": "2026-12-19T15:06:10+00:00",
+        "refs": [
+          {
+            "source": "The Independent – Sport",
+            "link": "https://www.independent.co.uk/sport/football/brentford-newcastle-premier-league-goals-kelleher-red-card-b3105701.html",
+            "title": "Newcastle run riot against Brentford after Caoimhin Kelleher red card"
+          },
+          {
+            "source": "Yahoo Sports – Soccer",
+            "link": "https://sports.yahoo.com/soccer/articles/brentford-dealt-double-blow-caoimhin-132033727.html",
+            "title": "Brentford dealt double blow after Caoimhin Kelleher red card"
+          },
+          {
+            "source": "The Guardian Sport",
+            "link": "https://www.theguardian.com/football/2026/dec/19/brentford-newcastle-premier-league-match-report",
+            "title": "Newcastle hit four to crush Brentford after costly Caoimhín Kelleher red card"
+          },
+          {
+            "source": "Sky Sports",
+            "link": "https://www.skysports.com/football/brentford-vs-newcastle-united/report/559596",
+            "title": "Barnes hits double as Newcastle run riot at 10-man Brentford after Kelleher red"
+          },
+          {
+            "source": "The Straits Times – Sport",
+            "link": "https://www.straitstimes.com/sport/football/barnes-inspires-newcastle-to-4-1-win-at-brentford-after-kelleher-sees-red",
+            "title": "Harvey Barnes inspires Newcastle to 4-1 win at Brentford after Kelleher sees red"
+          }
+        ],
+        "first_seen": "2026-12-19T15:12:41+00:00",
+        "headline_own": "Newcastle secure 4-1 victory over Brentford following Kelleher dismissal"
+      },
       {
         "key": "4845c456a1",
         "title": "UFC champion Islam Makhachev signs for RAF amid welterweight title limbo",
@@ -5226,75 +5271,24 @@
         "lang": "en",
         "sport": "combat",
         "outlets": 2,
-        "growth": -1,
-        "heat": 23.2,
-        "published": "2026-12-19T10:12:14+00:00",
-        "latest": "2026-12-19T10:12:14+00:00",
+        "growth": 0,
+        "heat": 19.47,
+        "published": "2026-12-19T14:54:27+00:00",
+        "latest": "2026-12-19T14:54:27+00:00",
         "refs": [
-          {
-            "source": "Yahoo Sports – MMA",
-            "link": "https://sports.yahoo.com/mma/articles/ufc-champion-islam-makhachev-signs-101214165.html",
-            "title": "UFC champion Islam Makhachev signs for RAF amid welterweight title limbo"
-          },
           {
             "source": "The Independent – Sport",
             "link": "https://www.independent.co.uk/sport/ufc/islam-makhachev-next-fight-ufc-raf-b3105640.html",
+            "title": "UFC champion Islam Makhachev signs for RAF amid welterweight title limbo"
+          },
+          {
+            "source": "Yahoo Sports – MMA",
+            "link": "https://sports.yahoo.com/mma/articles/ufc-champion-islam-makhachev-signs-101214165.html",
             "title": "UFC champion Islam Makhachev signs for RAF amid welterweight title limbo"
           }
         ],
         "first_seen": "2026-12-19T13:45:28+00:00",
         "headline_own": "Islam Makhachev joins RAF during delay over welterweight belt"
-      },
-      {
-        "key": "4925443876",
-        "title": "Manchester City v Hull, Leeds v Fulham: Premier League, EFL and more – live",
-        "summary": "⚽ Updates from Saturday’s big 3pm kick-offs ⚽ Ten things to look for | Live scores | Tables Championship half-times Birmingham 0-1 West Ham Bristol City 1-1 Cardiff Millwall 1-1 Charlton Swansea 1-0 Preston Watford 3-1 Bolton Continue reading...",
-        "lang": "en",
-        "sport": "football",
-        "outlets": 7,
-        "growth": 0,
-        "heat": 18.28,
-        "published": "2026-12-19T13:30:37+00:00",
-        "latest": "2026-12-19T13:30:37+00:00",
-        "refs": [
-          {
-            "source": "The Guardian Sport",
-            "link": "https://www.theguardian.com/football/live/2026/dec/19/manchester-city-hull-leeds-fulham-bournemouth-coventry-premier-league-updates",
-            "title": "Manchester City v Hull, Leeds v Fulham: Premier League, EFL and more – live"
-          },
-          {
-            "source": "The Independent – Sport",
-            "link": "https://www.independent.co.uk/sport/football/hull-city-investigation-rule-infringement-premier-league-penalty-b3105417.html",
-            "title": "Hull City under investigation by regulator over possible rule ‘infringement’"
-          },
-          {
-            "source": "BBC Sport – Football",
-            "link": "https://www.bbc.co.uk/sport/football/articles/cj3vgvk9g54zo?at_medium=RSS&at_campaign=rss",
-            "title": "Football regulator opens investigation into Hull City"
-          },
-          {
-            "source": "Sky Sports",
-            "link": "https://www.skysports.com/football/leeds-united-vs-fulham/live/559599",
-            "title": "Leeds vs Fulham LIVE!"
-          },
-          {
-            "source": "Yahoo Sports – Soccer",
-            "link": "https://sports.yahoo.com/soccer/articles/leaked-manchester-city-2027-28-120000359.html",
-            "title": "Leaked: Manchester City’s 2027-28 Kit Trio Detailed in Apparent Final Form"
-          },
-          {
-            "source": "Bangkok Post – Sports",
-            "link": "https://www.bangkokpost.com/sports/3375115/hull-enjoying-a-taste-of-the-high-life-in-the-premier-league",
-            "title": "Hull enjoying a taste of the high life in the Premier League"
-          },
-          {
-            "source": "The Straits Times – Sport",
-            "link": "https://www.straitstimes.com/sport/football/maresca-wary-of-high-flying-hull-as-man-city-look-to-regain-momentum",
-            "title": "Maresca wary of high-flying Hull as Man City look to regain momentum"
-          }
-        ],
-        "first_seen": "2026-12-19T13:45:28+00:00",
-        "headline_own": "Football authority launches inquiry into Hull City"
       },
       {
         "key": "5d02808226",
@@ -5305,8 +5299,8 @@
         "outlets": 4,
         "growth": 0,
         "heat": 16.03,
-        "published": "2026-12-19T13:40:36+00:00",
-        "latest": "2026-12-19T13:40:36+00:00",
+        "published": "2026-12-19T15:08:45+00:00",
+        "latest": "2026-12-19T15:08:45+00:00",
         "refs": [
           {
             "source": "The Guardian – Cricket",
@@ -5321,7 +5315,7 @@
           {
             "source": "Sky Sports",
             "link": "https://www.skysports.com/cricket/live-blog/12040/13625540/south-africa-vs-england-first-test-day-three-live-latest-cricket-score-commentary-video-and-analysis-from-wanderers-stadium-in-johannesburg",
-            "title": "Centurion Root hobbles off field as England set South Africa 551 to win LIVE!"
+            "title": "Ackerman attacks as South Africa delay England's push for victory LIVE"
           },
           {
             "source": "BBC Sport – Cricket",
@@ -5333,40 +5327,143 @@
         "headline_own": "England build commanding lead over South Africa on day three of first Test"
       },
       {
-        "key": "c4c23809a7",
-        "title": "Official: Real Madrid squad list to face Deportivo de A Coruna | La Liga MD 17",
-        "summary": "Real Madrid square off against newly-promoted La Liga side Deportivo de A Coruna tomorrow in their final game of 2026 away at Estadio Riazor.Ahead of the trip to A Coruna, Los Blancos manager Jose Mou...",
+        "key": "75b704b191",
+        "title": "Liverpool v Spurs buildup as festive season kicks off; Mourinho closes door on Endrick exit – as it happened",
+        "summary": "Team news and interviews ahead of Saturday’s action in the Premier League, Women’s Super League and beyond Arsenal Women have appointed Nick Cushing as their new head coach after paying to release him from his contract at Denver Summit. The Englishman has been speaking to the club’s website … Arsenal is a huge club, one of the biggest in the women’s game. It has set the standard in this country fo",
         "lang": "en",
         "sport": "football",
-        "outlets": 4,
+        "outlets": 5,
         "growth": 0,
-        "heat": 14.1,
-        "published": "2026-12-19T12:51:00+00:00",
-        "latest": "2026-12-19T12:51:00+00:00",
+        "heat": 14.43,
+        "published": "2026-12-19T12:10:19+00:00",
+        "latest": "2026-12-19T12:10:19+00:00",
         "refs": [
           {
-            "source": "Yahoo Sports – Soccer",
-            "link": "https://sports.yahoo.com/soccer/articles/official-real-madrid-squad-list-125100600.html",
-            "title": "Official: Real Madrid squad list to face Deportivo de A Coruna | La Liga MD 17"
+            "source": "The Guardian Sport",
+            "link": "https://www.theguardian.com/football/live/2026/dec/19/matchday-live-news-updates-premier-league-wsl-efl",
+            "title": "Liverpool v Spurs buildup as festive season kicks off; Mourinho closes door on Endrick exit – as it happened"
+          },
+          {
+            "source": "BBC Sport",
+            "link": "https://www.bbc.co.uk/sport/football/articles/c9vg2g8ejk0no?at_medium=RSS&at_campaign=rss",
+            "title": "Door 'even more closed' on Endrick exit - Mourinho"
+          },
+          {
+            "source": "The Straits Times – Sport",
+            "link": "https://www.straitstimes.com/sport/football/mourinho-closes-door-on-endricks-exit-hopes",
+            "title": "Mourinho closes door on Endrick’s exit hopes"
+          },
+          {
+            "source": "Malay Mail – Sports",
+            "link": "https://www.malaymail.com/news/sports/2026/12/19/mourinho-shuts-door-on-endrick-exit-despite-strikers-frustration-over-playing-time/247831",
+            "title": "Mourinho shuts door on Endrick exit despite striker’s frustration over playing time"
           },
           {
             "source": "The Independent – Sport",
             "link": "https://www.independent.co.uk/sport/football/endrick-real-madrid-transfer-news-jose-mourinho-b3105644.html",
             "title": "Jose Mourinho slams door on Endrick’s desired Real Madrid exit"
-          },
+          }
+        ],
+        "first_seen": "2026-12-19T15:12:41+00:00",
+        "headline_own": "Mourinho rules out Endrick departure from Real Madrid"
+      },
+      {
+        "key": "ea52ca540b",
+        "title": "Nick Kyrgios misses Australian Open wildcard, door open for Serena",
+        "summary": "Nick Kyrgios will not feature in the men’s singles draw at next month’s Australian Open after missing out when the final wildcards for the first Grand Slam tournament of 2027 were announced on Friday. But organizers left one wildcard available in the women’s singles, keeping the door open for a return by the 45-year-old Serena",
+        "lang": "en",
+        "sport": "tennis",
+        "outlets": 3,
+        "growth": -7,
+        "heat": 14.36,
+        "published": "2026-12-19T22:07:15+00:00",
+        "latest": "2026-12-19T22:07:15+00:00",
+        "refs": [
           {
-            "source": "BBC Sport – Football",
-            "link": "https://www.bbc.co.uk/sport/football/articles/c64gnn74r9y3o?at_medium=RSS&at_campaign=rss",
-            "title": "Brazil striker Endrick wants to leave Real Madrid"
+            "source": "Inquirer Sports",
+            "link": "https://sports.inquirer.net/712212/nick-kyrgios-misses-australian-open-wildcard-door-open-for-serena",
+            "title": "Nick Kyrgios misses Australian Open wildcard, door open for Serena"
           },
           {
             "source": "Malay Mail – Sports",
-            "link": "https://www.malaymail.com/news/sports/2026/12/18/real-madrid-avoid-copa-del-rey-upset-athletic-bilbao-hit-granada-for-six/247651",
-            "title": "Real Madrid avoid Copa del Rey upset, Athletic Bilbao hit Granada for six"
+            "link": "https://www.malaymail.com/news/sports/2026/12/18/kyrgios-misses-australian-open-singles-wildcard-door-remains-open-for-serena-williams-return/247675",
+            "title": "Kyrgios misses Australian Open singles wildcard, door remains open for Serena Williams return"
+          },
+          {
+            "source": "Yahoo Sports – Tennis",
+            "link": "https://sports.yahoo.com/tennis/articles/nick-kyrgios-states-attributes-carlos-100000851.html",
+            "title": "Nick Kyrgios states which attributes Carlos Alcaraz has from Rafael Nadal, Roger Federer and Novak Djokovic"
           }
         ],
-        "first_seen": "2026-12-19T13:45:28+00:00",
-        "headline_own": "Endrick seeks departure from Real Madrid as Jose Mourinho blocks move"
+        "first_seen": "2026-12-19T15:12:41+00:00",
+        "headline_own": "Kyrgios misses Australian Open wildcard as Williams return remains possible"
+      },
+      {
+        "key": "d0650ea5f7",
+        "title": "Manchester City v Hull, Leeds v Fulham: Premier League, EFL and more – live",
+        "summary": "⚽ Updates from Saturday’s big 3pm kick-offs ⚽ Ten things to look for | Live scores | Tables Rayan Cherki starts a Premier League game for the first time since City’s defeat at Nottingham Forest on 7 November. Hull bring in Mohamed Belloumi for the injured Oli McBurnie. Man City (4-2-3-1) Donnarumma; Khusanov, Dias, Guehi, Gvardiol; Fernandez, Anderson; Ndiaye, Cherki, Doku; Haaland. Continue readi",
+        "lang": "en",
+        "sport": "football",
+        "outlets": 4,
+        "growth": 0,
+        "heat": 12.31,
+        "published": "2026-12-19T15:04:33+00:00",
+        "latest": "2026-12-19T15:04:33+00:00",
+        "refs": [
+          {
+            "source": "The Guardian – Football",
+            "link": "https://www.theguardian.com/football/live/2026/dec/19/manchester-city-hull-leeds-fulham-bournemouth-coventry-premier-league-updates",
+            "title": "Manchester City v Hull, Leeds v Fulham: Premier League, EFL and more – live"
+          },
+          {
+            "source": "Yahoo Sports – Soccer",
+            "link": "https://sports.yahoo.com/soccer/articles/manchester-city-team-news-starting-134900454.html",
+            "title": "Manchester City Team News: Starting lineup revealed ahead of Hull City clash"
+          },
+          {
+            "source": "Sky Sports",
+            "link": "https://www.skysports.com/football/leeds-united-vs-fulham/live/559599",
+            "title": "Leeds vs Fulham LIVE!"
+          },
+          {
+            "source": "Bangkok Post – Sports",
+            "link": "https://www.bangkokpost.com/sports/3375115/hull-enjoying-a-taste-of-the-high-life-in-the-premier-league",
+            "title": "Hull enjoying a taste of the high life in the Premier League"
+          }
+        ],
+        "first_seen": "2026-12-19T15:12:41+00:00",
+        "headline_own": "Manchester City announce lineup for Premier League match with Hull City"
+      },
+      {
+        "key": "8b131536f2",
+        "title": "NBA: Mike Brown calls out Knicks’ starters after loss to Wizards",
+        "summary": "WASHINGTON — The defending champions are in a funk, and their coach is trying to snap them out of it. Maybe this will be the wake-up call the New York Knicks needed — a loss to a Washington team that was without Anthony Davis. The Wizards beat New York 108-105 on Friday night, the second",
+        "lang": "en",
+        "sport": "basketball",
+        "outlets": 3,
+        "growth": 0,
+        "heat": 11.65,
+        "published": "2026-12-19T21:55:59+00:00",
+        "latest": "2026-12-19T21:55:59+00:00",
+        "refs": [
+          {
+            "source": "Inquirer Sports",
+            "link": "https://sports.inquirer.net/712206/nba-mike-brown-calls-out-knicks-starters-after-loss-to-wizards",
+            "title": "NBA: Mike Brown calls out Knicks’ starters after loss to Wizards"
+          },
+          {
+            "source": "Yahoo Sports – NBA",
+            "link": "https://sports.yahoo.com/nba/articles/recap-wizards-snap-three-game-023519380.html",
+            "title": "Recap: Wizards snap three-game skid, down Knicks, 108-105"
+          },
+          {
+            "source": "The Straits Times – Sport",
+            "link": "https://www.straitstimes.com/sport/unacceptable-mike-brown-calls-out-new-yorks-starting-5-after-knicks-lose-to-washington-again",
+            "title": "‘Unacceptable’: Mike Brown calls out New York’s starting 5 after Knicks lose to Washington again"
+          }
+        ],
+        "first_seen": "2026-12-19T15:12:41+00:00",
+        "headline_own": "Wizards defeat Knicks 108-105 as Mike Brown criticizes New York starters"
       },
       {
         "key": "b623b0abc1",
@@ -5376,7 +5473,7 @@
         "sport": null,
         "outlets": 4,
         "growth": 0,
-        "heat": 13.26,
+        "heat": 10.63,
         "published": "2026-12-19T10:21:17+00:00",
         "latest": "2026-12-19T10:21:17+00:00",
         "refs": [
@@ -5386,7 +5483,7 @@
             "title": "New Zealand lead despite another Head century"
           },
           {
-            "source": "The Guardian Sport",
+            "source": "The Guardian – Cricket",
             "link": "https://www.theguardian.com/sport/2026/dec/19/australia-new-zealand-second-test-day-three-head-inglis-report",
             "title": "Travis Head hits historic century before Australia collapse allows New Zealand to build lead"
           },
@@ -5405,136 +5502,202 @@
         "headline_own": "New Zealand gain advantage in second Test despite Travis Head ton"
       },
       {
-        "key": "49a608c8b2",
-        "title": "Brentford v Newcastle United: Premier League – live",
-        "summary": "⚽ Latest updates from the 12.30pm GMT kick-off ⚽ Live scores | Tables | Message Niall Newcastle kick off and spring upfield quickly … Na, na na, na na na naaaaa … “Hey Jude” rings out over the Gtech PA, and we’re just about ready to go. Continue reading...",
-        "lang": "en",
-        "sport": "football",
-        "outlets": 3,
-        "growth": 0,
-        "heat": 12.77,
-        "published": "2026-12-19T13:39:36+00:00",
-        "latest": "2026-12-19T13:39:36+00:00",
-        "refs": [
-          {
-            "source": "The Guardian – Football",
-            "link": "https://www.theguardian.com/football/live/2026/dec/19/brentford-v-newcastle-united-premier-league-live",
-            "title": "Brentford v Newcastle United: Premier League – live"
-          },
-          {
-            "source": "Sky Sports",
-            "link": "https://www.skysports.com/watch/video/13625591/brentford-vs-newcastle-why-dango-outtara-goal-was-allowed-to-stand-after-var-check",
-            "title": "'It's mutual holding' - Why Brentford opener vs Newcastle was allowed to stand"
-          },
-          {
-            "source": "Yahoo Sports – Soccer",
-            "link": "https://sports.yahoo.com/soccer/articles/brentford-newcastle-early-pl-kick-115100265.html",
-            "title": "Joelinton heads Newcastle in front after Brentford sending off"
-          }
-        ],
-        "first_seen": "2026-12-19T13:45:28+00:00",
-        "headline_own": "Joelinton puts Newcastle ahead following Brentford red card"
-      },
-      {
-        "key": "7a50fcd093",
-        "title": "Huge improvement in Alex Eala’s serving technique spotted by Serena Williams’ former coach",
-        "summary": "Following her breakthrough in 2025, Alex Eala took big steps forward in her 2026 campaign on the WTA Tour. The 21-year-old Filipina finished the season...",
-        "lang": "en",
-        "sport": "tennis",
-        "outlets": 2,
-        "growth": 0,
-        "heat": 11.58,
-        "published": "2026-12-19T12:00:00+00:00",
-        "latest": "2026-12-19T12:00:00+00:00",
-        "refs": [
-          {
-            "source": "Yahoo Sports – Tennis",
-            "link": "https://sports.yahoo.com/tennis/articles/huge-improvement-alex-eala-serving-120000150.html",
-            "title": "Huge improvement in Alex Eala’s serving technique spotted by Serena Williams’ former coach"
-          },
-          {
-            "source": "Malay Mail – Sports",
-            "link": "https://www.malaymail.com/news/sports/2026/12/18/kyrgios-misses-australian-open-singles-wildcard-door-remains-open-for-serena-williams-return/247675",
-            "title": "Kyrgios misses Australian Open singles wildcard, door remains open for Serena Williams return"
-          }
-        ],
-        "first_seen": "2026-12-19T13:45:28+00:00",
-        "headline_own": "Serena Williams' former coach notes progress in Alex Eala's serve"
-      },
-      {
-        "key": "933b33085c",
-        "title": "Door 'even more closed' on Endrick exit - Mourinho",
-        "summary": "Real Madrid manager Jose Mourinho says Endrick's chances of leaving the club have only got worse after the striker's public request to depart.",
-        "lang": "en",
-        "sport": null,
-        "outlets": 4,
-        "growth": 0,
-        "heat": 11.52,
-        "published": "2026-12-19T11:46:02+00:00",
-        "latest": "2026-12-19T11:46:02+00:00",
-        "refs": [
-          {
-            "source": "Yahoo Sports – Soccer",
-            "link": "https://sports.yahoo.com/soccer/articles/door-even-more-closed-endrick-114602810.html",
-            "title": "Door 'even more closed' on Endrick exit - Mourinho"
-          },
-          {
-            "source": "BBC Sport",
-            "link": "https://www.bbc.co.uk/sport/football/articles/c9vg2g8ejk0no?at_medium=RSS&at_campaign=rss",
-            "title": "Door 'even more closed' on Endrick exit - Mourinho"
-          },
-          {
-            "source": "Malay Mail – Sports",
-            "link": "https://www.malaymail.com/news/sports/2026/12/19/mourinho-shuts-door-on-endrick-exit-despite-strikers-frustration-over-playing-time/247831",
-            "title": "Mourinho shuts door on Endrick exit despite striker’s frustration over playing time"
-          },
-          {
-            "source": "The Straits Times – Sport",
-            "link": "https://www.straitstimes.com/sport/football/mourinho-closes-door-on-endricks-exit-hopes",
-            "title": "Mourinho closes door on Endrick’s exit hopes"
-          }
-        ],
-        "first_seen": "2026-12-19T13:45:28+00:00",
-        "headline_own": "Jose Mourinho dismisses prospect of Endrick leaving"
-      },
-      {
-        "key": "38283bb9d1",
-        "title": "UAAP: Sean Chambers sees bright future for FEU after Finals loss",
-        "summary": "MANILA, Philippines—After a heartbreaking loss to University of the Philippines in the UAAP Season 89 men’s basketball Finals decider, Far Eastern University coach Sean Chambers refused to sulk. Chambers would rather look ahead to what’s next for his young and hungry Tamaraws after ending an 11-year title drought. “We’ll return with 14 guys, 14 elite",
+        "key": "62931aabb6",
+        "title": "NBA: Lakers’ Matisse Thybulle injures knee vs Timberwolves",
+        "summary": "MINNEAPOLIS — Los Angeles Lakers forward Matisse Thybulle sustained a right knee contusion and was ruled out for the remainder of the team’s game on Friday in Minnesota. Thybulle was injured in the first half after playing just six minutes, and the team ruled him out for the rest of the game at halftime. After",
         "lang": "en",
         "sport": "basketball",
         "outlets": 2,
         "growth": 0,
-        "heat": 9.71,
-        "published": "2026-12-19T20:42:22+00:00",
-        "latest": "2026-12-19T20:42:22+00:00",
+        "heat": 10.01,
+        "published": "2026-12-19T21:50:43+00:00",
+        "latest": "2026-12-19T21:50:43+00:00",
         "refs": [
           {
             "source": "Inquirer Sports",
-            "link": "https://sports.inquirer.net/712159/uaap-sean-chambers-sees-bright-future-for-feu-after-finals-loss",
-            "title": "UAAP: Sean Chambers sees bright future for FEU after Finals loss"
+            "link": "https://sports.inquirer.net/712203/nba-lakers-matisse-thybulle-injures-knee-vs-timberwolves",
+            "title": "NBA: Lakers’ Matisse Thybulle injures knee vs Timberwolves"
           },
           {
-            "source": "Tiebreaker Times",
-            "link": "https://tiebreakertimes.com.ph/tbt/tim-cone-proud-to-see-sean-chambers-lead-feus-uaap-title-charge/393038",
-            "title": "Tim Cone proud to see Sean Chambers lead FEU’s UAAP title charge"
+            "source": "Yahoo Sports – NBA",
+            "link": "https://sports.yahoo.com/nba/articles/matisse-thybulle-exits-lakers-timberwolves-025340922.html",
+            "title": "Matisse Thybulle exits Lakers-Timberwolves game with knee injury"
           }
         ],
-        "first_seen": "2026-12-19T13:45:28+00:00",
-        "headline_own": "Sean Chambers expects strong future for FEU following UAAP defeat"
+        "first_seen": "2026-12-19T15:12:41+00:00",
+        "headline_own": "Lakers guard Matisse Thybulle suffers knee injury against Timberwolves"
       }
     ],
     "zh": [],
     "ru": [
+      {
+        "key": "7b0c3ac7f6",
+        "title": "«Ньюкасл» в гостях разгромил «Брентфорд»",
+        "summary": "«Ньюкасл» обыграл «Брентфорд» в матче 16-го тура чемпионата Англии — 4:1.",
+        "lang": "ru",
+        "sport": "football",
+        "outlets": 3,
+        "growth": 0,
+        "heat": 14.74,
+        "published": "2026-12-19T14:30:01+00:00",
+        "latest": "2026-12-19T15:01:00+00:00",
+        "refs": [
+          {
+            "source": "Спорт-Экспресс",
+            "link": "https://www.sport-express.ru/football/england/news/brentford-nyukasl-1-4-schet-i-rezultat-matcha-16-tura-apl-19-dekabrya-2026-2488033/",
+            "title": "«Ньюкасл» в гостях разгромил «Брентфорд»"
+          },
+          {
+            "source": "Sports.ru",
+            "link": "https://www.sports.ru/football/1117478262-chempionat-anglii-man-siti-primet-xall-liverpul-protiv-tottenxema-arse.html",
+            "title": "Чемпионат Англии. «Ман Сити» принимает «Халл», «Ливерпуль» против «Тоттенхэма», «Ньюкасл» разгромил «Брентфорд», «Арсенал» сыграет с «МЮ» в воскресенье"
+          },
+          {
+            "source": "Championat",
+            "link": "https://www.championat.com/football/news-6746892-brentford-nyukasl-yunajted-rezultat-matcha-19-dekabrya-schet-1-4-apl-2026-2027.html",
+            "title": "«Ньюкасл Юнайтед» обыграл «Брентфорд» в 16-м туре АПЛ"
+          }
+        ],
+        "first_seen": "2026-12-19T15:12:41+00:00"
+      },
+      {
+        "key": "41dc0ad188",
+        "title": "Александра Бойкова и Дмитрий Козловский стали четырёхкратными чемпионами России",
+        "summary": "Чемпионы Европы и бронзовые призёры чемпионата мира Александра Бойкова и Дмитрий Козловский в четвёртый раз завоевали золото на чемпионате России.",
+        "lang": "ru",
+        "sport": null,
+        "outlets": 4,
+        "growth": 0,
+        "heat": 13.89,
+        "published": "2026-12-19T14:38:23+00:00",
+        "latest": "2026-12-19T15:07:07+00:00",
+        "refs": [
+          {
+            "source": "Championat",
+            "link": "https://www.championat.com/figureskating/news-6746940-aleksandra-bojkova-i-dmitrij-kozlovskij-stali-chetyryohkratnymi-chempionami-rossii.html",
+            "title": "Александра Бойкова и Дмитрий Козловский стали четырёхкратными чемпионами России"
+          },
+          {
+            "source": "РИА Новости Спорт",
+            "link": "https://ria.ru/20261219/boykova-kozlovskiy-2139760775.html",
+            "title": "Бойкова и Козловский стали четырехкратными чемпионами России"
+          },
+          {
+            "source": "Спорт-Экспресс",
+            "link": "https://www.sport-express.ru/figure-skating/chempionat-rossii/news/chempionat-rossii-po-figurnomu-kataniyu-rezultat-proizvolnoy-programmy-sportivnyh-par-19-dekabrya-2026-2488030/",
+            "title": "Бойкова и Козловский стали чемпионами России в парном катании"
+          },
+          {
+            "source": "Sports.ru",
+            "link": "https://www.sports.ru/figure-skating/1117479318-dmitrij-kozlovskij-exat-na-chempionat-evropy-dolzhny-bojkova-i-kozlovs.html",
+            "title": "Дмитрий Козловский: «Ехать на чемпионат Европы должны Бойкова и Козловский. Если мы поедем на Универсиаду, это будет нечестно»"
+          }
+        ],
+        "first_seen": "2026-12-19T15:12:41+00:00",
+        "headline_own": "Бойкова и Козловский завоевали четвертое золото чемпионата России"
+      },
+      {
+        "key": "79d68acb53",
+        "title": "\"Трактор\" по буллитам обыграл \"Авангард\"",
+        "summary": "",
+        "lang": "ru",
+        "sport": "olympic",
+        "outlets": 3,
+        "growth": 0,
+        "heat": 12.27,
+        "published": "2026-12-19T13:47:06+00:00",
+        "latest": "2026-12-19T13:47:06+00:00",
+        "refs": [
+          {
+            "source": "РИА Новости Спорт",
+            "link": "https://ria.ru/20261219/traktor-2139748978.html",
+            "title": "\"Трактор\" по буллитам обыграл \"Авангард\""
+          },
+          {
+            "source": "Чемпионат – Хоккей",
+            "link": "https://www.championat.com/hockey/news-6746842-avangard-traktor-rezultat-matcha-19-dekabrya-2026-goda-schet-regulyarnyj-chempionat-khl-2026-2027.html",
+            "title": "«Трактор» по буллитам победил «Авангард» в Омске"
+          },
+          {
+            "source": "Спорт-Экспресс",
+            "link": "https://www.sport-express.ru/hockey/khl/news/avangard-traktor-schet-i-rezultat-matcha-khl-19-dekabrya-2026-2488024/",
+            "title": "«Трактор» победил «Авангард» по буллитам"
+          }
+        ],
+        "first_seen": "2026-12-19T15:12:41+00:00",
+        "headline_own": "«Трактор» переиграл «Авангард» по буллитам в матче в Омске"
+      },
+      {
+        "key": "9cfd377cf7",
+        "title": "«Севилья» разгромила «Расинг» в матче 17-го тура Ла Лиги",
+        "summary": "Завершился матч 17-го тура испанской Ла Лиги, в котором встречались «Севилья» и «Расинг».",
+        "lang": "ru",
+        "sport": null,
+        "outlets": 3,
+        "growth": 0,
+        "heat": 9.73,
+        "published": "2026-12-19T14:56:05+00:00",
+        "latest": "2026-12-19T14:56:05+00:00",
+        "refs": [
+          {
+            "source": "Championat",
+            "link": "https://www.championat.com/football/news-6746948-sevilya-rasing-rezultat-matcha-19-dekabrya-2026-schet-4-0-17-j-tur-la-ligi-2026-2027.html",
+            "title": "«Севилья» разгромила «Расинг» в матче 17-го тура Ла Лиги"
+          },
+          {
+            "source": "Спорт-Экспресс",
+            "link": "https://www.sport-express.ru/football/spain/news/sevilya-rasing-schet-i-rezultat-matcha-17-tura-la-ligi-19-dekabrya-2026-2488037/",
+            "title": "«Севилья» разгромила «Расинг» в матче Ла лиги"
+          },
+          {
+            "source": "Sports.ru",
+            "link": "https://www.sports.ru/football/1117478328-chempionat-ispanii-barselona-protiv-sosedada-zaxaryana-real-sygraet-s-.html",
+            "title": "Чемпионат Испании. «Барселона» против «Сосьедада» Захаряна, «Севилья» разгромила «Расинг»"
+          }
+        ],
+        "first_seen": "2026-12-19T15:12:41+00:00",
+        "headline_own": "«Севилья» одержала крупную победу над «Расингом» в 17-м туре Ла Лиги"
+      },
+      {
+        "key": "ccc5c0971e",
+        "title": "«Галатасарай» — «Аланьяспор»: Батраков выйдет в стартовом составе на матч Суперлиги",
+        "summary": "Сегодня, 19 декабря, состоится матч 16-го тура турецкой Суперлиги, в котором встретятся «Галатасарай» и «Аланьяспор».",
+        "lang": "ru",
+        "sport": null,
+        "outlets": 3,
+        "growth": 0,
+        "heat": 9.65,
+        "published": "2026-12-19T15:04:45+00:00",
+        "latest": "2026-12-19T15:04:45+00:00",
+        "refs": [
+          {
+            "source": "Championat",
+            "link": "https://www.championat.com/football/news-6746908-galatasaraj-alanyaspor-batrakov-vyjdet-v-startovom-sostave-na-match-superligi-2026-2027-19-dekabrya-2026.html",
+            "title": "«Галатасарай» — «Аланьяспор»: Батраков выйдет в стартовом составе на матч Суперлиги"
+          },
+          {
+            "source": "Sports.ru",
+            "link": "https://www.sports.ru/football/1117479326-galatasaraj-alanyaspor-startovye-sostavy-komand-na-match-superligi-19-.html",
+            "title": "«Галатасарай» – «Аланьяспор»: стартовые составы команд на матч Суперлиги, 19 декабря 2026 года"
+          },
+          {
+            "source": "Спорт-Экспресс",
+            "link": "https://www.sport-express.ru/football/turkey/news/galatasaray-alanyaspor-pryamaya-translyaciya-matcha-chempionata-turcii-smotret-onlayn-19-dekabrya-2026-2487916/",
+            "title": "«Галатасарай» — «Аланьяспор»: смотреть трансляцию матча чемпионата Турции"
+          }
+        ],
+        "first_seen": "2026-12-19T15:12:41+00:00",
+        "headline_own": "Батраков попал в стартовый состав на матч «Галатасарая» с «Аланьяспором»"
+      },
       {
         "key": "a7851e84b5",
         "title": "«Не знаю, как это повлияет на позицию ИИХФ». Фетисов о решении Федерального суда Швейцарии",
         "summary": "Двукратный олимпийский чемпион депутат Госдумы Вячеслав Фетисов оценил решение Федерального суда Швейцарии, который отклонил ходатайство Международной федерации хоккея (ИИХФ) о приостановлении действия решения Спортивного арбитражного суда (CAS) о допуске российских команд на международные соревнования.",
         "lang": "ru",
         "sport": "olympic",
-        "outlets": 3,
+        "outlets": 2,
         "growth": 0,
-        "heat": 10.94,
+        "heat": 8.55,
         "published": "2026-12-19T10:45:05+00:00",
         "latest": "2026-12-19T10:45:05+00:00",
         "refs": [
@@ -5542,11 +5705,6 @@
             "source": "Чемпионат – Хоккей",
             "link": "https://www.championat.com/hockey/news-6746662-ne-znayu-kak-eto-povliyaet-na-poziciyu-iihf-fetisov-o-reshenii-federalnogo-suda-shvejcarii.html",
             "title": "«Не знаю, как это повлияет на позицию ИИХФ». Фетисов о решении Федерального суда Швейцарии"
-          },
-          {
-            "source": "РИА Новости Спорт",
-            "link": "https://ria.ru/20261219/fetisov-2139702284.html",
-            "title": "Фетисов оценил решение Федерального суда Швейцарии о допуске россиян"
           },
           {
             "source": "Спорт-Экспресс",
@@ -5558,113 +5716,61 @@
         "headline_own": "Фетисов высказался о вердикте суда Швейцарии по сборной России"
       },
       {
-        "key": "c56074c21e",
-        "title": "Колосков: «Переход Тюкавина в «Галатасарай» станет ошибкой»",
-        "summary": "Почетный президент Российского футбольного союза (РФС) Вячеслав Колосков считает, что нападающему московского «Динамо» Константину Тюкавину не стоит переходить в турецкий «Галатасарай» в зимнее трансферное окно.",
+        "key": "104279cdc5",
+        "title": "Куэрри о популярности Шелтона: «В некоторых местах он собирает больше зрителей, чем Синнер и Алькарас»",
+        "summary": "Экс-11-я ракетка мира Сэм Куэрри назвал Бена Шелтона четвертым по силе теннисистом в мужском туре. В 2026-м Шелтон дошел до финала US Open и завершил сезон на четвертом месте рейтинга. «Да, это правда. Алькарас , Синнер , Зверев и Шелтон – [четверка лучших]. Если не брать в расчет рейтинг и титулы, то посмотрите, как он бросал вызов Алькарасу, особенно в конце сезона. Знаю, что в Париже и на итого",
         "lang": "ru",
-        "sport": "football",
+        "sport": "tennis",
         "outlets": 2,
         "growth": 0,
-        "heat": 8.04,
-        "published": "2026-12-19T12:36:00+00:00",
-        "latest": "2026-12-19T12:36:00+00:00",
+        "heat": 7.71,
+        "published": "2026-12-19T15:05:00+00:00",
+        "latest": "2026-12-19T15:05:00+00:00",
         "refs": [
           {
-            "source": "Спорт-Экспресс",
-            "link": "https://www.sport-express.ru/football/rfpl/news/koloskov-perehod-tyukavina-v-galatasaray-stanet-oshibkoy-2488017/",
-            "title": "Колосков: «Переход Тюкавина в «Галатасарай» станет ошибкой»"
+            "source": "Sports.ru",
+            "link": "https://www.sports.ru/tennis/1117478631-kuerri-o-populyarnosti-sheltona-v-nekotoryx-mestax-on-sobiraet-dazhe-b.html",
+            "title": "Куэрри о популярности Шелтона: «В некоторых местах он собирает больше зрителей, чем Синнер и Алькарас»"
           },
           {
-            "source": "РИА Новости Спорт",
-            "link": "https://ria.ru/20261219/tjukavin-2139726777.html",
-            "title": "Переход Тюкавина в \"Галатасарай\" станет ошибкой, считает Колосков"
+            "source": "Чемпионат – Теннис",
+            "link": "https://www.championat.com/tennis/news-6746202-kuerri-schitaet-chto-shelton-mozhet-stat-tretim-po-populyarnosti-igrokom-atp-tura.html",
+            "title": "Куэрри считает, что Шелтон может стать третьим по популярности игроком ATP-тура"
           }
         ],
-        "first_seen": "2026-12-19T13:45:28+00:00",
-        "headline_own": "Колосков назвал неверным возможный трансфер Тюкавина в «Галатасарай»"
+        "first_seen": "2026-12-19T15:12:41+00:00",
+        "headline_own": "Куэрри отметил высокую популярность Шелтона среди зрителей"
       },
       {
-        "key": "9698efdea5",
-        "title": "«Как же я рад, что «Даллас» обменял его к нам». Легенда «Лейкерс» Уорти — о Луке Дончиче",
-        "summary": "Член Зала славы баскетбола, трёхкратный чемпион Национальной баскетбольной ассоциации (НБА) американец Джеймс Уорти высказался об уровне игры 27-летнего звёздного словенца Луки Дончича после победы «озёрников» над «Миннесотой Тимбервулвз» (131:116).",
-        "lang": "ru",
-        "sport": "basketball",
-        "outlets": 2,
-        "growth": 0,
-        "heat": 7.7,
-        "published": "2026-12-19T13:14:13+00:00",
-        "latest": "2026-12-19T13:14:13+00:00",
-        "refs": [
-          {
-            "source": "Championat",
-            "link": "https://www.championat.com/basketball/news-6746846-kak-zhe-ya-rad-chto-dallas-obmenyal-ego-k-nam-legenda-lejkers-uorti-o-luke-donchiche.html",
-            "title": "«Как же я рад, что «Даллас» обменял его к нам». Легенда «Лейкерс» Уорти — о Луке Дончиче"
-          },
-          {
-            "source": "Спорт-Экспресс",
-            "link": "https://www.sport-express.ru/basketball/nba/news/minnesota-la-leykers-schet-116-131-rezultat-matcha-regulyarnogo-chempionata-nba-19-dekabrya-2026-goda-2487885/",
-            "title": "«Лейкерс» на выезде обыграли «Миннесоту», Дончич оформил дабл-дабл с 42 очками"
-          }
-        ],
-        "first_seen": "2026-12-19T13:45:28+00:00",
-        "headline_own": "42 очка Дончича помогли «Лейкерс» победить «Миннесоту» в гостях"
-      },
-      {
-        "key": "7f65d667e9",
-        "title": "Российская бобслеистка Любовь Черных стала четвертой на этапе Кубка Европы в Германии",
-        "summary": "Российская бобслеистка Любовь Черных стала четвертой на этапе Кубка Европы в немецком Винтерберге. Бобслей Кубок Европы Винтерберг, Германия Женщины, монобоб 1. Леона Кляйн (Германия) – 1.59,21 2. Джилл Кемп (Германия) – 0,12 3. Джиенити де Клер (Нидерланды) – 0,14 4. Любовь Черных (Россия) – 0,64... 6. Снежана Трофимец (Россия) – 0,91... 12. Анастасия Дудкина (Россия) – 1,78... 15. София Степушки",
+        "key": "4a9ee61f7d",
+        "title": "Скелетонистка Феттель завоевала серебро на этапе Кубка Европы в Иннсбруке",
+        "summary": "Российская скелетонистка Виктория Феттель стала серебряным призером этапа Кубка Европы в австрийском Иннсбруке.",
         "lang": "ru",
         "sport": null,
         "outlets": 2,
         "growth": 0,
-        "heat": 7.62,
-        "published": "2026-12-19T13:29:00+00:00",
-        "latest": "2026-12-19T13:29:00+00:00",
+        "heat": 7.68,
+        "published": "2026-12-19T15:10:00+00:00",
+        "latest": "2026-12-19T15:10:00+00:00",
         "refs": [
           {
-            "source": "Sports.ru",
-            "link": "https://www.sports.ru/bobsleigh/1117479132-rossijskaya-bobsleistka-lyubov-chernyx-stala-chetvertoj-na-etape-kubka.html",
-            "title": "Российская бобслеистка Любовь Черных стала четвертой на этапе Кубка Европы в Германии"
+            "source": "Спорт-Экспресс",
+            "link": "https://www.sport-express.ru/skeleton/news/skeleton-rezultat-u-zhenschin-na-etape-kubka-evropy-v-innsbruke-19-dekabrya-2026-2488041/",
+            "title": "Скелетонистка Феттель завоевала серебро на этапе Кубка Европы в Иннсбруке"
           },
           {
-            "source": "Спорт-Экспресс",
-            "link": "https://www.sport-express.ru/bobsleigh/news/rossiyanka-chernyh-zanyala-chetvertoe-mesto-na-etape-kubka-evropy-po-bobsleyu-v-vinterberge-2488012/",
-            "title": "Россиянка Черных заняла четвертое место на этапе Кубка Европы по бобслею в Винтерберге"
+            "source": "РИА Новости Спорт",
+            "link": "https://ria.ru/20261219/fettel-2139764305.html",
+            "title": "Россиянка Феттель заняла второе место в скелетоне на этапе Кубка Европы"
           }
         ],
-        "first_seen": "2026-12-19T13:45:28+00:00"
-      },
-      {
-        "key": "c2c4d4569c",
-        "title": "НХЛ. «Вашингтон» против «Сент-Луиса», «Нью-Джерси» примет «Бостон», «Торонто» сыграет с «Тампой», «Миннесота» встретится с «Монреалем»",
-        "summary": "Продолжается регулярный чемпионат НХЛ. « Нью-Джерси » примет « Бостон », «Юта» в гостях у « Эдмонтона », « Вашингтон » встретится с « Сент-Луисом », « Миннесота » против « Монреаля », « Торонто » сыграет с « Тампой ». НХЛ ПРИМЕЧАНИЕ : время начала матчей – московское Таблица НХЛ Статистика НХЛ",
-        "lang": "ru",
-        "sport": "hockey",
-        "outlets": 2,
-        "growth": 0,
-        "heat": 7.6,
-        "published": "2026-12-19T13:25:00+00:00",
-        "latest": "2026-12-19T13:25:00+00:00",
-        "refs": [
-          {
-            "source": "Sports.ru",
-            "link": "https://www.sports.ru/hockey/1117478678-nxl-vashington-protiv-sent-luisa-nyu-dzhersi-primet-boston.html",
-            "title": "НХЛ. «Вашингтон» против «Сент-Луиса», «Нью-Джерси» примет «Бостон», «Торонто» сыграет с «Тампой», «Миннесота» встретится с «Монреалем»"
-          },
-          {
-            "source": "Спорт-Экспресс",
-            "link": "https://www.sport-express.ru/hockey/nhl/news/nhl-raspisanie-rezultaty-i-video-golov-19-20-dekabrya-2026-vashington-sent-luis-minnesota-monreal-toronto-tampa-2487801/",
-            "title": "НХЛ, расписание и результаты 19-20 декабря: «Вашингтон» — «Сент-Луис», «Торонто» — «Тампа». Все матчи"
-          }
-        ],
-        "first_seen": "2026-12-19T09:43:00+00:00",
-        "headline_own": "«Вашингтон» встретится с «Сент-Луисом» в рамках игрового дня в НХЛ"
+        "first_seen": "2026-12-19T15:12:41+00:00",
+        "headline_own": "Российская скелетонистка Феттель стала второй на этапе Кубка Европы"
       }
     ]
   },
   "spotlight_history": {
     "en": [
-      "basketball",
       "tennis",
       "football",
       "basketball",
@@ -5673,10 +5779,10 @@
       "combat",
       "tennis",
       "football",
-      "combat"
+      "combat",
+      "tennis"
     ],
     "ru": [
-      "combat",
       "hockey",
       "tennis",
       "football",
@@ -5685,7 +5791,8 @@
       "tennis",
       "football",
       "hockey",
-      "tennis"
+      "tennis",
+      "football"
     ],
     "zh": [
       "olympic",
@@ -5696,84 +5803,165 @@
     "en": {},
     "zh": {},
     "ru": {
-      "sport": "tennis",
-      "total": 7,
+      "sport": "football",
+      "total": 3,
       "items": [
         {
-          "key": "93aa0fdfad",
-          "title": "Сербскую теннисистку Палечек дисквалифицировали на 18 лет за договорные матчи",
-          "summary": "Международное агентство по обеспечению честности в теннисе (ITIA) дисквалифицировало сербскую теннисистку Николь Палечек на 18 лет и оштрафовало ее на 70 тысяч долларов за нарушения антикоррупционных правил в период с 2023 по 2025 год.",
+          "key": "c56074c21e",
+          "title": "Колосков: «Переход Тюкавина в «Галатасарай» станет ошибкой»",
+          "summary": "Почетный президент Российского футбольного союза (РФС) Вячеслав Колосков считает, что нападающему московского «Динамо» Константину Тюкавину не стоит переходить в турецкий «Галатасарай» в зимнее трансферное окно.",
           "lang": "ru",
-          "sport": "tennis",
+          "sport": "football",
           "outlets": 2,
           "growth": 0,
-          "heat": 4.69,
-          "published": "2026-12-18T18:19:00+00:00",
-          "latest": "2026-12-18T18:19:00+00:00",
+          "heat": 7.65,
+          "published": "2026-12-19T12:36:00+00:00",
+          "latest": "2026-12-19T12:36:00+00:00",
           "refs": [
             {
               "source": "Спорт-Экспресс",
-              "link": "https://www.sport-express.ru/tennis/wta/news/serbskuyu-tennisistku-nikol-palechek-za-dogovornye-matchi-diskvalificirovali-na-18-let-i-oshtrafovali-70-tysyach-dollarov-2487843/",
-              "title": "Сербскую теннисистку Палечек дисквалифицировали на 18 лет за договорные матчи"
+              "link": "https://www.sport-express.ru/football/rfpl/news/koloskov-perehod-tyukavina-v-galatasaray-stanet-oshibkoy-2488017/",
+              "title": "Колосков: «Переход Тюкавина в «Галатасарай» станет ошибкой»"
             },
             {
-              "source": "Чемпионат – Теннис",
-              "link": "https://www.championat.com/tennis/news-6745894-itia-diskvalificirovalo-serbskuyu-tennisistku-na-18-let-za-dogovornye-matchi.html",
-              "title": "ITIA дисквалифицировало сербскую теннисистку на 18 лет за договорные матчи"
+              "source": "РИА Новости Спорт",
+              "link": "https://ria.ru/20261219/tjukavin-2139726777.html",
+              "title": "Переход Тюкавина в \"Галатасарай\" станет ошибкой, считает Колосков"
             }
           ],
           "first_seen": "2026-12-19T13:45:28+00:00",
-          "headline_own": "Теннисистку из Сербии отстранили на 18 лет за договорные встречи"
+          "headline_own": "Колосков назвал неверным возможный трансфер Тюкавина в «Галатасарай»"
         },
         {
-          "key": "30368f1174",
-          "title": "Работающая с Миррой Андреевой испанка Кончита Мартинес стала тренером года по версии WTA",
-          "summary": "Бывшая вторая ракетка мира Кончита Мартинес признана тренером года по версии WTA, сообщает пресс-служба организации.",
+          "key": "bcb2d22524",
+          "title": "В Англии начали расследование в отношении «Халл Сити» из-за возможного финансового нарушения",
+          "summary": "Независимый футбольный регулятор Англии (IFR) начал расследование в отношении «Халл Сити» по подозрению в нарушении закона об управлении футболом, принятого в 2025 году.",
           "lang": "ru",
-          "sport": "tennis",
+          "sport": "football",
           "outlets": 2,
           "growth": 0,
-          "heat": 4.64,
-          "published": "2026-12-18T15:44:00+00:00",
-          "latest": "2026-12-18T15:44:00+00:00",
+          "heat": 7.52,
+          "published": "2026-12-18T21:48:00+00:00",
+          "latest": "2026-12-19T15:01:00+00:00",
           "refs": [
             {
               "source": "Спорт-Экспресс",
-              "link": "https://www.sport-express.ru/tennis/wta/news/rabotayuschaya-s-andreevoy-ispanka-martines-stala-trenerom-goda-po-versii-wta-2487773/",
-              "title": "Работающая с Миррой Андреевой испанка Кончита Мартинес стала тренером года по версии WTA"
+              "link": "https://www.sport-express.ru/football/england/news/v-anglii-nachali-rassledovanie-v-otnoshenii-hall-siti-iz-za-vozmozhnogo-finansovogo-narusheniya-dekabr-2026-2487853/",
+              "title": "В Англии начали расследование в отношении «Халл Сити» из-за возможного финансового нарушения"
             },
             {
-              "source": "Чемпионат – Теннис",
-              "link": "https://www.championat.com/tennis/news-6745710-konchita-martines-priznana-trenerom-goda-po-versii-wta.html",
-              "title": "Кончита Мартинес признана тренером года по версии WTA"
+              "source": "Sports.ru",
+              "link": "https://www.sports.ru/football/1117478309-manchester-siti-primet-xall-v-16-m-ture-apl-nachalo-matcha-v-1800.html",
+              "title": "«Манчестер Сити» принимает «Халл» в 16-м туре АПЛ. Холанд и Шерки в старте"
             }
           ],
-          "first_seen": "2026-12-18T17:43:14+00:00",
-          "headline_own": "Тренер Мирры Андреевой Кончита Мартинес признана лучшим наставником года WTA"
+          "first_seen": "2026-12-19T05:42:58+00:00",
+          "headline_own": "«Халл Сити» заподозрен в финансовых нарушениях перед игрой с «Манчестер Сити»"
         }
       ]
     }
   },
   "local": {
-    "en": [],
-    "zh": [],
-    "ru": []
+    "en": [
+      {
+        "key": "35414550a6",
+        "title": "Women's Champions League knockout phase draw sets up potential Barcelona-Man City clash",
+        "summary": "Dec 18 - The Women's Champions League knockout phase draw took place in Nyon, Switzerland, on Friday, setting up a potential quarter-final clash between title-holders Barcelona and Women's Super League champions Manchester City.",
+        "lang": "en",
+        "sport": "football",
+        "outlets": 3,
+        "growth": 0,
+        "heat": 6.45,
+        "published": "2026-12-18T12:55:00+00:00",
+        "latest": "2026-12-18T17:40:44+00:00",
+        "refs": [
+          {
+            "source": "The Straits Times – Sport",
+            "link": "https://www.straitstimes.com/sport/football/womens-champions-league-knockout-phase-draw-sets-up-potential-barcelona-man-city-clash",
+            "title": "Women's Champions League knockout phase draw sets up potential Barcelona-Man City clash"
+          },
+          {
+            "source": "ASEAN Football Federation",
+            "link": "https://www.aseanfootball.org/v3/lion-city-sailors-hold-pkr-svay-rieng-to-draw-in-2026-27-asean-club-championship-shopee-cup/",
+            "title": "Lion City Sailors hold PKR Svay Rieng to draw in 2026/27 ASEAN Club Championship Shopee Cup™"
+          },
+          {
+            "source": "The Independent – Sport",
+            "link": "https://www.independent.co.uk/sport/football/nick-cushing-arsenal-head-coach-wsl-b3105452.html",
+            "title": "Arsenal appoint ex-Man City boss Nick Cushing as new head coach"
+          }
+        ],
+        "first_seen": "2026-12-19T15:12:41+00:00"
+      }
+    ],
+    "zh": [
+      {
+        "key": "35414550a6",
+        "title": "Women's Champions League knockout phase draw sets up potential Barcelona-Man City clash",
+        "summary": "Dec 18 - The Women's Champions League knockout phase draw took place in Nyon, Switzerland, on Friday, setting up a potential quarter-final clash between title-holders Barcelona and Women's Super League champions Manchester City.",
+        "lang": "en",
+        "sport": "football",
+        "outlets": 3,
+        "growth": 0,
+        "heat": 6.45,
+        "published": "2026-12-18T12:55:00+00:00",
+        "latest": "2026-12-18T17:40:44+00:00",
+        "refs": [
+          {
+            "source": "The Straits Times – Sport",
+            "link": "https://www.straitstimes.com/sport/football/womens-champions-league-knockout-phase-draw-sets-up-potential-barcelona-man-city-clash",
+            "title": "Women's Champions League knockout phase draw sets up potential Barcelona-Man City clash"
+          },
+          {
+            "source": "ASEAN Football Federation",
+            "link": "https://www.aseanfootball.org/v3/lion-city-sailors-hold-pkr-svay-rieng-to-draw-in-2026-27-asean-club-championship-shopee-cup/",
+            "title": "Lion City Sailors hold PKR Svay Rieng to draw in 2026/27 ASEAN Club Championship Shopee Cup™"
+          },
+          {
+            "source": "The Independent – Sport",
+            "link": "https://www.independent.co.uk/sport/football/nick-cushing-arsenal-head-coach-wsl-b3105452.html",
+            "title": "Arsenal appoint ex-Man City boss Nick Cushing as new head coach"
+          }
+        ],
+        "first_seen": "2026-12-19T15:12:41+00:00",
+        "headline_own": "阿森纳女足任命前曼城主帅尼克·库欣为新任主教练"
+      }
+    ],
+    "ru": [
+      {
+        "key": "35414550a6",
+        "title": "Women's Champions League knockout phase draw sets up potential Barcelona-Man City clash",
+        "summary": "Dec 18 - The Women's Champions League knockout phase draw took place in Nyon, Switzerland, on Friday, setting up a potential quarter-final clash between title-holders Barcelona and Women's Super League champions Manchester City.",
+        "lang": "en",
+        "sport": "football",
+        "outlets": 3,
+        "growth": 0,
+        "heat": 6.45,
+        "published": "2026-12-18T12:55:00+00:00",
+        "latest": "2026-12-18T17:40:44+00:00",
+        "refs": [
+          {
+            "source": "The Straits Times – Sport",
+            "link": "https://www.straitstimes.com/sport/football/womens-champions-league-knockout-phase-draw-sets-up-potential-barcelona-man-city-clash",
+            "title": "Women's Champions League knockout phase draw sets up potential Barcelona-Man City clash"
+          },
+          {
+            "source": "ASEAN Football Federation",
+            "link": "https://www.aseanfootball.org/v3/lion-city-sailors-hold-pkr-svay-rieng-to-draw-in-2026-27-asean-club-championship-shopee-cup/",
+            "title": "Lion City Sailors hold PKR Svay Rieng to draw in 2026/27 ASEAN Club Championship Shopee Cup™"
+          },
+          {
+            "source": "The Independent – Sport",
+            "link": "https://www.independent.co.uk/sport/football/nick-cushing-arsenal-head-coach-wsl-b3105452.html",
+            "title": "Arsenal appoint ex-Man City boss Nick Cushing as new head coach"
+          }
+        ],
+        "first_seen": "2026-12-19T15:12:41+00:00",
+        "headline_own": "Экс-тренер «Манчестер Сити» Ник Кушинг возглавил «Арсенал»"
+      }
+    ]
   },
   "own_headlines": {
-    "ru:56d1b9eb52": "Недович обратился в арбитраж из-за долгов по зарплате в «Црвене Звезде»",
-    "ru:421809836e": "Дёмин помог «Бруклину» победить «Детройт», набрав 19 очков",
-    "ru:66465052a0": "Суниев переведен в состав «Калгари» из фарм-клуба",
-    "ru:ff6f69d79e": "Карлос Алькарас выступит на соревнованиях в Барселоне в 2027 году",
-    "ru:f4874c56d8": "Джокович откроет сезон 2027 года выступлением в Аделаиде",
-    "ru:17b59a0325": "Круз Хьюитт и Попырин заявлены на Australian Open — 2027",
-    "en:de416fb334": "Manchester City defeat 10-man Bradford to reach the League Cup semi-finals",
-    "en:751b6a9ad1": "Cricket and futsal in contention for 2032 Brisbane Games as other sports face cuts",
-    "en:9ed57ddd9d": "Barcelona win in Zaragoza after team bus is targeted ahead of Copa del Rey tie",
-    "en:07d8beb051": "Shoulder issue sidelines Australia's Pat Cummins for second New Zealand Test",
-    "en:1d7a7565a7": "Diego Lopes garners attention for UFC 335 hand wrap style and lightweight title outlook",
-    "en:f88f94f90b": "Alex Eala achieves milestone exhibition outing alongside WTA and Wimbledon success",
-    "en:a59c6b9708": "Ethyn Ewing discusses his victory at UFC 335 and lack of fight night bonuses",
-    "en:fd086c3e67": "Steve Smith takes over Australian captaincy with Pat Cummins ruled out in Adelaide",
     "en:03c22403d2": "Sergei Pavlovich thanks fans following stoppage defeat at UFC 335",
     "ru:b5c97f464a": "«Севилья» пробилась в следующий раунд Кубка Испании, а «Вильярреал» выбыл",
     "ru:52af62450a": "«Металлург» разгромил «Сочи» в КХЛ, Ткачев заработал 500-е очко",
@@ -6159,6 +6347,20 @@
     "ru:a7851e84b5": "Фетисов высказался о вердикте суда Швейцарии по сборной России",
     "ru:c56074c21e": "Колосков назвал неверным возможный трансфер Тюкавина в «Галатасарай»",
     "ru:9698efdea5": "42 очка Дончича помогли «Лейкерс» победить «Миннесоту» в гостях",
-    "ru:93aa0fdfad": "Теннисистку из Сербии отстранили на 18 лет за договорные встречи"
+    "ru:93aa0fdfad": "Теннисистку из Сербии отстранили на 18 лет за договорные встречи",
+    "en:1ca3762101": "Newcastle secure 4-1 victory over Brentford following Kelleher dismissal",
+    "en:75b704b191": "Mourinho rules out Endrick departure from Real Madrid",
+    "en:ea52ca540b": "Kyrgios misses Australian Open wildcard as Williams return remains possible",
+    "en:d0650ea5f7": "Manchester City announce lineup for Premier League match with Hull City",
+    "en:8b131536f2": "Wizards defeat Knicks 108-105 as Mike Brown criticizes New York starters",
+    "en:62931aabb6": "Lakers guard Matisse Thybulle suffers knee injury against Timberwolves",
+    "zh:35414550a6": "阿森纳女足任命前曼城主帅尼克·库欣为新任主教练",
+    "ru:41dc0ad188": "Бойкова и Козловский завоевали четвертое золото чемпионата России",
+    "ru:79d68acb53": "«Трактор» переиграл «Авангард» по буллитам в матче в Омске",
+    "ru:9cfd377cf7": "«Севилья» одержала крупную победу над «Расингом» в 17-м туре Ла Лиги",
+    "ru:ccc5c0971e": "Батраков попал в стартовый состав на матч «Галатасарая» с «Аланьяспором»",
+    "ru:104279cdc5": "Куэрри отметил высокую популярность Шелтона среди зрителей",
+    "ru:4a9ee61f7d": "Российская скелетонистка Феттель стала второй на этапе Кубка Европы",
+    "ru:35414550a6": "Экс-тренер «Манчестер Сити» Ник Кушинг возглавил «Арсенал»"
   }
 }
