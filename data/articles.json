@@ -5,7 +5,7 @@
     "date": "2026-12-19",
     "created": "2026-12-19T22:38:18+07:00",
     "type": "news",
-    "status": "draft",
+    "status": "published",
     "model": "editor",
     "sport": "football",
     "tags": [
@@ -66,7 +66,16 @@
         "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_ASEAN_Club_Championship_group_stage"
       }
     ],
-    "published_to": [],
+    "published_to": [
+      {
+        "channel": "telegram-en",
+        "at": "2026-12-19T22:44:11+07:00"
+      },
+      {
+        "channel": "telegram-zh",
+        "at": "2026-12-19T22:44:11+07:00"
+      }
+    ],
     "en": {
       "headline": "JDT Clear, Five Clubs Packed Behind Ratchaburi: Where the Shopee Cup Stands Before Its Break Until February",
       "subheadline": "Johor Darul Ta'zim lead Group B by three points after a rain-delayed 0-0 in Bandung, while two points cover the top four in Group A. The group stage returns on 24-25 February.",
@@ -145,7 +154,8 @@
         "area": "facts",
         "msg": "Strong claim 'for the first time': confirm it in a source before publishing"
       }
-    ]
+    ],
+    "published_at": "2026-12-19T22:44:11+07:00"
   },
   {
     "id": "2026-12-19-news-cf0710",
@@ -222,6 +232,19 @@
     },
     "images": [
       {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Squash_player_Amina_Orfi_in_Washington_DC%2C_February_2024.png/1280px-Squash_player_Amina_Orfi_in_Washington_DC%2C_February_2024.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Squash_player_Amina_Orfi_in_Washington_DC,_February_2024.png",
+        "artist": "Bangabandhu",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "Squash player Amina Orfi in Washington DC, February 2024",
+        "width": 1200,
+        "height": 1427,
+        "year": 2024,
+        "subject": "Egypt's Amina Orfi, the world No. 1, who beat S. Sivasangari in the opening match of the final (photo from 2024)",
+        "editor": true
+      },
+      {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Nour_El_Sherbini_at_the_2023-24_PSA_World_Tour_Finals-4_%28cropped%29.jpg/1280px-Nour_El_Sherbini_at_the_2023-24_PSA_World_Tour_Finals-4_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "page": "https://commons.wikimedia.org/wiki/File:Nour_El_Sherbini_at_the_2023-24_PSA_World_Tour_Finals-4_(cropped).jpg",
         "artist": "Nettrom",
@@ -256,7 +279,8 @@
         "area": "sources",
         "msg": "No major or official outlet among the sources (e.g. BBC, Reuters, AP, ESPN, the Guardian, FIFA/UEFA/AFC, the club or federation)"
       }
-    ]
+    ],
+    "photos_override": "{\"mode\": \"add\", \"photos\": [{\"caption\": \"Egypt's Amina Orfi, the world No. 1, who beat S. Sivasangari in the opening match of the final (photo from 2024)\", \"commons\": \"File:Squash_player_Amina_Orfi_in_Washington_DC,_February_2024.png\"}]}"
   },
   {
     "id": "2026-12-18-news-9e1274",

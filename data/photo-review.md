@@ -7,24 +7,14 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 ## 📝 DRAFT · Silver for Malaysia: Egypt Win the World Squash Team Final, but Sivasangari's Side End a 12-Year Wait
 `2026-12-19-news-cf0710` · 2026-12-19
 
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Squash_player_Amina_Orfi_in_Washington_DC%2C_February_2024.png/1280px-Squash_player_Amina_Orfi_in_Washington_DC%2C_February_2024.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**1. ⚪ not checked** · cover<br>Caption: **Egypt's Amina Orfi, the world No. 1, who beat S. Sivasangari in the opening match of the final (photo from 2024)**<br>2024 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Squash_player_Amina_Orfi_in_Washington_DC,_February_2024.png)
+<br clear="left">
+
 <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Nour_El_Sherbini_at_the_2023-24_PSA_World_Tour_Finals-4_%28cropped%29.jpg/1280px-Nour_El_Sherbini_at_the_2023-24_PSA_World_Tour_Finals-4_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
 
-**1. 🟢 OK** · cover<br>Caption: **Nour El Sherbini**<br>2024 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Nour_El_Sherbini_at_the_2023-24_PSA_World_Tour_Finals-4_(cropped).jpg)<br>AI sees: _Nour El Sherbini playing squash_
-<br clear="left">
-
----
-
-## 📝 DRAFT · JDT Clear, Five Clubs Packed Behind Ratchaburi: Where the Shopee Cup Stands Before Its Break Until February
-`2026-12-19-news-2ce610` · 2026-12-19
-
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Gelora_Bandung_Lautan_Api.JPG/1280px-Gelora_Bandung_Lautan_Api.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **Gelora Bandung Lautan Api Stadium**<br>2013 · CC BY-SA 3.0 · [source](https://commons.wikimedia.org/wiki/File:Gelora_Bandung_Lautan_Api.JPG)<br>AI sees: _Gelora Bandung Lautan Api Stadium interior_
-<br clear="left">
-
-<img src="https://upload.wikimedia.org/wikipedia/commons/e/e0/Aerial_view_of_Sultan_Ibrahim_Stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **Sultan Ibrahim Stadium**<br>2020 · CC BY 3.0 · [source](https://commons.wikimedia.org/wiki/File:Aerial_view_of_Sultan_Ibrahim_Stadium.jpg)<br>AI sees: _aerial view of Sultan Ibrahim Stadium_
+**2. 🟢 OK**<br>Caption: **Nour El Sherbini**<br>2024 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Nour_El_Sherbini_at_the_2023-24_PSA_World_Tour_Finals-4_(cropped).jpg)<br>AI sees: _Nour El Sherbini playing squash_
 <br clear="left">
 
 ---
@@ -45,6 +35,21 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Anna_Kalinskaya_%282025_DC_Open%29_01_%28cropped%29.jpg/1280px-Anna_Kalinskaya_%282025_DC_Open%29_01_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
 
 **3. 🟢 OK**<br>Caption: **Anna Kalinskaya**<br>2025 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Anna_Kalinskaya_(2025_DC_Open)_01_(cropped).jpg)<br>AI sees: _Anna Kalinskaya in tennis kit and visor_
+<br clear="left">
+
+---
+
+## ✅ live · JDT Clear, Five Clubs Packed Behind Ratchaburi: Where the Shopee Cup Stands Before Its Break Until February
+`2026-12-19-news-2ce610` · 2026-12-19
+
+<img src="../docs/photos/c/5e346535bcf622b7-640.jpg" width="240" align="left" hspace="10">
+
+**1. 🟢 OK** · cover<br>Caption: **Gelora Bandung Lautan Api Stadium**<br>2013 · CC BY-SA 3.0 · [source](https://commons.wikimedia.org/wiki/File:Gelora_Bandung_Lautan_Api.JPG)<br>AI sees: _Gelora Bandung Lautan Api Stadium interior_
+<br clear="left">
+
+<img src="../docs/photos/c/638c6d81ae53bbde-640.jpg" width="240" align="left" hspace="10">
+
+**2. 🟢 OK**<br>Caption: **Sultan Ibrahim Stadium**<br>2020 · CC BY 3.0 · [source](https://commons.wikimedia.org/wiki/File:Aerial_view_of_Sultan_Ibrahim_Stadium.jpg)<br>AI sees: _aerial view of Sultan Ibrahim Stadium_
 <br clear="left">
 
 ---
