@@ -1,6 +1,8 @@
-2026-12-19 14:37:02,036 INFO AI drafts allowed this run: 6 (limit 6 per Google billing day, which starts 15:00 Cambodia time)
-2026-12-19 14:37:02,127 INFO Drafts for review: 0 of 0 (others auto-rejected by the standards check)
-2026-12-19 14:37:02,240 INFO Wrote 0 new articles for 2026-12-19
-2026-12-19 14:37:02,254 ERROR No articles were written today — see the warnings above (data/last_run.log)
-2026-12-19 14:37:02,471 INFO Stories kept out of Google: 76
-2026-12-19 14:37:06,156 INFO Website built: 162 published stories, 497 pages
+2026-12-19 16:01:45,237 INFO AI drafts allowed this run: 6 (limit 6 per Google billing day, which starts 15:00 Cambodia time)
+2026-12-19 16:01:45,345 INFO Drafts for review: 0 of 0 (others auto-rejected by the standards check)
+2026-12-19 16:01:45,463 INFO Wrote 0 new articles for 2026-12-19
+2026-12-19 16:01:45,478 ERROR No articles were written today — see the warnings above (data/last_run.log)
+2026-12-19 16:01:45,550 INFO Exported 2 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-19
+2026-12-19 16:01:45,642 INFO Stories kept out of Google: 76
+2026-12-19 16:01:47,368 INFO IndexNow: 2 page(s) submitted (HTTP 200)
+2026-12-19 16:01:51,293 INFO Website built: 164 published stories, 501 pages
