@@ -163,7 +163,7 @@
     "date": "2026-12-19",
     "created": "2026-12-19T22:37:58+07:00",
     "type": "news",
-    "status": "draft",
+    "status": "published",
     "model": "editor",
     "sport": "squash",
     "tags": [
@@ -215,7 +215,16 @@
         "url": "https://squashmad.com/breaking-news/its-back-squash-returns-to-commonwealth-games-fold-for-2030/"
       }
     ],
-    "published_to": [],
+    "published_to": [
+      {
+        "channel": "telegram-en",
+        "at": "2026-12-19T22:46:22+07:00"
+      },
+      {
+        "channel": "telegram-zh",
+        "at": "2026-12-19T22:46:23+07:00"
+      }
+    ],
     "en": {
       "headline": "Silver for Malaysia: Egypt Win the World Squash Team Final, but Sivasangari's Side End a 12-Year Wait",
       "subheadline": "Amina Orfi and Nour El Sherbini beat S. Sivasangari and Aira Azman in Cheongju for Egypt's fifth women's title in a row. Malaysia reached their first final since 2014 by beating Japan and the USA.",
@@ -270,17 +279,13 @@
     ],
     "standards": [
       {
-        "level": "BLOCK",
-        "area": "photos",
-        "msg": "Only 1 picture(s). Rule: at least 2 relevant pictures (people in the story, venue, match card). Add free photos in photos.yaml, or use publish-anyway if no free photo exists"
-      },
-      {
         "level": "WARN",
         "area": "sources",
         "msg": "No major or official outlet among the sources (e.g. BBC, Reuters, AP, ESPN, the Guardian, FIFA/UEFA/AFC, the club or federation)"
       }
     ],
-    "photos_override": "{\"mode\": \"add\", \"photos\": [{\"caption\": \"Egypt's Amina Orfi, the world No. 1, who beat S. Sivasangari in the opening match of the final (photo from 2024)\", \"commons\": \"File:Squash_player_Amina_Orfi_in_Washington_DC,_February_2024.png\"}]}"
+    "photos_override": "{\"mode\": \"add\", \"photos\": [{\"caption\": \"Egypt's Amina Orfi, the world No. 1, who beat S. Sivasangari in the opening match of the final (photo from 2024)\", \"commons\": \"File:Squash_player_Amina_Orfi_in_Washington_DC,_February_2024.png\"}]}",
+    "published_at": "2026-12-19T22:46:23+07:00"
   },
   {
     "id": "2026-12-18-news-9e1274",
