@@ -130,12 +130,7 @@
       {
         "level": "BLOCK",
         "area": "photos",
-        "msg": "Photo 3 captioned 'Yokohama Cultural Gymnasium' looks WRONG (shows Exterior of the Yokohama Cultural Gymnasium; asked for 'Yokohama Buntai' but the photo comes from the page 'Yokohama Cultural Gymnasium'; The image clearly shows the exterior of the historic Yokohama Cultural Gymna). Replace or remove it in photos.yaml — see data/photo-review.md"
-      },
-      {
-        "level": "WARN",
-        "area": "photos",
-        "msg": "Cover photo is from 2015. Use the most recent free photo available (for example the latest title celebration), even if it is not from this event"
+        "msg": "The cover photo is already the cover of another recent story. Choose a different free photo in photos.yaml (a person in the story, another view of the venue), or use publish-anyway if none exists"
       },
       {
         "level": "WARN",
