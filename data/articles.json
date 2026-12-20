@@ -100,29 +100,6 @@
     },
     "images": [
       {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Picbuakaw.jpg/1280px-Picbuakaw.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "page": "https://commons.wikimedia.org/wiki/File:Picbuakaw.jpg",
-        "artist": "Teerawat yioyim",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "description": "แชมป์บัวขาว",
-        "width": 1200,
-        "height": 1466,
-        "year": 2015,
-        "subject": "Buakaw Banchamek",
-        "asked": "Buakaw Banchamek",
-        "page_title": "Buakaw Banchamek",
-        "check": {
-          "v": 2,
-          "key": "https://commons.wikimedia.org/wiki/file:picbuakaw.jpg|Buakaw Banchamek",
-          "verdict": "ok",
-          "flags": [],
-          "shows": "Buakaw Banchamek posing with numerous championship belts in a ring",
-          "reason": "The photo clearly shows famous Muay Thai and kickboxing champion Buakaw Banchamek with his title belts.",
-          "by": "ai"
-        }
-      },
-      {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Lorn_Panh.jpg/1280px-Lorn_Panh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "page": "https://commons.wikimedia.org/wiki/File:Lorn_Panh.jpg",
         "artist": "Mao Piseth",
@@ -132,43 +109,21 @@
         "width": 1200,
         "height": 1799,
         "year": 2023,
-        "subject": "Lorn Panha",
-        "asked": "Lorn Panha",
-        "page_title": "Lorn Panha",
-        "check": {
-          "v": 2,
-          "key": "https://commons.wikimedia.org/wiki/file:lorn_panh.jpg|Lorn Panha",
-          "verdict": "ok",
-          "flags": [],
-          "shows": "Cambodian Kun Khmer fighter Lorn Panha posing with championship belt",
-          "reason": "The photo plausibly shows Kun Khmer fighter Lorn Panha wearing a championship belt in a ring.",
-          "by": "ai"
-        }
+        "subject": "Cambodia's Lorn Panha, who faces Australia's Zack Pankhurst in the K-1 World MAX quarter-finals (photo from 2023)",
+        "editor": true
       },
       {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Yokohama_Cultural_Gymnasium_2016.jpg/1280px-Yokohama_Cultural_Gymnasium_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "page": "https://commons.wikimedia.org/wiki/File:Yokohama_Cultural_Gymnasium_2016.jpg",
-        "artist": "https://www.flickr.com/photos/tina_tokyo/",
-        "license": "CC BY 2.0",
-        "license_url": "https://creativecommons.org/licenses/by/2.0",
-        "description": "Yokohama Cultural Gymnasium",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Picbuakaw.jpg/1280px-Picbuakaw.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Picbuakaw.jpg",
+        "artist": "Teerawat yioyim",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "แชมป์บัวขาว",
         "width": 1200,
-        "height": 900,
-        "year": 2016,
-        "subject": "Yokohama Cultural Gymnasium",
-        "asked": "Yokohama Buntai",
-        "page_title": "Yokohama Cultural Gymnasium",
-        "check": {
-          "v": 2,
-          "key": "https://commons.wikimedia.org/wiki/file:yokohama_cultural_gymnasium_2016.jpg|Yokohama Cultural Gymnasium",
-          "verdict": "wrong",
-          "flags": [
-            "asked for 'Yokohama Buntai' but the photo comes from the page 'Yokohama Cultural Gymnasium'"
-          ],
-          "shows": "Exterior of the Yokohama Cultural Gymnasium",
-          "reason": "The image clearly shows the exterior of the historic Yokohama Cultural Gymnasium, confirmed by signage on the building.",
-          "by": "ai"
-        }
+        "height": 1466,
+        "year": 2015,
+        "subject": "Thailand's Buakaw Banchamek, two-time K-1 World MAX champion, who fights in Japan for the last time on 29 December",
+        "editor": true
       }
     ],
     "standards": [
@@ -189,7 +144,8 @@
       }
     ],
     "updated_at": "2026-12-20T13:41:16+07:00",
-    "translated_at": "2026-12-20T13:41:16+07:00"
+    "translated_at": "2026-12-20T13:41:16+07:00",
+    "photos_override": "{\"mode\": \"replace\", \"photos\": [{\"caption\": \"Cambodia's Lorn Panha, who faces Australia's Zack Pankhurst in the K-1 World MAX quarter-finals (photo from 2023)\", \"commons\": \"File:Lorn_Panh.jpg\"}, {\"caption\": \"Thailand's Buakaw Banchamek, two-time K-1 World MAX champion, who fights in Japan for the last time on 29 December\", \"commons\": \"File:Picbuakaw.jpg\"}]}"
   },
   {
     "id": "2026-12-19-news-2ce610",
