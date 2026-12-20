@@ -7,14 +7,14 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 ## 📝 DRAFT · Buakaw's Farewell to Japan and Lorn Panha's Title Bid Share K-1's Year-End Night in Yokohama
 `2026-12-20-news-c26e49` · 2026-12-20
 
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Lorn_Panh.jpg/1280px-Lorn_Panh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
-
-**1. ⚪ not checked** · cover<br>Caption: **Cambodia's Lorn Panha, who faces Australia's Zack Pankhurst in the K-1 World MAX quarter-finals (photo from 2023)**<br>2023 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Lorn_Panh.jpg)
-<br clear="left">
-
 <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Picbuakaw.jpg/1280px-Picbuakaw.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
 
-**2. ⚪ not checked**<br>Caption: **Thailand's Buakaw Banchamek, two-time K-1 World MAX champion, who fights in Japan for the last time on 29 December**<br>2015 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Picbuakaw.jpg)
+**1. ⚪ not checked** · cover<br>Caption: **Thailand's Buakaw Banchamek, two-time K-1 World MAX champion, who fights in Japan for the last time on 29 December**<br>2015 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Picbuakaw.jpg)
+<br clear="left">
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Lorn_Panh.jpg/1280px-Lorn_Panh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**2. ⚪ not checked**<br>Caption: **Cambodia's Lorn Panha, who faces Australia's Zack Pankhurst in the K-1 World MAX quarter-finals (photo from 2023)**<br>2023 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Lorn_Panh.jpg)
 <br clear="left">
 
 ---
