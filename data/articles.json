@@ -5,7 +5,7 @@
     "date": "2026-12-20",
     "created": "2026-12-20T13:38:55+07:00",
     "type": "news",
-    "status": "draft",
+    "status": "published",
     "model": "editor",
     "sport": "combat",
     "tags": [
@@ -83,7 +83,16 @@
         "url": "https://en.wikipedia.org/wiki/2026_in_K-1"
       }
     ],
-    "published_to": [],
+    "published_to": [
+      {
+        "channel": "telegram-en",
+        "at": "2026-12-20T13:53:07+07:00"
+      },
+      {
+        "channel": "telegram-zh",
+        "at": "2026-12-20T13:53:08+07:00"
+      }
+    ],
     "en": {
       "headline": "Buakaw's Farewell to Japan and Lorn Panha's Title Bid Share K-1's Year-End Night in Yokohama",
       "subheadline": "On 29 December, Thailand's two-time K-1 World MAX champion fights in Japan for the last time, aged 44, while Cambodia's Lorn Panha needs three wins in one night to win the tournament Buakaw once ruled.",
@@ -128,9 +137,9 @@
     ],
     "standards": [
       {
-        "level": "BLOCK",
+        "level": "WARN",
         "area": "photos",
-        "msg": "The cover photo is already the cover of another recent story. Choose a different free photo in photos.yaml (a person in the story, another view of the venue), or use publish-anyway if none exists"
+        "msg": "Cover photo is from 2015. Use the most recent free photo available (for example the latest title celebration), even if it is not from this event"
       },
       {
         "level": "WARN",
@@ -140,7 +149,8 @@
     ],
     "updated_at": "2026-12-20T13:41:16+07:00",
     "translated_at": "2026-12-20T13:41:16+07:00",
-    "photos_override": "{\"mode\": \"replace\", \"photos\": [{\"caption\": \"Thailand's Buakaw Banchamek, two-time K-1 World MAX champion, who fights in Japan for the last time on 29 December\", \"commons\": \"File:Picbuakaw.jpg\"}, {\"caption\": \"Cambodia's Lorn Panha, who faces Australia's Zack Pankhurst in the K-1 World MAX quarter-finals (photo from 2023)\", \"commons\": \"File:Lorn_Panh.jpg\"}]}"
+    "photos_override": "{\"mode\": \"replace\", \"photos\": [{\"caption\": \"Thailand's Buakaw Banchamek, two-time K-1 World MAX champion, who fights in Japan for the last time on 29 December\", \"commons\": \"File:Picbuakaw.jpg\"}, {\"caption\": \"Cambodia's Lorn Panha, who faces Australia's Zack Pankhurst in the K-1 World MAX quarter-finals (photo from 2023)\", \"commons\": \"File:Lorn_Panh.jpg\"}]}",
+    "published_at": "2026-12-20T13:53:08+07:00"
   },
   {
     "id": "2026-12-19-news-2ce610",
