@@ -1,22 +1,19 @@
-2026-12-19 15:37:39,219 INFO Importing editor's article: 2026-12-19-malaysia-squash-world-team-final.md
-2026-12-19 15:37:39,219 INFO Adapting to zh ...
-2026-12-19 15:37:39,964 INFO Gemini models available: 32 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
-2026-12-19 15:37:58,885 INFO Importing editor's article: 2026-12-19-shopee-cup-winter-break.md
-2026-12-19 15:37:58,885 INFO Adapting to zh ...
-2026-12-19 15:38:18,692 INFO Looking up photos for 2026-12-19-news-cf0710: ['Sivasangari Subramaniam', 'Nour El Sherbini', 'Rachel Arnold (squash player)', 'S. Sivasangari', 'Aira Azman', 'Rachel Arnold']
-2026-12-19 15:38:19,294 INFO Photo check Nour_El_Sherbini_at_the_2023-24_PSA_World_Tour_Finals-4_(cropped).jpg (Wikimedia Commons, 2081x2602): OK, licence 'CC BY-SA 4.0'
-2026-12-19 15:38:19,295 INFO Photo for 'Nour El Sherbini': Nour_El_Sherbini_at_the_2023-24_PSA_World_Tour_Finals-4_(cropped).jpg (Nettrom, CC BY-SA 4.0)
-2026-12-19 15:38:20,921 INFO Looking up photos for 2026-12-19-news-2ce610: ['Gelora Bandung Lautan Api Stadium', 'Sultan Ibrahim Stadium', "Johor Darul Ta'zim F.C.", 'Faez Iqhwan', 'Berguinho', 'Jude Soonsup-Bell']
-2026-12-19 15:38:21,096 INFO Photo check Gelora_Bandung_Lautan_Api.JPG (Wikimedia Commons, 1632x1224): OK, licence 'CC BY-SA 3.0'
-2026-12-19 15:38:21,096 INFO Photo for 'Gelora Bandung Lautan Api Stadium': Gelora_Bandung_Lautan_Api.JPG (Ended city, CC BY-SA 3.0)
-2026-12-19 15:38:21,295 INFO Photo check Aerial_view_of_Sultan_Ibrahim_Stadium.jpg (Wikimedia Commons, 1226x676): OK, licence 'CC BY 3.0'
-2026-12-19 15:38:21,295 INFO Photo for 'Sultan Ibrahim Stadium': Aerial_view_of_Sultan_Ibrahim_Stadium.jpg (flyviz, CC BY 3.0)
-2026-12-19 15:38:31,814 INFO Photo check 2026-12-19-news-cf0710 #1 'Nour El Sherbini': OK
-2026-12-19 15:38:38,769 INFO Photo check 2026-12-19-news-2ce610 #1 'Gelora Bandung Lautan Api Stadium': OK
-2026-12-19 15:38:44,826 INFO Photo check 2026-12-19-news-2ce610 #2 'Sultan Ibrahim Stadium': OK
-2026-12-19 15:38:45,157 INFO Exported 2 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-19
-2026-12-19 15:38:46,730 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
-2026-12-19 15:38:46,854 INFO Stories kept out of Google: 76
-2026-12-19 15:38:51,780 INFO Website built: 162 published stories, 497 pages
-2026-12-19 15:38:51,780 INFO Imported 2 editor's article(s): 2026-12-19-news-cf0710, 2026-12-19-news-2ce610
-2026-12-19 15:38:51,782 INFO Gemini today (2026-12-19, Pacific): gemini-3.8-flash 5 ok / 0 failed (6,878 in / 5,336 out tokens) · estimated cost if billed: US$0.025
+2026-12-20 06:38:35,655 INFO Importing editor's article: 2026-12-20-k1-world-max-buakaw-lorn-panha.md
+2026-12-20 06:38:35,655 INFO Adapting to zh ...
+2026-12-20 06:38:36,356 INFO Gemini models available: 32 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
+2026-12-20 06:38:55,417 INFO Looking up photos for 2026-12-20-news-c26e49: ['Buakaw Banchamek', 'Lorn Panha', 'Yokohama Buntai', 'Taio Asahisa', 'Zack Pankhurst']
+2026-12-20 06:38:55,580 INFO Photo check Picbuakaw.jpg (Wikimedia Commons, 1915x2339): OK, licence 'CC BY-SA 4.0'
+2026-12-20 06:38:55,580 INFO Photo for 'Buakaw Banchamek': Picbuakaw.jpg (Teerawat yioyim, CC BY-SA 4.0)
+2026-12-20 06:38:55,674 INFO Photo check Lorn_Panh.jpg (Wikimedia Commons, 1366x2048): OK, licence 'CC BY-SA 4.0'
+2026-12-20 06:38:55,674 INFO Photo for 'Lorn Panha': Lorn_Panh.jpg (Mao Piseth, CC BY-SA 4.0)
+2026-12-20 06:38:55,801 INFO Photo check Yokohama_Cultural_Gymnasium_2016.jpg (Wikimedia Commons, 4032x3024): OK, licence 'CC BY 2.0'
+2026-12-20 06:38:55,801 INFO Photo for 'Yokohama Buntai': Yokohama_Cultural_Gymnasium_2016.jpg (https://www.flickr.com/photos/tina_tokyo, CC BY 2.0)
+2026-12-20 06:39:01,707 INFO Photo check 2026-12-20-news-c26e49 #1 'Buakaw Banchamek': OK
+2026-12-20 06:39:09,276 INFO Photo check 2026-12-20-news-c26e49 #2 'Lorn Panha': OK
+2026-12-20 06:39:15,544 INFO Photo check 2026-12-20-news-c26e49 #3 'Yokohama Cultural Gymnasium': WRONG — asked for 'Yokohama Buntai' but the photo comes from the page 'Yokohama Cultural Gymnasium'
+2026-12-20 06:39:15,799 INFO Exported 1 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-20
+2026-12-20 06:39:16,351 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
+2026-12-20 06:39:16,451 INFO Stories kept out of Google: 76
+2026-12-20 06:39:22,385 INFO Website built: 164 published stories, 501 pages
+2026-12-20 06:39:22,385 INFO Imported 1 editor's article(s): 2026-12-20-news-c26e49
+2026-12-20 06:39:22,388 INFO Gemini today (2026-12-19, Pacific): gemini-3.8-flash 9 ok / 0 failed (12,561 in / 8,366 out tokens) · estimated cost if billed: US$0.041

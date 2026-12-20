@@ -1,8 +1,28 @@
 # Photo review — 2026-12-20
 
-Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look at: 0**
+Drafts and stories published in the last 3 days. **🔴 wrong: 1 · 🟠 to look at: 0**
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
+
+## 📝 DRAFT · Buakaw's Farewell to Japan and Lorn Panha's Title Bid Share K-1's Year-End Night in Yokohama
+`2026-12-20-news-c26e49` · 2026-12-20
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Picbuakaw.jpg/1280px-Picbuakaw.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**1. 🟢 OK** · cover<br>Caption: **Buakaw Banchamek**<br>2015 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Picbuakaw.jpg)<br>AI sees: _Buakaw Banchamek posing with numerous championship belts in a ring_
+<br clear="left">
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Lorn_Panh.jpg/1280px-Lorn_Panh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**2. 🟢 OK**<br>Caption: **Lorn Panha**<br>2023 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Lorn_Panh.jpg)<br>AI sees: _Cambodian Kun Khmer fighter Lorn Panha posing with championship belt_
+<br clear="left">
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Yokohama_Cultural_Gymnasium_2016.jpg/1280px-Yokohama_Cultural_Gymnasium_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**3. 🔴 WRONG**<br>Caption: **Yokohama Cultural Gymnasium**<br>Asked for: Yokohama Buntai → got page: Yokohama Cultural Gymnasium<br>2016 · CC BY 2.0 · [source](https://commons.wikimedia.org/wiki/File:Yokohama_Cultural_Gymnasium_2016.jpg)<br>AI sees: _Exterior of the Yokohama Cultural Gymnasium_<br>Why: The image clearly shows the exterior of the historic Yokohama Cultural Gymnasium, confirmed by signage on the building.<br>⚑ asked for 'Yokohama Buntai' but the photo comes from the page 'Yokohama Cultural Gymnasium'
+<br clear="left">
+
+---
 
 ## 📝 DRAFT · Andrey Rublev Outlasts Daniil Medvedev to Claim Moscow WOW Cup Title
 `2026-12-06-news-377ef8` · 2026-12-06
