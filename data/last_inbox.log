@@ -1,19 +1,9 @@
-2026-12-20 06:38:35,655 INFO Importing editor's article: 2026-12-20-k1-world-max-buakaw-lorn-panha.md
-2026-12-20 06:38:35,655 INFO Adapting to zh ...
-2026-12-20 06:38:36,356 INFO Gemini models available: 32 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
-2026-12-20 06:38:55,417 INFO Looking up photos for 2026-12-20-news-c26e49: ['Buakaw Banchamek', 'Lorn Panha', 'Yokohama Buntai', 'Taio Asahisa', 'Zack Pankhurst']
-2026-12-20 06:38:55,580 INFO Photo check Picbuakaw.jpg (Wikimedia Commons, 1915x2339): OK, licence 'CC BY-SA 4.0'
-2026-12-20 06:38:55,580 INFO Photo for 'Buakaw Banchamek': Picbuakaw.jpg (Teerawat yioyim, CC BY-SA 4.0)
-2026-12-20 06:38:55,674 INFO Photo check Lorn_Panh.jpg (Wikimedia Commons, 1366x2048): OK, licence 'CC BY-SA 4.0'
-2026-12-20 06:38:55,674 INFO Photo for 'Lorn Panha': Lorn_Panh.jpg (Mao Piseth, CC BY-SA 4.0)
-2026-12-20 06:38:55,801 INFO Photo check Yokohama_Cultural_Gymnasium_2016.jpg (Wikimedia Commons, 4032x3024): OK, licence 'CC BY 2.0'
-2026-12-20 06:38:55,801 INFO Photo for 'Yokohama Buntai': Yokohama_Cultural_Gymnasium_2016.jpg (https://www.flickr.com/photos/tina_tokyo, CC BY 2.0)
-2026-12-20 06:39:01,707 INFO Photo check 2026-12-20-news-c26e49 #1 'Buakaw Banchamek': OK
-2026-12-20 06:39:09,276 INFO Photo check 2026-12-20-news-c26e49 #2 'Lorn Panha': OK
-2026-12-20 06:39:15,544 INFO Photo check 2026-12-20-news-c26e49 #3 'Yokohama Cultural Gymnasium': WRONG — asked for 'Yokohama Buntai' but the photo comes from the page 'Yokohama Cultural Gymnasium'
-2026-12-20 06:39:15,799 INFO Exported 1 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-20
-2026-12-20 06:39:16,351 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
-2026-12-20 06:39:16,451 INFO Stories kept out of Google: 76
-2026-12-20 06:39:22,385 INFO Website built: 164 published stories, 501 pages
-2026-12-20 06:39:22,385 INFO Imported 1 editor's article(s): 2026-12-20-news-c26e49
-2026-12-20 06:39:22,388 INFO Gemini today (2026-12-19, Pacific): gemini-3.8-flash 9 ok / 0 failed (12,561 in / 8,366 out tokens) · estimated cost if billed: US$0.041
+2026-12-20 06:40:54,335 INFO Updating story 2026-12-20-news-c26e49 from inbox
+2026-12-20 06:40:54,336 INFO Adapting to zh ...
+2026-12-20 06:40:55,304 INFO Gemini models available: 32 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
+2026-12-20 06:41:17,343 INFO Exported 1 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-20
+2026-12-20 06:41:17,948 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
+2026-12-20 06:41:18,053 INFO Stories kept out of Google: 76
+2026-12-20 06:41:24,270 INFO Website built: 164 published stories, 501 pages
+2026-12-20 06:41:24,270 INFO Imported 1 editor's article(s): 2026-12-20-news-c26e49
+2026-12-20 06:41:24,273 INFO Gemini today (2026-12-19, Pacific): gemini-3.8-flash 10 ok / 0 failed (13,725 in / 11,089 out tokens) · estimated cost if billed: US$0.052

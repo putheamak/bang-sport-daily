@@ -1,6 +1,6 @@
 # Buakaw's Farewell to Japan and Lorn Panha's Title Bid Share K-1's Year-End Night in Yokohama
 
-*On 29 December, Thailand's two-time K-1 World MAX champion fights in Japan for the last time, aged 44, while Cambodia's Lorn Panha needs three wins in one night to take the tournament he once ruled.*
+*On 29 December, Thailand's two-time K-1 World MAX champion fights in Japan for the last time, aged 44, while Cambodia's Lorn Panha needs three wins in one night to win the tournament Buakaw once ruled.*
 
 **News** · 2026-12-20
 
@@ -24,7 +24,7 @@ Pankhurst, 24, reached Yokohama by beating Thailand's Winner PK Saenchai on a ma
 
 ## What it means
 
-For Thai fans, the night closes a story in Japan that began more than 20 years ago. For Cambodia, one win would put a Kun Khmer fighter in a World MAX semi-final for the first time.
+For Thai fans, the night closes a story in Japan that began more than 20 years ago. For Cambodia, one win against Pankhurst would put Panha among the last four, two fights from the title Buakaw won twice.
 
 ---
 **Sources**
