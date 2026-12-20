@@ -1,89 +1,87 @@
-2026-12-19 20:31:52,775 INFO BBC Sport                         40 items
-2026-12-19 20:31:53,257 INFO The Guardian Sport                27 items
-2026-12-19 20:31:53,294 INFO ESPN                               0 items
-2026-12-19 20:31:53,432 INFO Sky Sports                        20 items
-2026-12-19 20:31:53,693 INFO Google News – Sports (EN)         50 items
-2026-12-19 20:31:53,984 INFO Google News – 体育 (ZH)             43 items
-2026-12-19 20:31:54,352 WARNING Feed unreadable Google News – Спорт (RU): <unknown>:2:252: not well-formed (invalid token)
-2026-12-19 20:31:55,634 INFO Championat                        31 items
-2026-12-19 20:31:56,656 INFO Sports.ru                         17 items
-2026-12-19 20:32:03,474 INFO Спорт-Экспресс                   434 items
-2026-12-19 20:32:04,379 INFO РИА Новости Спорт                 20 items
-2026-12-19 20:32:05,624 INFO 中国新闻网 体育                          21 items
-2026-12-19 20:32:06,030 INFO Google News – Cambodia sport      16 items
-2026-12-19 20:32:06,555 INFO Google News – Southeast Asia sport  40 items
-2026-12-19 20:32:07,190 INFO Google News – Combat promotions   99 items
-2026-12-19 20:32:07,511 WARNING Feed unreadable Google News – Boxing: <unknown>:2:252: not well-formed (invalid token)
-2026-12-19 20:32:07,720 INFO Google News – Kun Khmer            1 items
-2026-12-19 20:32:07,925 INFO Google News – គុនខ្មែរ (Khmer)     0 items
-2026-12-19 20:32:08,461 INFO Google News – Единоборства (RU)   95 items
-2026-12-19 20:32:08,870 INFO Google News – 格斗 (ZH)             36 items
-2026-12-19 20:32:09,074 INFO MMA Fighting                      10 items
-2026-12-19 20:32:09,326 INFO Google News – Khmer Times sport    4 items
-2026-12-19 20:32:09,758 INFO BBC Sport – Tennis                 0 items
-2026-12-19 20:32:10,010 INFO BBC Sport – Formula 1              2 items
-2026-12-19 20:32:10,325 INFO BBC Sport – Cricket               11 items
-2026-12-19 20:32:10,568 INFO BBC Sport – Boxing                 3 items
-2026-12-19 20:32:10,851 INFO BBC Sport – Athletics              0 items
-2026-12-19 20:32:11,055 INFO The Guardian – Tennis              0 items
-2026-12-19 20:32:11,516 INFO The Guardian – Formula 1           0 items
-2026-12-19 20:32:11,729 INFO The Guardian – Cricket            11 items
-2026-12-19 20:32:11,886 INFO Sherdog                            2 items
-2026-12-19 20:32:11,941 INFO Sky Sports – Football             19 items
-2026-12-19 20:32:13,195 INFO Чемпионат – Теннис                31 items
-2026-12-19 20:32:14,135 INFO Чемпионат – Хоккей                30 items
-2026-12-19 20:32:14,225 INFO MMA Fighting – latest             10 items
-2026-12-19 20:32:14,550 INFO BBC Sport – Football              26 items
-2026-12-19 20:32:14,664 INFO The Guardian – Football           19 items
-2026-12-19 20:32:15,071 INFO Yahoo Sports – Soccer             50 items
-2026-12-19 20:32:15,422 INFO Yahoo Sports – MMA                36 items
-2026-12-19 20:32:15,786 INFO Yahoo Sports – Tennis             48 items
-2026-12-19 20:32:16,184 INFO Yahoo Sports – NBA                48 items
-2026-12-19 20:32:16,369 INFO The Independent – Sport           20 items
-2026-12-19 20:32:16,973 INFO Google News – Football            90 items
-2026-12-19 20:32:17,427 INFO Google News – 足球 (ZH)             47 items
-2026-12-19 20:32:17,966 INFO Google News – Футбол (RU)         91 items
-2026-12-19 20:32:18,480 INFO Google News – Tennis              83 items
-2026-12-19 20:32:19,008 INFO Google News – Basketball          95 items
-2026-12-19 20:32:19,510 INFO Google News – Motorsport          98 items
-2026-12-19 20:32:20,038 INFO Google News – Badminton, athletics, table tennis  63 items
-2026-12-19 20:32:20,549 INFO Google News – Cricket             98 items
-2026-12-19 20:32:21,014 INFO Google News – 网球与篮球 (ZH)          45 items
-2026-12-19 20:32:21,426 INFO Google News – 羽毛球与乒乓 (ZH)         25 items
-2026-12-19 20:32:21,727 WARNING Feed unreadable Google News – Теннис и баскетбол (RU): <unknown>:2:252: not well-formed (invalid token)
-2026-12-19 20:32:22,242 INFO Google News – Формула-1 и биатлон (RU)  95 items
-2026-12-19 20:32:22,463 INFO Google News – AKP sport            0 items
-2026-12-19 20:32:22,683 INFO Google News – Cambodianess sport   0 items
-2026-12-19 20:32:22,886 INFO Google News – Cambodian Premier League   5 items
-2026-12-19 20:32:23,139 INFO Google News – Phnom Penh Post sport   1 items
-2026-12-19 20:32:25,595 INFO DAP News (Khmer)                   0 items
-2026-12-19 20:32:28,057 INFO Kampuchea Thmey (Khmer)            0 items
-2026-12-19 20:32:29,662 INFO KBN News (Khmer)                   0 items
-2026-12-19 20:32:33,139 INFO ASEAN Football Federation          5 items
-2026-12-19 20:32:33,427 INFO Google News – AFC ASEAN            3 items
-2026-12-19 20:32:33,945 INFO Google News – ESPN ASEAN football  12 items
-2026-12-19 20:32:34,107 INFO Malay Mail – Sports                6 items
-2026-12-19 20:32:34,676 INFO Inquirer Sports                   40 items
-2026-12-19 20:32:35,586 INFO Tiebreaker Times                  10 items
-2026-12-19 20:32:37,593 INFO VnExpress – Sports                 2 items
-2026-12-19 20:32:39,513 INFO Bangkok Post – Sports              3 items
-2026-12-19 20:32:40,007 INFO The Straits Times – Sport         50 items
-2026-12-19 20:32:42,404 INFO Candidate stories after clustering: 1885
-2026-12-19 20:32:45,485 INFO Trending skipped (not our audience): Column | Billionaires! Injunctions! Threats! Welcome to the College Football Playoff.
-2026-12-19 20:32:45,487 INFO Trending skipped (not our audience): Fantasy basketball adds, NBA bets: Jalen Suggs, Quentin Grimes are top streamers
-2026-12-19 20:32:45,490 INFO Trending skipped (politics): Law Minister Arjun Ram Meghwal Plays Badminton Ahead Of All India Judges’ Championship #sh
-2026-12-19 20:32:45,490 INFO Trending skipped (not our audience): MLB commissioner's memo to clubs says special Pride Night uniforms no longer allowed
-2026-12-19 20:32:49,195 INFO Gemini models available: 32 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
-2026-12-19 20:32:57,016 INFO Talking Points: 19 new own headlines
-2026-12-19 20:32:57,016 INFO Talking points: 5 stories (not sent now: due=False quiet=True)
-2026-12-19 20:32:57,016 INFO   1. [en 16 outlets, heat 37.6] Gakpo double punishes Tottenham as Liverpool stay in touch at the top
-2026-12-19 20:32:57,016 INFO   2. [ru 13 outlets, heat 32.4] Александра Трусова победила в чемпионате России по фигурному катанию
-2026-12-19 20:32:57,016 INFO   3. [en 13 outlets, heat 30.7] Erling Haaland equals Alan Shearer record with double as Manchester City survive Hull scare
-2026-12-19 20:32:57,016 INFO   4. [en 12 outlets, heat 28.7] Carlos Alcaraz’s preparation plans for the Australian Open have been revealed
-2026-12-19 20:32:57,016 INFO   5. [ru 10 outlets, heat 24.5] Чемпион мира по летнему биатлону Сергей Баландин погиб в зоне СВО
-2026-12-19 20:32:57,016 INFO   C1. [en 8 outlets, heat 19.4] Watch Bafode Gassama Record Fastest KO in PFL History in Trending Video from Bradford Fight
-2026-12-19 20:32:57,016 INFO   C2. [en 6 outlets, heat 15.5] Islam Makhachev Signs With RAF As UFC Fixes Diego Lopes Glitch
-2026-12-19 20:32:57,016 INFO   C3. [en 5 outlets, heat 12.2] Misfits Boxing results: Chase Demoor wins thin split over ex-UFC champ Andrei Arlovski, vacates titl
-2026-12-19 20:32:57,016 INFO   C4. [en 4 outlets, heat 11.5] Gocha Shainidze vs. Ciaran Clarke PFL Lyon
-2026-12-19 20:32:57,016 INFO   C5. [en 4 outlets, heat 11.0] PFL Lyon ‘Lapilus vs. McKee’ play-by-play, results & round scoring
-2026-12-19 20:32:57,022 INFO Gemini today (2026-12-19, Pacific): gemini-3.8-flash 6 ok / 0 failed (9,315 in / 5,980 out tokens) · estimated cost if billed: US$0.029
+2026-12-20 01:42:12,611 INFO BBC Sport                         46 items
+2026-12-20 01:42:12,840 INFO The Guardian Sport                28 items
+2026-12-20 01:42:12,931 INFO ESPN                               0 items
+2026-12-20 01:42:13,127 INFO Sky Sports                        19 items
+2026-12-20 01:42:13,542 INFO Google News – Sports (EN)         45 items
+2026-12-20 01:42:14,436 INFO Google News – 体育 (ZH)             47 items
+2026-12-20 01:42:15,291 INFO Google News – Спорт (RU)          50 items
+2026-12-20 01:42:16,218 INFO Championat                        30 items
+2026-12-20 01:42:17,214 INFO Sports.ru                          5 items
+2026-12-20 01:42:18,761 INFO Спорт-Экспресс                   367 items
+2026-12-20 01:42:19,634 INFO РИА Новости Спорт                 20 items
+2026-12-20 01:42:20,963 INFO 中国新闻网 体育                          17 items
+2026-12-20 01:42:21,412 INFO Google News – Cambodia sport      11 items
+2026-12-20 01:42:21,916 INFO Google News – Southeast Asia sport  36 items
+2026-12-20 01:42:22,542 INFO Google News – Combat promotions   98 items
+2026-12-20 01:42:23,075 INFO Google News – Boxing              53 items
+2026-12-20 01:42:23,355 INFO Google News – Kun Khmer            1 items
+2026-12-20 01:42:23,574 INFO Google News – គុនខ្មែរ (Khmer)     0 items
+2026-12-20 01:42:24,194 INFO Google News – Единоборства (RU)   93 items
+2026-12-20 01:42:24,710 INFO Google News – 格斗 (ZH)             35 items
+2026-12-20 01:42:24,951 INFO MMA Fighting                      10 items
+2026-12-20 01:42:25,291 INFO Google News – Khmer Times sport    4 items
+2026-12-20 01:42:25,525 INFO BBC Sport – Tennis                 0 items
+2026-12-20 01:42:25,959 INFO BBC Sport – Formula 1              1 items
+2026-12-20 01:42:26,165 INFO BBC Sport – Cricket               10 items
+2026-12-20 01:42:26,454 INFO BBC Sport – Boxing                 2 items
+2026-12-20 01:42:26,720 INFO BBC Sport – Athletics              0 items
+2026-12-20 01:42:26,987 INFO The Guardian – Tennis              0 items
+2026-12-20 01:42:27,178 INFO The Guardian – Formula 1           0 items
+2026-12-20 01:42:27,396 INFO The Guardian – Cricket            12 items
+2026-12-20 01:42:27,582 INFO Sherdog                            2 items
+2026-12-20 01:42:27,826 INFO Sky Sports – Football             20 items
+2026-12-20 01:42:29,420 INFO Чемпионат – Теннис                31 items
+2026-12-20 01:42:30,322 INFO Чемпионат – Хоккей                28 items
+2026-12-20 01:42:30,436 INFO MMA Fighting – latest             10 items
+2026-12-20 01:42:30,615 INFO BBC Sport – Football              35 items
+2026-12-20 01:42:30,813 INFO The Guardian – Football           20 items
+2026-12-20 01:42:31,254 INFO Yahoo Sports – Soccer             49 items
+2026-12-20 01:42:31,553 INFO Yahoo Sports – MMA                41 items
+2026-12-20 01:42:31,889 INFO Yahoo Sports – Tennis             47 items
+2026-12-20 01:42:32,375 INFO Yahoo Sports – NBA                47 items
+2026-12-20 01:42:32,538 INFO The Independent – Sport           20 items
+2026-12-20 01:42:33,270 INFO Google News – Football            92 items
+2026-12-20 01:42:33,799 INFO Google News – 足球 (ZH)             57 items
+2026-12-20 01:42:34,406 INFO Google News – Футбол (RU)         91 items
+2026-12-20 01:42:34,936 INFO Google News – Tennis              83 items
+2026-12-20 01:42:35,542 INFO Google News – Basketball          97 items
+2026-12-20 01:42:36,229 INFO Google News – Motorsport          98 items
+2026-12-20 01:42:36,766 INFO Google News – Badminton, athletics, table tennis  51 items
+2026-12-20 01:42:37,388 INFO Google News – Cricket             92 items
+2026-12-20 01:42:37,891 INFO Google News – 网球与篮球 (ZH)          50 items
+2026-12-20 01:42:38,419 INFO Google News – 羽毛球与乒乓 (ZH)         29 items
+2026-12-20 01:42:39,116 INFO Google News – Теннис и баскетбол (RU) 100 items
+2026-12-20 01:42:39,682 INFO Google News – Формула-1 и биатлон (RU)  97 items
+2026-12-20 01:42:39,933 INFO Google News – AKP sport            0 items
+2026-12-20 01:42:40,173 INFO Google News – Cambodianess sport   0 items
+2026-12-20 01:42:40,455 INFO Google News – Cambodian Premier League   7 items
+2026-12-20 01:42:40,715 INFO Google News – Phnom Penh Post sport   1 items
+2026-12-20 01:42:42,976 INFO DAP News (Khmer)                   0 items
+2026-12-20 01:42:45,933 INFO Kampuchea Thmey (Khmer)            0 items
+2026-12-20 01:42:47,415 INFO KBN News (Khmer)                   0 items
+2026-12-20 01:43:17,131 INFO ASEAN Football Federation          5 items
+2026-12-20 01:43:17,518 INFO Google News – AFC ASEAN            3 items
+2026-12-20 01:43:18,100 INFO Google News – ESPN ASEAN football  11 items
+2026-12-20 01:43:18,984 INFO Malay Mail – Sports               10 items
+2026-12-20 01:43:19,530 INFO Inquirer Sports                   40 items
+2026-12-20 01:43:20,285 INFO Tiebreaker Times                  10 items
+2026-12-20 01:43:21,842 INFO VnExpress – Sports                 2 items
+2026-12-20 01:43:23,955 INFO Bangkok Post – Sports              5 items
+2026-12-20 01:43:24,255 INFO The Straits Times – Sport         50 items
+2026-12-20 01:43:28,496 INFO Candidate stories after clustering: 1975
+2026-12-20 01:43:33,335 INFO Trending skipped (not our audience): Fantasy basketball adds, NBA bets: Jalen Suggs, Quentin Grimes are top streamers
+2026-12-20 01:43:33,341 INFO Trending skipped (not our audience): MLB commissioner's memo to clubs says special Pride Night uniforms no longer allowed
+2026-12-20 01:43:37,901 INFO Gemini models available: 32 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
+2026-12-20 01:43:44,112 INFO Talking Points: 9 new own headlines
+2026-12-20 01:43:45,272 INFO Talking points sent to Telegram (5 stories)
+2026-12-20 01:43:45,273 INFO   1. [en 17 outlets, heat 38.9] Liverpool / Tottenham Hotspur - Premier League - Anfield, Liverpool
+2026-12-20 01:43:45,273 INFO   2. [en 13 outlets, heat 31.1] Anthony Cacace beats Nick Ball in Belfast thriller to keep title and calls out O'Shaquie Foster for 
+2026-12-20 01:43:45,273 INFO   3. [en 12 outlets, heat 28.9] Mitch McKee Envisions Exciting Fight Against Taylor Lapilus at PFL Lyon
+2026-12-20 01:43:45,273 INFO   4. [ru 11 outlets, heat 28.9] Трусова выиграла чемпионат РФ по фигурному катанию
+2026-12-20 01:43:45,273 INFO   5. [ru 10 outlets, heat 24.1] «Ливерпуль» — «Тоттенхэм»: стартовые составы команд на матч 16-го тура АПЛ
+2026-12-20 01:43:45,273 INFO   C1. [en 11 outlets, heat 26.4] Anthony Cacace beats Nick Ball in Belfast thriller to keep title and calls out O'Shaquie Foster for 
+2026-12-20 01:43:45,273 INFO   C2. [en 10 outlets, heat 24.3] Mitch McKee Envisions Exciting Fight Against Taylor Lapilus at PFL Lyon
+2026-12-20 01:43:45,273 INFO   C3. [en 7 outlets, heat 16.9] Watch Bafode Gassama Record Fastest KO in PFL History in Trending Video from Bradford Fight
+2026-12-20 01:43:45,273 INFO   C4. [en 6 outlets, heat 15.3] Daniel Cormier explains the magnitude of UFC star Islam Makhachev signing with RAF
+2026-12-20 01:43:45,273 INFO   C5. [ru 5 outlets, heat 12.9] Харитонов проиграл Кардосо техническим нокаутом на PFA в Рязани
+2026-12-20 01:43:45,282 INFO Gemini today (2026-12-19, Pacific): gemini-3.8-flash 6 ok / 0 failed (8,105 in / 5,650 out tokens) · estimated cost if billed: US$0.027
