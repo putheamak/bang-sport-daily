@@ -1,4 +1,4 @@
-# Photo review — 2026-12-20
+# Photo review — 2026-12-21
 
 Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look at: 0**
 
@@ -85,41 +85,6 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 <img src="../docs/photos/c/24bb6affe67d9099-640.jpg" width="240" align="left" hspace="10">
 
 **3. 🟢 OK**<br>Caption: **Kylian Mbappé**<br>2026 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Kylian_Mbappe_France_v_Senegal_16_June_2026-391_(cropped).jpg)<br>AI sees: _Kylian Mbappé playing for the French national football team_
-<br clear="left">
-
----
-
-## ✅ live · Badminton and Squash Are Back for the 2030 Commonwealth Games, and So Are Malaysia and Singapore's Best Hopes
-`2026-12-17-news-91cc4d` · 2026-12-17
-
-<img src="../docs/photos/c/c1f16b4d24741fb9.jpg" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **Pearly Tan**<br>2022 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:The_six_medallists_in_the_women%27s_doubles_(Pearly_Tan).jpg)<br>AI sees: _close-up of badminton player Pearly Tan smiling on the podium_
-<br clear="left">
-
-<img src="../docs/photos/c/1b5e8024d5a0198c-640.jpg" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **Thinaah Muralitharan**<br>2022 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:The_six_medallists_in_the_women%27s_doubles_(Thinaah_Muralitharan).jpg)<br>AI sees: _Malaysian badminton player Thinaah Muralitharan at the 2022 Commonwealth Games_
-<br clear="left">
-
-<img src="../docs/photos/c/3eb4003e477e79d9-640.jpg" width="240" align="left" hspace="10">
-
-**3. 🟢 OK**<br>Caption: **Ng Tze Yong**<br>2022 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Ng_Tze_Yong_Singapore_Open_2022.jpg)<br>AI sees: _Malaysian badminton player Ng Tze Yong playing at a badminton tournament_
-<br clear="left">
-
----
-
-## ✅ live · Four Goals Before Half-Time: Svay Rieng Hold Lion City Sailors 2-2 and End Their 12-Game Winning Run
-`2026-12-17-news-54f655` · 2026-12-17
-
-<img src="../docs/photos/c/08780e54b95b5746-640.jpg" width="240" align="left" hspace="10">
-
-**1. ⚪ not checked** · cover<br>Caption: **Bishan Stadium in Singapore, home of Lion City Sailors, whose 12-game winning run ended in Phnom Penh**<br>2006 · CC BY 2.5 · [source](https://commons.wikimedia.org/wiki/File:Bishan_Stadium_and_Sports_Hall.JPG)
-<br clear="left">
-
-<img src="../docs/photos/c/d297230cb6db425d-640.jpg" width="240" align="left" hspace="10">
-
-**2. ⚪ not checked**<br>Caption: **Morodok Techo National Stadium in Phnom Penh, where Svay Rieng and Lion City Sailors drew 2-2**<br>2021 · CC BY-SA 3.0 · [source](https://commons.wikimedia.org/wiki/File:Morodok_Techno_Stadium_in_2021.png)
 <br clear="left">
 
 ---
