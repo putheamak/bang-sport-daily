@@ -622,3 +622,12 @@
   photos:
     - commons: "File:Squash_player_Amina_Orfi_in_Washington_DC,_February_2024.png"
       caption: "Egypt's Amina Orfi, the world No. 1, who beat S. Sivasangari in the opening match of the final (photo from 2024)"
+
+# 20 Dec 2026: the automatic third photo showed the old Yokohama Cultural Gymnasium, not Yokohama BUNTAI (photo check WRONG): removed.
+2026-12-20-news-c26e49:
+  mode: replace
+  photos:
+    - commons: "File:Lorn_Panh.jpg"
+      caption: "Cambodia's Lorn Panha, who faces Australia's Zack Pankhurst in the K-1 World MAX quarter-finals (photo from 2023)"
+    - commons: "File:Picbuakaw.jpg"
+      caption: "Thailand's Buakaw Banchamek, two-time K-1 World MAX champion, who fights in Japan for the last time on 29 December"
