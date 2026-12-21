@@ -5,7 +5,7 @@
     "date": "2026-12-21",
     "created": "2026-12-21T17:39:19+07:00",
     "type": "news",
-    "status": "draft",
+    "status": "published",
     "model": "editor",
     "sport": "combat",
     "tags": [
@@ -82,7 +82,16 @@
         "url": "https://www.onefc.com/news/the-inner-circle-24-results-ramadan-and-abdallah-ondash-triumphant-asahi-shinagawa-returns-with-a-bang/"
       }
     ],
-    "published_to": [],
+    "published_to": [
+      {
+        "channel": "telegram-en",
+        "at": "2026-12-21T17:43:21+07:00"
+      },
+      {
+        "channel": "telegram-zh",
+        "at": "2026-12-21T17:43:21+07:00"
+      }
+    ],
     "en": {
       "headline": "Five Days as Undisputed Champion: Aliff Loses His ONE Belt to the Brother of the Man He Beat",
       "subheadline": "Lebanon's Abdallah Ondash took the fight on six days' notice and won a unanimous decision at Lumpinee, ending the Malaysian's six-fight winning run. Aliff says he wants the title back next year.",
@@ -174,7 +183,8 @@
         "area": "photos",
         "msg": "Cover photo is from 2015. Use the most recent free photo available (for example the latest title celebration), even if it is not from this event"
       }
-    ]
+    ],
+    "published_at": "2026-12-21T17:43:21+07:00"
   },
   {
     "id": "2026-12-20-news-c26e49",
