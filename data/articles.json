@@ -5,7 +5,7 @@
     "date": "2026-12-21",
     "created": "2026-12-21T17:50:46+07:00",
     "type": "news",
-    "status": "draft",
+    "status": "published",
     "model": "editor",
     "sport": "tennis",
     "tags": [
@@ -52,7 +52,16 @@
         "url": "https://www.ilpost.it/2026/10/06/sinner-torna-nel-2027-cos-ha/"
       }
     ],
-    "published_to": [],
+    "published_to": [
+      {
+        "channel": "telegram-en",
+        "at": "2026-12-21T20:02:37+07:00"
+      },
+      {
+        "channel": "telegram-zh",
+        "at": "2026-12-21T20:02:37+07:00"
+      }
+    ],
     "en": {
       "headline": "No Sinner in Melbourne, and Now Talk of a Lost 2027: What Is Known About the World No. 2's Knee",
       "subheadline": "An Italian report says Jannik Sinner may not return before the end of 2027. Other reports point to the clay season. Here is what has been confirmed, and what has not.",
@@ -144,7 +153,8 @@
         "area": "sources",
         "msg": "Newest source is 25 days older than the story (2026-11-26). Check for later developments before publishing"
       }
-    ]
+    ],
+    "published_at": "2026-12-21T20:02:37+07:00"
   },
   {
     "id": "2026-12-21-news-811e5b",
