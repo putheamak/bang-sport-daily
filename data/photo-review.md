@@ -1,4 +1,4 @@
-# Photo review — 2026-12-21
+# Photo review — 2026-12-22
 
 Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look at: 0**
 
@@ -85,26 +85,6 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 <img src="../docs/photos/c/638c6d81ae53bbde-640.jpg" width="240" align="left" hspace="10">
 
 **2. 🟢 OK**<br>Caption: **Sultan Ibrahim Stadium**<br>2020 · CC BY 3.0 · [source](https://commons.wikimedia.org/wiki/File:Aerial_view_of_Sultan_Ibrahim_Stadium.jpg)<br>AI sees: _aerial view of Sultan Ibrahim Stadium_
-<br clear="left">
-
----
-
-## ✅ live · LaLiga Expects to Return to CCTV Soon, but Real Madrid's China Blackout Needs a Deal of Its Own
-`2026-12-18-news-9e1274` · 2026-12-18
-
-<img src="../docs/photos/c/7615df07113922d4-640.jpg" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **Bernabéu (stadium)**<br>Asked for: Santiago Bernabéu Stadium → got page: Bernabéu (stadium)<br>2026 · CC0 · [source](https://commons.wikimedia.org/wiki/File:Estadio_Santiago_Bernab%C3%A9u_-_Real_Madrid-Real_Sociedad.jpg)<br>AI sees: _interior of Santiago Bernabéu stadium during a Real Madrid football match_
-<br clear="left">
-
-<img src="../docs/photos/c/8f5c0deadccd7d84-640.jpg" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **Javier Tebas**<br>2024 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Javier_Tebas_en_2024.jpg)<br>AI sees: _Javier Tebas at a press conference or panel event_
-<br clear="left">
-
-<img src="../docs/photos/c/24bb6affe67d9099-640.jpg" width="240" align="left" hspace="10">
-
-**3. 🟢 OK**<br>Caption: **Kylian Mbappé**<br>2026 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Kylian_Mbappe_France_v_Senegal_16_June_2026-391_(cropped).jpg)<br>AI sees: _Kylian Mbappé playing for the French national football team_
 <br clear="left">
 
 ---
