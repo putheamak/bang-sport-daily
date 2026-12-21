@@ -602,6 +602,11 @@
         "level": "WARN",
         "area": "sources",
         "msg": "Newest source is 51 days older than the story (2026-10-28). Check for later developments before publishing"
+      },
+      {
+        "level": "INFO",
+        "area": "sources",
+        "msg": "Source blocks automatic checks (403), open it by hand: https://www.arabnews.com/football/tebas-optimistic-real-madrids-china-tv-blackout-can-end-this-month-3016874"
       }
     ],
     "published_at": "2026-12-18T16:34:37+07:00"
@@ -724,6 +729,16 @@
         "level": "WARN",
         "area": "photos",
         "msg": "Cover photo is from 2006. Use the most recent free photo available (for example the latest title celebration), even if it is not from this event"
+      },
+      {
+        "level": "INFO",
+        "area": "sources",
+        "msg": "Source blocks automatic checks (403), open it by hand: https://www.sofascore.com/football/match/svay-rieng-fc-lion-city-sailors/Qkbszulb"
+      },
+      {
+        "level": "INFO",
+        "area": "sources",
+        "msg": "Source blocks automatic checks (403), open it by hand: https://www.xscores.com/soccer/match/international/svay-rieng-vs-lion-city-sailors-fc/2026-2027/2906854"
       }
     ],
     "photos_override": "{\"mode\": \"replace\", \"photos\": [{\"caption\": \"Bishan Stadium in Singapore, home of Lion City Sailors, whose 12-game winning run ended in Phnom Penh\", \"commons\": \"File:Bishan_Stadium_and_Sports_Hall.JPG\"}, {\"caption\": \"Morodok Techo National Stadium in Phnom Penh, where Svay Rieng and Lion City Sailors drew 2-2\", \"commons\": \"File:Morodok_Techno_Stadium_in_2021.png\"}]}",
@@ -917,6 +932,16 @@
         "level": "WARN",
         "area": "sources",
         "msg": "Newest source is 1592 days older than the story (2022-08-08). Check for later developments before publishing"
+      },
+      {
+        "level": "WARN",
+        "area": "sources",
+        "msg": "Source link does not open (404): https://www.bernama.com/en/sports/commonwealth2026/news/2589805/glasgow-2026-eight-gold-haul-signals-new-medal-pathway-for-malaysia"
+      },
+      {
+        "level": "WARN",
+        "area": "sources",
+        "msg": "Source link does not open (URLError): https://singaporeolympics.com/young-guns-unforgettable-debuts-and-record-hauls-when-singapore-competes-at-the-commonwealth-games/"
       }
     ],
     "published_at": "2026-12-17T16:04:38+07:00"
@@ -1100,6 +1125,11 @@
         "level": "WARN",
         "area": "sources",
         "msg": "Newest source is 27 days older than the story (2026-11-19). Check for later developments before publishing"
+      },
+      {
+        "level": "INFO",
+        "area": "sources",
+        "msg": "Source blocks automatic checks (403), open it by hand: https://merahputih.com/post/read/klasemen-grup-a-shopee-cup-2026-2027-borneo-fc-tumbang-dari-ratchaburi-pesut-etam-terlempar-ke-posisi-keenam"
       }
     ],
     "photos_override": "{\"mode\": \"replace\", \"photos\": [{\"caption\": \"Héctor Bidoglio, then Johor Darul Ta'zim coach, in April 2024. He took charge of Buriram United on 30 November 2026\", \"commons\": \"File:Johor_Darul_Ta'zim_v_Lion_City_Sailors_63.jpg\"}, {\"caption\": \"Raúl Caneda, who left Buriram United in late November after less than a month in charge\", \"commons\": \"File:Raul_Caneda2.jpg\"}, {\"caption\": \"Buriram Stadium, home of Buriram United\", \"wikipedia\": \"Buriram Stadium\"}]}",
@@ -1273,6 +1303,11 @@
         "level": "INFO",
         "area": "facts",
         "msg": "Strong claim 'for the First Time': confirm it in a source before publishing"
+      },
+      {
+        "level": "WARN",
+        "area": "sources",
+        "msg": "Source link does not open (TimeoutError): https://www.fightful.com/mma/ufc-and-zuffa-boxing-coming-to-kazakhstan-in-2027/"
       }
     ],
     "published_at": "2026-12-15T20:52:23+07:00"
@@ -1890,11 +1925,6 @@
         "level": "WARN",
         "area": "sources",
         "msg": "Source link does not open (404): https://www.soccerway.com/game/phnom-penh-crown-65FkANOd/visakha-4YJw843C/"
-      },
-      {
-        "level": "WARN",
-        "area": "sources",
-        "msg": "Source link does not open (TimeoutError): https://www.aseanfootball.org/v3/thy-double-sees-lion-city-down-persib-bandung-as-jdt-move-clear-in-group-b/"
       }
     ],
     "embeds": [
@@ -2589,6 +2619,11 @@
         "level": "WARN",
         "area": "sources",
         "msg": "Newest source is 38 days older than the story (2026-11-03). Check for later developments before publishing"
+      },
+      {
+        "level": "INFO",
+        "area": "sources",
+        "msg": "Source blocks automatic checks (403), open it by hand: https://football360.com.au/asian-cup-2027-postponed-new-dates-why/"
       }
     ],
     "updated_at": "2026-12-11T16:28:14+07:00",
@@ -3079,6 +3114,16 @@
         "level": "INFO",
         "area": "facts",
         "msg": "Strong claim 'world record': confirm it in a source before publishing"
+      },
+      {
+        "level": "INFO",
+        "area": "sources",
+        "msg": "Source blocks automatic checks (403), open it by hand: https://sports.inquirer.net/710362/alex-eala-janice-tjen-ready-for-unique-showdown-at-philippine-arena"
+      },
+      {
+        "level": "INFO",
+        "area": "sources",
+        "msg": "Source blocks automatic checks (403), open it by hand: https://www.thetennisgazette.com/news/alex-eala-has-a-message-for-janice-tjen-ahead-of-their-exhibition-match-in-the-philippines"
       }
     ],
     "photos_override": "{\"mode\": \"replace\", \"photos\": [{\"caption\": \"Alex Eala back in Manila from the 2021 SEA Games in Hanoi, in May 2022. She ends 2026 as world No. 15\", \"commons\": \"File:Alex Eala.jpg\"}, {\"caption\": \"Eala at the 2025 SEA Games in Thailand, where she won the Philippines' first women's singles gold in 26 years\", \"commons\": \"File:Ealas and Patrick Gregorio (cropped Alexandra Eala).jpg\"}, {\"caption\": \"The Philippine Arena in Bocaue, Bulacan, where 31,128 fans watched Eala and Tjen\", \"wikipedia\": \"Philippine Arena\"}]}",
@@ -3391,6 +3436,11 @@
         "level": "WARN",
         "area": "sources",
         "msg": "Newest source is 141 days older than the story (2026-07-21). Check for later developments before publishing"
+      },
+      {
+        "level": "WARN",
+        "area": "sources",
+        "msg": "Source link does not open (URLError): https://sidekickboxing.co.uk/aliff-sor-dechapan-finally-gets-his-shot-at-prajanchai-in-strawweight-muay-thai-unification-bout/"
       }
     ],
     "published_at": "2026-12-09T14:36:56+07:00",
@@ -5006,6 +5056,11 @@
         "level": "WARN",
         "area": "sources",
         "msg": "Source link does not open (404): https://www.foxsports.com/articles/motor/philippines-beats-uzbekistan-20-in-an-asian-playoff-to-secure-a-womens-world-cup-spot"
+      },
+      {
+        "level": "INFO",
+        "area": "sources",
+        "msg": "Source blocks automatic checks (403), open it by hand: https://sports.inquirer.net/673614/rising-filipinas-eye-competitive-fifa-world-cup-campaign"
       }
     ],
     "updated_at": "2026-12-06T22:27:36+07:00",
@@ -5202,7 +5257,7 @@
       {
         "level": "INFO",
         "area": "sources",
-        "msg": "Source blocks automatic checks (403), open it by hand: https://www.autoracing1.com/pl/426460/formula-1-rumor-thailand-pushes-hard-to-land-f1-race/"
+        "msg": "Source blocks automatic checks (401), open it by hand: https://www.motogp.com/en/news/2026/07/01/malasia-confirmada-no-calendario-da-motogp-de-2027-a-2031/1075815"
       }
     ],
     "updated_at": "2026-12-06T19:02:06+07:00",
@@ -5604,12 +5659,17 @@
       {
         "level": "WARN",
         "area": "sources",
-        "msg": "Draft is 8 days old. Update the facts or reject it"
+        "msg": "Draft is 15 days old. Update the facts or reject it"
       },
       {
         "level": "INFO",
         "area": "sources",
         "msg": "Source blocks automatic checks (403), open it by hand: https://ru.tennistemple.com/actu/%D0%9C%D0%B5%D0%B4%D0%B2%D0%B5%D0%B4%D0%B5%D0%B2-%D0%B8-%D0%A0%D1%83%D0%B1%D0%BB%D1%91%D0%B2-%D0%B2%D0%BE%D0%B7%D0%B2%D1%80%D0%B0%D1%89%D0%B0%D1%8E%D1%82%D1%81%D1%8F-%D0%B2-%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8E-%D0%B2-%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D0%B5/wkHc"
+      },
+      {
+        "level": "INFO",
+        "area": "sources",
+        "msg": "Source blocks automatic checks (429), open it by hand: https://news.google.com/rss/articles/CBMijgFBVV95cUxQbEZfc3J2OG1TeS0yWDFfd3l2aE90ai0tT2s1RjRhWGVYeE1oZjdLbkJ6RDVIeC0wRGNlTzZ3UDFxWDlUOUhuZlJSdm5jRWZaQ3JlQmZMUHdrc3pMaWthbnJwSVFlakZiOFZqaUJ5Z0ZrUGtYek9JYVVSYy1UNTBhS3VzUXY1VUhYM3BXOWZR?oc=5"
       },
       {
         "level": "INFO",
@@ -7429,6 +7489,16 @@
         "level": "INFO",
         "area": "facts",
         "msg": "Strong claim 'unbeaten': confirm it in a source before publishing"
+      },
+      {
+        "level": "WARN",
+        "area": "sources",
+        "msg": "Source link does not open (410): https://wisevoter.com/world/2026/12/03/gangwon-fc-beats-phnom-penh-crown-acl2"
+      },
+      {
+        "level": "WARN",
+        "area": "sources",
+        "msg": "Source link does not open (URLError): https://thesportsencounter.com/2026/12/04/afc-champions-league-two-bg-pathum-shanghai-gangwon-qualification/"
       }
     ],
     "updated_at": "2026-12-04T10:26:20+07:00",
@@ -8268,6 +8338,11 @@
         "level": "WARN",
         "area": "sources",
         "msg": "No major or official outlet among the sources (e.g. BBC, Reuters, AP, ESPN, the Guardian, FIFA/UEFA/AFC, the club or federation)"
+      },
+      {
+        "level": "WARN",
+        "area": "sources",
+        "msg": "Source link does not open (URLError): https://vff.org.vn/chu-tich-fifa-gianni-infantino-tiep-don-chinh-thuc-chu-tich-vff-tran-quoc-tuan/"
       }
     ],
     "updated_at": "2026-12-03T16:02:43+07:00",
@@ -8467,6 +8542,16 @@
         "msg": "Photo 1 (cover) captioned 'Dango Ouattara': check it by eye (shows A football player arriving at a stadium wearing a durag and pullover; While it shows a contemporary footballer arriving at Brentford Community Stadium, it cannot be confirmed whether the individ) — data/photo-review.md"
       },
       {
+        "level": "WARN",
+        "area": "sources",
+        "msg": "Source link does not open (TimeoutError): https://africasoccer.com/arsenal-held-by-brentford-as-draw-run-cuts-premier-league-lead/"
+      },
+      {
+        "level": "INFO",
+        "area": "sources",
+        "msg": "Source blocks automatic checks (403), open it by hand: https://www.vavel.com/en/football/2026/12/02/arsenal/1281742-arteta-believes-arsenal-still-owed-a-lot-of-referee-decisions-after-controversial-manchester-city-draw.html"
+      },
+      {
         "level": "INFO",
         "area": "sources",
         "msg": "Source blocks automatic checks (403), open it by hand: https://www.vanguardngr.com/2026/12/arsenal-have-suffered-more-refereeing-errors-arteta-insists/"
@@ -8640,6 +8725,11 @@
       }
     ],
     "standards": [
+      {
+        "level": "INFO",
+        "area": "sources",
+        "msg": "Source blocks automatic checks (403), open it by hand: https://www.premierleague.com/en/news/4778078/premier-league-match-round-11-key-match-incidents-panel-outcomes"
+      },
       {
         "level": "INFO",
         "area": "sources",
@@ -10213,6 +10303,11 @@
         "level": "INFO",
         "area": "facts",
         "msg": "Strong claim 'debut': confirm it in a source before publishing"
+      },
+      {
+        "level": "INFO",
+        "area": "sources",
+        "msg": "Source blocks automatic checks (403), open it by hand: https://www.premierleague.com/en/news/4777712/sol-campbell-joins-the-premier-league-hall-of-fame"
       }
     ],
     "updated_at": "2026-12-01T19:34:49+07:00",
@@ -10343,11 +10438,6 @@
       }
     ],
     "standards": [
-      {
-        "level": "WARN",
-        "area": "sources",
-        "msg": "Source link does not open (404): https://worldathletics.org/competitions/world-athletics-championships/beijing27/news/press-releases/fraser-pryce-farah-ambassadors-world-championships-beijing-27"
-      },
       {
         "level": "INFO",
         "area": "sources",
@@ -10778,22 +10868,22 @@
       {
         "level": "INFO",
         "area": "sources",
-        "msg": "Source blocks automatic checks (403), open it by hand: https://phnompenhpost.com/sport/lorn-panha-makes-history-first-cambodian-to-win-on-k-1-japan-stage/"
-      },
-      {
-        "level": "INFO",
-        "area": "sources",
         "msg": "Source blocks automatic checks (403), open it by hand: https://www.khmertimeskh.com/502062245/k-1-victories-put-kun-khmer-on-global-map"
       },
       {
         "level": "INFO",
         "area": "sources",
-        "msg": "Source blocks automatic checks (403), open it by hand: https://phnompenhpost.com/sport/kun-khmer-k-1-make-history-with-japanese-partnership/"
+        "msg": "Source blocks automatic checks (403), open it by hand: https://www.tapology.com/fightcenter/bouts/1127323-k-1-world-max-2026-in-melbourne-zack-blackie-chan-pankhurst-vs-preston-the-technician-temoni"
       },
       {
-        "level": "INFO",
+        "level": "WARN",
         "area": "sources",
-        "msg": "Source blocks automatic checks (403), open it by hand: https://www.tapology.com/fightcenter/bouts/1127323-k-1-world-max-2026-in-melbourne-zack-blackie-chan-pankhurst-vs-preston-the-technician-temoni"
+        "msg": "Source link does not open (TimeoutError): https://www.fightclubbing.com/fight-clubbing-46/"
+      },
+      {
+        "level": "WARN",
+        "area": "sources",
+        "msg": "Source link does not open (TimeoutError): https://www.fightclubbing.com/fight-clubbing-44-risultati-angkor/"
       }
     ],
     "updated_at": "2026-12-08T21:10:19+07:00",
@@ -12363,6 +12453,11 @@
         "level": "WARN",
         "area": "sources",
         "msg": "No major or official outlet among the sources (e.g. BBC, Reuters, AP, ESPN, the Guardian, FIFA/UEFA/AFC, the club or federation)"
+      },
+      {
+        "level": "WARN",
+        "area": "sources",
+        "msg": "Source link does not open (URLError): https://thetrumpet.ng/eniola-bolaji-wins-silver-at-thailand-para-badminton-international-after-losing-to-world-no-1/"
       }
     ],
     "updated_at": "2026-11-30T10:54:39+07:00",
@@ -12582,6 +12677,11 @@
         "level": "WARN",
         "area": "sources",
         "msg": "Source link does not open (404): https://www.biathlonworld.com/news/kontiolahti-men-sprint-perrot/29112026"
+      },
+      {
+        "level": "INFO",
+        "area": "sources",
+        "msg": "Source blocks automatic checks (403), open it by hand: https://www.sport-express.ru/biathlon/news/kubok-mira-po-biatlonu-rezultaty-zhenskogo-sprinta-v-kontiolahti-29-noyabrya-2026-2480484/"
       }
     ],
     "published_at": "2026-11-30T10:52:03+07:00"
@@ -12921,6 +13021,11 @@
         "level": "WARN",
         "area": "sources",
         "msg": "Newest source is 28 days older than the story (2026-11-01). Check for later developments before publishing"
+      },
+      {
+        "level": "INFO",
+        "area": "sources",
+        "msg": "Source blocks automatic checks (401), open it by hand: https://www.wtatennis.com/news/4513532/from-6-3-4-1-down-shnaider-stuns-sabalenka-to-make-first-slam-semifinal"
       }
     ],
     "updated_at": "2026-11-29T21:48:43+07:00",
@@ -13247,6 +13352,11 @@
         "level": "INFO",
         "area": "facts",
         "msg": "Strong claim 'unbeaten': confirm it in a source before publishing"
+      },
+      {
+        "level": "INFO",
+        "area": "sources",
+        "msg": "Source blocks automatic checks (403), open it by hand: https://sports.inquirer.net/709224/agit-kabayel-retains-wbc-heavyweight-title-after-injury-to-nelson-hysa"
       },
       {
         "level": "WARN",
@@ -14924,6 +15034,16 @@
         "level": "WARN",
         "area": "sources",
         "msg": "No major or official outlet among the sources (e.g. BBC, Reuters, AP, ESPN, the Guardian, FIFA/UEFA/AFC, the club or federation)"
+      },
+      {
+        "level": "INFO",
+        "area": "sources",
+        "msg": "Source blocks automatic checks (403), open it by hand: https://www.talkbasket.net/230613-jj-redick-on-reaves-turnovers-a-lot-of-wemby"
+      },
+      {
+        "level": "INFO",
+        "area": "sources",
+        "msg": "Source blocks automatic checks (403), open it by hand: https://basketnews.com/news-260381-jj-redick-admits-making-dumb-decisions-in-lakers-loss-to-spurs.html"
       }
     ],
     "updated_at": "2026-11-29T13:36:10+07:00",
@@ -15790,6 +15910,11 @@
         "level": "WARN",
         "area": "sources",
         "msg": "Source link does not open (404): https://www.tsn.ca/tennis/italy-advances-to-davis-cup-final-with-win-over-czech-republic-1.2292671"
+      },
+      {
+        "level": "INFO",
+        "area": "sources",
+        "msg": "Source blocks automatic checks (403), open it by hand: https://m.dongqiudi.com/en/news/272024"
       }
     ],
     "published_at": "2026-11-28T19:19:39+07:00"
@@ -16670,6 +16795,11 @@
         "msg": "Source blocks automatic checks (403), open it by hand: https://news.abs-cbn.com/sports/2026/11/27/fiba-scorching-hot-gilas-pilipinas-deals-syria-39-pt-beating-as-boatwright-debuts-2144"
       },
       {
+        "level": "WARN",
+        "area": "sources",
+        "msg": "Source link does not open (URLError): https://sportsbytes.com.ph/2026/11/27/gilas-pilipinas-crushes-syria-iran-clash/"
+      },
+      {
         "level": "INFO",
         "area": "sources",
         "msg": "Source blocks automatic checks (403), open it by hand: http://news.abs-cbn.com/sports/basketball/2026/11/27/fiba-scorching-hot-gilas-pilipinas-deals-syria-39-pt-beating-2144"
@@ -16678,11 +16808,6 @@
         "level": "INFO",
         "area": "sources",
         "msg": "Source blocks automatic checks (403), open it by hand: https://www.pba.ph/news/hot-shooting-gilas-whips-syria"
-      },
-      {
-        "level": "INFO",
-        "area": "sources",
-        "msg": "Source blocks automatic checks (429), open it by hand: https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMVNXaFdmZFVNc00yR05YQ1gwUEV3TXVUZElrSUZPbk5WUGdlTlhYOWpEUE5KdFJRbkhrbDNMM1A4X3RsZDJDT0pWUElRa1dUdm5HSkhUc3JQS0NoRG1HX3lOZTRsTm5mSGFDbUIwSmh4LWRsX2t4ek83UHh6VXpzSUdLSjNhX3RmVTAyUnptbEtzS2VZczRFRUE0UEhSRmRRQk83Rk9oa1JJRzA?oc=5"
       }
     ],
     "published_at": "2026-11-28T17:26:40+07:00"
@@ -17869,6 +17994,11 @@
         "level": "WARN",
         "area": "sources",
         "msg": "No major or official outlet among the sources (e.g. BBC, Reuters, AP, ESPN, the Guardian, FIFA/UEFA/AFC, the club or federation)"
+      },
+      {
+        "level": "INFO",
+        "area": "sources",
+        "msg": "Source blocks automatic checks (401), open it by hand: https://www.motogp.com/en/news/2026/11/27/marc-marquez-announces-retirement-from-motogp/1268528"
       }
     ],
     "updated_at": "2026-11-27T19:22:33+07:00",
@@ -18739,14 +18869,19 @@
     ],
     "standards": [
       {
-        "level": "INFO",
+        "level": "WARN",
         "area": "sources",
-        "msg": "Source blocks automatic checks (403), open it by hand: https://phnompenhpost.com/sport/svay-rieng-make-history-against-japanese-as-crown-suffer-heavy-defeat-in-malaysia/"
+        "msg": "Source link does not open (TimeoutError): https://utusansarawak.com.my/acl2-the-cats-menang-bergaya-3-0-ke-atas-phnom-penh-crown-fc/"
       },
       {
         "level": "WARN",
         "area": "sources",
-        "msg": "Source link does not open (TimeoutError): https://utusansarawak.com.my/acl2-the-cats-menang-bergaya-3-0-ke-atas-phnom-penh-crown-fc/"
+        "msg": "Source link does not open (TimeoutError): https://utusansarawak.com.my/aidil-puji-disiplin-kesungguhan-the-cats-selepas-benam-phnom-penh-3-0/"
+      },
+      {
+        "level": "WARN",
+        "area": "sources",
+        "msg": "Source link does not open (URLError): https://uzdaily.uz/en/nasaf-beat-al-khaldiya-to-keep-afc-champions-league-two-hopes-alive/"
       }
     ],
     "photos_override": "{\"embeds\": [{\"account\": \"PKR Svay Rieng FC (@pkrsvr_fc_official)\", \"caption\": {\"en\": \"Svay Rieng's official Instagram reel after the 2-0 win over Machida Zelvia\", \"ru\": \"Видео из официального Instagram «Свайриенга» после победы над «Матидой Зельвией» 2:0\", \"zh\": \"柴桢俱乐部官方Instagram视频：2-0战胜町田泽维亚\"}, \"url\": \"https://www.instagram.com/reel/DgOf5_pgmUm/\"}, {\"account\": \"PKR Svay Rieng FC (@pkrsvr_fc_official)\", \"caption\": {\"en\": \"Another official Svay Rieng reel from the night they beat Machida Zelvia\", \"ru\": \"Ещё одно видео «Свайриенга» из официального Instagram с вечера победы над «Матидой Зельвией»\", \"zh\": \"柴桢俱乐部官方Instagram视频：击败町田泽维亚之夜\"}, \"url\": \"https://www.instagram.com/reel/DgOqld1memU/\"}], \"mode\": \"replace\", \"photos\": [{\"caption\": \"Machida Zelvia coach Go Kuroda\", \"wikipedia\": \"Go Kuroda\"}, {\"caption\": \"Safawi Rasid, who opened the scoring for Kuching City against Phnom Penh Crown\", \"commons\": \"File:Safawi_Rasid.png\"}]}",
@@ -19588,6 +19723,16 @@
         "level": "INFO",
         "area": "facts",
         "msg": "Strong claim 'debut': confirm it in a source before publishing"
+      },
+      {
+        "level": "INFO",
+        "area": "sources",
+        "msg": "Source blocks automatic checks (403), open it by hand: https://sports.inquirer.net/708469/bennie-boatwright-excited-for-gilas-debut-after-long-process"
+      },
+      {
+        "level": "INFO",
+        "area": "sources",
+        "msg": "Source blocks automatic checks (403), open it by hand: https://basketnews.com/news-260138-kai-sotto-status-for-philippines-crucial-fiba-world-cup-qualifiers-revealed.html"
       }
     ],
     "published_at": "2026-11-26T22:00:44+07:00"
@@ -19847,11 +19992,6 @@
         "level": "INFO",
         "area": "sources",
         "msg": "Source blocks automatic checks (403), open it by hand: https://operativmm.az/en/post/dubois-to-defend-wbo-heavyweight-title-against-parker/88722"
-      },
-      {
-        "level": "INFO",
-        "area": "sources",
-        "msg": "Source blocks automatic checks (429), open it by hand: https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYXpFeUlvaVNWWHZJemYzcWFxYU55S1dPeVRqdXJxam8wMUZyWXA3YTZUdWxKZ3BZWWRaUC1iVWtpaG5uSURwN3pNOGJ1NXJmN0JaNVA5ZGtBVUNvVTFsbVpjSmNuUUhrWEdYd2dJQ1dFWVRYUmlZUWp2MGtfMkhmNFEtY3IzQ2I2TXBwMGpSWTlsVTd6VFJ0Z01oQ0pZbmJqZVFmOW9OQUdCU0c4dUlycFV3Ym1yeDk0UWxR?oc=5"
       }
     ],
     "published_at": "2026-11-26T22:00:45+07:00"
@@ -20481,6 +20621,11 @@
         "level": "INFO",
         "area": "sources",
         "msg": "3 weaker source(s) (blog/social). Do not rely on them alone"
+      },
+      {
+        "level": "WARN",
+        "area": "sources",
+        "msg": "Source link does not open (404): https://www.thecanadianencyclopedia.ca/en/article/the-birth-of-the-national-hockey-league"
       }
     ],
     "published_at": "2026-11-26T18:48:27+07:00",
@@ -20680,6 +20825,16 @@
         "level": "WARN",
         "area": "sources",
         "msg": "Source link does not open (404): https://www.asiaone.com/singapore/what-honour-david-beckhams-arrival-singapore-delights-mp-shawn-huang-surprises-young-footballers"
+      },
+      {
+        "level": "INFO",
+        "area": "sources",
+        "msg": "Source blocks automatic checks (403), open it by hand: https://www.ggrasia.com/marina-bay-sands-backs-youth-football-initiative-in-singapore/"
+      },
+      {
+        "level": "INFO",
+        "area": "sources",
+        "msg": "Source blocks automatic checks (403), open it by hand: https://www.ggrasia.com/marina-bay-sands-backs-youth-football-initiative-in-singapore"
       }
     ],
     "photos_override": "{\"embeds\": [{\"account\": \"CNA (official Facebook page)\", \"caption\": {\"en\": \"CNA video: David Beckham's surprise visit to Bedok South Secondary School\", \"ru\": \"Видео CNA: неожиданный визит Дэвида Бекхэма в школу Бедок-Саут\", \"zh\": \"CNA视频：贝克汉姆突访勿洛南中学\"}, \"height\": 591, \"url\": \"https://www.facebook.com/reel/1982174182757033/\"}], \"mode\": \"replace\", \"photos\": [{\"caption\": \"David Beckham\", \"commons\": \"File:David_Beckham_UNICEF_(cropped2).jpg\"}, {\"caption\": \"Singapore goalkeeper Hassan Sunny\", \"commons\": \"File:HassanSunny.jpg\"}]}",
@@ -20933,6 +21088,11 @@
         "level": "WARN",
         "area": "sources",
         "msg": "Source link does not open (404): https://www.yourvalley.net/stories/australian-open-says-jannik-sinner-wont-play-the-first-grand-slam-tennis-tournament-of-2027,744306"
+      },
+      {
+        "level": "INFO",
+        "area": "sources",
+        "msg": "Source blocks automatic checks (429), open it by hand: https://news.google.com/rss/articles/CBMi-AFBVV95cUxPakQyN1lEeVV5RGQxZUp5M0R6Qm1Xbm9WMkJfNlFXYUxzcF93WW82VHhDZFpNQjlaSkw4UWM2RHBCYWpPNE5keUxNWDJ0VHJONkNmYVhsV2k2bERuRWwtTVNrOWh6UFQteTQ5LUZ0T1hUd1lpeUhwYlJxZU80TFV0OTZubTl1UURiNlVjVXhtVGxCWDJwaFZVQ3JzZzhVczk5ZWZvN1BzbXVOUmFJeVFWZmUtZl9RMnBiY2M4YnhGdklDTUh2OTlzZlVMSWxuRFZGLXBWcHk0RTRfSUtFWVNqNzIwTWtQQU0yZVdVS2t4aUwzdFQxbjBzRdIB-AFBVV95cUxPakQyN1lEeVV5RGQxZUp5M0R6Qm1Xbm9WMkJfNlFXYUxzcF93WW82VHhDZFpNQjlaSkw4UWM2RHBCYWpPNE5keUxNWDJ0VHJONkNmYVhsV2k2bERuRWwtTVNrOWh6UFQteTQ5LUZ0T1hUd1lpeUhwYlJxZU80TFV0OTZubTl1UURiNlVjVXhtVGxCWDJwaFZVQ3JzZzhVczk5ZWZvN1BzbXVOUmFJeVFWZmUtZl9RMnBiY2M4YnhGdklDTUh2OTlzZlVMSWxuRFZGLXBWcHk0RTRfSUtFWVNqNzIwTWtQQU0yZVdVS2t4aUwzdFQxbjBzRQ?oc=5"
       }
     ],
     "published_at": "2026-11-26T16:31:49+07:00"
@@ -21143,6 +21303,11 @@
         "msg": "Strong claim 'debut': confirm it in a source before publishing"
       },
       {
+        "level": "WARN",
+        "area": "sources",
+        "msg": "Source link does not open (URLError): https://biographycompass.com/people/chan-vathanaka"
+      },
+      {
         "level": "INFO",
         "area": "sources",
         "msg": "Source blocks automatic checks (403), open it by hand: https://www.khmertimeskh.com/8990/seven-goal-hero-im-loving-it-in-phnom-penh/"
@@ -21160,17 +21325,17 @@
       {
         "level": "INFO",
         "area": "sources",
-        "msg": "Source blocks automatic checks (403), open it by hand: https://www.phnompenhpost.com/sport/national-football-star-positive-despite-chance-of-lengthy-injury-recovery"
-      },
-      {
-        "level": "INFO",
-        "area": "sources",
         "msg": "Source blocks automatic checks (403), open it by hand: https://www.khmertimeskh.com/501830574/chan-vathanaka-set-for-potential-return-in-hun-sen-cup-clash/"
       },
       {
         "level": "INFO",
         "area": "sources",
         "msg": "Source blocks automatic checks (403), open it by hand: https://www.khmertimeskh.com/501508993/the-striker-duo-to-watch-in-the-2024-25-cpl-season/"
+      },
+      {
+        "level": "WARN",
+        "area": "sources",
+        "msg": "Source link does not open (TimeoutError): https://www.aseanfootball.org/v3/?p=22231"
       },
       {
         "level": "WARN",
@@ -22430,6 +22595,11 @@
         "level": "INFO",
         "area": "sources",
         "msg": "1 weaker source(s) (blog/social). Do not rely on them alone"
+      },
+      {
+        "level": "INFO",
+        "area": "sources",
+        "msg": "Source blocks automatic checks (429), open it by hand: https://www.youtube.com/watch?v=TCoTYu3K62Y"
       }
     ],
     "published_at": "2026-11-25T17:54:05+07:00"
@@ -23159,6 +23329,11 @@
         "level": "WARN",
         "area": "sources",
         "msg": "Source link does not open (TimeoutError): https://www.olympics.com/en/news/paris-2024-olympics-live-updates-india-july-31"
+      },
+      {
+        "level": "INFO",
+        "area": "sources",
+        "msg": "Source blocks automatic checks (403), open it by hand: https://nl.headtopics.com/news/slicing-the-onion-between-ratchanok-intanon-and-tai-tzu-56766360"
       }
     ],
     "published_at": "2026-11-25T12:54:16+07:00"
@@ -23329,7 +23504,7 @@
       {
         "level": "WARN",
         "area": "sources",
-        "msg": "Source link does not open (URLError): https://news.laodong.vn/the-thao/tuyen-malaysia-co-huan-luyen-vien-moi-1806044.ldo"
+        "msg": "Source link does not open (TimeoutError): https://www.aseanfootball.org/v3/hodak-appointed-head-coach-of-malaysia-national-team/"
       }
     ],
     "published_at": "2026-11-25T12:54:18+07:00"
@@ -23983,6 +24158,11 @@
         "level": "WARN",
         "area": "sources",
         "msg": "Source link does not open (410): https://sports.ifeng.com/c/8yJxtE0usxl"
+      },
+      {
+        "level": "INFO",
+        "area": "sources",
+        "msg": "Source blocks automatic checks (429), open it by hand: https://news.google.com/rss/articles/CBMigAFBVV95cUxQN0IxYjVMdzdEcHJGX2Y2S0syU21ZMjdUZW5CNE9PSTBJSlg4U1ZzRkRiV1pRaUwwRXJYdmloeDROd0VBVkY4UWZCV1lmQnVza0lfNUhlcFU4YzFXVnJLSWhxYkFpdGZlSUtfdk1mQVhvcFlwZUlrdjlVT0N2cktQMA?oc=5"
       }
     ],
     "published_at": "2026-11-25T12:54:21+07:00"
@@ -25260,16 +25440,6 @@
         "level": "WARN",
         "area": "sources",
         "msg": "No major or official outlet among the sources (e.g. BBC, Reuters, AP, ESPN, the Guardian, FIFA/UEFA/AFC, the club or federation)"
-      },
-      {
-        "level": "WARN",
-        "area": "sources",
-        "msg": "Source link does not open (URLError): https://www.yzwb.net/news/ty/202611/t20261124_415394.html"
-      },
-      {
-        "level": "WARN",
-        "area": "sources",
-        "msg": "Source link does not open (TimeoutError): https://m.sohu.com/a/1105625979_121019331?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334"
       }
     ],
     "photos_override": "{\"mode\": \"replace\", \"photos\": [{\"caption\": \"Aspire Academy in Doha's Aspire Zone, home of the FIFA U-17 World Cup\", \"wikipedia\": \"Aspire Academy\"}]}",
@@ -25814,11 +25984,6 @@
         "level": "INFO",
         "area": "facts",
         "msg": "Strong claim 'undefeated': confirm it in a source before publishing"
-      },
-      {
-        "level": "INFO",
-        "area": "sources",
-        "msg": "Source blocks automatic checks (429), open it by hand: https://news.google.com/rss/articles/CBMiigFBVV95cUxNd3QwX001V0VhNmNYZ1hXVjItdVNHNlgyaHI0cGo0aVd2elpGcHBaQURFN2s5RHctcjdYT3BhdzlzdERiUjRJQllJY0ZkTW9IblVLLUtNSXN0cmRBQ1hma1R4QU5zWWtETEI3MTdOU3UtZ1V3TXFpTUFJWnlhR2gyamJscHhfdXpOclE?oc=5"
       }
     ],
     "photos_override": "{\"mode\": \"add\", \"photos\": [{\"caption\": \"Lyon, host city of the PFL event on 19 December\", \"wikipedia\": \"Lyon\"}]}",
@@ -26038,11 +26203,6 @@
         "level": "INFO",
         "area": "sources",
         "msg": "Source blocks automatic checks (403), open it by hand: https://www.sofascore.com/football/team/vietnam-u17/468404"
-      },
-      {
-        "level": "INFO",
-        "area": "sources",
-        "msg": "Source blocks automatic checks (429), open it by hand: https://news.google.com/rss/articles/CBMiUkFVX3lxTE5nQkZOSzBIWWVyeHdXal82b1hueUpJM1Iwa1ZYbkh6U25qbk5vcXJDRWo5bVVfODdYQm1vR1ZWcEFwbXVDTFZHY3hGUE10WXNENXc?oc=5"
       }
     ],
     "photos_override": "{\"mode\": \"replace\", \"photos\": [{\"caption\": \"Khalifa International Stadium in Aspire Zone, Doha, home of the FIFA U-17 World Cup\", \"wikipedia\": \"Khalifa International Stadium\"}]}",
@@ -26298,12 +26458,12 @@
       {
         "level": "INFO",
         "area": "sources",
-        "msg": "Source blocks automatic checks (429), open it by hand: https://news.google.com/rss/articles/CBMiVEFVX3lxTE5SOXdUaWFLMFhHX1IzTjF3NUJwa1lDR2xLbjR3WERfZk9tNVIzVXNOcVJKUnFJN09UdEtMV2ctdGRhRmpYLUtqQTVFc3dacVA3TWllcQ?oc=5"
+        "msg": "Source blocks automatic checks (429), open it by hand: https://www.youtube.com/watch?v=K8GxCcK5KMI"
       },
       {
         "level": "INFO",
         "area": "sources",
-        "msg": "Source blocks automatic checks (429), open it by hand: https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZUNXQTRVQXJFaXZtSDZTY2dPcnJDSTg3VjJHb1Bha3A0bUZNUGwwMzdTQTE5LUt4SVNJeWN4dE1pdEpXNnZPSTc2Z3NpTFhNNWk3RENDTU1PYW1IT1N2d0pwdlVxOFBSZkR2VEFrWmR4R1N0WmYwQUljUk9OUndycmVjSXBCSldPUExURTRQakNRNGE1ZkZpenhEQzFGckFmN3N5akhtaUQzYVdSTVU2OVJoVnhnSllFdWVueDU1dWk2Zw?oc=5"
+        "msg": "Source blocks automatic checks (429), open it by hand: https://www.youtube.com/watch?v=97GxymPGrAA"
       }
     ],
     "published_at": "2026-11-23T23:57:14+07:00"
@@ -26643,6 +26803,11 @@
       {
         "level": "INFO",
         "area": "sources",
+        "msg": "Source blocks automatic checks (429), open it by hand: https://www.youtube.com/watch?v=gXhRu2Rvc6Q"
+      },
+      {
+        "level": "INFO",
+        "area": "sources",
         "msg": "Source blocks automatic checks (403), open it by hand: https://www.arabnews.com/world/boxing-legend-manny-pacquiao-takes-helm-of-philippines-anti-poverty-drive-3000926"
       }
     ],
@@ -26814,11 +26979,6 @@
         "level": "INFO",
         "area": "sources",
         "msg": "Source blocks automatic checks (403), open it by hand: https://www.sport-express.ru/handball/news/shishkarev-ya-vam-obeschayu-sbornaya-rossii-po-gandbolu-budet-na-pedestale-na-olimpiade-2028-v-los-andzhelese-2477157/"
-      },
-      {
-        "level": "INFO",
-        "area": "sources",
-        "msg": "Source blocks automatic checks (429), open it by hand: https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaVRWVzZqZFAyUVNMUk9hd3dkOEdkci1lY0E3RnhBUzdMOXlPbnI5VHhUTGthWmVRVDVvZlZyNUpoQ1ZtLTZTT3QwOFI4SEVMV0dVcGFrNjdFbFhRQVY4QmxnSDB2bEZaOFJSQzhPSV96S25MTUh1c2lLbEdqcWlidnF2NUFFWEdFMTAzWXJDTE0xSXVkX0c5MTRGcUtHQTJmYVlGUF9QOWdnSkY1TS1Xb0Jnek5fZldJVGFNNkRuRk9JbUVfbFd5aEJBNGE0R1dudG90S3Jn?oc=5"
       }
     ],
     "photos_override": "{\"mode\": \"add\", \"photos\": [{\"caption\": \"Yevgeni Trefilov in August 2016\", \"wikipedia\": \"Yevgeni Trefilov\"}]}",
@@ -27276,6 +27436,11 @@
         "level": "WARN",
         "area": "sources",
         "msg": "Source link does not open (404): https://english.news.cn/20251226/8966bfcb3bb748a38db4dbef0dbe7d7c/c.html"
+      },
+      {
+        "level": "INFO",
+        "area": "sources",
+        "msg": "Source blocks automatic checks (429), open it by hand: https://www.youtube.com/watch?v=GAwAQz9BwuY"
       },
       {
         "level": "INFO",
@@ -28422,11 +28587,6 @@
       {
         "level": "INFO",
         "area": "sources",
-        "msg": "Source blocks automatic checks (403), open it by hand: https://sport.ua/amp/news/927247-obshchiy-zachet-formuly-1-posle-gran-pri-las-vegasa"
-      },
-      {
-        "level": "INFO",
-        "area": "sources",
         "msg": "Source blocks automatic checks (403), open it by hand: https://www.sport-express.ru/autosport/formula1/news/formula-1-rezultat-gran-pri-las-vegasa-22-noyabrya-2026-2477529/"
       }
     ],
@@ -28647,24 +28807,29 @@
         "msg": "Source link does not open (404): https://www.theguardian.com/sport/2013/nov/22/magnus-carlsen-vishy-anand-world-chess-champion"
       },
       {
-        "level": "WARN",
+        "level": "INFO",
         "area": "sources",
-        "msg": "Source link does not open (404): https://timesofindia.indiatimes.com/sports/chess/viswanathan-anand-dethroned-magnus-carlsen-new-world-chess-champion/articleshow/26218765.cms"
+        "msg": "Source blocks automatic checks (403), open it by hand: https://timesofindia.indiatimes.com/sports/chess/viswanathan-anand-dethroned-magnus-carlsen-new-world-chess-champion/articleshow/26218765.cms"
       },
       {
         "level": "INFO",
         "area": "sources",
-        "msg": "Source blocks automatic checks (403), open it by hand: https://indianexpress.com/article/news-archive/print/magnus-opus-after-draw-in-game-10-carlsen-is-crowned-world-champion/"
+        "msg": "Source blocks automatic checks (429), open it by hand: https://www.youtube.com/watch?v=XqKo4_cvZqI"
       },
       {
         "level": "INFO",
         "area": "sources",
-        "msg": "Source blocks automatic checks (403), open it by hand: https://www.chess.com/article/view/carlsen-vs-anand-world-chess-championship-2013"
+        "msg": "Source blocks automatic checks (403), open it by hand: https://timesofindia.indiatimes.com/sports/chess/viswanathan-anand-dethroned-magnus-carlsen-new-world-chess-champion/articleshow/26219177.cms"
       },
       {
         "level": "INFO",
         "area": "sources",
-        "msg": "Source blocks automatic checks (403), open it by hand: https://www.chess.com/article/view/carlsen-vs-anand-world-chess-championship-2013"
+        "msg": "Source blocks automatic checks (429), open it by hand: https://www.youtube.com/watch?v=5AP4BoYdYRs"
+      },
+      {
+        "level": "INFO",
+        "area": "sources",
+        "msg": "Source blocks automatic checks (429), open it by hand: https://www.youtube.com/watch?v=2z2WSpRgQDM"
       }
     ],
     "photos_override": "{\"mode\": \"replace\", \"photos\": [{\"caption\": \"Magnus Carlsen\", \"commons\": \"File:Magnus_Carlsen_Tata_2023_-_71_(cropped_v4).jpg\"}, {\"caption\": \"Viswanathan Anand\", \"commons\": \"File:Viswanathan_Anand_(2016)_(cropped).jpeg\"}]}",
@@ -29161,19 +29326,14 @@
         "msg": "1 weaker source(s) (blog/social). Do not rely on them alone"
       },
       {
-        "level": "INFO",
-        "area": "sources",
-        "msg": "Source blocks automatic checks (403), open it by hand: https://box.live/fights/price-vs-kotaskova/"
-      },
-      {
-        "level": "WARN",
-        "area": "sources",
-        "msg": "Source link does not open (RemoteDisconnected): https://boxingtrainer.london/boxing-greats-joe-calzaghe/"
-      },
-      {
         "level": "WARN",
         "area": "sources",
         "msg": "Source link does not open (404): https://www.utilitaarenacardiff.co.uk/all-events/boxxer-presents-sky-sports-fight-night-cardiff-tickets-ae1353792"
+      },
+      {
+        "level": "INFO",
+        "area": "sources",
+        "msg": "Source blocks automatic checks (429), open it by hand: https://www.youtube.com/watch?v=Dc5gdWvNjeU"
       }
     ],
     "published_at": "2026-11-22T14:56:03+07:00"
@@ -30847,21 +31007,6 @@
         "level": "WARN",
         "area": "sources",
         "msg": "Source link does not open (404): https://aseanutdfc.com/news/jdt-bounce-back-to-down-cong-an-ha-noi-and-stay-perfect-in-shopee-cup"
-      },
-      {
-        "level": "WARN",
-        "area": "sources",
-        "msg": "Source link does not open (TimeoutError): https://www.aseanfootball.org/v3/jdt-bounce-back-to-down-cong-an-ha-noi-and-stay-perfect-in-shopee-cup/"
-      },
-      {
-        "level": "WARN",
-        "area": "sources",
-        "msg": "Source link does not open (TimeoutError): https://www.aseanfootball.org/v3/jdt-bounce-back-to-down-cong-an-ha-noi-and-stay-perfect-in-shopee-cup/"
-      },
-      {
-        "level": "INFO",
-        "area": "sources",
-        "msg": "Source blocks automatic checks (429), open it by hand: https://news.google.com/rss/articles/CBMiiwFBVV95cUxOa2hSZkZPNTNwSG9pUE1vZzc4T2R3LVc0VWNubjlNbGJfT05icEVkSVFXTXFqUVVhTHJrR3RkNU5vd09Wc3dQNjA2ZHEwRmlOUU82Z1RsYloyQ201b2RaTnp1RVY4SHp0R3EzOWZEOUd2N0VrNUREUGJhdDBid1VtaVJPcDh3emhPR2xR?oc=5"
       }
     ],
     "published_at": "2026-11-21T12:24:23+07:00",
@@ -31128,6 +31273,16 @@
         "level": "WARN",
         "area": "sources",
         "msg": "Source link does not open (404): https://sportmail.ru/news/martial-arts/68832961/"
+      },
+      {
+        "level": "WARN",
+        "area": "sources",
+        "msg": "Source link does not open (URLError): https://rokocricket.com/jake-paul-khabib-nurmagomedov-200-million-comeback/"
+      },
+      {
+        "level": "INFO",
+        "area": "sources",
+        "msg": "Source blocks automatic checks (429), open it by hand: https://www.youtube.com/watch?v=BaEvKyjyRuA"
       }
     ],
     "published_at": "2026-11-21T12:24:25+07:00"
@@ -35351,6 +35506,16 @@
         "level": "INFO",
         "area": "sources",
         "msg": "1 weaker source(s) (blog/social). Do not rely on them alone"
+      },
+      {
+        "level": "INFO",
+        "area": "sources",
+        "msg": "Source blocks automatic checks (429), open it by hand: https://ki-media.blogspot.com/2011/10/cambodias-muhammad-ali-fights-for.html"
+      },
+      {
+        "level": "WARN",
+        "area": "sources",
+        "msg": "Source link does not open (URLError): https://mykunkhmer.com/eh-phouthong/"
       }
     ],
     "photos_override": "{\"mode\": \"replace\", \"photos\": [{\"caption\": \"Eh Phouthong\", \"commons\": \"EhPhouthong_pradalserey.jpg\"}, {\"caption\": \"Eh Phouthong (right) with his coach, Chhit Sarim\", \"commons\": \"Chhitsarimehphouthong.jpg\"}, {\"caption\": \"The National Olympic Stadium in Phnom Penh, where Eh Phouthong fought in 2008\", \"wikipedia\": \"National Olympic Stadium (Cambodia)\"}, {\"caption\": \"A Kun Khmer bout, the martial art in which Eh Phouthong was national champion\", \"wikipedia\": \"Kun Khmer\"}]}",
@@ -36335,11 +36500,6 @@
         "level": "INFO",
         "area": "sources",
         "msg": "Source blocks automatic checks (403), open it by hand: https://www.khmertimeskh.com/502040254/kun-khmer-masters-expand-martial-art-to-south-america"
-      },
-      {
-        "level": "INFO",
-        "area": "sources",
-        "msg": "Source blocks automatic checks (403), open it by hand: https://phnompenhpost.com/national/south-american-kun-khmer-federations-expand-cambodian-martial-arts-global-reach/"
       }
     ],
     "published_at": "2026-11-14T17:57:36+07:00"
@@ -38666,7 +38826,7 @@
       {
         "level": "WARN",
         "area": "sources",
-        "msg": "Source link does not open (RemoteDisconnected): https://fanat1k.ru/news-365287-golovin-i-umyarov-ne-prinimayut-uchastiya-v-trenirovke-sbornoy-rossii.php"
+        "msg": "Source link does not open (URLError): https://fanat1k.ru/news-365287-golovin-i-umyarov-ne-prinimayut-uchastiya-v-trenirovke-sbornoy-rossii.php"
       },
       {
         "level": "WARN",
@@ -39274,6 +39434,11 @@
         "level": "INFO",
         "area": "sources",
         "msg": "Source blocks automatic checks (403), open it by hand: https://www.sport-express.ru/tennis/wta/news/linda-noskova-koko-gauff-rezultat-matcha-itogovogo-turnira-wta-11-noyabrya-2026-goda-2473459/"
+      },
+      {
+        "level": "INFO",
+        "area": "sources",
+        "msg": "Source blocks automatic checks (401), open it by hand: https://www.wtatennis.com/news/4606553/noskova-handles-kostyuk-in-the-wta-finals-opener-at-indian-wells"
       }
     ],
     "updated_at": "2026-11-11T15:46:09+07:00",
@@ -41148,6 +41313,11 @@
         "level": "INFO",
         "area": "facts",
         "msg": "Strong claim 'youngest': confirm it in a source before publishing"
+      },
+      {
+        "level": "INFO",
+        "area": "sources",
+        "msg": "Source blocks automatic checks (401), open it by hand: https://www.wtatennis.com/legends/310137/maria-sharapova"
       }
     ],
     "updated_at": "2026-11-09T20:44:12+07:00",
@@ -42338,6 +42508,11 @@
       }
     ],
     "standards": [
+      {
+        "level": "INFO",
+        "area": "sources",
+        "msg": "Source blocks automatic checks (401), open it by hand: https://www.wtatennis.com/players/120286/na-li"
+      },
       {
         "level": "WARN",
         "area": "sources",
@@ -43600,6 +43775,11 @@
         "level": "INFO",
         "area": "facts",
         "msg": "Verify: Confirm Kuyt's appointment timing ('named last week' as of 5 Nov, per Al Jazeera)."
+      },
+      {
+        "level": "INFO",
+        "area": "sources",
+        "msg": "Source blocks automatic checks (403), open it by hand: https://www.vavel.com/en-us/soccer/2026/11/04/1278044-fenerbahce-vs-liverpool-fc-live-score-uefa-champions-league.html"
       }
     ]
   },
@@ -43720,6 +43900,11 @@
         "level": "INFO",
         "area": "sources",
         "msg": "1 weaker source(s) (blog/social). Do not rely on them alone"
+      },
+      {
+        "level": "INFO",
+        "area": "sources",
+        "msg": "Source blocks automatic checks (403), open it by hand: https://www.vavel.com/en-us/soccer/2026/11/04/1277939-lens-vs-como-live-score-uefa-champions-league.html"
       }
     ]
   },
