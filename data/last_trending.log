@@ -1,105 +1,95 @@
-2026-12-21 01:42:33,568 INFO BBC Sport                         45 items
-2026-12-21 01:42:33,700 INFO The Guardian Sport                26 items
-2026-12-21 01:42:33,764 INFO ESPN                              27 items
-2026-12-21 01:42:33,880 INFO Sky Sports                        19 items
-2026-12-21 01:42:34,140 INFO Google News – Sports (EN)         48 items
-2026-12-21 01:42:34,582 INFO Google News – 体育 (ZH)             57 items
-2026-12-21 01:42:35,247 INFO Google News – Спорт (RU)          38 items
-2026-12-21 01:42:36,160 INFO Championat                        31 items
-2026-12-21 01:42:36,698 INFO Sports.ru                          4 items
-2026-12-21 01:42:37,659 INFO Спорт-Экспресс                   372 items
-2026-12-21 01:42:38,788 INFO РИА Новости Спорт                 20 items
-2026-12-21 01:42:39,090 INFO 中国新闻网 体育                          21 items
-2026-12-21 01:42:39,449 INFO Google News – Cambodia sport      16 items
-2026-12-21 01:42:39,899 INFO Google News – Southeast Asia sport  41 items
-2026-12-21 01:42:40,484 INFO Google News – Combat promotions   99 items
-2026-12-21 01:42:40,909 INFO Google News – Boxing              68 items
-2026-12-21 01:42:41,182 INFO Google News – Kun Khmer            4 items
-2026-12-21 01:42:41,448 INFO Google News – គុនខ្មែរ (Khmer)     0 items
-2026-12-21 01:42:41,976 INFO Google News – Единоборства (RU)  100 items
-2026-12-21 01:42:42,449 INFO Google News – 格斗 (ZH)             34 items
-2026-12-21 01:42:42,559 INFO MMA Fighting                      10 items
-2026-12-21 01:42:42,772 INFO Google News – Khmer Times sport   16 items
-2026-12-21 01:42:43,181 INFO BBC Sport – Tennis                 0 items
-2026-12-21 01:42:43,528 INFO BBC Sport – Formula 1              0 items
-2026-12-21 01:42:43,870 INFO BBC Sport – Cricket                9 items
-2026-12-21 01:42:44,176 INFO BBC Sport – Boxing                 5 items
-2026-12-21 01:42:44,484 INFO BBC Sport – Athletics              1 items
-2026-12-21 01:42:44,676 INFO The Guardian – Tennis              0 items
-2026-12-21 01:42:45,073 INFO The Guardian – Formula 1           0 items
-2026-12-21 01:42:45,286 INFO The Guardian – Cricket            10 items
-2026-12-21 01:42:45,362 INFO Sherdog                            4 items
-2026-12-21 01:42:45,426 INFO Sky Sports – Football             19 items
-2026-12-21 01:42:46,379 INFO Чемпионат – Теннис                31 items
-2026-12-21 01:42:47,304 INFO Чемпионат – Хоккей                31 items
-2026-12-21 01:42:47,369 INFO MMA Fighting – latest             10 items
-2026-12-21 01:42:47,735 INFO BBC Sport – Football              39 items
-2026-12-21 01:42:47,874 INFO The Guardian – Football           23 items
-2026-12-21 01:42:48,162 INFO Yahoo Sports – Soccer             50 items
-2026-12-21 01:42:48,777 INFO Yahoo Sports – MMA                34 items
-2026-12-21 01:42:49,403 INFO Yahoo Sports – Tennis             48 items
-2026-12-21 01:42:49,719 INFO Yahoo Sports – NBA                44 items
-2026-12-21 01:42:49,889 INFO The Independent – Sport           34 items
-2026-12-21 01:42:50,513 INFO Google News – Football            97 items
-2026-12-21 01:42:50,953 INFO Google News – 足球 (ZH)             31 items
-2026-12-21 01:42:51,469 INFO Google News – Футбол (RU)         99 items
-2026-12-21 01:42:52,010 INFO Google News – Tennis              76 items
-2026-12-21 01:42:52,482 INFO Google News – Basketball          95 items
-2026-12-21 01:42:52,974 INFO Google News – Motorsport          97 items
-2026-12-21 01:42:53,492 INFO Google News – Badminton, athletics, table tennis  68 items
-2026-12-21 01:42:54,012 INFO Google News – Cricket             92 items
-2026-12-21 01:42:54,458 INFO Google News – 网球与篮球 (ZH)          28 items
-2026-12-21 01:42:54,895 INFO Google News – 羽毛球与乒乓 (ZH)         58 items
-2026-12-21 01:42:55,457 INFO Google News – Теннис и баскетбол (RU)  99 items
-2026-12-21 01:42:56,014 INFO Google News – Формула-1 и биатлон (RU) 100 items
-2026-12-21 01:42:56,238 INFO Google News – AKP sport            0 items
-2026-12-21 01:42:56,453 INFO Google News – Cambodianess sport   0 items
-2026-12-21 01:42:56,704 INFO Google News – Cambodian Premier League  14 items
-2026-12-21 01:42:56,929 INFO Google News – Phnom Penh Post sport   0 items
-2026-12-21 01:42:57,173 WARNING Feed unreadable DAP News (Khmer): <unknown>:2:0: syntax error
-2026-12-21 01:42:59,060 INFO Kampuchea Thmey (Khmer)            1 items
-2026-12-21 01:45:13,103 WARNING Feed unreadable KBN News (Khmer): <urlopen error [Errno 110] Connection timed out>
-2026-12-21 01:45:14,369 INFO ASEAN Football Federation          0 items
-2026-12-21 01:45:14,607 INFO Google News – AFC ASEAN            1 items
-2026-12-21 01:45:15,052 INFO Google News – ESPN ASEAN football   9 items
-2026-12-21 01:45:15,201 INFO Malay Mail – Sports                7 items
-2026-12-21 01:45:15,824 INFO Inquirer Sports                   36 items
-2026-12-21 01:45:16,745 INFO Tiebreaker Times                  10 items
-2026-12-21 01:45:18,460 INFO VnExpress – Sports                 2 items
-2026-12-21 01:45:20,065 INFO Bangkok Post – Sports              6 items
-2026-12-21 01:45:20,361 INFO The Straits Times – Sport         50 items
-2026-12-21 01:45:23,848 INFO Candidate stories after clustering: 2000
-2026-12-21 01:45:27,471 INFO Trending skipped (not our audience): Dallas Cowboys vs. Los Angeles Rams Live Score and Stats - December 20, 2026 Gametracker
-2026-12-21 01:45:27,473 INFO Trending skipped (not our audience): What are the best catches in Super Bowl history? Let's rank the top 10
-2026-12-21 01:45:27,473 INFO Trending skipped (not our audience): Steelers' tie with Ravens extends NFL-record streak to 23 straight non-losing seasons
-2026-12-21 01:45:27,474 INFO Trending skipped (not our audience): 'Bronco busters': Texas trolls Boise State after College Football Playoff win
-2026-12-21 01:45:27,475 INFO Trending skipped (not our audience): NCAA won its biggest fight in years with passage of 'Protect College Sports Act.' Now come
-2026-12-21 01:45:27,476 INFO Trending skipped (clickbait): «Невероятно»: Почеттино оценил игру Фернандеша после поражения от «Арсенала»
-2026-12-21 01:45:27,478 INFO Trending skipped (not our audience): Bills battle past Bears to clinch AFC East as Seahawks fight back to clip Eagles
-2026-12-21 01:45:27,479 INFO Trending skipped (politics): Министр спорта РФ: ИИХФ надо переносить турниры в страны, готовые принять россиян
-2026-12-21 01:45:27,480 INFO Trending skipped (not our audience): Big wins for Broncos, Panthers, Giants? Questions for the Steelers? Our reporters make sen
-2026-12-21 01:45:27,481 INFO Trending skipped (not our audience): Follow live: Lions, Vikings battling in Minnesota
-2026-12-21 01:45:27,481 INFO Trending skipped (not our audience): Hopper loses front teeth, but Packers still show plenty of bite in win over Dolphins
-2026-12-21 01:45:27,481 INFO Trending skipped (politics): «Пришёл в «ПСЖ» после ошибки в трансферной политике». Французский журналист – о Сафонове
-2026-12-21 01:45:27,482 INFO Trending skipped (not our audience): MLB bans teams from wearing Pride Night uniforms
-2026-12-21 01:45:27,484 INFO Trending skipped (politics): Медведев: смена Зеленского не приведет к изменению политического курса Украины
-2026-12-21 01:45:28,560 INFO Trending skipped (politics): Министр спорта РФ: ИИХФ надо переносить турниры в страны, готовые принять россиян
-2026-12-21 01:45:28,562 INFO Trending skipped (politics): «Пришёл в «ПСЖ» после ошибки в трансферной политике». Французский журналист – о Сафонове
-2026-12-21 01:45:29,874 INFO Trending skipped (politics): Министр спорта РФ: ИИХФ надо переносить турниры в страны, готовые принять россиян
-2026-12-21 01:45:29,875 INFO Trending skipped (politics): «Пришёл в «ПСЖ» после ошибки в трансферной политике». Французский журналист – о Сафонове
-2026-12-21 01:45:30,407 INFO Trending skipped (politics): Министр спорта РФ: ИИХФ надо переносить турниры в страны, готовые принять россиян
-2026-12-21 01:45:30,407 INFO Trending skipped (politics): «Пришёл в «ПСЖ» после ошибки в трансферной политике». Французский журналист – о Сафонове
-2026-12-21 01:45:31,393 INFO Gemini models available: 32 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
-2026-12-21 01:45:38,137 INFO Talking Points: 12 new own headlines
-2026-12-21 01:45:39,387 INFO Talking points sent to Telegram (5 stories)
-2026-12-21 01:45:39,387 INFO   1. [en 35 outlets, heat 78.3] Manchester United in last place in the Premier League after losing 3-2 to leader Arsenal
-2026-12-21 01:45:39,387 INFO   2. [en 20 outlets, heat 44.6] Devin Haney Defeats Liam Paro to Unify WBO and IBF Welterweight Titles
-2026-12-21 01:45:39,387 INFO   3. [en 13 outlets, heat 30.1] Real Madrid Beat Deportivo 3-0 to Close Out 2026 La Liga Season
-2026-12-21 01:45:39,387 INFO   4. [ru 9 outlets, heat 22.1] Малыхин победил Волкова на турнире по джиу-джитсу в Дубае
-2026-12-21 01:45:39,387 INFO   5. [zh 9 outlets, heat 21.6] 乒乓球全锦赛决出女子团体冠军，江苏女一队击败甘肃队夺冠
-2026-12-21 01:45:39,387 INFO   C1. [en 9 outlets, heat 25.1] Khamzat Chimaev calls out Georges St-Pierre for RAF matchup
-2026-12-21 01:45:39,387 INFO   C2. [en 8 outlets, heat 19.0] Devin Haney Defeats Liam Paro to Unify WBO and IBF Welterweight Titles
-2026-12-21 01:45:39,387 INFO   C3. [en 8 outlets, heat 18.6] Taylor Lapilus def. Mitch McKee, PFL Lyon
-2026-12-21 01:45:39,387 INFO   C4. [en 7 outlets, heat 17.3] Aljamain Sterling says MRI will clarify extent of suspected groin tear at RAF 16
-2026-12-21 01:45:39,387 INFO   C5. [ru 6 outlets, heat 15.8] Малыхин победил Волкова на турнире по джиу-джитсу в Дубае
-2026-12-21 01:45:39,393 INFO Gemini today (2026-12-20, Pacific): gemini-3.8-flash 1 ok / 0 failed (1,520 in / 453 out tokens) · estimated cost if billed: US$0.003
+2026-12-21 05:42:15,429 INFO BBC Sport                         45 items
+2026-12-21 05:42:15,676 INFO The Guardian Sport                25 items
+2026-12-21 05:42:15,790 INFO ESPN                               0 items
+2026-12-21 05:42:16,001 INFO Sky Sports                        19 items
+2026-12-21 05:42:16,649 WARNING Feed unreadable Google News – Sports (EN): <unknown>:2:252: not well-formed (invalid token)
+2026-12-21 05:42:17,391 INFO Google News – 体育 (ZH)             58 items
+2026-12-21 05:42:17,944 WARNING Feed unreadable Google News – Спорт (RU): <unknown>:2:252: not well-formed (invalid token)
+2026-12-21 05:42:19,140 INFO Championat                        30 items
+2026-12-21 05:42:20,245 INFO Sports.ru                         20 items
+2026-12-21 05:42:22,130 INFO Спорт-Экспресс                   349 items
+2026-12-21 05:42:23,276 INFO РИА Новости Спорт                 20 items
+2026-12-21 05:42:23,897 INFO 中国新闻网 体育                          26 items
+2026-12-21 05:42:24,427 INFO Google News – Cambodia sport      19 items
+2026-12-21 05:42:25,069 INFO Google News – Southeast Asia sport  41 items
+2026-12-21 05:42:25,835 INFO Google News – Combat promotions   95 items
+2026-12-21 05:42:26,356 INFO Google News – Boxing              75 items
+2026-12-21 05:42:26,588 INFO Google News – Kun Khmer            4 items
+2026-12-21 05:42:26,821 INFO Google News – គុនខ្មែរ (Khmer)     0 items
+2026-12-21 05:42:27,460 INFO Google News – Единоборства (RU)   98 items
+2026-12-21 05:42:28,121 INFO Google News – 格斗 (ZH)             32 items
+2026-12-21 05:42:28,397 INFO MMA Fighting                      10 items
+2026-12-21 05:42:28,669 INFO Google News – Khmer Times sport   18 items
+2026-12-21 05:42:28,951 INFO BBC Sport – Tennis                 0 items
+2026-12-21 05:42:29,220 INFO BBC Sport – Formula 1              0 items
+2026-12-21 05:42:29,536 INFO BBC Sport – Cricket                8 items
+2026-12-21 05:42:29,820 INFO BBC Sport – Boxing                 5 items
+2026-12-21 05:42:30,109 INFO BBC Sport – Athletics              1 items
+2026-12-21 05:42:30,327 INFO The Guardian – Tennis              0 items
+2026-12-21 05:42:30,428 INFO The Guardian – Formula 1           0 items
+2026-12-21 05:42:30,657 INFO The Guardian – Cricket             9 items
+2026-12-21 05:42:30,934 INFO Sherdog                            9 items
+2026-12-21 05:42:31,067 INFO Sky Sports – Football             19 items
+2026-12-21 05:42:32,313 INFO Чемпионат – Теннис                31 items
+2026-12-21 05:42:33,617 INFO Чемпионат – Хоккей                31 items
+2026-12-21 05:42:33,747 INFO MMA Fighting – latest             10 items
+2026-12-21 05:42:34,043 INFO BBC Sport – Football              39 items
+2026-12-21 05:42:34,276 INFO The Guardian – Football           18 items
+2026-12-21 05:42:34,891 INFO Yahoo Sports – Soccer             50 items
+2026-12-21 05:42:35,476 INFO Yahoo Sports – MMA                36 items
+2026-12-21 05:42:36,066 INFO Yahoo Sports – Tennis             48 items
+2026-12-21 05:42:36,660 INFO Yahoo Sports – NBA                44 items
+2026-12-21 05:42:36,879 INFO The Independent – Sport           34 items
+2026-12-21 05:42:37,652 INFO Google News – Football            96 items
+2026-12-21 05:42:38,170 INFO Google News – 足球 (ZH)             46 items
+2026-12-21 05:42:38,770 INFO Google News – Футбол (RU)         99 items
+2026-12-21 05:42:39,378 INFO Google News – Tennis              69 items
+2026-12-21 05:42:40,048 INFO Google News – Basketball          98 items
+2026-12-21 05:42:40,595 INFO Google News – Motorsport          96 items
+2026-12-21 05:42:41,226 INFO Google News – Badminton, athletics, table tennis  62 items
+2026-12-21 05:42:41,898 INFO Google News – Cricket             90 items
+2026-12-21 05:42:42,492 INFO Google News – 网球与篮球 (ZH)          40 items
+2026-12-21 05:42:42,985 INFO Google News – 羽毛球与乒乓 (ZH)         57 items
+2026-12-21 05:42:43,622 INFO Google News – Теннис и баскетбол (RU)  99 items
+2026-12-21 05:42:44,181 INFO Google News – Формула-1 и биатлон (RU)  98 items
+2026-12-21 05:42:44,398 INFO Google News – AKP sport            0 items
+2026-12-21 05:42:44,636 INFO Google News – Cambodianess sport   0 items
+2026-12-21 05:42:44,944 INFO Google News – Cambodian Premier League  14 items
+2026-12-21 05:42:45,174 INFO Google News – Phnom Penh Post sport   0 items
+2026-12-21 05:42:47,645 INFO DAP News (Khmer)                   0 items
+2026-12-21 05:42:50,410 INFO Kampuchea Thmey (Khmer)            0 items
+2026-12-21 05:42:51,801 INFO KBN News (Khmer)                   0 items
+2026-12-21 05:42:53,304 INFO ASEAN Football Federation          0 items
+2026-12-21 05:42:53,597 INFO Google News – AFC ASEAN            1 items
+2026-12-21 05:42:54,108 INFO Google News – ESPN ASEAN football  10 items
+2026-12-21 05:42:55,375 INFO Malay Mail – Sports               12 items
+2026-12-21 05:42:56,056 INFO Inquirer Sports                   34 items
+2026-12-21 05:42:56,808 INFO Tiebreaker Times                   9 items
+2026-12-21 05:42:58,465 INFO VnExpress – Sports                 2 items
+2026-12-21 05:43:00,436 INFO Bangkok Post – Sports              7 items
+2026-12-21 05:43:00,870 INFO The Straits Times – Sport         50 items
+2026-12-21 05:43:05,113 INFO Candidate stories after clustering: 1914
+2026-12-21 05:43:10,818 INFO Trending skipped (not our audience): 3x MVP makes unexpected cameo at Rams-Cowboys game alongside fellow NBA stars
+2026-12-21 05:43:10,819 INFO Trending skipped (politics): Пока вы спали: В Госдуме рассказали, какими будут детские выплаты в 2027 году; Россия вошл
+2026-12-21 05:43:10,829 INFO Trending skipped (clickbait): «Невероятно»: Почеттино оценил игру Фернандеша после поражения от «Арсенала»
+2026-12-21 05:43:10,838 INFO Trending skipped (politics): Министр спорта РФ: ИИХФ надо переносить турниры в страны, готовые принять россиян
+2026-12-21 05:43:12,673 INFO Trending skipped (not our audience): 3x MVP makes unexpected cameo at Rams-Cowboys game alongside fellow NBA stars
+2026-12-21 05:43:12,683 INFO Trending skipped (politics): Министр спорта РФ: ИИХФ надо переносить турниры в страны, готовые принять россиян
+2026-12-21 05:43:13,278 INFO Trending skipped (not our audience): 3x MVP makes unexpected cameo at Rams-Cowboys game alongside fellow NBA stars
+2026-12-21 05:43:13,876 INFO Trending skipped (not our audience): 3x MVP makes unexpected cameo at Rams-Cowboys game alongside fellow NBA stars
+2026-12-21 05:43:14,808 INFO Trending skipped (politics): Министр спорта РФ: ИИХФ надо переносить турниры в страны, готовые принять россиян
+2026-12-21 05:43:15,738 INFO Trending skipped (politics): Министр спорта РФ: ИИХФ надо переносить турниры в страны, готовые принять россиян
+2026-12-21 05:43:16,545 INFO Gemini models available: 32 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
+2026-12-21 05:43:24,756 INFO Talking Points: 15 new own headlines
+2026-12-21 05:43:25,477 INFO Talking points sent to Telegram (5 stories)
+2026-12-21 05:43:25,477 INFO   1. [en 28 outlets, heat 62.4] Pochettino says Manchester United’s Premier League position is a ‘disaster’
+2026-12-21 05:43:25,477 INFO   2. [en 20 outlets, heat 43.5] Devin Haney Defeats Liam Paro to Unify WBO and IBF Welterweight Titles
+2026-12-21 05:43:25,477 INFO   3. [en 15 outlets, heat 34.5] Bucks' Trent declines comment on team's NBA penalties, says focus is 'moving forward' with career
+2026-12-21 05:43:25,477 INFO   4. [zh 9 outlets, heat 21.0] （体育）乒乓球——全锦赛男团：浙江Xupermen男一队夺冠
+2026-12-21 05:43:25,477 INFO   5. [ru 8 outlets, heat 19.2] Рой Кин ответил, верит ли, что «Манчестер Юнайтед» сохранит место в АПЛ
+2026-12-21 05:43:25,477 INFO   C1. [en 8 outlets, heat 18.9] Khamzat Chimaev on Roadblock against UFC Fighters in RAF
+2026-12-21 05:43:25,477 INFO   C2. [en 7 outlets, heat 17.7] Arman Tsarukyan Makes Bold Claim About Paddy Pimblett Title Fight as Justin Gaethje’s Future Remains
+2026-12-21 05:43:25,477 INFO   C3. [en 7 outlets, heat 16.9] Aljamain Sterling says MRI will clarify extent of suspected groin tear at RAF 16
+2026-12-21 05:43:25,477 INFO   C4. [en 7 outlets, heat 16.6] Devin Haney Defeats Liam Paro to Unify WBO and IBF Welterweight Titles
+2026-12-21 05:43:25,477 INFO   C5. [en 7 outlets, heat 16.2] Taylor Lapilus def. Mitch McKee, PFL Lyon
+2026-12-21 05:43:25,486 INFO Gemini today (2026-12-20, Pacific): gemini-3.8-flash 1 ok / 0 failed (2,104 in / 693 out tokens) · estimated cost if billed: US$0.004
