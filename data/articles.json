@@ -1879,19 +1879,6 @@
     },
     "images": [
       {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Olympic_Stadium_Phnom_Penh_SG2023.png/1280px-Olympic_Stadium_Phnom_Penh_SG2023.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "page": "https://commons.wikimedia.org/wiki/File:Olympic_Stadium_Phnom_Penh_SG2023.png",
-        "artist": "EAKHFootball",
-        "license": "CC BY 3.0",
-        "license_url": "https://creativecommons.org/licenses/by/3.0",
-        "description": "The National Olympic Stadium (Phnom Penh) in the final match of 2023 Southeast Asian Games' men's football tournament",
-        "width": 1200,
-        "height": 675,
-        "year": 2023,
-        "subject": "The National Olympic Stadium in Phnom Penh, during the 2023 SEA Games",
-        "editor": true
-      },
-      {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/RSN_Stadium_Pitch.jpg/1280px-RSN_Stadium_Pitch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "page": "https://commons.wikimedia.org/wiki/File:RSN_Stadium_Pitch.jpg",
         "artist": "កូនប្រចៀវ",
@@ -1902,6 +1889,19 @@
         "height": 900,
         "year": 2024,
         "subject": "Phnom Penh Crown Stadium (Smart RSN Stadium), home of Phnom Penh Crown",
+        "editor": true
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Olympic_Stadium_Phnom_Penh_SG2023.png/1280px-Olympic_Stadium_Phnom_Penh_SG2023.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Olympic_Stadium_Phnom_Penh_SG2023.png",
+        "artist": "EAKHFootball",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "description": "The National Olympic Stadium (Phnom Penh) in the final match of 2023 Southeast Asian Games' men's football tournament",
+        "width": 1200,
+        "height": 675,
+        "year": 2023,
+        "subject": "The National Olympic Stadium in Phnom Penh, during the 2023 SEA Games",
         "editor": true
       }
     ],
@@ -1940,7 +1940,7 @@
         "height": 430
       }
     ],
-    "photos_override": "{\"embeds\": [{\"account\": \"BTV Sports (Facebook)\", \"caption\": {\"en\": \"BTV Sports highlights: Phnom Penh Crown 1-3 Visakha and Svay Rieng 1-1 MOI Kompong Dewa\", \"zh\": \"BTV体育集锦：金边皇冠1比3维萨卡，柴桢1比1内政部磅德瓦\"}, \"height\": 430, \"url\": \"https://www.facebook.com/watch/?v=1714164490192723\"}], \"mode\": \"replace\", \"photos\": [{\"caption\": \"The National Olympic Stadium in Phnom Penh, during the 2023 SEA Games\", \"commons\": \"Olympic_Stadium_Phnom_Penh_SG2023.png\"}, {\"caption\": \"Phnom Penh Crown Stadium (Smart RSN Stadium), home of Phnom Penh Crown\", \"commons\": \"RSN_Stadium_Pitch.jpg\"}]}",
+    "photos_override": "{\"embeds\": [{\"account\": \"BTV Sports (Facebook)\", \"caption\": {\"en\": \"BTV Sports highlights: Phnom Penh Crown 1-3 Visakha and Svay Rieng 1-1 MOI Kompong Dewa\", \"zh\": \"BTV体育集锦：金边皇冠1比3维萨卡，柴桢1比1内政部磅德瓦\"}, \"height\": 430, \"url\": \"https://www.facebook.com/watch/?v=1714164490192723\"}], \"mode\": \"replace\", \"photos\": [{\"caption\": \"Phnom Penh Crown Stadium (Smart RSN Stadium), home of Phnom Penh Crown\", \"commons\": \"RSN_Stadium_Pitch.jpg\"}, {\"caption\": \"The National Olympic Stadium in Phnom Penh, during the 2023 SEA Games\", \"commons\": \"Olympic_Stadium_Phnom_Penh_SG2023.png\"}]}",
     "published_at": "2026-12-14T15:11:04+07:00"
   },
   {
