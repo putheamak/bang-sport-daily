@@ -1,20 +1,21 @@
-2026-12-21 10:38:57,231 INFO Importing editor's article: 2026-12-21-aliff-loses-one-title-ondash.md
-2026-12-21 10:38:57,231 INFO Adapting to zh ...
-2026-12-21 10:38:57,795 INFO Gemini models available: 32 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
-2026-12-21 10:39:19,573 INFO Looking up photos for 2026-12-21-news-811e5b: ['Lumpinee Boxing Stadium', 'Sam-A Gaiyanghadao', 'Aliff Sor Dechapan', 'Abdallah Ondash', 'Ramadan Ondash', 'Prajanchai PK Saenchai']
-2026-12-21 10:39:19,672 INFO Photo check Bangkok_Lumpinee_Boxing_Stadium_1.jpg (Wikimedia Commons, 1498x902): OK, licence 'CC BY-SA 4.0'
-2026-12-21 10:39:19,672 INFO Photo for 'Lumpinee Boxing Stadium': Bangkok_Lumpinee_Boxing_Stadium_1.jpg (Mr.Sayompoo Setabhrahmana, CC BY-SA 4.0)
-2026-12-21 10:39:19,799 INFO Photo check Sam-A_Kaiyanghadaogym_5.jpg (Wikimedia Commons, 435x623): OK, licence 'CC BY-SA 3.0'
-2026-12-21 10:39:19,800 INFO Photo for 'Sam-A Gaiyanghadao': Sam-A_Kaiyanghadaogym_5.jpg (B20180, CC BY-SA 3.0)
-2026-12-21 10:39:20,287 WARNING No free-licence photo for 'Abdallah Ondash' (ONE_Championship_company_logo.png)
-2026-12-21 10:39:20,965 INFO Photo check Prajanchai_Por._Petnamtong_5.jpg (Wikimedia Commons, 1728x3102): OK, licence 'CC BY-SA 3.0'
-2026-12-21 10:39:20,965 INFO Photo for 'Prajanchai PK Saenchai': Prajanchai_Por._Petnamtong_5.jpg (B20180, CC BY-SA 3.0)
-2026-12-21 10:39:27,660 INFO Photo check 2026-12-21-news-811e5b #1 'Lumpinee Boxing Stadium': OK
-2026-12-21 10:39:34,587 INFO Photo check 2026-12-21-news-811e5b #2 'Sam-A Gaiyanghadao': OK
-2026-12-21 10:39:41,671 INFO Photo check 2026-12-21-news-811e5b #3 'Prajanchai P.K.Saenchaimuaythaigym': OK
-2026-12-21 10:39:41,902 INFO Exported 1 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-21
-2026-12-21 10:39:42,476 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
-2026-12-21 10:39:42,594 INFO Stories kept out of Google: 76
-2026-12-21 10:39:47,334 INFO Website built: 165 published stories, 503 pages
-2026-12-21 10:39:47,335 INFO Imported 1 editor's article(s): 2026-12-21-news-811e5b
-2026-12-21 10:39:47,337 INFO Gemini today (2026-12-21, Pacific): gemini-3.8-flash 4 ok / 0 failed (5,604 in / 2,813 out tokens) · estimated cost if billed: US$0.015
+2026-12-21 10:50:23,980 INFO Importing editor's article: 2026-12-21-sinner-2027-knee-reports.md
+2026-12-21 10:50:23,980 INFO Adapting to zh ...
+2026-12-21 10:50:24,458 INFO Gemini models available: 32 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
+2026-12-21 10:50:46,273 INFO Looking up photos for 2026-12-21-news-f17b2a: ['Jannik Sinner', 'Melbourne Park', 'Alexander Zverev', 'Carlos Alcaraz']
+2026-12-21 10:50:46,559 INFO Photo check Jannik_Sinner_2025_US_Open.jpg (Wikimedia Commons, 1200x1600): OK, licence 'Public domain'
+2026-12-21 10:50:46,559 INFO Photo for 'Jannik Sinner': Jannik_Sinner_2025_US_Open.jpg (The White House, Public domain)
+2026-12-21 10:50:46,739 INFO Photo check Melbourne_Park_-_Tennis.jpg (Wikimedia Commons, 3888x2592): OK, licence 'CC BY-SA 2.0'
+2026-12-21 10:50:46,739 INFO Photo for 'Melbourne Park': Melbourne_Park_-_Tennis.jpg (annieb, CC BY-SA 2.0)
+2026-12-21 10:50:46,960 INFO Photo check Alexander_Zverev_in_Miami.jpg (Wikimedia Commons, 1200x1600): OK, licence 'CC BY-SA 4.0'
+2026-12-21 10:50:46,960 INFO Photo for 'Alexander Zverev': Alexander_Zverev_in_Miami.jpg (Rick Munroe, CC BY-SA 4.0)
+2026-12-21 10:50:47,005 INFO Cover photo of 2026-12-21-news-f17b2a changed: another story already uses that picture
+2026-12-21 10:50:53,059 INFO Photo check 2026-12-21-news-f17b2a #1 'Alexander Zverev': OK
+2026-12-21 10:50:58,480 INFO Photo check 2026-12-21-news-f17b2a #2 'Jannik Sinner': OK
+2026-12-21 10:51:04,512 INFO Photo check 2026-12-21-news-f17b2a #3 'Melbourne Park': OK
+2026-12-21 10:51:04,681 INFO Exported 2 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-21
+2026-12-21 10:51:05,567 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
+2026-12-21 10:51:05,673 INFO Stories kept out of Google: 76
+2026-12-21 10:51:05,675 INFO IndexNow: 1 page(s) waiting for the next run
+2026-12-21 10:51:08,931 INFO Website built: 166 published stories, 505 pages
+2026-12-21 10:51:08,931 INFO Imported 1 editor's article(s): 2026-12-21-news-f17b2a
+2026-12-21 10:51:08,934 INFO Gemini today (2026-12-21, Pacific): gemini-3.8-flash 8 ok / 0 failed (11,154 in / 5,958 out tokens) · estimated cost if billed: US$0.031

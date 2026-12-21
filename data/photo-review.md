@@ -4,6 +4,26 @@ Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
+## 📝 DRAFT · No Sinner in Melbourne, and Now Talk of a Lost 2027: What Is Known About the World No. 2's Knee
+`2026-12-21-news-f17b2a` · 2026-12-21
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/2d/Alexander_Zverev_in_Miami.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+
+**1. 🟢 OK** · cover<br>Caption: **Alexander Zverev**<br>2026 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Alexander_Zverev_in_Miami.jpg)<br>AI sees: _Alexander Zverev on a tennis court wearing an Adidas headband_
+<br clear="left">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/64/Jannik_Sinner_2025_US_Open.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+
+**2. 🟢 OK**<br>Caption: **Jannik Sinner**<br>2025 · Public domain · [source](https://commons.wikimedia.org/wiki/File:Jannik_Sinner_2025_US_Open.jpg)<br>AI sees: _Jannik Sinner playing tennis_
+<br clear="left">
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Melbourne_Park_-_Tennis.jpg/1280px-Melbourne_Park_-_Tennis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**3. 🟢 OK**<br>Caption: **Melbourne Park**<br>2010 · CC BY-SA 2.0 · [source](https://commons.wikimedia.org/wiki/File:Melbourne_Park_-_Tennis.jpg)<br>AI sees: _Aerial view of Melbourne Park and surrounding sports precinct_
+<br clear="left">
+
+---
+
 ## ✅ live · Five Days as Undisputed Champion: Aliff Loses His ONE Belt to the Brother of the Man He Beat
 `2026-12-21-news-811e5b` · 2026-12-21
 
