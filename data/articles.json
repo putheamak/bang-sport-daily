@@ -74,28 +74,6 @@
     },
     "images": [
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Kneestrike_kun_khmer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "page": "https://commons.wikimedia.org/wiki/File:Kneestrike_kun_khmer.jpg",
-        "artist": "AlexaForward",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "description": "A knee strike in a pradal serey(Kun Khmer boxing) match. Khim Bora(right) uses a knee strike against Pich Sambath(left).",
-        "width": 1200,
-        "height": 751,
-        "year": 2023,
-        "subject": "A knee strike in a Kun Khmer bout, the Cambodian martial art now with its own national championship in Vietnam",
-        "editor": true,
-        "check": {
-          "v": 2,
-          "key": "https://commons.wikimedia.org/wiki/file:kneestrike_kun_khmer.jpg|A knee strike in a Kun Khmer bout, the Cambodian martial art now with its own national championship in Vietnam",
-          "verdict": "ok",
-          "flags": [],
-          "shows": "",
-          "reason": "",
-          "by": "editor"
-        }
-      },
-      {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Can-tho-tuonglamphotos.jpg/1280px-Can-tho-tuonglamphotos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "page": "https://commons.wikimedia.org/wiki/File:Can-tho-tuonglamphotos.jpg",
         "artist": "[//commons.wikimedia.org/wiki/User:Trantuonglam Trantuonglam]",
@@ -116,13 +94,35 @@
           "reason": "",
           "by": "editor"
         }
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Kneestrike_kun_khmer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File:Kneestrike_kun_khmer.jpg",
+        "artist": "AlexaForward",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "A knee strike in a pradal serey(Kun Khmer boxing) match. Khim Bora(right) uses a knee strike against Pich Sambath(left).",
+        "width": 1200,
+        "height": 751,
+        "year": 2023,
+        "subject": "A knee strike in a Kun Khmer bout, the Cambodian martial art now with its own national championship in Vietnam",
+        "editor": true,
+        "check": {
+          "v": 2,
+          "key": "https://commons.wikimedia.org/wiki/file:kneestrike_kun_khmer.jpg|A knee strike in a Kun Khmer bout, the Cambodian martial art now with its own national championship in Vietnam",
+          "verdict": "ok",
+          "flags": [],
+          "shows": "",
+          "reason": "",
+          "by": "editor"
+        }
       }
     ],
     "standards": [
       {
-        "level": "BLOCK",
+        "level": "WARN",
         "area": "photos",
-        "msg": "The cover photo is already the cover of another recent story. Choose a different free photo in photos.yaml (a person in the story, another view of the venue), or use publish-anyway if none exists"
+        "msg": "Cover photo is from 2021. Use the most recent free photo available (for example the latest title celebration), even if it is not from this event"
       },
       {
         "level": "WARN",
@@ -130,7 +130,7 @@
         "msg": "No major or official outlet among the sources (e.g. BBC, Reuters, AP, ESPN, the Guardian, FIFA/UEFA/AFC, the club or federation)"
       }
     ],
-    "photos_override": "{\"mode\": \"replace\", \"photos\": [{\"caption\": \"A knee strike in a Kun Khmer bout, the Cambodian martial art now with its own national championship in Vietnam\", \"commons\": \"File:Kneestrike_kun_khmer.jpg\"}, {\"caption\": \"Can Tho, which hosted Vietnam's first national Kun Khmer championship\", \"commons\": \"File:Can-tho-tuonglamphotos.jpg\"}]}"
+    "photos_override": "{\"mode\": \"replace\", \"photos\": [{\"caption\": \"Can Tho, which hosted Vietnam's first national Kun Khmer championship\", \"commons\": \"File:Can-tho-tuonglamphotos.jpg\"}, {\"caption\": \"A knee strike in a Kun Khmer bout, the Cambodian martial art now with its own national championship in Vietnam\", \"commons\": \"File:Kneestrike_kun_khmer.jpg\"}]}"
   },
   {
     "id": "2026-12-21-news-f17b2a",

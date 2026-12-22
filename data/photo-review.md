@@ -7,14 +7,14 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 ## 📝 DRAFT · Kun Khmer Goes National in Vietnam: 290 Fighters, 74 Golds and a Team for 2027
 `2026-12-22-news-c9aba4` · 2026-12-22
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/6/65/Kneestrike_kun_khmer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **A knee strike in a Kun Khmer bout, the Cambodian martial art now with its own national championship in Vietnam**<br>2023 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Kneestrike_kun_khmer.jpg)
-<br clear="left">
-
 <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Can-tho-tuonglamphotos.jpg/1280px-Can-tho-tuonglamphotos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
 
-**2. 🟢 OK**<br>Caption: **Can Tho, which hosted Vietnam's first national Kun Khmer championship**<br>2021 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Can-tho-tuonglamphotos.jpg)
+**1. 🟢 OK** · cover<br>Caption: **Can Tho, which hosted Vietnam's first national Kun Khmer championship**<br>2021 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Can-tho-tuonglamphotos.jpg)
+<br clear="left">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/65/Kneestrike_kun_khmer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+
+**2. 🟢 OK**<br>Caption: **A knee strike in a Kun Khmer bout, the Cambodian martial art now with its own national championship in Vietnam**<br>2023 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Kneestrike_kun_khmer.jpg)
 <br clear="left">
 
 ---
