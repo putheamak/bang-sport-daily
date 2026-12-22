@@ -1,20 +1,21 @@
-2026-12-22 07:37:50,282 INFO Importing editor's article: 2026-12-22-vietnam-national-kun-khmer-championship.md
-2026-12-22 07:37:50,282 INFO Adapting to zh ...
-2026-12-22 07:37:50,938 INFO Gemini models available: 32 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
-2026-12-22 07:38:16,521 INFO Looking up photos for 2026-12-22-news-c9aba4: ['Kun Khmer', 'Can Tho', 'Tạ Thị Kim Yến', 'Võ Thị Thanh Tuyền', 'Nguyễn Thị Quế Trâm', 'Lê Quang Vinh']
-2026-12-22 07:38:16,763 INFO Photo check Kneestrike_kun_khmer.jpg (Wikimedia Commons, 1267x793): OK, licence 'CC BY-SA 4.0'
-2026-12-22 07:38:16,763 INFO Photo for 'Kun Khmer': Kneestrike_kun_khmer.jpg (AlexaForward, CC BY-SA 4.0)
-2026-12-22 07:38:16,978 INFO Photo check Can-tho-tuonglamphotos.jpg (Wikimedia Commons, 4000x2250): OK, licence 'CC BY-SA 4.0'
-2026-12-22 07:38:16,978 INFO Photo for 'Can Tho': Can-tho-tuonglamphotos.jpg ([//commons.wikimedia.org/wiki/User:Trant, CC BY-SA 4.0)
-2026-12-22 07:38:18,023 INFO Photo check Vo_Thi_Anh_Xuan_in_October_2026_(cropped).jpg (Wikimedia Commons, 1535x1970): OK, licence 'CC BY 4.0'
-2026-12-22 07:38:18,023 INFO Photo for 'Võ Thị Thanh Tuyền': Vo_Thi_Anh_Xuan_in_October_2026_(cropped).jpg (Press Service of the President of the Re, CC BY 4.0)
-2026-12-22 07:38:18,094 INFO Cover photo of 2026-12-22-news-c9aba4 changed: another story already uses that picture
-2026-12-22 07:38:40,634 INFO Photo check 2026-12-22-news-c9aba4 #1 'Võ Thị Ánh Xuân': WRONG — asked for 'Võ Thị Thanh Tuyền' but the photo comes from the page 'Võ Thị Ánh Xuân'
-2026-12-22 07:38:47,791 INFO Photo check 2026-12-22-news-c9aba4 #2 'Kun Khmer': OK
-2026-12-22 07:38:54,606 INFO Photo check 2026-12-22-news-c9aba4 #3 'Cần Thơ': OK
-2026-12-22 07:38:54,858 INFO Exported 1 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-22
-2026-12-22 07:38:55,593 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
-2026-12-22 07:38:55,689 INFO Stories kept out of Google: 76
-2026-12-22 07:39:01,549 INFO Website built: 167 published stories, 507 pages
-2026-12-22 07:39:01,549 INFO Imported 1 editor's article(s): 2026-12-22-news-c9aba4
-2026-12-22 07:39:01,552 INFO Gemini today (2026-12-21, Pacific): gemini-3.8-flash 12 ok / 0 failed (16,767 in / 12,499 out tokens) · estimated cost if billed: US$0.059
+2026-12-22 09:07:45,445 INFO Importing editor's article: 2026-12-22-inoue-carrington-fifth-division.md
+2026-12-22 09:07:45,445 INFO Adapting to zh ...
+2026-12-22 09:07:46,083 INFO Gemini models available: 32 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
+2026-12-22 09:08:04,398 INFO Looking up photos for 2026-12-22-news-e236be: ['Naoya Inoue', 'Tokyo Dome', 'Manny Pacquiao', 'Nonito Donaire', 'Bruce Carrington']
+2026-12-22 09:08:04,830 INFO Photo check Naoya_Inoue_20230302suports_03.jpg (Wikimedia Commons, 626x834): OK, licence 'CC BY 4.0'
+2026-12-22 09:08:04,830 INFO Photo for 'Naoya Inoue': Naoya_Inoue_20230302suports_03.jpg (内閣官房内閣広報室, CC BY 4.0)
+2026-12-22 09:08:05,107 INFO Photo check Tokyo_Dome_(52480559907).jpg (Wikimedia Commons, 6000x4000): OK, licence 'CC BY 2.0'
+2026-12-22 09:08:05,107 INFO Photo for 'Tokyo Dome': Tokyo_Dome_(52480559907).jpg (Dick Thomas Johnson from Tokyo, Japan, CC BY 2.0)
+2026-12-22 09:08:05,393 INFO Photo check Former_senator_Manny_Pacquiao_speaks_in_event_(10-01-2025)_(cropped).jpg (Wikimedia Commons, 746x984): OK, licence 'Public domain'
+2026-12-22 09:08:05,393 INFO Photo for 'Manny Pacquiao': Former_senator_Manny_Pacquiao_speaks_in_event_(10-01-2025)_(cropped).jpg (Robert Oswald P. Alfiler for the Philipp, Public domain)
+2026-12-22 09:08:11,980 INFO Photo check 2026-12-22-news-e236be #1 'Naoya Inoue': OK
+2026-12-22 09:08:18,257 INFO Photo check 2026-12-22-news-e236be #2 'Tokyo Dome': OK
+2026-12-22 09:10:17,834 WARNING First Gemini error in full: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}
+2026-12-22 09:10:17,834 WARNING Gemini gemini-3.8-flash failed [busy]: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}
+2026-12-22 09:10:42,907 INFO Photo check 2026-12-22-news-e236be #3 'Manny Pacquiao': OK
+2026-12-22 09:10:43,155 INFO Exported 2 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-22
+2026-12-22 09:10:43,960 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
+2026-12-22 09:10:44,041 INFO Stories kept out of Google: 76
+2026-12-22 09:10:49,470 INFO Website built: 168 published stories, 509 pages
+2026-12-22 09:10:49,470 INFO Imported 1 editor's article(s): 2026-12-22-news-e236be
+2026-12-22 09:10:49,472 INFO Gemini today (2026-12-22, Pacific): gemini-3.8-flash 4 ok / 1 failed (5,537 in / 2,585 out tokens) · estimated cost if billed: US$0.014

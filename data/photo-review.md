@@ -4,6 +4,26 @@ Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
+## 📝 DRAFT · Inoue Goes for a Fifth Weight Class Against Carrington, Chasing Asia's Filipino-Led Record Book
+`2026-12-22-news-e236be` · 2026-12-22
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/4/49/Naoya_Inoue_20230302suports_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+
+**1. 🟢 OK** · cover<br>Caption: **Naoya Inoue**<br>2023 · CC BY 4.0 · [source](https://commons.wikimedia.org/wiki/File:Naoya_Inoue_20230302suports_03.jpg)<br>AI sees: _Naoya Inoue holding a trophy at an awards ceremony_
+<br clear="left">
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Tokyo_Dome_%2852480559907%29.jpg/1280px-Tokyo_Dome_%2852480559907%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**2. 🟢 OK**<br>Caption: **Tokyo Dome**<br>2022 · CC BY 2.0 · [source](https://commons.wikimedia.org/wiki/File:Tokyo_Dome_(52480559907).jpg)<br>AI sees: _Exterior of the Tokyo Dome stadium_
+<br clear="left">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/69/Former_senator_Manny_Pacquiao_speaks_in_event_%2810-01-2025%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+
+**3. 🟢 OK**<br>Caption: **Manny Pacquiao**<br>2025 · Public domain · [source](https://commons.wikimedia.org/wiki/File:Former_senator_Manny_Pacquiao_speaks_in_event_(10-01-2025)_(cropped).jpg)<br>AI sees: _Manny Pacquiao speaking into a microphone_
+<br clear="left">
+
+---
+
 ## ✅ live · Kun Khmer Goes National in Vietnam: 290 Fighters, 74 Golds and a Team for 2027
 `2026-12-22-news-c9aba4` · 2026-12-22
 
