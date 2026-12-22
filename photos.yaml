@@ -633,11 +633,11 @@
       caption: "Cambodia's Lorn Panha, who faces Australia's Zack Pankhurst in the K-1 World MAX quarter-finals (photo from 2023)"
 
 # 22 Dec 2026: Vietnam's national Kun Khmer championship. The photo finder picked a portrait of politician
-# Vo Thi Anh Xuan for fighter Vo Thi Thanh Tuyen (photo check: WRONG), so it is removed: a Kun Khmer bout and Can Tho.
+# Vo Thi Anh Xuan for fighter Vo Thi Thanh Tuyen (photo check: WRONG), so it is removed: Can Tho (cover, the bout photo is another story's cover) and a Kun Khmer bout.
 2026-12-22-news-c9aba4:
   mode: replace
   photos:
-    - commons: "File:Kneestrike_kun_khmer.jpg"
-      caption: "A knee strike in a Kun Khmer bout, the Cambodian martial art now with its own national championship in Vietnam"
     - commons: "File:Can-tho-tuonglamphotos.jpg"
       caption: "Can Tho, which hosted Vietnam's first national Kun Khmer championship"
+    - commons: "File:Kneestrike_kun_khmer.jpg"
+      caption: "A knee strike in a Kun Khmer bout, the Cambodian martial art now with its own national championship in Vietnam"
