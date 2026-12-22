@@ -1,21 +1,20 @@
-2026-12-21 10:50:23,980 INFO Importing editor's article: 2026-12-21-sinner-2027-knee-reports.md
-2026-12-21 10:50:23,980 INFO Adapting to zh ...
-2026-12-21 10:50:24,458 INFO Gemini models available: 32 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
-2026-12-21 10:50:46,273 INFO Looking up photos for 2026-12-21-news-f17b2a: ['Jannik Sinner', 'Melbourne Park', 'Alexander Zverev', 'Carlos Alcaraz']
-2026-12-21 10:50:46,559 INFO Photo check Jannik_Sinner_2025_US_Open.jpg (Wikimedia Commons, 1200x1600): OK, licence 'Public domain'
-2026-12-21 10:50:46,559 INFO Photo for 'Jannik Sinner': Jannik_Sinner_2025_US_Open.jpg (The White House, Public domain)
-2026-12-21 10:50:46,739 INFO Photo check Melbourne_Park_-_Tennis.jpg (Wikimedia Commons, 3888x2592): OK, licence 'CC BY-SA 2.0'
-2026-12-21 10:50:46,739 INFO Photo for 'Melbourne Park': Melbourne_Park_-_Tennis.jpg (annieb, CC BY-SA 2.0)
-2026-12-21 10:50:46,960 INFO Photo check Alexander_Zverev_in_Miami.jpg (Wikimedia Commons, 1200x1600): OK, licence 'CC BY-SA 4.0'
-2026-12-21 10:50:46,960 INFO Photo for 'Alexander Zverev': Alexander_Zverev_in_Miami.jpg (Rick Munroe, CC BY-SA 4.0)
-2026-12-21 10:50:47,005 INFO Cover photo of 2026-12-21-news-f17b2a changed: another story already uses that picture
-2026-12-21 10:50:53,059 INFO Photo check 2026-12-21-news-f17b2a #1 'Alexander Zverev': OK
-2026-12-21 10:50:58,480 INFO Photo check 2026-12-21-news-f17b2a #2 'Jannik Sinner': OK
-2026-12-21 10:51:04,512 INFO Photo check 2026-12-21-news-f17b2a #3 'Melbourne Park': OK
-2026-12-21 10:51:04,681 INFO Exported 2 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-21
-2026-12-21 10:51:05,567 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
-2026-12-21 10:51:05,673 INFO Stories kept out of Google: 76
-2026-12-21 10:51:05,675 INFO IndexNow: 1 page(s) waiting for the next run
-2026-12-21 10:51:08,931 INFO Website built: 166 published stories, 505 pages
-2026-12-21 10:51:08,931 INFO Imported 1 editor's article(s): 2026-12-21-news-f17b2a
-2026-12-21 10:51:08,934 INFO Gemini today (2026-12-21, Pacific): gemini-3.8-flash 8 ok / 0 failed (11,154 in / 5,958 out tokens) · estimated cost if billed: US$0.031
+2026-12-22 07:37:50,282 INFO Importing editor's article: 2026-12-22-vietnam-national-kun-khmer-championship.md
+2026-12-22 07:37:50,282 INFO Adapting to zh ...
+2026-12-22 07:37:50,938 INFO Gemini models available: 32 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
+2026-12-22 07:38:16,521 INFO Looking up photos for 2026-12-22-news-c9aba4: ['Kun Khmer', 'Can Tho', 'Tạ Thị Kim Yến', 'Võ Thị Thanh Tuyền', 'Nguyễn Thị Quế Trâm', 'Lê Quang Vinh']
+2026-12-22 07:38:16,763 INFO Photo check Kneestrike_kun_khmer.jpg (Wikimedia Commons, 1267x793): OK, licence 'CC BY-SA 4.0'
+2026-12-22 07:38:16,763 INFO Photo for 'Kun Khmer': Kneestrike_kun_khmer.jpg (AlexaForward, CC BY-SA 4.0)
+2026-12-22 07:38:16,978 INFO Photo check Can-tho-tuonglamphotos.jpg (Wikimedia Commons, 4000x2250): OK, licence 'CC BY-SA 4.0'
+2026-12-22 07:38:16,978 INFO Photo for 'Can Tho': Can-tho-tuonglamphotos.jpg ([//commons.wikimedia.org/wiki/User:Trant, CC BY-SA 4.0)
+2026-12-22 07:38:18,023 INFO Photo check Vo_Thi_Anh_Xuan_in_October_2026_(cropped).jpg (Wikimedia Commons, 1535x1970): OK, licence 'CC BY 4.0'
+2026-12-22 07:38:18,023 INFO Photo for 'Võ Thị Thanh Tuyền': Vo_Thi_Anh_Xuan_in_October_2026_(cropped).jpg (Press Service of the President of the Re, CC BY 4.0)
+2026-12-22 07:38:18,094 INFO Cover photo of 2026-12-22-news-c9aba4 changed: another story already uses that picture
+2026-12-22 07:38:40,634 INFO Photo check 2026-12-22-news-c9aba4 #1 'Võ Thị Ánh Xuân': WRONG — asked for 'Võ Thị Thanh Tuyền' but the photo comes from the page 'Võ Thị Ánh Xuân'
+2026-12-22 07:38:47,791 INFO Photo check 2026-12-22-news-c9aba4 #2 'Kun Khmer': OK
+2026-12-22 07:38:54,606 INFO Photo check 2026-12-22-news-c9aba4 #3 'Cần Thơ': OK
+2026-12-22 07:38:54,858 INFO Exported 1 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-22
+2026-12-22 07:38:55,593 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
+2026-12-22 07:38:55,689 INFO Stories kept out of Google: 76
+2026-12-22 07:39:01,549 INFO Website built: 167 published stories, 507 pages
+2026-12-22 07:39:01,549 INFO Imported 1 editor's article(s): 2026-12-22-news-c9aba4
+2026-12-22 07:39:01,552 INFO Gemini today (2026-12-21, Pacific): gemini-3.8-flash 12 ok / 0 failed (16,767 in / 12,499 out tokens) · estimated cost if billed: US$0.059
