@@ -5,7 +5,7 @@
     "date": "2026-12-22",
     "created": "2026-12-22T16:08:04+07:00",
     "type": "news",
-    "status": "draft",
+    "status": "published",
     "model": "editor",
     "sport": "combat",
     "tags": [
@@ -63,7 +63,16 @@
         "url": "https://boxrec.com/wiki/index.php/Nonito_Donaire"
       }
     ],
-    "published_to": [],
+    "published_to": [
+      {
+        "channel": "telegram-en",
+        "at": "2026-12-22T21:56:51+07:00"
+      },
+      {
+        "channel": "telegram-zh",
+        "at": "2026-12-22T21:56:51+07:00"
+      }
+    ],
     "en": {
       "headline": "Inoue Goes for a Fifth Weight Class Against Carrington, Chasing Asia's Filipino-Led Record Book",
       "subheadline": "The unbeaten Japanese star challenges Bruce Carrington for the WBC featherweight title at the Tokyo Dome on 9 March. Only Manny Pacquiao has done more among Asia's multi-division champions.",
@@ -155,7 +164,8 @@
         "area": "facts",
         "msg": "Strong claim 'unbeaten': confirm it in a source before publishing"
       }
-    ]
+    ],
+    "published_at": "2026-12-22T21:56:51+07:00"
   },
   {
     "id": "2026-12-22-news-c9aba4",
