@@ -1,25 +1,20 @@
 # Photo review — 2026-12-22
 
-Drafts and stories published in the last 3 days. **🔴 wrong: 1 · 🟠 to look at: 0**
+Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look at: 0**
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
 ## 📝 DRAFT · Kun Khmer Goes National in Vietnam: 290 Fighters, 74 Golds and a Team for 2027
 `2026-12-22-news-c9aba4` · 2026-12-22
 
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Vo_Thi_Anh_Xuan_in_October_2026_%28cropped%29.jpg/1280px-Vo_Thi_Anh_Xuan_in_October_2026_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
-
-**1. 🔴 WRONG** · cover<br>Caption: **Võ Thị Ánh Xuân**<br>Asked for: Võ Thị Thanh Tuyền → got page: Võ Thị Ánh Xuân<br>2026 · CC BY 4.0 · [source](https://commons.wikimedia.org/wiki/File:Vo_Thi_Anh_Xuan_in_October_2026_(cropped).jpg)<br>AI sees: _portrait of Vietnamese politician Võ Thị Ánh Xuân_<br>Why: The photo shows a politician in a formal non-sport setting rather than a combat sports athlete related to the story.<br>⚑ asked for 'Võ Thị Thanh Tuyền' but the photo comes from the page 'Võ Thị Ánh Xuân'
-<br clear="left">
-
 <img src="https://upload.wikimedia.org/wikipedia/commons/6/65/Kneestrike_kun_khmer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
 
-**2. 🟢 OK**<br>Caption: **Kun Khmer**<br>2023 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Kneestrike_kun_khmer.jpg)<br>AI sees: _A Kun Khmer boxing match with a knee strike_
+**1. 🟢 OK** · cover<br>Caption: **A knee strike in a Kun Khmer bout, the Cambodian martial art now with its own national championship in Vietnam**<br>2023 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Kneestrike_kun_khmer.jpg)
 <br clear="left">
 
 <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Can-tho-tuonglamphotos.jpg/1280px-Can-tho-tuonglamphotos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
 
-**3. 🟢 OK**<br>Caption: **Cần Thơ**<br>2021 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Can-tho-tuonglamphotos.jpg)<br>AI sees: _Aerial view of Ninh Kieu wharf in Can Tho, Vietnam_
+**2. 🟢 OK**<br>Caption: **Can Tho, which hosted Vietnam's first national Kun Khmer championship**<br>2021 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Can-tho-tuonglamphotos.jpg)
 <br clear="left">
 
 ---

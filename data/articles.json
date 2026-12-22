@@ -74,31 +74,6 @@
     },
     "images": [
       {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Vo_Thi_Anh_Xuan_in_October_2026_%28cropped%29.jpg/1280px-Vo_Thi_Anh_Xuan_in_October_2026_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "page": "https://commons.wikimedia.org/wiki/File:Vo_Thi_Anh_Xuan_in_October_2026_(cropped).jpg",
-        "artist": "Press Service of the President of the Republic of Azerbaijan",
-        "license": "CC BY 4.0",
-        "license_url": "https://creativecommons.org/licenses/by/4.0",
-        "description": "Vo Thi Anh Xuan in October 2026",
-        "width": 1200,
-        "height": 1540,
-        "year": 2026,
-        "subject": "Võ Thị Ánh Xuân",
-        "asked": "Võ Thị Thanh Tuyền",
-        "page_title": "Võ Thị Ánh Xuân",
-        "check": {
-          "v": 2,
-          "key": "https://commons.wikimedia.org/wiki/file:vo_thi_anh_xuan_in_october_2026_(cropped).jpg|Võ Thị Ánh Xuân",
-          "verdict": "wrong",
-          "flags": [
-            "asked for 'Võ Thị Thanh Tuyền' but the photo comes from the page 'Võ Thị Ánh Xuân'"
-          ],
-          "shows": "portrait of Vietnamese politician Võ Thị Ánh Xuân",
-          "reason": "The photo shows a politician in a formal non-sport setting rather than a combat sports athlete related to the story.",
-          "by": "ai"
-        }
-      },
-      {
         "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Kneestrike_kun_khmer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
         "page": "https://commons.wikimedia.org/wiki/File:Kneestrike_kun_khmer.jpg",
         "artist": "AlexaForward",
@@ -108,17 +83,16 @@
         "width": 1200,
         "height": 751,
         "year": 2023,
-        "subject": "Kun Khmer",
-        "asked": "Kun Khmer",
-        "page_title": "Kun Khmer",
+        "subject": "A knee strike in a Kun Khmer bout, the Cambodian martial art now with its own national championship in Vietnam",
+        "editor": true,
         "check": {
           "v": 2,
-          "key": "https://commons.wikimedia.org/wiki/file:kneestrike_kun_khmer.jpg|Kun Khmer",
+          "key": "https://commons.wikimedia.org/wiki/file:kneestrike_kun_khmer.jpg|A knee strike in a Kun Khmer bout, the Cambodian martial art now with its own national championship in Vietnam",
           "verdict": "ok",
           "flags": [],
-          "shows": "A Kun Khmer boxing match with a knee strike",
-          "reason": "The image accurately depicts the combat sport Kun Khmer, matching the generic caption.",
-          "by": "ai"
+          "shows": "",
+          "reason": "",
+          "by": "editor"
         }
       },
       {
@@ -131,17 +105,16 @@
         "width": 1200,
         "height": 675,
         "year": 2021,
-        "subject": "Cần Thơ",
-        "asked": "Can Tho",
-        "page_title": "Cần Thơ",
+        "subject": "Can Tho, which hosted Vietnam's first national Kun Khmer championship",
+        "editor": true,
         "check": {
           "v": 2,
-          "key": "https://commons.wikimedia.org/wiki/file:can-tho-tuonglamphotos.jpg|Cần Thơ",
+          "key": "https://commons.wikimedia.org/wiki/file:can-tho-tuonglamphotos.jpg|Can Tho, which hosted Vietnam's first national Kun Khmer championship",
           "verdict": "ok",
           "flags": [],
-          "shows": "Aerial view of Ninh Kieu wharf in Can Tho, Vietnam",
-          "reason": "The image accurately shows the city of Can Tho, featuring the recognizable Ninh Kieu area and riverfront.",
-          "by": "ai"
+          "shows": "",
+          "reason": "",
+          "by": "editor"
         }
       }
     ],
@@ -149,14 +122,15 @@
       {
         "level": "BLOCK",
         "area": "photos",
-        "msg": "Photo 1 (cover) captioned 'Võ Thị Ánh Xuân' looks WRONG (shows portrait of Vietnamese politician Võ Thị Ánh Xuân; asked for 'Võ Thị Thanh Tuyền' but the photo comes from the page 'Võ Thị Ánh Xuân'; The photo shows a politician in a formal non-sport setting rather than a combat). Replace or remove it in photos.yaml — see data/photo-review.md"
+        "msg": "The cover photo is already the cover of another recent story. Choose a different free photo in photos.yaml (a person in the story, another view of the venue), or use publish-anyway if none exists"
       },
       {
         "level": "WARN",
         "area": "sources",
         "msg": "No major or official outlet among the sources (e.g. BBC, Reuters, AP, ESPN, the Guardian, FIFA/UEFA/AFC, the club or federation)"
       }
-    ]
+    ],
+    "photos_override": "{\"mode\": \"replace\", \"photos\": [{\"caption\": \"A knee strike in a Kun Khmer bout, the Cambodian martial art now with its own national championship in Vietnam\", \"commons\": \"File:Kneestrike_kun_khmer.jpg\"}, {\"caption\": \"Can Tho, which hosted Vietnam's first national Kun Khmer championship\", \"commons\": \"File:Can-tho-tuonglamphotos.jpg\"}]}"
   },
   {
     "id": "2026-12-21-news-f17b2a",
