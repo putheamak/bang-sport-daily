@@ -4,20 +4,20 @@ Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
-## 📝 DRAFT · Record Six Asian Qualifiers Reach Round Two at Ally Pally, but Nebrida Falls One Set Short
+## ✅ live · Record Six Asian Qualifiers Reach Round Two at Ally Pally, but Nebrida Falls One Set Short
 `2026-12-23-news-feabfc` · 2026-12-23
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/1/17/Niels_Zonneveld_2026.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+<img src="../docs/photos/c/ce970ad79b21f7fc-640.jpg" width="240" align="left" hspace="10">
 
 **1. 🟢 OK** · cover<br>Caption: **Niels Zonneveld**<br>2026 · CC BY 4.0 · [source](https://commons.wikimedia.org/wiki/File:Niels_Zonneveld_2026.png)<br>AI sees: _darts player Niels Zonneveld at a press conference_
 <br clear="left">
 
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/APalace_1.jpg/1280px-APalace_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+<img src="../docs/photos/c/7106ad078d77ea79-640.jpg" width="240" align="left" hspace="10">
 
 **2. 🟢 OK**<br>Caption: **Alexandra Palace**<br>2021 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:APalace_1.jpg)<br>AI sees: _Aerial view of Alexandra Palace and surrounding park in London_
 <br clear="left">
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/4/4d/Luke_Woodhouse_WDC_2024.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+<img src="../docs/photos/c/23bb5bce0e02f0cc.jpg" width="240" align="left" hspace="10">
 
 **3. 🟢 OK**<br>Caption: **Luke Woodhouse**<br>2024 · CC BY 3.0 · [source](https://commons.wikimedia.org/wiki/File:Luke_Woodhouse_WDC_2024.png)<br>AI sees: _darts player Luke Woodhouse at a PDC World Darts Championship press conference_
 <br clear="left">
