@@ -1,22 +1,20 @@
-2026-12-23 06:35:07,897 INFO Importing editor's article: 2026-12-23-asian-darts-record-ally-pally.md
-2026-12-23 06:35:07,897 INFO Adapting to zh ...
-2026-12-23 06:35:08,922 INFO Gemini models available: 32 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
-2026-12-23 06:35:34,809 INFO Looking up photos for 2026-12-23-news-feabfc: ['Alexandra Palace', 'Paolo Nebrida', 'Niels Zonneveld', 'Luke Woodhouse', 'Ryuta Arihara', 'Man Lok Leung']
-2026-12-23 06:35:35,163 INFO Photo check APalace_1.jpg (Wikimedia Commons, 3985x2989): OK, licence 'CC BY-SA 4.0'
-2026-12-23 06:35:35,163 INFO Photo for 'Alexandra Palace': APalace_1.jpg (Jack Rose, CC BY-SA 4.0)
-2026-12-23 06:35:35,457 INFO Photo check Paolo_Nebrida_-_22.12.2024.png (Wikimedia Commons, 331x445): REFUSED, smaller than 400 px wide (licence 'CC BY 3.0' is fine)
-2026-12-23 06:35:35,457 WARNING No free-licence photo for 'Paolo Nebrida' (Paolo_Nebrida_-_22.12.2024.png)
-2026-12-23 06:35:35,757 INFO Photo check Niels_Zonneveld_2026.png (Wikimedia Commons, 769x1032): OK, licence 'CC BY 4.0'
-2026-12-23 06:35:35,757 INFO Photo for 'Niels Zonneveld': Niels_Zonneveld_2026.png (Oche180, CC BY 4.0)
-2026-12-23 06:35:36,034 INFO Photo check Luke_Woodhouse_WDC_2024.png (Wikimedia Commons, 489x727): OK, licence 'CC BY 3.0'
-2026-12-23 06:35:36,035 INFO Photo for 'Luke Woodhouse': Luke_Woodhouse_WDC_2024.png (DARTS NOW, CC BY 3.0)
-2026-12-23 06:35:36,092 INFO Cover photo of 2026-12-23-news-feabfc changed: another story already uses that picture
-2026-12-23 06:35:43,168 INFO Photo check 2026-12-23-news-feabfc #1 'Niels Zonneveld': OK
-2026-12-23 06:35:49,806 INFO Photo check 2026-12-23-news-feabfc #2 'Alexandra Palace': OK
-2026-12-23 06:35:56,790 INFO Photo check 2026-12-23-news-feabfc #3 'Luke Woodhouse': OK
-2026-12-23 06:35:56,967 INFO Exported 1 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-23
-2026-12-23 06:35:57,915 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
-2026-12-23 06:35:57,963 INFO Stories kept out of Google: 76
-2026-12-23 06:36:01,883 INFO Website built: 169 published stories, 511 pages
-2026-12-23 06:36:01,883 INFO Imported 1 editor's article(s): 2026-12-23-news-feabfc
-2026-12-23 06:36:01,886 INFO Gemini today (2026-12-22, Pacific): gemini-3.8-flash 8 ok / 1 failed (11,148 in / 6,373 out tokens) · estimated cost if billed: US$0.032
+2026-12-23 07:37:34,669 INFO Importing editor's article: 2026-12-23-song-yadong-merab-next.md
+2026-12-23 07:37:34,669 INFO Adapting to zh ...
+2026-12-23 07:37:35,387 INFO Gemini models available: 32 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
+2026-12-23 07:37:56,994 INFO Looking up photos for 2026-12-23-news-d5726c: ['Song Yadong', 'Merab Dvalishvili', 'Petr Yan', 'Umar Nurmagomedov', "Sean O'Malley"]
+2026-12-23 07:37:57,082 INFO Photo check Song_Yadong_at_UFC_Macau.jpg (Wikimedia Commons, 1179x1976): OK, licence 'CC BY 4.0'
+2026-12-23 07:37:57,082 INFO Photo for 'Song Yadong': Song_Yadong_at_UFC_Macau.jpg (Bandysputed, CC BY 4.0)
+2026-12-23 07:37:57,171 INFO Photo check Merab_Dvalishvili_at_UFC_316_(cropped).jpg (Wikimedia Commons, 622x893): OK, licence 'Public domain'
+2026-12-23 07:37:57,171 INFO Photo for 'Merab Dvalishvili': Merab_Dvalishvili_at_UFC_316_(cropped).jpg (Margo Martin, Public domain)
+2026-12-23 07:37:57,290 INFO Photo check Vladimir_Putin_at_award_ceremonies_(2026-04-22)_24(cropped).jpg (Wikimedia Commons, 991x1418): OK, licence 'CC BY 4.0'
+2026-12-23 07:37:57,290 INFO Photo for 'Petr Yan': Vladimir_Putin_at_award_ceremonies_(2026-04-22)_24(cropped).jpg (kremlin.ru, CC BY 4.0)
+2026-12-23 07:38:04,112 INFO Photo check 2026-12-23-news-d5726c #1 'Song Yadong': OK
+2026-12-23 07:38:09,897 INFO Photo check 2026-12-23-news-d5726c #2 'Merab Dvalishvili': OK
+2026-12-23 07:38:15,582 INFO Photo check 2026-12-23-news-d5726c #3 'Petr Yan': OK
+2026-12-23 07:38:15,770 INFO Exported 2 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-23
+2026-12-23 07:38:16,389 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
+2026-12-23 07:38:16,435 INFO Stories kept out of Google: 76
+2026-12-23 07:38:17,121 INFO IndexNow: 1 page(s) submitted (HTTP 200)
+2026-12-23 07:38:21,251 INFO Website built: 170 published stories, 513 pages
+2026-12-23 07:38:21,251 INFO Imported 1 editor's article(s): 2026-12-23-news-d5726c
+2026-12-23 07:38:21,254 INFO Gemini today (2026-12-22, Pacific): gemini-3.8-flash 12 ok / 1 failed (16,753 in / 9,433 out tokens) · estimated cost if billed: US$0.048
