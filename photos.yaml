@@ -641,3 +641,13 @@
       caption: "Can Tho, which hosted Vietnam's first national Kun Khmer championship"
     - commons: "File:Kneestrike_kun_khmer.jpg"
       caption: "A knee strike in a Kun Khmer bout, the Cambodian martial art now with its own national championship in Vietnam"
+
+# 23 Dec 2026: Song Yadong v Merab. The automatic Petr Yan photo was taken at a Kremlin award ceremony (no politics):
+# removed. Song (cover) and Merab only.
+2026-12-23-news-d5726c:
+  mode: replace
+  photos:
+    - commons: "File:Song_Yadong_at_UFC_Macau.jpg"
+      caption: "China's Song Yadong at UFC Macau, where he submitted Deiveson Figueiredo in May"
+    - commons: "File:Merab_Dvalishvili_at_UFC_316_(cropped).jpg"
+      caption: "Georgia's Merab Dvalishvili at UFC 316 in 2025, during his reign as bantamweight champion"
