@@ -92,18 +92,8 @@
         "width": 1200,
         "height": 2011,
         "year": 2026,
-        "subject": "Song Yadong",
-        "asked": "Song Yadong",
-        "page_title": "Song Yadong",
-        "check": {
-          "v": 2,
-          "key": "https://commons.wikimedia.org/wiki/file:song_yadong_at_ufc_macau.jpg|Song Yadong",
-          "verdict": "ok",
-          "flags": [],
-          "shows": "Song Yadong speaking at a UFC press conference",
-          "reason": "The image correctly shows UFC fighter Song Yadong at a press conference.",
-          "by": "ai"
-        }
+        "subject": "China's Song Yadong at a UFC event in Macau",
+        "editor": true
       },
       {
         "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Merab_Dvalishvili_at_UFC_316_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -115,41 +105,8 @@
         "width": 1200,
         "height": 1723,
         "year": 2025,
-        "subject": "Merab Dvalishvili",
-        "asked": "Merab Dvalishvili",
-        "page_title": "Merab Dvalishvili",
-        "check": {
-          "v": 2,
-          "key": "https://commons.wikimedia.org/wiki/file:merab_dvalishvili_at_ufc_316_(cropped).jpg|Merab Dvalishvili",
-          "verdict": "ok",
-          "flags": [],
-          "shows": "UFC fighter Merab Dvalishvili in the Octagon after a fight",
-          "reason": "The image clearly shows UFC bantamweight fighter Merab Dvalishvili wearing UFC gloves.",
-          "by": "ai"
-        }
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Vladimir_Putin_at_award_ceremonies_%282026-04-22%29_24%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "page": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_at_award_ceremonies_(2026-04-22)_24(cropped).jpg",
-        "artist": "kremlin.ru",
-        "license": "CC BY 4.0",
-        "license_url": "https://creativecommons.org/licenses/by/4.0",
-        "description": "Медалью ордена «За заслуги перед Отечеством» II степени награждён Пётр Ян – боец смешанных единоборств, действующий чемпион UFC (Абсолютного бойцовского чемпионата), мастер спорта России. Фото: Кристи",
-        "width": 1200,
-        "height": 1717,
-        "year": 2026,
-        "subject": "Petr Yan",
-        "asked": "Petr Yan",
-        "page_title": "Petr Yan",
-        "check": {
-          "v": 2,
-          "key": "https://commons.wikimedia.org/wiki/file:vladimir_putin_at_award_ceremonies_(2026-04-22)_24(cropped).jpg|Petr Yan",
-          "verdict": "ok",
-          "flags": [],
-          "shows": "Petr Yan in formal attire with Russian insignia and medal",
-          "reason": "The photo clearly shows Russian UFC fighter Petr Yan, matching the caption and his name embroidered on the suit.",
-          "by": "ai"
-        }
+        "subject": "Georgia's Merab Dvalishvili at UFC 316 in 2025, during his reign as bantamweight champion",
+        "editor": true
       }
     ],
     "standards": [
@@ -163,7 +120,8 @@
         "area": "sources",
         "msg": "No major or official outlet among the sources (e.g. BBC, Reuters, AP, ESPN, the Guardian, FIFA/UEFA/AFC, the club or federation)"
       }
-    ]
+    ],
+    "photos_override": "{\"mode\": \"replace\", \"photos\": [{\"caption\": \"China's Song Yadong at a UFC event in Macau\", \"commons\": \"File:Song_Yadong_at_UFC_Macau.jpg\"}, {\"caption\": \"Georgia's Merab Dvalishvili at UFC 316 in 2025, during his reign as bantamweight champion\", \"commons\": \"File:Merab_Dvalishvili_at_UFC_316_(cropped).jpg\"}]}"
   },
   {
     "id": "2026-12-23-news-feabfc",
