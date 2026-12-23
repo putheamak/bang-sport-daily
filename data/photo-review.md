@@ -1,4 +1,4 @@
-# Photo review — 2026-12-23
+# Photo review — 2026-12-24
 
 Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look at: 0**
 
@@ -110,21 +110,6 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 <img src="../docs/photos/c/06b67d2cf776c770-640.jpg" width="240" align="left" hspace="10">
 
 **3. 🟢 OK**<br>Caption: **Prajanchai P.K.Saenchaimuaythaigym**<br>Asked for: Prajanchai PK Saenchai → got page: Prajanchai P.K.Saenchaimuaythaigym<br>2012 · CC BY-SA 3.0 · [source](https://commons.wikimedia.org/wiki/File:Prajanchai_Por._Petnamtong_5.jpg)<br>AI sees: _Muay Thai fighter Prajanchai in the ring with floral garlands_
-<br clear="left">
-
----
-
-## ✅ live · Buakaw's Farewell to Japan and Lorn Panha's Title Bid Share K-1's Year-End Night in Yokohama
-`2026-12-20-news-c26e49` · 2026-12-20
-
-<img src="../docs/photos/c/f3aa4e650e1c0b68-640.jpg" width="240" align="left" hspace="10">
-
-**1. ⚪ not checked** · cover<br>Caption: **Thailand's Buakaw Banchamek, two-time K-1 World MAX champion, who fights in Japan for the last time on 29 December**<br>2015 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Picbuakaw.jpg)
-<br clear="left">
-
-<img src="../docs/photos/c/e8e1a50f5e3cf8a4-640.jpg" width="240" align="left" hspace="10">
-
-**2. ⚪ not checked**<br>Caption: **Cambodia's Lorn Panha, who faces Australia's Zack Pankhurst in the K-1 World MAX quarter-finals (photo from 2023)**<br>2023 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Lorn_Panh.jpg)
 <br clear="left">
 
 ---
