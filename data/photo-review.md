@@ -9,12 +9,17 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/a/af/Song_Yadong_at_UFC_Macau.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
 
-**1. ⚪ not checked** · cover<br>Caption: **China's Song Yadong at a UFC event in Macau**<br>2026 · CC BY 4.0 · [source](https://commons.wikimedia.org/wiki/File:Song_Yadong_at_UFC_Macau.jpg)
+**1. 🟢 OK** · cover<br>Caption: **Song Yadong**<br>2026 · CC BY 4.0 · [source](https://commons.wikimedia.org/wiki/File:Song_Yadong_at_UFC_Macau.jpg)<br>AI sees: _Song Yadong speaking at a UFC press conference_
 <br clear="left">
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/6/66/Merab_Dvalishvili_at_UFC_316_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
 
-**2. ⚪ not checked**<br>Caption: **Georgia's Merab Dvalishvili at UFC 316 in 2025, during his reign as bantamweight champion**<br>2025 · Public domain · [source](https://commons.wikimedia.org/wiki/File:Merab_Dvalishvili_at_UFC_316_(cropped).jpg)
+**2. 🟢 OK**<br>Caption: **Merab Dvalishvili**<br>2025 · Public domain · [source](https://commons.wikimedia.org/wiki/File:Merab_Dvalishvili_at_UFC_316_(cropped).jpg)<br>AI sees: _UFC fighter Merab Dvalishvili in the Octagon after a fight_
+<br clear="left">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/d0/Vladimir_Putin_at_award_ceremonies_%282026-04-22%29_24%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+
+**3. 🟢 OK**<br>Caption: **Petr Yan**<br>2026 · CC BY 4.0 · [source](https://commons.wikimedia.org/wiki/File:Vladimir_Putin_at_award_ceremonies_(2026-04-22)_24(cropped).jpg)<br>AI sees: _Petr Yan in formal attire with Russian insignia and medal_
 <br clear="left">
 
 ---
