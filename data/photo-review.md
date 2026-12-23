@@ -4,21 +4,6 @@ Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
-## 📝 DRAFT · Merab Says Song Yadong Is Next: A Win Could Put China's Top Bantamweight in Line for the Title
-`2026-12-23-news-d5726c` · 2026-12-23
-
-<img src="https://upload.wikimedia.org/wikipedia/commons/a/af/Song_Yadong_at_UFC_Macau.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
-
-**1. ⚪ not checked** · cover<br>Caption: **China's Song Yadong at a UFC event in Macau**<br>2026 · CC BY 4.0 · [source](https://commons.wikimedia.org/wiki/File:Song_Yadong_at_UFC_Macau.jpg)
-<br clear="left">
-
-<img src="https://upload.wikimedia.org/wikipedia/commons/6/66/Merab_Dvalishvili_at_UFC_316_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
-
-**2. ⚪ not checked**<br>Caption: **Georgia's Merab Dvalishvili at UFC 316 in 2025, during his reign as bantamweight champion**<br>2025 · Public domain · [source](https://commons.wikimedia.org/wiki/File:Merab_Dvalishvili_at_UFC_316_(cropped).jpg)
-<br clear="left">
-
----
-
 ## ✅ live · Record Six Asian Qualifiers Reach Round Two at Ally Pally, but Nebrida Falls One Set Short
 `2026-12-23-news-feabfc` · 2026-12-23
 
@@ -35,6 +20,21 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 <img src="../docs/photos/c/23bb5bce0e02f0cc.jpg" width="240" align="left" hspace="10">
 
 **3. 🟢 OK**<br>Caption: **Luke Woodhouse**<br>2024 · CC BY 3.0 · [source](https://commons.wikimedia.org/wiki/File:Luke_Woodhouse_WDC_2024.png)<br>AI sees: _darts player Luke Woodhouse at a PDC World Darts Championship press conference_
+<br clear="left">
+
+---
+
+## ✅ live · Merab Says Song Yadong Is Next: A Win Could Put China's Top Bantamweight in Line for the Title
+`2026-12-23-news-d5726c` · 2026-12-23
+
+<img src="../docs/photos/c/23696049be5fd238-640.jpg" width="240" align="left" hspace="10">
+
+**1. ⚪ not checked** · cover<br>Caption: **China's Song Yadong at a UFC event in Macau**<br>2026 · CC BY 4.0 · [source](https://commons.wikimedia.org/wiki/File:Song_Yadong_at_UFC_Macau.jpg)
+<br clear="left">
+
+<img src="../docs/photos/c/f43049620751c3de.jpg" width="240" align="left" hspace="10">
+
+**2. ⚪ not checked**<br>Caption: **Georgia's Merab Dvalishvili at UFC 316 in 2025, during his reign as bantamweight champion**<br>2025 · Public domain · [source](https://commons.wikimedia.org/wiki/File:Merab_Dvalishvili_at_UFC_316_(cropped).jpg)
 <br clear="left">
 
 ---

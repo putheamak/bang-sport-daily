@@ -5,7 +5,7 @@
     "date": "2026-12-23",
     "created": "2026-12-23T14:37:56+07:00",
     "type": "news",
-    "status": "draft",
+    "status": "published",
     "model": "editor",
     "sport": "combat",
     "tags": [
@@ -66,7 +66,16 @@
         "url": "https://en.wikipedia.org/wiki/Merab_Dvalishvili"
       }
     ],
-    "published_to": [],
+    "published_to": [
+      {
+        "channel": "telegram-en",
+        "at": "2026-12-23T20:02:13+07:00"
+      },
+      {
+        "channel": "telegram-zh",
+        "at": "2026-12-23T20:02:14+07:00"
+      }
+    ],
     "en": {
       "headline": "Merab Says Song Yadong Is Next: A Win Could Put China's Top Bantamweight in Line for the Title",
       "subheadline": "The former champion says the UFC told him he will face Song, possibly in China. The UFC has not confirmed the fight, but Song has wanted it since his Shanghai knockout.",
@@ -121,7 +130,8 @@
         "msg": "No major or official outlet among the sources (e.g. BBC, Reuters, AP, ESPN, the Guardian, FIFA/UEFA/AFC, the club or federation)"
       }
     ],
-    "photos_override": "{\"mode\": \"replace\", \"photos\": [{\"caption\": \"China's Song Yadong at a UFC event in Macau\", \"commons\": \"File:Song_Yadong_at_UFC_Macau.jpg\"}, {\"caption\": \"Georgia's Merab Dvalishvili at UFC 316 in 2025, during his reign as bantamweight champion\", \"commons\": \"File:Merab_Dvalishvili_at_UFC_316_(cropped).jpg\"}]}"
+    "photos_override": "{\"mode\": \"replace\", \"photos\": [{\"caption\": \"China's Song Yadong at a UFC event in Macau\", \"commons\": \"File:Song_Yadong_at_UFC_Macau.jpg\"}, {\"caption\": \"Georgia's Merab Dvalishvili at UFC 316 in 2025, during his reign as bantamweight champion\", \"commons\": \"File:Merab_Dvalishvili_at_UFC_316_(cropped).jpg\"}]}",
+    "published_at": "2026-12-23T20:02:14+07:00"
   },
   {
     "id": "2026-12-23-news-feabfc",
