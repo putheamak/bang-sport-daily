@@ -1,72 +1,17 @@
 {
-  "updated": "2026-12-23T13:43:07+00:00",
+  "updated": "2026-12-23T16:53:39+00:00",
   "stories": [
-    {
-      "key": "39dff22cf1",
-      "title": "NBA team coming to Las Vegas",
-      "summary": "NBA team coming to Las Vegas KVUE",
-      "lang": "en",
-      "sport": "basketball",
-      "outlets": 16,
-      "growth": 0,
-      "heat": 41.34,
-      "published": "2026-12-23T12:23:41+00:00",
-      "latest": "2026-12-23T12:23:41+00:00",
-      "refs": [
-        {
-          "source": "KVUE",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbW1GWWdqN3M2aWdYOVVMYjRkYkFZTGJIQ0F3ZXFyZHhGZjFEZXgyTGRvblRVQ2hSZTkyLWlUSUg1TXRPYlNKRTZCODNMdkdpQkJqdmlmYjU3d19vLVhvTm9wOE9IQkJUZWNrUEExYVpfNUsydVNIbkxIMC01UW9kdEdCTTBycy0yVEY5ZU5EdDNEWS1NUVl3azBRUXNrcmdubkJxR0lNR1AxLWMwTGdvZ1N4azdtVUJpeGVlcWtiWS01Q0RjNHc?oc=5",
-          "title": "NBA team coming to Las Vegas"
-        },
-        {
-          "source": "Sportcal",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONTVwNi1zRlJuWmt6X0sycG5Cb0g1VFZWMTRsZGdtVE4wQmF1MEtxQTZqU28zbngtVTRPR0RPOHd3RVBiVEljd1k2SjhnV3l1bGM2bDNUU2dmQUhhbkZSdVFIQ2FsanRManl2a3hlSjBoYkhsa2p4MVF6TmRhU1cyUmpJNGEtVHUxVmRsMnd2SzBZaThtX3h0cy1kS3BEWHA1R2c?oc=5",
-          "title": "NBA confirms sale of Las Vegas expansion franchise, to join in 2029-30"
-        },
-        {
-          "source": "KTNV Las Vegas",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNR2JqUHY5WWN4d2hnenJOeTgxOHlrb1p2a21rNkdzVGVzMFRhOEpseDFReV9wbGI0czM5VG9pbUx3VHhlbERTQnlSbmlTeTBFSWVYSEhOcGRIdFV0OVlDOFRrQW0tX0RJWTJjSDg4TjM4LU9JVU93WHBIOHFOSmhjNnhnMEVXQW90SFRwVVhjLU5jUkpuZGlHV3FRVnZ0Nk5NZVYtUHJGSU96UV82RGJlLQ?oc=5",
-          "title": "NBA awards Las Vegas expansion team to ownership group led by Nancy and Bill Laurie"
-        },
-        {
-          "source": "FOX5 Vegas",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPM3NUekx5Qk1NTlp4SzB0b09kSVdJNzdEYTVQaUNtb2lQY0JoVFNlZ2pBdW1mT2ZBbGM4VUlJZjk2MmUwZnhmODcwY1hXUlJNUkF5YXhuQU10ZWZ5TkhNY1FSbzVDZmhFTFhWbXM0dVAxcGpNVlpuOHdRVjJkalhLalF6WWtiOTJJZEJiWUw2N1RGSXV3b1RxZ0ZLelY?oc=5",
-          "title": "Former UNLV star reacts to NBA expansion team in Las Vegas"
-        },
-        {
-          "source": "KLAS 8 News Now",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUWhqeXU2anhka0p5bXk3M0o5bjgxOFVUZ1Q4Z1FkVzNaUVozVEJPa3pfMTlSd3J0TkxHcHBYd3ZEdjRoODNaamUxT29YQUJKOFZiLV80ZVlfLU5MMXdFU3R6WlYybWJEOE9JazkzY2RCMlpId0tGU2x5R0F5WTczTE5XNm05V1V1anA0UU40MnE2RGwzbDl5VTAxaml6aEhzT05lRWlzSUVaUXNJUFVsMmVMONIBuAFBVV95cUxNR2JvTTlMZG1ZcWNTSkZCVkE2NzdTTUdxSDBoSGV2dkg5cnRfN0tMYVhhYk5wSjFva29US2t2VVlXUUR4VjdGZ1pUeVEyZG82N1FDSDRZb0Qyd1N2bVhHMkxNNG1sUm95YVZGZFpNN2xWZGVnWDJQWnlONThuTmNKb0p6Z1VoTnlWU0t4cTJBamFpQUFTdW4ycXpVeGhNVjBRV0VPbmtXcHA3THRCeHE0b0VxczNWR3dP?oc=5",
-          "title": "Sports fans, experts ask what new Las Vegas NBA team will look like"
-        },
-        {
-          "source": "Yahoo Sports – NBA",
-          "link": "https://sports.yahoo.com/nba/articles/nba-officially-announces-las-vegas-024841916.html",
-          "title": "NBA officially announces Las Vegas expansion team"
-        },
-        {
-          "source": "Yahoo Sports",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOc2c3UlJ2dXpNNUVxY3VMUXBMbFRyamx2dk81MTh0YlpXR3dHOV9SWUdVNVdBd0JHNFU0c25GZmFwUlQyWWplRExQRXpHcTNiUjFlVkhNTXFMM0Fac3N3b1RCVGpxdWpNd3FVZ1BMX0RoaXpvaHhxYUlMVmJKWmxPMDdzS0J4UW9VSkQwcEVNRjI?oc=5",
-          "title": "NBA officially announces Las Vegas expansion team"
-        },
-        {
-          "source": "The Guardian",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWmIzS3JPMTRnSHoybDF6TDYyRUhYczd6eVRSMF9BY25jN0hjNnlCdXNhdzlUdlVZLV80aVZrVWhYNG1OWU1qVkktSEZfbGdyaFlqTzdVMTNLOVhacnlDa00yNU1XY0hDY3hfOUFydlZiY1JEMnRUT3FXZUVVUEl6V1I4QkpWeTYzWkIweGZMVVlQQjYxUXhVdlhWQlZ0V1VfY3YyTEVRZGpEczJ2?oc=5",
-          "title": "Las Vegas expansion team to join NBA for 2029-30 season after unanimous vote"
-        }
-      ],
-      "first_seen": "2026-12-23T13:43:07+00:00"
-    },
     {
       "key": "54381aab92",
       "title": "Conor McGregor teases UFC comeback with new training footage",
       "summary": "Conor McGregor teases UFC comeback with new training footage Yahoo Sports",
       "lang": "en",
       "sport": "combat",
-      "outlets": 11,
-      "growth": 0,
-      "heat": 26.83,
+      "outlets": 12,
+      "growth": 1,
+      "heat": 29.7,
       "published": "2026-12-23T12:28:15+00:00",
-      "latest": "2026-12-23T13:18:59+00:00",
+      "latest": "2026-12-23T14:14:18+00:00",
       "refs": [
         {
           "source": "Yahoo Sports",
@@ -94,77 +39,132 @@
           "title": "Conor McGregor shares new training footage as he prepares for comeback: ‘Relentless work’"
         },
         {
-          "source": "MMA Sucka",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRjFFY1NHN2FXNzBWOURjSFBQbW9NLU04T09pNGpFbHFyMTdDaTg3SHp1XzNocjgxdjhMXzkwX1hQbzJTWDkzM2Jadk9jMUpEaTNZV3E3MnhlV29lWkhlMnd0bWk0NHNHQVdRQXNGNmViMFBxLVBiOHpmdUM3Z3ZDT29vUVBlRHRPbEd6TUM2Y2NERHc0ejhreE5SVjBfd0dDbzI3ek9TMA?oc=5",
-          "title": "Matt Brown Explains Why Conor McGregor Could Very Well Fight in the UFC Again"
-        },
-        {
           "source": "Yahoo Sports – MMA",
-          "link": "https://sports.yahoo.com/mma/articles/ufc-legend-justin-gaethje-doesnt-150119694.html",
-          "title": "UFC legend: If Justin Gaethje doesn't retire, he should fight Conor McGregor"
+          "link": "https://sports.yahoo.com/mma/articles/chael-sonnen-conor-mcgregor-vs-140211575.html",
+          "title": "UFC analyst has intriguing Conor McGregor opponent that 'at least needs to be discussed'"
         },
         {
           "source": "MMA Junkie",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUlM4d0NlMEZTbDdUTkRDRlNPeVFtZk9CMVBBYXlBVUdadXRkX3F5NEEwR0ZlRjc0dU4zUHlkYm16bXJLWXJVdnoxd2NZMkZoRUlISzZRSndKS0JHV1hmUF93NGhJQW5jMmg1ZWpSc3FTMFVSTFBJdmUwQ3FNOWNJamNuOC1VNWRYSVB1bXhQNXhDQ0pVbkJnX3JMUmZIYXNmMWF2WndIX0gtOE1EaVRvdDdPem5zOXpqN01aT0lfaXIxdVdwS0JuNkF0RkdQc1dx?oc=5",
-          "title": "UFC legend: If Justin Gaethje doesn't retire, he should fight Conor McGregor"
+          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQR2pLMG9UczRHZDNCU1JCZkt2VTdFRXA0YjJ0RXJqYVppWXpsQVVwdlAxVjhSM3plc0VBWElQUnVIZHFBb1B2aUIxMmlvQVBPRjJDd2FCNGdJeHdHWHVNN29JX29McU1fMmM3VkUwOHNIU0tBcnAzWm5Rb2FlUk1zeFUteHVwMVdVcWpVNHR6RGxrNmtqbjRmQjZZd01ibGJkazJnOUFfLWNrTmhORTlCd3RuWDBIZkVTd0Fxbk00TjA5YnFxTmc3aEV2angyMUx0ekljSkktRHNlSVNkaHVPZGh0akVaU1pzZ0d0NHVnMWY4cHBIcDFsMg?oc=5",
+          "title": "Chael Sonnen: Conor McGregor vs. Mike Perry 'at least needs to be discussed'"
+        },
+        {
+          "source": "MMA Sucka",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRjFFY1NHN2FXNzBWOURjSFBQbW9NLU04T09pNGpFbHFyMTdDaTg3SHp1XzNocjgxdjhMXzkwX1hQbzJTWDkzM2Jadk9jMUpEaTNZV3E3MnhlV29lWkhlMnd0bWk0NHNHQVdRQXNGNmViMFBxLVBiOHpmdUM3Z3ZDT29vUVBlRHRPbEd6TUM2Y2NERHc0ejhreE5SVjBfd0dDbzI3ek9TMA?oc=5",
+          "title": "Matt Brown Explains Why Conor McGregor Could Very Well Fight in the UFC Again"
         }
       ],
       "first_seen": "2026-12-23T07:52:29+00:00"
     },
     {
-      "key": "51ee3ef024",
-      "title": "Jack Draper targets Grand Slam return through Australian Open 2027 qualifying after injury-hit year",
-      "summary": "Jack Draper targets Grand Slam return through Australian Open 2027 qualifying after injury-hit year Olympics",
+      "key": "6e70d1e929",
+      "title": "Geronimo Rulli Backed to Start Premier League Games for Manchester City by Enzo Maresca in Fresh Admission",
+      "summary": "Enzo Maresca has been full of praise for one of his lesser talked-about summer signings, and a vastly-experienced figure who has yet to make his Premier League bow in a Manchester City shirt.Enzo Mare...",
       "lang": "en",
-      "sport": "tennis",
-      "outlets": 11,
-      "growth": -1,
-      "heat": 25.59,
-      "published": "2026-12-22T14:28:00+00:00",
-      "latest": "2026-12-23T10:00:00+00:00",
+      "sport": "football",
+      "outlets": 12,
+      "growth": 0,
+      "heat": 28.11,
+      "published": "2026-12-23T16:00:00+00:00",
+      "latest": "2026-12-23T16:00:00+00:00",
       "refs": [
         {
-          "source": "Olympics",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMzNXTkJkYTlnMmxCRldTa08xUXQ3WWNHeG93RzlvbmFVaXJsMGh2Qll1X2RSS3Q3UDZjeS0tT1BuOGw2UXd3NmU4czRPQUlPbjVlUHo2RjB4em9jaTJCV0tWdFhHT0VWTXBJNjJIeTF1RW1ZLXNVYlo2NmEzdi1fcGFYRk1xQmNHNlQxNVpvenRhT3E1MklERU5ydUtfalU?oc=5",
-          "title": "Jack Draper targets Grand Slam return through Australian Open 2027 qualifying after injury-hit year"
-        },
-        {
-          "source": "Yahoo Sports – Tennis",
-          "link": "https://sports.yahoo.com/tennis/articles/jack-draper-headlines-australian-open-075036095.html",
-          "title": "Jack Draper headlines Australian Open qualifying field after injury nightmare"
-        },
-        {
-          "source": "Tennishead",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOckptcjhhbjEtbFlDQVA3QkppaEhGNzVSazR4Z0dHbnVOSHl3NTc3TnNVSDQ3Z0M5cUhFV2NyU01xaTFEUXhPbWc1MU1hUXRpSElvaVdzWl9GdnhLSmdMakRGQUM3TUk0X2FEaF90WXQ4cEh4OUFOX0JGQVBHbHlLbXBROENIOVNia1h4T29rMjFoSjdJUjlLVlduaTlWdmd4ZmktTWZ2R0JUOFFWc3BpalEtOTF2V1RkRy05S0ctQzlpTVVkM0Z0Tnp3?oc=5",
-          "title": "He was the Filipino player who took on Rod Laver at the Australian Open 46 years before Alex Eala was born"
+          "source": "Yahoo Sports – Soccer",
+          "link": "https://sports.yahoo.com/soccer/articles/geronimo-rulli-backed-start-premier-160000327.html",
+          "title": "Geronimo Rulli Backed to Start Premier League Games for Manchester City by Enzo Maresca in Fresh Admission"
         },
         {
           "source": "Yahoo Sports",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdzU4ODBxanlmVWFDbTNUWTM4OXBXZmtYY0lSTmZVem8wWXpaMHBFaWcxTXd5RUtPTXF4YnhlZS1DVXFiLXRHZHF6dFlhM3RmN1BDcDhoUmJxRUU2VHJQVWpLdERkZmdvbWpOQjBVdl9FOUJmNHdZams3YUl1aFY0S240dWU2dkdXSUdvVVhpdw?oc=5",
-          "title": "Australian Open 2027: 5 Burning Questions Ahead Of The First Grand Slam"
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUHU2aDZXQWREY2VLUUUxdmk1bk1EdmdkdFBfcmpmUEY0MnhMd0tzcXVmSXFscnFIZkZDUk1jVndIdFJmeGV5bTdCT3ktLTUxRnl2RUpYSDB6RzZoM0pSZ0VfNUdJMUhxTzR3RFZKY2I4eTJrTWw2NkJvS1ZhYWtzVDM1LU9DS2xfeWRfLUFMVTV4X0FRSVE?oc=5",
+          "title": "Geronimo Rulli Backed to Start Premier League Games for Manchester City by Enzo Maresca in Fresh Admission"
         },
         {
-          "source": "懂球帝",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE11eHdneVo4WlZ5NzE0ZmtzbE85VlF3Nm0tMVZyNVNTT3llUnAzSDBPdDJfZWpWc0RTdGJmUWdEbnUwMl8tMFVicW8wb1RqUUFFRUtMVlI1czcyVGJXVWNr?oc=5",
-          "title": "Casper Ruud (ATP) – Live Tennis Ranking, Grand Slam Results & Match Log"
+          "source": "Yahoo",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQekN4RDNZVHJFdVY1OHhxYkpFYnI2TEJkOEJ6Z0NRSmhsM08xcEpoekFKblBFWUVyQmtjRHJPWGh2WHVleFJUc0VQYUZfMjhhT2lnS1BaMkRYQzg5T0xTS2VKanNpQzdOVXlOVVJLbm56ajlpUTBrbnZKUUFKRjY5RXBUbmNtRGdJR1lMeFBPWQ?oc=5",
+          "title": "Predicted Starting XI: Newcastle United vs Manchester City (Premier League)"
         },
         {
-          "source": "Tennis365",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZU55a28wZk1IazFncTBtdjlSMGFuZE1KTVJIclF6OThyTko5UGo2bVV4Q1dxZENjdEhwNjNQV3RvOVVaZ0pYcTRqa2ZlMmtIUmNaWkJ2aXVGcE9BUktXQ2laUkc3Q1hIb3dYSks5NnZNR3R3Y0hkdEJUVzN5dnVDSFJOR1MyUThqa2ZySmJmbl9fMUtFVTBQYWdFQ3l4SXVCaEg2aG1sek8?oc=5",
-          "title": "Rafael Jodar warned when his ‘grace’ period will end as Spaniard urged to learn from Grand Slam finalist"
+          "source": "Goal.com",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQamN2LUdaVlVFam9ZR0FzOGloamhCVF91QVVjZ2h3VlNZRDFfcDJzam1qbDVTY21EQjZfQ3pGLUpvNndRU0g0YWhuajM3QlBUVjJOMlVuMEFRRkpGRUpvWldfempqZG16NVlFcC1ac0IyUUF3aUNGSUl3ZE0tZnNTcjZqVGs5MnJGMi0zRHMwdUlOMlA5aEVneUE1R2dRS0xWaExTc2hRc0stZE1pNXFnV1JiMVAtOHpEb1VGYl95cW56ODJoQUpnWkR2VExRZ3Q1YU1hZkt6X1RJcmZFa2c?oc=5",
+          "title": "Manchester City fans' fears grow: urgent letter to the Premier League before sanctions are decided"
         },
         {
-          "source": "Tennis World USA",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSFBZVE1XNFZrbUI3LVYtbkJNSkpMUDl5OHQ5TFN3YkU0aGdEelJjVzB5eWF1Rm1MMmxuczRhcWlaYlZ2S0toZE5MNUw4eVJqMWpac1R2d0swQmJaZnNLd3I2eU1rNVhESUhobjBlbk9rOFp2SmljXy1QXy1vcVpraFUtSW9GODc5U1dnRkw2U1Z2QkVjRUxIbkNPampLZFBNcFNOOW1ObTBMaGVvd1hRU3NyWllYY3o4WGFlNl9wa0VXd19DZTlXNHpITzhDbU9IVVNKVGw5Q0NPdw?oc=5",
-          "title": "Andy Roddick sees a possible Calendar Grand Slam scenario for Carlos Alcaraz"
+          "source": "The Independent – Sport",
+          "link": "https://www.independent.co.uk/sport/football/man-city-enzo-maresca-james-trafford-gianluigi-donnarumma-b3107576.html",
+          "title": "Enzo Maresca insists selling James Trafford was not a mistake amid Gianluigi Donnarumma struggles"
         },
         {
-          "source": "BBC Sport – Tennis",
-          "link": "https://www.bbc.co.uk/sport/tennis/articles/ckjwwd26806xo?at_medium=RSS&at_campaign=rss",
-          "title": "Draper enters qualifying for Australian Open"
+          "source": "New Castle News",
+          "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOdkgxVXRGMFV2elQyQ2thRzk2NzJkenYyQllORnRDYW4zODVMcTdmcmtsOTUwQ0daWk9qOXhMR1l3aE0xbHRDU0RHUk1SeVdOdWtNb2JiWXZtcUNqREVWOHVuQXVmQS1saUhEZ2dQd2NVU3VYUTY3c0kxSjVuNDF6c3NaYlBVVGo4LS1BdW9FOVhjYno3WHlIY0JQZml6RFBiSlk2RWFaSk9kM1NTd1M2S000Rjg0azJCVVE5S0tsdzZkVDJGY0oxcjBIa2M0X1B1azY5OXMwWHItZ2Ywd29aV3VRcVVFbURuWDh3M1liLUxOVDBnOWpEeHlQanNpUVZXR0FyNU1WR1NLbEpjYVhOdjRWOTdyZi1PX3lfT01MSXNhUlU?oc=5",
+          "title": "Haaland double and Donnarumma error in Man City win in Premier League. Liverpool beats Tottenham"
+        },
+        {
+          "source": "Anadolu Ajansı",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOR3oyTDdjY3VRZVhXZHRfX1lpclZzSUxkNk9DV1NXMHRZRG1Zbk1PMjMzR0F0TFhDTmhNRG96eTVUb05ucVZOUk1vQXhoRDJNNFpFMGlrS29Kd1ZUR0NGUjBvWXJxQmplaFlyZE5XR0dzc3ZSYzd5ZXdieFlxUU1kZ0VYdjlUOUc1bXpSUlRkSXMybE5hVVpJZE9lVFVmRVN1Y1hYTk5jbU5NSmtZYjlGWFJGSUVFUFU?oc=5",
+          "title": "Manchester United shares surge amid takeover rumors despite Premier League slump"
+        },
+        {
+          "source": "NBC Sports",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQTVMNUctVGVSdm9PMEJ3M0tGb1B3M3JZTVlQTW5xZXhCS2tJeXp6UlItNkw4ck5MM3QxbC1Ea0FJV2d2Q1NpdFFmeFdpSWJoOGxLbVRYdEVCNzhtZDZOZkZwdWloVjRrUVVWTkVzdjh3ZGNhR3JzRnR2Sm1fcGZIYUhhU2VyMHlFMjZmVUVnV2JJT2FMRF9Tbk4xS3FvbGEybG1LMkFnQWNNVVVOMUFpd1RmZkI1TFUtMEQ0OFNaU3NxaUJ4a05uRg?oc=5",
+          "title": "Could Manchester United be relegated? Premier League relegation scenarios, historical numbers"
         }
       ],
-      "first_seen": "2026-12-22T17:16:20+00:00"
+      "first_seen": "2026-12-23T16:53:39+00:00"
+    },
+    {
+      "key": "77f4fd0687",
+      "title": "Reigning Moto2 world champion Manuel González joins MotoGP with Trackhouse",
+      "summary": "Reigning Moto2 world champion Manuel González joins MotoGP with Trackhouse https://www.autohebdof1.com/",
+      "lang": "en",
+      "sport": "motorsport",
+      "outlets": 9,
+      "growth": 0,
+      "heat": 22.02,
+      "published": "2026-12-23T16:19:34+00:00",
+      "latest": "2026-12-23T16:19:34+00:00",
+      "refs": [
+        {
+          "source": "https://www.autohebdof1.com/",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYUY1UGNJemc2c2xaa2hYNms0U3JudlRsakpiaUNvdmtvV2tVb0JuWWdJLVVNdFhrZmdhaGotcE9nUDM4b0UzTXBaMVZKNC1ScFF2YzI1ZGZfQ0JlTXB4YTQ4SW85cVd4dGNNMm5RdzVOdl9WTXhMNWFrcUQ5SWtQaFFzcHRZaVVCUTFsLW5lYjlHVnFVdk04Sm15NVZwRWY0M0JjQ1VFWHFiMjZHaDZnQ0xaeFVxOUVEVk9n?oc=5",
+          "title": "Reigning Moto2 world champion Manuel González joins MotoGP with Trackhouse"
+        },
+        {
+          "source": "The Straits Times – Sport",
+          "link": "https://www.straitstimes.com/sport/moto2-champion-gonzalez-joins-motogp-outfit-trackhouse",
+          "title": "Moto2 champion Gonzalez joins MotoGP outfit Trackhouse"
+        },
+        {
+          "source": "Motorsport.com",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOV2lQR2hQTjN0a1JHVDZhcjJ4Y3prNFlSTXdTVDZKclEzZDRsN0tRbktPdFNYSEVuQzlfbzNGY2dNZmY1cC1pakt6di1yWjlYS3Rxai1uaTB0Qjg3cjNYMHNCREhxaVBpa1g2MExXRHpLck9CMktCd0hvWFRVa1QwdmtXYXFOSjF1ZUJsNF9GWHRYTjhKQ3NuN3JtMDlkQWZQMFhNbWxwNDNiLXFYTThEOEZKbWJ0RnVfQkV2VDlUM1Y?oc=5",
+          "title": "Trackhouse signs Moto2 champion Manu Gonzalez to complete 2027 MotoGP grid"
+        },
+        {
+          "source": "GPOne.com",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQd1l5TllmZEl5MG5MaC1mcU5fVkNFV3JhbktTQnQ5NGxHODVhSnZhNU5LM0ZValc0ZUNZTFdRR3J3R2xKZG51akFwTjhmQThxVEVlbk1xQ3ZqN1hmNlV5TVF1RGtielFvbnVieDQ2am5pTFZJZzRjWG9SM1RmMWpXa1FldjFkMjdrZXBlUk9GNzdlSndwQVdLM1d3a2hfTmVNcWVyQw?oc=5",
+          "title": "OFFICIAL: Gonzalez joins MotoGP with Trackhouse Aprilia"
+        },
+        {
+          "source": "SPEEDWEEK.com",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPU2JrcjFTMlVpMDIycE9tWDhtWlI3aGZBZllLQkNPclZ1dlJTa28wc1Z5U0g4NkZPTlYyM1lqbEpMUUZGaWZCQUc2QjVRdHJKYXdpcktmc1lqNjB3enZDdk9taTdRcGJXZG9pZGg5ZzR6dXBFSTRjUzc5ZHl0Q01ZTkNZbEhFNGItaEJPWWhSaUhHYk9wMkpFX0I4TXoxWWRzNkFoZFFQeEpzZzhmVXNXWGRfUElIUFFkWk1naXY5dEZmTGhQc01MRFMtR2xWY0FiNUVv?oc=5",
+          "title": "Trackhouse confirms: Moto2 champion Gonzalez to race for Aprilia in MotoGP in 2027!"
+        },
+        {
+          "source": "GPblog",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZ3pHUnZNaWFNVVdKWWVybE9EMUx1VmRsVFk5VGphSE5fbkItZTJUYzh2VGxGNDNKWUpKWTVuMktadVE5OE9wMm52S2dnc2x6ZGxkMkREZDNLWXFVMDBfelBHNkZnaTVDR2ROeS1iT0lhZnFTUWRsSFppWGtIdW1QSFlKTHlqRlZiU3c?oc=5",
+          "title": "Trackhouse confirm final piece of 2027 MotoGP rider line-up"
+        },
+        {
+          "source": "The Race",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbTFneXdNNy0wVGNRNGM0RS1BSWVVV2Uyc1d1LU1oSXl4RkNuMWg1dUdrS096Ymw2dEZDSjFGUkIwU2V0Vi0taTNiVUZVeVlDN255d05XM2ZOajhGZmV3NldVbDNmQnBPQ2ZuSWF4ZzVfbmlBWU56bkZpQ1A2Unl3ZTJiZEZVNms?oc=5",
+          "title": "Moto2 champion secures long-awaited MotoGP move"
+        },
+        {
+          "source": "motogp.com",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeUhFb0dVYndORGJHZTQ5bnFmTDJzSWswdWhDZ3RiSHpONExxRlBWWDZjbi05SjhhbjJ5ekpqeS1XUmlJU0NvbkRZaGNFUTFDNnUxQ1FwMy1SQXF6bmlCTkVKLXhpSm44WUVNME92b0k1N0lUZWVKNTFudGRSazNLc05JZ0pXYnpBWXRZUThseUxlc1VWVnU5ZERoeE1DbG9WMTNrOGRXOWJJTi1GVmt0ZWsyRl8?oc=5",
+          "title": "It's official! Trackhouse Racing confirms Manuel Gonzalez for 2027"
+        }
+      ],
+      "first_seen": "2026-12-23T16:53:39+00:00"
     },
     {
       "key": "bf7650d58c",
@@ -172,11 +172,11 @@
       "summary": "Поварницын — о последнем месте Степановой на Кубке Подмосковья: «Лыжи от биатлона сильно отличаются» Sport24.ru",
       "lang": "ru",
       "sport": null,
-      "outlets": 9,
-      "growth": 2,
-      "heat": 24.31,
+      "outlets": 8,
+      "growth": -1,
+      "heat": 18.8,
       "published": "2026-12-23T09:14:44+00:00",
-      "latest": "2026-12-23T12:31:39+00:00",
+      "latest": "2026-12-23T13:54:19+00:00",
       "refs": [
         {
           "source": "Sport24.ru",
@@ -189,9 +189,9 @@
           "title": "Поварницын — о Степановой на Кубке Подмосковья: «Лыжи от биатлона сильно отличаются, у нас многое нужно держать в голове»"
         },
         {
-          "source": "Newsroom24",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBWekxDcW5ORHVZeGk4dnZZUEF5TEpjZWRuLU5EbDZ3ZGRjUl84TjBucjAxdkRac19IMlMtN3h1Y1lqdWthNWtpM2Y4alVTanVIVG1sUV9kQnVmdWFqV1ZRQUpFSGNBWHVq?oc=5",
-          "title": "Степанова с Сурневым заняла последнее место в эстафете Кубка Подмосковья"
+          "source": "Sport5.by",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMGg0QVlWNW9TcExwZURoNTA2d3JCTXJMT01XWTdBcVpYRmtnTUYwU2NNWnJkVENpcXRiM1FEYVhXVFRHZ3Z2bHVZWlFCR1R6ci1vNlhabTZ1R3BmdzNtMjdNVXVZMjJDMVlZMF9teGwydE1mSWZOckI3YmJlRzJQVjFVMUtJcGxtQmR1SzNjRDg0alhoMXpkYnBhVUh0bWdjQ2VqbnlSQVlnN3BfT2hsdU5IYXJfT3FrV1JR?oc=5",
+          "title": "\"В биатлоне гораздо больше переменных\": Поварницын высказался об участии Степановой в Кубке МЛКБ"
         },
         {
           "source": "Sport.ru",
@@ -199,9 +199,9 @@
           "title": "Поварницын оценил участие Степановой в биатлонной гонке"
         },
         {
-          "source": "Sport5.by",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeVhtRkl1QS1CRWd1emRtclFpbTZSTU1aNHRxVTEtRm9SLUZvdXRGM3ZHSzJPSnpKSXZINHoxLXgwemZYQ2xKbkkzSjZCNGJLUmJ5a1B4bFhzWWZhOENRTmp2MktoU0ZUSmhlVVpyMnBLdGtBLVYwVUZ2aUMwLXVHY2hFcVZla0tBWHo3UmtuWG9sSzQxM19aeWdFRWVHOERlTm5zX29pbGs4dDFOckZvaw?oc=5",
-          "title": "Антон и Динара Смольские одержали победу в Кубке Подмосковья МЛКБ-2026, Сола и Лобастов вторые"
+          "source": "Советский спорт",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeUhwTHhsY0YwVnU3ekszcVdpUDZVcmVTZm9waVFOLTJmOFBWMDVNVlBRMzY4YXZvYjVyTWtHZGlfZXJjcUpjSEtuM3B3bTh2ZklFUnRUUDdWcFRDWHA0bHdnbmhEdEJNM0FhU2tSZnl3ajItUFNBVUxUal9md1ZYVDdXbjUyazhlcVljX3ZkVDZzY0lfZldzZGFoaUJ1M2oxdVJidkhNa1gyZWJPQ2JzVQ?oc=5",
+          "title": "Кубок Подмосковья МЛКБ – 2026: итоги соревнований, участие Вероники Степановой, Степанова биатлонистка, победа Беларуси"
         },
         {
           "source": "Спорт-Экспресс",
@@ -209,342 +209,70 @@
           "title": "Динара и Антон Смольские выиграли сингл-микст на Кубке Подмосковья МЛКБ"
         },
         {
-          "source": "Советский спорт",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeUhwTHhsY0YwVnU3ekszcVdpUDZVcmVTZm9waVFOLTJmOFBWMDVNVlBRMzY4YXZvYjVyTWtHZGlfZXJjcUpjSEtuM3B3bTh2ZklFUnRUUDdWcFRDWHA0bHdnbmhEdEJNM0FhU2tSZnl3ajItUFNBVUxUal9md1ZYVDdXbjUyazhlcVljX3ZkVDZzY0lfZldzZGFoaUJ1M2oxdVJidkhNa1gyZWJPQ2JzVQ?oc=5",
-          "title": "Кубок Подмосковья МЛКБ – 2026: итоги соревнований, участие Вероники Степановой, Степанова биатлонистка, победа Беларуси"
-        },
-        {
           "source": "Sportbox",
           "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNV1dTOVNFNDA2MWloUVRybVhPV2czb2tKZFN4WkdrbDRIR3NNOTZKMFUwZElDNDBqeV80R3JWdjZZYzlXY1pjUExIM0FCa244TUxHT0VGYmVNTXhidWFVU3FyUEJMOV9RR3Vhdy1Sb3VCSU9YUWc1VHppRnlOMGRwQUFMR0hVQW5wRDBMYUZyaDlUV2ZUR21CcEk4RTZCak83VDczOHNOOE9keVNfb3MzcTcyWTlZZ2ozaHVQeG5ma3dGZjExUWxlYTIzdHFKQzVnZ2N0aTZrM3lZYjRCLU95NzJsM3FkYlZFMVZkMG9NNTV3UzhHOENTZG9HbE8zbFVXQXRWaEstNjZFMl80ZDR6eWF1am9ZZw?oc=5",
           "title": "Антон и Динара Смольские победили в смешанной эстафете на «Кубке Подмосковья МЛКБ», лыжница Степанова дебютировала в биатлоне"
+        },
+        {
+          "source": "Olympteka.ru",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFByVTJNdU9CNE91YTA4dFEybFF3NzcteFFnYmhiRlVEajV4bDAtcFRCTHJjR0ZpUllneGtrN3ZjczZ0NU1KdEN0WjFINFBfY0N3OVFVa1F5YUR4dF92cnZBWA?oc=5",
+          "title": "Белорусы Смольские выиграла 2 млн рублей на Кубке МЛКБ-2026 в Головино, команда Степановой — последняя"
         }
       ],
       "first_seen": "2026-12-23T09:43:20+00:00"
     },
     {
-      "key": "2611e1f400",
-      "title": "Мирра Андреева выиграла больше всех сетов с «баранкой» на турнирах WTA в сезоне-2026",
-      "summary": "Чемпионка «Ролан Гаррос» — 2026, вторая ракетка мира российская теннисистка Мирра Андреева стала лидером по количеству выигранных сетов со счётом 6:0 на турнирах WTA в сезоне-2026.",
-      "lang": "ru",
-      "sport": "tennis",
-      "outlets": 7,
-      "growth": 0,
-      "heat": 17.53,
-      "published": "2026-12-23T06:58:03+00:00",
-      "latest": "2026-12-23T12:08:20+00:00",
-      "refs": [
-        {
-          "source": "Чемпионат – Теннис",
-          "link": "https://www.championat.com/tennis/news-6751386-mirra-andreeva-vyigrala-bolshe-vseh-setov-s-barankoj-na-turnirah-wta-v-sezone-2026.html",
-          "title": "Мирра Андреева выиграла больше всех сетов с «баранкой» на турнирах WTA в сезоне-2026"
-        },
-        {
-          "source": "https://www.championat.ru/",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOend4em56NjJFdUpnZExYbFQwZzgxQS14VWUzTDBwRm1qRGdkSXZoNFVEdjRBTHFNX1d3TmtqeGUzdTRKbUMybnEyTnNxdlZwTUtKenZPQ0VJalI4dFpUM21sbmNpX2RMbkVpZnMzQTZwWlNOZUgyWEMtV0RQZHFkaE1GRWdZQW1CRHhOSEctNXg0SlZXVWFLQmdINEdkZ0JqTlU4Ym5YTmpsbDZ6aVRxZVV5ZDNGYjlnMGZzTDNqSDFTLTVTTUhDMGtEXzlxdw?oc=5",
-          "title": "Мирра Андреева выиграла больше всех сетов с «баранкой» на турнирах WTA в сезоне-2026"
-        },
-        {
-          "source": "Sportarena.kz",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaE16ZG5YbVZnal9RblVIZFJuaERMMWkzNVh2RFRBQ2JvdlFLNlJiaUl0ZTRETGFTeVBTWm13QUNSalVMbmMwUGdaMnhRYlRfU0ZQLTNhX2VKdHNDeXFkaklkdjdSWmpzTHhmMkxHdWpyemVETmN5bmd5SG5XTDNVRDdkTlU3RklfUmJZdF9QM3F3WkFkUFdjb1ZsdHllSElWeTBlTV96c3RGSnNh?oc=5",
-          "title": "Мирра Андреева стала лучшей теннисисткой по \"баранкам\" в 2026 году"
-        },
-        {
-          "source": "Sport24.ru",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdDg2M203WWN6b2lWM0pRQVN0WVZDY1A5U1U4dTJCQ2lXZmJ4YjBnRTBUSjA1YlRuVlY5cmZWWVU4NHZfSkZHYjFvbUpSaGhSUkpUUjVKdTZaSnRnUkwwcm1jWkMta2pXcG9rLTMwaUNfZTU4M0RQOHFhQnNZNE9QLUxiUG9pNllXV0FmU0lKU2J0bFliOW9IZThjNG9JeUFSQUlpSWcwemRiRHoxaFJrR1VrdkVlWGswbEotNnNjenVTdUXSAcgBQVVfeXFMTzhzTlZvalVNVlUyTlN3bTBEUDVya3JMbkI1OGtyd0QyekYzOFdyRV9PNW0zTUtBRV9sODFBQ09aZ3B3RkI0cVMwekp3ZGtzUFlSZk9Ecjhpci1CcHVKUjJDNm84U2RhV3MwdmxGanBaWTJNbFA3ODkwZDVzOWZzMjNwWFFTbVF2VDhCYlRMc0pYcjVidmt5ZDBVZU9oNGg0T2R2eHBJN1VXQ0RKalpHTVZEY05CcndKWFNxRE4tTkJGclV2TGNLNGE?oc=5",
-          "title": "Мирра Андреева стала лидером сезона WTA по количеству сетов, выигранных со счетом 6:0"
-        },
-        {
-          "source": "Советский спорт",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOTRtVHlWT1F4QzE4SDc0MUk5ZzVaVjAyTnR4LTFsTUx0MGJhZU1SRHZ5cUltRDBqQ2lTZkNWX3lKNUpJYkVobHhvb1dVNXAxY1pNWUxseUhud2RyQTViS1gtQWFpektuR29IS3lMcHduU2FxS0VNVTZNbElPQWVXNXBHRENqdllMV2g3R0lfQmRQQ0J6b2hYZEM5elpoU2VlLUlYU0NPMGFreEdNYUhr?oc=5",
-          "title": "Мирра Андреева признана спортсменкой 2026 года по версии «Советского спорта»"
-        },
-        {
-          "source": "GoTennis.ru",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPenNhQ0tNYmZkenk1WGlRUmpYZkpMOG15SlhSYkpLR0o1TUhBbDUwWG9qN3IyOG5DUVdrRlFTUnR2cGhOb1QzU2VjQUpMangzLWRhRm8xc2w4UTVockdPTEh5MWszaWVnRGlCb1hSV1MxRFByNF84TDBVY1BMVFh5czhmbzhvWDBwSXdSQ2VYbl9Va2U3bG55N1MzbGZlcHF0bF9hSDZGWjdtRUlvZTJOVWtVcFFGZw?oc=5",
-          "title": "Мирра Андреева прилетела в Южную Корею для участия в выставочном турнире"
-        },
-        {
-          "source": "Sport5.by",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQ0w4MkxqR3U0U0VIQU42RUNGa2VqWno3RjFZZ240VjVkM0VpeHF4X1FaNy15RHVVeWZYaUU2anJTRWV4aDR3MlVvX3ZnWl9abkpwUnRmQllBV0ZtaFRqLUtxaVBfMG5kQUlzay04Nkc1a2ZsY1lvcjMzcnJ5XzN1dEVMbk85emFyLXo2WDh0YzNGLUpaQjBDYWRPQWRJNFpj?oc=5",
-          "title": "Мирра Андреева установила уникальное достижение по итогам сезона-2026"
-        }
-      ],
-      "first_seen": "2026-12-23T07:52:29+00:00"
-    }
-  ],
-  "known": {
-    "2ffda8ee42": {
-      "key": "2ffda8ee42",
-      "title": "Bucks' Trent declines comment on team's NBA penalties, says focus is 'moving forward' with career",
-      "summary": "Bucks' Trent declines comment on team's NBA penalties, says focus is 'moving forward' with career News-Press NOW",
-      "lang": "en",
-      "sport": "basketball",
-      "outlets": 15,
-      "growth": 0,
-      "heat": 34.54,
-      "published": "2026-12-21T05:25:15+00:00",
-      "latest": "2026-12-21T05:25:15+00:00",
-      "refs": [
-        {
-          "source": "News-Press NOW",
-          "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQanA5U21QUWtrdlNENDRDX2s5NmJyOU5GU1B5dU9aaGJLSERFbUhsak45Zkx6NFBpamZVUmZockM3U01pUVdJTUt0bWhwVGxpamlUSWdPVWgxeVVTS1RPLXQ2emo2VXpaSDh4eUtMcW81NmM1QUxSclE1Ul9rWm9yckpiZTFiRkRzYUd5b3JxQ2Y3RFV2dmtKVTNraUJJTVBBVHFhZ3Q5R2Q1dTR3UjlTMWZqVXczZ1lCVmxCVlY4ZXJQUE11UHhZQTNzVWtfd0ozdmZadWpxd201TWdxR1FzS3pEVExMdUE1UE1iQVhWaHVkVUNMb0IzTERLUjViLVVXY0lLWlJwVEFmT0hlM2FBd3lqTFA2dw?oc=5",
-          "title": "Bucks' Trent declines comment on team's NBA penalties, says focus is 'moving forward' with career"
-        },
-        {
-          "source": "KTVN",
-          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNMXM4Vjc5d1hVRFlpMG10U2YyNmU0SlBUcXVrWHM2eWY0YWJDaVdTcTdnZ0R5MGxja0xkZUxIZVZkSGJFZDBoMmZwSWNKdFJneUVkRWMtdFlmS0xXOThwSUxPOTNPeEc4OEI5RFRhMnhWUDdTR1ZqQ0JLREtZYXBJYzJpY214Yy1FVVREMUQyWmtVZHhnZEF1RjlSOGMwdnVTbnFiTGRPRHQyZTRMSUVnZFRSblhMajg1ZjhtaVVTbVpHX24wY0lHUFRkSkhfU0s1dHNvbHJ5WDItT2pfNjVCcVB4dE1nMF9CaWhtRHdsbDBIVnJfV3RFM0dWc1ZHaTNU?oc=5",
-          "title": "Bucks' Trent declines comment on team's NBA penalties, says focus is 'moving forward' with career"
-        },
-        {
-          "source": "The Killeen Daily Herald",
-          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOZnhYSVh6cG1Pd2hmbjc0bHM1QjNCbWhadU5WaUhwZmRZZzNDai1aRzkzVWQ1TVo1bkREd1RvaFhiSWVOeW9ZOVZXUjFZVGJ5V2VCVUFyUnk3VUtqeWVKdG83VFhUdVhzS2Y4WUFoSXJaY3NxNmM0aU9lSndRNzV0UjB1SEcxYTNFb2JVbFNobUpROWZXWWhfUVllVE04YlRQbTdIelpxSHRveVNJSnJrVXBVSWV4em9FeHA0cHhjV3h6Wnl6WW9HZWkyaFBOVkZVc2ViemQwQUtYbWQzZjJ5bmZEVFJxcGF3cmpMVWVLVHFhazNTbVBHYUhuTXE4U0k5QXRR?oc=5",
-          "title": "Bucks' Trent declines comment on team's NBA penalties, says focus is 'moving forward' with career"
-        },
-        {
-          "source": "BasketNews.com",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSFp2aGlic1pYTm9pUm1aQUxOTWpGTWIwY2t0QzV3Zkg4a1Exc0tIZUdWaWp4czUzeTJSSE9PVjJUMUZrQjJRUFpyQXZuV09wOGYwQW9IREFCTzItb2pMY2JHN1AwMVhXTU9IbG5EcFUzMEc4b2t6TjhUZ3VORjRXTGZYYWtWSUpkRFNZV0ZrSFBwaWVRVWVaREY5cWFCcE5nUi13MjVrenQ?oc=5",
-          "title": "Gary Trent Jr. breaks silence after brutal NBA punishment vs. Bucks"
-        },
-        {
-          "source": "Milwaukee Journal Sentinel",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPM3Yyc3NxYXBFczNQVlFuM19jaTlhQVFqT1pKWF9OMEsteGxURHVKUlRJVFNySE5jTEt3X2MwN2FMS0ZYQTN3QXhwUk92RFU5X0h0VmlBVW5wcTc5eG1lWFplaTRESHhQWWdxOU5oT2dWR1c3OWhFREZhcmVWNC1mZFhDZmZkVkxZWmk5QXYwV2FpYk5CdUFyNzZKNjdTUHpBREhfVUI3YnU0cWRtWnRUWTlBV2RVZHlNVENQR3JadWh5bjJoNVRINkFYZ1g4dw?oc=5",
-          "title": "Gary Trent Jr. addresses NBA punishment, future with Bucks"
-        },
-        {
-          "source": "Yahoo Sports – NBA",
-          "link": "https://sports.yahoo.com/nba/article/nbpa-president-fred-vanvleet-backs-gary-trent-jr-after-bucks-cap-circumvention-punishment-its-just-a-slippery-slope-050237189.html",
-          "title": "NBPA president Fred VanVleet backs Gary Trent Jr. after Bucks cap circumvention punishment: 'It's just a slippery slope'"
-        },
-        {
-          "source": "Yahoo Sports",
-          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNNmZMNjdXNjVnbnVWem5qMlN5cUtublVvS1FvdUI2dDlzWWx5cDB2WUR2ZGEzSEg0TFJ2d0FyRFd0OFNuSkFlRlp0QkFFXzUtcmpDdkFGU3NiZG5mMFlldjhvZW9uM1VHZ3ZPV3NYdHZpTkc3VzNJWFVLckluVXZMUWpHaHVtTmplVXVCQ0c2czFjeFFqdjkzQXpxUk1sU0g1ODNSZGQ3ZTI2ZTJxYXdGRE9qeF9PQm10clc4QmdPTVhQbmk0RWhxRnJtTldZbXkzZnNyZ051NEdCVU1MQ1pFUm90X2NNWDJadFlNdjdWMlU1UTVWbTFxSEZ4Zw?oc=5",
-          "title": "NBPA president Fred VanVleet backs Gary Trent Jr. after Bucks cap circumvention punishment: 'It's just a slippery slope'"
-        },
-        {
-          "source": "BBC Sport",
-          "link": "https://www.bbc.co.uk/sport/basketball/articles/c6kgg2meyx8do?at_medium=RSS&at_campaign=rss",
-          "title": "Bucks fined $15m for Trent Jr salary cap breach"
-        }
-      ],
-      "first_seen": "2026-12-21T05:43:11+00:00"
-    },
-    "6c1f24f4f4": {
-      "key": "6c1f24f4f4",
-      "title": "（体育）乒乓球——全锦赛男团：浙江Xupermen男一队夺冠",
-      "summary": "（体育）乒乓球——全锦赛男团：浙江Xupermen男一队夺冠 搜狐网",
+      "key": "307822c404",
+      "title": "乒乓球——全锦赛男单：温瑞博夺冠",
+      "summary": "乒乓球——全锦赛男单：温瑞博夺冠 新华网",
       "lang": "zh",
       "sport": "olympic",
-      "outlets": 9,
+      "outlets": 7,
       "growth": 0,
-      "heat": 20.98,
-      "published": "2026-12-20T14:16:43+00:00",
-      "latest": "2026-12-21T02:35:08+00:00",
+      "heat": 17.33,
+      "published": "2026-12-23T14:11:52+00:00",
+      "latest": "2026-12-23T14:11:52+00:00",
       "refs": [
         {
-          "source": "搜狐网",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYTZFaWJramdTb3V0QTNvdEUwczVBbWl1OHRmeXNNcDFoQTNfS2NndHAweGcyTTMtYzdyc3ZLdTM4UEFIcXpOT2ZnVzVmSW1PWHVoWGlLbEVrS2ZWdzlUaU5QY2c1VFhUbngza2JXSzhMU2RtbjBLSUhtV0hfT1Nzak1TZ0p6djVl?oc=5",
-          "title": "（体育）乒乓球——全锦赛男团：浙江Xupermen男一队夺冠"
-        },
-        {
-          "source": "凤凰网",
-          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE10MTE4YVJVNHRoV1I3QUJvb0otZUY0ZklhUFRvaEZIMENzWElCeG0wekd4aGNjczNXTWZ5TWEzS2JocjhrVEFfOXR2MzM?oc=5",
-          "title": "乒乓球——全锦赛男团：浙江Xupermen男一队夺冠"
-        },
-        {
-          "source": "新浪网",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOTZQdE5uS0RFLW5hbS1VVjRyWWRPV3RYNjlvdzdkUXBhZHNQWEp2R3M3bTlLcE5TNmZxUnJCMk1vWXRPanRZbWVkLVBOVGFqMENoRUtERjVHaU5RRDR0eEVTM1VoZ3RqNEQwaEluc1gxdlhvSTlsMWt2a29uN2hfZzBB?oc=5",
-          "title": "乒乓球全锦赛决出女子团体冠军，江苏女一队击败甘肃队夺冠"
-        },
-        {
-          "source": "ThePaper.cn",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96QldnMTlrV0tKa0VnTVVjUVBIQWEtNkNfZWE0eVkyTnllT2I3V2FIdTdsclRKV2F5UDQxQ0RxRWw5Z0tsc0g3Y3RIOFNYN1N5THBHSWxMRDA1bzM2U3dqSw?oc=5",
-          "title": "乒乓球全锦赛决出女子团体冠军，江苏女一队击败甘肃队夺冠"
-        },
-        {
-          "source": "中国新闻网",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE15NldvR0t5cmU2Q0U4LXo3ajRhQTNGTU5oYWxMMFlXazlSalRoWnhhWUNwdnhpbkJycTg1LVpxOGVUVWxMeG0xMkNZX3NZcHI4UkswM0JMSmQzVWlsUHBwQUJJTTM0bHJETlVMOHQxVWo?oc=5",
-          "title": "浙江队获得2026年全国乒乓球锦标赛男子团体冠军"
-        },
-        {
           "source": "新华网",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSzJmNE5BMDIwMVBDZlAxQnkyOHNHTVYyR08zUUkzWWpITl9tbFg0REZmMzY3YVVCU0tSeENNUnlVVkcwN29QSExvb0NZbkxNaWtvWmYtbzZZVS1FS05xMmM1VkJEZDJ3VzQ1blNHaFo3WE9QcU9YZmpWdGlESERJZg?oc=5",
-          "title": "乒乓球全锦赛：浙江队、江苏队分获男、女团冠军"
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9ITG9ROWdKRVhHMjVmY1NxN1V4OWRHV2szZXItOVlUanNwMGVhYmU5VERHcXpQYUJ2dkFkbkswbmlsYkphdEFRQnA3OWR6U3NYbGlMSHA5dG9XVzMzQW5vWWxRYUZEQmJBcTNObHIxRGRFSVFCRUZJRmNR?oc=5",
+          "title": "乒乓球——全锦赛男单：温瑞博夺冠"
+        },
+        {
+          "source": "搜狐网",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOTJGTHlyWk5BZGpaNXR6R2cwR21rTElHak80RGVwaUQ3NHlQTnBlcHhMRkVvaXhOTENRYjZ2YVZhQnF2eUVLdnRSY20yT1FNb1V2Tl9lazFodUFPM2NEN1FxMWhtVFljU0tWYXRzODVqbHFIdHVKaksxekR4VDZsdmt6dGVwb2tQ?oc=5",
+          "title": "（体育）乒乓球——全锦赛男单：温瑞博夺冠"
         },
         {
           "source": "CCTV节目官网",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8yS0VNSVRiTS1Ib1lrMl9idWJyRTFlMmFSWFczN3k2RngybnNQamFidHF1SU85TktNcmZkczAtTVRmYU1CX080c19HeG5vdlloa3R3Sl9WZmY4SVMwWDNVQmhjTzNiTGwwS09yUXhxREtuQVFSWlE?oc=5",
-          "title": "[乒乓球]江苏李宁一队实现全锦赛女团三连冠"
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9nQi1razRPQ1laWmtaaTh3Q0FOSTVXeVdpMmZMOGFTanRtdTg5WmxGSzNzQkpYX0x2aklvanZwQ2Z1QVFYWVd4UHJadXcyeS1rWDdsMWRjemFEYVBnWVRzcnM4MGtwcURCZHUtTUdMTzNsajVvV2c?oc=5",
+          "title": "[乒乓球]温瑞博获得全国乒乓球锦标赛男单冠军"
         },
         {
-          "source": "东南网",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB5MERDUkJHZEhjZ0J0SFIxWXhIRFBpQW1nNE41NFFHb2Q4SERrQzdFS0t1MlVvXzFDd2NhQ0FEaU5SSmxZbGV6WWFHVEN0cjE4WVdTa1FTbVhrTUdqSW9FTVZncTZLX2otODkycw?oc=5",
-          "title": "创历史！浙江Xuperman男一队夺得2026年全国乒乓球锦标赛（团体和单打）男团冠军"
+          "source": "正观新闻",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9UNTYwRm4yd3d5UGFmM0Y3dmQzU3gtU2hBV1laYVpIRVBJeVRMTnNpWWg5ZHF2bkVyRktTRmRjdUVpMjFLbzZmTkRLWXgtdF9UR3o3N2hRSXA?oc=5",
+          "title": "问鼎全锦赛！河南小将温瑞博斩获乒乓球男单冠军"
+        },
+        {
+          "source": "新浪网",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0zUDAxcWtuZFlCM0VTTHQxaV9ORVRsWVVIR0R2YThXakpiOXdLMmVDRzRSWjI3M1hqUllXdUhPQzNHdEFNWnRfanAtNnNoeGFPSW45V1NzQ1g4Mm1ITXVqYUp1SmJVbUkxV2tyTy12anhOelE?oc=5",
+          "title": "向鹏4比1马特 晋级全国乒乓球锦标赛男单四强"
+        },
+        {
+          "source": "广州日报新花城",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTXNUV0RyZExGeG4tYXliYU5naWpNTmZieTEtaU1nM1diRjh6S0xQLXVFcERsUU5Db1d4UlppUjRob2dRUVluVTFDYWFPaFVGUkJTSWQtQ0dMcklpS29wcFVmLUF2LWZyZ2Y2QVBsQWJWZmhUOUQwNEd5T081c2pna2ZiOENoNVgybkE?oc=5",
+          "title": "【乒乓球】全国锦标赛男单半决赛 林高远顺利晋级今晚争冠"
+        },
+        {
+          "source": "手机虎扑网",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB1UGtod2hTQkNWVzd5MUpfWXJhWXZrN3JrU1NiVllJQTFDWWVTNGx2c1U0VXd3NmMtQll0UEdlZm1jZDJGOE9N?oc=5",
+          "title": "[流言板]温瑞博4-0战胜林高远，首夺乒乓球全锦赛男单冠军"
         }
       ],
-      "first_seen": "2026-12-21T05:43:11+00:00"
-    },
-    "6bc3e43f41": {
-      "key": "6bc3e43f41",
-      "title": "Рой Кин ответил, верит ли, что «Манчестер Юнайтед» сохранит место в АПЛ",
-      "summary": "Рой Кин ответил, верит ли, что «Манчестер Юнайтед» сохранит место в АПЛ https://www.championat.ru/",
-      "lang": "ru",
-      "sport": "football",
-      "outlets": 10,
-      "growth": 2,
-      "heat": 27.78,
-      "published": "2026-12-20T20:32:01+00:00",
-      "latest": "2026-12-21T06:54:25+00:00",
-      "refs": [
-        {
-          "source": "https://www.championat.ru/",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSmQ4aUtfdEhJUGw2ekVIbUFrLTRMUzZJREgzRHVKSEJ5aFBPTDlhSTJyT293NDFsTUthU1lwQlp0X1d5WjdaMHVNSnNuZ1VEeHlDWTBqM2dJenVwdmJRc1hoMzZ0TG1JcE1la3hpQWhXTzBHUFgtVUhNNEhUcEhXNmIwWnItWlczNWtMNjFXcU9CSU1KTWRhZS16Slh2bkI2R210SFU5d2llTjl5TWtEX29vLUMtSWUtMHozUFlIUU0?oc=5",
-          "title": "Рой Кин ответил, верит ли, что «Манчестер Юнайтед» сохранит место в АПЛ"
-        },
-        {
-          "source": "Sport.ru",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOekdpa1A2OW9GdER5R2NVU2ktLXFwVXVfSTEzUWZmRmJNSlVpZFVoR1NRYTA3WUxVMXZhYW9MZDhuV1FYcnVpaVJ3VVl4VzdZQVFUMzNmMHM1OGRfTVpabjY2VVlqeG9aS1c4RmQ3UmFKMjVFNTdKN3Q4UVREOWVGUF9IWk9HWWVRaG5lS093ci1TMm5VMTV0LUdzVmRVQ2IxNTZUTWdJUy1NYnZFeTNYdkZBTk1QY0k3MnFaMFZVTQ?oc=5",
-          "title": "Почеттино ответил, уверен ли он, что \"Манчестер Юнайтед\" сохранит место в АПЛ"
-        },
-        {
-          "source": "Евро-Футбол",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWWMwU0JhcVBKN3E1YkxUcFNHaDRqdW0wVlR0WFh2NVA2anNiQWt3Tjh1My1rUkpjRjYxa2laWnNRSEpDRXhiS0JvS3VZbGZCUHJ6QUpxdlZSNXNSYWZ6U2VWaWdENHNDZWNzR1NKQWktODVpZ2RkUzVhTjVRdk5vRmx5LTB0R3JybDQ4VzJsUzNiTzRGTkc4LU5IeDhqY3dlN0xER2s3YWJrdw?oc=5",
-          "title": "«Манчестер Юнайтед» опустился на последнее место в АПЛ"
-        },
-        {
-          "source": "Спорт-Экспресс",
-          "link": "https://www.sport-express.ru/football/england/news/manchester-yunayted-opustilsya-na-poslednee-mesto-v-apl-2488376/",
-          "title": "«Манчестер Юнайтед» опустился на последнее место в АПЛ"
-        },
-        {
-          "source": "Bel.Football",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNY01MMTYxUHRUUDVYWkNTYm9NQmtwNzJNYXZGamQ3ZWFfSjZvdDFzWnVGWEgyM20waktiMnJ4TlZlMnNLSVNmWUV6RDRnZXRsWGhzT05LeEtyb1lzdHpwWjUyMlZCT0lGZFRVbzZFOEs2UEN3dHFzbERocGV0S085bm9mS1pray1SS3ZFWHdCM1pWSnV0ZkN1a045TnRybW9seEs0U2FqY3M0eUhwNmNCYmxmTjItcENYcFdlRFhLbFZpeUZERGc?oc=5",
-          "title": "Почеттино установил антирекорд в истории «Манчестер Юнайтед». Так в АПЛ не начинал ни один наставник"
-        },
-        {
-          "source": "Sport24.ru",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZjhVRU5tdGpBMXBMd1NjMTF2X0thZ0VvVnpfc1V3djUwSFhrOWhiMXh5dWtNVFg2T3hjSG5mR0lneEdmc1BET3h1cmlvakhaMDhna1JNLVRtZHRINl9jZWNlM1NhLU1MRlFuZXh4U0cwYXRKVFBYMDVjeWMwYXhneXRBVDlNcVVIUFFWTkpuWWhQSTFiM19Xbk1naXVGUmhQeDh1QS01MktmTWhndF9JbUZyc052UC1nR1Qwc19adFlYVW5Namc4WXRRejhZNXJnYUJCMNIB2gFBVV95cUxOV0dUVDVpVUJqWC1QVnVqblkyN2pNU185TDZLcmdEQTAtM3hoenZ6c3VVZElyTkY2VFRIT0VvQTA5NWtyU25xWFdOM0xnMGlHOURrMGRGUzIyOHNIYklHSm5TY3UtX3ktcFRISVdQR2szSWp5TVFUR3BRR0x4d2Vrd2tqMlVhelNTYnNRdEhYV2VGc0xlSE5hZVdBUzdLTktMa0ZFcFpxS1dFZFZGS0lyR19PcjJPbjZpdWg5VVRlUFYtYkFLajd3MDJXdjZ4aUY5N0M1R3Q3LXZCQQ?oc=5",
-          "title": "«Арсенал» обыграл «МЮ» в домашнем матче АПЛ дома. «Красные дьяволы» завершили 16-й тур на 20-м месте"
-        },
-        {
-          "source": "БО Спорт",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xQnF6OU1jWTJ5OFUzVjZDWkpKeXZsbERqZkdtS3o2d0FGMHlPLUFldWJiVVU1WEQyd1pLeGliVVZxcFlKRy1mcVVoWXNianpJdV94TWZ2OEpSd3c?oc=5",
-          "title": "«Манчестер Юнайтед» впервые с 1936 года встретит Рождество на последнем месте АПЛ"
-        },
-        {
-          "source": "Советский спорт",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTnJFblhmQXR1OFdWS00xb29HLWllTUFQOFl3MmZZSXNaMlBGVVRVdXhNUFJDamhTemw4VW1QZTVmckpCTXVsOVQwRWd2QnliZHd5UmlrSE0yNFc2cktvVW5PMGxDSWZxNTRzNGk1UXBvWXJPc0M2cWt6eUxZdThnRUN5LTNweWtWRVBpMUMtbjIySS1xZ0VmSnh2Q25kTmtQeEZzbEtGMUc2WE9FbEFhcF9PV29tQ2tEYzVROUk4MA?oc=5",
-          "title": "«Манчестер Юнайтед» проиграл «Арсеналу» и опустился на последнее место в таблице АПЛ"
-        }
-      ],
-      "first_seen": "2026-12-21T05:43:11+00:00"
-    },
-    "d876bafa97": {
-      "key": "d876bafa97",
-      "title": "Khamzat Chimaev on Roadblock against UFC Fighters in RAF",
-      "summary": "Khamzat Chimaev on Roadblock against UFC Fighters in RAF MMA Sucka",
-      "lang": "en",
-      "sport": "combat",
-      "outlets": 8,
-      "growth": 0,
-      "heat": 18.93,
-      "kun_khmer": false,
-      "needs_source": false,
-      "published": "2026-12-21T01:33:50+00:00",
-      "refs": [
-        {
-          "source": "MMA Sucka",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNX0tTNWZlM0NWREtHRmljU3RqcDdRV20wT1RfY1hLTXRGYzBkdC1CUEFxLVpiWUd1RDBKVkdiX1E5UDFBS2cweVVVOVRFVU9LcS1NbmpBT3dWUWk2YmQ3aUVOc09rT01zWEIzbnQxc0ZRRFo2RDhheTVEUmdVcnJWaERMcw?oc=5",
-          "title": "Khamzat Chimaev on Roadblock against UFC Fighters in RAF"
-        },
-        {
-          "source": "Yahoo Sports – MMA",
-          "link": "https://sports.yahoo.com/mma/articles/khamzat-chimaev-calls-ufc-allow-202608812.html",
-          "title": "Khamzat Chimaev Calls on UFC to Allow Active Fighters to Wrestle Each Other in RAF"
-        },
-        {
-          "source": "Heavy.com",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1hOTBaZTF1RXJfbmxocXFaU2tDcWlVSGE2NlZjQ2VEdWt3RXlzLUhncEw4amJxVUFJMkZEdjZBUE9kVkNoLXF2MHpyOEhqY0RXUXV2SnppZFhQa1RCQ2pNdXVSdUlKY1N5UEhIUUVRVjJLTWk3Z1E?oc=5",
-          "title": "Khamzat Chimaev Calls on UFC to Allow Active Fighters to Wrestle Each Other in RAF"
-        },
-        {
-          "source": "MMA Fighting",
-          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRmJrTmQzNnJnek5pRmNBMjRSWmE2WUdxbzFRa05iLXE4bWI5ekR4OEpVS2NYRXRTa1I0cjBsVEtNVlM2dUFiYnp1YXdPX0xidVJubDl0RVFlQS1JSHhtOXFEWjFrdC1vZlBoaW11RGRQTUtxUFJxUnpZcWYxek1yZTI3OXdkU2ttVk40amJPZ1RRVlBldG44VF9NWjMxeVZFYnI3MzZDd2hjWjhWSnp6VEpONG12dFdRUWdnQkR3RzVZM0VVeVp1dnRyZjJFRDhVRUFxM2N5Vl9yMUx0OGZuSU5JcGE4RkE?oc=5",
-          "title": "Khamzat Chimaev implores UFC to allow fighters to wrestle each other in RAF, Bo Nickal agrees to matchup"
-        },
-        {
-          "source": "MMA Fighting – latest",
-          "link": "https://www.mmafighting.com/raf-wrestling/527313/khamzat-chimaev-implores-ufc-to-allow-fighters-to-wrestle-each-other-in-raf-bo-nickal-agrees-to-matchup",
-          "title": "Khamzat Chimaev implores UFC to allow fighters to wrestle each other in RAF, Bo Nickal agrees to matchup"
-        },
-        {
-          "source": "Yahoo Sports",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeUcwQTRiUFhJdlBpTXVCb3RUb1RaazJ0VkxwNHItRTEzaTNSZmQ0WXR4Y1dsUW1nbjBaZjZueGw5T3lEN01ZTVExcVVuOTUzY3BfeExkTFdIOVcteVJQYmN3NE53LVQ2QVJvbFNqZXc2V2pVMUJhOVYtM0FjTmF2LTd2RE5YUzNzWWJmRDZIUUdFVVQ5Ry04?oc=5",
-          "title": "Khamzat Chimaev Reveals Attendance for Sean Strickland's UFC Title Defense"
-        },
-        {
-          "source": "Last Word On Sports",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRnRDSFhuRXpWUFh4aGJuRDVWNjlJc0pxNWlxbnF1MUI3WXAtOVFMZzFwb0ZPd3Jrc0pqN0ZjOUVhejlXVFNvSVEzMUt3VnNra3lYb09EbU1RYjZDVkhtSHkzSDZySGRxd3YyTDRIbXBpZkFlU3hubjFiSUtPUzFGLQ?oc=5",
-          "title": "Daniel Cormier Explains UFC’s Stance on Islam Makhachev vs. Khamzat Chimaev in RAF"
-        },
-        {
-          "source": "NY Fights",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQemJWTXpRc3FSak1xOUZQNVJWNkJfR3I0aFlLOGdjeGhKMXZrWFNyWG1XRkUyZkg0eDNMc0phczV4X2VNdGg0ZndvVkcyUDE2MlhDTGlJOE0wRnd4ZlIyOThBU1Q0RHNnaklrQ3ZMb3NLSE56a2tuY3NuUDY2VER3QTh6bURvQjVpTmc?oc=5",
-          "title": "Khamzat Chimaev Urges UFC to Settle 'Best Wrestler' Debate and Names Two Opponents for Islam Makhachev"
-        }
-      ],
-      "first_seen": "2026-12-21T05:43:11+00:00"
-    },
-    "66915eef50": {
-      "key": "66915eef50",
-      "title": "Arman Tsarukyan Makes Bold Claim About Paddy Pimblett Title Fight as Justin Gaethje’s Future Remains Unclear",
-      "summary": "Arman Tsarukyan may have to wait a little longer to get his hands on the lightweight title. Despite putting together an impressive run since his withdrawal from UFC 311, the Armenian's path to another title opportunity remains uncertain. Tsarukyan was set to challenge Islam Makhachev for the championship before pulling out of their scheduled matchup …",
-      "lang": "en",
-      "sport": "combat",
-      "outlets": 7,
-      "growth": 0,
-      "heat": 16.16,
-      "kun_khmer": false,
-      "needs_source": false,
-      "published": "2026-12-21T03:07:23+00:00",
-      "refs": [
-        {
-          "source": "Yahoo Sports – MMA",
-          "link": "https://sports.yahoo.com/mma/articles/arman-tsarukyan-makes-bold-claim-030723964.html",
-          "title": "Arman Tsarukyan Makes Bold Claim About Paddy Pimblett Title Fight as Justin Gaethje’s Future Remains Unclear"
-        },
-        {
-          "source": "Yahoo Sports",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMjVwTHU5cG1qdEQybEV5VHNWbnk2ZjZ5RVJCNEpicmY3WS1BRzFnb3JCQTIwY0loc2Q1d2dTSlFnQ2tjVFdQWUctU3pXVzdjTjhHaHdzTkpxVjZpX3Q3UzZUMEs4TURCemNUVnFjQk5zbkhCZ0JXRW9lM3hKd3dMNEhlemtrQTNXd1BtR2d3?oc=5",
-          "title": "Arman Tsarukyan Makes Bold Claim About Paddy Pimblett Title Fight as Justin Gaethje’s Future Remains Unclear"
-        },
-        {
-          "source": "MMA Fighting",
-          "link": "https://www.mmafighting.com/ufc/525739/arman-tsarukyan-calls-paddy-pimblett-bigger-fight-than-justin-gaethje",
-          "title": "Arman Tsarukyan calls Paddy Pimblett ‘bigger fight than’ Justin Gaethje"
-        },
-        {
-          "source": "MMA Junkie",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaXNRUlV1Sjg4Zms5bXpfSUxqWnQwdEZ3NkdmdnJiaVBLNjNYN3I3T24yOHd4US1ZbXpBMDZvd25GVEswRUhVQWxZX3JPTzJrbWtkQV95bkFLYk41VEUtR1o3UFlPaUNyaHYwdHZYSGkwYkN4ckpZWEN2eWNDY3JyeTRPeDBpZ0NYWEFoT3F5UjB6bi13SlpLaVZ0Q2RpUDdWUGJIenVldDRlTy0wbDYwS0ZmTjVDcTNh?oc=5",
-          "title": "Justin Gaethje named 2026 Male Fighter of the Year"
-        },
-        {
-          "source": "NDTV Sports",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZUFOemp3ZFhzcnd2UDNHbEp2UDJ6TTE0X3llOFN1dmJGQjVEREFqbWRBb1lVMUZ6UWdZQUI1eHY2S3FtVUZyNkI2ZlFEb0Rtd3Q0alBVYkpxWUw2WFVWRkRkUXFORWxycTVFWkNCSGlWX0gwRjdOVHRpblNTejFMQ1g1NjNJSXJveEVIMWdqRlFtckU4VFE4bzQ0U3lUYngzNDZ6V2dHc2h3RGlQWG0tbzRKRHlKcDdtRGpTZm9FWHpCeEM2S3FmR20zV3VCY2J5QUdkY2RiNU9Ebm91emlN?oc=5",
-          "title": "8 UFC Fighters Who Delivered The Most Brutal Knockouts In 2026 Feat Arman Tsarukyan, Johnny Walker And More"
-        },
-        {
-          "source": "Yardbarker",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVTIzazFKWlJvSUFWQl9QeURSUFA2dUtYcDBOWWNGdTMwbzRSWUpHT0pVUHBQWHRIT0RvcGlMQTQ3R1JUbndKRS1DTHBfNHJCcF9oLUFYelpTa1ZzcnR0ZUZ6WGZsdklCYjNab1h2QnBWRUxzYlIzR3plSGs0LTJOd05kSEEzaFhVUnlyM1RNQ1JMZzFkeU1FZlNZTWhVZ1U?oc=5",
-          "title": "Paddy Pimblett Calls for UFC Rule Change"
-        },
-        {
-          "source": "ESPN",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZUZSRldYNEh0NEFtcng5YXNBY09TUkRwenVnM0NIbEZDSUJIUzFibW9jd0FMVE1CZTktaFpSUHhLdHVlMmszWW5WamF5M3JueHhsdU9ramJpNGtQbWRVNkZkWXhNYlMwcVdGbWptd09PR1JWdmtIWEUyZ1lSdFAxSTlBWjg0SVB3Z3FtU0k4UTA2ZjBu?oc=5",
-          "title": "Justin Gaethje, Kayla Harrison headline ESPN's 2026 MMA Awards"
-        }
-      ],
-      "first_seen": "2026-12-21T05:43:11+00:00"
-    },
+      "first_seen": "2026-12-23T16:53:39+00:00"
+    }
+  ],
+  "known": {
     "b60707f724": {
       "key": "b60707f724",
       "title": "Bucks' Trent declines comment on team's NBA penalties, says focus is 'moving forward' with career",
@@ -3367,9 +3095,9 @@
       "summary": "UFC vets Anthony Smith and Derek Brunson, BKFC legend Lorenzo Hunt booked for KnuckleMania 2027 MMA Sucka",
       "lang": "en",
       "sport": "combat",
-      "outlets": 9,
-      "growth": 0,
-      "heat": 20.53,
+      "outlets": 8,
+      "growth": -1,
+      "heat": 18.51,
       "kun_khmer": false,
       "needs_source": false,
       "published": "2026-12-23T05:43:49+00:00",
@@ -3380,6 +3108,11 @@
           "title": "UFC vets Anthony Smith and Derek Brunson, BKFC legend Lorenzo Hunt booked for KnuckleMania 2027"
         },
         {
+          "source": "MMA Mania",
+          "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOYmdNUDFmTlJOLW0tbmNRcGN1VUttSnh4T095M0R3UW41WmppOFBCVi1xaTlvUTd1aDR0MEYyUmhMMWpBSmNDQ3ZLSGlkT051VmJnWHpyUlhmby1SOXZiTEVVZHFFbklOcElIQW1vN1RFLW1aaFB5Xy1tcWhFdzVRVkVqNWJJRFN1RHJNSjQ2dF9sU2dHemxWTm54LUZRRmVCMzVNR2xxcU1DNi1sOXpueHlyczBxWDZxUWNFcUIyTGNiMzRvOF9QejV5RmNjYWFndVRBNXlvQVRwMU1xUG5VaGVYRVNJUEIzY1dlN1Q1eVVnNnVxMURsN2M4WFFuTGZjSVFEamRzdEREZw?oc=5",
+          "title": "Anthony Smith vs. Derek Brunson booked for BKFC KnuckleMania 7"
+        },
+        {
           "source": "MMA Fighting",
           "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYndQVjI0SkUwcTBhcE5WREU0bk9waFhIN2pKSjNmOVBMekVidmRJbzk2WkhhTmVNWDh0OXhsdzh5amhWVEdfSXJhNEFQTS04MWJMTlBOQkxtLWJJa19TRkdfeWhzRkVza2VDVXJpMURmSE1UQW9vNGVTR1hPc3pxQ0wwVm1yTlV5aGZqVnhSYlU5RDRfdEk4ME0zUE1fYzB6YWpZRnRCQU4xV3hKRm9xMmFLTXhVNlU?oc=5",
           "title": "UFC veterans Anthony Smith, Derek Brunson set to clash at BKFC KnuckleMania 7"
@@ -3388,11 +3121,6 @@
           "source": "MMA Fighting – latest",
           "link": "https://www.mmafighting.com/bkfc/527585/ufc-veterans-anthony-smith-derek-brunson-set-to-clash-at-bkfc-knucklemania-7",
           "title": "UFC veterans Anthony Smith, Derek Brunson set to clash at BKFC KnuckleMania 7"
-        },
-        {
-          "source": "Yahoo Sports",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUTlWVENfMHN6X2k4VmhRb01aNG5CT0NZX0Nodmt5ZEVEQkJNbm8xVTFKTVRva2IwVi05NXBEMUdTSWtyYVFQbVM0OXNZWmVMX0JoZGRzdFdfa0xZb08yNm1TSU9neGsydFFQTjd6X0VDOU5sRmxXeVQzMDRXTjEwbWV6dG9EZURZNjlreQ?oc=5",
-          "title": "Anthony Smith ditches MMA (again), books bare-knuckle boxing debut against Derek Brunson at BKFC KnuckleMania 7"
         },
         {
           "source": "Yahoo Sports – MMA",
@@ -3579,9 +3307,9 @@
       "summary": "Tommy McMillen will make his Real American Freestyle debut against Tony Ferguson at RAF 17 on Jan. 23 at Bojangles Coliseum in Charlotte, North Carolina.",
       "lang": "en",
       "sport": "combat",
-      "outlets": 5,
-      "growth": 0,
-      "heat": 12.4,
+      "outlets": 6,
+      "growth": 1,
+      "heat": 15.27,
       "kun_khmer": false,
       "needs_source": false,
       "published": "2026-12-23T01:26:07+00:00",
@@ -3592,24 +3320,29 @@
           "title": "Tommy McMillen draws Tony Ferguson in RAF Wrestling debut at RAF 17"
         },
         {
-          "source": "Yahoo Sports",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSlljZlZ3S3VKQWJ1RGpnb1diQWZWVHUtVGVyTEJRMHlpUkw3YkVudU1Qa3h4Y1JOT3dpRy02c21LN1NaOU9SMWZGMkRwOGJBUGFkVGFpdl9ma1o4Q29xNTg0eG12aEdGcTV3OE9Ldl9STF9rY0gtajQ3YWdLLVdwTTFPd04xM3lPUmlINzlXZm9qQVhua3c?oc=5",
-          "title": "Undefeated UFC prospect Tommy McMillen books wrestling showdown with Tony Ferguson at RAF 17"
-        },
-        {
           "source": "MMA Fighting",
           "link": "https://www.mmafighting.com/raf-wrestling/527612/tommy-mcmillen-takes-on-tony-ferguson-at-raf-17",
           "title": "Tommy McMillen takes on Tony Ferguson at RAF 17"
         },
         {
-          "source": "EssentiallySports",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMVhxbGZiSWpENFh3TXJNZEFmaEZjWTdOVnFDNS1IWFFUMXo0V3ZzdThTb1Q0Zk10UXJyTlNQbUMyNGMtTThxSVdCd3F2RktsOTFlc1Ita0gxYzVRaHZscGhHOHYwVlNxNjJWcWhNamFMbjNnNm5jUVZJR3hKV0dhMS0wc2xoakpHeVhBYUFtM2FrTzNZOHBaRmY0X3lQMldJckdiakI3cXh3ZWF1WlNHZno1c2h6TkJpam5Rc3BZM1lIQlBOOUlxbzVUamFkTzhXMFRibg?oc=5",
-          "title": "Tony Ferguson Set to Face UFC Star Who Recently Dealt With Substance Overdose in Nightclub"
+          "source": "NDTV Sports",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOXy1aX2xIelcxNVdWY3plNUJKMEpadlBTMGpoZWFNVkVQLXpnNmhDNjRxLTJEMmZIUDhfcGVyVjVDbWhFVDNKdFU3MUUxZmw1NU9zdl9GeEtPWkpiUHNIbEVnNFdJdF9kdF9kZ3ZvcHdfQkdlU0VPZFBfRi1WS2VvMXRfdVdjNGdBNmV4RjNuMzRwb2tPVURpV1NjQ3VSU0xqMEVreTRCb0J6X1JGMzgtdHZmd0JfZWVMcGF6ZU9BM1pLZ3VnREFDSVlLb1BpNXFGUmpfWQ?oc=5",
+          "title": "Top 8 UFC Fighters That Never Won The Championship Belt, Feat. Tony Ferguson, Dustin Poirier And More"
+        },
+        {
+          "source": "Yahoo Sports",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQ3pJdjJlTXplMmNOdUUycnR0QWw1QjhwWmQyUHA3Ti0weFVqZUpwV2hBVnhWdDNYbEJibFh6Z2pBeEVmYzF6UmlTdHRSbHJLUm5NNURzOUx5N2h3WEZwX2ptUFJfRFlMVUhEa282c2xTbzJ4UVNtbjZvemNZN1NBUnBnMXJ0VlNzdC0xZw?oc=5",
+          "title": "Tommy McMillen takes on UFC legend at RAF 17"
         },
         {
           "source": "Yahoo Sports – MMA",
           "link": "https://sports.yahoo.com/mma/articles/tommy-mcmillen-takes-ufc-legend-220000252.html",
           "title": "Tommy McMillen takes on UFC legend at RAF 17"
+        },
+        {
+          "source": "EssentiallySports",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMVhxbGZiSWpENFh3TXJNZEFmaEZjWTdOVnFDNS1IWFFUMXo0V3ZzdThTb1Q0Zk10UXJyTlNQbUMyNGMtTThxSVdCd3F2RktsOTFlc1Ita0gxYzVRaHZscGhHOHYwVlNxNjJWcWhNamFMbjNnNm5jUVZJR3hKV0dhMS0wc2xoakpHeVhBYUFtM2FrTzNZOHBaRmY0X3lQMldJckdiakI3cXh3ZWF1WlNHZno1c2h6TkJpam5Rc3BZM1lIQlBOOUlxbzVUamFkTzhXMFRibg?oc=5",
+          "title": "Tony Ferguson Set to Face UFC Star Who Recently Dealt With Substance Overdose in Nightclub"
         }
       ],
       "first_seen": "2026-12-23T01:43:17+00:00"
@@ -3865,7 +3598,7 @@
       "sport": "combat",
       "outlets": 5,
       "growth": 0,
-      "heat": 13.82,
+      "heat": 13.5,
       "kun_khmer": false,
       "needs_source": false,
       "published": "2026-12-23T12:28:15+00:00",
@@ -4014,11 +3747,11 @@
       "summary": "Поварницын — о последнем месте Степановой на Кубке Подмосковья: «Лыжи от биатлона сильно отличаются» Sport24.ru",
       "lang": "ru",
       "sport": null,
-      "outlets": 9,
-      "growth": 2,
-      "heat": 24.31,
+      "outlets": 8,
+      "growth": -1,
+      "heat": 18.8,
       "published": "2026-12-23T09:14:44+00:00",
-      "latest": "2026-12-23T12:31:39+00:00",
+      "latest": "2026-12-23T13:54:19+00:00",
       "refs": [
         {
           "source": "Sport24.ru",
@@ -4031,9 +3764,9 @@
           "title": "Поварницын — о Степановой на Кубке Подмосковья: «Лыжи от биатлона сильно отличаются, у нас многое нужно держать в голове»"
         },
         {
-          "source": "Newsroom24",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBWekxDcW5ORHVZeGk4dnZZUEF5TEpjZWRuLU5EbDZ3ZGRjUl84TjBucjAxdkRac19IMlMtN3h1Y1lqdWthNWtpM2Y4alVTanVIVG1sUV9kQnVmdWFqV1ZRQUpFSGNBWHVq?oc=5",
-          "title": "Степанова с Сурневым заняла последнее место в эстафете Кубка Подмосковья"
+          "source": "Sport5.by",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMGg0QVlWNW9TcExwZURoNTA2d3JCTXJMT01XWTdBcVpYRmtnTUYwU2NNWnJkVENpcXRiM1FEYVhXVFRHZ3Z2bHVZWlFCR1R6ci1vNlhabTZ1R3BmdzNtMjdNVXVZMjJDMVlZMF9teGwydE1mSWZOckI3YmJlRzJQVjFVMUtJcGxtQmR1SzNjRDg0alhoMXpkYnBhVUh0bWdjQ2VqbnlSQVlnN3BfT2hsdU5IYXJfT3FrV1JR?oc=5",
+          "title": "\"В биатлоне гораздо больше переменных\": Поварницын высказался об участии Степановой в Кубке МЛКБ"
         },
         {
           "source": "Sport.ru",
@@ -4041,9 +3774,9 @@
           "title": "Поварницын оценил участие Степановой в биатлонной гонке"
         },
         {
-          "source": "Sport5.by",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeVhtRkl1QS1CRWd1emRtclFpbTZSTU1aNHRxVTEtRm9SLUZvdXRGM3ZHSzJPSnpKSXZINHoxLXgwemZYQ2xKbkkzSjZCNGJLUmJ5a1B4bFhzWWZhOENRTmp2MktoU0ZUSmhlVVpyMnBLdGtBLVYwVUZ2aUMwLXVHY2hFcVZla0tBWHo3UmtuWG9sSzQxM19aeWdFRWVHOERlTm5zX29pbGs4dDFOckZvaw?oc=5",
-          "title": "Антон и Динара Смольские одержали победу в Кубке Подмосковья МЛКБ-2026, Сола и Лобастов вторые"
+          "source": "Советский спорт",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeUhwTHhsY0YwVnU3ekszcVdpUDZVcmVTZm9waVFOLTJmOFBWMDVNVlBRMzY4YXZvYjVyTWtHZGlfZXJjcUpjSEtuM3B3bTh2ZklFUnRUUDdWcFRDWHA0bHdnbmhEdEJNM0FhU2tSZnl3ajItUFNBVUxUal9md1ZYVDdXbjUyazhlcVljX3ZkVDZzY0lfZldzZGFoaUJ1M2oxdVJidkhNa1gyZWJPQ2JzVQ?oc=5",
+          "title": "Кубок Подмосковья МЛКБ – 2026: итоги соревнований, участие Вероники Степановой, Степанова биатлонистка, победа Беларуси"
         },
         {
           "source": "Спорт-Экспресс",
@@ -4051,14 +3784,14 @@
           "title": "Динара и Антон Смольские выиграли сингл-микст на Кубке Подмосковья МЛКБ"
         },
         {
-          "source": "Советский спорт",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeUhwTHhsY0YwVnU3ekszcVdpUDZVcmVTZm9waVFOLTJmOFBWMDVNVlBRMzY4YXZvYjVyTWtHZGlfZXJjcUpjSEtuM3B3bTh2ZklFUnRUUDdWcFRDWHA0bHdnbmhEdEJNM0FhU2tSZnl3ajItUFNBVUxUal9md1ZYVDdXbjUyazhlcVljX3ZkVDZzY0lfZldzZGFoaUJ1M2oxdVJidkhNa1gyZWJPQ2JzVQ?oc=5",
-          "title": "Кубок Подмосковья МЛКБ – 2026: итоги соревнований, участие Вероники Степановой, Степанова биатлонистка, победа Беларуси"
-        },
-        {
           "source": "Sportbox",
           "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNV1dTOVNFNDA2MWloUVRybVhPV2czb2tKZFN4WkdrbDRIR3NNOTZKMFUwZElDNDBqeV80R3JWdjZZYzlXY1pjUExIM0FCa244TUxHT0VGYmVNTXhidWFVU3FyUEJMOV9RR3Vhdy1Sb3VCSU9YUWc1VHppRnlOMGRwQUFMR0hVQW5wRDBMYUZyaDlUV2ZUR21CcEk4RTZCak83VDczOHNOOE9keVNfb3MzcTcyWTlZZ2ozaHVQeG5ma3dGZjExUWxlYTIzdHFKQzVnZ2N0aTZrM3lZYjRCLU95NzJsM3FkYlZFMVZkMG9NNTV3UzhHOENTZG9HbE8zbFVXQXRWaEstNjZFMl80ZDR6eWF1am9ZZw?oc=5",
           "title": "Антон и Динара Смольские победили в смешанной эстафете на «Кубке Подмосковья МЛКБ», лыжница Степанова дебютировала в биатлоне"
+        },
+        {
+          "source": "Olympteka.ru",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFByVTJNdU9CNE91YTA4dFEybFF3NzcteFFnYmhiRlVEajV4bDAtcFRCTHJjR0ZpUllneGtrN3ZjczZ0NU1KdEN0WjFINFBfY0N3OVFVa1F5YUR4dF92cnZBWA?oc=5",
+          "title": "Белорусы Смольские выиграла 2 млн рублей на Кубке МЛКБ-2026 в Головино, команда Степановой — последняя"
         }
       ],
       "first_seen": "2026-12-23T09:43:20+00:00"
@@ -4331,6 +4064,253 @@
         }
       ],
       "first_seen": "2026-12-23T13:43:07+00:00"
+    },
+    "6e70d1e929": {
+      "key": "6e70d1e929",
+      "title": "Geronimo Rulli Backed to Start Premier League Games for Manchester City by Enzo Maresca in Fresh Admission",
+      "summary": "Enzo Maresca has been full of praise for one of his lesser talked-about summer signings, and a vastly-experienced figure who has yet to make his Premier League bow in a Manchester City shirt.Enzo Mare...",
+      "lang": "en",
+      "sport": "football",
+      "outlets": 12,
+      "growth": 0,
+      "heat": 28.11,
+      "published": "2026-12-23T16:00:00+00:00",
+      "latest": "2026-12-23T16:00:00+00:00",
+      "refs": [
+        {
+          "source": "Yahoo Sports – Soccer",
+          "link": "https://sports.yahoo.com/soccer/articles/geronimo-rulli-backed-start-premier-160000327.html",
+          "title": "Geronimo Rulli Backed to Start Premier League Games for Manchester City by Enzo Maresca in Fresh Admission"
+        },
+        {
+          "source": "Yahoo Sports",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUHU2aDZXQWREY2VLUUUxdmk1bk1EdmdkdFBfcmpmUEY0MnhMd0tzcXVmSXFscnFIZkZDUk1jVndIdFJmeGV5bTdCT3ktLTUxRnl2RUpYSDB6RzZoM0pSZ0VfNUdJMUhxTzR3RFZKY2I4eTJrTWw2NkJvS1ZhYWtzVDM1LU9DS2xfeWRfLUFMVTV4X0FRSVE?oc=5",
+          "title": "Geronimo Rulli Backed to Start Premier League Games for Manchester City by Enzo Maresca in Fresh Admission"
+        },
+        {
+          "source": "Yahoo",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQekN4RDNZVHJFdVY1OHhxYkpFYnI2TEJkOEJ6Z0NRSmhsM08xcEpoekFKblBFWUVyQmtjRHJPWGh2WHVleFJUc0VQYUZfMjhhT2lnS1BaMkRYQzg5T0xTS2VKanNpQzdOVXlOVVJLbm56ajlpUTBrbnZKUUFKRjY5RXBUbmNtRGdJR1lMeFBPWQ?oc=5",
+          "title": "Predicted Starting XI: Newcastle United vs Manchester City (Premier League)"
+        },
+        {
+          "source": "Goal.com",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQamN2LUdaVlVFam9ZR0FzOGloamhCVF91QVVjZ2h3VlNZRDFfcDJzam1qbDVTY21EQjZfQ3pGLUpvNndRU0g0YWhuajM3QlBUVjJOMlVuMEFRRkpGRUpvWldfempqZG16NVlFcC1ac0IyUUF3aUNGSUl3ZE0tZnNTcjZqVGs5MnJGMi0zRHMwdUlOMlA5aEVneUE1R2dRS0xWaExTc2hRc0stZE1pNXFnV1JiMVAtOHpEb1VGYl95cW56ODJoQUpnWkR2VExRZ3Q1YU1hZkt6X1RJcmZFa2c?oc=5",
+          "title": "Manchester City fans' fears grow: urgent letter to the Premier League before sanctions are decided"
+        },
+        {
+          "source": "The Independent – Sport",
+          "link": "https://www.independent.co.uk/sport/football/man-city-enzo-maresca-james-trafford-gianluigi-donnarumma-b3107576.html",
+          "title": "Enzo Maresca insists selling James Trafford was not a mistake amid Gianluigi Donnarumma struggles"
+        },
+        {
+          "source": "New Castle News",
+          "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOdkgxVXRGMFV2elQyQ2thRzk2NzJkenYyQllORnRDYW4zODVMcTdmcmtsOTUwQ0daWk9qOXhMR1l3aE0xbHRDU0RHUk1SeVdOdWtNb2JiWXZtcUNqREVWOHVuQXVmQS1saUhEZ2dQd2NVU3VYUTY3c0kxSjVuNDF6c3NaYlBVVGo4LS1BdW9FOVhjYno3WHlIY0JQZml6RFBiSlk2RWFaSk9kM1NTd1M2S000Rjg0azJCVVE5S0tsdzZkVDJGY0oxcjBIa2M0X1B1azY5OXMwWHItZ2Ywd29aV3VRcVVFbURuWDh3M1liLUxOVDBnOWpEeHlQanNpUVZXR0FyNU1WR1NLbEpjYVhOdjRWOTdyZi1PX3lfT01MSXNhUlU?oc=5",
+          "title": "Haaland double and Donnarumma error in Man City win in Premier League. Liverpool beats Tottenham"
+        },
+        {
+          "source": "Anadolu Ajansı",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOR3oyTDdjY3VRZVhXZHRfX1lpclZzSUxkNk9DV1NXMHRZRG1Zbk1PMjMzR0F0TFhDTmhNRG96eTVUb05ucVZOUk1vQXhoRDJNNFpFMGlrS29Kd1ZUR0NGUjBvWXJxQmplaFlyZE5XR0dzc3ZSYzd5ZXdieFlxUU1kZ0VYdjlUOUc1bXpSUlRkSXMybE5hVVpJZE9lVFVmRVN1Y1hYTk5jbU5NSmtZYjlGWFJGSUVFUFU?oc=5",
+          "title": "Manchester United shares surge amid takeover rumors despite Premier League slump"
+        },
+        {
+          "source": "NBC Sports",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQTVMNUctVGVSdm9PMEJ3M0tGb1B3M3JZTVlQTW5xZXhCS2tJeXp6UlItNkw4ck5MM3QxbC1Ea0FJV2d2Q1NpdFFmeFdpSWJoOGxLbVRYdEVCNzhtZDZOZkZwdWloVjRrUVVWTkVzdjh3ZGNhR3JzRnR2Sm1fcGZIYUhhU2VyMHlFMjZmVUVnV2JJT2FMRF9Tbk4xS3FvbGEybG1LMkFnQWNNVVVOMUFpd1RmZkI1TFUtMEQ0OFNaU3NxaUJ4a05uRg?oc=5",
+          "title": "Could Manchester United be relegated? Premier League relegation scenarios, historical numbers"
+        }
+      ],
+      "first_seen": "2026-12-23T16:53:39+00:00"
+    },
+    "77f4fd0687": {
+      "key": "77f4fd0687",
+      "title": "Reigning Moto2 world champion Manuel González joins MotoGP with Trackhouse",
+      "summary": "Reigning Moto2 world champion Manuel González joins MotoGP with Trackhouse https://www.autohebdof1.com/",
+      "lang": "en",
+      "sport": "motorsport",
+      "outlets": 9,
+      "growth": 0,
+      "heat": 22.02,
+      "published": "2026-12-23T16:19:34+00:00",
+      "latest": "2026-12-23T16:19:34+00:00",
+      "refs": [
+        {
+          "source": "https://www.autohebdof1.com/",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYUY1UGNJemc2c2xaa2hYNms0U3JudlRsakpiaUNvdmtvV2tVb0JuWWdJLVVNdFhrZmdhaGotcE9nUDM4b0UzTXBaMVZKNC1ScFF2YzI1ZGZfQ0JlTXB4YTQ4SW85cVd4dGNNMm5RdzVOdl9WTXhMNWFrcUQ5SWtQaFFzcHRZaVVCUTFsLW5lYjlHVnFVdk04Sm15NVZwRWY0M0JjQ1VFWHFiMjZHaDZnQ0xaeFVxOUVEVk9n?oc=5",
+          "title": "Reigning Moto2 world champion Manuel González joins MotoGP with Trackhouse"
+        },
+        {
+          "source": "The Straits Times – Sport",
+          "link": "https://www.straitstimes.com/sport/moto2-champion-gonzalez-joins-motogp-outfit-trackhouse",
+          "title": "Moto2 champion Gonzalez joins MotoGP outfit Trackhouse"
+        },
+        {
+          "source": "Motorsport.com",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOV2lQR2hQTjN0a1JHVDZhcjJ4Y3prNFlSTXdTVDZKclEzZDRsN0tRbktPdFNYSEVuQzlfbzNGY2dNZmY1cC1pakt6di1yWjlYS3Rxai1uaTB0Qjg3cjNYMHNCREhxaVBpa1g2MExXRHpLck9CMktCd0hvWFRVa1QwdmtXYXFOSjF1ZUJsNF9GWHRYTjhKQ3NuN3JtMDlkQWZQMFhNbWxwNDNiLXFYTThEOEZKbWJ0RnVfQkV2VDlUM1Y?oc=5",
+          "title": "Trackhouse signs Moto2 champion Manu Gonzalez to complete 2027 MotoGP grid"
+        },
+        {
+          "source": "GPOne.com",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQd1l5TllmZEl5MG5MaC1mcU5fVkNFV3JhbktTQnQ5NGxHODVhSnZhNU5LM0ZValc0ZUNZTFdRR3J3R2xKZG51akFwTjhmQThxVEVlbk1xQ3ZqN1hmNlV5TVF1RGtielFvbnVieDQ2am5pTFZJZzRjWG9SM1RmMWpXa1FldjFkMjdrZXBlUk9GNzdlSndwQVdLM1d3a2hfTmVNcWVyQw?oc=5",
+          "title": "OFFICIAL: Gonzalez joins MotoGP with Trackhouse Aprilia"
+        },
+        {
+          "source": "SPEEDWEEK.com",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPU2JrcjFTMlVpMDIycE9tWDhtWlI3aGZBZllLQkNPclZ1dlJTa28wc1Z5U0g4NkZPTlYyM1lqbEpMUUZGaWZCQUc2QjVRdHJKYXdpcktmc1lqNjB3enZDdk9taTdRcGJXZG9pZGg5ZzR6dXBFSTRjUzc5ZHl0Q01ZTkNZbEhFNGItaEJPWWhSaUhHYk9wMkpFX0I4TXoxWWRzNkFoZFFQeEpzZzhmVXNXWGRfUElIUFFkWk1naXY5dEZmTGhQc01MRFMtR2xWY0FiNUVv?oc=5",
+          "title": "Trackhouse confirms: Moto2 champion Gonzalez to race for Aprilia in MotoGP in 2027!"
+        },
+        {
+          "source": "GPblog",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZ3pHUnZNaWFNVVdKWWVybE9EMUx1VmRsVFk5VGphSE5fbkItZTJUYzh2VGxGNDNKWUpKWTVuMktadVE5OE9wMm52S2dnc2x6ZGxkMkREZDNLWXFVMDBfelBHNkZnaTVDR2ROeS1iT0lhZnFTUWRsSFppWGtIdW1QSFlKTHlqRlZiU3c?oc=5",
+          "title": "Trackhouse confirm final piece of 2027 MotoGP rider line-up"
+        },
+        {
+          "source": "The Race",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbTFneXdNNy0wVGNRNGM0RS1BSWVVV2Uyc1d1LU1oSXl4RkNuMWg1dUdrS096Ymw2dEZDSjFGUkIwU2V0Vi0taTNiVUZVeVlDN255d05XM2ZOajhGZmV3NldVbDNmQnBPQ2ZuSWF4ZzVfbmlBWU56bkZpQ1A2Unl3ZTJiZEZVNms?oc=5",
+          "title": "Moto2 champion secures long-awaited MotoGP move"
+        },
+        {
+          "source": "motogp.com",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeUhFb0dVYndORGJHZTQ5bnFmTDJzSWswdWhDZ3RiSHpONExxRlBWWDZjbi05SjhhbjJ5ekpqeS1XUmlJU0NvbkRZaGNFUTFDNnUxQ1FwMy1SQXF6bmlCTkVKLXhpSm44WUVNME92b0k1N0lUZWVKNTFudGRSazNLc05JZ0pXYnpBWXRZUThseUxlc1VWVnU5ZERoeE1DbG9WMTNrOGRXOWJJTi1GVmt0ZWsyRl8?oc=5",
+          "title": "It's official! Trackhouse Racing confirms Manuel Gonzalez for 2027"
+        }
+      ],
+      "first_seen": "2026-12-23T16:53:39+00:00"
+    },
+    "307822c404": {
+      "key": "307822c404",
+      "title": "乒乓球——全锦赛男单：温瑞博夺冠",
+      "summary": "乒乓球——全锦赛男单：温瑞博夺冠 新华网",
+      "lang": "zh",
+      "sport": "olympic",
+      "outlets": 7,
+      "growth": 0,
+      "heat": 17.33,
+      "published": "2026-12-23T14:11:52+00:00",
+      "latest": "2026-12-23T14:11:52+00:00",
+      "refs": [
+        {
+          "source": "新华网",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9ITG9ROWdKRVhHMjVmY1NxN1V4OWRHV2szZXItOVlUanNwMGVhYmU5VERHcXpQYUJ2dkFkbkswbmlsYkphdEFRQnA3OWR6U3NYbGlMSHA5dG9XVzMzQW5vWWxRYUZEQmJBcTNObHIxRGRFSVFCRUZJRmNR?oc=5",
+          "title": "乒乓球——全锦赛男单：温瑞博夺冠"
+        },
+        {
+          "source": "搜狐网",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOTJGTHlyWk5BZGpaNXR6R2cwR21rTElHak80RGVwaUQ3NHlQTnBlcHhMRkVvaXhOTENRYjZ2YVZhQnF2eUVLdnRSY20yT1FNb1V2Tl9lazFodUFPM2NEN1FxMWhtVFljU0tWYXRzODVqbHFIdHVKaksxekR4VDZsdmt6dGVwb2tQ?oc=5",
+          "title": "（体育）乒乓球——全锦赛男单：温瑞博夺冠"
+        },
+        {
+          "source": "CCTV节目官网",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9nQi1razRPQ1laWmtaaTh3Q0FOSTVXeVdpMmZMOGFTanRtdTg5WmxGSzNzQkpYX0x2aklvanZwQ2Z1QVFYWVd4UHJadXcyeS1rWDdsMWRjemFEYVBnWVRzcnM4MGtwcURCZHUtTUdMTzNsajVvV2c?oc=5",
+          "title": "[乒乓球]温瑞博获得全国乒乓球锦标赛男单冠军"
+        },
+        {
+          "source": "正观新闻",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9UNTYwRm4yd3d5UGFmM0Y3dmQzU3gtU2hBV1laYVpIRVBJeVRMTnNpWWg5ZHF2bkVyRktTRmRjdUVpMjFLbzZmTkRLWXgtdF9UR3o3N2hRSXA?oc=5",
+          "title": "问鼎全锦赛！河南小将温瑞博斩获乒乓球男单冠军"
+        },
+        {
+          "source": "新浪网",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0zUDAxcWtuZFlCM0VTTHQxaV9ORVRsWVVIR0R2YThXakpiOXdLMmVDRzRSWjI3M1hqUllXdUhPQzNHdEFNWnRfanAtNnNoeGFPSW45V1NzQ1g4Mm1ITXVqYUp1SmJVbUkxV2tyTy12anhOelE?oc=5",
+          "title": "向鹏4比1马特 晋级全国乒乓球锦标赛男单四强"
+        },
+        {
+          "source": "广州日报新花城",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTXNUV0RyZExGeG4tYXliYU5naWpNTmZieTEtaU1nM1diRjh6S0xQLXVFcERsUU5Db1d4UlppUjRob2dRUVluVTFDYWFPaFVGUkJTSWQtQ0dMcklpS29wcFVmLUF2LWZyZ2Y2QVBsQWJWZmhUOUQwNEd5T081c2pna2ZiOENoNVgybkE?oc=5",
+          "title": "【乒乓球】全国锦标赛男单半决赛 林高远顺利晋级今晚争冠"
+        },
+        {
+          "source": "手机虎扑网",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB1UGtod2hTQkNWVzd5MUpfWXJhWXZrN3JrU1NiVllJQTFDWWVTNGx2c1U0VXd3NmMtQll0UEdlZm1jZDJGOE9N?oc=5",
+          "title": "[流言板]温瑞博4-0战胜林高远，首夺乒乓球全锦赛男单冠军"
+        }
+      ],
+      "first_seen": "2026-12-23T16:53:39+00:00"
+    },
+    "9d53ff2daf": {
+      "key": "9d53ff2daf",
+      "title": "Merab Dvalishvili Says The UFC Told Him Song Yadong Is Next: \"I Want To Be Busy\"",
+      "summary": "Merab Dvalishvili Says The UFC Told Him Song Yadong Is Next: \"I Want To Be Busy\" MMANews.com",
+      "lang": "en",
+      "sport": "combat",
+      "outlets": 7,
+      "growth": 0,
+      "heat": 18.09,
+      "kun_khmer": false,
+      "needs_source": false,
+      "published": "2026-12-23T15:19:54+00:00",
+      "refs": [
+        {
+          "source": "MMANews.com",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObjM0QkxTdTg1TTZiRUdxYU1mdzFvejc5RUhBUkRQVVc4ODJremVFRFRvdFhhQmw5QnRlcmYwemg0R2RlYnF4SDZIMlBLY0JPVFNGYnJKNGg5bU1MTzlFNW9nWXpmZmhSWk9JbmNIdExBOTRmdVBWSk9lSS1Pc3Q5U2FaQ0NwcGJVSzNaZzR0ZTVyM1dXVWc?oc=5",
+          "title": "Merab Dvalishvili Says The UFC Told Him Song Yadong Is Next: \"I Want To Be Busy\""
+        },
+        {
+          "source": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcjBXTS1mQUhMMVFoVDQyOTFUeUdPVE5ZM0hqUG1la1N4WkhhSkM1WkQybktSM1I4VkJxVERVVUNrLVJ3cEdsdmxYcVlmc1hvZTlGam1BTnZWTkhmQ0w3S0JudmhEb21SYkZEM0FsRVg5aERmWU5yNnl1NHBWQmg2MFk3cHlkTE92akx3TDRHMGhJMkV6bC1QakVrTGxObDNGYS1NTWlPX2pKeF9lTnRyeG44S3hPYThyYkRaMQ?oc=5",
+          "title": "Merab Dvalishvili reveals who the UFC want him to fight next"
+        },
+        {
+          "source": "Yahoo Sports – MMA",
+          "link": "https://sports.yahoo.com/mma/articles/merab-dvalishvili-reveals-ufc-offered-022002391.html",
+          "title": "Merab Dvalishvili Reveals UFC Has Offered Him Song Yadong"
+        },
+        {
+          "source": "Yahoo Sports",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTGt0YmJLUVJzVTZqa2RGd3o5WWFrSTFqcEctR2tTODdmVnhYTk5GYnNFalBqWThmYXB1WmpSd3JkTVdfNXNTQXFmcVduejlVWDJOblloMm9Nb2d6elRSZlBSY2UyRFJqNlNzTE9wUEdqRVVJZkF1elR5Qks4SHdodlM2aTlyNnAtTlN1MGhwYVFmRVQw?oc=5",
+          "title": "Merab Dvalishvili Reveals UFC Has Offered Him Song Yadong"
+        },
+        {
+          "source": "Sherdog",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRk9Pc183UHhRakVRRGotTXBFWm12dHVRYm5JUGFJNmp2dTRSNTlnSEZXVmRNc1lydUhUdHl0aDRpT2QtaGtkNmZ0N0ViU3JiWXBVXzJ5bVZsV0p4MXl4NHY4UVptTk9KRTNFdmJwYm1CcHUtRFFyLUhCWUJvTGRhdlVwcm83dndzckgySVBfM09LRXFEYmZ0TFNGMDBYNVJIN1hzXzY2UmJEQdIBrwFBVV95cUxPYjgyU3RraElrSVFLMFVoUnJDT1hiMEppaHpyS2luRm1RTEtpX2tYZ2ktZGlmRDYxLS14d2hXbWU0NXZDUHdreTZ5RGo1ZGtoM09QWFhZeXRCaWJaRnJwUmVFZFduMGlGcy1rQnJYbjFyNjZSQ2NWMUotV2lqTjBXR2tNZVBwdk5wVGtxLUNyZlN2eDZnNDI3bHN4NnhLeVBIRmVIaG9Zb25SWndMSVJZ?oc=5",
+          "title": "Merab Dvalishvili says UFC considering Yadong Song fight in China"
+        },
+        {
+          "source": "MMA Mania",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNLXk5djVZNTZBZ0YzLUZpNC1MdGNFYXpQUDBuWEZTRUxLa2ZNMWJvSGhXcnR2OXVWNVlmU1I5MDUxSjAxZi1vTWtaRzVjLUtLZFd0WWFRdzhZWHNua2p2bzFoLXpIYnBhYjVCZXlIdE5Ma2lFQ095Q09TT3lDS2xTSnhYTHdjTjd5NFA0MHRPbnVZclFXemdod2NUWWh6dXpGTzY0TTlKWEh3MWQ0MWROeWFUVDFzNFExa0QtWjJHY1YzeXBCTWxWLXY1eU9NM0NkWDMw?oc=5",
+          "title": "Merab Dvalishvili reveals UFC told him he’s fighting Song Yadong next, teases showdown in China"
+        },
+        {
+          "source": "MMA Junkie",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObTVuQkFMeWtRX3VyNmNBWWhyMjhMd29qSzlrZjh0Z2UwY3dUOGxKLTZUSTdubGI2Z1dybzlxSlpWMFdmUUg1U090elN6UlYyZUVrenBDNTE3T2dQbFVMLUw1aWcwNUt6Z1dLOWdTc2d4V3F1bG5QaFNjZDBveUN0eXF0X1NOdEFrUUExVUR3SGlDMC1fUXVUd0FlbUExanJ3SWFnc3lIT0lEdW54QnI4ZF9xa0d4V2ZVaTlheF9R?oc=5",
+          "title": "Merab Dvalishvili reveals name UFC gave him for next fight"
+        }
+      ],
+      "first_seen": "2026-12-23T16:53:39+00:00"
+    },
+    "ffb8befffb": {
+      "key": "ffb8befffb",
+      "title": "Morning Report: Marc Goddard explains ‘more affirmative action’ in punishing fouls in MMA",
+      "summary": "Morning Report: Marc Goddard explains ‘more affirmative action’ in punishing fouls in MMA Yahoo Sports",
+      "lang": "en",
+      "sport": "combat",
+      "outlets": 4,
+      "growth": 0,
+      "heat": 11.25,
+      "kun_khmer": false,
+      "needs_source": false,
+      "published": "2026-12-23T13:00:00+00:00",
+      "refs": [
+        {
+          "source": "Yahoo Sports",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOHkyVzhQVTNWYWtmelBLeU4yTVl2NXRUc2cwcTJpUTlWZzNCdVR0Z2ZNM1M1bm5UbzNQMmVic2RiaGg5czJmellLTkptNm5uaUJoWTNCYm52T01pa2JGRXg3XzJDeVRtZ1dHYlh2UFNNMjgzRHNKXzFDdld5dWRmVEo0OGJWX1BkWEFzYlB5ZkFqOU0?oc=5",
+          "title": "Morning Report: Marc Goddard explains ‘more affirmative action’ in punishing fouls in MMA"
+        },
+        {
+          "source": "MMA Fighting",
+          "link": "https://www.mmafighting.com/ufc/527680/morning-report-marc-goddard-explains-more-affirmative-action-in-punishing-fouls-in-mma",
+          "title": "Morning Report: Marc Goddard explains ‘more affirmative action’ in punishing fouls in MMA"
+        },
+        {
+          "source": "Yahoo Sports – MMA",
+          "link": "https://sports.yahoo.com/mma/articles/morning-report-marc-goddard-explains-130000385.html",
+          "title": "Morning Report: Marc Goddard explains ‘more affirmative action’ in punishing fouls in MMA"
+        },
+        {
+          "source": "Bloody Elbow",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNaDJCcTBYZkRVdlZlZTlIR2JCTDlha1BVemJTQmRZNm5GaVZYRjlyaldHWFNaZTJfMWlFejhyWlBGWFh2bEhMOFFObnZsaUhkbTh0Y1hrRmNXOVM1cTU3YVJFYjdzeko3TTJXSHNxQVIxcjZRMFdrTGFrLVdkVTkwdGwyTXNoV01qM0U4Rzl4b0JKazFPYmVoQnE2blJtcFFvbUtoaG8wdGZJcnRlY255b0E4cEF3TzZzY05vRUNEekllWVg3NDE0?oc=5",
+          "title": "Marc Goddard disputes claims of a lack of accountability for UFC referees and judges"
+        }
+      ],
+      "first_seen": "2026-12-23T16:53:39+00:00"
     }
   },
   "sent": [
@@ -4614,9 +4594,9 @@
       "summary": "UFC vets Anthony Smith and Derek Brunson, BKFC legend Lorenzo Hunt booked for KnuckleMania 2027 MMA Sucka",
       "lang": "en",
       "sport": "combat",
-      "outlets": 9,
-      "growth": 0,
-      "heat": 20.53,
+      "outlets": 8,
+      "growth": -1,
+      "heat": 18.51,
       "kun_khmer": false,
       "needs_source": false,
       "published": "2026-12-23T05:43:49+00:00",
@@ -4627,6 +4607,11 @@
           "title": "UFC vets Anthony Smith and Derek Brunson, BKFC legend Lorenzo Hunt booked for KnuckleMania 2027"
         },
         {
+          "source": "MMA Mania",
+          "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOYmdNUDFmTlJOLW0tbmNRcGN1VUttSnh4T095M0R3UW41WmppOFBCVi1xaTlvUTd1aDR0MEYyUmhMMWpBSmNDQ3ZLSGlkT051VmJnWHpyUlhmby1SOXZiTEVVZHFFbklOcElIQW1vN1RFLW1aaFB5Xy1tcWhFdzVRVkVqNWJJRFN1RHJNSjQ2dF9sU2dHemxWTm54LUZRRmVCMzVNR2xxcU1DNi1sOXpueHlyczBxWDZxUWNFcUIyTGNiMzRvOF9QejV5RmNjYWFndVRBNXlvQVRwMU1xUG5VaGVYRVNJUEIzY1dlN1Q1eVVnNnVxMURsN2M4WFFuTGZjSVFEamRzdEREZw?oc=5",
+          "title": "Anthony Smith vs. Derek Brunson booked for BKFC KnuckleMania 7"
+        },
+        {
           "source": "MMA Fighting",
           "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYndQVjI0SkUwcTBhcE5WREU0bk9waFhIN2pKSjNmOVBMekVidmRJbzk2WkhhTmVNWDh0OXhsdzh5amhWVEdfSXJhNEFQTS04MWJMTlBOQkxtLWJJa19TRkdfeWhzRkVza2VDVXJpMURmSE1UQW9vNGVTR1hPc3pxQ0wwVm1yTlV5aGZqVnhSYlU5RDRfdEk4ME0zUE1fYzB6YWpZRnRCQU4xV3hKRm9xMmFLTXhVNlU?oc=5",
           "title": "UFC veterans Anthony Smith, Derek Brunson set to clash at BKFC KnuckleMania 7"
@@ -4635,11 +4620,6 @@
           "source": "MMA Fighting – latest",
           "link": "https://www.mmafighting.com/bkfc/527585/ufc-veterans-anthony-smith-derek-brunson-set-to-clash-at-bkfc-knucklemania-7",
           "title": "UFC veterans Anthony Smith, Derek Brunson set to clash at BKFC KnuckleMania 7"
-        },
-        {
-          "source": "Yahoo Sports",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUTlWVENfMHN6X2k4VmhRb01aNG5CT0NZX0Nodmt5ZEVEQkJNbm8xVTFKTVRva2IwVi05NXBEMUdTSWtyYVFQbVM0OXNZWmVMX0JoZGRzdFdfa0xZb08yNm1TSU9neGsydFFQTjd6X0VDOU5sRmxXeVQzMDRXTjEwbWV6dG9EZURZNjlreQ?oc=5",
-          "title": "Anthony Smith ditches MMA (again), books bare-knuckle boxing debut against Derek Brunson at BKFC KnuckleMania 7"
         },
         {
           "source": "Yahoo Sports – MMA",
@@ -4665,6 +4645,103 @@
       "first_seen": "2026-12-22T22:28:58+00:00"
     },
     {
+      "key": "9d53ff2daf",
+      "title": "Merab Dvalishvili Says The UFC Told Him Song Yadong Is Next: \"I Want To Be Busy\"",
+      "summary": "Merab Dvalishvili Says The UFC Told Him Song Yadong Is Next: \"I Want To Be Busy\" MMANews.com",
+      "lang": "en",
+      "sport": "combat",
+      "outlets": 7,
+      "growth": 0,
+      "heat": 18.09,
+      "kun_khmer": false,
+      "needs_source": false,
+      "published": "2026-12-23T15:19:54+00:00",
+      "refs": [
+        {
+          "source": "MMANews.com",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObjM0QkxTdTg1TTZiRUdxYU1mdzFvejc5RUhBUkRQVVc4ODJremVFRFRvdFhhQmw5QnRlcmYwemg0R2RlYnF4SDZIMlBLY0JPVFNGYnJKNGg5bU1MTzlFNW9nWXpmZmhSWk9JbmNIdExBOTRmdVBWSk9lSS1Pc3Q5U2FaQ0NwcGJVSzNaZzR0ZTVyM1dXVWc?oc=5",
+          "title": "Merab Dvalishvili Says The UFC Told Him Song Yadong Is Next: \"I Want To Be Busy\""
+        },
+        {
+          "source": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcjBXTS1mQUhMMVFoVDQyOTFUeUdPVE5ZM0hqUG1la1N4WkhhSkM1WkQybktSM1I4VkJxVERVVUNrLVJ3cEdsdmxYcVlmc1hvZTlGam1BTnZWTkhmQ0w3S0JudmhEb21SYkZEM0FsRVg5aERmWU5yNnl1NHBWQmg2MFk3cHlkTE92akx3TDRHMGhJMkV6bC1QakVrTGxObDNGYS1NTWlPX2pKeF9lTnRyeG44S3hPYThyYkRaMQ?oc=5",
+          "title": "Merab Dvalishvili reveals who the UFC want him to fight next"
+        },
+        {
+          "source": "Yahoo Sports – MMA",
+          "link": "https://sports.yahoo.com/mma/articles/merab-dvalishvili-reveals-ufc-offered-022002391.html",
+          "title": "Merab Dvalishvili Reveals UFC Has Offered Him Song Yadong"
+        },
+        {
+          "source": "Yahoo Sports",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTGt0YmJLUVJzVTZqa2RGd3o5WWFrSTFqcEctR2tTODdmVnhYTk5GYnNFalBqWThmYXB1WmpSd3JkTVdfNXNTQXFmcVduejlVWDJOblloMm9Nb2d6elRSZlBSY2UyRFJqNlNzTE9wUEdqRVVJZkF1elR5Qks4SHdodlM2aTlyNnAtTlN1MGhwYVFmRVQw?oc=5",
+          "title": "Merab Dvalishvili Reveals UFC Has Offered Him Song Yadong"
+        },
+        {
+          "source": "Sherdog",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRk9Pc183UHhRakVRRGotTXBFWm12dHVRYm5JUGFJNmp2dTRSNTlnSEZXVmRNc1lydUhUdHl0aDRpT2QtaGtkNmZ0N0ViU3JiWXBVXzJ5bVZsV0p4MXl4NHY4UVptTk9KRTNFdmJwYm1CcHUtRFFyLUhCWUJvTGRhdlVwcm83dndzckgySVBfM09LRXFEYmZ0TFNGMDBYNVJIN1hzXzY2UmJEQdIBrwFBVV95cUxPYjgyU3RraElrSVFLMFVoUnJDT1hiMEppaHpyS2luRm1RTEtpX2tYZ2ktZGlmRDYxLS14d2hXbWU0NXZDUHdreTZ5RGo1ZGtoM09QWFhZeXRCaWJaRnJwUmVFZFduMGlGcy1rQnJYbjFyNjZSQ2NWMUotV2lqTjBXR2tNZVBwdk5wVGtxLUNyZlN2eDZnNDI3bHN4NnhLeVBIRmVIaG9Zb25SWndMSVJZ?oc=5",
+          "title": "Merab Dvalishvili says UFC considering Yadong Song fight in China"
+        },
+        {
+          "source": "MMA Mania",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNLXk5djVZNTZBZ0YzLUZpNC1MdGNFYXpQUDBuWEZTRUxLa2ZNMWJvSGhXcnR2OXVWNVlmU1I5MDUxSjAxZi1vTWtaRzVjLUtLZFd0WWFRdzhZWHNua2p2bzFoLXpIYnBhYjVCZXlIdE5Ma2lFQ095Q09TT3lDS2xTSnhYTHdjTjd5NFA0MHRPbnVZclFXemdod2NUWWh6dXpGTzY0TTlKWEh3MWQ0MWROeWFUVDFzNFExa0QtWjJHY1YzeXBCTWxWLXY1eU9NM0NkWDMw?oc=5",
+          "title": "Merab Dvalishvili reveals UFC told him he’s fighting Song Yadong next, teases showdown in China"
+        },
+        {
+          "source": "MMA Junkie",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObTVuQkFMeWtRX3VyNmNBWWhyMjhMd29qSzlrZjh0Z2UwY3dUOGxKLTZUSTdubGI2Z1dybzlxSlpWMFdmUUg1U090elN6UlYyZUVrenBDNTE3T2dQbFVMLUw1aWcwNUt6Z1dLOWdTc2d4V3F1bG5QaFNjZDBveUN0eXF0X1NOdEFrUUExVUR3SGlDMC1fUXVUd0FlbUExanJ3SWFnc3lIT0lEdW54QnI4ZF9xa0d4V2ZVaTlheF9R?oc=5",
+          "title": "Merab Dvalishvili reveals name UFC gave him for next fight"
+        }
+      ],
+      "first_seen": "2026-12-23T16:53:39+00:00"
+    },
+    {
+      "key": "9b51d8d3aa",
+      "title": "Tommy McMillen draws Tony Ferguson in RAF Wrestling debut at RAF 17",
+      "summary": "Tommy McMillen will make his Real American Freestyle debut against Tony Ferguson at RAF 17 on Jan. 23 at Bojangles Coliseum in Charlotte, North Carolina.",
+      "lang": "en",
+      "sport": "combat",
+      "outlets": 6,
+      "growth": 1,
+      "heat": 15.27,
+      "kun_khmer": false,
+      "needs_source": false,
+      "published": "2026-12-23T01:26:07+00:00",
+      "refs": [
+        {
+          "source": "Sherdog",
+          "link": "https://www.sherdog.com/news/news/Tommy-McMillen-draws-Tony-Ferguson-in-RAF-Wrestling-debut-at-RAF-17-204100",
+          "title": "Tommy McMillen draws Tony Ferguson in RAF Wrestling debut at RAF 17"
+        },
+        {
+          "source": "MMA Fighting",
+          "link": "https://www.mmafighting.com/raf-wrestling/527612/tommy-mcmillen-takes-on-tony-ferguson-at-raf-17",
+          "title": "Tommy McMillen takes on Tony Ferguson at RAF 17"
+        },
+        {
+          "source": "NDTV Sports",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOXy1aX2xIelcxNVdWY3plNUJKMEpadlBTMGpoZWFNVkVQLXpnNmhDNjRxLTJEMmZIUDhfcGVyVjVDbWhFVDNKdFU3MUUxZmw1NU9zdl9GeEtPWkpiUHNIbEVnNFdJdF9kdF9kZ3ZvcHdfQkdlU0VPZFBfRi1WS2VvMXRfdVdjNGdBNmV4RjNuMzRwb2tPVURpV1NjQ3VSU0xqMEVreTRCb0J6X1JGMzgtdHZmd0JfZWVMcGF6ZU9BM1pLZ3VnREFDSVlLb1BpNXFGUmpfWQ?oc=5",
+          "title": "Top 8 UFC Fighters That Never Won The Championship Belt, Feat. Tony Ferguson, Dustin Poirier And More"
+        },
+        {
+          "source": "Yahoo Sports",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQ3pJdjJlTXplMmNOdUUycnR0QWw1QjhwWmQyUHA3Ti0weFVqZUpwV2hBVnhWdDNYbEJibFh6Z2pBeEVmYzF6UmlTdHRSbHJLUm5NNURzOUx5N2h3WEZwX2ptUFJfRFlMVUhEa282c2xTbzJ4UVNtbjZvemNZN1NBUnBnMXJ0VlNzdC0xZw?oc=5",
+          "title": "Tommy McMillen takes on UFC legend at RAF 17"
+        },
+        {
+          "source": "Yahoo Sports – MMA",
+          "link": "https://sports.yahoo.com/mma/articles/tommy-mcmillen-takes-ufc-legend-220000252.html",
+          "title": "Tommy McMillen takes on UFC legend at RAF 17"
+        },
+        {
+          "source": "EssentiallySports",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMVhxbGZiSWpENFh3TXJNZEFmaEZjWTdOVnFDNS1IWFFUMXo0V3ZzdThTb1Q0Zk10UXJyTlNQbUMyNGMtTThxSVdCd3F2RktsOTFlc1Ita0gxYzVRaHZscGhHOHYwVlNxNjJWcWhNamFMbjNnNm5jUVZJR3hKV0dhMS0wc2xoakpHeVhBYUFtM2FrTzNZOHBaRmY0X3lQMldJckdiakI3cXh3ZWF1WlNHZno1c2h6TkJpam5Rc3BZM1lIQlBOOUlxbzVUamFkTzhXMFRibg?oc=5",
+          "title": "Tony Ferguson Set to Face UFC Star Who Recently Dealt With Substance Overdose in Nightclub"
+        }
+      ],
+      "first_seen": "2026-12-23T01:43:17+00:00"
+    },
+    {
       "key": "54381aab92",
       "title": "Conor McGregor teases UFC comeback with new training footage",
       "summary": "Conor McGregor teases UFC comeback with new training footage Yahoo Sports",
@@ -4672,7 +4749,7 @@
       "sport": "combat",
       "outlets": 5,
       "growth": 0,
-      "heat": 13.82,
+      "heat": 13.5,
       "kun_khmer": false,
       "needs_source": false,
       "published": "2026-12-23T12:28:15+00:00",
@@ -4706,127 +4783,40 @@
       "first_seen": "2026-12-23T07:52:29+00:00"
     },
     {
-      "key": "da16b1ec7f",
-      "title": "Merab Dvalishvili reveals who the UFC want him to fight next",
-      "summary": "Merab Dvalishvili reveals who the UFC want him to fight next NewsBreak: Local News & Alerts",
+      "key": "ffb8befffb",
+      "title": "Morning Report: Marc Goddard explains ‘more affirmative action’ in punishing fouls in MMA",
+      "summary": "Morning Report: Marc Goddard explains ‘more affirmative action’ in punishing fouls in MMA Yahoo Sports",
       "lang": "en",
       "sport": "combat",
-      "outlets": 5,
+      "outlets": 4,
       "growth": 0,
-      "heat": 13.47,
+      "heat": 11.25,
       "kun_khmer": false,
       "needs_source": false,
-      "published": "2026-12-23T11:58:08+00:00",
+      "published": "2026-12-23T13:00:00+00:00",
       "refs": [
-        {
-          "source": "NewsBreak: Local News & Alerts",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcjBXTS1mQUhMMVFoVDQyOTFUeUdPVE5ZM0hqUG1la1N4WkhhSkM1WkQybktSM1I4VkJxVERVVUNrLVJ3cEdsdmxYcVlmc1hvZTlGam1BTnZWTkhmQ0w3S0JudmhEb21SYkZEM0FsRVg5aERmWU5yNnl1NHBWQmg2MFk3cHlkTE92akx3TDRHMGhJMkV6bC1QakVrTGxObDNGYS1NTWlPX2pKeF9lTnRyeG44S3hPYThyYkRaMQ?oc=5",
-          "title": "Merab Dvalishvili reveals who the UFC want him to fight next"
-        },
-        {
-          "source": "Yahoo Sports – MMA",
-          "link": "https://sports.yahoo.com/mma/articles/merab-dvalishvili-reveals-ufc-offered-022002391.html",
-          "title": "Merab Dvalishvili Reveals UFC Has Offered Him Song Yadong"
-        },
         {
           "source": "Yahoo Sports",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTGt0YmJLUVJzVTZqa2RGd3o5WWFrSTFqcEctR2tTODdmVnhYTk5GYnNFalBqWThmYXB1WmpSd3JkTVdfNXNTQXFmcVduejlVWDJOblloMm9Nb2d6elRSZlBSY2UyRFJqNlNzTE9wUEdqRVVJZkF1elR5Qks4SHdodlM2aTlyNnAtTlN1MGhwYVFmRVQw?oc=5",
-          "title": "Merab Dvalishvili Reveals UFC Has Offered Him Song Yadong"
-        },
-        {
-          "source": "MMA Junkie",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObTVuQkFMeWtRX3VyNmNBWWhyMjhMd29qSzlrZjh0Z2UwY3dUOGxKLTZUSTdubGI2Z1dybzlxSlpWMFdmUUg1U090elN6UlYyZUVrenBDNTE3T2dQbFVMLUw1aWcwNUt6Z1dLOWdTc2d4V3F1bG5QaFNjZDBveUN0eXF0X1NOdEFrUUExVUR3SGlDMC1fUXVUd0FlbUExanJ3SWFnc3lIT0lEdW54QnI4ZF9xa0d4V2ZVaTlheF9R?oc=5",
-          "title": "Merab Dvalishvili reveals name UFC gave him for next fight"
-        },
-        {
-          "source": "Sherdog",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRk9Pc183UHhRakVRRGotTXBFWm12dHVRYm5JUGFJNmp2dTRSNTlnSEZXVmRNc1lydUhUdHl0aDRpT2QtaGtkNmZ0N0ViU3JiWXBVXzJ5bVZsV0p4MXl4NHY4UVptTk9KRTNFdmJwYm1CcHUtRFFyLUhCWUJvTGRhdlVwcm83dndzckgySVBfM09LRXFEYmZ0TFNGMDBYNVJIN1hzXzY2UmJEQdIBrwFBVV95cUxPYjgyU3RraElrSVFLMFVoUnJDT1hiMEppaHpyS2luRm1RTEtpX2tYZ2ktZGlmRDYxLS14d2hXbWU0NXZDUHdreTZ5RGo1ZGtoM09QWFhZeXRCaWJaRnJwUmVFZFduMGlGcy1rQnJYbjFyNjZSQ2NWMUotV2lqTjBXR2tNZVBwdk5wVGtxLUNyZlN2eDZnNDI3bHN4NnhLeVBIRmVIaG9Zb25SWndMSVJZ?oc=5",
-          "title": "Merab Dvalishvili says UFC considering Yadong Song fight in China"
-        }
-      ],
-      "first_seen": "2026-12-23T13:43:07+00:00"
-    },
-    {
-      "key": "c3d3aaa9ea",
-      "title": "‘We’re putting all the effort in the world into growing’ – Jake Paul on PFL/MVP MMA merger",
-      "summary": "‘We’re putting all the effort in the world into growing’ – Jake Paul on PFL/MVP MMA merger F4W/WON",
-      "lang": "en",
-      "sport": "combat",
-      "outlets": 5,
-      "growth": 0,
-      "heat": 12.49,
-      "kun_khmer": false,
-      "needs_source": false,
-      "published": "2026-12-23T11:11:19+00:00",
-      "refs": [
-        {
-          "source": "F4W/WON",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1LcUtyUU02ZlZpZWZFRmF4ZGdTYlJUQktVb0hqaXhSODhNRlZxelRHNnh1T0xLdkswTDgyZldGS3V2TWJObUh5ZE1Cc01Xd3ZpaEExTkdMVmRhVTNaYzRXa3kxRkx6UDNCWmRuOV9wQ1NuMWJxV1Z5U3lNQQ?oc=5",
-          "title": "‘We’re putting all the effort in the world into growing’ – Jake Paul on PFL/MVP MMA merger"
-        },
-        {
-          "source": "USA Today",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcnZLSHJIQURubVk1ejZRWGVRaklHU2txcGpjSG5TaThSd0FUazk2d3poWDV1QzA2SDh2X0dVcXAtSWNfQXlIX3JaRmdVZUc2SExyOHhRMUxYb3JXX3VvRVV5Ti1GZWxFQVRNbVp2NzZwYXhrWlZ3a05qeElvS3hNUFU0cTFxbzYyRmoxWllEdGVEd0s3VThDckJHeFNkcVBvUWx6UWZMRkxIeHdEOGNmX2lrNGxFQXhUZFpqeEJVdFhIQ0JvV0x1VTBsOC16R2V0UVE?oc=5",
-          "title": "Jake Paul's boxing road map includes more than French kickboxer"
-        },
-        {
-          "source": "DAZN",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQY3BsMURKaV9oMVVRV1JmNXdyMURDTkZwQV9Hb2VQaUNsQ0VLRkhFNGxJMGhKNGtoNXVDQ25fOGc4RnRScnJDOG5kVXprc2Z1Sm9zQjQ0cUktbXhlSnl0OUFJaXNON1NTSWV1bVJpek1NYjdTcnA2MUVSM05Bbnl4NWVtWFZkR3JYcFc0YlQ5c2FxZno4T203YXpqZHNsLWZzTEptdDdYU3ZPOUU4OWExc2Z3ZXVvZFhFNVQzSg?oc=5",
-          "title": "WATCH: Jake Paul's opponent Cédric Doumbé's incredible GLORY kickboxing highlights"
-        },
-        {
-          "source": "Sky Sports",
-          "link": "https://www.skysports.com/boxing/news/12040/13626873/jake-paul-vs-cedric-doumbe-kickboxing-star-vows-to-end-pauls-boxing-career-ill-ko-him-in-the-third-or-fourth-round",
-          "title": "Doumbe vows to end Jake Paul's boxing career"
-        },
-        {
-          "source": "talkSPORT",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbllIWGpxU3o2N0FUd0VTdXJidm9tcmJTSFJnRDhtdGdSZklFSTdzeTVtTW5Najg1RmhjZFFjZTBfRlI5Sk5heUV6aFJ1U0MtSUlMR3UySGVCdTZ2MHFzMzJ3SlRKVnR2UHkwQ3REV3JnM2p3WmxDODA5dnFSdDBSRTh4ZlM0aTVqeWdmcUhKeXhkVXlwT0k1eg?oc=5",
-          "title": "Unified boxing world champion opens door to MMA fight at Jake Paul’s MVP"
-        }
-      ],
-      "first_seen": "2026-12-23T13:43:07+00:00"
-    },
-    {
-      "key": "9b51d8d3aa",
-      "title": "Tommy McMillen draws Tony Ferguson in RAF Wrestling debut at RAF 17",
-      "summary": "Tommy McMillen will make his Real American Freestyle debut against Tony Ferguson at RAF 17 on Jan. 23 at Bojangles Coliseum in Charlotte, North Carolina.",
-      "lang": "en",
-      "sport": "combat",
-      "outlets": 5,
-      "growth": 0,
-      "heat": 12.4,
-      "kun_khmer": false,
-      "needs_source": false,
-      "published": "2026-12-23T01:26:07+00:00",
-      "refs": [
-        {
-          "source": "Sherdog",
-          "link": "https://www.sherdog.com/news/news/Tommy-McMillen-draws-Tony-Ferguson-in-RAF-Wrestling-debut-at-RAF-17-204100",
-          "title": "Tommy McMillen draws Tony Ferguson in RAF Wrestling debut at RAF 17"
-        },
-        {
-          "source": "Yahoo Sports",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSlljZlZ3S3VKQWJ1RGpnb1diQWZWVHUtVGVyTEJRMHlpUkw3YkVudU1Qa3h4Y1JOT3dpRy02c21LN1NaOU9SMWZGMkRwOGJBUGFkVGFpdl9ma1o4Q29xNTg0eG12aEdGcTV3OE9Ldl9STF9rY0gtajQ3YWdLLVdwTTFPd04xM3lPUmlINzlXZm9qQVhua3c?oc=5",
-          "title": "Undefeated UFC prospect Tommy McMillen books wrestling showdown with Tony Ferguson at RAF 17"
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOHkyVzhQVTNWYWtmelBLeU4yTVl2NXRUc2cwcTJpUTlWZzNCdVR0Z2ZNM1M1bm5UbzNQMmVic2RiaGg5czJmellLTkptNm5uaUJoWTNCYm52T01pa2JGRXg3XzJDeVRtZ1dHYlh2UFNNMjgzRHNKXzFDdld5dWRmVEo0OGJWX1BkWEFzYlB5ZkFqOU0?oc=5",
+          "title": "Morning Report: Marc Goddard explains ‘more affirmative action’ in punishing fouls in MMA"
         },
         {
           "source": "MMA Fighting",
-          "link": "https://www.mmafighting.com/raf-wrestling/527612/tommy-mcmillen-takes-on-tony-ferguson-at-raf-17",
-          "title": "Tommy McMillen takes on Tony Ferguson at RAF 17"
-        },
-        {
-          "source": "EssentiallySports",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMVhxbGZiSWpENFh3TXJNZEFmaEZjWTdOVnFDNS1IWFFUMXo0V3ZzdThTb1Q0Zk10UXJyTlNQbUMyNGMtTThxSVdCd3F2RktsOTFlc1Ita0gxYzVRaHZscGhHOHYwVlNxNjJWcWhNamFMbjNnNm5jUVZJR3hKV0dhMS0wc2xoakpHeVhBYUFtM2FrTzNZOHBaRmY0X3lQMldJckdiakI3cXh3ZWF1WlNHZno1c2h6TkJpam5Rc3BZM1lIQlBOOUlxbzVUamFkTzhXMFRibg?oc=5",
-          "title": "Tony Ferguson Set to Face UFC Star Who Recently Dealt With Substance Overdose in Nightclub"
+          "link": "https://www.mmafighting.com/ufc/527680/morning-report-marc-goddard-explains-more-affirmative-action-in-punishing-fouls-in-mma",
+          "title": "Morning Report: Marc Goddard explains ‘more affirmative action’ in punishing fouls in MMA"
         },
         {
           "source": "Yahoo Sports – MMA",
-          "link": "https://sports.yahoo.com/mma/articles/tommy-mcmillen-takes-ufc-legend-220000252.html",
-          "title": "Tommy McMillen takes on UFC legend at RAF 17"
+          "link": "https://sports.yahoo.com/mma/articles/morning-report-marc-goddard-explains-130000385.html",
+          "title": "Morning Report: Marc Goddard explains ‘more affirmative action’ in punishing fouls in MMA"
+        },
+        {
+          "source": "Bloody Elbow",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNaDJCcTBYZkRVdlZlZTlIR2JCTDlha1BVemJTQmRZNm5GaVZYRjlyaldHWFNaZTJfMWlFejhyWlBGWFh2bEhMOFFObnZsaUhkbTh0Y1hrRmNXOVM1cTU3YVJFYjdzeko3TTJXSHNxQVIxcjZRMFdrTGFrLVdkVTkwdGwyTXNoV01qM0U4Rzl4b0JKazFPYmVoQnE2blJtcFFvbUtoaG8wdGZJcnRlY255b0E4cEF3TzZzY05vRUNEekllWVg3NDE0?oc=5",
+          "title": "Marc Goddard disputes claims of a lack of accountability for UFC referees and judges"
         }
       ],
-      "first_seen": "2026-12-23T01:43:17+00:00"
+      "first_seen": "2026-12-23T16:53:39+00:00"
     }
   ],
   "combat_sent": [
@@ -5052,29 +5042,6 @@
     }
   ],
   "first_seen": {
-    "c4ff84156d": "2026-12-21T07:56:27+00:00",
-    "1ab653fb71": "2026-12-21T07:56:27+00:00",
-    "bad857a677": "2026-12-21T07:56:27+00:00",
-    "f6e8238da3": "2026-12-21T07:56:27+00:00",
-    "3beeda752d": "2026-12-21T07:56:27+00:00",
-    "5491109bb2": "2026-12-21T09:42:58+00:00",
-    "d2db26394f": "2026-12-21T09:42:58+00:00",
-    "71829a762d": "2026-12-21T09:42:58+00:00",
-    "0d894e3290": "2026-12-21T09:42:58+00:00",
-    "9d555390b0": "2026-12-21T09:42:58+00:00",
-    "2c40867747": "2026-12-21T09:42:58+00:00",
-    "6dfa9bc3a4": "2026-12-21T09:42:58+00:00",
-    "e259761a82": "2026-12-21T09:42:58+00:00",
-    "81b494a4ad": "2026-12-21T09:42:58+00:00",
-    "afcef04aa6": "2026-12-21T09:42:58+00:00",
-    "3536281c85": "2026-12-21T09:42:58+00:00",
-    "8c857de987": "2026-12-21T09:42:58+00:00",
-    "469534249a": "2026-12-21T09:42:58+00:00",
-    "784d5568f5": "2026-12-21T09:42:58+00:00",
-    "3bc202985d": "2026-12-21T09:42:58+00:00",
-    "7fbb00a020": "2026-12-21T09:42:58+00:00",
-    "da9d5bcdba": "2026-12-21T13:43:10+00:00",
-    "d37434a337": "2026-12-21T13:43:10+00:00",
     "31d9e53f7e": "2026-12-21T13:43:10+00:00",
     "1bb0f2c5f0": "2026-12-21T13:43:10+00:00",
     "b7be9ad5b8": "2026-12-21T13:43:10+00:00",
@@ -5351,32 +5318,153 @@
     "a91151a97e": "2026-12-23T13:43:07+00:00",
     "772e4e5197": "2026-12-23T13:43:07+00:00",
     "dea922d341": "2026-12-23T13:43:07+00:00",
-    "0c45c63778": "2026-12-23T13:43:07+00:00"
+    "0c45c63778": "2026-12-23T13:43:07+00:00",
+    "6e70d1e929": "2026-12-23T16:53:39+00:00",
+    "77f4fd0687": "2026-12-23T16:53:39+00:00",
+    "307822c404": "2026-12-23T16:53:39+00:00",
+    "9d53ff2daf": "2026-12-23T16:53:39+00:00",
+    "ffb8befffb": "2026-12-23T16:53:39+00:00",
+    "946256957b": "2026-12-23T16:53:39+00:00",
+    "6b7d8300e2": "2026-12-23T16:53:39+00:00",
+    "0f8fbdbc0c": "2026-12-23T16:53:39+00:00",
+    "8aa3e14bc9": "2026-12-23T16:53:39+00:00",
+    "1cb3495603": "2026-12-23T16:53:39+00:00",
+    "76565f404f": "2026-12-23T16:53:39+00:00",
+    "8386aff4d3": "2026-12-23T16:53:39+00:00",
+    "b7ccb2ee42": "2026-12-23T16:53:39+00:00",
+    "34f08cc166": "2026-12-23T16:53:39+00:00",
+    "3f1ea3156d": "2026-12-23T16:53:39+00:00",
+    "511d8f4681": "2026-12-23T16:53:39+00:00",
+    "b4068b12c6": "2026-12-23T16:53:39+00:00",
+    "153a801431": "2026-12-23T16:53:39+00:00",
+    "9460723e34": "2026-12-23T16:53:39+00:00",
+    "a3ca2fcffa": "2026-12-23T16:53:39+00:00",
+    "0f392a4b39": "2026-12-23T16:53:39+00:00",
+    "515355cb80": "2026-12-23T16:53:39+00:00",
+    "9dec183a69": "2026-12-23T16:53:39+00:00"
   },
   "board": {
     "en": [
       {
-        "key": "0a9e8285cc",
-        "title": "Enzo Maresca insists selling James Trafford was not a mistake amid Gianluigi Donnarumma struggles",
-        "summary": "Gianluigi Donnarumma has made five errors leading directly to goals this season, more than any other Premier League player",
+        "key": "6e70d1e929",
+        "title": "Geronimo Rulli Backed to Start Premier League Games for Manchester City by Enzo Maresca in Fresh Admission",
+        "summary": "Enzo Maresca has been full of praise for one of his lesser talked-about summer signings, and a vastly-experienced figure who has yet to make his Premier League bow in a Manchester City shirt.Enzo Mare...",
         "lang": "en",
         "sport": "football",
-        "outlets": 6,
-        "growth": 0,
-        "heat": 22.64,
-        "published": "2026-12-23T12:33:31+00:00",
-        "latest": "2026-12-23T13:10:16+00:00",
+        "outlets": 4,
+        "growth": -7,
+        "heat": 14.11,
+        "published": "2026-12-23T16:00:00+00:00",
+        "latest": "2026-12-23T16:00:00+00:00",
         "refs": [
           {
             "source": "Yahoo Sports – Soccer",
-            "link": "https://sports.yahoo.com/soccer/articles/maresca-insists-releasing-trafford-not-113414352.html",
-            "title": "Enzo Maresca insists selling James Trafford was not a mistake amid Gianluigi Donnarumma struggles"
+            "link": "https://sports.yahoo.com/soccer/articles/geronimo-rulli-backed-start-premier-160000327.html",
+            "title": "Geronimo Rulli Backed to Start Premier League Games for Manchester City by Enzo Maresca in Fresh Admission"
           },
           {
             "source": "The Independent – Sport",
             "link": "https://www.independent.co.uk/sport/football/man-city-enzo-maresca-james-trafford-gianluigi-donnarumma-b3107576.html",
             "title": "Enzo Maresca insists selling James Trafford was not a mistake amid Gianluigi Donnarumma struggles"
           },
+          {
+            "source": "Sky Sports – Football",
+            "link": "https://www.skysports.com/football/live-blog/11095/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+            "title": "Man City latest: Maresca defends Donnarumma again after error against Hull"
+          },
+          {
+            "source": "The Straits Times – Sport",
+            "link": "https://www.straitstimes.com/sport/football/manchester-city-scandal-what-next-after-appeal-into-financial-wrongdoing-verdict",
+            "title": "Manchester City scandal: What next after appeal into financial wrongdoing verdict?"
+          }
+        ],
+        "first_seen": "2026-12-23T16:53:39+00:00",
+        "headline_own": "Enzo Maresca backs Geronimo Rulli and defends Gianluigi Donnarumma"
+      },
+      {
+        "key": "5c1c1b39eb",
+        "title": "Kevin Durant attorney slams Nike’s decision",
+        "summary": "Kevin Durant’s attorney said Tuesday that Nike “will have to answer” for its decision to sever ties for what the NBA star says was his decision to invest in a youth basketball league that is not affiliated with the sneaker giant. Alex Spiro, the attorney, said in a statement released to The Associated Press and",
+        "lang": "en",
+        "sport": "basketball",
+        "outlets": 5,
+        "growth": 0,
+        "heat": 13.46,
+        "published": "2026-12-23T15:30:05+00:00",
+        "latest": "2026-12-23T15:30:05+00:00",
+        "refs": [
+          {
+            "source": "Inquirer Sports",
+            "link": "https://sports.inquirer.net/712538/kevin-durant-attorney-slams-nikes-decision",
+            "title": "Kevin Durant attorney slams Nike’s decision"
+          },
+          {
+            "source": "The Guardian Sport",
+            "link": "https://www.theguardian.com/sport/2026/dec/22/kevin-durant-nike-lifetime-deal-youth-league",
+            "title": "Kevin Durant ‘shocked and saddened’ after Nike abruptly ends lifetime deal over rival youth league"
+          },
+          {
+            "source": "Malay Mail – Sports",
+            "link": "https://www.malaymail.com/news/sports/2026/12/22/nike-drops-kevin-durant-after-20-year-partnership-over-rival-youth-league/248135",
+            "title": "Nike drops Kevin Durant after 20-year partnership over rival youth league"
+          },
+          {
+            "source": "Yahoo Sports – Tennis",
+            "link": "https://sports.yahoo.com/nba/articles/kevin-durant-sonics-reference-nike-112946152.html",
+            "title": "Kevin Durant ‘Sonics’ Reference After Nike Controversy Gets Hilarious 3-Word Reaction From Tennis Insider"
+          },
+          {
+            "source": "The Straits Times – Sport",
+            "link": "https://www.straitstimes.com/sport/basketball/kevin-durant-heartbroken-after-nike-ends-lifetime-contract-with-nba-player",
+            "title": "Kevin Durant ‘heartbroken’ after Nike ends lifetime contract with NBA player"
+          }
+        ],
+        "first_seen": "2026-12-23T07:52:29+00:00",
+        "headline_own": "Nike ends longtime partnership with Kevin Durant over rival youth league"
+      },
+      {
+        "key": "946256957b",
+        "title": "Sunderland's Brobbey suffers 'significant' injury setback",
+        "summary": "Sunderland manager Regis le Bris says forward Brian Brobbey has suffered a \"significant\" new injury that will delay his return to action.",
+        "lang": "en",
+        "sport": "football",
+        "outlets": 3,
+        "growth": 0,
+        "heat": 13.43,
+        "published": "2026-12-23T15:53:56+00:00",
+        "latest": "2026-12-23T15:53:56+00:00",
+        "refs": [
+          {
+            "source": "Yahoo Sports – Soccer",
+            "link": "https://sports.yahoo.com/soccer/articles/sunderlands-brobbey-suffers-significant-injury-155356756.html",
+            "title": "Sunderland's Brobbey suffers 'significant' injury setback"
+          },
+          {
+            "source": "BBC Sport",
+            "link": "https://www.bbc.co.uk/sport/football/articles/cv5yy3ye4z0wo?at_medium=RSS&at_campaign=rss",
+            "title": "Sunderland's Brobbey suffers 'significant' injury setback"
+          },
+          {
+            "source": "The Straits Times – Sport",
+            "link": "https://www.straitstimes.com/sport/football/sunderland-striker-brobbey-suffers-significant-injury-blow",
+            "title": "Sunderland striker Brobbey suffers significant injury blow"
+          }
+        ],
+        "first_seen": "2026-12-23T16:53:39+00:00",
+        "headline_own": "Sunderland forward Brobbey sidelined by major injury problem"
+      },
+      {
+        "key": "6b7d8300e2",
+        "title": "Maresca happy with Donnarumma despite mistakes",
+        "summary": "Manchester City manager Enzo Maresca reiterates his support of goalkeeper Gianluigi Donnarumma and insists back-up Geronimo Rulli is \"good enough\" to play.",
+        "lang": "en",
+        "sport": null,
+        "outlets": 4,
+        "growth": 0,
+        "heat": 13.05,
+        "published": "2026-12-23T13:06:21+00:00",
+        "latest": "2026-12-23T13:10:16+00:00",
+        "refs": [
           {
             "source": "BBC Sport",
             "link": "https://www.bbc.co.uk/sport/football/articles/cmg44q77zw4yo?at_medium=RSS&at_campaign=rss",
@@ -5390,7 +5478,7 @@
           {
             "source": "The Straits Times – Sport",
             "link": "https://www.straitstimes.com/sport/football/mistakes-happen-says-maresca-as-he-defends-donnarumma",
-            "title": "Mistakes happen, says Maresca as he defends Donnarumma"
+            "title": "Mistakes happen, says City boss Enzo Maresca as he defends Gianluigi Donnarumma"
           },
           {
             "source": "The Guardian Sport",
@@ -5398,8 +5486,8 @@
             "title": "Maresca has no regrets over Trafford sale despite Donnarumma’s ‘mistakes’"
           }
         ],
-        "first_seen": "2026-12-23T13:43:07+00:00",
-        "headline_own": "Maresca defends Donnarumma and stands by decision to sell Trafford"
+        "first_seen": "2026-12-23T16:53:39+00:00",
+        "headline_own": "Enzo Maresca supports Gianluigi Donnarumma and defends James Trafford sale"
       },
       {
         "key": "bdaf0d9cf7",
@@ -5409,9 +5497,9 @@
         "sport": "football",
         "outlets": 4,
         "growth": 0,
-        "heat": 14.4,
+        "heat": 12.09,
         "published": "2026-12-23T01:44:00+00:00",
-        "latest": "2026-12-23T13:00:33+00:00",
+        "latest": "2026-12-23T15:12:00+00:00",
         "refs": [
           {
             "source": "Malay Mail – Sports",
@@ -5430,84 +5518,12 @@
           },
           {
             "source": "Yahoo Sports – Soccer",
-            "link": "https://sports.yahoo.com/soccer/articles/lazio-win-supercoppa-italiana-gattuso-110400914.html",
-            "title": "Lazio win Supercoppa Italiana but Gattuso has another trend to reverse in Serie A"
+            "link": "https://sports.yahoo.com/soccer/articles/lazio-fans-welcome-team-back-151200797.html",
+            "title": "Lazio fans welcome team back home after Supercoppa triumph"
           }
         ],
         "first_seen": "2026-12-23T13:43:07+00:00",
         "headline_own": "Isaksen scores twice as Lazio beat Inter to win Italian Super Cup"
-      },
-      {
-        "key": "5c1c1b39eb",
-        "title": "Kevin Durant attorney slams Nike’s decision",
-        "summary": "Kevin Durant’s attorney said Tuesday that Nike “will have to answer” for its decision to sever ties for what the NBA star says was his decision to invest in a youth basketball league that is not affiliated with the sneaker giant. Alex Spiro, the attorney, said in a statement released to The Associated Press and",
-        "lang": "en",
-        "sport": "basketball",
-        "outlets": 5,
-        "growth": 0,
-        "heat": 14.32,
-        "published": "2026-12-23T15:30:05+00:00",
-        "latest": "2026-12-23T15:30:05+00:00",
-        "refs": [
-          {
-            "source": "Inquirer Sports",
-            "link": "https://sports.inquirer.net/712538/kevin-durant-attorney-slams-nikes-decision",
-            "title": "Kevin Durant attorney slams Nike’s decision"
-          },
-          {
-            "source": "Yahoo Sports – Tennis",
-            "link": "https://sports.yahoo.com/nba/articles/kevin-durant-sonics-reference-nike-112946152.html",
-            "title": "Kevin Durant ‘Sonics’ Reference After Nike Controversy Gets Hilarious 3-Word Reaction From Tennis Insider"
-          },
-          {
-            "source": "The Guardian Sport",
-            "link": "https://www.theguardian.com/sport/2026/dec/22/kevin-durant-nike-lifetime-deal-youth-league",
-            "title": "Kevin Durant ‘shocked and saddened’ after Nike abruptly ends lifetime deal over rival youth league"
-          },
-          {
-            "source": "Malay Mail – Sports",
-            "link": "https://www.malaymail.com/news/sports/2026/12/22/nike-drops-kevin-durant-after-20-year-partnership-over-rival-youth-league/248135",
-            "title": "Nike drops Kevin Durant after 20-year partnership over rival youth league"
-          },
-          {
-            "source": "The Straits Times – Sport",
-            "link": "https://www.straitstimes.com/sport/basketball/kevin-durant-heartbroken-after-nike-ends-lifetime-contract-with-nba-player",
-            "title": "Kevin Durant ‘heartbroken’ after Nike ends lifetime contract with NBA player"
-          }
-        ],
-        "first_seen": "2026-12-23T07:52:29+00:00",
-        "headline_own": "Nike ends longtime partnership with Kevin Durant over rival youth league"
-      },
-      {
-        "key": "847e383f81",
-        "title": "Burnley get transfer embargo reprieve after accounts filed",
-        "summary": "Dec 23 - Championship side Burnley have had their transfer embargo lifted by the English Football League after receiving confirmation that accounts linked to the club's ownership group had been filed.",
-        "lang": "en",
-        "sport": "football",
-        "outlets": 3,
-        "growth": 0,
-        "heat": 13.04,
-        "published": "2026-12-23T12:57:25+00:00",
-        "latest": "2026-12-23T12:57:25+00:00",
-        "refs": [
-          {
-            "source": "The Straits Times – Sport",
-            "link": "https://www.straitstimes.com/sport/football/burnley-get-transfer-embargo-reprieve-after-accounts-filed",
-            "title": "Burnley get transfer embargo reprieve after accounts filed"
-          },
-          {
-            "source": "Yahoo Sports – Soccer",
-            "link": "https://sports.yahoo.com/sports-business/articles/burnley-efl-transfer-embargo-lifted-121335947.html",
-            "title": "Burnley have EFL transfer embargo lifted after filing late accounts"
-          },
-          {
-            "source": "The Independent – Sport",
-            "link": "https://www.independent.co.uk/sport/football/burnley-transfer-embargo-efl-lifted-b3107604.html",
-            "title": "Burnley have EFL transfer embargo lifted after filing late accounts"
-          }
-        ],
-        "first_seen": "2026-12-23T13:43:07+00:00",
-        "headline_own": "EFL ends Burnley transfer embargo after club submits accounts"
       },
       {
         "key": "317edc2367",
@@ -5517,7 +5533,7 @@
         "sport": null,
         "outlets": 5,
         "growth": 0,
-        "heat": 12.69,
+        "heat": 11.84,
         "published": "2026-12-23T10:00:31+00:00",
         "latest": "2026-12-23T10:00:31+00:00",
         "refs": [
@@ -5551,262 +5567,395 @@
         "headline_own": "Sam Kerr agrees to rejoin Chelsea Women on long-term contract"
       },
       {
-        "key": "9c8359da05",
-        "title": "NBA: Cooper Flagg leads Mavericks past Warriors without Steph Curry",
-        "summary": "SAN FRANCISCO — Cooper Flagg had 29 points, seven rebounds and seven assists a day after celebrating his 20th birthday, Zaccharie Risacher scored 20, and the Dallas Mavericks beat the undermanned Golden State Warriors missing Stephen Curry 128-118 on Tuesday night. Flagg, coming off his 48-point masterpiece in a 128-107 win against Chicago on Saturday,",
+        "key": "0f8fbdbc0c",
+        "title": "Palmer's mansion burgled during Chelsea match",
+        "summary": "Police say an item of jewellery and a watch were reported stolen from a property in Cobham, Surrey.",
         "lang": "en",
-        "sport": "basketball",
+        "sport": null,
         "outlets": 4,
         "growth": 0,
-        "heat": 12.3,
-        "published": "2026-12-23T15:25:34+00:00",
-        "latest": "2026-12-23T15:25:34+00:00",
+        "heat": 11.8,
+        "published": "2026-12-23T15:58:56+00:00",
+        "latest": "2026-12-23T15:58:56+00:00",
         "refs": [
           {
-            "source": "Inquirer Sports",
-            "link": "https://sports.inquirer.net/712535/nba-cooper-flagg-leads-mavericks-past-warriors-without-steph-curry",
-            "title": "NBA: Cooper Flagg leads Mavericks past Warriors without Steph Curry"
-          },
-          {
-            "source": "Yahoo Sports – NBA",
-            "link": "https://sports.yahoo.com/nba/articles/player-grades-recapping-mavericks-128-111113465.html",
-            "title": "Player Grades: Recapping the Mavericks’ 128-118 win at the Golden State Warriors"
-          },
-          {
-            "source": "Sky Sports",
-            "link": "https://www.skysports.com/basketball/news/12040/13626963/nba-cooper-flagg-leads-dallas-mavericks-to-victory-over-golden-state-warriors-with-29-points-as-steph-curry-sits-out",
-            "title": "Flagg scores 29 points to seal win over Warriors"
+            "source": "BBC Sport",
+            "link": "https://www.bbc.co.uk/news/articles/cq4gg04z20xyo?at_medium=RSS&at_campaign=rss",
+            "title": "Palmer's mansion burgled during Chelsea match"
           },
           {
             "source": "The Straits Times – Sport",
-            "link": "https://www.straitstimes.com/sport/basketball/cooper-flagg-stephen-curry-square-off-in-latest-nba-battle-for-ages",
-            "title": "Cooper Flagg, Stephen Curry square off in latest NBA battle for ages"
-          }
-        ],
-        "first_seen": "2026-12-23T09:43:20+00:00",
-        "headline_own": "Mavericks defeat Warriors behind Cooper Flagg"
-      },
-      {
-        "key": "1f3fde0f07",
-        "title": "James Trotman hailed as ‘fabulous choice’ for Great Britain’s new Davis Cup captain",
-        "summary": "Tennis fans are in agreement that James Trotman being appointed as the new Great Britain Davis Cup captain is the correct decision. Trotman becomes the...",
-        "lang": "en",
-        "sport": "tennis",
-        "outlets": 2,
-        "growth": 0,
-        "heat": 12.19,
-        "published": "2026-12-23T12:00:00+00:00",
-        "latest": "2026-12-23T12:00:00+00:00",
-        "refs": [
-          {
-            "source": "Yahoo Sports – Tennis",
-            "link": "https://sports.yahoo.com/tennis/articles/james-trotman-hailed-fabulous-choice-120000455.html",
-            "title": "James Trotman hailed as ‘fabulous choice’ for Great Britain’s new Davis Cup captain"
+            "link": "https://www.straitstimes.com/sport/football/cole-palmers-home-burgled-during-chelsea-match",
+            "title": "Cole Palmer’s home burgled during Chelsea match"
           },
           {
-            "source": "BBC Sport – Tennis",
-            "link": "https://www.bbc.co.uk/sport/tennis/articles/c6lyy7zwykpvo?at_medium=RSS&at_campaign=rss",
-            "title": "Trotman succeeds Smith as GB's Davis Cup captain"
+            "source": "Yahoo Sports – Soccer",
+            "link": "https://sports.yahoo.com/soccer/articles/cole-palmer-mansion-burgled-during-130225598.html",
+            "title": "Cole Palmer’s mansion burgled during Chelsea match against Aston Villa"
+          },
+          {
+            "source": "The Independent – Sport",
+            "link": "https://www.independent.co.uk/sport/football/cole-palmer-burgled-chelsea-aston-villa-b3107628.html",
+            "title": "Cole Palmer’s mansion burgled during Chelsea match against Aston Villa"
           }
         ],
-        "first_seen": "2026-12-22T17:16:20+00:00",
-        "headline_own": "Leon Smith replaced by Trotman as Great Britain Davis Cup captain"
+        "first_seen": "2026-12-23T16:53:39+00:00",
+        "headline_own": "Cole Palmer has residence broken into while playing for Chelsea"
       },
       {
-        "key": "3b755a6272",
-        "title": "PBA: Rondae Hollis-Jefferson wins fourth Best Import, Bolick is BPC",
-        "summary": "MANILA, Philippines—TNT forward Rondae Hollis-Jefferson won a record-tying fourth Bobby Parks Best Import award, while NLEX guard Robert Bolick was named Best Player of the Conference for the first time in his career on Wednesday night before Game 4 of the PBA Governors’ Cup Finals. Hollis-Jefferson tied Justin Brownlee with second-most Best Import honors at",
+        "key": "8aa3e14bc9",
+        "title": "Liverpool sweat on Virgil van Dijk’s fitness ahead of Hull clash",
+        "summary": "Ronald Araujo is unavailable as he is suspended after picking up his fifth yellow card of the EPL season.",
+        "lang": "en",
+        "sport": null,
+        "outlets": 3,
+        "growth": 0,
+        "heat": 11.26,
+        "published": "2026-12-23T15:17:10+00:00",
+        "latest": "2026-12-23T15:17:10+00:00",
+        "refs": [
+          {
+            "source": "The Straits Times – Sport",
+            "link": "https://www.straitstimes.com/sport/football/liverpools-van-dijk-doubtful-for-hull-clash-amid-defensive-absences",
+            "title": "Liverpool sweat on Virgil van Dijk’s fitness ahead of Hull clash"
+          },
+          {
+            "source": "Yahoo Sports – Soccer",
+            "link": "https://sports.yahoo.com/soccer/articles/liverpool-dealt-fresh-fitness-blow-144658527.html",
+            "title": "Liverpool dealt fresh fitness blow while Virgil van Dijk remains a doubt"
+          },
+          {
+            "source": "The Independent – Sport",
+            "link": "https://www.independent.co.uk/sport/football/liverpool-injury-update-virgil-van-dijk-victor-munoz-b3107679.html",
+            "title": "Liverpool dealt fresh fitness blow while Virgil van Dijk remains a doubt"
+          }
+        ],
+        "first_seen": "2026-12-23T16:53:39+00:00",
+        "headline_own": "Virgil van Dijk is an injury question mark for Liverpool ahead of Hull game"
+      },
+      {
+        "key": "1cb3495603",
+        "title": "NBA: Pistons beat Thunder in matchup of short-handed teams",
+        "summary": "OKLAHOMA CITY — Duncan Robinson scored 22 points, Daniss Jenkins had 21 and the Detroit Pistons beat the Oklahoma City Thunder 127-117 on Tuesday night in a matchup of short-handed teams. John Collins added 17 points and Isaiah Joe scored 14 in his return to Oklahoma City for Detroit (17-12), which shot 48% from 3-point",
+        "lang": "en",
+        "sport": "basketball",
+        "outlets": 3,
+        "growth": 0,
+        "heat": 9.42,
+        "published": "2026-12-23T15:19:37+00:00",
+        "latest": "2026-12-23T15:19:37+00:00",
+        "refs": [
+          {
+            "source": "Inquirer Sports",
+            "link": "https://sports.inquirer.net/712530/nba-pistons-beat-thunder-in-matchup-of-short-handed-teams",
+            "title": "NBA: Pistons beat Thunder in matchup of short-handed teams"
+          },
+          {
+            "source": "The Straits Times – Sport",
+            "link": "https://www.straitstimes.com/sport/basketball/three-point-barrage-propels-detroit-pistons-past-oklahoma-city-thunder",
+            "title": "Three-point barrage propels Detroit Pistons past Oklahoma City Thunder"
+          },
+          {
+            "source": "Yahoo Sports – NBA",
+            "link": "https://sports.yahoo.com/nba/articles/pistons-thunder-final-score-no-035924872.html",
+            "title": "Pistons at Thunder final score: No Cade, No Duren, No Problem"
+          }
+        ],
+        "first_seen": "2026-12-23T16:53:39+00:00",
+        "headline_own": "Detroit Pistons overcome Thunder despite missing key players"
+      },
+      {
+        "key": "76565f404f",
+        "title": "Bukayo Saka closing in on festive return for Arsenal",
+        "summary": "The winger has been out with a quadriceps injury since October.",
         "lang": "en",
         "sport": null,
         "outlets": 2,
         "growth": 0,
-        "heat": 9.87,
-        "published": "2026-12-23T20:36:27+00:00",
-        "latest": "2026-12-23T20:36:27+00:00",
+        "heat": 9.38,
+        "published": "2026-12-23T15:44:26+00:00",
+        "latest": "2026-12-23T15:44:26+00:00",
         "refs": [
           {
-            "source": "Inquirer Sports",
-            "link": "https://sports.inquirer.net/712573/pba-rondae-hollis-jefferson-wins-fourth-best-import-bolick-is-bpc",
-            "title": "PBA: Rondae Hollis-Jefferson wins fourth Best Import, Bolick is BPC"
+            "source": "The Straits Times – Sport",
+            "link": "https://www.straitstimes.com/sport/football/saka-closing-in-on-festive-return-for-arsenal",
+            "title": "Bukayo Saka closing in on festive return for Arsenal"
           },
           {
-            "source": "Tiebreaker Times",
-            "link": "https://tiebreakertimes.com.ph/tbt/bolick-ends-pba-bpc-wait-as-rhj-bags-record-tying-fourth-best-import-award/393352",
-            "title": "Bolick ends PBA BPC wait as RHJ bags record-tying fourth Best Import award"
+            "source": "Sky Sports – Football",
+            "link": "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+            "title": "Arsenal latest: Could Saka return this weekend?"
           }
         ],
-        "first_seen": "2026-12-23T13:43:07+00:00",
-        "headline_own": "Hollis-Jefferson named PBA Best Import for fourth time as Bolick wins BPC"
+        "first_seen": "2026-12-23T16:53:39+00:00",
+        "headline_own": "Bukayo Saka nears return to action for Arsenal"
       }
     ],
     "zh": [],
     "ru": [
       {
-        "key": "4a779870f6",
-        "title": "Четыре из пяти экспертов сайта Формулы-1 назвали Кими Антонелли лучшим пилотом сезона-2026",
-        "summary": "Пять авторов официального сайта Формулы-1 представили собственные рейтинги лучших пилотов сезона-2026.",
+        "key": "8386aff4d3",
+        "title": "\"Сибирь\" нанесла \"Адмиралу\" четвертое поражение подряд в КХЛ",
+        "summary": "",
+        "lang": "ru",
+        "sport": "hockey",
+        "outlets": 4,
+        "growth": 0,
+        "heat": 11.84,
+        "published": "2026-12-23T15:04:26+00:00",
+        "latest": "2026-12-23T16:39:00+00:00",
+        "refs": [
+          {
+            "source": "РИА Новости Спорт",
+            "link": "https://ria.ru/20261223/sibir-2140781945.html",
+            "title": "\"Сибирь\" нанесла \"Адмиралу\" четвертое поражение подряд в КХЛ"
+          },
+          {
+            "source": "Чемпионат – Хоккей",
+            "link": "https://www.championat.com/hockey/news-6751938-sibir-admiral-rezultat-matcha-23-dekabrya-2026-goda-schet-2-1-ot-regulyarnyj-chempionat-khl-2026-2027.html",
+            "title": "«Сибирь» дома нанесла «Адмиралу» четвёртое поражение кряду"
+          },
+          {
+            "source": "Sports.ru",
+            "link": "https://www.sports.ru/hockey/1117488867-lyuzenkov-o-21-s-admiralom-sopernik-ochen-neploxo-dvigalsya-byl-zaryaz.html",
+            "title": "Люзенков о 2:1 с «Адмиралом»: «Соперник очень неплохо двигался, был заряжен. У «Сибири» была нервозность, мне не понравилась разминка команды, я их немного подкрутил перед выходом на лед»"
+          },
+          {
+            "source": "Спорт-Экспресс",
+            "link": "https://www.sport-express.ru/hockey/khl/news/forvard-sibiri-abramov-o-propuschennoy-shaybe-v-matche-s-admiralom-shalnaya-zaletela-2489331/",
+            "title": "Форвард «Сибири» Абрамов — о пропущенной шайбе в матче с «Адмиралом»: «Шальная залетела»"
+          }
+        ],
+        "first_seen": "2026-12-23T16:53:39+00:00",
+        "headline_own": "«Сибирь» обыграла «Адмирал», продлив серию поражений соперника"
+      },
+      {
+        "key": "b7ccb2ee42",
+        "title": "СБР отреагировал на решение CAS по иску к IBU о недопуске российских биатлонистов",
+        "summary": "Союз биатлонистов России (СБР) отреагировал на решение Спортивного арбитражного суда (CAS) по иску к Международному союзу биатлонистов (ISU) о недопуске россиян к стартам под эгидой организации.",
         "lang": "ru",
         "sport": null,
         "outlets": 2,
         "growth": 0,
-        "heat": 9.51,
-        "published": "2026-12-23T13:02:48+00:00",
-        "latest": "2026-12-23T13:02:48+00:00",
+        "heat": 11.68,
+        "published": "2026-12-23T15:58:03+00:00",
+        "latest": "2026-12-23T15:58:03+00:00",
         "refs": [
           {
             "source": "Championat",
-            "link": "https://www.championat.com/auto/news-6751812-chetyre-iz-pyati-ekspertov-sajta-formuly-1-nazvali-kimi-antonelli-luchshim-pilotom-sezona-2026.html",
-            "title": "Четыре из пяти экспертов сайта Формулы-1 назвали Кими Антонелли лучшим пилотом сезона-2026"
+            "link": "https://www.championat.com/biathlon/news-6752048-sbr-otreagiroval-na-reshenie-cas-po-isku-k-ibu-o-nedopuske-rossijskih-biatlonistov.html",
+            "title": "СБР отреагировал на решение CAS по иску к IBU о недопуске российских биатлонистов"
           },
           {
             "source": "Спорт-Экспресс",
-            "link": "https://www.sport-express.ru/autosport/formula1/news/fia-opublikovala-zayavku-na-sezon-2027-formuly-1-chempion-mira-andrea-kimi-antonelli-sohranit-12-nomer-2489256/",
-            "title": "ФИА опубликовала заявку на сезон-2027 «Формулы-1»: Антонелли сохранит 12-й номер"
+            "link": "https://www.sport-express.ru/biathlon/news/v-sbr-vyrazili-razocharovanie-resheniem-cas-po-delu-o-dopuske-rossiyskih-biatlonistov-2489325/",
+            "title": "В СБР выразили разочарование решением CAS по делу о допуске российских биатлонистов"
           }
         ],
-        "first_seen": "2026-12-23T13:43:07+00:00",
-        "headline_own": "Антонелли сохранит 12-й номер в «Формуле-1» на сезон-2027"
+        "first_seen": "2026-12-23T16:53:39+00:00",
+        "headline_own": "СБР выразил неудовлетворение решением CAS по иску к IBU"
       },
       {
-        "key": "a91151a97e",
-        "title": "Корешков покинул тренерский штаб \"Спартака\"",
+        "key": "34f08cc166",
+        "title": "Чеферин: «2026 год продемонстрировал силу и единство европейской футбольной семьи»",
+        "summary": "Президент Союза европейских футбольных ассоциаций (УЕФА) Александер Чеферин подвел итоги 2026 года и рассказал о планах организации на 2027 год.",
+        "lang": "ru",
+        "sport": "football",
+        "outlets": 2,
+        "growth": 0,
+        "heat": 10.76,
+        "published": "2026-12-23T16:45:00+00:00",
+        "latest": "2026-12-23T16:45:00+00:00",
+        "refs": [
+          {
+            "source": "Спорт-Экспресс",
+            "link": "https://www.sport-express.ru/football/foreign/news/cheferin-2026-god-prodemonstriroval-silu-i-edinstvo-evropeyskoy-futbolnoy-semi-2489352/",
+            "title": "Чеферин: «2026 год продемонстрировал силу и единство европейской футбольной семьи»"
+          },
+          {
+            "source": "Championat",
+            "link": "https://www.championat.com/football/news-6752096-cheferin-2026-god-vnov-prodemonstriroval-silu-i-edinstvo-evropejskoj-futbolnoj-semi.html",
+            "title": "Чеферин: 2026 год вновь продемонстрировал силу и единство европейской футбольной семьи"
+          }
+        ],
+        "first_seen": "2026-12-23T16:53:39+00:00",
+        "headline_own": "Александер Чеферин высказался о сплоченности футбольной Европы в 2026 году"
+      },
+      {
+        "key": "3f1ea3156d",
+        "title": "Имена Спицова и Логинова пропали из списка нейтральных атлетов FIS",
+        "summary": "Олимпийский чемпион по лыжным гонкам Денис Спицов и чемпион мира по сноуборду Дмитрий Логинов исключены из списка спортсменов, получивших нейтральный статус от Международной федерации лыжного спорта и сноуборда (FIS), следует из обновленных данных на сайте организации.",
+        "lang": "ru",
+        "sport": "olympic",
+        "outlets": 3,
+        "growth": 0,
+        "heat": 9.95,
+        "published": "2026-12-23T16:30:01+00:00",
+        "latest": "2026-12-23T16:30:01+00:00",
+        "refs": [
+          {
+            "source": "Спорт-Экспресс",
+            "link": "https://www.sport-express.ru/skiing/news/imena-lyzhnika-spicova-i-snoubordista-loginova-propali-iz-spiska-neytralnyh-atletov-fis-2489342/",
+            "title": "Имена Спицова и Логинова пропали из списка нейтральных атлетов FIS"
+          },
+          {
+            "source": "РИА Новости Спорт",
+            "link": "https://ria.ru/20261223/spitsov-2140807584.html",
+            "title": "Имена Спицова и Логинова пропали из списка нейтральных атлетов FIS"
+          },
+          {
+            "source": "Sports.ru",
+            "link": "https://www.sports.ru/skiing/1117488798-trener-borodavko-poluchil-nejtralnyj-status-lyzhnik-spiczov-i-snoubord.html",
+            "title": "Тренер Бородавко получил нейтральный статус, лыжник Спицов и сноубордист Логинов исключены из списка"
+          }
+        ],
+        "first_seen": "2026-12-23T16:53:39+00:00",
+        "headline_own": "Лыжника Спицова и сноубордиста Логинова убрали из списка нейтральных атлетов FIS"
+      },
+      {
+        "key": "511d8f4681",
+        "title": "\"Металлург\" потерпел третье поражение подряд, проиграв \"Трактору\" в КХЛ",
         "summary": "",
+        "lang": "ru",
+        "sport": "hockey",
+        "outlets": 3,
+        "growth": 0,
+        "heat": 9.64,
+        "published": "2026-12-23T16:42:01+00:00",
+        "latest": "2026-12-23T16:42:01+00:00",
+        "refs": [
+          {
+            "source": "РИА Новости Спорт",
+            "link": "https://ria.ru/20261223/metallurg-2140810699.html",
+            "title": "\"Металлург\" потерпел третье поражение подряд, проиграв \"Трактору\" в КХЛ"
+          },
+          {
+            "source": "Спорт-Экспресс",
+            "link": "https://www.sport-express.ru/hockey/khl/news/khl-raspisanie-rezultaty-i-video-golov-23-dekabrya-2026-metallurg-traktor-severstal-avangard-2489117/",
+            "title": "КХЛ, расписание и результаты 23 декабря: «Северсталь» — «Авангард», «Металлург» проиграл «Трактору». Все матчи"
+          },
+          {
+            "source": "Sports.ru",
+            "link": "https://www.sports.ru/hockey/1117488760-metallurg-proigral-3-iz-4-matchej-protiv-traktora-v-sezone-u-komandy-s.html",
+            "title": "«Металлург» проиграл 3 из 4 матчей против «Трактора» в сезоне. У команды Шафранова три поражения подряд"
+          }
+        ],
+        "first_seen": "2026-12-23T16:53:39+00:00",
+        "headline_own": "«Металлург» уступил «Трактору» и проиграл в КХЛ в третий раз подряд"
+      },
+      {
+        "key": "b4068b12c6",
+        "title": "«Аль-Ахли» — «Аль-Наср»: у номинальных гостей из-за травмы заменён Анжело на 24-й минуте",
+        "summary": "В эти минуты идёт финальный матч Суперкубка Саудовской Аравии, в котором играют «Аль-Ахли» и «Аль-Наср».",
         "lang": "ru",
         "sport": null,
         "outlets": 3,
         "growth": 0,
-        "heat": 9.32,
-        "published": "2026-12-23T11:53:21+00:00",
-        "latest": "2026-12-23T11:53:21+00:00",
+        "heat": 9.45,
+        "published": "2026-12-23T16:26:06+00:00",
+        "latest": "2026-12-23T16:26:06+00:00",
         "refs": [
-          {
-            "source": "РИА Новости Спорт",
-            "link": "https://ria.ru/20261223/kkhl-2140687534.html",
-            "title": "Корешков покинул тренерский штаб \"Спартака\""
-          },
-          {
-            "source": "Спорт-Экспресс",
-            "link": "https://www.sport-express.ru/hockey/khl/news/koreshkov-pokinul-trenerskiy-shtab-spartaka-2489257/",
-            "title": "Корешков покинул тренерский штаб «Спартака»"
-          },
-          {
-            "source": "Чемпионат – Хоккей",
-            "link": "https://www.championat.com/hockey/news-6751708-evgenij-koreshkov-pokinul-trenerskij-shtab-hk-spartak.html",
-            "title": "Евгений Корешков покинул тренерский штаб ХК «Спартак»"
-          }
-        ],
-        "first_seen": "2026-12-23T13:43:07+00:00",
-        "headline_own": "Евгений Корешков ушел из тренерского штаба «Спартака»"
-      },
-      {
-        "key": "dd2320d8d1",
-        "title": "Победа «Лацио» в Суперкубке Италии, антирекорд Бобровского в НХЛ. Главное к утру",
-        "summary": "Дубль форварда Густава Исаксена помог «Лацио» победить «Интер» и завоевать Суперкубок Италии; российский голкипер «Торонто Мэйпл Лифс» Сергей Бобровский установил антирекорд клуба всех времён в НХЛ; «Торпедо» одержало волевую победу над СКА в результативном матче КХЛ.",
-        "lang": "ru",
-        "sport": "hockey",
-        "outlets": 2,
-        "growth": 0,
-        "heat": 8.46,
-        "published": "2026-12-23T05:30:05+00:00",
-        "latest": "2026-12-23T08:27:04+00:00",
-        "refs": [
-          {
-            "source": "Чемпионат – Хоккей",
-            "link": "https://www.championat.com/football/news-6751266-23-dekabrya-glavnye-novosti-sporta-futbol-superkubok-italii-hokkej-nhl-khl-basketbol-nba-rezultaty.html",
-            "title": "Победа «Лацио» в Суперкубке Италии, антирекорд Бобровского в НХЛ. Главное к утру"
-          },
-          {
-            "source": "Спорт-Экспресс",
-            "link": "https://www.sport-express.ru/football/italy/news/prezident-lacio-lotito-pered-matchem-za-superkubok-italii-celi-ne-obyavlyayut-ih-prosto-dostigayut-2488814/",
-            "title": "Президент «Лацио» Лотито перед матчем за Суперкубок Италии: «Цели не объявляют — их просто достигают»"
-          }
-        ],
-        "first_seen": "2026-12-23T07:52:29+00:00",
-        "headline_own": "«Лацио» победил «Интер» и завоевал Суперкубок Италии"
-      },
-      {
-        "key": "772e4e5197",
-        "title": "Японского теннисиста Сантильяна дисквалифицировали на семь лет за допинг",
-        "summary": "Японский теннисист Акира Сантильян согласился на семилетнюю дисквалификацию за нарушение антидопинговых правил.",
-        "lang": "ru",
-        "sport": "tennis",
-        "outlets": 2,
-        "growth": 0,
-        "heat": 8.39,
-        "published": "2026-12-23T06:26:00+00:00",
-        "latest": "2026-12-23T06:26:00+00:00",
-        "refs": [
-          {
-            "source": "Спорт-Экспресс",
-            "link": "https://www.sport-express.ru/tennis/atp/news/yaponskiy-tennisist-akir-santilyan-diskvalificirovan-na-sem-let-za-narushenie-antidopingovyh-pravil-v-2019-godu-2489220/",
-            "title": "Японского теннисиста Сантильяна дисквалифицировали на семь лет за допинг"
-          },
-          {
-            "source": "Чемпионат – Теннис",
-            "link": "https://www.championat.com/tennis/news-6751168-eks-144-yu-raketku-mira-santilyana-diskvalificirovali-na-7-let-za-doping.html",
-            "title": "Экс 144-ю ракетку мира Сантильяна дисквалифицировали на семь лет за допинг"
-          }
-        ],
-        "first_seen": "2026-12-23T13:43:07+00:00",
-        "headline_own": "Теннисист Сантильян отстранен на семь лет из-за допинга"
-      },
-      {
-        "key": "dea922d341",
-        "title": "КХЛ оштрафовала форварда «Спартака» Комтуа за потасовку после матча с «Динамо»",
-        "summary": "Спортивно-дисциплинарный комитет КХЛ принял решение оштрафовать нападающего «Спартака» Максима Комтуа по итогам матча FONBET чемпионата КХЛ против московского «Динамо» (1:2).",
-        "lang": "ru",
-        "sport": "hockey",
-        "outlets": 2,
-        "growth": 0,
-        "heat": 8.15,
-        "published": "2026-12-23T13:39:00+00:00",
-        "latest": "2026-12-23T13:39:00+00:00",
-        "refs": [
-          {
-            "source": "Спорт-Экспресс",
-            "link": "https://www.sport-express.ru/hockey/khl/news/khl-oshtrafovala-forvarda-spartaka-komtua-za-potasovku-posle-matcha-s-dinamo-2489293/",
-            "title": "КХЛ оштрафовала форварда «Спартака» Комтуа за потасовку после матча с «Динамо»"
-          },
           {
             "source": "Championat",
-            "link": "https://www.championat.com/hockey/news-6751862-khl-oshtrafovala-napadayuschego-spartaka-komtua-posle-massovoj-potasovki-v-igre-s-dinamo.html",
-            "title": "КХЛ оштрафовала нападающего «Спартака» Комтуа после массовой потасовки в игре с «Динамо»"
+            "link": "https://www.championat.com/football/news-6752070-al-ahli-al-nasr-u-nominalnyh-gostej-iz-za-travmy-zamenyon-anzhelo-na-24-j-minute-v-matche-za-superkubok-saudovskoj-aravii.html",
+            "title": "«Аль-Ахли» — «Аль-Наср»: у номинальных гостей из-за травмы заменён Анжело на 24-й минуте"
+          },
+          {
+            "source": "Sports.ru",
+            "link": "https://www.sports.ru/football/1117487085-superkubok-saudovskoj-aravii-al-nasr-ronaldu-protiv-al-axli-sperczyana.html",
+            "title": "Суперкубок Саудовской Аравии. Финал. «Аль-Наср» Роналду против «Аль-Ахли» Сперцяна. 1:0 – Аль-Гамди забил с паса Феликса"
+          },
+          {
+            "source": "Спорт-Экспресс",
+            "link": "https://www.sport-express.ru/football/foreign/news/al-ahli-al-nasr-schet-i-rezultat-finala-superkubka-saudovskoy-aravii-23-dekabrya-2026-2489206/",
+            "title": "«Аль-Ахли» — «Аль-Наср»: счет и результат финала Суперкубка Саудовской Аравии"
           }
         ],
-        "first_seen": "2026-12-23T13:43:07+00:00",
-        "headline_own": "Форвард «Спартака» Комтуа оштрафован КХЛ за потасовку в матче с «Динамо»"
+        "first_seen": "2026-12-23T16:53:39+00:00",
+        "headline_own": "Игрок «Аль-Насра» Анжело получил повреждение в финале против «Аль-Ахли»"
       },
       {
-        "key": "0c45c63778",
-        "title": "Ирина Роднина: «Неужели всех поразило, что Загитова через столько времени объявила о завершении карьеры?»",
-        "summary": "Трехкратная олимпийская чемпионка Ирина Роднина прокомментировала заявление Алины Загитовой о завершении спортивной карьеры. «Неужели всех поразило, что она через столько времени объявила о завершении карьеры? Итог карьеры Алины? Мне кажется, статус олимпийской чемпионки говорит сам за себя. Лучшая ли она фигуристка в российской истории? Я всегда боюсь таких определений: лучшая, сильнейшая. Но сво",
+        "key": "153a801431",
+        "title": "Данис Зарипов введён в Зал славы отечественного хоккея",
+        "summary": "Данис Зарипов введён в Зал славы отечественного хоккея – торжественная церемония состоялась 22 декабря в Москве.",
         "lang": "ru",
         "sport": "olympic",
         "outlets": 2,
         "growth": 0,
-        "heat": 7.95,
-        "published": "2026-12-23T13:20:10+00:00",
-        "latest": "2026-12-23T13:20:10+00:00",
+        "heat": 8.33,
+        "published": "2026-12-23T16:50:05+00:00",
+        "latest": "2026-12-23T16:50:05+00:00",
         "refs": [
           {
-            "source": "Sports.ru",
-            "link": "https://www.sports.ru/figure-skating/1117488133-irina-rodnina-neuzheli-vsex-porazilo-chto-zagitova-cherez-stolko-vreme.html",
-            "title": "Ирина Роднина: «Неужели всех поразило, что Загитова через столько времени объявила о завершении карьеры?»"
+            "source": "Championat",
+            "link": "https://www.championat.com/hockey/news-6752098-danis-zaripov-vvedyon-v-zal-slavy-otechestvennogo-hokkeya.html",
+            "title": "Данис Зарипов введён в Зал славы отечественного хоккея"
           },
           {
             "source": "Спорт-Экспресс",
-            "link": "https://www.sport-express.ru/figure-skating/chempionat-rossii/news/rodnina-o-zagitovoy-neuzheli-vseh-porazilo-chto-ona-cherez-stolko-vremeni-obyavila-o-zavershenii-karery-2489271/",
-            "title": "Роднина о Загитовой: «Неужели всех поразило, что она через столько времени объявила о завершении карьеры?»"
+            "link": "https://www.sport-express.ru/hockey/khl/news/zaripov-koshechkin-semin-krikunov-i-fazel-vvedeny-vklyucheny-v-zal-slavy-otechestvennogo-hokkeya-2488970/",
+            "title": "Зарипов, Кошечкин, Семин, Крикунов и Фазель введены включены в Зал славы отечественного хоккея"
           }
         ],
-        "first_seen": "2026-12-23T13:43:07+00:00",
-        "headline_own": "Роднина высказалась о заявлении Загитовой о завершении карьеры"
+        "first_seen": "2026-12-23T16:53:39+00:00",
+        "headline_own": "Данис Зарипов и другие хоккеисты пополнили Зал славы отечественного хоккея"
+      },
+      {
+        "key": "9460723e34",
+        "title": "В УЕФА опровергли информацию о создании четвертого еврокубка",
+        "summary": "УЕФА опроверг информацию о возможном создании четвертого еврокубка, сообщил журналист французского издания Footmercato Валентин Фейетт.",
+        "lang": "ru",
+        "sport": "football",
+        "outlets": 2,
+        "growth": 0,
+        "heat": 8.23,
+        "published": "2026-12-23T16:26:00+00:00",
+        "latest": "2026-12-23T16:26:00+00:00",
+        "refs": [
+          {
+            "source": "Спорт-Экспресс",
+            "link": "https://www.sport-express.ru/football/foreign/news/v-uefa-oprovergli-informaciyu-o-sozdanii-chetvertogo-evrokubka-2489333/",
+            "title": "В УЕФА опровергли информацию о создании четвертого еврокубка"
+          },
+          {
+            "source": "Championat",
+            "link": "https://www.championat.com/football/news-6752036-v-uefa-oprovergli-sluhi-o-vozmozhnom-sozdanii-chetvyortogo-evrokubka.html",
+            "title": "В УЕФА опровергли слухи о возможном создании четвёртого еврокубка"
+          }
+        ],
+        "first_seen": "2026-12-23T16:53:39+00:00",
+        "headline_own": "УЕФА опроверг сообщения о запуске четвертого еврокубкового турнира"
+      },
+      {
+        "key": "a3ca2fcffa",
+        "title": "Батраков не попал в стартовый состав «Галатасарая» на кубковый матч с «Мушспором»",
+        "summary": "«Галатасарай» назвал стартовый состав на матч пятого раунда Кубка Турции против «Мушспора».",
+        "lang": "ru",
+        "sport": null,
+        "outlets": 2,
+        "growth": 0,
+        "heat": 7.65,
+        "published": "2026-12-23T16:46:00+00:00",
+        "latest": "2026-12-23T16:46:00+00:00",
+        "refs": [
+          {
+            "source": "Спорт-Экспресс",
+            "link": "https://www.sport-express.ru/football/turkey/news/galatasaraya-mushspor-startovye-sostavy-komand-na-match-kubka-turcii-23-dekabrya-2026-2489355/",
+            "title": "Батраков не попал в стартовый состав «Галатасарая» на кубковый матч с «Мушспором»"
+          },
+          {
+            "source": "Championat",
+            "link": "https://www.championat.com/football/news-6752082-batrakov-ostalsya-v-zapase-galatasaraya-na-match-kubka-turcii-s-mushspor.html",
+            "title": "Батраков остался в запасе «Галатасарая» на матч Кубка Турции с «Мушспором»"
+          }
+        ],
+        "first_seen": "2026-12-23T16:53:39+00:00",
+        "headline_own": "Батраков начнет встречу Кубка Турции против «Мушспора» на скамейке запасных"
       }
     ]
   },
   "spotlight_history": {
     "en": [
-      "combat",
       "tennis",
       "football",
       "combat",
@@ -5815,10 +5964,10 @@
       "combat",
       "tennis",
       "football",
-      "combat"
+      "combat",
+      "tennis"
     ],
     "ru": [
-      "olympic",
       "hockey",
       "football",
       "tennis",
@@ -5827,7 +5976,8 @@
       "hockey",
       "hockey",
       "olympic",
-      "tennis"
+      "tennis",
+      "football"
     ],
     "zh": [
       "olympic",
@@ -5835,71 +5985,92 @@
     ]
   },
   "spotlight": {
-    "en": {
-      "sport": "combat",
-      "total": 7,
+    "en": {},
+    "zh": {},
+    "ru": {
+      "sport": "football",
+      "total": 8,
       "items": [
         {
-          "key": "9b51d8d3aa",
-          "title": "Tommy McMillen draws Tony Ferguson in RAF Wrestling debut at RAF 17",
-          "summary": "Tommy McMillen will make his Real American Freestyle debut against Tony Ferguson at RAF 17 on Jan. 23 at Bojangles Coliseum in Charlotte, North Carolina.",
-          "lang": "en",
-          "sport": "combat",
-          "outlets": 3,
-          "growth": 0,
-          "heat": 9.42,
-          "published": "2026-12-23T01:26:07+00:00",
-          "latest": "2026-12-23T01:26:07+00:00",
-          "refs": [
-            {
-              "source": "Sherdog",
-              "link": "https://www.sherdog.com/news/news/Tommy-McMillen-draws-Tony-Ferguson-in-RAF-Wrestling-debut-at-RAF-17-204100",
-              "title": "Tommy McMillen draws Tony Ferguson in RAF Wrestling debut at RAF 17"
-            },
-            {
-              "source": "MMA Fighting",
-              "link": "https://www.mmafighting.com/raf-wrestling/527612/tommy-mcmillen-takes-on-tony-ferguson-at-raf-17",
-              "title": "Tommy McMillen takes on Tony Ferguson at RAF 17"
-            },
-            {
-              "source": "Yahoo Sports – MMA",
-              "link": "https://sports.yahoo.com/mma/articles/tommy-mcmillen-takes-ufc-legend-220000252.html",
-              "title": "Tommy McMillen takes on UFC legend at RAF 17"
-            }
-          ],
-          "first_seen": "2026-12-23T01:43:17+00:00",
-          "headline_own": "Tommy McMillen set to face Tony Ferguson in RAF 17 wrestling match"
-        },
-        {
-          "key": "ff809e6087",
-          "title": "UFC legend: If Justin Gaethje doesn't retire, he should fight Conor McGregor",
-          "summary": "Georges St-Pierre wants UFC lightweight champion Justin Gaethje to chase a massive fight before calling it a career.",
-          "lang": "en",
-          "sport": "combat",
+          "key": "0f392a4b39",
+          "title": "В «Спартаке» рассказали, как удалось отправить юношескую команду на турнир в Чили",
+          "summary": "Заместитель генерального директора «Спартака» по российскому направлению селекции и развитию молодёжного футбола Андрей Мовсесьян раскрыл подробности организации поездки юношеской команды красно-белых на международный турнир Copa UC в Чили.",
+          "lang": "ru",
+          "sport": "football",
           "outlets": 2,
           "growth": 0,
-          "heat": 6.62,
-          "published": "2026-12-22T15:01:19+00:00",
-          "latest": "2026-12-22T15:39:22+00:00",
+          "heat": 7.8,
+          "published": "2026-12-23T16:30:05+00:00",
+          "latest": "2026-12-23T16:30:05+00:00",
           "refs": [
             {
-              "source": "Yahoo Sports – MMA",
-              "link": "https://sports.yahoo.com/mma/articles/ufc-legend-justin-gaethje-doesnt-150119694.html",
-              "title": "UFC legend: If Justin Gaethje doesn't retire, he should fight Conor McGregor"
+              "source": "Championat",
+              "link": "https://www.championat.com/football/news-6751934-v-spartake-rasskazali-kak-udalos-otpravit-yunosheskuyu-komandu-na-turnir-v-chili.html",
+              "title": "В «Спартаке» рассказали, как удалось отправить юношескую команду на турнир в Чили"
             },
             {
-              "source": "MMA Fighting",
-              "link": "https://www.mmafighting.com/ufc/527489/matt-brown-disagrees-with-dana-white-on-conor-mcgregors-future-based-on-1-key-factor",
-              "title": "Matt Brown disagrees with Dana White on Conor McGregor’s future based on 1 key factor"
+              "source": "Sports.ru",
+              "link": "https://www.sports.ru/football/1117488716-posolstvo-ukrainy-v-chili-pisalo-notu-protesta-protiv-uchastiya-yunosh.html",
+              "title": "Посольство Украины в Чили писало ноту протеста против участия юношеской команды «Спартака» в турнире Copa UC, подтвердил Мовсесьян: «Было бы удивительно, если было бы по-другому»"
             }
           ],
-          "first_seen": "2026-12-22T17:43:26+00:00",
-          "headline_own": "UFC veteran suggests Conor McGregor fight for Justin Gaethje"
+          "first_seen": "2026-12-23T16:53:39+00:00",
+          "headline_own": "В «Спартаке» сообщили об отправке юношей в Чили на фоне протестов"
+        },
+        {
+          "key": "515355cb80",
+          "title": "Луис Энрике заявил, что «ПСЖ» не будет искать замену Кварацхелии и Дуэ на трансферном рынке",
+          "summary": "Главный тренер «ПСЖ» Луис Энрике заявил, что парижский клуб не намерен приобретать новых футболистов в зимнее трансферное окно исключительно из-за тяжелых травм нападающих Хвичи Кварацхелии и Дезире Дуэ.",
+          "lang": "ru",
+          "sport": "football",
+          "outlets": 2,
+          "growth": 0,
+          "heat": 7.67,
+          "published": "2026-12-23T15:32:00+00:00",
+          "latest": "2026-12-23T16:04:53+00:00",
+          "refs": [
+            {
+              "source": "Спорт-Экспресс",
+              "link": "https://www.sport-express.ru/football/france/news/luis-enrike-zayavil-chto-pszh-ne-budet-iskat-zamenu-kvarachelii-i-due-na-transfernom-rynke-2489322/",
+              "title": "Луис Энрике заявил, что «ПСЖ» не будет искать замену Кварацхелии и Дуэ на трансферном рынке"
+            },
+            {
+              "source": "Championat",
+              "link": "https://www.championat.com/football/news-6752052-luis-enrike-otreagiroval-na-vyskazyvaniya-mourinyu-v-adres-barselony.html",
+              "title": "Луис Энрике отреагировал на высказывания Моуринью в адрес «Барселоны»"
+            }
+          ],
+          "first_seen": "2026-12-23T16:53:39+00:00",
+          "headline_own": "Луис Энрике исключил трансферы в «ПСЖ» на замену Кварацхелии и Дуэ"
+        },
+        {
+          "key": "9dec183a69",
+          "title": "Бывший защитник «Бромли» Дебра читал роман Достоевского во время восстановления от травмы",
+          "summary": "Бывший защитник английского «Бромли» Джесси Дебра рассказал, что во время восстановления после тяжелой травмы увлекся литературой. Одним из прочитанных футболистом произведений стали «Записки из подполья» Федора Достоевского.",
+          "lang": "ru",
+          "sport": "football",
+          "outlets": 2,
+          "growth": 0,
+          "heat": 7.14,
+          "published": "2026-12-23T14:04:00+00:00",
+          "latest": "2026-12-23T14:04:00+00:00",
+          "refs": [
+            {
+              "source": "Спорт-Экспресс",
+              "link": "https://www.sport-express.ru/football/england/news/byvshiy-zaschitnik-bromli-debra-chital-roman-dostoevskogo-vo-vremya-vosstanovleniya-ot-travmy-2489300/",
+              "title": "Бывший защитник «Бромли» Дебра читал роман Достоевского во время восстановления от травмы"
+            },
+            {
+              "source": "РИА Новости Спорт",
+              "link": "https://ria.ru/20261223/futbol-2140736351.html",
+              "title": "Дебра признался, что начал читать Достоевского во время лечения от травмы"
+            }
+          ],
+          "first_seen": "2026-12-23T16:53:39+00:00",
+          "headline_own": "Экс-игрок «Бромли» Дебра рассказал о чтении Достоевского в период травмы"
         }
       ]
-    },
-    "zh": {},
-    "ru": {}
+    }
   },
   "local": {
     "en": [],
@@ -5907,25 +6078,6 @@
     "ru": []
   },
   "own_headlines": {
-    "ru:f17ce36214": "«Байер» вышел на первое место в таблице немецкой Бундеслиги",
-    "ru:7a5cef009a": "«Нью-Джерси» одолел «Бостон» благодаря результативным действиям Грицюка",
-    "ru:71a8434030": "«Нью-Джерси» переиграл «Бостон» в матче регулярного чемпионата НХЛ",
-    "ru:84c5e215eb": "Тренер «Адмирала» Браташ высказался об уступке «Салавату Юлаеву»",
-    "ru:00b8e165b1": "«Спартак» одержал победу над клубом «Шанхай Дрэгонс»",
-    "ru:7ac67625fb": "Защитник Шефер назвал одноклубника Сорокина сильнейшим вратарем лиги",
-    "en:2c5a1d37a9": "Coventry secures draw at Bournemouth with late goal from Sakamoto",
-    "en:b88e014eb7": "Picklum secures second straight surfing title as Medina wins fourth",
-    "en:6c91f63697": "Doncic and Reaves guide Lakers past Timberwolves as Edwards reacts",
-    "ru:bc51d5d449": "«Барселона» разгромила «Реал Сосьедад», вратарь каталонцев травмирован",
-    "ru:7c76c7319d": "Минское «Динамо» победило ЦСКА и одержало третью победу подряд",
-    "ru:9cfdf1e3a2": "«Ювентус» забил три безответных мяча в гостях у «Ромы»",
-    "ru:30ccf3fe84": "«ПСЖ» разгромил соперника в Кубке Франции без участия Сафонова",
-    "ru:4671b99225": "«Лейпциг» обыграл дортмундскую «Боруссию» в матче Бундеслиги",
-    "ru:633bba502f": "Капризов вернулся в состав и сыграл в НХЛ после пропуска трех матчей",
-    "en:6a3038ab10": "Bucks lose two first-round draft picks and receive $15 million fine from NBA",
-    "en:0af19c0029": "Khamzat Chimaev swiftly stops Rashad Evans and asks for Georges St-Pierre bout",
-    "en:385ee4cf63": "Ten-man Barcelona defeat Real Sociedad 3-0 behind Raphinha's brace",
-    "en:b61f285403": "Haaland nets two goals as Manchester City defeat Hull",
     "en:07014ecc06": "Maresca addresses Donnarumma's errors following latest Manchester City match",
     "en:0256422d25": "De Zerbi claims Tottenham were denied an obvious spot kick against Liverpool",
     "en:86e6f13fb9": "Arteta and Pochettino reflect on evolving dynamic amid past rivalry",
@@ -6306,6 +6458,25 @@
     "ru:a91151a97e": "Евгений Корешков ушел из тренерского штаба «Спартака»",
     "ru:772e4e5197": "Теннисист Сантильян отстранен на семь лет из-за допинга",
     "ru:dea922d341": "Форвард «Спартака» Комтуа оштрафован КХЛ за потасовку в матче с «Динамо»",
-    "ru:0c45c63778": "Роднина высказалась о заявлении Загитовой о завершении карьеры"
+    "ru:0c45c63778": "Роднина высказалась о заявлении Загитовой о завершении карьеры",
+    "en:6e70d1e929": "Enzo Maresca backs Geronimo Rulli and defends Gianluigi Donnarumma",
+    "en:946256957b": "Sunderland forward Brobbey sidelined by major injury problem",
+    "en:6b7d8300e2": "Enzo Maresca supports Gianluigi Donnarumma and defends James Trafford sale",
+    "en:0f8fbdbc0c": "Cole Palmer has residence broken into while playing for Chelsea",
+    "en:8aa3e14bc9": "Virgil van Dijk is an injury question mark for Liverpool ahead of Hull game",
+    "en:1cb3495603": "Detroit Pistons overcome Thunder despite missing key players",
+    "en:76565f404f": "Bukayo Saka nears return to action for Arsenal",
+    "ru:8386aff4d3": "«Сибирь» обыграла «Адмирал», продлив серию поражений соперника",
+    "ru:b7ccb2ee42": "СБР выразил неудовлетворение решением CAS по иску к IBU",
+    "ru:34f08cc166": "Александер Чеферин высказался о сплоченности футбольной Европы в 2026 году",
+    "ru:3f1ea3156d": "Лыжника Спицова и сноубордиста Логинова убрали из списка нейтральных атлетов FIS",
+    "ru:511d8f4681": "«Металлург» уступил «Трактору» и проиграл в КХЛ в третий раз подряд",
+    "ru:b4068b12c6": "Игрок «Аль-Насра» Анжело получил повреждение в финале против «Аль-Ахли»",
+    "ru:153a801431": "Данис Зарипов и другие хоккеисты пополнили Зал славы отечественного хоккея",
+    "ru:9460723e34": "УЕФА опроверг сообщения о запуске четвертого еврокубкового турнира",
+    "ru:a3ca2fcffa": "Батраков начнет встречу Кубка Турции против «Мушспора» на скамейке запасных",
+    "ru:0f392a4b39": "В «Спартаке» сообщили об отправке юношей в Чили на фоне протестов",
+    "ru:515355cb80": "Луис Энрике исключил трансферы в «ПСЖ» на замену Кварацхелии и Дуэ",
+    "ru:9dec183a69": "Экс-игрок «Бромли» Дебра рассказал о чтении Достоевского в период травмы"
   }
 }
