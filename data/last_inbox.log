@@ -1,8 +1,19 @@
-2026-12-24 01:03:19,887 INFO Updating story 2026-12-23-news-feabfc from inbox
-2026-12-24 01:03:19,887 INFO Adapting to zh ...
-2026-12-24 01:03:20,781 INFO Gemini models available: 32 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
-2026-12-24 01:03:42,994 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
-2026-12-24 01:03:43,093 INFO Stories kept out of Google: 76
-2026-12-24 01:03:49,234 INFO Website built: 171 published stories, 515 pages
-2026-12-24 01:03:49,234 INFO Imported 1 editor's article(s): 2026-12-23-news-feabfc
-2026-12-24 01:03:49,237 INFO Gemini today (2026-12-23, Pacific): gemini-3.8-flash 1 ok / 0 failed (1,042 in / 2,154 out tokens) · estimated cost if billed: US$0.009
+2026-12-24 07:48:53,999 INFO Importing editor's article: 2026-12-24-sea-title-races-christmas.md
+2026-12-24 07:48:53,999 INFO Adapting to zh ...
+2026-12-24 07:48:54,475 INFO Gemini models available: 32 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
+2026-12-24 07:49:16,495 INFO Looking up photos for 2026-12-24-news-6c5d57: ['Sultan Ibrahim Stadium', "Johor Darul Ta'zim F.C.", 'Thien Truong Stadium', 'Persija Jakarta', 'Arif Aiman', 'Jon Irazabal']
+2026-12-24 07:49:16,798 INFO Photo check Aerial_view_of_Sultan_Ibrahim_Stadium.jpg (Wikimedia Commons, 1226x676): OK, licence 'CC BY 3.0'
+2026-12-24 07:49:16,798 INFO Photo for 'Sultan Ibrahim Stadium': Aerial_view_of_Sultan_Ibrahim_Stadium.jpg (flyviz, CC BY 3.0)
+2026-12-24 07:49:17,629 INFO Photo check Sân_vận_động_Thiên_Trường.jpg (Wikimedia Commons, 1920x1280): OK, licence 'CC BY-SA 4.0'
+2026-12-24 07:49:17,629 INFO Photo for 'Thien Truong Stadium': Sân_vận_động_Thiên_Trường.jpg (ThoseDaysAreGone, CC BY-SA 4.0)
+2026-12-24 07:49:18,409 INFO Photo check Arif_Aiman_Hanapi-42.png (Wikimedia Commons, 1250x1250): OK, licence 'CC BY 4.0'
+2026-12-24 07:49:18,410 INFO Photo for 'Arif Aiman': Arif_Aiman_Hanapi-42.png (Abdullah suzuki, CC BY 4.0)
+2026-12-24 07:49:25,695 INFO Photo check 2026-12-24-news-6c5d57 #1 'Sultan Ibrahim Stadium': OK
+2026-12-24 07:49:32,816 INFO Photo check 2026-12-24-news-6c5d57 #2 'Thiên Trường Stadium': OK
+2026-12-24 07:49:42,931 INFO Photo check 2026-12-24-news-6c5d57 #3 'Arif Aiman': OK
+2026-12-24 07:49:43,098 INFO Exported 1 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-24
+2026-12-24 07:49:43,830 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
+2026-12-24 07:49:43,935 INFO Stories kept out of Google: 76
+2026-12-24 07:49:47,446 INFO Website built: 171 published stories, 515 pages
+2026-12-24 07:49:47,446 INFO Imported 1 editor's article(s): 2026-12-24-news-6c5d57
+2026-12-24 07:49:47,449 INFO Gemini today (2026-12-23, Pacific): gemini-3.8-flash 5 ok / 0 failed (6,759 in / 5,653 out tokens) · estimated cost if billed: US$0.026
