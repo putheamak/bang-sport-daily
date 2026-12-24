@@ -651,3 +651,12 @@
       caption: "China's Song Yadong at a UFC event in Macau"
     - commons: "File:Merab_Dvalishvili_at_UFC_316_(cropped).jpg"
       caption: "Georgia's Merab Dvalishvili at UFC 316 in 2025, during his reign as bantamweight champion"
+
+# 24 Dec 2026: Visakha 10-2 story (editor's article, Mak: post tonight). The photo check found the automatic
+# "P. O. Gai" photo WRONG (Soviet commander Hayk Bzhishkyan, same name), so it is removed. No free photo of the
+# renovated Visakha Stadium exists on Commons; Keo Soksela (Visakha vice-captain) stays, and the 10-2 card is kept.
+2026-12-24-news-7c76ed:
+  mode: replace
+  photos:
+    - commons: "File:Keo_Soksela.jpg"
+      caption: "Keo Soksela, Visakha's vice-captain, in Cambodia national team kit (2023)"
