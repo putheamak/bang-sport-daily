@@ -1,20 +1,8 @@
-2026-12-23 07:37:34,669 INFO Importing editor's article: 2026-12-23-song-yadong-merab-next.md
-2026-12-23 07:37:34,669 INFO Adapting to zh ...
-2026-12-23 07:37:35,387 INFO Gemini models available: 32 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
-2026-12-23 07:37:56,994 INFO Looking up photos for 2026-12-23-news-d5726c: ['Song Yadong', 'Merab Dvalishvili', 'Petr Yan', 'Umar Nurmagomedov', "Sean O'Malley"]
-2026-12-23 07:37:57,082 INFO Photo check Song_Yadong_at_UFC_Macau.jpg (Wikimedia Commons, 1179x1976): OK, licence 'CC BY 4.0'
-2026-12-23 07:37:57,082 INFO Photo for 'Song Yadong': Song_Yadong_at_UFC_Macau.jpg (Bandysputed, CC BY 4.0)
-2026-12-23 07:37:57,171 INFO Photo check Merab_Dvalishvili_at_UFC_316_(cropped).jpg (Wikimedia Commons, 622x893): OK, licence 'Public domain'
-2026-12-23 07:37:57,171 INFO Photo for 'Merab Dvalishvili': Merab_Dvalishvili_at_UFC_316_(cropped).jpg (Margo Martin, Public domain)
-2026-12-23 07:37:57,290 INFO Photo check Vladimir_Putin_at_award_ceremonies_(2026-04-22)_24(cropped).jpg (Wikimedia Commons, 991x1418): OK, licence 'CC BY 4.0'
-2026-12-23 07:37:57,290 INFO Photo for 'Petr Yan': Vladimir_Putin_at_award_ceremonies_(2026-04-22)_24(cropped).jpg (kremlin.ru, CC BY 4.0)
-2026-12-23 07:38:04,112 INFO Photo check 2026-12-23-news-d5726c #1 'Song Yadong': OK
-2026-12-23 07:38:09,897 INFO Photo check 2026-12-23-news-d5726c #2 'Merab Dvalishvili': OK
-2026-12-23 07:38:15,582 INFO Photo check 2026-12-23-news-d5726c #3 'Petr Yan': OK
-2026-12-23 07:38:15,770 INFO Exported 2 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-23
-2026-12-23 07:38:16,389 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
-2026-12-23 07:38:16,435 INFO Stories kept out of Google: 76
-2026-12-23 07:38:17,121 INFO IndexNow: 1 page(s) submitted (HTTP 200)
-2026-12-23 07:38:21,251 INFO Website built: 170 published stories, 513 pages
-2026-12-23 07:38:21,251 INFO Imported 1 editor's article(s): 2026-12-23-news-d5726c
-2026-12-23 07:38:21,254 INFO Gemini today (2026-12-22, Pacific): gemini-3.8-flash 12 ok / 1 failed (16,753 in / 9,433 out tokens) · estimated cost if billed: US$0.048
+2026-12-24 01:03:19,887 INFO Updating story 2026-12-23-news-feabfc from inbox
+2026-12-24 01:03:19,887 INFO Adapting to zh ...
+2026-12-24 01:03:20,781 INFO Gemini models available: 32 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
+2026-12-24 01:03:42,994 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
+2026-12-24 01:03:43,093 INFO Stories kept out of Google: 76
+2026-12-24 01:03:49,234 INFO Website built: 171 published stories, 515 pages
+2026-12-24 01:03:49,234 INFO Imported 1 editor's article(s): 2026-12-23-news-feabfc
+2026-12-24 01:03:49,237 INFO Gemini today (2026-12-23, Pacific): gemini-3.8-flash 1 ok / 0 failed (1,042 in / 2,154 out tokens) · estimated cost if billed: US$0.009

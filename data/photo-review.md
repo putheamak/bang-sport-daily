@@ -4,7 +4,7 @@ Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
-## ✅ live · Record Six Asian Qualifiers Reach Round Two at Ally Pally, but Nebrida Falls One Set Short
+## ✅ live · Hong Kong's Man Lok Leung Is Asia's Last Hope at Ally Pally After a Record Week for Asian Qualifiers
 `2026-12-23-news-feabfc` · 2026-12-23
 
 <img src="../docs/photos/c/ce970ad79b21f7fc-640.jpg" width="240" align="left" hspace="10">
