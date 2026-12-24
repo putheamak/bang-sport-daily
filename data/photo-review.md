@@ -4,20 +4,20 @@ Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
-## 📝 DRAFT · JDT Still Perfect, Nam Dinh Clear, Prachuap Stumble: Southeast Asia's Title Races at Christmas
+## ✅ live · JDT Still Perfect, Nam Dinh Clear, Prachuap Stumble: Southeast Asia's Title Races at Christmas
 `2026-12-24-news-6c5d57` · 2026-12-24
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/e/e0/Aerial_view_of_Sultan_Ibrahim_Stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+<img src="../docs/photos/c/638c6d81ae53bbde-640.jpg" width="240" align="left" hspace="10">
 
 **1. 🟢 OK** · cover<br>Caption: **Sultan Ibrahim Stadium**<br>2020 · CC BY 3.0 · [source](https://commons.wikimedia.org/wiki/File:Aerial_view_of_Sultan_Ibrahim_Stadium.jpg)<br>AI sees: _Aerial view of Sultan Ibrahim Stadium in Johor_
 <br clear="left">
 
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/S%C3%A2n_v%E1%BA%ADn_%C4%91%E1%BB%99ng_Thi%C3%AAn_Tr%C6%B0%E1%BB%9Dng.jpg/1280px-S%C3%A2n_v%E1%BA%ADn_%C4%91%E1%BB%99ng_Thi%C3%AAn_Tr%C6%B0%E1%BB%9Dng.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+<img src="../docs/photos/c/a95feee1dc8c61f0-640.jpg" width="240" align="left" hspace="10">
 
 **2. 🟢 OK**<br>Caption: **Thiên Trường Stadium**<br>2022 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:S%C3%A2n_v%E1%BA%ADn_%C4%91%E1%BB%99ng_Thi%C3%AAn_Tr%C6%B0%E1%BB%9Dng.jpg)<br>AI sees: _Thiên Trường Stadium in Nam Định, Vietnam_
 <br clear="left">
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Arif_Aiman_Hanapi-42.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+<img src="../docs/photos/c/85d1b944b236bfa3-640.jpg" width="240" align="left" hspace="10">
 
 **3. 🟢 OK**<br>Caption: **Arif Aiman**<br>2026 · CC BY 4.0 · [source](https://commons.wikimedia.org/wiki/File:Arif_Aiman_Hanapi-42.png)<br>AI sees: _footballer Arif Aiman wearing a Johor Darul Ta'zim jersey_
 <br clear="left">
