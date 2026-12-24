@@ -99,41 +99,8 @@
         "width": 1200,
         "height": 1559,
         "year": 2023,
-        "subject": "Keo Soksela",
-        "asked": "Keo Soksela",
-        "page_title": "Keo Soksela",
-        "check": {
-          "v": 2,
-          "key": "https://commons.wikimedia.org/wiki/file:keo_soksela.jpg|Keo Soksela",
-          "verdict": "ok",
-          "flags": [],
-          "shows": "Cambodian goalkeeper Keo Soksela wearing national team training gear",
-          "reason": "Accurately depicts Cambodian goalkeeper Keo Soksela in national team apparel with wrists taped.",
-          "by": "ai"
-        }
-      },
-      {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Gayk_Bzhishkyan.jpg/1280px-Gayk_Bzhishkyan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "page": "https://commons.wikimedia.org/wiki/File:Gayk_Bzhishkyan.jpg",
-        "artist": "Unknown author",
-        "license": "Public domain",
-        "license_url": "",
-        "description": "Gayk Bzhishkyan",
-        "width": 1200,
-        "height": 1692,
-        "year": 2022,
-        "subject": "Gaia Gai",
-        "asked": "P. O. Gai",
-        "page_title": "Gaia Gai",
-        "check": {
-          "v": 2,
-          "key": "https://commons.wikimedia.org/wiki/file:gayk_bzhishkyan.jpg|Gaia Gai",
-          "verdict": "wrong",
-          "flags": [],
-          "shows": "historical black-and-white portrait of a Soviet military commander in uniform with medals",
-          "reason": "The image shows historical Soviet military commander Hayk Bzhishkyan (Gaia Gai), not a modern football player.",
-          "by": "ai"
-        }
+        "subject": "Keo Soksela, Visakha's vice-captain, in Cambodia national team kit (2023)",
+        "editor": true
       },
       {
         "url": "../photos/card-2026-12-24-news-7c76ed.png",
@@ -161,7 +128,8 @@
         "area": "facts",
         "msg": "Strong claim 'unbeaten': confirm it in a source before publishing"
       }
-    ]
+    ],
+    "photos_override": "{\"mode\": \"replace\", \"photos\": [{\"caption\": \"Keo Soksela, Visakha's vice-captain, in Cambodia national team kit (2023)\", \"commons\": \"File:Keo_Soksela.jpg\"}]}"
   },
   {
     "id": "2026-12-24-news-6c5d57",

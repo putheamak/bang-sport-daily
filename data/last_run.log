@@ -1,6 +1,10 @@
-2026-12-23 20:07:30,320 INFO AI drafts allowed this run: 6 (limit 6 per Google billing day, which starts 15:00 Cambodia time)
-2026-12-23 20:07:30,477 INFO Drafts for review: 0 of 0 (others auto-rejected by the standards check)
-2026-12-23 20:07:30,659 INFO Wrote 0 new articles for 2026-12-24
-2026-12-23 20:07:30,679 ERROR No articles were written today — see the warnings above (data/last_run.log)
-2026-12-23 20:07:30,867 INFO Stories kept out of Google: 76
-2026-12-23 20:07:37,054 INFO Website built: 171 published stories, 515 pages
+2026-12-24 08:37:47,038 INFO AI drafts allowed this run: 6 (limit 6 per Google billing day, which starts 15:00 Cambodia time)
+2026-12-24 08:37:47,187 INFO Drafts for review: 0 of 0 (others auto-rejected by the standards check)
+2026-12-24 08:37:47,388 INFO Photo check Keo_Soksela.jpg (Wikimedia Commons, 598x777): OK, licence 'CC BY-SA 4.0'
+2026-12-24 08:37:47,480 INFO Match card added to 2026-12-24-news-7c76ed
+2026-12-24 08:37:47,480 INFO Photos for 2026-12-24-news-7c76ed set from photos.yaml (2 photo(s))
+2026-12-24 08:37:47,572 INFO Wrote 0 new articles for 2026-12-24
+2026-12-24 08:37:47,594 ERROR No articles were written today — see the warnings above (data/last_run.log)
+2026-12-24 08:37:47,711 INFO Exported 2 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-24
+2026-12-24 08:37:47,879 INFO Stories kept out of Google: 76
+2026-12-24 08:37:54,372 INFO Website built: 172 published stories, 517 pages
