@@ -5,7 +5,7 @@
     "date": "2026-12-24",
     "created": "2026-12-24T14:57:35+07:00",
     "type": "news",
-    "status": "draft",
+    "status": "published",
     "model": "editor",
     "sport": "football",
     "tags": [
@@ -54,7 +54,16 @@
         "url": "https://en.wikipedia.org/wiki/Visakha_FC"
       }
     ],
-    "published_to": [],
+    "published_to": [
+      {
+        "channel": "telegram-en",
+        "at": "2026-12-24T20:02:36+07:00"
+      },
+      {
+        "channel": "telegram-zh",
+        "at": "2026-12-24T20:02:36+07:00"
+      }
+    ],
     "en": {
       "headline": "Ten Goals in Their Tenth Year: Visakha Chase a First CPL Title, but Svay Rieng Have a Game in Hand",
       "subheadline": "Visakha beat RCAF 10-2 at their renovated ground and lead by two points. Over the next week, Svay Rieng's two games could put them top for New Year.",
@@ -119,17 +128,13 @@
     ],
     "standards": [
       {
-        "level": "BLOCK",
-        "area": "photos",
-        "msg": "Photo 2 captioned 'Gaia Gai' looks WRONG (shows historical black-and-white portrait of a Soviet military commander in uniform with medals; The image shows historical Soviet military commander Hayk Bzhishkyan (Gaia Gai), not a modern football player.). Replace or remove it in photos.yaml — see data/photo-review.md"
-      },
-      {
         "level": "INFO",
         "area": "facts",
         "msg": "Strong claim 'unbeaten': confirm it in a source before publishing"
       }
     ],
-    "photos_override": "{\"mode\": \"replace\", \"photos\": [{\"caption\": \"Keo Soksela, Visakha's vice-captain, in Cambodia national team kit (2023)\", \"commons\": \"File:Keo_Soksela.jpg\"}]}"
+    "photos_override": "{\"mode\": \"replace\", \"photos\": [{\"caption\": \"Keo Soksela, Visakha's vice-captain, in Cambodia national team kit (2023)\", \"commons\": \"File:Keo_Soksela.jpg\"}]}",
+    "published_at": "2026-12-24T20:02:36+07:00"
   },
   {
     "id": "2026-12-24-news-6c5d57",

@@ -4,10 +4,10 @@ Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
-## 📝 DRAFT · Ten Goals in Their Tenth Year: Visakha Chase a First CPL Title, but Svay Rieng Have a Game in Hand
+## ✅ live · Ten Goals in Their Tenth Year: Visakha Chase a First CPL Title, but Svay Rieng Have a Game in Hand
 `2026-12-24-news-7c76ed` · 2026-12-24
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/4/4f/Keo_Soksela.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+<img src="../docs/photos/c/857aed13798350c1.jpg" width="240" align="left" hspace="10">
 
 **1. ⚪ not checked** · cover<br>Caption: **Keo Soksela, Visakha's vice-captain, in Cambodia national team kit (2023)**<br>2023 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Keo_Soksela.jpg)
 <br clear="left">
