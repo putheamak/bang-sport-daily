@@ -1,8 +1,28 @@
 # Photo review — 2026-12-24
 
-Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look at: 0**
+Drafts and stories published in the last 3 days. **🔴 wrong: 1 · 🟠 to look at: 0**
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
+
+## 📝 DRAFT · Ten Goals in Their Tenth Year: Visakha Chase a First CPL Title, but Svay Rieng Have a Game in Hand
+`2026-12-24-news-7c76ed` · 2026-12-24
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/4/4f/Keo_Soksela.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+
+**1. 🟢 OK** · cover<br>Caption: **Keo Soksela**<br>2023 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Keo_Soksela.jpg)<br>AI sees: _Cambodian goalkeeper Keo Soksela wearing national team training gear_
+<br clear="left">
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Gayk_Bzhishkyan.jpg/1280px-Gayk_Bzhishkyan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**2. 🔴 WRONG**<br>Caption: **Gaia Gai**<br>Asked for: P. O. Gai → got page: Gaia Gai<br>2022 · Public domain · [source](https://commons.wikimedia.org/wiki/File:Gayk_Bzhishkyan.jpg)<br>AI sees: _historical black-and-white portrait of a Soviet military commander in uniform with medals_<br>Why: The image shows historical Soviet military commander Hayk Bzhishkyan (Gaia Gai), not a modern football player.
+<br clear="left">
+
+<img src="../docs/photos/card-2026-12-24-news-7c76ed.png" width="240" align="left" hspace="10">
+
+**3. 🟢 our score card**<br>Caption: **Visakha 10 - 2 RCAF · Cambodian Premier League · Round 12**<br>2026 · Own work
+<br clear="left">
+
+---
 
 ## ✅ live · JDT Still Perfect, Nam Dinh Clear, Prachuap Stumble: Southeast Asia's Title Races at Christmas
 `2026-12-24-news-6c5d57` · 2026-12-24
