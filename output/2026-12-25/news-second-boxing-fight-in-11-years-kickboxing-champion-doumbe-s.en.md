@@ -34,3 +34,4 @@ The result will interest Southeast Asia's striking world, where kickboxing, Muay
 - [Al Jazeera: Jake Paul to fight MMA star Cédric Doumbé (2 Nov 2026)](https://www.aljazeera.com/sports/2026/11/2/jake-paul-to-fight-mma-star-cedric-doumbe)
 - [Sherdog: PFL adds former Glory welterweight kickboxing champ Cédric Doumbé (May 2023)](https://www.sherdog.com/news/news/PFL-Adds-Former-Glory-Welterweight-Kickboxing-Champ-Cedric-Doumbe-189957)
 - [Wikipedia: Cédric Doumbé](https://en.wikipedia.org/wiki/C%C3%A9dric_Doumb%C3%A9)
+- [K-1 (official): K-1 World MAX 2026 Final 8 match-ups](https://www.k-1.world/archives/2283)
