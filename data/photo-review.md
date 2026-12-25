@@ -7,9 +7,9 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 ## 📝 DRAFT · Lorn Panha at K-1 World MAX: Cambodia Start Time, How to Watch and His Route to the Title
 `2026-12-26-news-7f97a1` · 2026-12-26
 
-<img src="../docs/photos/k1-panha-buakaw.jpg" width="240" align="left" hspace="10">
+<img src="../docs/photos/k1-panha-buakaw-v2.jpg" width="240" align="left" hspace="10">
 
-**1. ⚪ not checked** · cover<br>Caption: **Cambodia's Lorn Panha (left, photo from 2023) and Thailand's Buakaw Banchamek both fight at K-1 World MAX in Yokohama on 29 December**<br>2015 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Lorn_Panh.jpg)
+**1. ⚪ not checked** · cover<br>Caption: **Cambodia's Lorn Panha (left, photo from 2023) and Thailand's Buakaw Banchamek (photo from 2015) both fight at K-1 World MAX in Yokohama on 29 December**<br>2015 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Lorn_Panh.jpg)
 <br clear="left">
 
 <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Lorn_Panh.jpg/1280px-Lorn_Panh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">

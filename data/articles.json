@@ -79,9 +79,9 @@
     },
     "images": [
       {
-        "url": "../photos/k1-panha-buakaw.jpg",
+        "url": "../photos/k1-panha-buakaw-v2.jpg",
         "page": "https://commons.wikimedia.org/wiki/File:Lorn_Panh.jpg",
-        "subject": "Cambodia's Lorn Panha (left, photo from 2023) and Thailand's Buakaw Banchamek both fight at K-1 World MAX in Yokohama on 29 December",
+        "subject": "Cambodia's Lorn Panha (left, photo from 2023) and Thailand's Buakaw Banchamek (photo from 2015) both fight at K-1 World MAX in Yokohama on 29 December",
         "artist": "Lorn Panha: Mao Piseth; Buakaw Banchamek: Teerawat yioyim",
         "license": "CC BY-SA 4.0",
         "license_url": "",
@@ -128,7 +128,7 @@
     ],
     "updated_at": "2026-12-26T00:41:45+07:00",
     "translated_at": "2026-12-26T00:41:45+07:00",
-    "photos_override": "{\"mode\": \"replace\", \"photos\": [{\"caption\": \"Cambodia's Lorn Panha (left, photo from 2023) and Thailand's Buakaw Banchamek both fight at K-1 World MAX in Yokohama on 29 December\", \"combine\": [{\"commons\": \"Lorn Panh.jpg\", \"label\": \"Lorn Panha\"}, {\"commons\": \"Picbuakaw.jpg\", \"label\": \"Buakaw Banchamek\"}], \"name\": \"k1-panha-buakaw.jpg\"}, {\"caption\": \"Lorn Panha faces Australia's Zack Pankhurst in the K-1 World MAX quarter-finals (photo from 2023)\", \"commons\": \"File:Lorn Panh.jpg\"}]}"
+    "photos_override": "{\"mode\": \"replace\", \"photos\": [{\"aspect\": 0, \"caption\": \"Cambodia's Lorn Panha (left, photo from 2023) and Thailand's Buakaw Banchamek (photo from 2015) both fight at K-1 World MAX in Yokohama on 29 December\", \"combine\": [{\"commons\": \"Lorn Panh.jpg\", \"label\": \"Lorn Panha\"}, {\"commons\": \"Picbuakaw.jpg\", \"label\": \"Buakaw Banchamek\"}], \"name\": \"k1-panha-buakaw-v2.jpg\"}, {\"caption\": \"Lorn Panha faces Australia's Zack Pankhurst in the K-1 World MAX quarter-finals (photo from 2023)\", \"commons\": \"File:Lorn Panh.jpg\"}]}"
   },
   {
     "id": "2026-12-25-news-15b8bb",
