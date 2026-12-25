@@ -1992,3 +1992,12 @@ def test_youtube_embed_is_click_to_load_privacy_mode():
     assert parse_embed("https://www.youtube.com/shorts/hVHK3BJB5Oc").get("vertical")
     html = _embed(e, "en")
     assert "Show the video" in html and "Watch on YouTube" in html and "<iframe" not in html
+
+
+def test_section_and_info_pages_have_real_meta_descriptions():
+    """Editor, 25 Dec 2026: Bing flagged pages whose description was one word (e.g. "Tennis")."""
+    from sportnews.site import META_DESC, NAV_ORDER, meta_desc
+    assert set(NAV_ORDER) <= set(META_DESC)
+    assert all(120 <= len(d) <= 160 for d in META_DESC.values()), {k: len(d) for k, d in META_DESC.items()}
+    assert len(set(META_DESC.values())) == len(META_DESC)
+    assert meta_desc("tennis", "zh", "网球") == "网球"

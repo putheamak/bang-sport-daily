@@ -407,6 +407,33 @@ def _seo_noindex(cfg, path: str) -> bool:
             or name in cfg.get("_noindex_slugs", ()))
 
 
+# 25 Dec 2026 (editor): Bing Webmaster Tools warned that these pages had almost no meta description (the tennis page's
+# was just "Tennis"). English only: the Chinese and Russian pages are out of search. 120-160 characters each, and
+# only what the page really holds.
+META_DESC = {
+    "home": "Independent sport news from Phnom Penh: Cambodian and Southeast Asian football, Kun Khmer, badminton and tennis, plus the biggest events in world sport.",
+    "football": "Football news and analysis with a Southeast Asian focus: the Cambodian Premier League, Shopee Cup, AFC competitions, national teams and major world stories.",
+    "basketball": "Basketball news from Asia and beyond: Gilas Pilipinas, China and the FIBA World Cup qualifiers, plus selected NBA stories, with sources on every report.",
+    "tennis": "Tennis news with an Asian angle: Alex Eala, Janice Tjen and the region's rising players, plus the Grand Slams, the Davis Cup and the stories behind them.",
+    "combat": "Kun Khmer, Muay Thai, kickboxing, boxing and MMA news: Cambodian and Southeast Asian fighters, K-1, ONE Championship, UFC results and what comes next.",
+    "motorsport": "Formula 1 and MotoGP news and analysis: race results, driver moves, the calendar and what the big decisions in motorsport mean for fans in Southeast Asia.",
+    "olympic": "Badminton, table tennis, swimming, squash, athletics and more: Olympic sport news with a focus on Southeast Asian and Asian athletes and their road to 2028.",
+    "hockey": "Ice hockey news from the NHL and Russia's KHL: results, trades and milestones, told clearly for readers in Asia and around the world, with sources listed.",
+    "cricket": "Cricket news from around the world, from international tournaments and host decisions to the players who shape the game, with sources listed on every story.",
+    "history": "On this day in sport: the matches, records and turning points that changed football, boxing, Formula 1, chess and more, retold with sources on every story.",
+    "athlete_story": "Life stories of athletes from Cambodia, Southeast Asia and the world: where they came from, the setbacks they faced and how they reached the top of sport.",
+    "about": "About Bang Sport Daily: who runs this sport news site from Phnom Penh, Cambodia, how stories are written with AI assistance, and how each one is reviewed.",
+    "editorial": "How Bang Sport Daily works: our rules on sources, fact-checking, AI-assisted writing, human review, photos and corrections, and the things we never publish.",
+    "privacy": "How Bang Sport Daily handles your data: no accounts, no cookies of our own, cookie-free visit counts, and embedded posts that load only when you click them.",
+    "terms": "Terms of use for Bang Sport Daily: how you may quote and link to our stories, who owns the photos, and why nothing on this site is betting advice.",
+    "contact": "Contact Bang Sport Daily in Phnom Penh, Cambodia, by email for corrections, questions, photo credits or takedown requests. We reply within a few working days.",
+}
+
+
+def meta_desc(key: str, lang: str, fallback: str) -> str:
+    return META_DESC.get(key, fallback) if lang == "en" else fallback
+
+
 def _page(cfg, lang, title, desc, body, alternates: dict[str, str], canonical: str, extra_head: str = "",
           ticker: list | None = None, og_image: str = "", active: str = "", noindex: bool = False) -> str:
     base = _base(cfg)
@@ -769,7 +796,7 @@ def _home_page(cfg, lang, items, wire):
     alternates = {l: f"{l}/index.html" for l in LANGS}
     if not items:
         body = f'<div class="wrap"><p class="empty">{UI[lang]["empty"]}</p></div>'
-        return _page(cfg, lang, _site_name(cfg, lang), _tagline(cfg, lang), body, alternates, f"{lang}/index.html",
+        return _page(cfg, lang, _site_name(cfg, lang), meta_desc("home", lang, _tagline(cfg, lang)), body, alternates, f"{lang}/index.html",
                      _website_ld(cfg, lang), active="home")
     news = [a for a in items if a["type"] == "news"] or items
     lead = news[0]
@@ -815,7 +842,7 @@ def _home_page(cfg, lang, items, wire):
   {_rail(cfg, lang, wire, tp=_tp_box(cfg, lang))}
 </div>
 {feat}"""
-    return _page(cfg, lang, f"{_site_name(cfg, lang)} — {_tagline(cfg, lang)}", _tagline(cfg, lang), body, alternates,
+    return _page(cfg, lang, f"{_site_name(cfg, lang)} — {_tagline(cfg, lang)}", meta_desc("home", lang, _tagline(cfg, lang)), body, alternates,
                  f"{lang}/index.html", _website_ld(cfg, lang), ticker=items,
                  og_image=_og_img(cfg, (lead.get("images") or [None])[0]), active="home")
 
@@ -856,7 +883,7 @@ def _section_page(cfg, lang, key, items, wire):
     body = f"""<div class="wrap sechero k-{key}"><h1>{E(name)}</h1>
 {f'<p><span class="mono k-{key}">{E(initials(col))}</span> {E(col)} · <a href="about.html#columnists">{E(byline_note(cfg, lang))}</a></p>' if col and byline_mode(cfg) == "pen_names" else ''}</div>
 <div class="wrap homegrid"><div class="maincol"><div class="grid g3">{grid}</div></div>{_rail(cfg, lang, wire)}</div>"""
-    return _page(cfg, lang, f"{name} — {_site_name(cfg, lang)}", name, body, alternates, f"{lang}/{section_file(key)}", active=key,
+    return _page(cfg, lang, f"{name} — {_site_name(cfg, lang)}", meta_desc(key, lang, name), body, alternates, f"{lang}/{section_file(key)}", active=key,
                  noindex=not items)
 
 
@@ -897,7 +924,7 @@ def _about_page(cfg, lang):
                    for k, c in cols.items() if k != "default")
     html_body = (f'<div class="wrap"><article class="story narrow"><h1>{E(title)}</h1><div class="prose about">'
                  + body.format(author=E(cfg["site"]["author"]), rows=rows) + "</div></article></div>")
-    return _page(cfg, lang, f"{title} — {_site_name(cfg, lang)}", title, html_body,
+    return _page(cfg, lang, f"{title} — {_site_name(cfg, lang)}", meta_desc("about", lang, title), html_body,
                  {l: f"{l}/about.html" for l in LANGS}, f"{lang}/about.html")
 
 
@@ -928,7 +955,7 @@ def _legal_page(cfg, lang, key, store, **extra):
     text = body.format(author=E(cfg["site"]["author"]), updated=legal.UPDATED, year=datetime.now().year,
                        ai_name=ai_name, host=host, **extra)
     html_body = f'<div class="wrap"><article class="story narrow"><h1>{E(title)}</h1><div class="prose about">{text}</div></article></div>'
-    return _page(cfg, lang, f"{title} — {_site_name(cfg, lang)}", title, html_body,
+    return _page(cfg, lang, f"{title} — {_site_name(cfg, lang)}", meta_desc(key, lang, title), html_body,
                  {l: f"{l}/{key}.html" for l in LANGS}, f"{lang}/{key}.html")
 
 
@@ -1036,7 +1063,7 @@ def _rss(cfg, lang, items):
 # Absolute links (/en/, not en/): Cloudflare Pages used to serve this page for unknown addresses, and relative
 # links then built endless /en/en/en/... duplicates (21 Nov 2026). 404.html now stops that too.
 ROOT_INDEX = """<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{name}</title><link rel="canonical" href="{base}/"><link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="stylesheet" href="/style.css?v={ver}"></head><body class="pick">
+<title>{name}</title><meta name="description" content="{desc}"><link rel="canonical" href="{base}/"><link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="stylesheet" href="/style.css?v={ver}"></head><body class="pick">
 <main class="wrap"><h1 class="brand big"><b>BANG</b><span>SPORT</span><i>DAILY</i></h1>
 <div class="choose"><a href="/en/">English</a><a href="/zh/">中文</a><a href="/ru/">Русский</a></div></main>
 <script>try{{var l=(navigator.language||'en').slice(0,2);var m={{zh:'zh',ru:'ru',uk:'ru',be:'ru',kk:'ru'}}[l]||'en';
@@ -1140,7 +1167,7 @@ def build_site(cfg: dict) -> None:
             (d / "author.html").write_text(_author_page(cfg, lang, items), encoding="utf-8")
             urls.append(f"{lang}/author.html")
         urls.append(f"{lang}/index.html")
-    (DOCS / "index.html").write_text(ROOT_INDEX.format(name=E(cfg["site"]["name"]), ver=_css_ver(),
+    (DOCS / "index.html").write_text(ROOT_INDEX.format(name=E(cfg["site"]["name"]), ver=_css_ver(), desc=E(META_DESC["home"]),
                                                        base=E(_base(cfg))), encoding="utf-8")
     (DOCS / "404.html").write_text(NOT_FOUND.format(name=E(cfg["site"]["name"]), ver=_css_ver()), encoding="utf-8")
     base = _base(cfg)
