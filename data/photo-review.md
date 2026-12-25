@@ -4,26 +4,6 @@ Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
-## 📝 DRAFT · Second Boxing Fight in 11 Years: Kickboxing Champion Doumbé Stops Jake Paul With a Second Left in Round Six
-`2026-12-25-news-15b8bb` · 2026-12-25
-
-<img src="https://upload.wikimedia.org/wikipedia/commons/e/e1/Cedric-Doumbe-2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **Cédric Doumbé**<br>2016 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Cedric-Doumbe-2017.jpg)<br>AI sees: _close-up portrait of Cédric Doumbé smiling_
-<br clear="left">
-
-<img src="https://upload.wikimedia.org/wikipedia/commons/3/33/Jake_Paul_March_2026_%283x4_cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **Jake Paul**<br>2026 · Public domain · [source](https://commons.wikimedia.org/wiki/File:Jake_Paul_March_2026_(3x4_cropped).jpg)<br>AI sees: _portrait of Jake Paul wearing a suit and tie_<br>⚑ file looks like a non-sport scene (White House)
-<br clear="left">
-
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Coca-Cola_Arena_-_15_Nov_2019_.jpg/1280px-Coca-Cola_Arena_-_15_Nov_2019_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
-
-**3. 🟢 OK**<br>Caption: **Coca-Cola Arena**<br>2019 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Coca-Cola_Arena_-_15_Nov_2019_.jpg)<br>AI sees: _exterior of Coca-Cola Arena lit up at night_
-<br clear="left">
-
----
-
 ## ✅ live · Cambodia's Record 68 Medals Earn Third at Home as Vietnam Climb to Second With 28 Golds
 `2026-12-25-news-b11052` · 2026-12-25
 
@@ -40,6 +20,26 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 <img src="../docs/photos/c/42ad738b3db3fe33-640.jpg" width="240" align="left" hspace="10">
 
 **3. 🟢 OK**<br>Caption: **Kickboxing**<br>2005 · Public domain · [source](https://commons.wikimedia.org/wiki/File:USMC-050716-M-1837P-001.jpg)<br>AI sees: _A kickboxing match inside a ring_
+<br clear="left">
+
+---
+
+## ✅ live · Second Boxing Fight in 11 Years: Kickboxing Champion Doumbé Stops Jake Paul With a Second Left in Round Six
+`2026-12-25-news-15b8bb` · 2026-12-25
+
+<img src="../docs/photos/c/ba1db8623b9fcda0-640.jpg" width="240" align="left" hspace="10">
+
+**1. 🟢 OK** · cover<br>Caption: **Cédric Doumbé**<br>2016 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Cedric-Doumbe-2017.jpg)<br>AI sees: _close-up portrait of Cédric Doumbé smiling_
+<br clear="left">
+
+<img src="../docs/photos/c/e41fe9b36fc95eea-640.jpg" width="240" align="left" hspace="10">
+
+**2. 🟢 OK**<br>Caption: **Jake Paul**<br>2026 · Public domain · [source](https://commons.wikimedia.org/wiki/File:Jake_Paul_March_2026_(3x4_cropped).jpg)<br>AI sees: _portrait of Jake Paul wearing a suit and tie_<br>⚑ file looks like a non-sport scene (White House)
+<br clear="left">
+
+<img src="../docs/photos/c/8cfd72b622e7cae6-640.jpg" width="240" align="left" hspace="10">
+
+**3. 🟢 OK**<br>Caption: **Coca-Cola Arena**<br>2019 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Coca-Cola_Arena_-_15_Nov_2019_.jpg)<br>AI sees: _exterior of Coca-Cola Arena lit up at night_
 <br clear="left">
 
 ---
