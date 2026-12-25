@@ -4,7 +4,7 @@ Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
-## 📝 DRAFT · Lorn Panha at K-1 World MAX: Cambodia Start Time, How to Watch and His Route to the Title
+## ✅ live · Lorn Panha at K-1 World MAX: Cambodia Start Time, How to Watch and His Route to the Title
 `2026-12-26-news-7f97a1` · 2026-12-26
 
 <img src="../docs/photos/k1-panha-buakaw-v2.jpg" width="240" align="left" hspace="10">
@@ -12,7 +12,7 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 **1. ⚪ not checked** · cover<br>Caption: **Cambodia's Lorn Panha (left, photo from 2023) and Thailand's Buakaw Banchamek (photo from 2015) both fight at K-1 World MAX in Yokohama on 29 December**<br>2015 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Lorn_Panh.jpg)
 <br clear="left">
 
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Lorn_Panh.jpg/1280px-Lorn_Panh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+<img src="../docs/photos/c/e8e1a50f5e3cf8a4-640.jpg" width="240" align="left" hspace="10">
 
 **2. ⚪ not checked**<br>Caption: **Lorn Panha faces Australia's Zack Pankhurst in the K-1 World MAX quarter-finals (photo from 2023)**<br>2023 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Lorn_Panh.jpg)
 <br clear="left">

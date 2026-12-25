@@ -5,7 +5,7 @@
     "date": "2026-12-26",
     "created": "2026-12-26T00:38:04+07:00",
     "type": "news",
-    "status": "draft",
+    "status": "published",
     "model": "editor",
     "sport": "combat",
     "tags": [
@@ -62,7 +62,16 @@
         "url": "https://bangsportdaily.com/en/buakaw-s-farewell-to-japan-and-lorn-panha-s-title-bid-share-"
       }
     ],
-    "published_to": [],
+    "published_to": [
+      {
+        "channel": "telegram-en",
+        "at": "2026-12-26T00:54:10+07:00"
+      },
+      {
+        "channel": "telegram-zh",
+        "at": "2026-12-26T00:54:10+07:00"
+      }
+    ],
     "en": {
       "headline": "Lorn Panha at K-1 World MAX: Cambodia Start Time, How to Watch and His Route to the Title",
       "subheadline": "The main card in Yokohama starts at noon in Cambodia on Tuesday, 29 December. Panha fights in the third bout and must win three times in one night to become champion.",
@@ -121,14 +130,15 @@
     ],
     "standards": [
       {
-        "level": "BLOCK",
+        "level": "WARN",
         "area": "photos",
-        "msg": "The cover photo is already the cover of another recent story. Choose a different free photo in photos.yaml (a person in the story, another view of the venue), or use publish-anyway if none exists"
+        "msg": "Cover photo is from 2015. Use the most recent free photo available (for example the latest title celebration), even if it is not from this event"
       }
     ],
     "updated_at": "2026-12-26T00:41:45+07:00",
     "translated_at": "2026-12-26T00:41:45+07:00",
-    "photos_override": "{\"mode\": \"replace\", \"photos\": [{\"aspect\": 0, \"caption\": \"Cambodia's Lorn Panha (left, photo from 2023) and Thailand's Buakaw Banchamek (photo from 2015) both fight at K-1 World MAX in Yokohama on 29 December\", \"combine\": [{\"commons\": \"Lorn Panh.jpg\", \"label\": \"Lorn Panha\"}, {\"commons\": \"Picbuakaw.jpg\", \"label\": \"Buakaw Banchamek\"}], \"name\": \"k1-panha-buakaw-v2.jpg\"}, {\"caption\": \"Lorn Panha faces Australia's Zack Pankhurst in the K-1 World MAX quarter-finals (photo from 2023)\", \"commons\": \"File:Lorn Panh.jpg\"}]}"
+    "photos_override": "{\"mode\": \"replace\", \"photos\": [{\"aspect\": 0, \"caption\": \"Cambodia's Lorn Panha (left, photo from 2023) and Thailand's Buakaw Banchamek (photo from 2015) both fight at K-1 World MAX in Yokohama on 29 December\", \"combine\": [{\"commons\": \"Lorn Panh.jpg\", \"label\": \"Lorn Panha\"}, {\"commons\": \"Picbuakaw.jpg\", \"label\": \"Buakaw Banchamek\"}], \"name\": \"k1-panha-buakaw-v2.jpg\"}, {\"caption\": \"Lorn Panha faces Australia's Zack Pankhurst in the K-1 World MAX quarter-finals (photo from 2023)\", \"commons\": \"File:Lorn Panh.jpg\"}]}",
+    "published_at": "2026-12-26T00:54:10+07:00"
   },
   {
     "id": "2026-12-25-news-15b8bb",
