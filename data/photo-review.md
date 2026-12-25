@@ -1,8 +1,23 @@
-# Photo review — 2026-12-25
+# Photo review — 2026-12-26
 
 Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look at: 0**
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
+
+## 📝 DRAFT · Lorn Panha at K-1 World MAX: Cambodia Start Time, How to Watch and His Route to the Title
+`2026-12-26-news-7f97a1` · 2026-12-26
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Lorn_Panh.jpg/1280px-Lorn_Panh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**1. 🟢 OK** · cover<br>Caption: **Lorn Panha**<br>2023 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Lorn_Panh.jpg)<br>AI sees: _Cambodian fighter posing in a ring with a Krud Kun Khmer championship belt_
+<br clear="left">
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Picbuakaw.jpg/1280px-Picbuakaw.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**2. 🟢 OK**<br>Caption: **Buakaw Banchamek**<br>2015 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Picbuakaw.jpg)<br>AI sees: _Buakaw Banchamek holding his championship belts at Banchamek Gym_
+<br clear="left">
+
+---
 
 ## ✅ live · Cambodia's Record 68 Medals Earn Third at Home as Vietnam Climb to Second With 28 Golds
 `2026-12-25-news-b11052` · 2026-12-25
@@ -110,41 +125,6 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 <img src="../docs/photos/c/f43049620751c3de.jpg" width="240" align="left" hspace="10">
 
 **2. ⚪ not checked**<br>Caption: **Georgia's Merab Dvalishvili at UFC 316 in 2025, during his reign as bantamweight champion**<br>2025 · Public domain · [source](https://commons.wikimedia.org/wiki/File:Merab_Dvalishvili_at_UFC_316_(cropped).jpg)
-<br clear="left">
-
----
-
-## ✅ live · Inoue Goes for a Fifth Weight Class Against Carrington, Chasing Asia's Filipino-Led Record Book
-`2026-12-22-news-e236be` · 2026-12-22
-
-<img src="../docs/photos/c/677d75c4fd040c42.jpg" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **Naoya Inoue**<br>2023 · CC BY 4.0 · [source](https://commons.wikimedia.org/wiki/File:Naoya_Inoue_20230302suports_03.jpg)<br>AI sees: _Naoya Inoue holding a trophy at an awards ceremony_
-<br clear="left">
-
-<img src="../docs/photos/c/a408de167b430ea4-640.jpg" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **Tokyo Dome**<br>2022 · CC BY 2.0 · [source](https://commons.wikimedia.org/wiki/File:Tokyo_Dome_(52480559907).jpg)<br>AI sees: _Exterior of the Tokyo Dome stadium_
-<br clear="left">
-
-<img src="../docs/photos/c/818b3457af3a3956-640.jpg" width="240" align="left" hspace="10">
-
-**3. 🟢 OK**<br>Caption: **Manny Pacquiao**<br>2025 · Public domain · [source](https://commons.wikimedia.org/wiki/File:Former_senator_Manny_Pacquiao_speaks_in_event_(10-01-2025)_(cropped).jpg)<br>AI sees: _Manny Pacquiao speaking into a microphone_
-<br clear="left">
-
----
-
-## ✅ live · Kun Khmer Goes National in Vietnam: 290 Fighters, 74 Golds and a Team for 2027
-`2026-12-22-news-c9aba4` · 2026-12-22
-
-<img src="../docs/photos/c/2dcb5f597366672a-640.jpg" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **Can Tho, which hosted Vietnam's first national Kun Khmer championship**<br>2021 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Can-tho-tuonglamphotos.jpg)
-<br clear="left">
-
-<img src="../docs/photos/c/d274d17a5100b244-640.jpg" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **A knee strike in a Kun Khmer bout, the Cambodian martial art now with its own national championship in Vietnam**<br>2023 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Kneestrike_kun_khmer.jpg)
 <br clear="left">
 
 ---
