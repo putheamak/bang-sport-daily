@@ -1,16 +1,9 @@
-2026-12-25 17:37:44,253 INFO Importing editor's article: 2026-12-26-lorn-panha-k1-how-to-watch.md
-2026-12-25 17:37:44,253 INFO Adapting to zh ...
-2026-12-25 17:37:44,674 INFO Gemini models available: 32 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
-2026-12-25 17:38:04,069 INFO Looking up photos for 2026-12-26-news-7f97a1: ['Lorn Panha', 'Buakaw Banchamek', 'Zack Pankhurst']
-2026-12-25 17:38:04,241 INFO Photo check Lorn_Panh.jpg (Wikimedia Commons, 1366x2048): OK, licence 'CC BY-SA 4.0'
-2026-12-25 17:38:04,241 INFO Photo for 'Lorn Panha': Lorn_Panh.jpg (Mao Piseth, CC BY-SA 4.0)
-2026-12-25 17:38:04,571 INFO Photo check Picbuakaw.jpg (Wikimedia Commons, 1915x2339): OK, licence 'CC BY-SA 4.0'
-2026-12-25 17:38:04,572 INFO Photo for 'Buakaw Banchamek': Picbuakaw.jpg (Teerawat yioyim, CC BY-SA 4.0)
-2026-12-25 17:38:12,398 INFO Photo check 2026-12-26-news-7f97a1 #1 'Lorn Panha': OK
-2026-12-25 17:38:18,238 INFO Photo check 2026-12-26-news-7f97a1 #2 'Buakaw Banchamek': OK
-2026-12-25 17:38:18,392 INFO Exported 1 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-26
-2026-12-25 17:38:19,021 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
-2026-12-25 17:38:19,127 INFO Stories kept out of Google: 76
-2026-12-25 17:38:22,544 INFO Website built: 175 published stories, 523 pages
-2026-12-25 17:38:22,544 INFO Imported 1 editor's article(s): 2026-12-26-news-7f97a1
-2026-12-25 17:38:22,547 INFO Gemini today (2026-12-25, Pacific): gemini-3.8-flash 4 ok / 0 failed (5,137 in / 4,912 out tokens) · estimated cost if billed: US$0.022
+2026-12-25 17:41:25,737 INFO Updating story 2026-12-26-news-7f97a1 from inbox
+2026-12-25 17:41:25,737 INFO Adapting to zh ...
+2026-12-25 17:41:26,305 INFO Gemini models available: 32 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
+2026-12-25 17:41:45,605 INFO Exported 1 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-26
+2026-12-25 17:41:46,372 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
+2026-12-25 17:41:46,474 INFO Stories kept out of Google: 76
+2026-12-25 17:41:49,950 INFO Website built: 175 published stories, 523 pages
+2026-12-25 17:41:49,950 INFO Imported 1 editor's article(s): 2026-12-26-news-7f97a1
+2026-12-25 17:41:49,953 INFO Gemini today (2026-12-25, Pacific): gemini-3.8-flash 5 ok / 0 failed (6,150 in / 7,076 out tokens) · estimated cost if billed: US$0.031

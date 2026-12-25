@@ -12,7 +12,7 @@ The preliminary bouts start at 11:00 Cambodia time and the main card at 12:00. P
 
 ## Where to watch
 
-**Cambodia:** K-1's event page lists Bayon TV, but that entry still carries the date of September's event. We found no confirmation of a Cambodian channel for 29 December, so check Bayon TV's schedule before the day.
+**Cambodia:** K-1's event page lists Bayon TV, but that entry still carries the date of September's event. By 26 December, no Cambodian channel for the 29 December card could be confirmed, so check Bayon TV's schedule before the day.
 
 **Online:** ABEMA Live is selling the 29 December card as a pay-per-view stream. K-1's list of countries for the service includes Thailand, Malaysia, Singapore, Indonesia and the Philippines, but not Cambodia.
 
