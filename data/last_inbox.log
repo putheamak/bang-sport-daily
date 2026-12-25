@@ -1,20 +1,9 @@
-2026-12-25 07:46:47,281 INFO Importing editor's article: 2026-12-25-doumbe-stops-jake-paul-dubai.md
-2026-12-25 07:46:47,281 INFO Adapting to zh ...
-2026-12-25 07:46:48,226 INFO Gemini models available: 32 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
-2026-12-25 07:47:08,434 INFO Looking up photos for 2026-12-25-news-15b8bb: ['Cédric Doumbé', 'Jake Paul', 'Coca-Cola Arena']
-2026-12-25 07:47:08,828 INFO Photo check Cedric-Doumbe-2017.jpg (Wikimedia Commons, 700x525): OK, licence 'CC BY-SA 4.0'
-2026-12-25 07:47:08,828 INFO Photo for 'Cédric Doumbé': Cedric-Doumbe-2017.jpg (Paulblank http://www.postproduktie.nl, CC BY-SA 4.0)
-2026-12-25 07:47:09,138 INFO Photo check Jake_Paul_March_2026_(3x4_cropped).jpg (Wikimedia Commons, 652x869): OK, licence 'Public domain'
-2026-12-25 07:47:09,138 INFO Photo for 'Jake Paul': Jake_Paul_March_2026_(3x4_cropped).jpg (The White House, Public domain)
-2026-12-25 07:47:09,473 INFO Photo check Coca-Cola_Arena_-_15_Nov_2019_.jpg (Wikimedia Commons, 6720x4480): OK, licence 'CC BY-SA 4.0'
-2026-12-25 07:47:09,474 INFO Photo for 'Coca-Cola Arena': Coca-Cola_Arena_-_15_Nov_2019_.jpg (Ninoksha Maria, CC BY-SA 4.0)
-2026-12-25 07:47:15,613 INFO Photo check 2026-12-25-news-15b8bb #1 'Cédric Doumbé': OK
-2026-12-25 07:47:22,702 INFO Photo check 2026-12-25-news-15b8bb #2 'Jake Paul': OK — file looks like a non-sport scene (White House)
-2026-12-25 07:47:28,975 INFO Photo check 2026-12-25-news-15b8bb #3 'Coca-Cola Arena': OK
-2026-12-25 07:47:29,244 INFO Exported 2 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-25
-2026-12-25 07:47:30,066 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
-2026-12-25 07:47:30,176 INFO Stories kept out of Google: 76
-2026-12-25 07:47:30,179 INFO IndexNow: 1 page(s) waiting for the next run
-2026-12-25 07:47:36,390 INFO Website built: 174 published stories, 521 pages
-2026-12-25 07:47:36,390 INFO Imported 1 editor's article(s): 2026-12-25-news-15b8bb
-2026-12-25 07:47:36,393 INFO Gemini today (2026-12-24, Pacific): gemini-3.8-flash 8 ok / 0 failed (11,262 in / 6,589 out tokens) · estimated cost if billed: US$0.033
+2026-12-25 13:02:53,867 INFO Updating story 2026-12-25-news-15b8bb from inbox
+2026-12-25 13:02:53,867 INFO Adapting to zh ...
+2026-12-25 13:02:54,585 INFO Gemini models available: 32 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
+2026-12-25 13:03:14,651 INFO Exported 2 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-25
+2026-12-25 13:03:15,385 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
+2026-12-25 13:03:15,486 INFO Stories kept out of Google: 76
+2026-12-25 13:03:21,734 INFO Website built: 174 published stories, 521 pages
+2026-12-25 13:03:21,734 INFO Imported 1 editor's article(s): 2026-12-25-news-15b8bb
+2026-12-25 13:03:21,737 INFO Gemini today (2026-12-25, Pacific): gemini-3.8-flash 1 ok / 0 failed (1,117 in / 2,316 out tokens) · estimated cost if billed: US$0.010
