@@ -4,20 +4,20 @@ Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
-## 📝 DRAFT · Cambodia's Record 68 Medals Earn Third at Home as Vietnam Climb to Second With 28 Golds
+## ✅ live · Cambodia's Record 68 Medals Earn Third at Home as Vietnam Climb to Second With 28 Golds
 `2026-12-25-news-b11052` · 2026-12-25
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/6/65/Jean_Claude_Saclag.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+<img src="../docs/photos/c/a55c3aa0fc106389.jpg" width="240" align="left" hspace="10">
 
 **1. 🟢 OK** · cover<br>Caption: **Jean Claude Saclag**<br>2023 · Public domain · [source](https://commons.wikimedia.org/wiki/File:Jean_Claude_Saclag.jpg)<br>AI sees: _Jean Claude Saclag holding a certificate of recognition_
 <br clear="left">
 
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Olympic_Stadium_Phnom_Penh_SG2023.png/1280px-Olympic_Stadium_Phnom_Penh_SG2023.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+<img src="../docs/photos/c/084285315a90c207-640.jpg" width="240" align="left" hspace="10">
 
 **2. 🟢 OK**<br>Caption: **Olympic Stadium (Phnom Penh)**<br>Asked for: Phnom Penh National Olympic Stadium → got page: Olympic Stadium (Phnom Penh)<br>2023 · CC BY 3.0 · [source](https://commons.wikimedia.org/wiki/File:Olympic_Stadium_Phnom_Penh_SG2023.png)<br>AI sees: _National Olympic Stadium in Phnom Penh during the 2023 SEA Games football final_
 <br clear="left">
 
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/USMC-050716-M-1837P-001.jpg/1280px-USMC-050716-M-1837P-001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+<img src="../docs/photos/c/42ad738b3db3fe33-640.jpg" width="240" align="left" hspace="10">
 
 **3. 🟢 OK**<br>Caption: **Kickboxing**<br>2005 · Public domain · [source](https://commons.wikimedia.org/wiki/File:USMC-050716-M-1837P-001.jpg)<br>AI sees: _A kickboxing match inside a ring_
 <br clear="left">

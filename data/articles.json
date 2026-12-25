@@ -5,7 +5,7 @@
     "date": "2026-12-25",
     "created": "2026-12-25T14:41:56+07:00",
     "type": "news",
-    "status": "draft",
+    "status": "published",
     "model": "editor",
     "sport": "combat",
     "tags": [
@@ -78,7 +78,16 @@
         "url": "https://cambodianess.com/article/cambodia-aims-higher-in-kickboxing-after-asian-championship"
       }
     ],
-    "published_to": [],
+    "published_to": [
+      {
+        "channel": "telegram-en",
+        "at": "2026-12-25T14:44:12+07:00"
+      },
+      {
+        "channel": "telegram-zh",
+        "at": "2026-12-25T14:44:13+07:00"
+      }
+    ],
     "en": {
       "headline": "Cambodia's Record 68 Medals Earn Third at Home as Vietnam Climb to Second With 28 Golds",
       "subheadline": "Kazakhstan won the second Asian Kickboxing Championships in Phnom Penh. Cambodia improved on 2024 but complained about the judging, and Vietnam more than doubled their golds.",
@@ -164,7 +173,8 @@
         }
       }
     ],
-    "standards": []
+    "standards": [],
+    "published_at": "2026-12-25T14:44:13+07:00"
   },
   {
     "id": "2026-12-24-news-7c76ed",
