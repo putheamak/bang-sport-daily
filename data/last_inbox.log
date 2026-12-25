@@ -1,22 +1,20 @@
-2026-12-25 07:41:33,879 INFO Importing editor's article: 2026-12-25-asian-kickboxing-cambodia-third-vietnam.md
-2026-12-25 07:41:33,879 INFO Adapting to zh ...
-2026-12-25 07:41:34,658 INFO Gemini models available: 32 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
-2026-12-25 07:41:56,076 INFO Looking up photos for 2026-12-25-news-b11052: ['Phnom Penh National Olympic Stadium', 'Kickboxing', 'Lê Thị Nhi', 'Nguyễn Thị Ngọc Ngân', 'Ansh Makorwal', 'Jean Claude Saclag']
-2026-12-25 07:41:56,500 INFO Photo check Olympic_Stadium_Phnom_Penh_SG2023.png (Wikimedia Commons, 1920x1080): OK, licence 'CC BY 3.0'
-2026-12-25 07:41:56,500 INFO Photo for 'Phnom Penh National Olympic Stadium': Olympic_Stadium_Phnom_Penh_SG2023.png (EAKHFootball, CC BY 3.0)
-2026-12-25 07:41:56,696 INFO Photo check USMC-050716-M-1837P-001.jpg (Wikimedia Commons, 3072x2048): OK, licence 'Public domain'
-2026-12-25 07:41:56,696 INFO Photo for 'Kickboxing': USMC-050716-M-1837P-001.jpg (Pfc. C. Warren Peace, Public domain)
-2026-12-25 07:41:57,132 INFO Photo check Yến_Nhi_Nguyễn.png (Wikimedia Commons, 377x524): REFUSED, smaller than 400 px wide (licence 'CC BY 3.0' is fine)
-2026-12-25 07:41:57,132 WARNING No free-licence photo for 'Lê Thị Nhi' (Yến_Nhi_Nguyễn.png)
-2026-12-25 07:41:57,959 INFO Photo check Jean_Claude_Saclag.jpg (Wikimedia Commons, 463x579): OK, licence 'Public domain'
-2026-12-25 07:41:57,959 INFO Photo for 'Jean Claude Saclag': Jean_Claude_Saclag.jpg (Official Facebook Page of Philippine Inf, Public domain)
-2026-12-25 07:41:58,008 INFO Cover photo of 2026-12-25-news-b11052 changed: another story already uses that picture
-2026-12-25 07:42:04,291 INFO Photo check 2026-12-25-news-b11052 #1 'Jean Claude Saclag': OK
-2026-12-25 07:42:11,698 INFO Photo check 2026-12-25-news-b11052 #2 'Olympic Stadium (Phnom Penh)': OK
-2026-12-25 07:42:19,387 INFO Photo check 2026-12-25-news-b11052 #3 'Kickboxing': OK
-2026-12-25 07:42:19,548 INFO Exported 1 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-25
-2026-12-25 07:42:20,239 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
-2026-12-25 07:42:20,777 INFO Stories kept out of Google: 76
-2026-12-25 07:42:24,238 INFO Website built: 173 published stories, 519 pages
-2026-12-25 07:42:24,238 INFO Imported 1 editor's article(s): 2026-12-25-news-b11052
-2026-12-25 07:42:24,241 INFO Gemini today (2026-12-24, Pacific): gemini-3.8-flash 4 ok / 0 failed (5,685 in / 3,530 out tokens) · estimated cost if billed: US$0.018
+2026-12-25 07:46:47,281 INFO Importing editor's article: 2026-12-25-doumbe-stops-jake-paul-dubai.md
+2026-12-25 07:46:47,281 INFO Adapting to zh ...
+2026-12-25 07:46:48,226 INFO Gemini models available: 32 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
+2026-12-25 07:47:08,434 INFO Looking up photos for 2026-12-25-news-15b8bb: ['Cédric Doumbé', 'Jake Paul', 'Coca-Cola Arena']
+2026-12-25 07:47:08,828 INFO Photo check Cedric-Doumbe-2017.jpg (Wikimedia Commons, 700x525): OK, licence 'CC BY-SA 4.0'
+2026-12-25 07:47:08,828 INFO Photo for 'Cédric Doumbé': Cedric-Doumbe-2017.jpg (Paulblank http://www.postproduktie.nl, CC BY-SA 4.0)
+2026-12-25 07:47:09,138 INFO Photo check Jake_Paul_March_2026_(3x4_cropped).jpg (Wikimedia Commons, 652x869): OK, licence 'Public domain'
+2026-12-25 07:47:09,138 INFO Photo for 'Jake Paul': Jake_Paul_March_2026_(3x4_cropped).jpg (The White House, Public domain)
+2026-12-25 07:47:09,473 INFO Photo check Coca-Cola_Arena_-_15_Nov_2019_.jpg (Wikimedia Commons, 6720x4480): OK, licence 'CC BY-SA 4.0'
+2026-12-25 07:47:09,474 INFO Photo for 'Coca-Cola Arena': Coca-Cola_Arena_-_15_Nov_2019_.jpg (Ninoksha Maria, CC BY-SA 4.0)
+2026-12-25 07:47:15,613 INFO Photo check 2026-12-25-news-15b8bb #1 'Cédric Doumbé': OK
+2026-12-25 07:47:22,702 INFO Photo check 2026-12-25-news-15b8bb #2 'Jake Paul': OK — file looks like a non-sport scene (White House)
+2026-12-25 07:47:28,975 INFO Photo check 2026-12-25-news-15b8bb #3 'Coca-Cola Arena': OK
+2026-12-25 07:47:29,244 INFO Exported 2 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-25
+2026-12-25 07:47:30,066 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
+2026-12-25 07:47:30,176 INFO Stories kept out of Google: 76
+2026-12-25 07:47:30,179 INFO IndexNow: 1 page(s) waiting for the next run
+2026-12-25 07:47:36,390 INFO Website built: 174 published stories, 521 pages
+2026-12-25 07:47:36,390 INFO Imported 1 editor's article(s): 2026-12-25-news-15b8bb
+2026-12-25 07:47:36,393 INFO Gemini today (2026-12-24, Pacific): gemini-3.8-flash 8 ok / 0 failed (11,262 in / 6,589 out tokens) · estimated cost if billed: US$0.033
