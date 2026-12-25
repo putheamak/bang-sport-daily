@@ -660,3 +660,15 @@
   photos:
     - commons: "File:Keo_Soksela.jpg"
       caption: "Keo Soksela, Visakha's vice-captain, in Cambodia national team kit (2023)"
+
+# 26 Dec 2026: the Lorn Panha photo is already the cover of the 8 Dec story, so the cover is Panha and Buakaw side by side.
+2026-12-26-news-7f97a1:
+  mode: replace
+  photos:
+    - combine:
+        - {commons: "Lorn Panh.jpg", label: "Lorn Panha"}
+        - {commons: "Picbuakaw.jpg", label: "Buakaw Banchamek"}
+      name: "k1-panha-buakaw.jpg"
+      caption: "Cambodia's Lorn Panha (left, photo from 2023) and Thailand's Buakaw Banchamek both fight at K-1 World MAX in Yokohama on 29 December"
+    - commons: "File:Lorn Panh.jpg"
+      caption: "Lorn Panha faces Australia's Zack Pankhurst in the K-1 World MAX quarter-finals (photo from 2023)"
