@@ -79,6 +79,33 @@
     },
     "images": [
       {
+        "url": "../photos/k1-panha-buakaw.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Lorn_Panh.jpg",
+        "subject": "Cambodia's Lorn Panha (left, photo from 2023) and Thailand's Buakaw Banchamek both fight at K-1 World MAX in Yokohama on 29 December",
+        "artist": "Lorn Panha: Mao Piseth; Buakaw Banchamek: Teerawat yioyim",
+        "license": "CC BY-SA 4.0",
+        "license_url": "",
+        "parts": [
+          {
+            "label": "Lorn Panha",
+            "artist": "Mao Piseth",
+            "page": "https://commons.wikimedia.org/wiki/File:Lorn_Panh.jpg",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+          },
+          {
+            "label": "Buakaw Banchamek",
+            "artist": "Teerawat yioyim",
+            "page": "https://commons.wikimedia.org/wiki/File:Picbuakaw.jpg",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+          }
+        ],
+        "via": "",
+        "year": 2015,
+        "editor": true
+      },
+      {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Lorn_Panh.jpg/1280px-Lorn_Panh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "page": "https://commons.wikimedia.org/wiki/File:Lorn_Panh.jpg",
         "artist": "Mao Piseth",
@@ -88,41 +115,8 @@
         "width": 1200,
         "height": 1799,
         "year": 2023,
-        "subject": "Lorn Panha",
-        "asked": "Lorn Panha",
-        "page_title": "Lorn Panha",
-        "check": {
-          "v": 2,
-          "key": "https://commons.wikimedia.org/wiki/file:lorn_panh.jpg|Lorn Panha",
-          "verdict": "ok",
-          "flags": [],
-          "shows": "Cambodian fighter posing in a ring with a Krud Kun Khmer championship belt",
-          "reason": "The image matches the fighter Lorn Panha in proper Kun Khmer gear and championship belt.",
-          "by": "ai"
-        }
-      },
-      {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Picbuakaw.jpg/1280px-Picbuakaw.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "page": "https://commons.wikimedia.org/wiki/File:Picbuakaw.jpg",
-        "artist": "Teerawat yioyim",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "description": "แชมป์บัวขาว",
-        "width": 1200,
-        "height": 1466,
-        "year": 2015,
-        "subject": "Buakaw Banchamek",
-        "asked": "Buakaw Banchamek",
-        "page_title": "Buakaw Banchamek",
-        "check": {
-          "v": 2,
-          "key": "https://commons.wikimedia.org/wiki/file:picbuakaw.jpg|Buakaw Banchamek",
-          "verdict": "ok",
-          "flags": [],
-          "shows": "Buakaw Banchamek holding his championship belts at Banchamek Gym",
-          "reason": "The photo clearly shows famous Muay Thai and kickboxing champion Buakaw Banchamek with his title belts.",
-          "by": "ai"
-        }
+        "subject": "Lorn Panha faces Australia's Zack Pankhurst in the K-1 World MAX quarter-finals (photo from 2023)",
+        "editor": true
       }
     ],
     "standards": [
@@ -133,7 +127,8 @@
       }
     ],
     "updated_at": "2026-12-26T00:41:45+07:00",
-    "translated_at": "2026-12-26T00:41:45+07:00"
+    "translated_at": "2026-12-26T00:41:45+07:00",
+    "photos_override": "{\"mode\": \"replace\", \"photos\": [{\"caption\": \"Cambodia's Lorn Panha (left, photo from 2023) and Thailand's Buakaw Banchamek both fight at K-1 World MAX in Yokohama on 29 December\", \"combine\": [{\"commons\": \"Lorn Panh.jpg\", \"label\": \"Lorn Panha\"}, {\"commons\": \"Picbuakaw.jpg\", \"label\": \"Buakaw Banchamek\"}], \"name\": \"k1-panha-buakaw.jpg\"}, {\"caption\": \"Lorn Panha faces Australia's Zack Pankhurst in the K-1 World MAX quarter-finals (photo from 2023)\", \"commons\": \"File:Lorn Panh.jpg\"}]}"
   },
   {
     "id": "2026-12-25-news-15b8bb",
