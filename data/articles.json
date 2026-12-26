@@ -84,7 +84,7 @@
     },
     "images": [
       {
-        "url": "../photos/eala-pegula-2027.jpg",
+        "url": "../photos/eala-pegula-2027b.jpg",
         "page": "https://commons.wikimedia.org/wiki/File:Ealas_and_Patrick_Gregorio_(cropped_Alexandra_Eala).jpg",
         "subject": "Alex Eala (left) beat top seed Jessica Pegula in the DC Open final in August for the Philippines' first WTA title",
         "artist": "Alex Eala: Philippine Sports Commission; Jessica Pegula: Hameltion",
@@ -111,7 +111,7 @@
         "editor": true,
         "check": {
           "v": 2,
-          "key": "../photos/eala-pegula-2027.jpg|Alex Eala (left) beat top seed Jessica Pegula in the DC Open final in August for the Philippines' first WTA title",
+          "key": "../photos/eala-pegula-2027b.jpg|Alex Eala (left) beat top seed Jessica Pegula in the DC Open final in August for the Philippines' first WTA title",
           "verdict": "ok",
           "flags": [],
           "shows": "",
@@ -160,8 +160,8 @@
           "key": "https://commons.wikimedia.org/wiki/file:melbourne_park_-_tennis.jpg|Melbourne Park, home of the Australian Open, which starts on 17 January",
           "verdict": "ok",
           "flags": [],
-          "shows": "Aerial view of Melbourne Sports and Entertainment Precinct, including Melbourne Park",
-          "reason": "The aerial view clearly displays Melbourne Park's tennis facilities alongside the MCG and Yarra River.",
+          "shows": "Aerial view of Melbourne Park and the Melbourne Sports Precinct",
+          "reason": "The photo clearly shows Melbourne Park with its tennis arenas alongside the MCG and Yarra River.",
           "by": "ai"
         }
       }
@@ -178,7 +178,7 @@
         "msg": "Newest source is 48 days older than the story (2026-11-08). Check for later developments before publishing"
       }
     ],
-    "photos_override": "{\"mode\": \"replace\", \"photos\": [{\"caption\": \"Alex Eala (left) beat top seed Jessica Pegula in the DC Open final in August for the Philippines' first WTA title\", \"combine\": [{\"commons\": \"File:Ealas and Patrick Gregorio (cropped Alexandra Eala).jpg\", \"label\": \"Alex Eala\"}, {\"commons\": \"File:Jessica Pegula (2025 DC Open) 01 (cropped).jpg\", \"label\": \"Jessica Pegula\"}], \"name\": \"eala-pegula-2027.jpg\"}, {\"caption\": \"Eala in Manila in May 2022, back from the SEA Games in Hanoi\", \"commons\": \"File:Alex Eala.jpg\"}, {\"caption\": \"Melbourne Park, home of the Australian Open, which starts on 17 January\", \"wikipedia\": \"Melbourne Park\"}]}"
+    "photos_override": "{\"mode\": \"replace\", \"photos\": [{\"aspect\": 0, \"caption\": \"Alex Eala (left) beat top seed Jessica Pegula in the DC Open final in August for the Philippines' first WTA title\", \"combine\": [{\"commons\": \"File:Ealas and Patrick Gregorio (cropped Alexandra Eala).jpg\", \"label\": \"Alex Eala\"}, {\"commons\": \"File:Jessica Pegula (2025 DC Open) 01 (cropped).jpg\", \"label\": \"Jessica Pegula\"}], \"name\": \"eala-pegula-2027b.jpg\"}, {\"caption\": \"Eala in Manila in May 2022, back from the SEA Games in Hanoi\", \"commons\": \"File:Alex Eala.jpg\"}, {\"caption\": \"Melbourne Park, home of the Australian Open, which starts on 17 January\", \"wikipedia\": \"Melbourne Park\"}]}"
   },
   {
     "id": "2026-12-26-news-7f97a1",

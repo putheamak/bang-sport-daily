@@ -7,7 +7,7 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 ## 📝 DRAFT · From No. 53 to the Top 15: Alex Eala Heads for Melbourne and Her First Grand Slam Seeding
 `2026-12-26-news-07365a` · 2026-12-26
 
-<img src="../docs/photos/eala-pegula-2027.jpg" width="240" align="left" hspace="10">
+<img src="../docs/photos/eala-pegula-2027b.jpg" width="240" align="left" hspace="10">
 
 **1. 🟢 OK** · cover<br>Caption: **Alex Eala (left) beat top seed Jessica Pegula in the DC Open final in August for the Philippines' first WTA title**<br>2025 · Public domain / CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Ealas_and_Patrick_Gregorio_(cropped_Alexandra_Eala).jpg)
 <br clear="left">
@@ -19,7 +19,7 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 
 <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Melbourne_Park_-_Tennis.jpg/1280px-Melbourne_Park_-_Tennis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
 
-**3. 🟢 OK**<br>Caption: **Melbourne Park, home of the Australian Open, which starts on 17 January**<br>2010 · CC BY-SA 2.0 · [source](https://commons.wikimedia.org/wiki/File:Melbourne_Park_-_Tennis.jpg)<br>AI sees: _Aerial view of Melbourne Sports and Entertainment Precinct, including Melbourne Park_
+**3. 🟢 OK**<br>Caption: **Melbourne Park, home of the Australian Open, which starts on 17 January**<br>2010 · CC BY-SA 2.0 · [source](https://commons.wikimedia.org/wiki/File:Melbourne_Park_-_Tennis.jpg)<br>AI sees: _Aerial view of Melbourne Park and the Melbourne Sports Precinct_
 <br clear="left">
 
 ---
