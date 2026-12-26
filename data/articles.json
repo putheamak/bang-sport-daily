@@ -84,6 +84,50 @@
     },
     "images": [
       {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Ealas_and_Patrick_Gregorio_%28cropped_Alexandra_Eala%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File:Ealas_and_Patrick_Gregorio_(cropped_Alexandra_Eala).jpg",
+        "artist": "Philippine Sports Commission",
+        "license": "Public domain",
+        "license_url": "",
+        "description": "Businesspeople Mike Eala and Rizza Maniego-Eala , their tennis-playing daughter Alexandra Eala , and Philippine Sports Commission chairperson Patrick Gregorio on the sidelines of the 2025 SEA Games",
+        "width": 1200,
+        "height": 1741,
+        "year": 2025,
+        "subject": "Alex Eala at the 2025 SEA Games in Thailand. She starts 2027 as world No. 15",
+        "editor": true,
+        "check": {
+          "v": 2,
+          "key": "https://commons.wikimedia.org/wiki/file:ealas_and_patrick_gregorio_(cropped_alexandra_eala).jpg|Alex Eala at the 2025 SEA Games in Thailand. She starts 2027 as world No. 15",
+          "verdict": "ok",
+          "flags": [],
+          "shows": "",
+          "reason": "",
+          "by": "editor"
+        }
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Alex_Eala.jpg/1280px-Alex_Eala.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Alex_Eala.jpg",
+        "artist": "an anonymous member of the Philippine Sports Commission",
+        "license": "Public domain",
+        "license_url": "",
+        "description": "Filipino tennis player Alex Eala arrives in Manila from the 2021 Southeast Asian Games in Hanoi , Vietnam, on May 23, 2022, where she won three bronze medals in the competition's tennis tournaments .",
+        "width": 1200,
+        "height": 800,
+        "year": 2022,
+        "subject": "Eala in Manila in May 2022, back from the SEA Games in Hanoi",
+        "editor": true,
+        "check": {
+          "v": 2,
+          "key": "https://commons.wikimedia.org/wiki/file:alex_eala.jpg|Eala in Manila in May 2022, back from the SEA Games in Hanoi",
+          "verdict": "ok",
+          "flags": [],
+          "shows": "",
+          "reason": "",
+          "by": "editor"
+        }
+      },
+      {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Melbourne_Park_-_Tennis.jpg/1280px-Melbourne_Park_-_Tennis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "page": "https://commons.wikimedia.org/wiki/File:Melbourne_Park_-_Tennis.jpg",
         "artist": "annieb",
@@ -93,71 +137,26 @@
         "width": 1200,
         "height": 800,
         "year": 2010,
-        "subject": "Melbourne Park",
+        "subject": "Melbourne Park, home of the Australian Open, which starts on 17 January",
         "asked": "Melbourne Park",
         "page_title": "Melbourne Park",
+        "editor": false,
         "check": {
           "v": 2,
-          "key": "https://commons.wikimedia.org/wiki/file:melbourne_park_-_tennis.jpg|Melbourne Park",
+          "key": "https://commons.wikimedia.org/wiki/file:melbourne_park_-_tennis.jpg|Melbourne Park, home of the Australian Open, which starts on 17 January",
           "verdict": "ok",
           "flags": [],
-          "shows": "Aerial view of Melbourne Park and surrounding sports precinct",
-          "reason": "The photo clearly shows Melbourne Park with its tennis arenas alongside the MCG and Yarra River.",
-          "by": "ai"
-        }
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Iga_Swiatek_2023_Cropped_%2B_Retouched.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "page": "https://commons.wikimedia.org/wiki/File:Iga_Swiatek_2023_Cropped_%2B_Retouched.jpg",
-        "artist": "Hameltion",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "description": "Iga Swiatek playing tennis",
-        "width": 1200,
-        "height": 1515,
-        "year": 2023,
-        "subject": "Iga Świątek",
-        "asked": "Iga Świątek",
-        "page_title": "Iga Świątek",
-        "check": {
-          "v": 2,
-          "key": "https://commons.wikimedia.org/wiki/file:iga_swiatek_2023_cropped_%2b_retouched.jpg|Iga Świątek",
-          "verdict": "ok",
-          "flags": [],
-          "shows": "Iga Świątek on a tennis court",
-          "reason": "Clearly shows professional tennis player Iga Świątek in On-branded tennis gear.",
-          "by": "ai"
-        }
-      },
-      {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Jessica_Pegula_%282025_DC_Open%29_01_%28cropped%29.jpg/1280px-Jessica_Pegula_%282025_DC_Open%29_01_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "page": "https://commons.wikimedia.org/wiki/File:Jessica_Pegula_(2025_DC_Open)_01_(cropped).jpg",
-        "artist": "Hameltion",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "description": "Jessica Pegula at practice ahead of the 2025 Washington Open",
-        "width": 1200,
-        "height": 1698,
-        "year": 2025,
-        "subject": "Jessica Pegula",
-        "asked": "Jessica Pegula",
-        "page_title": "Jessica Pegula",
-        "check": {
-          "v": 2,
-          "key": "https://commons.wikimedia.org/wiki/file:jessica_pegula_(2025_dc_open)_01_(cropped).jpg|Jessica Pegula",
-          "verdict": "ok",
-          "flags": [],
-          "shows": "Jessica Pegula on a tennis court wearing an Adidas visor",
-          "reason": "The image clearly depicts professional tennis player Jessica Pegula.",
+          "shows": "aerial view of Melbourne Sports and Entertainment Precinct including Melbourne Park",
+          "reason": "The photo clearly shows Melbourne Park with Rod Laver Arena and the outdoor tennis courts next to the Yarra River.",
           "by": "ai"
         }
       }
     ],
     "standards": [
       {
-        "level": "WARN",
+        "level": "BLOCK",
         "area": "photos",
-        "msg": "Cover photo is from 2010. Use the most recent free photo available (for example the latest title celebration), even if it is not from this event"
+        "msg": "The cover photo is already the cover of another recent story. Choose a different free photo in photos.yaml (a person in the story, another view of the venue), or use publish-anyway if none exists"
       },
       {
         "level": "INFO",
@@ -169,7 +168,8 @@
         "area": "sources",
         "msg": "Newest source is 48 days older than the story (2026-11-08). Check for later developments before publishing"
       }
-    ]
+    ],
+    "photos_override": "{\"mode\": \"replace\", \"photos\": [{\"caption\": \"Alex Eala at the 2025 SEA Games in Thailand. She starts 2027 as world No. 15\", \"commons\": \"File:Ealas and Patrick Gregorio (cropped Alexandra Eala).jpg\"}, {\"caption\": \"Eala in Manila in May 2022, back from the SEA Games in Hanoi\", \"commons\": \"File:Alex Eala.jpg\"}, {\"caption\": \"Melbourne Park, home of the Australian Open, which starts on 17 January\", \"wikipedia\": \"Melbourne Park\"}]}"
   },
   {
     "id": "2026-12-26-news-7f97a1",

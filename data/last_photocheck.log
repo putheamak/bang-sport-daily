@@ -1,7 +1,11 @@
-2026-12-22 07:42:48,122 INFO Photo check Can-tho-tuonglamphotos.jpg (Wikimedia Commons, 4000x2250): OK, licence 'CC BY-SA 4.0'
-2026-12-22 07:42:48,301 INFO Photo check Kneestrike_kun_khmer.jpg (Wikimedia Commons, 1267x793): OK, licence 'CC BY-SA 4.0'
-2026-12-22 07:42:48,301 INFO Photos for 2026-12-22-news-c9aba4 set from photos.yaml (2 photo(s))
-2026-12-22 07:42:48,303 INFO Photo check 2026-12-22-news-c9aba4 #1 "Can Tho, which hosted Vietnam's first na": OK
-2026-12-22 07:42:48,303 INFO Photo check 2026-12-22-news-c9aba4 #2 'A knee strike in a Kun Khmer bout, the C': OK
-2026-12-22 07:42:48,525 INFO Stories kept out of Google: 76
-2026-12-22 07:42:54,677 INFO Website built: 167 published stories, 507 pages
+2026-12-26 07:06:05,177 INFO Photo check Ealas_and_Patrick_Gregorio_(cropped_Alexandra_Eala).jpg (Wikimedia Commons, 313x454): OK, licence 'Public domain'
+2026-12-26 07:06:05,340 INFO Photo check Alex_Eala.jpg (Wikimedia Commons, 2048x1365): OK, licence 'Public domain'
+2026-12-26 07:06:05,659 INFO Photo check Melbourne_Park_-_Tennis.jpg (Wikimedia Commons, 3888x2592): OK, licence 'CC BY-SA 2.0'
+2026-12-26 07:06:05,659 INFO Photos for 2026-12-26-news-07365a set from photos.yaml (3 photo(s))
+2026-12-26 07:06:05,668 INFO Photo check 2026-12-26-news-07365a #1 'Alex Eala at the 2025 SEA Games in Thail': OK
+2026-12-26 07:06:05,669 INFO Photo check 2026-12-26-news-07365a #2 'Eala in Manila in May 2022, back from th': OK
+2026-12-26 07:06:07,646 INFO Gemini models available: 32 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
+2026-12-26 07:06:13,650 INFO Photo check 2026-12-26-news-07365a #3 'Melbourne Park, home of the Australian O': OK
+2026-12-26 07:06:13,913 INFO Stories kept out of Google: 76
+2026-12-26 07:06:20,121 INFO Website built: 176 published stories, 525 pages
+2026-12-26 07:06:20,124 INFO Gemini today (2026-12-25, Pacific): gemini-3.8-flash 10 ok / 0 failed (13,350 in / 10,064 out tokens) · estimated cost if billed: US$0.048
