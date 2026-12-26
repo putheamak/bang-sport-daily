@@ -1,9 +1,21 @@
-2026-12-25 17:41:25,737 INFO Updating story 2026-12-26-news-7f97a1 from inbox
-2026-12-25 17:41:25,737 INFO Adapting to zh ...
-2026-12-25 17:41:26,305 INFO Gemini models available: 32 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
-2026-12-25 17:41:45,605 INFO Exported 1 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-26
-2026-12-25 17:41:46,372 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
-2026-12-25 17:41:46,474 INFO Stories kept out of Google: 76
-2026-12-25 17:41:49,950 INFO Website built: 175 published stories, 523 pages
-2026-12-25 17:41:49,950 INFO Imported 1 editor's article(s): 2026-12-26-news-7f97a1
-2026-12-25 17:41:49,953 INFO Gemini today (2026-12-25, Pacific): gemini-3.8-flash 5 ok / 0 failed (6,150 in / 7,076 out tokens) · estimated cost if billed: US$0.031
+2026-12-26 07:01:57,548 INFO Importing editor's article: 2026-12-26-eala-melbourne-first-seeding.md
+2026-12-26 07:01:57,548 INFO Adapting to zh ...
+2026-12-26 07:01:58,049 INFO Gemini models available: 32 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
+2026-12-26 07:02:19,350 INFO Looking up photos for 2026-12-26-news-07365a: ['Alexandra Eala', 'Melbourne Park', 'Iga Świątek', 'Jessica Pegula', 'Elena Rybakina', 'Claire Liu']
+2026-12-26 07:02:19,590 INFO Photo check Ealas_and_Patrick_Gregorio_(cropped_Alexandra_Eala).jpg (Wikimedia Commons, 313x454): REFUSED, smaller than 400 px wide (licence 'Public domain' is fine)
+2026-12-26 07:02:19,590 WARNING No free-licence photo for 'Alexandra Eala' (Ealas_and_Patrick_Gregorio_(cropped_Alexandra_Eala).jpg)
+2026-12-26 07:02:19,778 INFO Photo check Melbourne_Park_-_Tennis.jpg (Wikimedia Commons, 3888x2592): OK, licence 'CC BY-SA 2.0'
+2026-12-26 07:02:19,778 INFO Photo for 'Melbourne Park': Melbourne_Park_-_Tennis.jpg (annieb, CC BY-SA 2.0)
+2026-12-26 07:02:19,986 INFO Photo check Iga_Swiatek_2023_Cropped_+_Retouched.jpg (Wikimedia Commons, 1085x1370): OK, licence 'CC BY-SA 4.0'
+2026-12-26 07:02:19,987 INFO Photo for 'Iga Świątek': Iga_Swiatek_2023_Cropped_+_Retouched.jpg (Hameltion, CC BY-SA 4.0)
+2026-12-26 07:02:20,176 INFO Photo check Jessica_Pegula_(2025_DC_Open)_01_(cropped).jpg (Wikimedia Commons, 2827x4000): OK, licence 'CC BY-SA 4.0'
+2026-12-26 07:02:20,176 INFO Photo for 'Jessica Pegula': Jessica_Pegula_(2025_DC_Open)_01_(cropped).jpg (Hameltion, CC BY-SA 4.0)
+2026-12-26 07:02:26,619 INFO Photo check 2026-12-26-news-07365a #1 'Melbourne Park': OK
+2026-12-26 07:02:32,855 INFO Photo check 2026-12-26-news-07365a #2 'Iga Świątek': OK
+2026-12-26 07:02:38,835 INFO Photo check 2026-12-26-news-07365a #3 'Jessica Pegula': OK
+2026-12-26 07:02:39,033 INFO Exported 2 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-26
+2026-12-26 07:02:39,780 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
+2026-12-26 07:02:39,992 INFO Stories kept out of Google: 76
+2026-12-26 07:02:43,821 INFO Website built: 176 published stories, 525 pages
+2026-12-26 07:02:43,821 INFO Imported 1 editor's article(s): 2026-12-26-news-07365a
+2026-12-26 07:02:43,824 INFO Gemini today (2026-12-25, Pacific): gemini-3.8-flash 9 ok / 0 failed (11,805 in / 9,846 out tokens) · estimated cost if billed: US$0.046
