@@ -5,7 +5,7 @@
     "date": "2026-12-26",
     "created": "2026-12-26T21:15:58+07:00",
     "type": "news",
-    "status": "draft",
+    "status": "published",
     "model": "editor",
     "sport": "football",
     "tags": [
@@ -72,7 +72,16 @@
         "url": "https://en.wikipedia.org/wiki/Shin_Tae-yong"
       }
     ],
-    "published_to": [],
+    "published_to": [
+      {
+        "channel": "telegram-en",
+        "at": "2026-12-26T21:22:45+07:00"
+      },
+      {
+        "channel": "telegram-zh",
+        "at": "2026-12-26T21:22:46+07:00"
+      }
+    ],
     "en": {
       "headline": "Late Penalty Saves a Point, Not the Record: Shin Tae-yong's Persija Finish Halfway Second Behind Dewa United",
       "subheadline": "Persija came from behind to draw 2-2 at PSS Sleman and missed the chance to top Indonesia's Super League at the halfway mark for the first time in 10 years. Dewa United lead by one point going into the break.",
@@ -153,7 +162,8 @@
     "lang_updated": {
       "zh": "2026-12-26T21:18:33+07:00"
     },
-    "photos_override": "{\"mode\": \"replace\", \"photos\": [{\"caption\": \"Shin Tae-yong, Persija's coach since June 2026 and Indonesia's national coach from 2019 to 2025\", \"commons\": \"File:신태용 (Shin Tae-yong).jpg\"}, {\"caption\": \"Maguwoharjo Stadium in Sleman, where PSS held Persija 2-2\", \"commons\": \"File:Maguwoharjo Stadium, Yogyakarta, Indonesia.jpg\"}]}"
+    "photos_override": "{\"mode\": \"replace\", \"photos\": [{\"caption\": \"Shin Tae-yong, Persija's coach since June 2026 and Indonesia's national coach from 2019 to 2025\", \"commons\": \"File:신태용 (Shin Tae-yong).jpg\"}, {\"caption\": \"Maguwoharjo Stadium in Sleman, where PSS held Persija 2-2\", \"commons\": \"File:Maguwoharjo Stadium, Yogyakarta, Indonesia.jpg\"}]}",
+    "published_at": "2026-12-26T21:22:46+07:00"
   },
   {
     "id": "2026-12-26-news-07365a",

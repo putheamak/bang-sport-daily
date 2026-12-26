@@ -4,15 +4,15 @@ Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
-## 📝 DRAFT · Late Penalty Saves a Point, Not the Record: Shin Tae-yong's Persija Finish Halfway Second Behind Dewa United
+## ✅ live · Late Penalty Saves a Point, Not the Record: Shin Tae-yong's Persija Finish Halfway Second Behind Dewa United
 `2026-12-26-news-f05d05` · 2026-12-26
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/4/4d/%EC%8B%A0%ED%83%9C%EC%9A%A9_%28Shin_Tae-yong%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+<img src="../docs/photos/c/9f07047f37d29bb7.jpg" width="240" align="left" hspace="10">
 
 **1. 🟢 OK** · cover<br>Caption: **Shin Tae-yong, Persija's coach since June 2026 and Indonesia's national coach from 2019 to 2025**<br>2019 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:%EC%8B%A0%ED%83%9C%EC%9A%A9_(Shin_Tae-yong).jpg)
 <br clear="left">
 
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Maguwoharjo_Stadium%2C_Yogyakarta%2C_Indonesia.jpg/1280px-Maguwoharjo_Stadium%2C_Yogyakarta%2C_Indonesia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+<img src="../docs/photos/c/3cda678638759b68-640.jpg" width="240" align="left" hspace="10">
 
 **2. 🟢 OK**<br>Caption: **Maguwoharjo Stadium in Sleman, where PSS held Persija 2-2**<br>2015 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Maguwoharjo_Stadium,_Yogyakarta,_Indonesia.jpg)
 <br clear="left">
