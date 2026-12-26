@@ -1,6 +1,6 @@
 # Photo review — 2026-12-26
 
-Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look at: 3**
+Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look at: 0**
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
@@ -9,17 +9,12 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/4/4d/%EC%8B%A0%ED%83%9C%EC%9A%A9_%28Shin_Tae-yong%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
 
-**1. ⚪ not checked** · cover<br>Caption: **Shin Tae-yong**<br>2019 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:%EC%8B%A0%ED%83%9C%EC%9A%A9_(Shin_Tae-yong).jpg)
+**1. 🟢 OK** · cover<br>Caption: **Shin Tae-yong, Persija's coach since June 2026 and Indonesia's national coach from 2019 to 2025**<br>2019 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:%EC%8B%A0%ED%83%9C%EC%9A%A9_(Shin_Tae-yong).jpg)
 <br clear="left">
 
 <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Maguwoharjo_Stadium%2C_Yogyakarta%2C_Indonesia.jpg/1280px-Maguwoharjo_Stadium%2C_Yogyakarta%2C_Indonesia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
 
-**2. ⚪ not checked**<br>Caption: **Maguwoharjo Stadium**<br>2015 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Maguwoharjo_Stadium,_Yogyakarta,_Indonesia.jpg)
-<br clear="left">
-
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/260509_%EC%A0%9C%EC%A3%BC_vs_FC_%EC%84%9C%EC%9A%B8_%28%EA%B6%8C%EC%B0%BD%ED%9B%88%29.jpg/1280px-260509_%EC%A0%9C%EC%A3%BC_vs_FC_%EC%84%9C%EC%9A%B8_%28%EA%B6%8C%EC%B0%BD%ED%9B%88%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
-
-**3. ⚪ not checked**<br>Caption: **Kwon Chang-hoon**<br>2026 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:260509_%EC%A0%9C%EC%A3%BC_vs_FC_%EC%84%9C%EC%9A%B8_(%EA%B6%8C%EC%B0%BD%ED%9B%88).jpg)
+**2. 🟢 OK**<br>Caption: **Maguwoharjo Stadium in Sleman, where PSS held Persija 2-2**<br>2015 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Maguwoharjo_Stadium,_Yogyakarta,_Indonesia.jpg)
 <br clear="left">
 
 ---
