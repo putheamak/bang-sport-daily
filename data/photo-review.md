@@ -1,4 +1,4 @@
-# Photo review — 2026-12-26
+# Photo review — 2026-12-27
 
 Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look at: 0**
 
@@ -125,41 +125,6 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 <img src="../docs/photos/c/85d1b944b236bfa3-640.jpg" width="240" align="left" hspace="10">
 
 **3. 🟢 OK**<br>Caption: **Arif Aiman**<br>2026 · CC BY 4.0 · [source](https://commons.wikimedia.org/wiki/File:Arif_Aiman_Hanapi-42.png)<br>AI sees: _footballer Arif Aiman wearing a Johor Darul Ta'zim jersey_
-<br clear="left">
-
----
-
-## ✅ live · Hong Kong's Man Lok Leung Is Asia's Last Hope at Ally Pally After a Record Week for Asian Qualifiers
-`2026-12-23-news-feabfc` · 2026-12-23
-
-<img src="../docs/photos/c/ce970ad79b21f7fc-640.jpg" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **Niels Zonneveld**<br>2026 · CC BY 4.0 · [source](https://commons.wikimedia.org/wiki/File:Niels_Zonneveld_2026.png)<br>AI sees: _darts player Niels Zonneveld at a press conference_
-<br clear="left">
-
-<img src="../docs/photos/c/7106ad078d77ea79-640.jpg" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **Alexandra Palace**<br>2021 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:APalace_1.jpg)<br>AI sees: _Aerial view of Alexandra Palace and surrounding park in London_
-<br clear="left">
-
-<img src="../docs/photos/c/23bb5bce0e02f0cc.jpg" width="240" align="left" hspace="10">
-
-**3. 🟢 OK**<br>Caption: **Luke Woodhouse**<br>2024 · CC BY 3.0 · [source](https://commons.wikimedia.org/wiki/File:Luke_Woodhouse_WDC_2024.png)<br>AI sees: _darts player Luke Woodhouse at a PDC World Darts Championship press conference_
-<br clear="left">
-
----
-
-## ✅ live · Merab Says Song Yadong Is Next: A Win Could Put China's Top Bantamweight in Line for the Title
-`2026-12-23-news-d5726c` · 2026-12-23
-
-<img src="../docs/photos/c/23696049be5fd238-640.jpg" width="240" align="left" hspace="10">
-
-**1. ⚪ not checked** · cover<br>Caption: **China's Song Yadong at a UFC event in Macau**<br>2026 · CC BY 4.0 · [source](https://commons.wikimedia.org/wiki/File:Song_Yadong_at_UFC_Macau.jpg)
-<br clear="left">
-
-<img src="../docs/photos/c/f43049620751c3de.jpg" width="240" align="left" hspace="10">
-
-**2. ⚪ not checked**<br>Caption: **Georgia's Merab Dvalishvili at UFC 316 in 2025, during his reign as bantamweight champion**<br>2025 · Public domain · [source](https://commons.wikimedia.org/wiki/File:Merab_Dvalishvili_at_UFC_316_(cropped).jpg)
 <br clear="left">
 
 ---
