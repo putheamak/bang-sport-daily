@@ -84,20 +84,34 @@
     },
     "images": [
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Ealas_and_Patrick_Gregorio_%28cropped_Alexandra_Eala%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "url": "../photos/eala-pegula-2027.jpg",
         "page": "https://commons.wikimedia.org/wiki/File:Ealas_and_Patrick_Gregorio_(cropped_Alexandra_Eala).jpg",
-        "artist": "Philippine Sports Commission",
-        "license": "Public domain",
+        "subject": "Alex Eala (left) beat top seed Jessica Pegula in the DC Open final in August for the Philippines' first WTA title",
+        "artist": "Alex Eala: Philippine Sports Commission; Jessica Pegula: Hameltion",
+        "license": "Public domain / CC BY-SA 4.0",
         "license_url": "",
-        "description": "Businesspeople Mike Eala and Rizza Maniego-Eala , their tennis-playing daughter Alexandra Eala , and Philippine Sports Commission chairperson Patrick Gregorio on the sidelines of the 2025 SEA Games",
-        "width": 1200,
-        "height": 1741,
+        "parts": [
+          {
+            "label": "Alex Eala",
+            "artist": "Philippine Sports Commission",
+            "page": "https://commons.wikimedia.org/wiki/File:Ealas_and_Patrick_Gregorio_(cropped_Alexandra_Eala).jpg",
+            "license": "Public domain",
+            "license_url": ""
+          },
+          {
+            "label": "Jessica Pegula",
+            "artist": "Hameltion",
+            "page": "https://commons.wikimedia.org/wiki/File:Jessica_Pegula_(2025_DC_Open)_01_(cropped).jpg",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+          }
+        ],
+        "via": "",
         "year": 2025,
-        "subject": "Alex Eala at the 2025 SEA Games in Thailand. She starts 2027 as world No. 15",
         "editor": true,
         "check": {
           "v": 2,
-          "key": "https://commons.wikimedia.org/wiki/file:ealas_and_patrick_gregorio_(cropped_alexandra_eala).jpg|Alex Eala at the 2025 SEA Games in Thailand. She starts 2027 as world No. 15",
+          "key": "../photos/eala-pegula-2027.jpg|Alex Eala (left) beat top seed Jessica Pegula in the DC Open final in August for the Philippines' first WTA title",
           "verdict": "ok",
           "flags": [],
           "shows": "",
@@ -146,18 +160,13 @@
           "key": "https://commons.wikimedia.org/wiki/file:melbourne_park_-_tennis.jpg|Melbourne Park, home of the Australian Open, which starts on 17 January",
           "verdict": "ok",
           "flags": [],
-          "shows": "aerial view of Melbourne Sports and Entertainment Precinct including Melbourne Park",
-          "reason": "The photo clearly shows Melbourne Park with Rod Laver Arena and the outdoor tennis courts next to the Yarra River.",
+          "shows": "Aerial view of Melbourne Sports and Entertainment Precinct, including Melbourne Park",
+          "reason": "The aerial view clearly displays Melbourne Park's tennis facilities alongside the MCG and Yarra River.",
           "by": "ai"
         }
       }
     ],
     "standards": [
-      {
-        "level": "BLOCK",
-        "area": "photos",
-        "msg": "The cover photo is already the cover of another recent story. Choose a different free photo in photos.yaml (a person in the story, another view of the venue), or use publish-anyway if none exists"
-      },
       {
         "level": "INFO",
         "area": "facts",
@@ -169,7 +178,7 @@
         "msg": "Newest source is 48 days older than the story (2026-11-08). Check for later developments before publishing"
       }
     ],
-    "photos_override": "{\"mode\": \"replace\", \"photos\": [{\"caption\": \"Alex Eala at the 2025 SEA Games in Thailand. She starts 2027 as world No. 15\", \"commons\": \"File:Ealas and Patrick Gregorio (cropped Alexandra Eala).jpg\"}, {\"caption\": \"Eala in Manila in May 2022, back from the SEA Games in Hanoi\", \"commons\": \"File:Alex Eala.jpg\"}, {\"caption\": \"Melbourne Park, home of the Australian Open, which starts on 17 January\", \"wikipedia\": \"Melbourne Park\"}]}"
+    "photos_override": "{\"mode\": \"replace\", \"photos\": [{\"caption\": \"Alex Eala (left) beat top seed Jessica Pegula in the DC Open final in August for the Philippines' first WTA title\", \"combine\": [{\"commons\": \"File:Ealas and Patrick Gregorio (cropped Alexandra Eala).jpg\", \"label\": \"Alex Eala\"}, {\"commons\": \"File:Jessica Pegula (2025 DC Open) 01 (cropped).jpg\", \"label\": \"Jessica Pegula\"}], \"name\": \"eala-pegula-2027.jpg\"}, {\"caption\": \"Eala in Manila in May 2022, back from the SEA Games in Hanoi\", \"commons\": \"File:Alex Eala.jpg\"}, {\"caption\": \"Melbourne Park, home of the Australian Open, which starts on 17 January\", \"wikipedia\": \"Melbourne Park\"}]}"
   },
   {
     "id": "2026-12-26-news-7f97a1",

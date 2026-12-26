@@ -1,11 +1,13 @@
-2026-12-26 07:06:05,177 INFO Photo check Ealas_and_Patrick_Gregorio_(cropped_Alexandra_Eala).jpg (Wikimedia Commons, 313x454): OK, licence 'Public domain'
-2026-12-26 07:06:05,340 INFO Photo check Alex_Eala.jpg (Wikimedia Commons, 2048x1365): OK, licence 'Public domain'
-2026-12-26 07:06:05,659 INFO Photo check Melbourne_Park_-_Tennis.jpg (Wikimedia Commons, 3888x2592): OK, licence 'CC BY-SA 2.0'
-2026-12-26 07:06:05,659 INFO Photos for 2026-12-26-news-07365a set from photos.yaml (3 photo(s))
-2026-12-26 07:06:05,668 INFO Photo check 2026-12-26-news-07365a #1 'Alex Eala at the 2025 SEA Games in Thail': OK
-2026-12-26 07:06:05,669 INFO Photo check 2026-12-26-news-07365a #2 'Eala in Manila in May 2022, back from th': OK
-2026-12-26 07:06:07,646 INFO Gemini models available: 32 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
-2026-12-26 07:06:13,650 INFO Photo check 2026-12-26-news-07365a #3 'Melbourne Park, home of the Australian O': OK
-2026-12-26 07:06:13,913 INFO Stories kept out of Google: 76
-2026-12-26 07:06:20,121 INFO Website built: 176 published stories, 525 pages
-2026-12-26 07:06:20,124 INFO Gemini today (2026-12-25, Pacific): gemini-3.8-flash 10 ok / 0 failed (13,350 in / 10,064 out tokens) · estimated cost if billed: US$0.048
+2026-12-26 07:08:29,404 INFO Photo check Ealas_and_Patrick_Gregorio_(cropped_Alexandra_Eala).jpg (Wikimedia Commons, 313x454): OK, licence 'Public domain'
+2026-12-26 07:08:29,669 INFO Photo check Jessica_Pegula_(2025_DC_Open)_01_(cropped).jpg (Wikimedia Commons, 2827x4000): OK, licence 'CC BY-SA 4.0'
+2026-12-26 07:08:30,326 INFO Combined photo saved: eala-pegula-2027.jpg (642x454)
+2026-12-26 07:08:30,498 INFO Photo check Alex_Eala.jpg (Wikimedia Commons, 2048x1365): OK, licence 'Public domain'
+2026-12-26 07:08:30,838 INFO Photo check Melbourne_Park_-_Tennis.jpg (Wikimedia Commons, 3888x2592): OK, licence 'CC BY-SA 2.0'
+2026-12-26 07:08:30,838 INFO Photos for 2026-12-26-news-07365a set from photos.yaml (3 photo(s))
+2026-12-26 07:08:30,846 INFO Photo check 2026-12-26-news-07365a #1 'Alex Eala (left) beat top seed Jessica P': OK
+2026-12-26 07:08:30,846 INFO Photo check 2026-12-26-news-07365a #2 'Eala in Manila in May 2022, back from th': OK
+2026-12-26 07:08:31,664 INFO Gemini models available: 32 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
+2026-12-26 07:08:38,789 INFO Photo check 2026-12-26-news-07365a #3 'Melbourne Park, home of the Australian O': OK
+2026-12-26 07:08:38,969 INFO Stories kept out of Google: 76
+2026-12-26 07:08:45,188 INFO Website built: 176 published stories, 525 pages
+2026-12-26 07:08:45,190 INFO Gemini today (2026-12-25, Pacific): gemini-3.8-flash 11 ok / 0 failed (14,895 in / 10,350 out tokens) · estimated cost if billed: US$0.050
