@@ -678,8 +678,11 @@
 2026-12-26-news-07365a:
   mode: replace
   photos:
-    - commons: "File:Ealas and Patrick Gregorio (cropped Alexandra Eala).jpg"
-      caption: "Alex Eala at the 2025 SEA Games in Thailand. She starts 2027 as world No. 15"
+    - combine:
+        - {commons: "File:Ealas and Patrick Gregorio (cropped Alexandra Eala).jpg", label: "Alex Eala"}
+        - {commons: "File:Jessica Pegula (2025 DC Open) 01 (cropped).jpg", label: "Jessica Pegula"}
+      caption: "Alex Eala (left) beat top seed Jessica Pegula in the DC Open final in August for the Philippines' first WTA title"
+      name: "eala-pegula-2027.jpg"
     - commons: "File:Alex Eala.jpg"
       caption: "Eala in Manila in May 2022, back from the SEA Games in Hanoi"
     - wikipedia: "Melbourne Park"
