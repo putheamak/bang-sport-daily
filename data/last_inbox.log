@@ -1,21 +1,27 @@
-2026-12-26 07:01:57,548 INFO Importing editor's article: 2026-12-26-eala-melbourne-first-seeding.md
-2026-12-26 07:01:57,548 INFO Adapting to zh ...
-2026-12-26 07:01:58,049 INFO Gemini models available: 32 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
-2026-12-26 07:02:19,350 INFO Looking up photos for 2026-12-26-news-07365a: ['Alexandra Eala', 'Melbourne Park', 'Iga Świątek', 'Jessica Pegula', 'Elena Rybakina', 'Claire Liu']
-2026-12-26 07:02:19,590 INFO Photo check Ealas_and_Patrick_Gregorio_(cropped_Alexandra_Eala).jpg (Wikimedia Commons, 313x454): REFUSED, smaller than 400 px wide (licence 'Public domain' is fine)
-2026-12-26 07:02:19,590 WARNING No free-licence photo for 'Alexandra Eala' (Ealas_and_Patrick_Gregorio_(cropped_Alexandra_Eala).jpg)
-2026-12-26 07:02:19,778 INFO Photo check Melbourne_Park_-_Tennis.jpg (Wikimedia Commons, 3888x2592): OK, licence 'CC BY-SA 2.0'
-2026-12-26 07:02:19,778 INFO Photo for 'Melbourne Park': Melbourne_Park_-_Tennis.jpg (annieb, CC BY-SA 2.0)
-2026-12-26 07:02:19,986 INFO Photo check Iga_Swiatek_2023_Cropped_+_Retouched.jpg (Wikimedia Commons, 1085x1370): OK, licence 'CC BY-SA 4.0'
-2026-12-26 07:02:19,987 INFO Photo for 'Iga Świątek': Iga_Swiatek_2023_Cropped_+_Retouched.jpg (Hameltion, CC BY-SA 4.0)
-2026-12-26 07:02:20,176 INFO Photo check Jessica_Pegula_(2025_DC_Open)_01_(cropped).jpg (Wikimedia Commons, 2827x4000): OK, licence 'CC BY-SA 4.0'
-2026-12-26 07:02:20,176 INFO Photo for 'Jessica Pegula': Jessica_Pegula_(2025_DC_Open)_01_(cropped).jpg (Hameltion, CC BY-SA 4.0)
-2026-12-26 07:02:26,619 INFO Photo check 2026-12-26-news-07365a #1 'Melbourne Park': OK
-2026-12-26 07:02:32,855 INFO Photo check 2026-12-26-news-07365a #2 'Iga Świątek': OK
-2026-12-26 07:02:38,835 INFO Photo check 2026-12-26-news-07365a #3 'Jessica Pegula': OK
-2026-12-26 07:02:39,033 INFO Exported 2 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-26
-2026-12-26 07:02:39,780 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
-2026-12-26 07:02:39,992 INFO Stories kept out of Google: 76
-2026-12-26 07:02:43,821 INFO Website built: 176 published stories, 525 pages
-2026-12-26 07:02:43,821 INFO Imported 1 editor's article(s): 2026-12-26-news-07365a
-2026-12-26 07:02:43,824 INFO Gemini today (2026-12-25, Pacific): gemini-3.8-flash 9 ok / 0 failed (11,805 in / 9,846 out tokens) · estimated cost if billed: US$0.046
+2026-12-26 14:15:57,885 INFO Importing editor's article: 2026-12-26-persija-halfway-shin-tae-yong.md
+2026-12-26 14:15:57,885 INFO Adapting to zh ...
+2026-12-26 14:15:58,323 INFO Gemini models available: 32 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
+2026-12-26 14:15:58,412 WARNING First Gemini error in full: 402 RESOURCE_EXHAUSTED. {'error': {'code': 402, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. ', 'status': 'RESOURCE_EXHAUSTED'}}
+2026-12-26 14:15:58,412 WARNING Gemini gemini-3.8-flash failed [rate]: 402 RESOURCE_EXHAUSTED. {'error': {'code': 402, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Add
+2026-12-26 14:15:58,412 ERROR Gemini prepaid credit used up — no AI writing until it is topped up (AI Studio > your project > billing). The next run will try again.
+2026-12-26 14:15:58,412 ERROR Localization failed (Gemini prepaid credit used up (AI Studio billing)) — article kept in English only
+2026-12-26 14:15:58,422 INFO Looking up photos for 2026-12-26-news-f05d05: ['Shin Tae-yong', 'Maguwoharjo Stadium', 'Kwon Chang-hoon', 'Gustavo Tocantins', 'Dimas Drajad', 'Ivan Mamut']
+2026-12-26 14:15:58,676 INFO Photo check 신태용_(Shin_Tae-yong).jpg (Wikimedia Commons, 600x900): OK, licence 'CC BY-SA 4.0'
+2026-12-26 14:15:58,676 INFO Photo for 'Shin Tae-yong': 신태용_(Shin_Tae-yong).jpg (SE Asian Football, CC BY-SA 4.0)
+2026-12-26 14:15:58,832 INFO Photo check Maguwoharjo_Stadium,_Yogyakarta,_Indonesia.jpg (Wikimedia Commons, 2048x846): OK, licence 'CC BY-SA 4.0'
+2026-12-26 14:15:58,832 INFO Photo for 'Maguwoharjo Stadium': Maguwoharjo_Stadium,_Yogyakarta,_Indonesia.jpg (Okkisafire, CC BY-SA 4.0)
+2026-12-26 14:15:59,001 INFO Photo check 260509_제주_vs_FC_서울_(권창훈).jpg (Wikimedia Commons, 1600x2000): OK, licence 'CC BY-SA 4.0'
+2026-12-26 14:15:59,001 INFO Photo for 'Kwon Chang-hoon': 260509_제주_vs_FC_서울_(권창훈).jpg (Explicit, CC BY-SA 4.0)
+2026-12-26 14:15:59,184 WARNING AI photo check failed for 2026-12-26-news-f05d05 photo 1: Skipped — Gemini already failed on every model this run: prepaid credit used up
+2026-12-26 14:15:59,184 INFO Photo check 2026-12-26-news-f05d05 #1 'Shin Tae-yong': UNCHECKED
+2026-12-26 14:15:59,337 WARNING AI photo check failed for 2026-12-26-news-f05d05 photo 2: Skipped — Gemini already failed on every model this run: prepaid credit used up
+2026-12-26 14:15:59,337 INFO Photo check 2026-12-26-news-f05d05 #2 'Maguwoharjo Stadium': UNCHECKED
+2026-12-26 14:15:59,499 WARNING AI photo check failed for 2026-12-26-news-f05d05 photo 3: Skipped — Gemini already failed on every model this run: prepaid credit used up
+2026-12-26 14:15:59,499 INFO Photo check 2026-12-26-news-f05d05 #3 'Kwon Chang-hoon': UNCHECKED
+2026-12-26 14:15:59,673 INFO Exported 3 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-26
+2026-12-26 14:16:00,360 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
+2026-12-26 14:16:00,404 INFO Stories kept out of Google: 77
+2026-12-26 14:16:00,959 INFO IndexNow: 1 page(s) submitted (HTTP 200)
+2026-12-26 14:16:04,204 INFO Website built: 177 published stories, 527 pages
+2026-12-26 14:16:04,204 INFO Imported 1 editor's article(s): 2026-12-26-news-f05d05
+2026-12-26 14:16:04,206 INFO Gemini today (2026-12-26, Pacific): gemini-3.8-flash 0 ok / 1 failed
