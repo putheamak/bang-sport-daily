@@ -4,26 +4,6 @@ Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
-## 📝 DRAFT · From No. 53 to the Top 15: Alex Eala Heads for Melbourne and Her First Grand Slam Seeding
-`2026-12-26-news-07365a` · 2026-12-26
-
-<img src="../docs/photos/eala-pegula-2027b.jpg" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **Alex Eala (left) beat top seed Jessica Pegula in the DC Open final in August for the Philippines' first WTA title**<br>2025 · Public domain / CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Ealas_and_Patrick_Gregorio_(cropped_Alexandra_Eala).jpg)
-<br clear="left">
-
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Alex_Eala.jpg/1280px-Alex_Eala.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **Eala in Manila in May 2022, back from the SEA Games in Hanoi**<br>2022 · Public domain · [source](https://commons.wikimedia.org/wiki/File:Alex_Eala.jpg)
-<br clear="left">
-
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Melbourne_Park_-_Tennis.jpg/1280px-Melbourne_Park_-_Tennis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
-
-**3. 🟢 OK**<br>Caption: **Melbourne Park, home of the Australian Open, which starts on 17 January**<br>2010 · CC BY-SA 2.0 · [source](https://commons.wikimedia.org/wiki/File:Melbourne_Park_-_Tennis.jpg)<br>AI sees: _Aerial view of Melbourne Park and the Melbourne Sports Precinct_
-<br clear="left">
-
----
-
 ## ✅ live · Lorn Panha at K-1 World MAX: Cambodia Start Time, How to Watch and His Route to the Title
 `2026-12-26-news-7f97a1` · 2026-12-26
 
@@ -35,6 +15,26 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 <img src="../docs/photos/c/e8e1a50f5e3cf8a4-640.jpg" width="240" align="left" hspace="10">
 
 **2. ⚪ not checked**<br>Caption: **Lorn Panha faces Australia's Zack Pankhurst in the K-1 World MAX quarter-finals (photo from 2023)**<br>2023 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Lorn_Panh.jpg)
+<br clear="left">
+
+---
+
+## ✅ live · From No. 53 to the Top 15: Alex Eala Heads for Melbourne and Her First Grand Slam Seeding
+`2026-12-26-news-07365a` · 2026-12-26
+
+<img src="../docs/photos/eala-pegula-2027b.jpg" width="240" align="left" hspace="10">
+
+**1. 🟢 OK** · cover<br>Caption: **Alex Eala (left) beat top seed Jessica Pegula in the DC Open final in August for the Philippines' first WTA title**<br>2025 · Public domain / CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Ealas_and_Patrick_Gregorio_(cropped_Alexandra_Eala).jpg)
+<br clear="left">
+
+<img src="../docs/photos/c/f8cd80b16d6cae07-640.jpg" width="240" align="left" hspace="10">
+
+**2. 🟢 OK**<br>Caption: **Eala in Manila in May 2022, back from the SEA Games in Hanoi**<br>2022 · Public domain · [source](https://commons.wikimedia.org/wiki/File:Alex_Eala.jpg)
+<br clear="left">
+
+<img src="../docs/photos/c/0c7ad74a9db38d8e-640.jpg" width="240" align="left" hspace="10">
+
+**3. 🟢 OK**<br>Caption: **Melbourne Park, home of the Australian Open, which starts on 17 January**<br>2010 · CC BY-SA 2.0 · [source](https://commons.wikimedia.org/wiki/File:Melbourne_Park_-_Tennis.jpg)<br>AI sees: _Aerial view of Melbourne Park and the Melbourne Sports Precinct_
 <br clear="left">
 
 ---

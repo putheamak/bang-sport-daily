@@ -5,7 +5,7 @@
     "date": "2026-12-26",
     "created": "2026-12-26T14:02:19+07:00",
     "type": "news",
-    "status": "draft",
+    "status": "published",
     "model": "editor",
     "sport": "tennis",
     "tags": [
@@ -67,7 +67,16 @@
         "url": "https://en.wikipedia.org/wiki/Alexandra_Eala"
       }
     ],
-    "published_to": [],
+    "published_to": [
+      {
+        "channel": "telegram-en",
+        "at": "2026-12-26T20:02:09+07:00"
+      },
+      {
+        "channel": "telegram-zh",
+        "at": "2026-12-26T20:02:10+07:00"
+      }
+    ],
     "en": {
       "headline": "From No. 53 to the Top 15: Alex Eala Heads for Melbourne and Her First Grand Slam Seeding",
       "subheadline": "The Filipina starts 2027 in Auckland on 4 January as world No. 15, a year after opening there at No. 53. The Australian Open begins on 17 January.",
@@ -178,7 +187,8 @@
         "msg": "Newest source is 48 days older than the story (2026-11-08). Check for later developments before publishing"
       }
     ],
-    "photos_override": "{\"mode\": \"replace\", \"photos\": [{\"aspect\": 0, \"caption\": \"Alex Eala (left) beat top seed Jessica Pegula in the DC Open final in August for the Philippines' first WTA title\", \"combine\": [{\"commons\": \"File:Ealas and Patrick Gregorio (cropped Alexandra Eala).jpg\", \"label\": \"Alex Eala\"}, {\"commons\": \"File:Jessica Pegula (2025 DC Open) 01 (cropped).jpg\", \"label\": \"Jessica Pegula\"}], \"name\": \"eala-pegula-2027b.jpg\"}, {\"caption\": \"Eala in Manila in May 2022, back from the SEA Games in Hanoi\", \"commons\": \"File:Alex Eala.jpg\"}, {\"caption\": \"Melbourne Park, home of the Australian Open, which starts on 17 January\", \"wikipedia\": \"Melbourne Park\"}]}"
+    "photos_override": "{\"mode\": \"replace\", \"photos\": [{\"aspect\": 0, \"caption\": \"Alex Eala (left) beat top seed Jessica Pegula in the DC Open final in August for the Philippines' first WTA title\", \"combine\": [{\"commons\": \"File:Ealas and Patrick Gregorio (cropped Alexandra Eala).jpg\", \"label\": \"Alex Eala\"}, {\"commons\": \"File:Jessica Pegula (2025 DC Open) 01 (cropped).jpg\", \"label\": \"Jessica Pegula\"}], \"name\": \"eala-pegula-2027b.jpg\"}, {\"caption\": \"Eala in Manila in May 2022, back from the SEA Games in Hanoi\", \"commons\": \"File:Alex Eala.jpg\"}, {\"caption\": \"Melbourne Park, home of the Australian Open, which starts on 17 January\", \"wikipedia\": \"Melbourne Park\"}]}",
+    "published_at": "2026-12-26T20:02:10+07:00"
   },
   {
     "id": "2026-12-26-news-7f97a1",
