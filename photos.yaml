@@ -688,3 +688,12 @@
       caption: "Eala in Manila in May 2022, back from the SEA Games in Hanoi"
     - wikipedia: "Melbourne Park"
       caption: "Melbourne Park, home of the Australian Open, which starts on 17 January"
+
+# 26 Dec 2026: Persija 2-2 at PSS Sleman (editor's article). Import added a Kwon Chang-hoon photo that the AI check could not verify (Gemini credit used up): left out. Shin Tae-yong and the venue only.
+2026-12-26-news-f05d05:
+  mode: replace
+  photos:
+    - commons: "File:신태용 (Shin Tae-yong).jpg"
+      caption: "Shin Tae-yong, Persija's coach since June 2026 and Indonesia's national coach from 2019 to 2025"
+    - commons: "File:Maguwoharjo Stadium, Yogyakarta, Indonesia.jpg"
+      caption: "Maguwoharjo Stadium in Sleman, where PSS held Persija 2-2"
