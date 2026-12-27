@@ -24,20 +24,20 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 
 ---
 
-## 📝 DRAFT · Five Grandmasters, One Point: Vietnam's 15-Year-Old Dau Khuong Duy Has a Hard First Day at the World Rapid
+## ✅ live · Five Grandmasters, One Point: Vietnam's 15-Year-Old Dau Khuong Duy Has a Hard First Day at the World Rapid
 `2026-12-27-news-20c56a` · 2026-12-27
 
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Dau_Khuong_Duy_2026_Olympiad_%28cropped%29.jpg/1280px-Dau_Khuong_Duy_2026_Olympiad_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+<img src="../docs/photos/c/e0821dd9b9f76329-640.jpg" width="240" align="left" hspace="10">
 
 **1. 🟢 OK** · cover<br>Caption: **Vietnam's Dau Khuong Duy at the 2026 Chess Olympiad, his first for the men's team**<br>2026 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Dau_Khuong_Duy_2026_Olympiad_(cropped).jpg)
 <br clear="left">
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/0/0c/Magnus_Carlsen_Tata_2023_-_71_%28cropped_v4%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+<img src="../docs/photos/c/d5feb7f2eb2ddc87-640.jpg" width="240" align="left" hspace="10">
 
 **2. 🟢 OK**<br>Caption: **Magnus Carlsen, defending champion in both rapid and blitz (photo from 2023)**<br>2023 · CC BY-SA 2.0 · [source](https://commons.wikimedia.org/wiki/File:Magnus_Carlsen_Tata_2023_-_71_(cropped_v4).jpg)
 <br clear="left">
 
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Alexey_Sarana_in_June_2026.jpg/1280px-Alexey_Sarana_in_June_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+<img src="../docs/photos/c/48607315334fa935-640.jpg" width="240" align="left" hspace="10">
 
 **3. 🟢 OK**<br>Caption: **Alexey Sarana, who led the Open rapid with 5/5 after day one (photo from June 2026)**<br>2026 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Alexey_Sarana_in_June_2026.jpg)
 <br clear="left">

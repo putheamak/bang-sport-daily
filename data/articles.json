@@ -164,7 +164,7 @@
     "date": "2026-12-27",
     "created": "2026-12-27T14:12:26+07:00",
     "type": "news",
-    "status": "draft",
+    "status": "published",
     "model": "editor",
     "sport": "chess",
     "tags": [
@@ -231,7 +231,16 @@
         "url": "https://thanhnien.vn/an-tuong-ky-thu-14-tuoi-dau-khuong-duy-185251230215723988.htm"
       }
     ],
-    "published_to": [],
+    "published_to": [
+      {
+        "channel": "telegram-en",
+        "at": "2026-12-27T14:25:24+07:00"
+      },
+      {
+        "channel": "telegram-zh",
+        "at": "2026-12-27T14:25:25+07:00"
+      }
+    ],
     "en": {
       "headline": "Five Grandmasters, One Point: Vietnam's 15-Year-Old Dau Khuong Duy Has a Hard First Day at the World Rapid",
       "subheadline": "Vietnam's only player in the Open section of the World Rapid & Blitz in Istanbul faced five grandmasters in a row on day one. The blitz, where he beat eight grandmasters in Doha a year ago, starts on 29 December.",
@@ -329,7 +338,8 @@
     "photos_override": "{\"mode\": \"replace\", \"photos\": [{\"caption\": \"Vietnam's Dau Khuong Duy at the 2026 Chess Olympiad, his first for the men's team\", \"commons\": \"File:Dau_Khuong_Duy_2026_Olympiad_(cropped).jpg\"}, {\"caption\": \"Magnus Carlsen, defending champion in both rapid and blitz (photo from 2023)\", \"commons\": \"File:Magnus_Carlsen_Tata_2023_-_71_(cropped_v4).jpg\"}, {\"caption\": \"Alexey Sarana, who led the Open rapid with 5/5 after day one (photo from June 2026)\", \"commons\": \"File:Alexey_Sarana_in_June_2026.jpg\"}]}",
     "lang_updated": {
       "zh": "2026-12-27T14:23:44+07:00"
-    }
+    },
+    "published_at": "2026-12-27T14:25:25+07:00"
   },
   {
     "id": "2026-12-26-news-f05d05",
