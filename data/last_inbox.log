@@ -1,33 +1,7 @@
-2026-12-27 07:12:02,977 INFO Importing editor's article: 2026-12-27-dau-khuong-duy-world-rapid.md
-2026-12-27 07:12:02,977 INFO Adapting to zh ...
-2026-12-27 07:12:03,652 INFO Gemini models available: 32 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
-2026-12-27 07:12:26,619 INFO Importing editor's article: 2026-12-27-pich-sambath-unbeaten-year.md
-2026-12-27 07:12:26,620 INFO Adapting to zh ...
-2026-12-27 07:12:45,954 INFO Looking up photos for 2026-12-27-news-20c56a: ['Magnus Carlsen', 'Alexey Sarana', 'Dau Khuong Duy']
-2026-12-27 07:12:46,118 INFO Photo check Magnus_Carlsen_Tata_2023_-_71_(cropped_v4).jpg (Wikimedia Commons, 717x955): OK, licence 'CC BY-SA 2.0'
-2026-12-27 07:12:46,118 INFO Photo for 'Magnus Carlsen': Magnus_Carlsen_Tata_2023_-_71_(cropped_v4).jpg (Frans Peeters Photography, CC BY-SA 2.0)
-2026-12-27 07:12:46,220 INFO Photo check Alexey_Sarana_in_June_2026.jpg (Wikimedia Commons, 2078x2800): OK, licence 'CC BY-SA 4.0'
-2026-12-27 07:12:46,220 INFO Photo for 'Alexey Sarana': Alexey_Sarana_in_June_2026.jpg (Yunfan Zhao / Lichess, CC BY-SA 4.0)
-2026-12-27 07:12:46,322 INFO Photo check Dau_Khuong_Duy_2026_Olympiad_(cropped).jpg (Wikimedia Commons, 3073x3340): OK, licence 'CC BY-SA 4.0'
-2026-12-27 07:12:46,322 INFO Photo for 'Dau Khuong Duy': Dau_Khuong_Duy_2026_Olympiad_(cropped).jpg (Yunfan Zhao / lichess.org, CC BY-SA 4.0)
-2026-12-27 07:12:46,322 INFO Looking up photos for 2026-12-27-news-b6c621: ['Pich Sambath', 'Kun Khmer', 'Pich Sophann']
-2026-12-27 07:12:46,443 INFO Photo check Pich_Sambath_Wins_A_New_Krud_Kun_Khmer_60Kg_Title_Champion_-Nov_16_2024.jpg (Wikimedia Commons, 1366x2048): OK, licence 'CC0'
-2026-12-27 07:12:46,443 INFO Photo for 'Pich Sambath': Pich_Sambath_Wins_A_New_Krud_Kun_Khmer_60Kg_Title_Champion_-Nov_16_2024.jpg (Lenkhmer, CC0)
-2026-12-27 07:12:46,569 INFO Photo check Kneestrike_kun_khmer.jpg (Wikimedia Commons, 1267x793): OK, licence 'CC BY-SA 4.0'
-2026-12-27 07:12:46,569 INFO Photo for 'Kun Khmer': Kneestrike_kun_khmer.jpg (AlexaForward, CC BY-SA 4.0)
-2026-12-27 07:12:46,688 INFO Photo check Pich_Sophann_In_his_Kun_Khmer_Gym.jpg (Wikimedia Commons, 1994x2015): OK, licence 'CC BY 4.0'
-2026-12-27 07:12:46,688 INFO Photo for 'Pich Sophann': Pich_Sophann_In_his_Kun_Khmer_Gym.jpg (Lenkhmer, CC BY 4.0)
-2026-12-27 07:12:46,756 INFO Cover photo of 2026-12-27-news-20c56a changed: another story already uses that picture
-2026-12-27 07:12:46,756 INFO Cover photo of 2026-12-27-news-b6c621 changed: another story already uses that picture
-2026-12-27 07:12:52,841 INFO Photo check 2026-12-27-news-20c56a #1 'Alexey Sarana': OK
-2026-12-27 07:12:59,084 INFO Photo check 2026-12-27-news-20c56a #2 'Magnus Carlsen': OK
-2026-12-27 07:13:05,730 INFO Photo check 2026-12-27-news-20c56a #3 'Đầu Khương Duy': WRONG — asked for 'Dau Khuong Duy' but the photo comes from the page 'Đầu Khương Duy'
-2026-12-27 07:13:12,180 INFO Photo check 2026-12-27-news-b6c621 #1 'Pich Sophann': OK
-2026-12-27 07:13:19,034 INFO Photo check 2026-12-27-news-b6c621 #2 'Pich Sambath': OK
-2026-12-27 07:13:26,545 INFO Photo check 2026-12-27-news-b6c621 #3 'Kun Khmer': OK
-2026-12-27 07:13:26,868 INFO Exported 2 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-27
-2026-12-27 07:13:27,951 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
-2026-12-27 07:13:28,054 INFO Stories kept out of Google: 77
-2026-12-27 07:13:34,132 INFO Website built: 178 published stories, 529 pages
-2026-12-27 07:13:34,132 INFO Imported 2 editor's article(s): 2026-12-27-news-20c56a, 2026-12-27-news-b6c621
-2026-12-27 07:13:34,135 INFO Gemini today (2026-12-26, Pacific): gemini-3.8-flash 8 ok / 1 failed (11,186 in / 6,336 out tokens) · estimated cost if billed: US$0.032
+2026-12-27 07:23:44,937 INFO Added zh translation for 2026-12-27-news-20c56a
+2026-12-27 07:23:45,001 INFO Added zh translation for 2026-12-27-news-b6c621
+2026-12-27 07:23:45,424 INFO Exported 2 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-27
+2026-12-27 07:23:46,532 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
+2026-12-27 07:23:46,638 INFO Stories kept out of Google: 77
+2026-12-27 07:23:52,856 INFO Website built: 178 published stories, 529 pages
+2026-12-27 07:23:52,856 INFO Imported 2 editor's article(s): 2026-12-27-news-20c56a, 2026-12-27-news-b6c621
