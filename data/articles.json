@@ -72,26 +72,39 @@
     },
     "images": [
       {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Pich_Sophann_In_his_Kun_Khmer_Gym.jpg/1280px-Pich_Sophann_In_his_Kun_Khmer_Gym.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "page": "https://commons.wikimedia.org/wiki/File:Pich_Sophann_In_his_Kun_Khmer_Gym.jpg",
-        "artist": "Lenkhmer",
-        "license": "CC BY 4.0",
-        "license_url": "https://creativecommons.org/licenses/by/4.0",
-        "description": "Pich Sophann In his Kun Khmer Gym 2023",
-        "width": 1200,
-        "height": 1213,
+        "url": "../photos/pich-sambath-sophann-2026.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Pich_Sambath_Wins_A_New_Krud_Kun_Khmer_60Kg_Title_Champion_-Nov_16_2024.jpg",
+        "subject": "Pich Sambath (left) with the Krud Kun Khmer 60 kg belt in November 2024, and his coach Pich Sophann in his gym",
+        "artist": "Pich Sambath: Lenkhmer; Pich Sophann: Lenkhmer",
+        "license": "CC0 / CC BY 4.0",
+        "license_url": "",
+        "parts": [
+          {
+            "label": "Pich Sambath",
+            "artist": "Lenkhmer",
+            "page": "https://commons.wikimedia.org/wiki/File:Pich_Sambath_Wins_A_New_Krud_Kun_Khmer_60Kg_Title_Champion_-Nov_16_2024.jpg",
+            "license": "CC0",
+            "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+          },
+          {
+            "label": "Pich Sophann",
+            "artist": "Lenkhmer",
+            "page": "https://commons.wikimedia.org/wiki/File:Pich_Sophann_In_his_Kun_Khmer_Gym.jpg",
+            "license": "CC BY 4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0"
+          }
+        ],
+        "via": "",
         "year": 2024,
-        "subject": "Pich Sophann",
-        "asked": "Pich Sophann",
-        "page_title": "Pich Sophann",
+        "editor": true,
         "check": {
           "v": 2,
-          "key": "https://commons.wikimedia.org/wiki/file:pich_sophann_in_his_kun_khmer_gym.jpg|Pich Sophann",
+          "key": "../photos/pich-sambath-sophann-2026.jpg|Pich Sambath (left) with the Krud Kun Khmer 60 kg belt in November 2024, and his coach Pich Sophann in his gym",
           "verdict": "ok",
           "flags": [],
-          "shows": "Cambodian Kun Khmer fighter or trainer Pich Sophann in a gym ring",
-          "reason": "The image plausibly shows Pich Sophann wearing a Kun Khmer Federation jersey in a boxing ring setting.",
-          "by": "ai"
+          "shows": "",
+          "reason": "",
+          "by": "editor"
         }
       },
       {
@@ -104,17 +117,16 @@
         "width": 1200,
         "height": 1799,
         "year": 2024,
-        "subject": "Pich Sambath",
-        "asked": "Pich Sambath",
-        "page_title": "Pich Sambath",
+        "subject": "Pich Sambath after winning the Krud Kun Khmer 60 kg title on 16 November 2024",
+        "editor": true,
         "check": {
           "v": 2,
-          "key": "https://commons.wikimedia.org/wiki/file:pich_sambath_wins_a_new_krud_kun_khmer_60kg_title_champion_-nov_16_2024.jpg|Pich Sambath",
+          "key": "https://commons.wikimedia.org/wiki/file:pich_sambath_wins_a_new_krud_kun_khmer_60kg_title_champion_-nov_16_2024.jpg|Pich Sambath after winning the Krud Kun Khmer 60 kg title on 16 November 2024",
           "verdict": "ok",
           "flags": [],
-          "shows": "Kun Khmer fighter Pich Sambath posing in the ring with a championship belt",
-          "reason": "The fighter's shorts are clearly labeled 'Pich Sambath' and he is holding a Kun Khmer championship belt in the ring.",
-          "by": "ai"
+          "shows": "",
+          "reason": "",
+          "by": "editor"
         }
       },
       {
@@ -127,21 +139,21 @@
         "width": 1200,
         "height": 751,
         "year": 2023,
-        "subject": "Kun Khmer",
-        "asked": "Kun Khmer",
-        "page_title": "Kun Khmer",
+        "subject": "A knee strike in a Kun Khmer bout",
+        "editor": true,
         "check": {
           "v": 2,
-          "key": "https://commons.wikimedia.org/wiki/file:kneestrike_kun_khmer.jpg|Kun Khmer",
+          "key": "https://commons.wikimedia.org/wiki/file:kneestrike_kun_khmer.jpg|A knee strike in a Kun Khmer bout",
           "verdict": "ok",
           "flags": [],
-          "shows": "A Kun Khmer fight featuring Pich Sambath in a boxing ring",
-          "reason": "The photo clearly shows a Kun Khmer combat match featuring Pich Sambath, perfectly matching the headline and caption.",
-          "by": "ai"
+          "shows": "",
+          "reason": "",
+          "by": "editor"
         }
       }
     ],
-    "standards": []
+    "standards": [],
+    "photos_override": "{\"mode\": \"replace\", \"photos\": [{\"aspect\": 0, \"caption\": \"Pich Sambath (left) with the Krud Kun Khmer 60 kg belt in November 2024, and his coach Pich Sophann in his gym\", \"combine\": [{\"commons\": \"File:Pich_Sambath_Wins_A_New_Krud_Kun_Khmer_60Kg_Title_Champion_-Nov_16_2024.jpg\", \"label\": \"Pich Sambath\"}, {\"commons\": \"File:Pich_Sophann_In_his_Kun_Khmer_Gym.jpg\", \"label\": \"Pich Sophann\"}], \"name\": \"pich-sambath-sophann-2026.jpg\"}, {\"caption\": \"Pich Sambath after winning the Krud Kun Khmer 60 kg title on 16 November 2024\", \"commons\": \"File:Pich_Sambath_Wins_A_New_Krud_Kun_Khmer_60Kg_Title_Champion_-Nov_16_2024.jpg\"}, {\"caption\": \"A knee strike in a Kun Khmer bout\", \"commons\": \"File:Kneestrike_kun_khmer.jpg\"}]}"
   },
   {
     "id": "2026-12-27-news-20c56a",
@@ -233,26 +245,25 @@
     },
     "images": [
       {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Alexey_Sarana_in_June_2026.jpg/1280px-Alexey_Sarana_in_June_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "page": "https://commons.wikimedia.org/wiki/File:Alexey_Sarana_in_June_2026.jpg",
-        "artist": "Yunfan Zhao / Lichess",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Dau_Khuong_Duy_2026_Olympiad_%28cropped%29.jpg/1280px-Dau_Khuong_Duy_2026_Olympiad_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Dau_Khuong_Duy_2026_Olympiad_(cropped).jpg",
+        "artist": "Yunfan Zhao / lichess.org",
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "description": "FIDE World Team Rapid and Blitz Chess Championships 2026",
+        "description": "2026 Chess Olympiad, Round 5",
         "width": 1200,
-        "height": 1617,
+        "height": 1304,
         "year": 2026,
-        "subject": "Alexey Sarana",
-        "asked": "Alexey Sarana",
-        "page_title": "Alexey Sarana",
+        "subject": "Vietnam's Dau Khuong Duy at the 2026 Chess Olympiad, his first for the men's team",
+        "editor": true,
         "check": {
           "v": 2,
-          "key": "https://commons.wikimedia.org/wiki/file:alexey_sarana_in_june_2026.jpg|Alexey Sarana",
+          "key": "https://commons.wikimedia.org/wiki/file:dau_khuong_duy_2026_olympiad_(cropped).jpg|Vietnam's Dau Khuong Duy at the 2026 Chess Olympiad, his first for the men's team",
           "verdict": "ok",
           "flags": [],
-          "shows": "Chess Grandmaster Alexey Sarana at a tournament",
-          "reason": "The photo clearly shows Alexey Sarana seated at a chess tournament.",
-          "by": "ai"
+          "shows": "",
+          "reason": "",
+          "by": "editor"
         }
       },
       {
@@ -265,51 +276,42 @@
         "width": 1200,
         "height": 1598,
         "year": 2023,
-        "subject": "Magnus Carlsen",
-        "asked": "Magnus Carlsen",
-        "page_title": "Magnus Carlsen",
+        "subject": "Magnus Carlsen, defending champion in both rapid and blitz (photo from 2023)",
+        "editor": true,
         "check": {
           "v": 2,
-          "key": "https://commons.wikimedia.org/wiki/file:magnus_carlsen_tata_2023_-_71_(cropped_v4).jpg|Magnus Carlsen",
+          "key": "https://commons.wikimedia.org/wiki/file:magnus_carlsen_tata_2023_-_71_(cropped_v4).jpg|Magnus Carlsen, defending champion in both rapid and blitz (photo from 2023)",
           "verdict": "ok",
           "flags": [],
-          "shows": "Magnus Carlsen wearing a Chess.com shirt and blazer",
-          "reason": "The image clearly shows Norwegian chess grandmaster Magnus Carlsen, matching the caption.",
-          "by": "ai"
+          "shows": "",
+          "reason": "",
+          "by": "editor"
         }
       },
       {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Dau_Khuong_Duy_2026_Olympiad_%28cropped%29.jpg/1280px-Dau_Khuong_Duy_2026_Olympiad_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "page": "https://commons.wikimedia.org/wiki/File:Dau_Khuong_Duy_2026_Olympiad_(cropped).jpg",
-        "artist": "Yunfan Zhao / lichess.org",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Alexey_Sarana_in_June_2026.jpg/1280px-Alexey_Sarana_in_June_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Alexey_Sarana_in_June_2026.jpg",
+        "artist": "Yunfan Zhao / Lichess",
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "description": "2026 Chess Olympiad, Round 5",
+        "description": "FIDE World Team Rapid and Blitz Chess Championships 2026",
         "width": 1200,
-        "height": 1304,
+        "height": 1617,
         "year": 2026,
-        "subject": "Đầu Khương Duy",
-        "asked": "Dau Khuong Duy",
-        "page_title": "Đầu Khương Duy",
+        "subject": "Alexey Sarana, who led the Open rapid with 5/5 after day one (photo from June 2026)",
+        "editor": true,
         "check": {
           "v": 2,
-          "key": "https://commons.wikimedia.org/wiki/file:dau_khuong_duy_2026_olympiad_(cropped).jpg|Đầu Khương Duy",
-          "verdict": "wrong",
-          "flags": [
-            "asked for 'Dau Khuong Duy' but the photo comes from the page 'Đầu Khương Duy'"
-          ],
-          "shows": "a young Vietnamese chess player at a chess tournament",
-          "reason": "The image shows a young player wearing Vietnam chess team kit at a chess board, consistent with Đầu Khương Duy.",
-          "by": "ai"
+          "key": "https://commons.wikimedia.org/wiki/file:alexey_sarana_in_june_2026.jpg|Alexey Sarana, who led the Open rapid with 5/5 after day one (photo from June 2026)",
+          "verdict": "ok",
+          "flags": [],
+          "shows": "",
+          "reason": "",
+          "by": "editor"
         }
       }
     ],
     "standards": [
-      {
-        "level": "BLOCK",
-        "area": "photos",
-        "msg": "Photo 3 captioned 'Đầu Khương Duy' looks WRONG (shows a young Vietnamese chess player at a chess tournament; asked for 'Dau Khuong Duy' but the photo comes from the page 'Đầu Khương Duy'; The image shows a young player wearing Vietnam chess team kit at a chess board, ). Replace or remove it in photos.yaml — see data/photo-review.md"
-      },
       {
         "level": "INFO",
         "area": "facts",
@@ -320,7 +322,8 @@
         "area": "sources",
         "msg": "No major or official outlet among the sources (e.g. BBC, Reuters, AP, ESPN, the Guardian, FIFA/UEFA/AFC, the club or federation)"
       }
-    ]
+    ],
+    "photos_override": "{\"mode\": \"replace\", \"photos\": [{\"caption\": \"Vietnam's Dau Khuong Duy at the 2026 Chess Olympiad, his first for the men's team\", \"commons\": \"File:Dau_Khuong_Duy_2026_Olympiad_(cropped).jpg\"}, {\"caption\": \"Magnus Carlsen, defending champion in both rapid and blitz (photo from 2023)\", \"commons\": \"File:Magnus_Carlsen_Tata_2023_-_71_(cropped_v4).jpg\"}, {\"caption\": \"Alexey Sarana, who led the Open rapid with 5/5 after day one (photo from June 2026)\", \"commons\": \"File:Alexey_Sarana_in_June_2026.jpg\"}]}"
   },
   {
     "id": "2026-12-26-news-f05d05",
