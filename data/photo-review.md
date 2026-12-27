@@ -4,7 +4,7 @@ Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
-## 📝 DRAFT · 28 Fights, No Defeats: Pich Sambath's Record Year in Kun Khmer
+## ✅ live · 28 Fights, No Defeats: Pich Sambath's Record Year in Kun Khmer
 `2026-12-27-news-b6c621` · 2026-12-27
 
 <img src="../docs/photos/pich-sambath-sophann-2026.jpg" width="240" align="left" hspace="10">
@@ -12,12 +12,12 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 **1. 🟢 OK** · cover<br>Caption: **Pich Sambath (left) with the Krud Kun Khmer 60 kg belt in November 2024, and his coach Pich Sophann in his gym**<br>2024 · CC0 / CC BY 4.0 · [source](https://commons.wikimedia.org/wiki/File:Pich_Sambath_Wins_A_New_Krud_Kun_Khmer_60Kg_Title_Champion_-Nov_16_2024.jpg)
 <br clear="left">
 
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Pich_Sambath_Wins_A_New_Krud_Kun_Khmer_60Kg_Title_Champion_-Nov_16_2024.jpg/1280px-Pich_Sambath_Wins_A_New_Krud_Kun_Khmer_60Kg_Title_Champion_-Nov_16_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+<img src="../docs/photos/c/9f46ec9c44aa93c1-640.jpg" width="240" align="left" hspace="10">
 
 **2. 🟢 OK**<br>Caption: **Pich Sambath after winning the Krud Kun Khmer 60 kg title on 16 November 2024**<br>2024 · CC0 · [source](https://commons.wikimedia.org/wiki/File:Pich_Sambath_Wins_A_New_Krud_Kun_Khmer_60Kg_Title_Champion_-Nov_16_2024.jpg)
 <br clear="left">
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/6/65/Kneestrike_kun_khmer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+<img src="../docs/photos/c/d274d17a5100b244-640.jpg" width="240" align="left" hspace="10">
 
 **3. 🟢 OK**<br>Caption: **A knee strike in a Kun Khmer bout**<br>2023 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Kneestrike_kun_khmer.jpg)
 <br clear="left">
