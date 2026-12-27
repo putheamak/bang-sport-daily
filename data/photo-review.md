@@ -1,8 +1,48 @@
 # Photo review — 2026-12-27
 
-Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look at: 0**
+Drafts and stories published in the last 3 days. **🔴 wrong: 1 · 🟠 to look at: 0**
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
+
+## 📝 DRAFT · 28 Fights, No Defeats: Pich Sambath's Record Year in Kun Khmer
+`2026-12-27-news-b6c621` · 2026-12-27
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Pich_Sophann_In_his_Kun_Khmer_Gym.jpg/1280px-Pich_Sophann_In_his_Kun_Khmer_Gym.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**1. 🟢 OK** · cover<br>Caption: **Pich Sophann**<br>2024 · CC BY 4.0 · [source](https://commons.wikimedia.org/wiki/File:Pich_Sophann_In_his_Kun_Khmer_Gym.jpg)<br>AI sees: _Cambodian Kun Khmer fighter or trainer Pich Sophann in a gym ring_
+<br clear="left">
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Pich_Sambath_Wins_A_New_Krud_Kun_Khmer_60Kg_Title_Champion_-Nov_16_2024.jpg/1280px-Pich_Sambath_Wins_A_New_Krud_Kun_Khmer_60Kg_Title_Champion_-Nov_16_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**2. 🟢 OK**<br>Caption: **Pich Sambath**<br>2024 · CC0 · [source](https://commons.wikimedia.org/wiki/File:Pich_Sambath_Wins_A_New_Krud_Kun_Khmer_60Kg_Title_Champion_-Nov_16_2024.jpg)<br>AI sees: _Kun Khmer fighter Pich Sambath posing in the ring with a championship belt_
+<br clear="left">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/65/Kneestrike_kun_khmer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+
+**3. 🟢 OK**<br>Caption: **Kun Khmer**<br>2023 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Kneestrike_kun_khmer.jpg)<br>AI sees: _A Kun Khmer fight featuring Pich Sambath in a boxing ring_
+<br clear="left">
+
+---
+
+## 📝 DRAFT · Five Grandmasters, One Point: Vietnam's 15-Year-Old Dau Khuong Duy Has a Hard First Day at the World Rapid
+`2026-12-27-news-20c56a` · 2026-12-27
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Alexey_Sarana_in_June_2026.jpg/1280px-Alexey_Sarana_in_June_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**1. 🟢 OK** · cover<br>Caption: **Alexey Sarana**<br>2026 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Alexey_Sarana_in_June_2026.jpg)<br>AI sees: _Chess Grandmaster Alexey Sarana at a tournament_
+<br clear="left">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/0c/Magnus_Carlsen_Tata_2023_-_71_%28cropped_v4%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+
+**2. 🟢 OK**<br>Caption: **Magnus Carlsen**<br>2023 · CC BY-SA 2.0 · [source](https://commons.wikimedia.org/wiki/File:Magnus_Carlsen_Tata_2023_-_71_(cropped_v4).jpg)<br>AI sees: _Magnus Carlsen wearing a Chess.com shirt and blazer_
+<br clear="left">
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Dau_Khuong_Duy_2026_Olympiad_%28cropped%29.jpg/1280px-Dau_Khuong_Duy_2026_Olympiad_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**3. 🔴 WRONG**<br>Caption: **Đầu Khương Duy**<br>Asked for: Dau Khuong Duy → got page: Đầu Khương Duy<br>2026 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Dau_Khuong_Duy_2026_Olympiad_(cropped).jpg)<br>AI sees: _a young Vietnamese chess player at a chess tournament_<br>Why: The image shows a young player wearing Vietnam chess team kit at a chess board, consistent with Đầu Khương Duy.<br>⚑ asked for 'Dau Khuong Duy' but the photo comes from the page 'Đầu Khương Duy'
+<br clear="left">
+
+---
 
 ## ✅ live · Late Penalty Saves a Point, Not the Record: Shin Tae-yong's Persija Finish Halfway Second Behind Dewa United
 `2026-12-26-news-f05d05` · 2026-12-26
