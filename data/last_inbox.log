@@ -1,19 +1,6 @@
-2026-12-28 09:55:19,452 INFO Importing editor's article: 2026-12-28-tarasova-arakawa-asada.md
-2026-12-28 09:55:19,453 INFO Adapting to zh ...
-2026-12-28 09:55:20,342 INFO Gemini models available: 32 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
-2026-12-28 09:55:39,794 INFO Looking up photos for 2026-12-28-news-ae7f2c: ['Tatiana Tarasova', 'Shizuka Arakawa', 'Mao Asada']
-2026-12-28 09:55:39,995 INFO Photo check Tatiana_Tarasova_2018.jpg (Wikimedia Commons, 976x1302): OK, licence 'CC BY 4.0'
-2026-12-28 09:55:39,995 INFO Photo for 'Tatiana Tarasova': Tatiana_Tarasova_2018.jpg (duma.gov.ru, CC BY 4.0)
-2026-12-28 09:55:40,124 INFO Photo check Arakawa_2009_Festa_On_Ice.JPG (Wikimedia Commons, 1359x1688): OK, licence 'CC BY-SA 3.0'
-2026-12-28 09:55:40,125 INFO Photo for 'Shizuka Arakawa': Arakawa_2009_Festa_On_Ice.JPG (Top on ice, CC BY-SA 3.0)
-2026-12-28 09:55:40,249 INFO Photo check Mao_Asada_Podium_2014_World_Championships.jpg (Wikimedia Commons, 500x749): OK, licence 'CC BY-SA 3.0'
-2026-12-28 09:55:40,249 INFO Photo for 'Mao Asada': Mao_Asada_Podium_2014_World_Championships.jpg (David W. Carmichael, CC BY-SA 3.0)
-2026-12-28 09:55:46,762 INFO Photo check 2026-12-28-news-ae7f2c #1 'Tatiana Tarasova': OK
-2026-12-28 09:55:56,318 INFO Photo check 2026-12-28-news-ae7f2c #2 'Shizuka Arakawa': OK
-2026-12-28 09:56:02,298 INFO Photo check 2026-12-28-news-ae7f2c #3 'Mao Asada': OK
-2026-12-28 09:56:02,567 INFO Exported 1 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-28
-2026-12-28 09:56:03,208 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
-2026-12-28 09:56:03,316 INFO Stories kept out of Google: 77
-2026-12-28 09:56:09,885 INFO Website built: 180 published stories, 533 pages
-2026-12-28 09:56:09,885 INFO Imported 1 editor's article(s): 2026-12-28-news-ae7f2c
-2026-12-28 09:56:09,888 INFO Gemini today (2026-12-28, Pacific): gemini-3.8-flash 4 ok / 0 failed (5,712 in / 2,996 out tokens) · estimated cost if billed: US$0.016
+2026-12-28 09:59:46,439 INFO Added zh translation for 2026-12-28-news-ae7f2c
+2026-12-28 09:59:46,777 INFO Exported 1 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-28
+2026-12-28 09:59:47,650 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
+2026-12-28 09:59:47,715 INFO Stories kept out of Google: 77
+2026-12-28 09:59:55,289 INFO Website built: 180 published stories, 533 pages
+2026-12-28 09:59:55,289 INFO Imported 1 editor's article(s): 2026-12-28-news-ae7f2c
