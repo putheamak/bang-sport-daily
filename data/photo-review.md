@@ -4,20 +4,20 @@ Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
-## 📝 DRAFT · Tatiana Tarasova, 1947-2026: Japan's Arakawa Thanks the Moscow Coach Who 'Led Me to the Top'
+## ✅ live · Tatiana Tarasova, 1947-2026: Japan's Arakawa Thanks the Moscow Coach Who 'Led Me to the Top'
 `2026-12-28-news-ae7f2c` · 2026-12-28
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/1/15/Tatiana_Tarasova_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+<img src="../docs/photos/c/0b890c63a58c93eb-640.jpg" width="240" align="left" hspace="10">
 
 **1. 🟢 OK** · cover<br>Caption: **Tatiana Tarasova**<br>2018 · CC BY 4.0 · [source](https://commons.wikimedia.org/wiki/File:Tatiana_Tarasova_2018.jpg)<br>AI sees: _portrait of Russian figure skating coach Tatiana Tarasova wearing a blue scarf_
 <br clear="left">
 
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Arakawa_2009_Festa_On_Ice.JPG/1280px-Arakawa_2009_Festa_On_Ice.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+<img src="../docs/photos/c/b03cf55b46b0f141-640.jpg" width="240" align="left" hspace="10">
 
 **2. 🟢 OK**<br>Caption: **Shizuka Arakawa**<br>2009 · CC BY-SA 3.0 · [source](https://commons.wikimedia.org/wiki/File:Arakawa_2009_Festa_On_Ice.JPG)<br>AI sees: _figure skater Shizuka Arakawa performing on ice_
 <br clear="left">
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/d/d8/Mao_Asada_Podium_2014_World_Championships.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+<img src="../docs/photos/c/8701017b6135d5f0.jpg" width="240" align="left" hspace="10">
 
 **3. 🟢 OK**<br>Caption: **Mao Asada**<br>2014 · CC BY-SA 3.0 · [source](https://commons.wikimedia.org/wiki/File:Mao_Asada_Podium_2014_World_Championships.jpg)<br>AI sees: _Mao Asada holding a medal and flowers on the podium_
 <br clear="left">
