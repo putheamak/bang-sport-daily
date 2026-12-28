@@ -1,4 +1,4 @@
-# Photo review — 2026-12-28
+# Photo review — 2026-12-29
 
 Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look at: 0**
 
@@ -110,46 +110,6 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 <img src="../docs/photos/c/0c7ad74a9db38d8e-640.jpg" width="240" align="left" hspace="10">
 
 **3. 🟢 OK**<br>Caption: **Melbourne Park, home of the Australian Open, which starts on 17 January**<br>2010 · CC BY-SA 2.0 · [source](https://commons.wikimedia.org/wiki/File:Melbourne_Park_-_Tennis.jpg)<br>AI sees: _Aerial view of Melbourne Park and the Melbourne Sports Precinct_
-<br clear="left">
-
----
-
-## ✅ live · Cambodia's Record 68 Medals Earn Third at Home as Vietnam Climb to Second With 28 Golds
-`2026-12-25-news-b11052` · 2026-12-25
-
-<img src="../docs/photos/c/a55c3aa0fc106389.jpg" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **Jean Claude Saclag**<br>2023 · Public domain · [source](https://commons.wikimedia.org/wiki/File:Jean_Claude_Saclag.jpg)<br>AI sees: _Jean Claude Saclag holding a certificate of recognition_
-<br clear="left">
-
-<img src="../docs/photos/c/084285315a90c207-640.jpg" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **Olympic Stadium (Phnom Penh)**<br>Asked for: Phnom Penh National Olympic Stadium → got page: Olympic Stadium (Phnom Penh)<br>2023 · CC BY 3.0 · [source](https://commons.wikimedia.org/wiki/File:Olympic_Stadium_Phnom_Penh_SG2023.png)<br>AI sees: _National Olympic Stadium in Phnom Penh during the 2023 SEA Games football final_
-<br clear="left">
-
-<img src="../docs/photos/c/42ad738b3db3fe33-640.jpg" width="240" align="left" hspace="10">
-
-**3. 🟢 OK**<br>Caption: **Kickboxing**<br>2005 · Public domain · [source](https://commons.wikimedia.org/wiki/File:USMC-050716-M-1837P-001.jpg)<br>AI sees: _A kickboxing match inside a ring_
-<br clear="left">
-
----
-
-## ✅ live · Second Boxing Fight in 11 Years: Kickboxing Champion Doumbé Stops Jake Paul With a Second Left in Round Six
-`2026-12-25-news-15b8bb` · 2026-12-25
-
-<img src="../docs/photos/c/ba1db8623b9fcda0-640.jpg" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **Cédric Doumbé**<br>2016 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Cedric-Doumbe-2017.jpg)<br>AI sees: _close-up portrait of Cédric Doumbé smiling_
-<br clear="left">
-
-<img src="../docs/photos/c/e41fe9b36fc95eea-640.jpg" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **Jake Paul**<br>2026 · Public domain · [source](https://commons.wikimedia.org/wiki/File:Jake_Paul_March_2026_(3x4_cropped).jpg)<br>AI sees: _portrait of Jake Paul wearing a suit and tie_<br>⚑ file looks like a non-sport scene (White House)
-<br clear="left">
-
-<img src="../docs/photos/c/8cfd72b622e7cae6-640.jpg" width="240" align="left" hspace="10">
-
-**3. 🟢 OK**<br>Caption: **Coca-Cola Arena**<br>2019 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Coca-Cola_Arena_-_15_Nov_2019_.jpg)<br>AI sees: _exterior of Coca-Cola Arena lit up at night_
 <br clear="left">
 
 ---
