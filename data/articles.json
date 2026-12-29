@@ -5,7 +5,7 @@
     "date": "2026-12-29",
     "created": "2026-12-29T18:52:33+07:00",
     "type": "news",
-    "status": "draft",
+    "status": "published",
     "model": "editor",
     "sport": "combat",
     "tags": [
@@ -73,7 +73,16 @@
         "url": "https://bangsportdaily.com/en/lorn-panha-at-k-1-world-max-cambodia-start-time-how-to-watch-"
       }
     ],
-    "published_to": [],
+    "published_to": [
+      {
+        "channel": "telegram-en",
+        "at": "2026-12-29T19:59:17+07:00"
+      },
+      {
+        "channel": "telegram-zh",
+        "at": "2026-12-29T19:59:18+07:00"
+      }
+    ],
     "en": {
       "headline": "Lorn Panha Beats Pankhurst to Reach K-1 World MAX Semi-Finals, Then Falls in 40 Seconds to Poland's Muszynski",
       "subheadline": "Cambodia's fighter outpointed Australia's Zack Pankhurst in Yokohama, but Kacper Muszynski dropped him twice in the first round of the semi-final.",
@@ -146,14 +155,9 @@
     ],
     "standards": [
       {
-        "level": "BLOCK",
+        "level": "WARN",
         "area": "photos",
-        "msg": "Only 1 picture(s). Rule: at least 2 relevant pictures (people in the story, venue, match card). Add free photos in photos.yaml, or use publish-anyway if no free photo exists"
-      },
-      {
-        "level": "BLOCK",
-        "area": "photos",
-        "msg": "The cover photo is already the cover of another recent story. Choose a different free photo in photos.yaml (a person in the story, another view of the venue), or use publish-anyway if none exists"
+        "msg": "Cover photo is from 2015. Use the most recent free photo available (for example the latest title celebration), even if it is not from this event"
       },
       {
         "level": "WARN",
@@ -161,7 +165,8 @@
         "msg": "No major or official outlet among the sources (e.g. BBC, Reuters, AP, ESPN, the Guardian, FIFA/UEFA/AFC, the club or federation)"
       }
     ],
-    "photos_override": "{\"mode\": \"replace\", \"photos\": [{\"caption\": \"Lorn Panha (left), a K-1 World MAX semi-finalist, and Buakaw Banchamek, who fought in Japan for the last time on the same night\", \"combine\": [{\"commons\": \"File:Lorn_Panh.jpg\", \"label\": \"Lorn Panha\"}, {\"commons\": \"File:Picbuakaw.jpg\", \"label\": \"Buakaw Banchamek\"}], \"name\": \"panha-buakaw-yokohama-result-2026.jpg\"}, {\"caption\": \"Cambodia's Lorn Panha, who reached the K-1 World MAX semi-finals in Yokohama on 29 December (photo from 2023)\", \"commons\": \"File:Lorn_Panh.jpg\"}, {\"caption\": \"Thailand's Buakaw Banchamek, two-time K-1 World MAX champion, who lost his last fight in Japan to Taio Asahisa\", \"commons\": \"File:Picbuakaw.jpg\"}]}"
+    "photos_override": "{\"mode\": \"replace\", \"photos\": [{\"caption\": \"Lorn Panha (left), a K-1 World MAX semi-finalist, and Buakaw Banchamek, who fought in Japan for the last time on the same night\", \"combine\": [{\"commons\": \"File:Lorn_Panh.jpg\", \"label\": \"Lorn Panha\"}, {\"commons\": \"File:Picbuakaw.jpg\", \"label\": \"Buakaw Banchamek\"}], \"name\": \"panha-buakaw-yokohama-result-2026.jpg\"}, {\"caption\": \"Cambodia's Lorn Panha, who reached the K-1 World MAX semi-finals in Yokohama on 29 December (photo from 2023)\", \"commons\": \"File:Lorn_Panh.jpg\"}, {\"caption\": \"Thailand's Buakaw Banchamek, two-time K-1 World MAX champion, who lost his last fight in Japan to Taio Asahisa\", \"commons\": \"File:Picbuakaw.jpg\"}]}",
+    "published_at": "2026-12-29T19:59:18+07:00"
   },
   {
     "id": "2026-12-28-news-ae7f2c",
