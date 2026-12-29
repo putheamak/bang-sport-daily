@@ -1,6 +1,12 @@
-2026-12-28 09:59:46,439 INFO Added zh translation for 2026-12-28-news-ae7f2c
-2026-12-28 09:59:46,777 INFO Exported 1 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-28
-2026-12-28 09:59:47,650 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
-2026-12-28 09:59:47,715 INFO Stories kept out of Google: 77
-2026-12-28 09:59:55,289 INFO Website built: 180 published stories, 533 pages
-2026-12-28 09:59:55,289 INFO Imported 1 editor's article(s): 2026-12-28-news-ae7f2c
+2026-12-29 11:52:33,430 INFO Importing editor's article: 2026-12-29-lorn-panha-k1-semi-final.md
+2026-12-29 11:52:33,441 INFO Looking up photos for 2026-12-29-news-f4fa05: ['Lorn Panha', 'Kacper Muszyński', 'Zack Pankhurst', 'Kacper Muszynski']
+2026-12-29 11:52:33,734 INFO Photo check Lorn_Panh.jpg (Wikimedia Commons, 1366x2048): OK, licence 'CC BY-SA 4.0'
+2026-12-29 11:52:33,734 INFO Photo for 'Lorn Panha': Lorn_Panh.jpg (Mao Piseth, CC BY-SA 4.0)
+2026-12-29 11:52:36,355 INFO Gemini models available: 32 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
+2026-12-29 11:52:43,714 INFO Photo check 2026-12-29-news-f4fa05 #1 'Lorn Panha': OK
+2026-12-29 11:52:44,127 INFO Exported 1 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-29
+2026-12-29 11:52:45,169 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
+2026-12-29 11:52:45,288 INFO Stories kept out of Google: 77
+2026-12-29 11:52:50,474 INFO Website built: 181 published stories, 535 pages
+2026-12-29 11:52:50,475 INFO Imported 1 editor's article(s): 2026-12-29-news-f4fa05
+2026-12-29 11:52:50,477 INFO Gemini today (2026-12-29, Pacific): gemini-3.8-flash 1 ok / 0 failed (1,521 in / 190 out tokens) · estimated cost if billed: US$0.002

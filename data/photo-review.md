@@ -4,6 +4,16 @@ Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
+## 📝 DRAFT · Lorn Panha Beats Pankhurst to Reach K-1 World MAX Semi-Finals, Then Falls in 40 Seconds to Poland's Muszynski
+`2026-12-29-news-f4fa05` · 2026-12-29
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Lorn_Panh.jpg/1280px-Lorn_Panh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**1. 🟢 OK** · cover<br>Caption: **Lorn Panha**<br>2023 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Lorn_Panh.jpg)<br>AI sees: _Lorn Panha posing with a Krud Kun Khmer championship belt_
+<br clear="left">
+
+---
+
 ## ✅ live · Tatiana Tarasova, 1947-2026: Japan's Arakawa Thanks the Moscow Coach Who 'Led Me to the Top'
 `2026-12-28-news-ae7f2c` · 2026-12-28
 
