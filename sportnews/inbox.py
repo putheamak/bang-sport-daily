@@ -117,6 +117,16 @@ def import_inbox(cfg: dict, date: str, state: dict) -> list[dict]:
     return out
 
 
+def _keep_seo_title(new: dict, old: dict | None, head: dict) -> dict:
+    """29 Dec 2026: an update must not lose the short search title. A new one can be given in the header; the old one
+    stays only while the headline is unchanged (it could contradict a new headline)."""
+    old = old or {}
+    t = head.get("seo_title") or (old.get("seo_title") if new.get("headline") == old.get("headline") else "")
+    if t:
+        new["seo_title"] = str(t).strip()
+    return new
+
+
 def _update_existing(cfg: dict, meta: dict, body: str, social: str) -> dict | None:
     """'update: <story id>' in the header rewrites an existing story (keeps its ID, link, status and photos)."""
     from .common import load_articles
@@ -128,6 +138,7 @@ def _update_existing(cfg: dict, meta: dict, body: str, social: str) -> dict | No
     a["en"] = {"headline": meta.get("headline") or old["en"].get("headline", ""),
                "subheadline": meta.get("subheadline", old["en"].get("subheadline", "")),
                "body_markdown": body, "social_post": social or old["en"].get("social_post", "")}
+    _keep_seo_title(a["en"], old["en"], meta)
     for k in ("facts_to_verify", "tags", "image_subjects"):
         if k in meta:
             a[k] = meta[k]
@@ -191,6 +202,7 @@ def _add_translations(cfg: dict, meta: dict, body: str) -> dict | None:
         # corrected English supplied together with its translations: all versions share one timestamp
         a["en"] = {"headline": tr["en"]["headline"], "subheadline": tr["en"].get("subheadline", ""),
                    "body_markdown": parts["en"], "social_post": tr["en"].get("social_post", "")}
+        _keep_seo_title(a["en"], old.get("en"), tr["en"])
         a["updated_at"] = stamp
         log.info("Corrected English for %s", a["id"])
     for lang, head in tr.items():
@@ -198,6 +210,7 @@ def _add_translations(cfg: dict, meta: dict, body: str) -> dict | None:
             continue
         a[lang] = {"headline": head["headline"], "subheadline": head.get("subheadline", ""),
                    "body_markdown": parts[lang], "social_post": head.get("social_post", "")}
+        _keep_seo_title(a[lang], old.get(lang), head)
         stamps[lang] = stamp
         log.info("Added %s translation for %s", lang, a["id"])
     a["lang_updated"] = stamps

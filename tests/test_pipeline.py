@@ -2001,3 +2001,12 @@ def test_section_and_info_pages_have_real_meta_descriptions():
     assert all(120 <= len(d) <= 160 for d in META_DESC.values()), {k: len(d) for k, d in META_DESC.items()}
     assert len(set(META_DESC.values())) == len(META_DESC)
     assert meta_desc("tennis", "zh", "网球") == "网球"
+
+
+def test_update_keeps_the_search_title():
+    """29 Dec 2026: updating a story dropped its seo_title, so Google got the full-length headline again."""
+    from sportnews.inbox import _keep_seo_title
+    old = {"headline": "A", "seo_title": "Short A"}
+    assert _keep_seo_title({"headline": "A"}, old, {})["seo_title"] == "Short A"
+    assert "seo_title" not in _keep_seo_title({"headline": "B"}, old, {})
+    assert _keep_seo_title({"headline": "B"}, old, {"seo_title": "Short B"})["seo_title"] == "Short B"
