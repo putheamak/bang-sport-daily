@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T05:43:21+00:00",
+  "updated": "2026-12-29T08:51:06+00:00",
   "stories": [
     {
       "key": "c30d2c6c12",
@@ -7,11 +7,11 @@
       "summary": "27 декабря ушла из жизни заслуженный тренер СССР по фигурному катанию Татьяна Тарасова ВКонтакте",
       "lang": "ru",
       "sport": "olympic",
-      "outlets": 20,
-      "growth": 0,
-      "heat": 44.77,
+      "outlets": 16,
+      "growth": -4,
+      "heat": 36.53,
       "published": "2026-12-28T21:20:12+00:00",
-      "latest": "2026-12-29T05:37:32+00:00",
+      "latest": "2026-12-29T08:01:00+00:00",
       "refs": [
         {
           "source": "ВКонтакте",
@@ -57,101 +57,26 @@
       "first_seen": "2026-12-29T05:43:21+00:00"
     },
     {
-      "key": "0016dde2bb",
-      "title": "Шара Буллет и Гига Чикадзе сцепились на пресс-конференции",
-      "summary": "Шара Буллет и Гига Чикадзе сцепились на пресс-конференции Allboxing",
-      "lang": "ru",
-      "sport": "combat",
-      "outlets": 12,
-      "growth": 0,
-      "heat": 29.34,
-      "published": "2026-12-29T01:13:15+00:00",
-      "latest": "2026-12-29T05:14:00+00:00",
-      "refs": [
-        {
-          "source": "Allboxing",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5BRUo4ZTBPYmRMVWQwTEVSVmlpaklOWWE0US1mXzRuUkdDMkFLX1FtcW44QWJRX2xHUXdOUG5ySzM2bWxCSzQ1eWEtdEpzX2t4QkNMME5pakNEckpTSXBULW13bU9qSm8?oc=5",
-          "title": "Шара Буллет и Гига Чикадзе сцепились на пресс-конференции"
-        },
-        {
-          "source": "Sportarena.kz",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcGY3UGhfMk8xRTJjQmZLcDRpbi16dERuUEFCUVR0VGRpc3gzQnFjeDhHUzlxejVSaFdIeUpTSV8zQnZlZmdvd003MHBEZmUzaE1tUkwyd0tCbm1HY0p1YktOZHc0bDgwb0pjeXhXY1JabVN6M2dXTi1hR1hzV0k4R211Umc5YkhWVExET2t0TW9idEQzQnRDU3dWd1lMSlhpMHVpM01rODMwekhrdldRb2ZDTF8tMkhscHZ2Qk1R0gHDAUFVX3lxTE9YOWhocERQemlzcG5YTjI0SjFUZGN0cXAwTVdRZ0IyQlRYeHFFbm5Rd3AwX2pfdDExbUp2OHc4NHI3ejZqcUdRME9oSmh0NjRhcTZnU3dvbE1qR3pGdXU3eURjMHZpN0phWVU5by1vbGpqdW1mR1dSSTJrbFNvcUFoaUVwNGQzenQyckJsTlpGSGpNaVJlS0hiNE84X2lvTnJ1NEdhQlhkdldNanVWRHRqejA0U01GaU9LQTJheEhiZFEybw?oc=5",
-          "title": "Шара Буллет и экс-боец UFC Чикадзе устроили драку на пресс-конференции (видео)"
-        },
-        {
-          "source": "Общественная служба новостей",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWkVYNW4yN2VNR2paTjBRaWNJUlhET2IzejdESF9YYlJnbGR4bTN4MnRFeUJnUjJ0b0xyVWUyNXNCNVBURlpzc3dyaFY4dFpVcWc0b0FjdHZmX0xKSVJpeEJjMmF4RUUwbE9RVHBVandFamRFUkVqUG1Gb1NKU2drWUUxSVNfc0pvenRGOEstaWlneXUyZkFDUHY2MTk?oc=5",
-          "title": "Боец UFC Шара Буллет подрался с Чикадзе на пресс-конференции"
-        },
-        {
-          "source": "vRINGe.com",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcGRIdDNDWTBnc0pXZXJCdVg1Z3M2YUlMN0tkS0pncVhNUDdBS2xpYkI5S3hlM0JEZ2tielZ1UGs0ODdRbnhHUkx6NlRUUzU4dl9WU3I3YU1wWVgtNENrSTBwcFNGZENma1J1WlZYYmRNczBHbW1QM19IUUtMYUFmTnBpTENONHl0d3c?oc=5",
-          "title": "Шара Буллет подрался с Гигой Чикадзе на пресс-конференции Hype: видео"
-        },
-        {
-          "source": "Советский спорт",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQ1ZFa2w0Tm54ZFJjX0NQWjU0WkNVLTVCcjB6QkF6ekdIaThzSzdCWngxUVZVRjNWbXdGUmMwX0xhU3FPYU85a1BqaDhEVkdDVXQwU1FjcmJ4dk5sWHVHaHAwRmh5eWQ3clFjVGpOa0FkVnpRMWZDRTl1dHpTVVBuUENSNUxpb2NSRnJtVFdvZUN4N0N1NDNMZDljQWl6OW16eEJob0s4ZE8wX1BFcVhucnVSRnBpSWJYN09CSmUzODNwUmc?oc=5",
-          "title": "Шара Буллет и Гига Чикадзе устроили потасовку на пресс-конференции перед турниром Hype FC"
-        },
-        {
-          "source": "Valetudo.ru",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbXUyX21ocHdZT2QxRnlzOG10VWJPQmRCRzBjemhMNVlrd1FreVpsM1FIc0QtclJMVFNYR1l1MFdSXy0wR01vb2hDMGlLQUU0SmRUUWN4alloYjk3Y1RfUDRENk9hdXVBV1ZPUmZQd0g0V2xRN2V3X2M4NG9taVItX01OalowcWk3azBFdnNYR1dyZVFxdjZfV19rN0ZoZE0?oc=5",
-          "title": "Шара Буллет ударил Гигу Чикадзе на пресс-конференции Hype FC (ВИДЕО)"
-        },
-        {
-          "source": "FightTime",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOUc3cUZaRllDOXU2Wk12QVN6Q0JHS2NCcTYzQ1AyckEyOE8zUl9Vd20zTklSUjlMUXRqY2szQVNWdnNJU1AtMUt5OXpfZGVaYVdHdmV6aDZ6T2NiYUNSb0VVQlI3d2l6RmwycS0xMWYxSThlbEkzNFc3cGQzejZVNUVhN2RiSTNmS0tSOE5DYnBSZHVnSl9QSWRuM05DMWY4NzNSTmNiUGM3dnllbWNmcHNCLW4?oc=5",
-          "title": "Шара Буллет отправил в нокдаун Гигу Чикадзе на пресс-конференции Hype"
-        },
-        {
-          "source": "Sport24.ru",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVUk3WmZpMHNBUnBCZ29yUDFReGI2ZzlnNUp3bHJDWF9DVGRpLW0tSmdCQmhmRTJoOHE1ZjhIOUR2Nk1zUDQ3dnNXNG9KQTFISTRYdDY3LUNlTUtRZF9XaTJqQ19LaG9yMmRCc1k3RnhZOGNWUmtxbW1aLVAtVjJxSnMzWThIX1Nfc2dJMFVsekZacmVoTTJ5N1lHTFlKclJmakdTNlNjcGFnVG90a2R2SE5vcDnSAboBQVVfeXFMUEd3Tm5VcW5MTWdzNXNkLTg0cWlRYUgyOGFxd2sxckdxT3VJanU1RU96STdxY19vUmE4N1N4ZXRMTmFvSE1RS2ZOczVQUldQc2FVdXM5YVhZT1N5QndDcmQ1R1paenNvZEx4OGpZZ0JhVGlhLXZBNnozMkJBMjFwWkNZd0RlWWMxTTVFRDJRSlVTM08xQXZtMURxaVNENVkzcG96X3dOSzFzUEo2WkJKVkNwdTRYcTVCSG9R?oc=5",
-          "title": "Шара Буллет помирился с Чикадзе и его отцом за драку на пресс-конференции"
-        }
-      ],
-      "first_seen": "2026-12-29T05:43:21+00:00"
-    },
-    {
-      "key": "9cbc5f25a0",
-      "title": "UFC Vegas 126 Main Event Confirmed as Rafael Fiziev Faces Unranked Opponent",
-      "summary": "UFC Vegas 126 Main Event Confirmed as Rafael Fiziev Faces Unranked Opponent EssentiallySports",
+      "key": "9bba2b8ca3",
+      "title": "UFC Vegas 126 Lands Fiziev vs. Ribovics as Main Event",
+      "summary": "UFC Vegas 126 Lands Fiziev vs. Ribovics as Main Event MMA Sucka",
       "lang": "en",
       "sport": "combat",
       "outlets": 12,
       "growth": 0,
-      "heat": 29.2,
-      "published": "2026-12-29T05:33:00+00:00",
-      "latest": "2026-12-29T05:33:00+00:00",
+      "heat": 30.29,
+      "published": "2026-12-29T08:15:43+00:00",
+      "latest": "2026-12-29T08:15:43+00:00",
       "refs": [
-        {
-          "source": "EssentiallySports",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTXJ5bFprN0dkNERxdTVGQ3pjVXdycDNuT2N2M2FOOHJlWUhwN2VFNGlNMkRrVlcxT21ZSnU3TzV4N2EzSVRQY0ZIWHJoRGtSdlZxOFZVa3c5ZExnMGZNLURVbUJHcXFZeEJ3UmpKdjUwM2E5QUVBMW03V3Y4Mmo5bDc5R25XUV9ILV8wWURRTWlURVpPMk5pSDFkclFPWGJHODMyNDE3SDBYMGF1Uk9BR29mOG44ekN3ODFST3ZpUQ?oc=5",
-          "title": "UFC Vegas 126 Main Event Confirmed as Rafael Fiziev Faces Unranked Opponent"
-        },
         {
           "source": "MMA Sucka",
           "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBuMWlsNm9MS3RMTGpEbXlaRllYcjlPQldxZFZ0bnFvMkdnaWEwUXN1WEs2N2dvb29iak9UaVdyTUxFd1FiZl8wSEtlSjlxYWNZZjhocXctcDR5NHhKcnZwbFEyLVpfY09LNGhyMUdORGpyMm03M0tCUVpqNDI?oc=5",
           "title": "UFC Vegas 126 Lands Fiziev vs. Ribovics as Main Event"
         },
         {
-          "source": "Yahoo Sports – MMA",
-          "link": "https://sports.yahoo.com/mma/articles/ufc-vegas-126-gets-banger-031446817.html",
-          "title": "UFC Vegas 126 Gets Banger Main Event"
-        },
-        {
-          "source": "Yahoo Sports",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeGhBUUdyWWRDeE1Ya1FNX25ROWVoaFR4dktTeWhNZkw5SVFyRmRRY2FlVS1kdUVEZGUzR1JFeUZacGJNNEdxQVUxX1pQN2JVdEJKMFlGbmlpN29pV1BPLXFxRXdwc085bUYtVGR0a1dYX2VpcU15MGVrZHJkb29CNXo4ZzU?oc=5",
-          "title": "UFC Vegas 126 Gets Banger Main Event"
-        },
-        {
-          "source": "MMA Fighting",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdmFqVEdkbGltM004RHhVMGc3V0pWbDhRRVo4eHljV0NJVjk3U2o4dGVsamd4alJoY092Tk9oMlQyVk1jN3hxR1hvem9FTTFyMG1SS016bzFJNDlYQ2llX29Mdk1ESXBmc2tkWEw1OGVVRE1VWWppUElKUHhTWGUtOVJmZ2V1a3JVcWlGR0ZXNHFQVlBzRTRFeHhtUGsybWlqUTZPWEdzYjE?oc=5",
-          "title": "Rafael Fiziev vs. Esteban Ribovics set for UFC Vegas 126 main event"
-        },
-        {
-          "source": "MMA Fighting – latest",
-          "link": "https://www.mmafighting.com/ufc/528481/rafael-fiziev-vs-esteban-ribovics-set-for-ufc-vegas-126-main-event",
-          "title": "Rafael Fiziev vs. Esteban Ribovics set for UFC Vegas 126 main event"
+          "source": "EssentiallySports",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTXJ5bFprN0dkNERxdTVGQ3pjVXdycDNuT2N2M2FOOHJlWUhwN2VFNGlNMkRrVlcxT21ZSnU3TzV4N2EzSVRQY0ZIWHJoRGtSdlZxOFZVa3c5ZExnMGZNLURVbUJHcXFZeEJ3UmpKdjUwM2E5QUVBMW03V3Y4Mmo5bDc5R25XUV9ILV8wWURRTWlURVpPMk5pSDFkclFPWGJHODMyNDE3SDBYMGF1Uk9BR29mOG44ekN3ODFST3ZpUQ?oc=5",
+          "title": "UFC Vegas 126 Main Event Confirmed as Rafael Fiziev Faces Unranked Opponent"
         },
         {
           "source": "Cageside Press",
@@ -159,488 +84,200 @@
           "title": "UFC Vegas 126 Gets Rafael Fiziev vs. Esteban Ribovics As Headliner"
         },
         {
+          "source": "Yahoo Sports – MMA",
+          "link": "https://sports.yahoo.com/mma/articles/ufc-vegas-126-gets-banger-031446817.html",
+          "title": "UFC Vegas 126 Gets Banger Main Event"
+        },
+        {
           "source": "Sherdog",
           "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWUxVMzE4aXlxcXA3RHBFcEw3QkxMdWpDbFRMcjkzSmZtNDJiZlROQnFDdjNwSERicHNDTDZha19wTHRncl9wU19ycHU1WC1HRzZ3a1ZSQ1F1em5MUzdRRGRNUDBMUi1Jd1FsUk42dUxKeUxneWIxNUlLcXAzeklQRGxwNEh5TlpWblc1TC1lNmhGSEVhZ0p5VkdiMDRFWThvSkZGN0xGUGRLWGpFV0Fj0gG0AUFVX3lxTFBrc1YxTXItMHIwRFJQdGtSMF85c2kzR2lHNEt3b3pNaDNBMW9fdGZXRmJhZy0yQm03anBWM09pQ29BdW9wcEZobVUxOEFnUUJITGZKeURqMGI3VkRZdjltRTR6azZyMlZOWjVuYkg5eEtxZGdkcG5OMHR1cUtCdEczS0pEd1RhaE5Hb3MyazYxbTlKT3NhUER2US0zNG5OQTM0cWVvcGxsUUJkejlpNlNoRzNBTQ?oc=5",
           "title": "Rafael Fiziev vs. Esteban Ribovics to headline UFC Vegas 126 on Feb. 27"
-        }
-      ],
-      "first_seen": "2026-12-29T05:43:21+00:00"
-    },
-    {
-      "key": "54571d5c93",
-      "title": "Diaspora Table Tennis Tourney: Kuti, Agunbiade, Odusanya storm into quarters",
-      "summary": "Diaspora Table Tennis Tourney: Kuti, Agunbiade, Odusanya storm into quarters The Nation Newspaper",
-      "lang": "en",
-      "sport": "olympic",
-      "outlets": 11,
-      "growth": 0,
-      "heat": 25.53,
-      "published": "2026-12-29T03:48:12+00:00",
-      "latest": "2026-12-29T03:48:12+00:00",
-      "refs": [
-        {
-          "source": "The Nation Newspaper",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMmdLVFhieGlrYzdLTFdKal9lcnpWTkhaUmcwVW9IQXgyRlhQb0NVZEVoUlJrcVJLMGZQMHAzT2JOWUxfYzdDQUQtMWdDallWX1U0WXhsTFR0SXlzdk1qdlA2TXBIeFl5dldqNWtFWkUtXzJXWU5ieFNtUHBJZ3FvS1JCVnZYdlkxRHRPREp2YS11VVlHNEl5TXhySURLZmNKSkhEQW9QRdIBrAFBVV95cUxQSl8wNHZpYzZVdXNrbms2Nm5yelpsOGtMeGdWYmkxdE9fdnhCWnY1VFFyN0I5M0dPT1ZRbG9HM3RaYkh6R0YxNERFZHI4a2dfVmZ1bzdUc3BINHRrVE5mc2JkOVBHNDRmLWpJb2tNTWdudjUtcnJCZXdvOWNCUE14VkstR1JTbkZYbDdNMjFWY1FLTHpqcWc0WktoNFF2U2lvbk54ZnBBdGxGTE1I?oc=5",
-          "title": "Diaspora Table Tennis Tourney: Kuti, Agunbiade, Odusanya storm into quarters"
         },
         {
-          "source": "The Eagle Online",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeTdVMTNmOTNmYmYzTTBEU3VUUHV3ZFFDbjdNSUJGODUxN0RVb3ZnN0NiVzhYVEUycEVjQ2tfT2YzUGpJeXo1cDFvbjJ2X0M0eWxVZEgwMGR4RnV2MF9kWDVCOWFtSGJ0b0VhVkJJTlFLOWNSSW90a3AtZXh6SzBMektiRTdzU2hCdEFFemVBT28zYnZ3WmNlQWxMU2l5SWNHNzN5MUwxR2QtZzFhb3hubEZUTWJyMzNW?oc=5",
-          "title": "African Table Tennis Diaspora Tourney: Kuti, Agunbiade, Odusanya through to quarterfinals |"
-        },
-        {
-          "source": "Ekantipur",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVm5OMzdSTTYtdVR0WGFVeGJVbjNRcS1lNHdsT3QyQ2xPVm42UmdFT2laWHhyVFExVE1WQng3akpXbEg2WmFmQXZmVEFzZDUyN0k0VW56dFF0b20yY3J0Um84YzRfNzZEN2swN1p4ZkJXZEplYm10N1hCUWVtXzFIT3pIOEF0c0dMMzJVNFlQU3NmeUo5RTktSzJHXzZCenRXUlBEeFIzVFU?oc=5",
-          "title": "Alex and Arsana Win Gold at the Mayor’s Cup Table Tennis Tournament"
-        },
-        {
-          "source": "조선일보",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMzloX0djZU4wSXRVN2k2cmFMTmRQdkZ1VS1fRDFnclhNd0FHZENtU2dRUC14R25TTnZMM04yUVc4UTlBMWhTaTZTckFOVWRIa2h1aEUxUWdrN2tmdGNaa2FKSkpXTE5CTHRuZUJiRHpuak1LQW02UTFybnFNZ2NSOE85SGt2UQ?oc=5",
-          "title": "Jang Woo-jin Wins National Table Tennis Championship in Comeback"
-        },
-        {
-          "source": "news.sbs.co.kr",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE45Q3pTSjlXTUF1UW9rMjRNY3dDUVU4cEdyeVBNN2VxQmNqLUJCemdRcFdUQWdvc3NESWtoTVRXTTFDSUk3MExod2F2ZF9zb05fR1dqYUFVRWZXZmNUZjd0YzB6UHA4U3NQUGo1Skd3?oc=5",
-          "title": "Table Tennis Star Jang Woo-jin Wins National Singles Title After 7 Years"
-        },
-        {
-          "source": "Greater Belize Media",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQzFzN1ZTNGpISFZwM2NZM0FLYV9abzBNcmJHcS01VUw5OEhWeVdfTjd1bnA4Q3NQcEd0Wk5TY25TaUJKejJndk1qbTBDTGRGMnJxeDhsTGQzWnZVSXExaVJUY1RIRk85aUl0cTlRcmVmWmcta2p1eGJwUWxtaWNxRzZCX2xnS2I0UkZHOUowWUxTZ2xkd3dVbmI2VzRTV1E?oc=5",
-          "title": "Belize’s Table Tennis Stars Come Home for a Showdown We’ve Never Seen"
-        },
-        {
-          "source": "The Sun Nigeria",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNV2tVSXN2VDFnWjUzMGE2T2E5RDVWU1EzaGlZUThlWlJhbkpFQ1g5bVF2VE83OThZcFNpNF9BTjNfZzA4ZDA2WnBNVjlUaGl5MjQ0M3J3ZE54eGRKUGo2RFhnWWM1ZjJ1SzdwNXp3cFZ5azRPRTkwZS13a3R5QTFjcXI0MmYtNWcyWFE0bjYwQ1A0VHNOUndIU09nTGU?oc=5",
-          "title": "Kuti, Odusanya lead race for honours as Diaspora Table Tennis enters final day"
-        },
-        {
-          "source": "LEADERSHIP Newspapers",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdnNZdzJoa09DRFE1QUhxMmE4Rm1NVWdHNmhJZnpqSDhqZHMwdEhwLWlqaEhqWkttVzFpbUtoRjc2bmRZMzJHR29oZVNVMVdHMG9pNEN6dWJreDUwSjk1ZXVXZGZCNFhEUkdMZzI1RUZaSHJPblQ2cGRFYVRTLXRkdVJmTlluTl9tUkNVSlhaV0dCbkZz?oc=5",
-          "title": "Benin Republic Players Storm Abeokuta For African Table Tennis Meet"
-        }
-      ],
-      "first_seen": "2026-12-29T05:43:21+00:00"
-    },
-    {
-      "key": "331aa6eb60",
-      "title": "Australia New Zealand Cricket",
-      "summary": "Australia New Zealand Cricket Corsicana Daily Sun",
-      "lang": "en",
-      "sport": "cricket",
-      "outlets": 9,
-      "growth": 0,
-      "heat": 22.42,
-      "published": "2026-12-29T04:19:24+00:00",
-      "latest": "2026-12-29T04:19:24+00:00",
-      "refs": [
-        {
-          "source": "Corsicana Daily Sun",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbV9TRWswajFKZ0JMejZFQzl0aVFlckEwdm83a080Z0dfSnFGTUpiVm5HcG4yYi1GZWJPM3BpYXlIenJUWlBvSFU1dDhueDlaa2k4eXB2eEFZMFFneThVUXZFX1FKV1JySE94UDItNW9PVExBQ3NaTlVIZFNXZktnZExrN3hyUnFJR3lKMUhVNlYtZDVqeGhRR3U0OGl1VVpOWk9xMjVmcS04d1ZxcVhUWUxBWG8wYXpxVENtdnp1bnNUa3kwcXhTX25fdFNRX1E?oc=5",
-          "title": "Australia New Zealand Cricket"
-        },
-        {
-          "source": "Howl.Link",
-          "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBxX3QwZWNmMkNfV1ZOMnZ4dzBJQUZuZXRkd3UwMXllVFFqb1BkZHNVdnp1YW1lcjZUTW1j?oc=5",
-          "title": "Jim Maxwell Retires After 53 Years Calling Australia Test Cricket | Cricket score - YouTube"
-        },
-        {
-          "source": "Oskaloosa Herald",
-          "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPV1BEMDZDOWVsbDNRcTEzYjZ0dU9VeVV0djZ5WVJfMVJSTHFZWEQ5M1hRSUdON2hTVGVTcktGRWRJNW94bGhqdF9kcjl1eERpcUk3amlqOWZPTHBDYnE5SWZLX2xrMkxQSVF1dlViclpWSE5YdVBQVm1EbkNPWmNUenE5RE5FdFdGSUh1ZkM4NFc1NzktcmFRM0pod25MRjRJNjcwUDQ4a3cxd0dMcU4ydnM5RzV2Ui10ZVRYdkh2Y1ZCU0VIN3FhUll3VmVkbTQ4SjJSOERCVU9yQjRZZGZibEhpN3RhTlhyOFZVQ0pVRGxYWWkyekJHb2ZuQ3RMZk80aUJNQjJCTWZGN3JWWmtZSHV3?oc=5",
-          "title": "Australia cuts into its 1st-innings deficit against New Zealand in third cricket test"
-        },
-        {
-          "source": "myMotherLode.com",
-          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQY05VZGF3TnlNLUVsWjJFVW9zdEdVMzJXakFwZnUweS1vM0tKMTE2Y1NLRk9adEdqTDRUTHJhNWhreHFaQXFxMzZTdl9WOW5pZDFQRWJhZDVrejlBRG5vOFNkRmlna2xacWlQY1BHQjQ3bkdFbFJxQkdEZHJfWVhlNEZmM3ZndzFYT3NyWDRCRXFRN3AwZ2ZxTjFRdDVKclBNVTBINFFmYWtxMGlJMVFzSUltWFhuVVFDeGRodV96SUtMSVFUV3pYU0lXZ0o5VjdSTHcyNWtKNVVzbHNrM3FaQkQwMFVKelR2cWx4LVFvQU8xSFRQT0HSAfsBQVVfeXFMTzR2dFhLYVZseVpfMHUzUDdOaVBmUUxMc2lfMlg5ekJVSkl0SnZWNUtrWTF5ell1WVFmTHFFVWU5cGxOam9ya0tjLVBydjBwNzdOUHlQZkE4RFZvSnFINy1EdWtIOFpUN3J4Y2VlZW1fam5wLU9kQkMyWGxZOGxxY0dHeTRQelFuR1FYSHpQamwyT0xCMERXVWhIcGVBMnNNdnY4UFhBT0dhQTZzR3poQ01CNm5Pa1pEaEl3dG1SQmpXRkNMdG00N2x0R1dhVGkzTlhINHlBRTFqQUR2eThVWENVbW5LcGpMaXpmd2hpdjlkMmVJSTRLNDBkazA?oc=5",
-          "title": "New Zealand takes a 146-run lead over Australia after the 1st innings of the MCG cricket test"
-        },
-        {
-          "source": "The Guardian",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQ3Bkd2RHQ0YxYWg5aWR2U3ZnT3dKS3pucGRJQXdNR09vc0xWeWFBWDgzdG9YZlFuSF9CVGFEdDgyZG9CY1NwZUNpZ09xc0ZJLXdNMU8yeXFRdkpXR3d0R21BVTF6LTNHclV2TkdkOUUxTEVZSWpZekZucjdYc01uQ2pHbXRqOUFUZ18wVGJlMDBDZlJjcVRFSU4zVm1VNEFSSF9RTQ?oc=5",
-          "title": "Century-maker Tom Blundell puts New Zealand in driving seat as Australia wilt in heat"
-        },
-        {
-          "source": "Sky Sports",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNTUJrNENoOVJuZXV5TTR3Sk5BajlwY3NJNEVxX0djZjI5aDJuZ3g3ampSWjVKNmhYeXpKV2VSdmpWUExycjdqZWpFZUhlb0J6aWF5ZS1EX0dmc1doU0E3VTNPUlRnTE56UXpsTXZRU0g5S0xqSFNRbDJhRE9mWjVNbjFCQXhKTjU0S0YxbTE4d2NWZi1XblBMdTZNZmpvamU3RFVUOExWVndRVTVGOHZ6LWZHOTJVUlJEVnYzUVJTaENSWi13RkdrcFhwZVFEMnY5YnhveExJWmpCcmhzanZETFlPS2JKUTQ0Unc?oc=5",
-          "title": "New Zealand take 118-run lead in third Test against Australia as Tom Blundell scores record-making century"
-        },
-        {
-          "source": "Yahoo Sports",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbUZ0TUlJblNTQ2pST1pWU0VrQk9TV19UQ0VhTld4SFhkTG81NUMyalpKYUVpdUJQS3Ytb3YyVVF6bllaMnJLNm5ZSWNSUjJKai1KTENJdVlBX3pYV0FTMWZJeUY3THctVkY3a2VpeVlicVpkaWNTaGx5aXo3VXZuZGlKcDdkbnVDR0EtenFoNE44NGhE?oc=5",
-          "title": "Is Steve Smith retiring from Test cricket before BGT and Ashes? Australia star could end career with shock call at Sydney"
-        },
-        {
-          "source": "The Independent – Sport",
-          "link": "https://www.independent.co.uk/sport/cricket/australia-new-zealand-third-test-tom-blundell-century-b3109062.html",
-          "title": "Tom Blundell century puts New Zealand in control of third Test as Australia wilt"
-        }
-      ],
-      "first_seen": "2026-12-29T05:43:21+00:00"
-    }
-  ],
-  "known": {
-    "b4037ec5e3": {
-      "key": "b4037ec5e3",
-      "title": "Умерла заслуженный тренер СССР по фигурному катанию Татьяна Тарасова",
-      "summary": "Умерла заслуженный тренер СССР по фигурному катанию Татьяна Тарасова Новый Калининград",
-      "lang": "ru",
-      "sport": "olympic",
-      "outlets": 45,
-      "growth": 0,
-      "heat": 106.82,
-      "published": "2026-12-27T13:13:54+00:00",
-      "latest": "2026-12-27T13:13:54+00:00",
-      "refs": [
-        {
-          "source": "Новый Калининград",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOR1N3Nl9PaHpuWDNGUTBKVEo4UGRoOGItQlAzUjRHVjhLR0N4OWYwUHBXYVVzS1VaalZJRXJBOVc5WTU0d0pLRUVtZ0kwbE9MM1ZmQWlLREt4bmlmeWNxMWdrV0pjZlAtUUczcjV0aWFKUWhKT25jUnZzeU9WSjZSRXZIY1llZ1FJR1pFcEZGLXAwdXBmNVp0d0VqRXJMRnI5alpTUEU3NGtPZ0hlbWJrLXZqZ0hYU0lBZzdkZ20ya09TSVlrbTNIV19jc0Y?oc=5",
-          "title": "Умерла заслуженный тренер СССР по фигурному катанию Татьяна Тарасова"
-        },
-        {
-          "source": "Живая Кубань",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbzQwTFMtNlBaMktzZDJwaWMzS285SXlVX0JJLXdrWlh4d0FWakI0eklZbGQzNFpJOTFFU3hCX2E5Yl9ETF90WWNvUkVsUWRiWklhVnVfdDRKcm5wLTNVallBM3prV2N5N25BdUNRMHNhUTMxUUtldXFFenhaelpYRmdJMzdLWktzWHZqUHFQWTRITjNsMkkwSU5KTlRlTWdzak5CVTJmZWNRSkdIRml1aG5YVlBwZw?oc=5",
-          "title": "Умерла заслуженный тренер СССР по фигурному катанию Татьяна Тарасова"
-        },
-        {
-          "source": "РИА «7 новостей»",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObmtDLVF4RUhDSVE2UWFZT2lpcjBhNGtkNDRzOFZCQXJ2OHVZbnFjN0NFVUgtczltaDhWdE9fSENya3hDdEpnYTljRnh1LUpiVUFuQkQzMUlCMTlwcWpGZl9HaTFBbEZqemJiY0ZlaEVGem8weExxODJsZU5QQ2tRa1VuUlhqWGxiTjBXRm9yUHZVMTVWNVprX3d2Yw?oc=5",
-          "title": "Умерла заслуженный тренер СССР по фигурному катанию Татьяна Тарасова"
-        },
-        {
-          "source": "TV Губерния",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUmpmU3ctcjhPdm9QalE5YXlCT1NqSG4zLUs4TkxWM2tJUUV6TEZEVmcwdXBnLXMxMkJsSHYzUG9GR0VjeU9uYnpPOFRES2hoeUxlLVlqakhSRm92LWxYMkhVNzVEYVJtbGdOc0hHN3RtamI0bGxEMXoycHRGOFgzY3ZWbnExZ0RlVndIeExIU0t2QXAw?oc=5",
-          "title": "Умерла тренер по фигурному катанию Татьяна Тарасова"
-        },
-        {
-          "source": "Радио Свобода",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQS1ZWHRtTV82eFFxMHFjd0pESFpiQ0hFMndaWTlfTnAzb0lWWW5CbzVLMEdzdHBSUlJQTG84N2g0MU83SllHYlI3c1hRY2RLclBfTHhsQ1p1MXJqYWdaamFCWjdLQUR3bTB2UFRiOWRmRE5jb3RjcC1kay1wUXRBWnBtVHhfWTdvVzlETjdDYVN2czVHTTN5NUJQTmZXMDMzOU9vX01COW5BRFhKU2VFbdIBswFBVV95cUxNbS1LRFh3ZHJubndnLUdNYWhHV211YXVFWmdVVFhZSXB3Z0tiRndGLVVxOG1xWkM3ck9XcHBucU15Q21rc3JxX3dxek5KdF9ZZ0JSWXpJczhUUjUzYXRXSlhHZEVlekZqWTRsYTVTTm1BSjJWa1dqQk4wN19SRjdZWVRLR3kxUEdjTWFrRml4YXdOVW4xbHJlQlBrLXZiSDZLQzNaeFFmTGNqM3JhVGxtYXg5NA?oc=5",
-          "title": "Умерла заслуженный тренер СССР по фигурному катанию Татьяна Тарасова"
-        },
-        {
-          "source": "BBC",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5jTXVpQUFmNFdkSmxoYVgzS1BreWkyTzBRZzhYRnVhaGJkRTdERHNxeGNuVHhyTVZEby1IcllZV01sNHNMMVU4aVlKTXAxa2x0eHhwUWpiVDJqTXFnbHJv0gFkQVVfeXFMTTZuODNZSmlpTVNhTS1nWWVPc3VnSDJQdmVseEF6OExTTWNOSmxXd01uR012OWloQ045MElHSjE4bU9vRUhvUWE0elQ3M0xUQ1pubDF1NGJ0WkRTYzdnbWZFdjJpeA?oc=5",
-          "title": "Умерла заслуженный тренер по фигурному катанию Татьяна Тарасова"
-        },
-        {
-          "source": "Собака.ru — Журнал о людях в Петербурге",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE90d3pRS1dnemVuQ01IdGxWdWRVODdqT3RCTnpWdkJaTEFpenQyQjNjaWNQWURheW9NZy04ZmlyMVlmLUtMVHdDUWc5LWNzVk51S1htcW9pZFdQdw?oc=5",
-          "title": "Умерла заслуженный тренер СССР по фигурному катанию Татьяна Тарасова"
-        },
-        {
-          "source": "Твой Иркутск",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1TTzlka0dhb1ZwYk9XR3A2eVJBUDRwbEZVRXJuY0NTN0JZbVY1d2h2dFNTZzU4RUZvOEdaTllfVmZ4LUd5LWNvTGNXeXFRVGZUV3JN?oc=5",
-          "title": "Умерла заслуженный тренер СССР по фигурному катанию Татьяна Тарасова"
-        }
-      ],
-      "first_seen": "2026-12-27T13:43:18+00:00"
-    },
-    "640a2c3128": {
-      "key": "640a2c3128",
-      "title": "Coventry City v Chelsea: Premier League – live",
-      "summary": "⚽️ Premier League updates from 2pm GMT kick-off ⚽️ Premier League table | Top scorers | Email Michael Xabi Alonso , Chelsea manager, speaks to Sky Sports: It’s got to be a reaction, a complete reaction. Coventry fight hard, they play good. We have to be at our best. It’s so important that we have Joao [Pedro] back. We need stability. Coventry are really strong at home. We have to have a good menta",
-      "lang": "en",
-      "sport": "football",
-      "outlets": 18,
-      "growth": 0,
-      "heat": 43.0,
-      "published": "2026-12-27T13:31:38+00:00",
-      "latest": "2026-12-27T13:31:38+00:00",
-      "refs": [
-        {
-          "source": "The Guardian Sport",
-          "link": "https://www.theguardian.com/football/live/2026/dec/27/coventry-city-v-chelsea-premier-league-live",
-          "title": "Coventry City v Chelsea: Premier League – live"
-        },
-        {
-          "source": "beIN SPORTS",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTGZMRFdzbWNLdXRkSDZnMWVqa0liWDhZVENoSDc5MVViWVo5MzBoYWtnN3k1TmR0eFdXcHNTQU5FbUdXYkdsOVVpSm9sb1JEWkpJeXhMTVVrTXlGWU4xZDBYM3dPVk9URWI1M25FQ3FQMDFZbXJnUDlKN1g2a2FfajJsVGZtRUhmamEzSkREN050NU90SHdDcWxqU21fR3dSUDBxNXZUVUM3dW1QWElsTTgyOWV6bUFfU2VN?oc=5",
-          "title": "LIVE BLOG: Coventry vs Chelsea - Premier League"
-        },
-        {
-          "source": "Yahoo Sports",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdFlTNEdRTUxfbU5FZWQtN0QycDBXYnNKTDNhNGwtYkJVVllxZzVRSnJiN1Uxa0s2bkpUTVRGcjB6dzRXd1ItTzF3azZ2RGpMMFZOMTVNbmtxVDItbEo1dVZkWnBjRUszMnNHeWl0US1ibWpCRHF4YXhBWk80b2F0c1NZczB1Z0hnQjQ2WUZlSTU3Yi0tdURZbG53?oc=5",
-          "title": "Coventry vs Chelsea: Confirmed Starting XIs For Premier League Clash"
-        },
-        {
-          "source": "Athlon Sports",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOFBZSjNDUEZRODdNdEhsTzlWZXVtNGdEZVo1OXdUVHBLZ1FiTVoxeDh6N3ZLV1NjNlZvaEJiRGFxYTVpbXhULTRURTJFbjBhUlpuamhteDgwVldrVUVZcEhLcHQ0cm04WURtaGNNNHNLVzlVS3RQUmtaNXhHa1JMaUVQR1RFVGUyaU9HZDRWQ0RuVkZLSk1N?oc=5",
-          "title": "Chelsea vs. Coventry City Lineups & Confirmed Team News for Premier League Match"
-        },
-        {
-          "source": "ESPN",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORnVDSS01QWxKRmVfZFUyWU9VSXY3S2xSYTZDNXJ3dE9LS0hVc3dJeE1RN0tYR0kxYUZyWTZJRVFiOThpdHEtRHY5S1VlNEVlZWVMZzhvZEd5NDZhemhPalNiN0JkVllocnBJOWJhaGxHOURacllzY29GeXFWLUNENjJxeFYyRjdTSGlTd0dOc1BVT2FuUzJ6aHE5ZGRGTnhJOWhCTw?oc=5",
-          "title": "Premier League live updates: Chelsea visit Lampard's Coventry"
-        },
-        {
-          "source": "Bolavip US",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVHVpQnBFWC1BbF9aNkFiaFllcnVyZVRLdGo1amhPTlNhd1NsRVBlZTFpUWRRZnZhTHJYQUlsOVVXcUhITHFmaXdTUHgxM2w5Mm1ZZU5wQVlQc3E4REpTNWRKeUk0LWxsM293TklOMWQ3OEJMaW5oZnFhOGF3dkFHbVdsT0o1Rm9sdldwbFBxcVMyb3B5bFNBZzVBMVhBaGtIMUFoREhPWldKQmhld25xZ1lSX3Jxai1SaGU2Nm9n0gHDAUFVX3lxTE0yblc2eXJVVURsVmM5dTdQNHphRWJkS2k1aXNQSGFIVDhTV2UtNG14VVhac001bHBrTnZleDhobHp3Y1B1UGlxbndzaXhxcVA1RFhqN2h0SzBxSTdzVXQ0WFZsSGxBazA1YlJ2ZHhjT1hfdGszdzQzYjA5cWFxdFp1ZmxZNmstWEVkSk9fcy1aR1JjMmxzR2hxRW15N21HSnBBanlvOU9IUDhONzFiUWp2VUlzbm1sWk1RRHdwaXJjTnViSQ?oc=5",
-          "title": "Predicted lineups for Coventry City vs Chelsea today in 2026-27 Premier League on December 27"
-        },
-        {
-          "source": "World Soccer Talk",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONFJBaG1QOFJYejBTZXc5TjBZejBwM2hRZnJyeDI0TU1yUExDMUwxYktwSWlRbGJVMEJ6WGxTbW1RWUdDM2phSjF6VmZwbXFMWnlxUndlZDJHTmR3dEx0VExXb3lxMDRXZnhqTElQWlhoTnQ5WEw5eC1tZ0E2QWFSS01Ebkd5bmx6d092YXlOYWY1Q2xDc0tkb25ZMmpmRFRSdllxeXp30gGqAUFVX3lxTE90dzVGcUlRNWVIQUlGTms2V0MxcW15TXNnMVlpTUF2bzFkZWt3WmZQZzJrcmVvbi0ydUN6TmJzbkRmaW13TndmMG5wYXJ2dUM0Z1JDeGZuWXhvYWc0VTA0YjlVN0VyYWcxQlBILWZiWWdoNVJBZkZ0MElsZGNyYnhzVnJQNWVKcGpXWHVQY2ZZUXJTWDdoUTBudnNHamlBVmVrVndUUjRQaWlR?oc=5",
-          "title": "Coventry City vs Chelsea: Projected lineups for the 2026-27 Premier League match"
-        },
-        {
-          "source": "Yahoo Sports – Soccer",
-          "link": "https://sports.yahoo.com/soccer/articles/premier-league-estevao-bench-chelsea-120306896.html",
-          "title": "Premier League: Joao Pedro starts as Chelsea visit Coventry in first of three games"
-        }
-      ],
-      "first_seen": "2026-12-27T13:43:18+00:00"
-    },
-    "5f535a6b42": {
-      "key": "5f535a6b42",
-      "title": "Татьяна Тарасова скончалась в возрасте 79 лет",
-      "summary": "Заслуженный тренер СССР Татьяна Тарасова ушла из жизни в возрасте 79 лет. Об этом сообщает РИА Новости. Тарасова – единственный тренер в истории фигурного катания, чьи ученики выигрывали олимпийское золото сразу в трех дисциплинах из четырех: парном катании, танцах на льду и мужском одиночном катании. Ее фигуристы завоевали 7 золотых олимпийских наград, а также 41 золотую медаль чемпионатов мира и",
-      "lang": "ru",
-      "sport": "olympic",
-      "outlets": 14,
-      "growth": 0,
-      "heat": 35.57,
-      "published": "2026-12-27T13:24:57+00:00",
-      "latest": "2026-12-27T13:24:57+00:00",
-      "refs": [
-        {
-          "source": "Sports.ru",
-          "link": "https://www.sports.ru/figure-skating/1117515598-tatyana-tarasova-skonchalas-v-vozraste.html",
-          "title": "Татьяна Тарасова скончалась в возрасте 79 лет"
-        },
-        {
-          "source": "DW.com",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcG9uWnlKeXZNd2JYaUtZUHZWTUR0TUw3clEwRzJUNjBUWHRnRUlWLUZBYXAxU1ZIX0piUkNJQ3RhSnB3U2tDTHhPWkUwTXBnSnhoX0p5blp0TUVoR3dLUUlVYkxlM2hyclhnZ1V3dG5fOWQ2eDFUZWZjXzBXWVhwOS1SNWtrNno2YVA2MVA0ZWNPdGxFUTViSTFkTdIBmwFBVV95cUxNanVTTGtsaWhMdjNKSWdHWTQzT3JITlB6LVItby1CdG9JclFRTHNxcGhFNjFNNE1hSjRxLUtiZnhMNVVjWDVHZHhWYVdMazRGMERkUm9QanFvM1ZIWTViZ25jQVNuUWVSZm5yTzdkb3dxMVNRb1RpUjN4cC0tcmxoZkV3S0RXVkVIaWdIOFNsaU1OdWJDdnhDWHlTZw?oc=5",
-          "title": "Заслуженный тренер по фигурному катанию Татьяна Тарасова скончалась в возрасте 79 лет"
-        },
-        {
-          "source": "Газета Metro Москва",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaUt1RmR6c1ZQcGp2V3VWQmdZak5vTGpJeDdDVE5kd2tBa3JsLTF4TXoyS1hoa3ZiZ0doWkdBSVZvc0tPZVAtdDhYZ2dJUXZTS0ZBYmcxMmRBdnpfSHFiVHBzbDc3Wkp4eV9rVnhGNGhKSmVnRG05Vi13bWxDMU9nMlMyYkJiSUowOWMzUnh2a1JmV0Jsdkc2WE1XSHF3RS1UTkplRUR0RVVOOU8xc2VaUFdnTWxJbkk2?oc=5",
-          "title": "Скончалась заслуженный тренер СССР по фигурному катанию Татьяна Тарасова"
-        },
-        {
-          "source": "Новости Воронежа интернет-газета",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE15clZmT3N3OS1FRG9uYkMwZmlxM01uajNwVUVzNXFNYmpZNzhZUEkwc0ltdHVqMWY0SDlsWjFUSnJOVng1NEdPQWh6YzdyVi12blVpN0pIQzk?oc=5",
-          "title": "Скончалась заслуженный тренер СССР по фигурному катанию Татьяна Тарасова"
-        },
-        {
-          "source": "ТНВ-Татарстан",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOXE2WFhEbk44WHFVMHVSd1N0OTZib05zVjZRU3FrWWNGRFNpcHBwY19uNmd1XzdMYXN3UWkxRXlDUnAwbEE3cE5XcENQcUNkMDh3QjdvSHNDVFBHYnctRFJtYmdyb2YwamRrZ1FUalN4RkdJb1hOOUV2LUZWU3pORGFkMHlzRzloc2pSemY2M21XMXdMejFYOFhwOThtblJYOXExeHJhOWhEcmFpU2tHUmFUenphUQ?oc=5",
-          "title": "Скончалась заслуженный тренер СССР по фигурному катанию Татьяна Тарасова"
-        },
-        {
-          "source": "Европейско-Азиатские Новости",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNT1RfalhRVzNOSkVBNS1lOHdUVFMzNk5DTDJIUHhPZTJPeVZUakxJeC0xd0VqbjhmZU9kWTg1Z1lmREx3N3dSZkRXdlRvLWpnaUpjM1ZHQUVyMzFRTjJlVmY5aWxzTG4zNTBram9ZbWhnU1NBZFZyRVllaEhKdWY2TWRHdVFXanlIYm9tM19nNFdDWEt6c08zVUlaMA?oc=5",
-          "title": "Скончалась легенда фигурного катания Татьяна Тарасова"
-        },
-        {
-          "source": "Sport5.by",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRG5sb0ZqQktyQnE1aEwtV3NIeDNzYmNQUGU3UXhhVUVmbjBnTThvOVNXYTNNOHVoUl9IRllDZnFXTGVNRjdVWFlvNGVISEt3RWxxLXdFd2JMYzJTZ2xVSTl6Y1NLdktPa3E4clBORTNmQl9RanBaLWhsaGs4S19zUUZtN1NlaUFKUkJid3g1aGIwdjVWZnJvZG5GRQ?oc=5",
-          "title": "Скончалась тренер по фигурному катанию Татьяна Тарасова"
-        },
-        {
-          "source": "Глагол. Иркутское обозрение",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5SNjlPa3h2QWlLcHVXTldVaGZERGVmT1Z6dy1oZkw4OVcwczkzX05HNlhFcFFueGVUOVRfUEZndnVRNENPV0FibmdoOGN2Q0ZW?oc=5",
-          "title": "Скончалась легендарная тренер по фигурному катанию Татьяна Тарасова"
-        }
-      ],
-      "first_seen": "2026-12-27T13:43:18+00:00"
-    },
-    "2a4c4d38ff": {
-      "key": "2a4c4d38ff",
-      "title": "Cooper Flagg sets another NBA age record and joins Luka Dončić in Mavericks history",
-      "summary": "Cooper Flagg sets another NBA age record and joins Luka Dončić in Mavericks history Olympics",
-      "lang": "en",
-      "sport": "basketball",
-      "outlets": 13,
-      "growth": -2,
-      "heat": 30.31,
-      "published": "2026-12-27T09:50:00+00:00",
-      "latest": "2026-12-27T15:28:01+00:00",
-      "refs": [
-        {
-          "source": "Olympics",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaHhtSl9uRDc0b20xMmwtYlhtS0hKTU9Nb0pvVGxZcXNIYm9XM2tZMkZseXh2SXhCSHNxWlB0aEFoTXdvWFMzU3JVcnNiTGRZUUpscjhYYmVraUlHY0gyWUwzSHRTOTg0T0o5bk52VzFhQnpiWjJtSnZsamlyWFZYY0xPQWFmZ01wM2RmTDl3eFo5TnFhSW9OLWdtdGJFUXc5bEpSZUJIMA?oc=5",
-          "title": "Cooper Flagg sets another NBA age record and joins Luka Dončić in Mavericks history"
-        },
-        {
-          "source": "Yahoo Sports – NBA",
-          "link": "https://sports.yahoo.com/nba/articles/cooper-flagg-now-discussion-nba-132900209.html",
-          "title": "Cooper Flagg Is Now In The Discussion For NBA MVP"
-        },
-        {
-          "source": "Yahoo Sports",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZng1bzFhc2FwcWZURmN4ek45NEtFc3FGZ0VaUWxHNjBDczBxWXloMmhtZUlnaEIxVlVUdWRELVh4bUM3UlFjVDA5VzZvN09Gb201SHl0MzVaQ180Z1ZGcEFaSVhxZzRXN3V4ekRISDIxWTZvMDlPVzRvVU1qQVlQNjVIZVk2VmxGSGtDLQ?oc=5",
-          "title": "Cooper Flagg Is Now In The Discussion For NBA MVP"
-        },
-        {
-          "source": "Inquirer Sports",
-          "link": "https://sports.inquirer.net/712890/nba-cooper-flagg-has-41-points-15-assists-as-mavericks-rally-past-suns",
-          "title": "NBA: Cooper Flagg has 41 points, 15 assists as Mavericks rally past Suns"
-        },
-        {
-          "source": "NBA.com",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1PRTFnNUloT2VUWEJpM2l4S1ZsT2pCWVkyQm5OUnI3elVaN2UySG1vU3BnRHN2LWFlWGhLbWdUTnpnWjd2S0ltbjNwZUhKVy0yZ3BGdHlRcEhaMVhCcURzQi13?oc=5",
-          "title": "Starting 5: Cooper Flagg's historic night, big-time jams across the league"
-        },
-        {
-          "source": "Dunkest",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRkhUd296OGZaWGxvUzBZVFdVWGJuaUJaQjd2T3Y5SVlPMUF3S2cxbTZqZGFqTjRraHVlZnpiMEhNcy1wdVRjSjV0NXZwQ0xMcWs0Q2ZBblNyWjljbnhELUtoSVZpWXAzanJUTHdRNjBSREhXNWwyZHJLOHJpclEwRzBQTVpCU09KeEZFTDNZZENPQXQ2N2g1SzBqcw?oc=5",
-          "title": "Cooper Flagg is already a problem for the entire NBA"
-        },
-        {
-          "source": "Eurohoops",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNHVpaWtjcDEwa1pPWTFoT1lpYk5nb3U4ZEF5TnN5RDd2VVh3VHFmcnZwSkFVcEJvMmloZGw0YTVhYWVIX28xekVqbGZHSWNGbmlUaGFEQUNrcnFObDBxUUYtemlPNFN6cjc2ZWNkeDBwQ2tDb1hPRmVGaG1VeG9fRUlrcDFfZldMSlFfR2dLcHZUQW42U1N6akdNT0M2TktsalktR3FZcEhZR2tiSHg5LTR1dDJodHFWU3dLSm1ldmxxcTNuX0VVUHhn?oc=5",
-          "title": "NBA roundup: Monster performance for Cooper Flagg, Schroder shines for Hornets"
-        },
-        {
-          "source": "Reuters",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRm9NOXNwV3hkTDZwWEJPRFhSYXhYU3JPRmlCTUF5dzVtQ0RsWXczY3RVSzRJQkZOSFBjZzBrT0FSUVZmN0s3MTRmZkROdmVISElGT2FpeTdWdVNaMnRKUHhEcUJBUXB3MDV0Uy10OUpCS25TaVVQRjJ4YzNReU9DSG1mOHpEcXRjWnhEay1QaXM0emdJUHB2ZlJnakRkMVdXclo2RjFuak1tMFhzT1Nacld3?oc=5",
-          "title": "NBA roundup: Cooper Flagg rings up 41 points as Mavs rally past Suns"
-        }
-      ],
-      "first_seen": "2026-12-27T13:43:18+00:00"
-    },
-    "d8fa37e2d5": {
-      "key": "d8fa37e2d5",
-      "title": "Michael Morales admits he doesn’t have long left at 170 pounds: ‘I don’t know how I make welterweight’",
-      "summary": "Michael Morales admits he doesn’t have long left at 170 pounds: ‘I don’t know how I make welterweight’ MMA Fighting ‘Guaranteed f—king chaos!’ Joe Rogan breaks down Carlos Prates vs. Michael Morales | UFC 336 MMA Mania Carlos Prates truly believes Michael Morales becomes champion – just not at UFC 336 MMA Junkie Michael Morales reveals middleweight plan just weeks out from 170lb title fight at UFC",
-      "lang": "en",
-      "sport": "combat",
-      "outlets": 8,
-      "growth": 0,
-      "heat": 18.05,
-      "kun_khmer": false,
-      "needs_source": false,
-      "published": "2026-12-26T22:00:00+00:00",
-      "refs": [
-        {
-          "source": "MMA Fighting",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORlk3S0RkZlhhQXlFclRIdXlEa0lsWXo3VV96X1ZnS05sQmxtUHpPVGJhYWJ3WklKOUhodTgtUjkxekxGd0s1YlVpXzlYNlZ6T2dNQmQ0VXZTb1ktV29IWUhHa2R0VkJnQ2J1MU9rMVpmYnZNZ2JGSDNpUUo3LXZCNWY3UHVac05nQS1KM3VQemw4d3VhS0p2d0h5TnVodE9qbjNkS3AwZ3ZwVngzaXRrbDFkYmJpR2F2NjN0c1NtbmV0Z0xiZW5tSndRdEVHLVhWR1E?oc=5",
-          "title": "Michael Morales admits he doesn’t have long left at 170 pounds: ‘I don’t know how I make welterweight’"
-        },
-        {
-          "source": "Yahoo Sports",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOakdkUDE2VS1YdkQ4YkV3X0JiZ2QwMEhxUzdzck5jaU9TRWtEdFlRU0NuZGo3ZWdXVFVUMm1KQmZIcDVpWWJ3MlAxdG1mWUJCeHpqVllzU2s5LTY2S1c4eWdtQ19lZkVDa0dESlRjdWJOX19DeWxvVlRYaElabmMwRjNkdTdFUWdoNU5J?oc=5",
-          "title": "Michael Morales admits he doesn’t have long left at 170 pounds: ‘I don’t know how I make welterweight’"
-        },
-        {
-          "source": "MMA Fighting – latest",
-          "link": "https://www.mmafighting.com/ufc/528367/michael-morales-admits-he-doesnt-have-long-left-at-170-pounds-i-dont-know-how-i-make-welterweight",
-          "title": "Michael Morales admits he doesn’t have long left at 170 pounds: ‘I don’t know how I make welterweight’"
-        },
-        {
-          "source": "Yahoo Sports – MMA",
-          "link": "https://sports.yahoo.com/mma/articles/michael-morales-admits-doesn-t-220000904.html",
-          "title": "Michael Morales admits he doesn’t have long left at 170 pounds: ‘I don’t know how I make welterweight’"
-        },
-        {
-          "source": "MMA Sucka",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNlBUcVhjc3FhYzAtanZQLVlDeEYxcklJMkluaWVDTWlyNUdHU2trbmx1LWZmRGhQcTlVQVFJTl9oc1FXLVUwVWdzd0JIM1YzLUtIcHhQenNvMDJfRHNMQjdUWDBtZU1feFAtT3c3RU5Ka05XMU5FQktyRzhsblBFMm53?oc=5",
-          "title": "Michael Morales' Days at Welterweight are Numbered"
-        },
-        {
-          "source": "EssentiallySports",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPa1JodmJydVlROEtEOGE0ZGRBbDdBMHltM3RLYjBTNmpfemgyUTZnWERtR0FwZFltOWVpUnZvczJkS3pPWUExbFVVTkxyMHJCT295RmltYzFYaDE4QjNQQUhKLWlndXNtN3k3TEpGdHRuYWQ1aWZfY0NZOVJ3YXd2dGl1cDZ0bjl1VTVIX0xaRjJtUWJrWnVoeWlnN1J4NmdGZjZ3OG5RQVpqUjRyeEZJaTlDLXdLWUhvYklMQ25URmF3VFRGOVMzbE5aem5KRGEtZ1JWQnRR?oc=5",
-          "title": "Carlos Prates Vows to Knock Out Michael Morales at UFC 336 Before Targeting Islam Makhachev"
-        },
-        {
-          "source": "MMA Mania",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUnM4UFJvYlV0b1A1Umc5akQ3YXBKd3dRa0Z5XzRKY0J2dW5tWUdCT1h1MDJ6QllfRXoyYmNsR2FjWWRNMEJMX0pJUWVEc1o2aFZlMGpRMkoxak1ieGMzeUM5cmZ6bGhfZWZQaHF2WHZoSmo4QmhqWHRSLU1kS09JQ2VXT0FNZktLMGdONFlHbFZpdkVtenM3ZnBFTU5GMlIxdE1aaVJGVlJocC02YWtSSkNneHRreFhldndKRWxwQUI3cWthM0lfNC1B?oc=5",
-          "title": "‘Guaranteed f—king chaos!’ Joe Rogan breaks down Carlos Prates vs. Michael Morales | UFC 336"
-        },
-        {
-          "source": "Bloody Elbow",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcjROR0hNaVFLdUpnQUw4YUJUM2RZaFpYLUtIRmVDeGZzMkdjNHVlTlhzeGFlaG0wRFhaVVI5bzlZS2l3QW85dVlLbUZvZDV5cHNicHY4WGd3a21zTTZ5clNxQUZtM3pIdWZWRHY5cFpUTkpIWmt4by01Q040S1JkZzI5MThHQnl6Y0ZocjhDUkMzWFZBX3lQbm9GVHJ5Yy1zVG9wMVUtVlVyVGN1YmVvd1c2Qlo3S0xpeC1OVmpaQUh1Z3dn?oc=5",
-          "title": "Michael Morales reveals middleweight plan just weeks out from 170lb title fight at UFC 336"
-        }
-      ],
-      "first_seen": "2026-12-27T13:43:18+00:00"
-    },
-    "8dce3c6076": {
-      "key": "8dce3c6076",
-      "title": "“He’s Going to Be Very Very Dangerous”- Ilia Topuria Backed by Daniel Cormier to Set Successful UFC Return",
-      "summary": "“He’s Going to Be Very Very Dangerous”- Ilia Topuria Backed by Daniel Cormier to Set Successful UFC Return EssentiallySports",
-      "lang": "en",
-      "sport": "combat",
-      "outlets": 6,
-      "growth": 0,
-      "heat": 15.0,
-      "kun_khmer": false,
-      "needs_source": false,
-      "published": "2026-12-27T10:17:00+00:00",
-      "refs": [
-        {
-          "source": "EssentiallySports",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPdFVMQmZOYmVaa3ZPeWR0VTFQNDYxaGdYSEwwZDZvLVY4eFJVaWFCNWNfNVI0b0hxWjJYN2RGSHlyS2pKQVN4VDV5TG1JTWlOSExYRUY5SkZiajR2UmFsbmZ6UEgxVjJfY0lmM0xrTzdkS09SOGVYX0FtclQ5T1Fkb1NaWTQ3T3BPSHdMNEQ3cVVodGRPVlB1R1RQSlVhbXBhOXhCQWpBWXdRSFRpMXJvLWxwUjlwM284QjZiZUhPRjBjbnpqRVhUS0NXNWdfNkZMZkc3SldsTTdMcjBTUnN3V1FJcTN0Zw?oc=5",
-          "title": "“He’s Going to Be Very Very Dangerous”- Ilia Topuria Backed by Daniel Cormier to Set Successful UFC Return"
-        },
-        {
-          "source": "Yahoo Sports",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdU5TOVRfTV9kLTVkc0oxX1d2b3NjSDNSTHBlT1ktdURFMUpoODlSVzBwUGRrRkdsUXVUU3dnSG5Ta3gxUWhzMmJCWU5oNTNGOUtLb0Z5Qi1iLXNoMDZ5TEFaU0ZZWXpRQmVpaFNjZW5ucnlUMnI2Zm1LRVBwRWdGcVhkNnBhUU52TzF0YXV3?oc=5",
-          "title": "Daniel Cormier: Ilia Topuria will be 'very, very dangerous' upon UFC return"
-        },
-        {
-          "source": "MMA Junkie",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZVBjcDV3SVhhUlNfbEN4S3dYMXRqNVI0ck9hbHJnRk9uNXJWNUdOVFh6RGc4V2ZNbkhlLXFVMzhhVnExTllsaDZNQkdfZldnYlZrcy1MQktLY1Z4RGx2VlFSVjhyMm00YjVCdU5ISExDal85Zl9ETnNUb3lCb2lpZWdXYWZUUkxMNkhTM0kxNDgzSXhyRVpQMlZxZmVvR0tuNVRkWC00RGk0T1NocmZxQ1NuamZEdXlmazVVTjJLQ09FQzktRWlsTDdrR21DMGhuYWtwZURLQnhuQXdnUHRIag?oc=5",
-          "title": "Daniel Cormier: Ilia Topuria will be 'very, very dangerous' upon UFC return"
-        },
-        {
-          "source": "Athlon Sports",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbkVGa2pqdnVnOUdnZFRhazhFbC1FNWtYY3JWVnNWaklKVjFPSE9IMWFhZW40Q3Vya2x6VjdsRmxkb0YySUZMdEQyejJBeHJkTWY1OUlaR001LTI3T0dURlU4Zk9LVEJvUE5ybE5QM0U2bVJRZjlvSmdLazBjSEtaZDF3M3hvaUhKS3c?oc=5",
-          "title": "Ilia Topuria Will Be ‘Very, Very Dangerous’ When He Returns, According to Former UFC Double Champion"
-        },
-        {
-          "source": "MMA Mania",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQLW12R3RFemZQZnlVbGotUF9xTUs2M1l2dHo4b2VuQ2s0TURESXNfd3p6a3pnZW4zT1VVVlBUMk5wZkF5OU1jTjNkV2I5Q0sxYWlSYUxIdm13aTNHNWtobFg3UkpDSkF1OXNiVHpxWG9ZZmQxdEVwblNDUGRIUFptajAtTHoxdkxNMW5JMGQwZFRJOVhVVlNaNEFidHRzaUhMZTU5bVVxd0tjLTItWC1oOG52RFFMTEVIVVZfTk5lajRsZ1VBdG42WmoyN1JRb1R3TjBr?oc=5",
-          "title": "Paddy Pimblett takes credit for making Ilia Topuria a UFC star: ‘No one knew who the f—k he was’"
-        },
-        {
-          "source": "Yahoo Sports – MMA",
-          "link": "https://sports.yahoo.com/mma/articles/pimblett-takes-credit-making-topuria-140000468.html",
-          "title": "Pimblett Takes Credit For Making Topuria A UFC Star"
-        }
-      ],
-      "first_seen": "2026-12-27T13:43:18+00:00"
-    },
-    "0947c4a631": {
-      "key": "0947c4a631",
-      "title": "Is Islam Makhachev unbeatable? UFC legend reveals what it takes to defeat him",
-      "summary": "Is Islam Makhachev unbeatable? UFC legend reveals what it takes to defeat him The Economic Times",
-      "lang": "en",
-      "sport": "combat",
-      "outlets": 5,
-      "growth": -1,
-      "heat": 12.73,
-      "kun_khmer": false,
-      "needs_source": false,
-      "published": "2026-12-27T11:42:33+00:00",
-      "refs": [
-        {
-          "source": "The Economic Times",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQRkJidENWNkdIUUxlNFYzdXUwcS1xdGFlaVozWUVhUDdiQmtjTzhjWVQ0bzFRRHhlMmFTSEdqMlp6Nkl3VXZpOFF6emtXZHBRSWNRVGRFSGg4bVNidHBwOTh0VEhBQVlPWFdEc0dNVGhhcVpfWmswazkxdFJHWVlTZUFybHBxRFd2TWlXM1lta3FncVBZWkUzWHZoS0U2V0tHWUVMQm1MZEM2alVxQWR0dGtWWGNTRDN2VjBUSk5DMjNBNWtGbmxmRTNFYy1WZkxpdkZnNW0zdTBmamfSAeABQVVfeXFMTndpMjVBYko2V0FxbXdrM0ZIa0FSdzUxUC1STnpKLVpGM0FoUVVzUWdBcGxfeVc1YTlQbmdSRVI2QV9IMnZya096MFhhRGN2a3loZHBfWGh5MWxYbm5GQjRSZE5PeDFkcWdVY1dDdTVHS1IzUWg3dHlTeVVWYk0tM0FOcWxMZnlGZU5qMzJ2VEVnZ2VMWDVhVW1nbk1RWEdySk16SDk5VDdobkU3dGctUWRZRUxqNG5Dck9wMC1SVWc5QlFwaktrdThva3FQNVhDRXI2MlFkMHRyWlMwVzQ4Ujg?oc=5",
-          "title": "Is Islam Makhachev unbeatable? UFC legend reveals what it takes to defeat him"
-        },
-        {
-          "source": "Yahoo Sports – MMA",
-          "link": "https://sports.yahoo.com/mma/articles/ufc-legend-reveals-takes-dethrone-075726439.html",
-          "title": "UFC Legend Reveals What It Takes To Dethrone Islam Makhachev"
+          "source": "MMANews.com",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZFZZSmdxOXdrNkVSSWs1Yk93NzlvQ0xiNjlvam9VdVZscWJhNy0zMlpnOXprWFl0VkJnb0Y5TllWZUI1ejdCYVp5OHg2UUc4WnJRT2g0YWFkdDRXMk02Y3J1YWd3V1NPclg4cEw0YTlQbDhtdUktZW5tVlpMZzVKd3RYZnFORGJabERjTzRybG8?oc=5",
+          "title": "Rafael Fiziev vs. Esteban Ribovics Official For UFC Vegas 126 After War Room Leak"
         },
         {
           "source": "Heavy.com",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9DMUVOdkc2cVJiMXctZC1oTUxZMy1pZGRvZ3FvUlhXWnpBNmg1LUpqYi1FYUlxSkVsR290NDhSaWxkMThiVEM3dmFRNnlSeUl4eVlLUlREYW01UkIzUjY2TXJtVEYtbEtUZ19oX1B2MGZNdw?oc=5",
-          "title": "UFC Legend Reveals What It Takes To Dethrone Islam Makhachev"
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPanh1ZWE5LWNIMlUya2RhQm5LMG1Iay1tLXA5T25jV29PRU9NT0R0dmV5LUhoMGhvZlhqRU5RV0w2X3ZkZzl6dzU1UjczRkZSSUo2eERhdkZpVXhRYzBfZlJCNDVHZjdid1lUeUx3?oc=5",
+          "title": "UFC Vegas 126 Gets Banger Main Event"
         },
         {
-          "source": "MMA Sucka",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNc19jeUpZcmtmY3VTNHVCQkM5UE5rc210bGFrZzNway1SOUZEMThWSk84TjRUWEFsWXB3WEVWNUVzUTViQkc3MlJCeXZENDBMQnZ4Wno4U01lZDAzaTNDWXB3aWFOU1JPcGtwdnFZNHNETXFmdXRBbEVmMTdCOVZjQkpmOFdJTmhYX2lPZ19NS0tadkRVc1VvUQ?oc=5",
-          "title": "Islam Makhachev Makes Surprising Confession About His TikTok Debut"
-        },
-        {
-          "source": "Bloody Elbow",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWXdfY29rSmlrak81Y05GSzRRMTE5eG16TlNNdmFCZ3ZmRWFmZVBuOTA0cGc3TXA4SmhNN3dsVkktMHRBYzNiQkFndG14WXJNUkNGX2ExTFYwUXBMcEhyWkE0VWJGdm5VSmU5aGJMYTViTWlHaXhiMVNTWUhqMkh0dmxFcVFoUWNFR1V1RnB6alVOZDRPemlRSUpVOFFzRGdEd2k0dTNHNVRhTE5BTFBWNlFTZGM4WXF1?oc=5",
-          "title": "Islam Makhachev’s manager pushes back on Joe Rogan’s anti-RAF take for UFC fighters"
+          "source": "Yahoo Sports",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVWpad1NLMDhqdnIwczM2bmZJZ1MzLXp4MVptbmo1cXFxUk1ITEFadno4TDRfUmx5UlFPNllnS0Z6REJmTF9IRVJxeUw5endYUFVnZEY3VW83U2VOQk5kM2pHSmUxaVpZSFQyUmx2anhweG5sNlNWN3lRUWNJZ29kY0NfQ09EQmU0VVBkQQ?oc=5",
+          "title": "Bad Intentions: Rafael Fiziev vs. Esteban Ribovics headlines UFC Vegas 126 on Feb. 27"
         }
       ],
-      "first_seen": "2026-12-27T13:43:18+00:00"
+      "first_seen": "2026-12-29T08:51:06+00:00"
     },
+    {
+      "key": "5454135264",
+      "title": "Carlos Alcaraz reveals injury scare before Australian Open after Six Kings Slam loss",
+      "summary": "The Spaniard went down in straight sets to Lorenzo Musetti, who will meet Novak Djokovic in the exhibition’s final, but a lingering knee problem has sparked concern just weeks out from the first grand slam of the year",
+      "lang": "en",
+      "sport": "tennis",
+      "outlets": 13,
+      "growth": 0,
+      "heat": 29.96,
+      "published": "2026-12-29T07:57:19+00:00",
+      "latest": "2026-12-29T07:57:19+00:00",
+      "refs": [
+        {
+          "source": "The Independent – Sport",
+          "link": "https://www.independent.co.uk/sport/tennis/carlos-alcaraz-injury-australian-open-six-kings-slam-b3109410.html",
+          "title": "Carlos Alcaraz reveals injury scare before Australian Open after Six Kings Slam loss"
+        },
+        {
+          "source": "Yahoo Sports – Tennis",
+          "link": "https://sports.yahoo.com/tennis/articles/extraordinary-scene-locker-room-novak-210000257.html",
+          "title": "The ‘extraordinary scene’ in the locker room after Novak Djokovic beat Rafael Nadal in the 2012 Australian Open final"
+        },
+        {
+          "source": "Tennishead",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOV29qZDJLbGNtSzNrTXphTGtKUVgwSWZTVWhBaEpQWnFDUVNHQV9GVTlkeFdydDlISEd5T3dqUHpqbTk0TGpHbi1XOERrc2loU2ZzR1JCUi13b2I2eml0bFU3RllsS3FRaXd5T2JkOWlvWGRBLWhEZW5tWFVpdDdRTnA1bnhaT25xYXBjU0E1emJKeEl6Z3BrVEhhZ3NxMkFETlVySlF2RnVKYzVZdENB?oc=5",
+          "title": "He is the ATP player who beat Bjorn Borg in his only appearance at the Australian Open"
+        },
+        {
+          "source": "Tennis365",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSDJ2cTRlZldwTGlYUDhSZDRWUzNLNnhZczRfNXkxYVZGYTU1SEttWHh0X1NNN3BSZWF5by1OMjljb05VREFQbXlPVkFpc1AzanpBYnFkeVBvUGY2MjBEQmhGZ0xIaTljdEhEbnJ4alBSNWxBZ3VwOWlqQVU3T2UyXy1HQ1R4cXJUb1FsYV9kaXZJNFdJTHdsV2UxU3Y3eXZyTFl4Z1daMnM?oc=5",
+          "title": "‘Something a little bit crazy’ - Grand Slam champion makes bold Carlos Alcaraz claim after injury comeback"
+        },
+        {
+          "source": "Flashscore.com",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNa3lhNXA0dEhOT0d6LVRXdHY4NTBHaWZINVpYb1ZzalVmdS1ySTRYeHZkZ3lEYnJkRVgxTS1fNk9oNkMzNHVMXzk1Y1BqZ2tUQWxWVzJtbzZvcXRtaXRGV2ItX3VONFl0dW9pTExuakprU3VoS3BOMkw0Ti1WdGRKcGtrTmFFeHd6N3B3bmZ4X00yMGp6OE5Pajl2N3AwUG1jSWV1dElVTTFaY2hna3gwY2VpMVlYXzFzRl80SnNWWjVmUU5ZUDF5eno5cTBBUQ?oc=5",
+          "title": "Australian Open 2027: 32 qualifiers and five withdrawals to know"
+        },
+        {
+          "source": "Malay Mail – Sports",
+          "link": "https://www.malaymail.com/news/sports/2026/12/29/djokovic-closes-in-on-staggering-rm25m-payday-after-toppling-world-no-1-zverev-at-six-kings-slam/248854",
+          "title": "Djokovic closes in on staggering RM25m payday after toppling world No. 1 Zverev at Six Kings Slam"
+        },
+        {
+          "source": "Tennis Majors",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQOE9MejFUUTNwSElVYkJtMFhFd21wbHZzNGU3NmUtR1FwS0lxOHVnWE9YT2hSZjBaUEJaV2FvMS03Ny1Ib0xST3JzQzdENzVxSUtDQ2lCdERBT3ptcjVMVTU0LWNoSC15c2t2SE4waVBZcmRKWVBBaWhFZWdyb0lHYXk5OVN5eVBra0JIbUVuWjBaamVtN3FCSlFHUUQySG03U0NEdEJoZmxiS2M4R1pjXzlFUWdsY1RNWkVLNUNmVUwwNUFJYTlNa0dhNkFpNURydkNIbFJnVm9WUS1yUnpHNDhhVHdaNEQ1eXc?oc=5",
+          "title": "Zverev falls to Djokovic again: the Serbian beats the world No. 1 and meets Musetti in the Six Kings Slam final"
+        },
+        {
+          "source": "懂球帝",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5wM2R3VG1fTTBvaGdnZjNpMk9DcDRDUjBIc2FLNFk5RFhNY3lJZGNwcFpNVjAzQTRrWERnSEtLS0RnV0ZESms1WU9RZmdjeFk?oc=5",
+          "title": "Alcaraz's 17-match win streak ends with 4-6, 5-7 loss to Musetti at Six Kings Slam"
+        }
+      ],
+      "first_seen": "2026-12-29T08:51:06+00:00"
+    },
+    {
+      "key": "616339665c",
+      "title": "‘F—ked up!’ Merab Dvalishvili blasts Shara Bullet for provoking Giga Chikadze at Hype Armenia press conference",
+      "summary": "‘F—ked up!’ Merab Dvalishvili blasts Shara Bullet for provoking Giga Chikadze at Hype Armenia press conference Yahoo Sports",
+      "lang": "en",
+      "sport": "combat",
+      "outlets": 11,
+      "growth": 0,
+      "heat": 26.29,
+      "published": "2026-12-29T01:00:00+00:00",
+      "latest": "2026-12-29T08:00:00+00:00",
+      "refs": [
+        {
+          "source": "Yahoo Sports",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQR1RJR2FQWExpWmtyYlBFWDk5Y19heUpoSV83T201ZXVWcmU5b0twTGdEMnZnd3c3dEs2VHNHUDFIbGFWNWU4eFdsSFk0NU1hY3FsS3Zxd203c3hWczY3STE0bjFNUjJ1NVV1R0FJV1lKVVI4OGFFZ21feTBac0VweEZtbF85RjJoUEZr?oc=5",
+          "title": "‘F—ked up!’ Merab Dvalishvili blasts Shara Bullet for provoking Giga Chikadze at Hype Armenia press conference"
+        },
+        {
+          "source": "Yahoo Sports – MMA",
+          "link": "https://sports.yahoo.com/mma/articles/f-ked-merab-dvalishvili-blasts-010000774.html",
+          "title": "‘F—ked up!’ Merab Dvalishvili blasts Shara Bullet for provoking Giga Chikadze at Hype Armenia press conference"
+        },
+        {
+          "source": "MMA Fighting",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYksxSDRFNmRxWTVURWtSVVJmMktUUGUtQXRuLXJPVldkenhPMm9kNU5mUjh6OWxVaWI1REtmYy1pWGxKSnFBajIxVjdpUHJIaGxUdVhZSGNlTTlfcTFoZ2l6YjJLamNZNEpUemNydFVyMW5VOXBfVGJrV3lka2RITXpQMTRKMUZKZ3ZjYWdwM2FfWldVQWJIU3cxbnpaQy1oempwZW5HeVZLb2VGcHc?oc=5",
+          "title": "Shara Bullet rocks Giga Chikadze at Hype press conference; brawl erupts"
+        },
+        {
+          "source": "MMA Fighting – latest",
+          "link": "https://www.mmafighting.com/ufc/528462/shara-bullet-rocks-giga-chikadze-at-hype-press-conference-brawl-erupts",
+          "title": "Shara Bullet rocks Giga Chikadze at Hype press conference; brawl erupts"
+        },
+        {
+          "source": "NDTV Sports",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMzhfeW9XV0hKaF9jQTZRUWFSLU5kdUdYSHNwZWdTRThHUHJRX2RlaVNRS2ktamd0WXo2YTJabXJxOU1tRi1MZEdfTHpTeWtWejhMVnNSbnVSbThFWXJnTjUzQS1TX2NyOFV5ZndnRTEyMTdPQ3BvbFBHRnV5QzhtMmRSVjBJSEtCTlNjLXQtUEFXUS1KV1VQMllNR0JIbTQ5WlpQcThRc1BQekw5UTM5RUpEUXdyVW1yQ0xTVnNfeVhXbGFB?oc=5",
+          "title": "8 UFC Records That Were Broken In 2026, Feat. Islam Makhachev, Merab Dvalishvili And More!"
+        },
+        {
+          "source": "Sherdog",
+          "link": "https://www.sherdog.com/news/news/Video-Sharabutdin-Magomedov-Giga-Chikadze-clash-at-Hype-FC-press-conference-204137",
+          "title": "Video: Sharabutdin Magomedov, Giga Chikadze clash at Hype FC press conference"
+        },
+        {
+          "source": "MMA Junkie",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZWl6UWR3XzNFQjNkcW5abUNyc3F0VEdXblZMdlVNWkNYbjUyVkRubmQ5eGdUTDdWb184TzE5UnRZUEtqRGVnQXRiS0lSOTI3QzM0WEcxZ1dJOVdJdWVyd21ETncxNEpxZy03NlpQNGhTemp4RTdkWFFCV2dCSTlrYWUzeDVaclMtSVlVSk0xV1FWQktxbF8yYk9NSW1zY2NzYWZmNXJnMnB0VEljN2JLMngxbG1yV1gtRXJnTjM1LXFIb2Rnc0pDMFV3UTNrLVllLW9EMGFHNTg0VVo1UnRaN0d3?oc=5",
+          "title": "Video: Shara Magomedov clocks Giga Chikadze in massive brawl at press conference"
+        },
+        {
+          "source": "MMANews.com",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOR3NkbmczOVVxeFN6R29UX1Z6OXdtbHpuMWRGUjhjLXFDMjJWeGxZRFM5c2VCV0plVW93Q2JObE1EWVFFRktpcDFmUlFTOG9nSF9vZGxNdVNjeUZOZW9NZU9rRFF2SEV5al9RcG5VZzd3Tm41MkRzcFg1RUF3UTdublNkMnF2YXM?oc=5",
+          "title": "UFC's Shara Magomedov Drops Giga Chikadze In Press Conference Brawl Over Zabit Loss"
+        }
+      ],
+      "first_seen": "2026-12-29T08:51:06+00:00"
+    },
+    {
+      "key": "8eb12a6a8e",
+      "title": "2026年中国台球俱乐部职业联赛总决赛成都收官 上海久狮加冕总冠军",
+      "summary": "2026年中国台球俱乐部职业联赛总决赛成都收官 上海久狮加冕总冠军 中青在线 荣耀定格 见证年度高光 2026年中国台球俱乐部职业联赛颁奖典礼举行 中国日报网 上海队问鼎首届中国台球俱乐部职业联赛 新华网 12月26日：CBL总决赛周跃龙出战，连赢四局，范争一逆转，吕昊天遭翻盘，悬念拉满 搜狐网 2026中国台球俱乐部职业联赛总决赛开赛 新浪财经",
+      "lang": "zh",
+      "sport": null,
+      "outlets": 9,
+      "growth": 0,
+      "heat": 19.75,
+      "published": "2026-12-29T01:37:00+00:00",
+      "latest": "2026-12-29T01:37:00+00:00",
+      "refs": [
+        {
+          "source": "中青在线",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9hSkh5dUIxYkF6YVJ5TU15MzhtVDlmQVRjQjJiU01NTjItaHNNOVZVbVJGMlB5dzVwNENHMTd6V01PNzNyZWktcFliT3NSaE0tVDZMS2tiUW9Nc29WZ3d5Q2RUQW56V01QR1g1Y2pIQWt3VmE1cnEzXw?oc=5",
+          "title": "2026年中国台球俱乐部职业联赛总决赛成都收官 上海久狮加冕总冠军"
+        },
+        {
+          "source": "中国新闻网 体育",
+          "link": "https://www.chinanews.com.cn/ty/2026/12-28/10755844.shtml",
+          "title": "2026年中国台球俱乐部职业联赛总决赛成都收官 上海久狮加冕总冠军"
+        },
+        {
+          "source": "新浪网",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE53R2dnS0VBSHNJcU5EbFpRend1WHFIVDR2RXh2Ym52a1dpcjhsWXFYZDBUYUhOYU9oUlFxeldqT0ljRWtfOG5uUGs2bVdIdVZmLUZRSWRqSC1hUjI2R0dwTXBpR28waVNsTkJfMWExUm5XMTg?oc=5",
+          "title": "2026赛季中国乒乓球俱乐部超级联赛总决赛丨男团决赛"
+        },
+        {
+          "source": "紫牛新闻",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1PcXVPaDk2dVJnSVV2NXdmVWFCYjhtMXZxdGNJSXExdWpWUzZqR01NLU5zbnFyT0hKckI1SkFTMGpQSW1VeGI3cTZBR0VELWxEQV96ZzR3bzVzNnJFckdBMWtZVXRheDBI?oc=5",
+          "title": "2026城市网球菁英联赛总决赛暨嘉年华南京收官"
+        },
+        {
+          "source": "凤凰网江西",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1fZDQzcXRxQ29OU1lmRUhZSkhQUm8wNGZQbHVSV3BGVmJ4QzZCeFI4alozN0Y2QTJuZnJpNzJyek5fSnJnZjktZDB3?oc=5",
+          "title": "常规赛位列积分榜第二名 瑞昌晋级羽超联赛总决赛"
+        },
+        {
+          "source": "京报网",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZkpja3BNM1BvMkd6T3RkNm1WSk9oYmdDMTU2V0Zwa182Q3dfV0xvOG9mWi1CWlZqVURQRFJFWWZXcUlWd3dSTEhfZktQc0hPMHdhTjNUNi12LV9UOTJBXzZWRkZ3dFNXbG9DQTJEd3M0VmY0c19ZVng3TFJ0aFRPRTJ6RFVPZi1Hci1CcW5DS2RSR0U?oc=5",
+          "title": "2026北京网球大师赛总决赛暨中国网球巡回赛CTA200举行"
+        },
+        {
+          "source": "手机网易网",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8yeXhsbDduWEkwVVpfbUQ4dFlDUTEwM25CbmVjcGVCRy05ajhwLU9IRkJ5NWJyakFuNTBnUnBKZkx3b0lmWUtjaENIUTUzcHYyY3R5enVWczhGRWNQN3hzSWh3?oc=5",
+          "title": "以岩会友 攀无止境——2026年全国岩馆联赛总决赛于北京怀柔圆满落幕"
+        },
+        {
+          "source": "中国科技网",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5UYlAxNFpPM1FpTDBRTy1rWGtsM0dsbVhjaFplUWhjczNCX1dOOFdONDJDV29XdGJwcEQwTGhrVmEwTE5UVnN5VE5IRlFINmMtR3plUjRrU1ZBR1ZnMGo4RGFLaHpFR25odUJHSlBEMlY?oc=5",
+          "title": "电竞架起协同桥！京津冀高校联赛总决赛在首都体育学院举办"
+        }
+      ],
+      "first_seen": "2026-12-29T08:51:06+00:00"
+    }
+  ],
+  "known": {
     "4345f2f97e": {
       "key": "4345f2f97e",
       "title": "Conor McGregor reacts to being the most drug-tested UFC fighter in 2026",
@@ -3747,11 +3384,11 @@
       "summary": "27 декабря ушла из жизни заслуженный тренер СССР по фигурному катанию Татьяна Тарасова ВКонтакте",
       "lang": "ru",
       "sport": "olympic",
-      "outlets": 20,
-      "growth": 0,
-      "heat": 44.77,
+      "outlets": 16,
+      "growth": -4,
+      "heat": 36.53,
       "published": "2026-12-28T21:20:12+00:00",
-      "latest": "2026-12-29T05:37:32+00:00",
+      "latest": "2026-12-29T08:01:00+00:00",
       "refs": [
         {
           "source": "ВКонтакте",
@@ -4023,9 +3660,9 @@
       "summary": "Шара Буллет помирился с Чикадзе и его отцом в присутствии Царукяна Советский спорт",
       "lang": "ru",
       "sport": "combat",
-      "outlets": 7,
-      "growth": 0,
-      "heat": 17.6,
+      "outlets": 5,
+      "growth": -2,
+      "heat": 12.98,
       "kun_khmer": false,
       "needs_source": false,
       "published": "2026-12-29T05:14:00+00:00",
@@ -4041,11 +3678,6 @@
           "title": "Шара Буллет помирился с Чикадзе после драки, Мераб его осудил"
         },
         {
-          "source": "Sport24.ru",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVUk3WmZpMHNBUnBCZ29yUDFReGI2ZzlnNUp3bHJDWF9DVGRpLW0tSmdCQmhmRTJoOHE1ZjhIOUR2Nk1zUDQ3dnNXNG9KQTFISTRYdDY3LUNlTUtRZF9XaTJqQ19LaG9yMmRCc1k3RnhZOGNWUmtxbW1aLVAtVjJxSnMzWThIX1Nfc2dJMFVsekZacmVoTTJ5N1lHTFlKclJmakdTNlNjcGFnVG90a2R2SE5vcDnSAboBQVVfeXFMUEd3Tm5VcW5MTWdzNXNkLTg0cWlRYUgyOGFxd2sxckdxT3VJanU1RU96STdxY19vUmE4N1N4ZXRMTmFvSE1RS2ZOczVQUldQc2FVdXM5YVhZT1N5QndDcmQ1R1paenNvZEx4OGpZZ0JhVGlhLXZBNnozMkJBMjFwWkNZd0RlWWMxTTVFRDJRSlVTM08xQXZtMURxaVNENVkzcG96X3dOSzFzUEo2WkJKVkNwdTRYcTVCSG9R?oc=5",
-          "title": "Шара Буллет помирился с Чикадзе и его отцом за драку на пресс-конференции"
-        },
-        {
           "source": "Спорт-Экспресс",
           "link": "https://www.sport-express.ru/martial/mma/ufc/news/shara-bullet-pomirilsya-s-gigoy-chikadze-i-izvinilsya-pered-ego-otcom-2490841/",
           "title": "Шара Буллет помирился с Чикадзе и извинился перед его отцом"
@@ -4059,11 +3691,6 @@
           "source": "Спорт Mail",
           "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE54X0plOVpPSm51ZWtDNnBaVlpkMnF0Z2tKaTNpX2VtaDFJbU1WTmtVR0hPd2tZaThXeFVsYXAzQWFMdVVmWlFSTVJlZ2JFZDBZ?oc=5",
           "title": "Хамзат Чимаев составил рейтинг бойцов ММА. Шара Буллет оказался ниже всех"
-        },
-        {
-          "source": "Championat",
-          "link": "https://www.championat.com/boxing/news-6758450-arman-carukyan-pomiril-sharu-bulleta-i-gigu-chikadze-rossiyanin-izvinilsya-pered-otcom-gruzina.html",
-          "title": "Арман Царукян помирил Шару Буллета и Гигу Чикадзе. Россиянин извинился перед отцом грузина"
         }
       ],
       "first_seen": "2026-12-29T05:43:21+00:00"
@@ -4180,6 +3807,355 @@
         }
       ],
       "first_seen": "2026-12-29T05:43:21+00:00"
+    },
+    "9bba2b8ca3": {
+      "key": "9bba2b8ca3",
+      "title": "UFC Vegas 126 Lands Fiziev vs. Ribovics as Main Event",
+      "summary": "UFC Vegas 126 Lands Fiziev vs. Ribovics as Main Event MMA Sucka",
+      "lang": "en",
+      "sport": "combat",
+      "outlets": 12,
+      "growth": 0,
+      "heat": 29.39,
+      "kun_khmer": false,
+      "needs_source": false,
+      "published": "2026-12-29T08:15:43+00:00",
+      "refs": [
+        {
+          "source": "MMA Sucka",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBuMWlsNm9MS3RMTGpEbXlaRllYcjlPQldxZFZ0bnFvMkdnaWEwUXN1WEs2N2dvb29iak9UaVdyTUxFd1FiZl8wSEtlSjlxYWNZZjhocXctcDR5NHhKcnZwbFEyLVpfY09LNGhyMUdORGpyMm03M0tCUVpqNDI?oc=5",
+          "title": "UFC Vegas 126 Lands Fiziev vs. Ribovics as Main Event"
+        },
+        {
+          "source": "EssentiallySports",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTXJ5bFprN0dkNERxdTVGQ3pjVXdycDNuT2N2M2FOOHJlWUhwN2VFNGlNMkRrVlcxT21ZSnU3TzV4N2EzSVRQY0ZIWHJoRGtSdlZxOFZVa3c5ZExnMGZNLURVbUJHcXFZeEJ3UmpKdjUwM2E5QUVBMW03V3Y4Mmo5bDc5R25XUV9ILV8wWURRTWlURVpPMk5pSDFkclFPWGJHODMyNDE3SDBYMGF1Uk9BR29mOG44ekN3ODFST3ZpUQ?oc=5",
+          "title": "UFC Vegas 126 Main Event Confirmed as Rafael Fiziev Faces Unranked Opponent"
+        },
+        {
+          "source": "Cageside Press",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVmZjSmxXeGN3WnBKWnhHQ3FYMTQzQVRxc1A4N3BITmNENFBXQnRhYzZzMkJIMG43YXpDWEc2Nm1sMzNpUkNMa3lXSDY0VElDajBzQ3Y3OVZfMWExX2E2S2E2ZF9McVdyTnZjTl9iMDAyR2ZyaDEzaXpWcm1UVGlVQTJ3VFVMQ2haSjllUk1KODlGdkFyNktr?oc=5",
+          "title": "UFC Vegas 126 Gets Rafael Fiziev vs. Esteban Ribovics As Headliner"
+        },
+        {
+          "source": "Yahoo Sports – MMA",
+          "link": "https://sports.yahoo.com/mma/articles/ufc-vegas-126-gets-banger-031446817.html",
+          "title": "UFC Vegas 126 Gets Banger Main Event"
+        },
+        {
+          "source": "Sherdog",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWUxVMzE4aXlxcXA3RHBFcEw3QkxMdWpDbFRMcjkzSmZtNDJiZlROQnFDdjNwSERicHNDTDZha19wTHRncl9wU19ycHU1WC1HRzZ3a1ZSQ1F1em5MUzdRRGRNUDBMUi1Jd1FsUk42dUxKeUxneWIxNUlLcXAzeklQRGxwNEh5TlpWblc1TC1lNmhGSEVhZ0p5VkdiMDRFWThvSkZGN0xGUGRLWGpFV0Fj0gG0AUFVX3lxTFBrc1YxTXItMHIwRFJQdGtSMF85c2kzR2lHNEt3b3pNaDNBMW9fdGZXRmJhZy0yQm03anBWM09pQ29BdW9wcEZobVUxOEFnUUJITGZKeURqMGI3VkRZdjltRTR6azZyMlZOWjVuYkg5eEtxZGdkcG5OMHR1cUtCdEczS0pEd1RhaE5Hb3MyazYxbTlKT3NhUER2US0zNG5OQTM0cWVvcGxsUUJkejlpNlNoRzNBTQ?oc=5",
+          "title": "Rafael Fiziev vs. Esteban Ribovics to headline UFC Vegas 126 on Feb. 27"
+        },
+        {
+          "source": "MMANews.com",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZFZZSmdxOXdrNkVSSWs1Yk93NzlvQ0xiNjlvam9VdVZscWJhNy0zMlpnOXprWFl0VkJnb0Y5TllWZUI1ejdCYVp5OHg2UUc4WnJRT2g0YWFkdDRXMk02Y3J1YWd3V1NPclg4cEw0YTlQbDhtdUktZW5tVlpMZzVKd3RYZnFORGJabERjTzRybG8?oc=5",
+          "title": "Rafael Fiziev vs. Esteban Ribovics Official For UFC Vegas 126 After War Room Leak"
+        },
+        {
+          "source": "Heavy.com",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPanh1ZWE5LWNIMlUya2RhQm5LMG1Iay1tLXA5T25jV29PRU9NT0R0dmV5LUhoMGhvZlhqRU5RV0w2X3ZkZzl6dzU1UjczRkZSSUo2eERhdkZpVXhRYzBfZlJCNDVHZjdid1lUeUx3?oc=5",
+          "title": "UFC Vegas 126 Gets Banger Main Event"
+        },
+        {
+          "source": "Yahoo Sports",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVWpad1NLMDhqdnIwczM2bmZJZ1MzLXp4MVptbmo1cXFxUk1ITEFadno4TDRfUmx5UlFPNllnS0Z6REJmTF9IRVJxeUw5endYUFVnZEY3VW83U2VOQk5kM2pHSmUxaVpZSFQyUmx2anhweG5sNlNWN3lRUWNJZ29kY0NfQ09EQmU0VVBkQQ?oc=5",
+          "title": "Bad Intentions: Rafael Fiziev vs. Esteban Ribovics headlines UFC Vegas 126 on Feb. 27"
+        }
+      ],
+      "first_seen": "2026-12-29T08:51:06+00:00"
+    },
+    "5454135264": {
+      "key": "5454135264",
+      "title": "Carlos Alcaraz reveals injury scare before Australian Open after Six Kings Slam loss",
+      "summary": "The Spaniard went down in straight sets to Lorenzo Musetti, who will meet Novak Djokovic in the exhibition’s final, but a lingering knee problem has sparked concern just weeks out from the first grand slam of the year",
+      "lang": "en",
+      "sport": "tennis",
+      "outlets": 13,
+      "growth": 0,
+      "heat": 29.96,
+      "published": "2026-12-29T07:57:19+00:00",
+      "latest": "2026-12-29T07:57:19+00:00",
+      "refs": [
+        {
+          "source": "The Independent – Sport",
+          "link": "https://www.independent.co.uk/sport/tennis/carlos-alcaraz-injury-australian-open-six-kings-slam-b3109410.html",
+          "title": "Carlos Alcaraz reveals injury scare before Australian Open after Six Kings Slam loss"
+        },
+        {
+          "source": "Yahoo Sports – Tennis",
+          "link": "https://sports.yahoo.com/tennis/articles/extraordinary-scene-locker-room-novak-210000257.html",
+          "title": "The ‘extraordinary scene’ in the locker room after Novak Djokovic beat Rafael Nadal in the 2012 Australian Open final"
+        },
+        {
+          "source": "Tennishead",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOV29qZDJLbGNtSzNrTXphTGtKUVgwSWZTVWhBaEpQWnFDUVNHQV9GVTlkeFdydDlISEd5T3dqUHpqbTk0TGpHbi1XOERrc2loU2ZzR1JCUi13b2I2eml0bFU3RllsS3FRaXd5T2JkOWlvWGRBLWhEZW5tWFVpdDdRTnA1bnhaT25xYXBjU0E1emJKeEl6Z3BrVEhhZ3NxMkFETlVySlF2RnVKYzVZdENB?oc=5",
+          "title": "He is the ATP player who beat Bjorn Borg in his only appearance at the Australian Open"
+        },
+        {
+          "source": "Tennis365",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSDJ2cTRlZldwTGlYUDhSZDRWUzNLNnhZczRfNXkxYVZGYTU1SEttWHh0X1NNN3BSZWF5by1OMjljb05VREFQbXlPVkFpc1AzanpBYnFkeVBvUGY2MjBEQmhGZ0xIaTljdEhEbnJ4alBSNWxBZ3VwOWlqQVU3T2UyXy1HQ1R4cXJUb1FsYV9kaXZJNFdJTHdsV2UxU3Y3eXZyTFl4Z1daMnM?oc=5",
+          "title": "‘Something a little bit crazy’ - Grand Slam champion makes bold Carlos Alcaraz claim after injury comeback"
+        },
+        {
+          "source": "Flashscore.com",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNa3lhNXA0dEhOT0d6LVRXdHY4NTBHaWZINVpYb1ZzalVmdS1ySTRYeHZkZ3lEYnJkRVgxTS1fNk9oNkMzNHVMXzk1Y1BqZ2tUQWxWVzJtbzZvcXRtaXRGV2ItX3VONFl0dW9pTExuakprU3VoS3BOMkw0Ti1WdGRKcGtrTmFFeHd6N3B3bmZ4X00yMGp6OE5Pajl2N3AwUG1jSWV1dElVTTFaY2hna3gwY2VpMVlYXzFzRl80SnNWWjVmUU5ZUDF5eno5cTBBUQ?oc=5",
+          "title": "Australian Open 2027: 32 qualifiers and five withdrawals to know"
+        },
+        {
+          "source": "Malay Mail – Sports",
+          "link": "https://www.malaymail.com/news/sports/2026/12/29/djokovic-closes-in-on-staggering-rm25m-payday-after-toppling-world-no-1-zverev-at-six-kings-slam/248854",
+          "title": "Djokovic closes in on staggering RM25m payday after toppling world No. 1 Zverev at Six Kings Slam"
+        },
+        {
+          "source": "Tennis Majors",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQOE9MejFUUTNwSElVYkJtMFhFd21wbHZzNGU3NmUtR1FwS0lxOHVnWE9YT2hSZjBaUEJaV2FvMS03Ny1Ib0xST3JzQzdENzVxSUtDQ2lCdERBT3ptcjVMVTU0LWNoSC15c2t2SE4waVBZcmRKWVBBaWhFZWdyb0lHYXk5OVN5eVBra0JIbUVuWjBaamVtN3FCSlFHUUQySG03U0NEdEJoZmxiS2M4R1pjXzlFUWdsY1RNWkVLNUNmVUwwNUFJYTlNa0dhNkFpNURydkNIbFJnVm9WUS1yUnpHNDhhVHdaNEQ1eXc?oc=5",
+          "title": "Zverev falls to Djokovic again: the Serbian beats the world No. 1 and meets Musetti in the Six Kings Slam final"
+        },
+        {
+          "source": "懂球帝",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5wM2R3VG1fTTBvaGdnZjNpMk9DcDRDUjBIc2FLNFk5RFhNY3lJZGNwcFpNVjAzQTRrWERnSEtLS0RnV0ZESms1WU9RZmdjeFk?oc=5",
+          "title": "Alcaraz's 17-match win streak ends with 4-6, 5-7 loss to Musetti at Six Kings Slam"
+        }
+      ],
+      "first_seen": "2026-12-29T08:51:06+00:00"
+    },
+    "616339665c": {
+      "key": "616339665c",
+      "title": "‘F—ked up!’ Merab Dvalishvili blasts Shara Bullet for provoking Giga Chikadze at Hype Armenia press conference",
+      "summary": "‘F—ked up!’ Merab Dvalishvili blasts Shara Bullet for provoking Giga Chikadze at Hype Armenia press conference Yahoo Sports",
+      "lang": "en",
+      "sport": "combat",
+      "outlets": 11,
+      "growth": 0,
+      "heat": 26.29,
+      "published": "2026-12-29T01:00:00+00:00",
+      "latest": "2026-12-29T08:00:00+00:00",
+      "refs": [
+        {
+          "source": "Yahoo Sports",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQR1RJR2FQWExpWmtyYlBFWDk5Y19heUpoSV83T201ZXVWcmU5b0twTGdEMnZnd3c3dEs2VHNHUDFIbGFWNWU4eFdsSFk0NU1hY3FsS3Zxd203c3hWczY3STE0bjFNUjJ1NVV1R0FJV1lKVVI4OGFFZ21feTBac0VweEZtbF85RjJoUEZr?oc=5",
+          "title": "‘F—ked up!’ Merab Dvalishvili blasts Shara Bullet for provoking Giga Chikadze at Hype Armenia press conference"
+        },
+        {
+          "source": "Yahoo Sports – MMA",
+          "link": "https://sports.yahoo.com/mma/articles/f-ked-merab-dvalishvili-blasts-010000774.html",
+          "title": "‘F—ked up!’ Merab Dvalishvili blasts Shara Bullet for provoking Giga Chikadze at Hype Armenia press conference"
+        },
+        {
+          "source": "MMA Fighting",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYksxSDRFNmRxWTVURWtSVVJmMktUUGUtQXRuLXJPVldkenhPMm9kNU5mUjh6OWxVaWI1REtmYy1pWGxKSnFBajIxVjdpUHJIaGxUdVhZSGNlTTlfcTFoZ2l6YjJLamNZNEpUemNydFVyMW5VOXBfVGJrV3lka2RITXpQMTRKMUZKZ3ZjYWdwM2FfWldVQWJIU3cxbnpaQy1oempwZW5HeVZLb2VGcHc?oc=5",
+          "title": "Shara Bullet rocks Giga Chikadze at Hype press conference; brawl erupts"
+        },
+        {
+          "source": "MMA Fighting – latest",
+          "link": "https://www.mmafighting.com/ufc/528462/shara-bullet-rocks-giga-chikadze-at-hype-press-conference-brawl-erupts",
+          "title": "Shara Bullet rocks Giga Chikadze at Hype press conference; brawl erupts"
+        },
+        {
+          "source": "NDTV Sports",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMzhfeW9XV0hKaF9jQTZRUWFSLU5kdUdYSHNwZWdTRThHUHJRX2RlaVNRS2ktamd0WXo2YTJabXJxOU1tRi1MZEdfTHpTeWtWejhMVnNSbnVSbThFWXJnTjUzQS1TX2NyOFV5ZndnRTEyMTdPQ3BvbFBHRnV5QzhtMmRSVjBJSEtCTlNjLXQtUEFXUS1KV1VQMllNR0JIbTQ5WlpQcThRc1BQekw5UTM5RUpEUXdyVW1yQ0xTVnNfeVhXbGFB?oc=5",
+          "title": "8 UFC Records That Were Broken In 2026, Feat. Islam Makhachev, Merab Dvalishvili And More!"
+        },
+        {
+          "source": "Sherdog",
+          "link": "https://www.sherdog.com/news/news/Video-Sharabutdin-Magomedov-Giga-Chikadze-clash-at-Hype-FC-press-conference-204137",
+          "title": "Video: Sharabutdin Magomedov, Giga Chikadze clash at Hype FC press conference"
+        },
+        {
+          "source": "MMA Junkie",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZWl6UWR3XzNFQjNkcW5abUNyc3F0VEdXblZMdlVNWkNYbjUyVkRubmQ5eGdUTDdWb184TzE5UnRZUEtqRGVnQXRiS0lSOTI3QzM0WEcxZ1dJOVdJdWVyd21ETncxNEpxZy03NlpQNGhTemp4RTdkWFFCV2dCSTlrYWUzeDVaclMtSVlVSk0xV1FWQktxbF8yYk9NSW1zY2NzYWZmNXJnMnB0VEljN2JLMngxbG1yV1gtRXJnTjM1LXFIb2Rnc0pDMFV3UTNrLVllLW9EMGFHNTg0VVo1UnRaN0d3?oc=5",
+          "title": "Video: Shara Magomedov clocks Giga Chikadze in massive brawl at press conference"
+        },
+        {
+          "source": "MMANews.com",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOR3NkbmczOVVxeFN6R29UX1Z6OXdtbHpuMWRGUjhjLXFDMjJWeGxZRFM5c2VCV0plVW93Q2JObE1EWVFFRktpcDFmUlFTOG9nSF9vZGxNdVNjeUZOZW9NZU9rRFF2SEV5al9RcG5VZzd3Tm41MkRzcFg1RUF3UTdublNkMnF2YXM?oc=5",
+          "title": "UFC's Shara Magomedov Drops Giga Chikadze In Press Conference Brawl Over Zabit Loss"
+        }
+      ],
+      "first_seen": "2026-12-29T08:51:06+00:00"
+    },
+    "8eb12a6a8e": {
+      "key": "8eb12a6a8e",
+      "title": "2026年中国台球俱乐部职业联赛总决赛成都收官 上海久狮加冕总冠军",
+      "summary": "2026年中国台球俱乐部职业联赛总决赛成都收官 上海久狮加冕总冠军 中青在线 荣耀定格 见证年度高光 2026年中国台球俱乐部职业联赛颁奖典礼举行 中国日报网 上海队问鼎首届中国台球俱乐部职业联赛 新华网 12月26日：CBL总决赛周跃龙出战，连赢四局，范争一逆转，吕昊天遭翻盘，悬念拉满 搜狐网 2026中国台球俱乐部职业联赛总决赛开赛 新浪财经",
+      "lang": "zh",
+      "sport": null,
+      "outlets": 9,
+      "growth": 0,
+      "heat": 19.75,
+      "published": "2026-12-29T01:37:00+00:00",
+      "latest": "2026-12-29T01:37:00+00:00",
+      "refs": [
+        {
+          "source": "中青在线",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9hSkh5dUIxYkF6YVJ5TU15MzhtVDlmQVRjQjJiU01NTjItaHNNOVZVbVJGMlB5dzVwNENHMTd6V01PNzNyZWktcFliT3NSaE0tVDZMS2tiUW9Nc29WZ3d5Q2RUQW56V01QR1g1Y2pIQWt3VmE1cnEzXw?oc=5",
+          "title": "2026年中国台球俱乐部职业联赛总决赛成都收官 上海久狮加冕总冠军"
+        },
+        {
+          "source": "中国新闻网 体育",
+          "link": "https://www.chinanews.com.cn/ty/2026/12-28/10755844.shtml",
+          "title": "2026年中国台球俱乐部职业联赛总决赛成都收官 上海久狮加冕总冠军"
+        },
+        {
+          "source": "新浪网",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE53R2dnS0VBSHNJcU5EbFpRend1WHFIVDR2RXh2Ym52a1dpcjhsWXFYZDBUYUhOYU9oUlFxeldqT0ljRWtfOG5uUGs2bVdIdVZmLUZRSWRqSC1hUjI2R0dwTXBpR28waVNsTkJfMWExUm5XMTg?oc=5",
+          "title": "2026赛季中国乒乓球俱乐部超级联赛总决赛丨男团决赛"
+        },
+        {
+          "source": "紫牛新闻",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1PcXVPaDk2dVJnSVV2NXdmVWFCYjhtMXZxdGNJSXExdWpWUzZqR01NLU5zbnFyT0hKckI1SkFTMGpQSW1VeGI3cTZBR0VELWxEQV96ZzR3bzVzNnJFckdBMWtZVXRheDBI?oc=5",
+          "title": "2026城市网球菁英联赛总决赛暨嘉年华南京收官"
+        },
+        {
+          "source": "凤凰网江西",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1fZDQzcXRxQ29OU1lmRUhZSkhQUm8wNGZQbHVSV3BGVmJ4QzZCeFI4alozN0Y2QTJuZnJpNzJyek5fSnJnZjktZDB3?oc=5",
+          "title": "常规赛位列积分榜第二名 瑞昌晋级羽超联赛总决赛"
+        },
+        {
+          "source": "京报网",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZkpja3BNM1BvMkd6T3RkNm1WSk9oYmdDMTU2V0Zwa182Q3dfV0xvOG9mWi1CWlZqVURQRFJFWWZXcUlWd3dSTEhfZktQc0hPMHdhTjNUNi12LV9UOTJBXzZWRkZ3dFNXbG9DQTJEd3M0VmY0c19ZVng3TFJ0aFRPRTJ6RFVPZi1Hci1CcW5DS2RSR0U?oc=5",
+          "title": "2026北京网球大师赛总决赛暨中国网球巡回赛CTA200举行"
+        },
+        {
+          "source": "手机网易网",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8yeXhsbDduWEkwVVpfbUQ4dFlDUTEwM25CbmVjcGVCRy05ajhwLU9IRkJ5NWJyakFuNTBnUnBKZkx3b0lmWUtjaENIUTUzcHYyY3R5enVWczhGRWNQN3hzSWh3?oc=5",
+          "title": "以岩会友 攀无止境——2026年全国岩馆联赛总决赛于北京怀柔圆满落幕"
+        },
+        {
+          "source": "中国科技网",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5UYlAxNFpPM1FpTDBRTy1rWGtsM0dsbVhjaFplUWhjczNCX1dOOFdONDJDV29XdGJwcEQwTGhrVmEwTE5UVnN5VE5IRlFINmMtR3plUjRrU1ZBR1ZnMGo4RGFLaHpFR25odUJHSlBEMlY?oc=5",
+          "title": "电竞架起协同桥！京津冀高校联赛总决赛在首都体育学院举办"
+        }
+      ],
+      "first_seen": "2026-12-29T08:51:06+00:00"
+    },
+    "fda9c806e1": {
+      "key": "fda9c806e1",
+      "title": "Официально анонсирован бой Физиева и Рибовича на UFC Fight Night 300",
+      "summary": "Официально анонсирован бой Физиева и Рибовича на UFC Fight Night 300 Meta MMA",
+      "lang": "ru",
+      "sport": "combat",
+      "outlets": 6,
+      "growth": 0,
+      "heat": 15.19,
+      "kun_khmer": false,
+      "needs_source": false,
+      "published": "2026-12-29T07:15:36+00:00",
+      "refs": [
+        {
+          "source": "Meta MMA",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPanVnbnRLdWJIWmktRmVscjJqNlVjWVpyRllRZmFLVldNU0s2LTBmUjZaRzJTTnBJS1gwVWdkalIzbEVNNlZaemdEaFlpYjR1cmMxSWltUVlQSERxOVFwbTVHNXEtOWNJVkg4c05USVRvUlhmOEg2UFV3c2NFWnpuTFNncE8wYWNMZ05ZMXR1Mnc1M3c0MlV1VUNnX29rSFNiekhkN0pnaUo3bzRS?oc=5",
+          "title": "Официально анонсирован бой Физиева и Рибовича на UFC Fight Night 300"
+        },
+        {
+          "source": "Media.az",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBEeFpRYWRrTzZtdjM0eE91R2RieXJjenh3cnJKbkpHWDVZbDFwMWptcGtyU0xqbGhRTUg3VWJIUFBER2RrR2VMMmFKNWIxSHRUVE1yVkVPY0NpYU0yMlpWN3hxVjB5UnNqWm1sWERhT05IWWFB?oc=5",
+          "title": "UFC официально объявил бой Рафаэля Физиева"
+        },
+        {
+          "source": "Sport24.ru",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeFpBQnE4TS1MUmJrSHZVanlaRDRVbUwzb2JkMU1UNkFJNmo1RXRQTXJXQjFpRjRhR2hmMHpOV0VrUDVQTEVPUTB0elVxQkp2Y2liM09EbURZMGJuUThvclU1MHpFa0NXMlJKN21QMzVkZGI1TlNrLTMxTVJteDNzV09pT3BVRHdZMGtn0gGQAUFVX3lxTFBGQVpmM3VRQ0h0cTBtV3YxTkJzMF94cGFNSm5RNVFyVWFRME8yRWNyaExUWXdlb2RnZE92VXRtLUJyRFhRYW1UeldUVWNUdGNNS0ZCTmo0MzE1UW1xRXQza2R0dTJUWFp6T1V6TGJ6akNxcXU4UlFyX0pVSW5zVDBQRldGUTczeU1HanBqWmQ2SA?oc=5",
+          "title": "Бой Физиева и Рибовича возглавит UFC Vegas 126"
+        },
+        {
+          "source": "Allboxing",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE40X29lSmQtakJyeDdYQnEwZ05WSlJRdDlsbGVfZVhXT2NMNEk5T2V6Y1dHLW9CMkxYSkcxNzN1Zm1ROS1NTDNqRTg0NW03aTFISkM0RXlzUWNiQjV6d3pUZ0N3?oc=5",
+          "title": "Физиев — Рибович: UFC подтвердила главный бой турнира 27 февраля"
+        },
+        {
+          "source": "vRINGe.com",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbXRtQ29jQURlcVBCSlI1VTREalNmZ1FxY2hUUWZVeTVSeUNIc1VaYXJaZ1NfQmpaVFBEUVpkRGFmenZFM21ZUUYxVnZjZFI3d1lldUpndXlNMTltNnQtTzFBOEw2aGhWNU91cnNjVGoyb3A4Zi1XdGdzOFFtM0NRQWxmRE5JTmd2?oc=5",
+          "title": "Физиев — Рибович: UFC объявила главный бой 27 февраля"
+        },
+        {
+          "source": "FightTime",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMzdKT1RPaGgxUEZuVW9OZVlJVUVOMGpKc0dmZGRaSzF5MVlLWXBWWUNkZ0ZIMjRzRkhFYjBWekhNRmk2VGRvSWo4dzV2S252N0VKaF9zS3NYYm5qS0hTV09QUXdxcXB4RmNUc0RDdkg0TUE1MmtSZERWMW9JQkRkNGxLWjZKMlBiVDZva2k2Znl1YWlnZTFJOXhORDdTeUYyelQwMnlOeE5lUXAtdE5xSHNn?oc=5",
+          "title": "Рафаэль Физиев и Эстебан Рибович возглавят турнир UFC Fight Night 300"
+        }
+      ],
+      "first_seen": "2026-12-29T08:51:06+00:00"
+    },
+    "1d909663fb": {
+      "key": "1d909663fb",
+      "title": "8 UFC Records That Were Broken In 2026, Feat. Islam Makhachev, Merab Dvalishvili And More!",
+      "summary": "8 UFC Records That Were Broken In 2026, Feat. Islam Makhachev, Merab Dvalishvili And More! NDTV Sports",
+      "lang": "en",
+      "sport": "combat",
+      "outlets": 5,
+      "growth": 0,
+      "heat": 12.97,
+      "kun_khmer": false,
+      "needs_source": false,
+      "published": "2026-12-29T06:36:19+00:00",
+      "refs": [
+        {
+          "source": "NDTV Sports",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMzhfeW9XV0hKaF9jQTZRUWFSLU5kdUdYSHNwZWdTRThHUHJRX2RlaVNRS2ktamd0WXo2YTJabXJxOU1tRi1MZEdfTHpTeWtWejhMVnNSbnVSbThFWXJnTjUzQS1TX2NyOFV5ZndnRTEyMTdPQ3BvbFBHRnV5QzhtMmRSVjBJSEtCTlNjLXQtUEFXUS1KV1VQMllNR0JIbTQ5WlpQcThRc1BQekw5UTM5RUpEUXdyVW1yQ0xTVnNfeVhXbGFB?oc=5",
+          "title": "8 UFC Records That Were Broken In 2026, Feat. Islam Makhachev, Merab Dvalishvili And More!"
+        },
+        {
+          "source": "Sherdog",
+          "link": "https://www.sherdog.com/news/news/Paddy-Pimblett-ranks-Islam-Makhachev-above-Khabib-Nurmagomedov-204135",
+          "title": "Paddy Pimblett ranks Islam Makhachev above Khabib Nurmagomedov"
+        },
+        {
+          "source": "Yahoo Sports – MMA",
+          "link": "https://sports.yahoo.com/mma/articles/paddy-pimblett-ranks-islam-makhachev-201516187.html",
+          "title": "Paddy Pimblett ranks Islam Makhachev above Khabib Nurmagomedov"
+        },
+        {
+          "source": "Sports Illustrated",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcTFpQUV6RlZ5aS1zYTRDQVJjdmpJWGo5U1Y2X0RPazZpeEJTV0JZWHpIbEwxS3FpNFp3QW5kUUdZWEZJTkdYd091ZkRKdFI0Nk9pc1Z4V29fUHRZRVJEQ0JaSnVjWU9rN0ROZVp6dXpndnBzcW1hb1dfTC1kSFlScG9sRmQ2dVZ4NzdnZnF0dmg2OU5VNXZhdWhjdHB4WUt5YUE?oc=5",
+          "title": "UFC Legend Backs Islam Makhachev in Potential 2027 Title Fight"
+        },
+        {
+          "source": "MMANews.com",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbXdlSFViNlk2aGRyZU10b01iQURPc3Q3RUFCcFpsZEVZWWtoQkcyMEljbUxrSVgybUxWQXBVV0dFclJfSm8teEtjUTlHTFJwaFU3ZW92Q2RHNEVwZDlpQmxIU1BoM0R5eFFSS2NHUEhCV3k5X0V1TjdSaFlyWHFEUXFKTC1uV1c3WmNvSE1B?oc=5",
+          "title": "Former UFC Champion Merab Dvalishvili Blames Shara Magomedov For Giga Chikadze Brawl"
+        }
+      ],
+      "first_seen": "2026-12-29T08:51:06+00:00"
+    },
+    "47d7cb64a5": {
+      "key": "47d7cb64a5",
+      "title": "Джон Джонс оценил шансы на успех в тяжёлом дивизионе UFC",
+      "summary": "Джон Джонс оценил шансы на успех в тяжёлом дивизионе UFC Allboxing",
+      "lang": "ru",
+      "sport": "combat",
+      "outlets": 5,
+      "growth": 0,
+      "heat": 12.39,
+      "kun_khmer": false,
+      "needs_source": false,
+      "published": "2026-12-29T02:22:51+00:00",
+      "refs": [
+        {
+          "source": "Allboxing",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5JeENOMWFBZ1JaNmxUZFMwMzBTZUJ4S2N5OURkNEc5QTNvUHRoOXhXbVpDY2dXZTZiYnFpNFR5cVVLenBvQ1JSN245RVJpdzBkVXZ1VnJ1ZEl5ZTFmYXg3TkFoTVp6dVk?oc=5",
+          "title": "Джон Джонс оценил шансы на успех в тяжёлом дивизионе UFC"
+        },
+        {
+          "source": "https://www.championat.ru/",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSTNvUG40TTR1N1QtNl80YjJfMzhiZXNKenZtVDBDVTZQZ1V0bFo4R1NPdXR3TElRemxub1pQZVpzTDlNNDZRQjNOUTlzZ0pxbk95ZnBRZWd6b1NDejRtMEVLdHlsNHFHY0UtNVFRMHdGTGFuSmpaTENkUzBmbDdXLWRuUHh1VVFEY2JFRUFiSFJRZEdpSEdSaWJmVWh0eHhaN3ZId2Y1SXNnNDBaZ2pfQm5kVE9yeVNKV2t2TGQzOF9IckdUVGduQ1dyQURNLTQ?oc=5",
+          "title": "Джон Джонс увидел возможность добиться больших успехов в тяжёлом дивизионе UFC"
+        },
+        {
+          "source": "bloodandsweat.ru",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQkE1Zk40MHpGNmVRZWFFT18tR0VudnViUVNhbWEzdmtOOVowQ05abGhtcDFYbTJPcWpCQkZlMUthUWdqNlF4ODA4R0pPZ2FTUUo2UzdxS0hXbDVTMkNTQTQwd0VheDFoQXJpdWVtaVVWSzRYVmx0ODJUQl9qM1pIMFg0SVpqV1BNQmU2dw?oc=5",
+          "title": "Джон Джонс не планирует возвращаться в ММА"
+        },
+        {
+          "source": "Sport24.ru",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdk9PWWpqRkRpUzZnYW91eGlFVVhhc2NPbXBPUEttSUY5S2l4WUtiVHZpSXlrd3ZHcGNnVlNyanJtY1g5WEI1TzBtZmlLV3hoOFN5UDlNY0k2dmh1aXRnUWZwaVNucDN5TzREbW5kTGZ2NEdVdjBIWm81bWhZUngzQ3NRcmNET2JyYlBaRUZCdDh3NDF6VTh2bnZzRmlKZF9MblhkVklnZThHODNxOXBPYk5wLXU0cHV5VWfSAb8BQVVfeXFMTmNobVNydUpIdXp5Rkl5QUVfTDdLY1hjTnluajdHMS0wMEJpR3RNZE05ZUpXbkZhVElfMWtkUTBodmdIeF9VMUsxNVh1MnhoUTk1bTQxRHBKM1gzU0NPYzI5TlhYejhVQ0NjQ2ZHQjJsc3R4dmV6bVM2LVJjSnZYa24yMXVGenYzV2tPdm1YZVRaS2h3UHRXQmx4R2txYUw3TGhLdnBBd2xjcURWZ0pqSU1uZzVoTWJZRjJCNTZ0a2M?oc=5",
+          "title": "Джон Джонс объяснил свои намеки на возвращение в ММА: «Я мог бы быть на вершине»"
+        },
+        {
+          "source": "МИА «Казинформ»",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaWpLRmFEakdqa0h1NWU0b283ZW5ZNS1xTFo5eWNpU29oUURpZHR3NWZFaE1JN1A4QkJBNzFLOVpHNGtiNGEwMmRsLUpmTWY2OExhc09kV0NsZlZ3TVBpMnA2cWtzbHpvaUo1dEhmMWNxRFRFek1aR2ZDWWM2akN1S19ONVZiVWR3bk1qbDFYN29uM05GTV9HQlFiQ2VDcW1xUy1j0gGkAUFVX3lxTE83bDJ2c0ZPVEZibkNEZFgxb0wtM2VEN2ZsLTFPRXBBbHdFS1hCMldYVlp6TDc4RWp0VnJwX1NvU1hUaWpRUEVmU0hDM1hKVF9udGI5LVZaM0xPTWJrVExyNFQ1TmM1UGhsbEN5dHA3OEhWeDNBRWFCQk4xajdTYUdJeGkyRy1TTG1IM2xGeF9VcXgxUlNjeHVtYThUbVROUWZwM2J3?oc=5",
+          "title": "Джон Джонс рассказал, почему задумывается о возвращении в UFC"
+        }
+      ],
+      "first_seen": "2026-12-29T08:51:06+00:00"
     }
   },
   "sent": [
@@ -4463,47 +4439,27 @@
   "tg_offset": 360028013,
   "combat": [
     {
-      "key": "9cbc5f25a0",
-      "title": "UFC Vegas 126 Main Event Confirmed as Rafael Fiziev Faces Unranked Opponent",
-      "summary": "UFC Vegas 126 Main Event Confirmed as Rafael Fiziev Faces Unranked Opponent EssentiallySports",
+      "key": "9bba2b8ca3",
+      "title": "UFC Vegas 126 Lands Fiziev vs. Ribovics as Main Event",
+      "summary": "UFC Vegas 126 Lands Fiziev vs. Ribovics as Main Event MMA Sucka",
       "lang": "en",
       "sport": "combat",
       "outlets": 12,
       "growth": 0,
-      "heat": 28.23,
+      "heat": 29.39,
       "kun_khmer": false,
       "needs_source": false,
-      "published": "2026-12-29T05:33:00+00:00",
+      "published": "2026-12-29T08:15:43+00:00",
       "refs": [
-        {
-          "source": "EssentiallySports",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTXJ5bFprN0dkNERxdTVGQ3pjVXdycDNuT2N2M2FOOHJlWUhwN2VFNGlNMkRrVlcxT21ZSnU3TzV4N2EzSVRQY0ZIWHJoRGtSdlZxOFZVa3c5ZExnMGZNLURVbUJHcXFZeEJ3UmpKdjUwM2E5QUVBMW03V3Y4Mmo5bDc5R25XUV9ILV8wWURRTWlURVpPMk5pSDFkclFPWGJHODMyNDE3SDBYMGF1Uk9BR29mOG44ekN3ODFST3ZpUQ?oc=5",
-          "title": "UFC Vegas 126 Main Event Confirmed as Rafael Fiziev Faces Unranked Opponent"
-        },
         {
           "source": "MMA Sucka",
           "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBuMWlsNm9MS3RMTGpEbXlaRllYcjlPQldxZFZ0bnFvMkdnaWEwUXN1WEs2N2dvb29iak9UaVdyTUxFd1FiZl8wSEtlSjlxYWNZZjhocXctcDR5NHhKcnZwbFEyLVpfY09LNGhyMUdORGpyMm03M0tCUVpqNDI?oc=5",
           "title": "UFC Vegas 126 Lands Fiziev vs. Ribovics as Main Event"
         },
         {
-          "source": "Yahoo Sports – MMA",
-          "link": "https://sports.yahoo.com/mma/articles/ufc-vegas-126-gets-banger-031446817.html",
-          "title": "UFC Vegas 126 Gets Banger Main Event"
-        },
-        {
-          "source": "Yahoo Sports",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeGhBUUdyWWRDeE1Ya1FNX25ROWVoaFR4dktTeWhNZkw5SVFyRmRRY2FlVS1kdUVEZGUzR1JFeUZacGJNNEdxQVUxX1pQN2JVdEJKMFlGbmlpN29pV1BPLXFxRXdwc085bUYtVGR0a1dYX2VpcU15MGVrZHJkb29CNXo4ZzU?oc=5",
-          "title": "UFC Vegas 126 Gets Banger Main Event"
-        },
-        {
-          "source": "MMA Fighting",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdmFqVEdkbGltM004RHhVMGc3V0pWbDhRRVo4eHljV0NJVjk3U2o4dGVsamd4alJoY092Tk9oMlQyVk1jN3hxR1hvem9FTTFyMG1SS016bzFJNDlYQ2llX29Mdk1ESXBmc2tkWEw1OGVVRE1VWWppUElKUHhTWGUtOVJmZ2V1a3JVcWlGR0ZXNHFQVlBzRTRFeHhtUGsybWlqUTZPWEdzYjE?oc=5",
-          "title": "Rafael Fiziev vs. Esteban Ribovics set for UFC Vegas 126 main event"
-        },
-        {
-          "source": "MMA Fighting – latest",
-          "link": "https://www.mmafighting.com/ufc/528481/rafael-fiziev-vs-esteban-ribovics-set-for-ufc-vegas-126-main-event",
-          "title": "Rafael Fiziev vs. Esteban Ribovics set for UFC Vegas 126 main event"
+          "source": "EssentiallySports",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTXJ5bFprN0dkNERxdTVGQ3pjVXdycDNuT2N2M2FOOHJlWUhwN2VFNGlNMkRrVlcxT21ZSnU3TzV4N2EzSVRQY0ZIWHJoRGtSdlZxOFZVa3c5ZExnMGZNLURVbUJHcXFZeEJ3UmpKdjUwM2E5QUVBMW03V3Y4Mmo5bDc5R25XUV9ILV8wWURRTWlURVpPMk5pSDFkclFPWGJHODMyNDE3SDBYMGF1Uk9BR29mOG44ekN3ODFST3ZpUQ?oc=5",
+          "title": "UFC Vegas 126 Main Event Confirmed as Rafael Fiziev Faces Unranked Opponent"
         },
         {
           "source": "Cageside Press",
@@ -4511,12 +4467,78 @@
           "title": "UFC Vegas 126 Gets Rafael Fiziev vs. Esteban Ribovics As Headliner"
         },
         {
+          "source": "Yahoo Sports – MMA",
+          "link": "https://sports.yahoo.com/mma/articles/ufc-vegas-126-gets-banger-031446817.html",
+          "title": "UFC Vegas 126 Gets Banger Main Event"
+        },
+        {
           "source": "Sherdog",
           "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWUxVMzE4aXlxcXA3RHBFcEw3QkxMdWpDbFRMcjkzSmZtNDJiZlROQnFDdjNwSERicHNDTDZha19wTHRncl9wU19ycHU1WC1HRzZ3a1ZSQ1F1em5MUzdRRGRNUDBMUi1Jd1FsUk42dUxKeUxneWIxNUlLcXAzeklQRGxwNEh5TlpWblc1TC1lNmhGSEVhZ0p5VkdiMDRFWThvSkZGN0xGUGRLWGpFV0Fj0gG0AUFVX3lxTFBrc1YxTXItMHIwRFJQdGtSMF85c2kzR2lHNEt3b3pNaDNBMW9fdGZXRmJhZy0yQm03anBWM09pQ29BdW9wcEZobVUxOEFnUUJITGZKeURqMGI3VkRZdjltRTR6azZyMlZOWjVuYkg5eEtxZGdkcG5OMHR1cUtCdEczS0pEd1RhaE5Hb3MyazYxbTlKT3NhUER2US0zNG5OQTM0cWVvcGxsUUJkejlpNlNoRzNBTQ?oc=5",
           "title": "Rafael Fiziev vs. Esteban Ribovics to headline UFC Vegas 126 on Feb. 27"
+        },
+        {
+          "source": "MMANews.com",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZFZZSmdxOXdrNkVSSWs1Yk93NzlvQ0xiNjlvam9VdVZscWJhNy0zMlpnOXprWFl0VkJnb0Y5TllWZUI1ejdCYVp5OHg2UUc4WnJRT2g0YWFkdDRXMk02Y3J1YWd3V1NPclg4cEw0YTlQbDhtdUktZW5tVlpMZzVKd3RYZnFORGJabERjTzRybG8?oc=5",
+          "title": "Rafael Fiziev vs. Esteban Ribovics Official For UFC Vegas 126 After War Room Leak"
+        },
+        {
+          "source": "Heavy.com",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPanh1ZWE5LWNIMlUya2RhQm5LMG1Iay1tLXA5T25jV29PRU9NT0R0dmV5LUhoMGhvZlhqRU5RV0w2X3ZkZzl6dzU1UjczRkZSSUo2eERhdkZpVXhRYzBfZlJCNDVHZjdid1lUeUx3?oc=5",
+          "title": "UFC Vegas 126 Gets Banger Main Event"
+        },
+        {
+          "source": "Yahoo Sports",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVWpad1NLMDhqdnIwczM2bmZJZ1MzLXp4MVptbmo1cXFxUk1ITEFadno4TDRfUmx5UlFPNllnS0Z6REJmTF9IRVJxeUw5endYUFVnZEY3VW83U2VOQk5kM2pHSmUxaVpZSFQyUmx2anhweG5sNlNWN3lRUWNJZ29kY0NfQ09EQmU0VVBkQQ?oc=5",
+          "title": "Bad Intentions: Rafael Fiziev vs. Esteban Ribovics headlines UFC Vegas 126 on Feb. 27"
         }
       ],
-      "first_seen": "2026-12-29T05:43:21+00:00"
+      "first_seen": "2026-12-29T08:51:06+00:00"
+    },
+    {
+      "key": "fda9c806e1",
+      "title": "Официально анонсирован бой Физиева и Рибовича на UFC Fight Night 300",
+      "summary": "Официально анонсирован бой Физиева и Рибовича на UFC Fight Night 300 Meta MMA",
+      "lang": "ru",
+      "sport": "combat",
+      "outlets": 6,
+      "growth": 0,
+      "heat": 15.19,
+      "kun_khmer": false,
+      "needs_source": false,
+      "published": "2026-12-29T07:15:36+00:00",
+      "refs": [
+        {
+          "source": "Meta MMA",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPanVnbnRLdWJIWmktRmVscjJqNlVjWVpyRllRZmFLVldNU0s2LTBmUjZaRzJTTnBJS1gwVWdkalIzbEVNNlZaemdEaFlpYjR1cmMxSWltUVlQSERxOVFwbTVHNXEtOWNJVkg4c05USVRvUlhmOEg2UFV3c2NFWnpuTFNncE8wYWNMZ05ZMXR1Mnc1M3c0MlV1VUNnX29rSFNiekhkN0pnaUo3bzRS?oc=5",
+          "title": "Официально анонсирован бой Физиева и Рибовича на UFC Fight Night 300"
+        },
+        {
+          "source": "Media.az",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBEeFpRYWRrTzZtdjM0eE91R2RieXJjenh3cnJKbkpHWDVZbDFwMWptcGtyU0xqbGhRTUg3VWJIUFBER2RrR2VMMmFKNWIxSHRUVE1yVkVPY0NpYU0yMlpWN3hxVjB5UnNqWm1sWERhT05IWWFB?oc=5",
+          "title": "UFC официально объявил бой Рафаэля Физиева"
+        },
+        {
+          "source": "Sport24.ru",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeFpBQnE4TS1MUmJrSHZVanlaRDRVbUwzb2JkMU1UNkFJNmo1RXRQTXJXQjFpRjRhR2hmMHpOV0VrUDVQTEVPUTB0elVxQkp2Y2liM09EbURZMGJuUThvclU1MHpFa0NXMlJKN21QMzVkZGI1TlNrLTMxTVJteDNzV09pT3BVRHdZMGtn0gGQAUFVX3lxTFBGQVpmM3VRQ0h0cTBtV3YxTkJzMF94cGFNSm5RNVFyVWFRME8yRWNyaExUWXdlb2RnZE92VXRtLUJyRFhRYW1UeldUVWNUdGNNS0ZCTmo0MzE1UW1xRXQza2R0dTJUWFp6T1V6TGJ6akNxcXU4UlFyX0pVSW5zVDBQRldGUTczeU1HanBqWmQ2SA?oc=5",
+          "title": "Бой Физиева и Рибовича возглавит UFC Vegas 126"
+        },
+        {
+          "source": "Allboxing",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE40X29lSmQtakJyeDdYQnEwZ05WSlJRdDlsbGVfZVhXT2NMNEk5T2V6Y1dHLW9CMkxYSkcxNzN1Zm1ROS1NTDNqRTg0NW03aTFISkM0RXlzUWNiQjV6d3pUZ0N3?oc=5",
+          "title": "Физиев — Рибович: UFC подтвердила главный бой турнира 27 февраля"
+        },
+        {
+          "source": "vRINGe.com",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbXRtQ29jQURlcVBCSlI1VTREalNmZ1FxY2hUUWZVeTVSeUNIc1VaYXJaZ1NfQmpaVFBEUVpkRGFmenZFM21ZUUYxVnZjZFI3d1lldUpndXlNMTltNnQtTzFBOEw2aGhWNU91cnNjVGoyb3A4Zi1XdGdzOFFtM0NRQWxmRE5JTmd2?oc=5",
+          "title": "Физиев — Рибович: UFC объявила главный бой 27 февраля"
+        },
+        {
+          "source": "FightTime",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMzdKT1RPaGgxUEZuVW9OZVlJVUVOMGpKc0dmZGRaSzF5MVlLWXBWWUNkZ0ZIMjRzRkhFYjBWekhNRmk2VGRvSWo4dzV2S252N0VKaF9zS3NYYm5qS0hTV09QUXdxcXB4RmNUc0RDdkg0TUE1MmtSZERWMW9JQkRkNGxLWjZKMlBiVDZva2k2Znl1YWlnZTFJOXhORDdTeUYyelQwMnlOeE5lUXAtdE5xSHNn?oc=5",
+          "title": "Рафаэль Физиев и Эстебан Рибович возглавят турнир UFC Fight Night 300"
+        }
+      ],
+      "first_seen": "2026-12-29T08:51:06+00:00"
     },
     {
       "key": "d7edb010d0",
@@ -4524,9 +4546,9 @@
       "summary": "Шара Буллет помирился с Чикадзе и его отцом в присутствии Царукяна Советский спорт",
       "lang": "ru",
       "sport": "combat",
-      "outlets": 7,
-      "growth": 0,
-      "heat": 17.6,
+      "outlets": 5,
+      "growth": -2,
+      "heat": 12.98,
       "kun_khmer": false,
       "needs_source": false,
       "published": "2026-12-29T05:14:00+00:00",
@@ -4542,11 +4564,6 @@
           "title": "Шара Буллет помирился с Чикадзе после драки, Мераб его осудил"
         },
         {
-          "source": "Sport24.ru",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVUk3WmZpMHNBUnBCZ29yUDFReGI2ZzlnNUp3bHJDWF9DVGRpLW0tSmdCQmhmRTJoOHE1ZjhIOUR2Nk1zUDQ3dnNXNG9KQTFISTRYdDY3LUNlTUtRZF9XaTJqQ19LaG9yMmRCc1k3RnhZOGNWUmtxbW1aLVAtVjJxSnMzWThIX1Nfc2dJMFVsekZacmVoTTJ5N1lHTFlKclJmakdTNlNjcGFnVG90a2R2SE5vcDnSAboBQVVfeXFMUEd3Tm5VcW5MTWdzNXNkLTg0cWlRYUgyOGFxd2sxckdxT3VJanU1RU96STdxY19vUmE4N1N4ZXRMTmFvSE1RS2ZOczVQUldQc2FVdXM5YVhZT1N5QndDcmQ1R1paenNvZEx4OGpZZ0JhVGlhLXZBNnozMkJBMjFwWkNZd0RlWWMxTTVFRDJRSlVTM08xQXZtMURxaVNENVkzcG96X3dOSzFzUEo2WkJKVkNwdTRYcTVCSG9R?oc=5",
-          "title": "Шара Буллет помирился с Чикадзе и его отцом за драку на пресс-конференции"
-        },
-        {
           "source": "Спорт-Экспресс",
           "link": "https://www.sport-express.ru/martial/mma/ufc/news/shara-bullet-pomirilsya-s-gigoy-chikadze-i-izvinilsya-pered-ego-otcom-2490841/",
           "title": "Шара Буллет помирился с Чикадзе и извинился перед его отцом"
@@ -4560,127 +4577,91 @@
           "source": "Спорт Mail",
           "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE54X0plOVpPSm51ZWtDNnBaVlpkMnF0Z2tKaTNpX2VtaDFJbU1WTmtVR0hPd2tZaThXeFVsYXAzQWFMdVVmWlFSTVJlZ2JFZDBZ?oc=5",
           "title": "Хамзат Чимаев составил рейтинг бойцов ММА. Шара Буллет оказался ниже всех"
-        },
-        {
-          "source": "Championat",
-          "link": "https://www.championat.com/boxing/news-6758450-arman-carukyan-pomiril-sharu-bulleta-i-gigu-chikadze-rossiyanin-izvinilsya-pered-otcom-gruzina.html",
-          "title": "Арман Царукян помирил Шару Буллета и Гигу Чикадзе. Россиянин извинился перед отцом грузина"
         }
       ],
       "first_seen": "2026-12-29T05:43:21+00:00"
     },
     {
-      "key": "9241abb830",
-      "title": "BKFC Boss Says Mayweather Wants McGregor in Bare-Knuckle",
-      "summary": "BKFC Boss Says Mayweather Wants McGregor in Bare-Knuckle Forbes",
+      "key": "1d909663fb",
+      "title": "8 UFC Records That Were Broken In 2026, Feat. Islam Makhachev, Merab Dvalishvili And More!",
+      "summary": "8 UFC Records That Were Broken In 2026, Feat. Islam Makhachev, Merab Dvalishvili And More! NDTV Sports",
       "lang": "en",
       "sport": "combat",
       "outlets": 5,
       "growth": 0,
-      "heat": 12.99,
+      "heat": 12.97,
       "kun_khmer": false,
       "needs_source": false,
-      "published": "2026-12-29T02:11:17+00:00",
+      "published": "2026-12-29T06:36:19+00:00",
       "refs": [
         {
-          "source": "Forbes",
-          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNdVEzU2hObW9IX1BMV3d0Uld0NzVaWDR0UE9QNlhieFJ4c3IycXlySFBNRnZvOGl6aWdYVGlzdWExb3p1M1JXRU54RDJhRlJORUtETzY5eTZEOGcwMXdqeFVPZW9fSWJEaW5ZMzlGWHZRenBPcE45cTA1S0VOdUdPOXd6dzNGRzRrM3ZXMHZPQUxlamI1elktNDJJSERWbjJWOUNhVHdNcFVubXY3c1FsQ3FGd0NNbDFLWGVkTjdYaGMxd0MxRG5JOUNfOThBdFZEZjFGZnh2amx4aTNMZVh3U1dBTWN6M1JId1ppWHdKRW94T0M2dnQzSVcxWlNUa0xyMDhzSVFBVQ?oc=5",
-          "title": "BKFC Boss Says Mayweather Wants McGregor in Bare-Knuckle"
-        },
-        {
-          "source": "MMA Mania",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVjRQRXEzQldDcTRjV25PMFpVRjRIeEcxTXliR05yMDYydU1iZElwZmdhWER4SF84WnZMU1FjWjlyMTZXTXY2MnAtb1pKc01NZFNmWTBfVXpHOXZpU2p2LWltUXRSSUhsZ1dHUi1oSk4wZkY2SU9TR3FyZEZYbjNsZXFITzRWeElQeTYwT19yak52U3dRM0RCWUZhZHFUS0FqX29aei13?oc=5",
-          "title": "Floyd Mayweather would ‘love to fight Conor McGregor in bare knuckle,’ according to BKFC boss"
-        },
-        {
-          "source": "MMA Fighting",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcTgxTkxvaHdrNWFsY3lqZXlWUUJHOVhNV3pveWk0bEFEazZtSHFrOVJEQ01EazhZQWdVanEwRzN2MlRsTWNsOG5LYlhFS05iMDdXU1ppeWxiSzdWOG1aWVdfdEdPWmZwY0pGMWlUWGV5VmplUS1zNDAybDcwTWFvT2hTWmRvcW9PTkRldkZsZjF3UWV2MnJvUjNZREFRQ2kyUUU0eVkxMjN1bzVBTTgxT2lJYnNBUXd3bFM2b2ZfRnEyQ3d1a2ZwTGFJY2JrNlVFeTZqeGhKVXluNjdqWTJCTA?oc=5",
-          "title": "BKFC president David Feldman reveals Floyd Mayweather said he’d ‘love to fight’ Conor McGregor in bare-knuckle"
-        },
-        {
-          "source": "Athlon Sports",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOd0R4MjVsaF9SM2k4Sm5RNDB2SzlRWUJJM3JFWHhHZ2VqZk0xakpVb0Z4VjN5bkEwVFBwbnc2ZFpsTnlwaS1lOWhQOF9pX1g4eXI3V2M2cmk3SlRLNzR4Y3ZETDZ6dGVILWNzeU82R241a1FLdno3UlpyNjVVRXhvUWVvV2w3d1dTWUtqWlpKd1lFVDc2UVAw?oc=5",
-          "title": "Floyd Mayweather Sat Next to BKFC’s President and Named the One Bare-Knuckle Fight He’d Love to Have"
-        },
-        {
-          "source": "MMA Sucka",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVmJsUkJDQTJ2bWg4X3lqVWZQRk9PX0xYbFR6MXN6bnRkZVBRak5BVjdFMUl5d20xUWFzcXFnOUxsbGJtN3AzcVluWUtCUXU0OG9zQnI3QWZQWlBBYjVyZHQ3VGpkZ1hLRjFZUlVOYkVBWG54b0RXRHhqWlJXbzByY2dmcXRETkExbG1qSFRpZ0U1dl9GM2J0V0tB?oc=5",
-          "title": "Floyd Mayweather Would 'Love' to Fight Conor McGregor in Bare Knuckle, Reveals BKFC President David Feldman"
-        }
-      ],
-      "first_seen": "2026-12-29T05:43:21+00:00"
-    },
-    {
-      "key": "c37cc28c9c",
-      "title": "Tiamiyu stops Congolese Muvud to clinch WBC Africa crown",
-      "summary": "Tiamiyu stops Congolese Muvud to clinch WBC Africa crown The Nation Newspaper",
-      "lang": "en",
-      "sport": "combat",
-      "outlets": 4,
-      "growth": 0,
-      "heat": 11.15,
-      "kun_khmer": false,
-      "needs_source": false,
-      "published": "2026-12-29T03:43:56+00:00",
-      "refs": [
-        {
-          "source": "The Nation Newspaper",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOLW03MjRUcFg1NkVudkljU0RfaUktbkctZXROVzJMZEpJRWRyaXN3MTYtbS0tUUxOY0l5OUxNaTVlVzRpY0lBaW5pS3dkNTVPaW4tYm9PZGR0NWdZZld1SFg4aFpyMFgwQmtCSWVFcnBGcmtKTktTbXhWcURReW1fWFhsQ2gzSk4wRlVlX24way3SAZYBQVVfeXFMTUNqOTB2cTBKZExVODlTWEgwaXNEaVd5TFFsUG5uYXpFb2Zxam1QZ0VpamN0N2pPXzlOVjRJdjJxWWFNUF9ldTVTanltWHNmRm9LTDNDQlE3NmhoRko4MTlXZ2NZQVBuV2xya3Bta0JoT09qa3BMUVd2aHZTbTU1Z1BNX3F5aDNMZVR6TElQSkVKdjdOQlRB?oc=5",
-          "title": "Tiamiyu stops Congolese Muvud to clinch WBC Africa crown"
-        },
-        {
-          "source": "Sports247 Nigeria",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONmx0aFltdTE5OG1zY0lVYjI3ZGg5ZDJ0RHkzSERhMnNPNUd6VHlrcDJCaWE5eWFTbF8wVm5KazRkLUtMbndFWFc3TlFxVl9PZHEycUFEX0hYSWFNRHlCdnJOSXRfRWoyZFctRGFudmZzLWdhdjhCS1FxOWxEQUJ2OTF6clphVmZKTzBBUW5OX2ZacDJpSHpGUlZEeFplOGV1TEsxVGZjYnNqQ3RJT1l5ZlM0M2tGYkFkaHVV?oc=5",
-          "title": "Hassan Tiamiyu Stops DR Congo’s Muvud to Capture WBC Africa Super-Welterweight Title in Zambia"
-        },
-        {
-          "source": "BSN Sports",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQ0txWDZGb0o1dlVhZWVCa1dRV3RHQXRpMFZ4R3JSblYtOXJVQ01kMFR4UTVUS3dQWjVkN0NqSFZzNzRsZFZVNmlIT0FDa3owdUxya01NUWJqUVhsaE1pTDlXblJGcDZreXY2TTdLSXVFNWtWYm92T0VjaHZqcTB5VnZKOVZiMVluMm44c2dVSWV3NG1iMnloMlNkdw?oc=5",
-          "title": "Nigerian Tiamiyu Stops DR Congo’s Muvud to Claim WBC Africa Title"
-        },
-        {
-          "source": "World Boxing Council",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOT3BfMXZyZ2RReVZXTUxGMW1qVnIxSmRYb2tOWWUzem1PbkUzdFY1TDhncm8wNnRPSGdrQnp6cmpPODZZYTZnUGZ2aUVHYUtubWVBV0tkR0hyWk5yb01FdjFYTmNlMDlrSk5XcUpnX25TS1FDM0ZGa1loQ2wtQl9WM0Y0cE9SbThhVVRoQWR3Z1RieXNlWFBWX1RpQ1pZVWVvMzBRYk1IQzBTRTZ5S2xPeUR1ejQ3YUpIZGU4bjJKd1AxX2hsOFdN?oc=5",
-          "title": "Hassan Tiamiyu captures WBC Africa super welterweight title after knocking out Jacques Muvud in Lusaka"
-        }
-      ],
-      "first_seen": "2026-12-29T05:43:21+00:00"
-    },
-    {
-      "key": "379cd53dfd",
-      "title": "Conor McGregor Throws Kicks Again As Knee Scan Looms Over 2027 UFC Return",
-      "summary": "Conor McGregor Throws Kicks Again As Knee Scan Looms Over 2027 UFC Return MMANews.com",
-      "lang": "en",
-      "sport": "combat",
-      "outlets": 4,
-      "growth": 0,
-      "heat": 11.11,
-      "kun_khmer": false,
-      "needs_source": false,
-      "published": "2026-12-29T03:23:14+00:00",
-      "refs": [
-        {
-          "source": "MMANews.com",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOS1VGTTB2eUNuM0ZrUi1wQTdPV09rWUdKMkItWURBcDRjMktiQWFZUDE2V0VfZnlGTlZ1X0JpSl9MQ2NKdjBTZkl6TlZEV24yWU9lcWdSQUR5ckZZZnVJRjktb0NZMzJPY251bUVzLUhPSkFlYnZYSk5ONDdRNzFLMEx4emZaeDJ0djJBcm9B?oc=5",
-          "title": "Conor McGregor Throws Kicks Again As Knee Scan Looms Over 2027 UFC Return"
+          "source": "NDTV Sports",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMzhfeW9XV0hKaF9jQTZRUWFSLU5kdUdYSHNwZWdTRThHUHJRX2RlaVNRS2ktamd0WXo2YTJabXJxOU1tRi1MZEdfTHpTeWtWejhMVnNSbnVSbThFWXJnTjUzQS1TX2NyOFV5ZndnRTEyMTdPQ3BvbFBHRnV5QzhtMmRSVjBJSEtCTlNjLXQtUEFXUS1KV1VQMllNR0JIbTQ5WlpQcThRc1BQekw5UTM5RUpEUXdyVW1yQ0xTVnNfeVhXbGFB?oc=5",
+          "title": "8 UFC Records That Were Broken In 2026, Feat. Islam Makhachev, Merab Dvalishvili And More!"
         },
         {
           "source": "Sherdog",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZ05pS2l2RkJ5TThyUlpORVVISElXNXV6OFZiZ2tJMmQ1ZmZzT1U3RHVzTGJpaW9vR0JsS3dDMTRwRHgxa0Y1THFNb0RRblFuam9oSXJfNmJ0Ty1nbl9GNGpCNGFmYVVNcUt1YUpvS0cxd1NPU2ZfWVAyaDNhOS1BbldLeXdMSERXejJNcG9SZFNwZUZKYXh1cTNGT2U0RGRKSGJUd3EtX0tSbE9FNXJZ0gG0AUFVX3lxTFBaXy0zRUk2aVF6bVZOUXJJcFdYMkJtRDVGMFZnRERoQ3hSMldJSXUtaEhTNUozVEMxT1MwOU55NU1VandfcU5MNFFWdzNvekVPdVBsRDBaZklQQTlna1NSZkVfbE1YTVNnQ0xVdEdCdkd0Slg3aXBBYUQyeWRHOHRMRmU2b3J2bzdnZ2R6cVVld1FFQjhDQm5fQ2ZSMUJCYzBPTHpGREdlRGZJbFRFX2JxRTQyNQ?oc=5",
-          "title": "Conor McGregor eyes 2027 UFC return as he awaits scan on injured knee"
+          "link": "https://www.sherdog.com/news/news/Paddy-Pimblett-ranks-Islam-Makhachev-above-Khabib-Nurmagomedov-204135",
+          "title": "Paddy Pimblett ranks Islam Makhachev above Khabib Nurmagomedov"
         },
         {
-          "source": "ClutchPoints",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1Vak1CeDhGNnNqLXhSWEhKN3E0LXk5MTNYQnRkVklGLTA4S0ZRaDNNdFNfeWlSenRDOGw5THlTd2sxNUdjRFRoN2JUYWc1ZUhJNVJzQkRHeWpxcDl6RWZKTDduLXY4RVhFRTJ4cmZiT3RERzUzV3VrYUdZRQ?oc=5",
-          "title": "Conor McGregor Targets 2027 UFC Return"
+          "source": "Yahoo Sports – MMA",
+          "link": "https://sports.yahoo.com/mma/articles/paddy-pimblett-ranks-islam-makhachev-201516187.html",
+          "title": "Paddy Pimblett ranks Islam Makhachev above Khabib Nurmagomedov"
         },
         {
-          "source": "BVM Sports",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdUkxQzc5ajNuYnV3ekdHRjd2TXBRNjlEd2hQUkdKRkZyWWF5STZndU9yYmJDcC1ZWGJBdU03WmdjX040MWxzYS1xNHdjRGZ4ZEhqcGNXQThMWU5uRTlhWTZaNEYwY3laREprSEdvdEVRd0hleU0zQlhtR3RoVEt0NzBuX09qR0dscG5aOW83QVdKajFuZmdlSFB2SGhuSGc?oc=5",
-          "title": "Conor McGregor Targets 2027 UFC Return After Knee Surgery Update"
+          "source": "Sports Illustrated",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcTFpQUV6RlZ5aS1zYTRDQVJjdmpJWGo5U1Y2X0RPazZpeEJTV0JZWHpIbEwxS3FpNFp3QW5kUUdZWEZJTkdYd091ZkRKdFI0Nk9pc1Z4V29fUHRZRVJEQ0JaSnVjWU9rN0ROZVp6dXpndnBzcW1hb1dfTC1kSFlScG9sRmQ2dVZ4NzdnZnF0dmg2OU5VNXZhdWhjdHB4WUt5YUE?oc=5",
+          "title": "UFC Legend Backs Islam Makhachev in Potential 2027 Title Fight"
+        },
+        {
+          "source": "MMANews.com",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbXdlSFViNlk2aGRyZU10b01iQURPc3Q3RUFCcFpsZEVZWWtoQkcyMEljbUxrSVgybUxWQXBVV0dFclJfSm8teEtjUTlHTFJwaFU3ZW92Q2RHNEVwZDlpQmxIU1BoM0R5eFFSS2NHUEhCV3k5X0V1TjdSaFlyWHFEUXFKTC1uV1c3WmNvSE1B?oc=5",
+          "title": "Former UFC Champion Merab Dvalishvili Blames Shara Magomedov For Giga Chikadze Brawl"
         }
       ],
-      "first_seen": "2026-12-29T05:43:21+00:00"
+      "first_seen": "2026-12-29T08:51:06+00:00"
+    },
+    {
+      "key": "47d7cb64a5",
+      "title": "Джон Джонс оценил шансы на успех в тяжёлом дивизионе UFC",
+      "summary": "Джон Джонс оценил шансы на успех в тяжёлом дивизионе UFC Allboxing",
+      "lang": "ru",
+      "sport": "combat",
+      "outlets": 5,
+      "growth": 0,
+      "heat": 12.39,
+      "kun_khmer": false,
+      "needs_source": false,
+      "published": "2026-12-29T02:22:51+00:00",
+      "refs": [
+        {
+          "source": "Allboxing",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5JeENOMWFBZ1JaNmxUZFMwMzBTZUJ4S2N5OURkNEc5QTNvUHRoOXhXbVpDY2dXZTZiYnFpNFR5cVVLenBvQ1JSN245RVJpdzBkVXZ1VnJ1ZEl5ZTFmYXg3TkFoTVp6dVk?oc=5",
+          "title": "Джон Джонс оценил шансы на успех в тяжёлом дивизионе UFC"
+        },
+        {
+          "source": "https://www.championat.ru/",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSTNvUG40TTR1N1QtNl80YjJfMzhiZXNKenZtVDBDVTZQZ1V0bFo4R1NPdXR3TElRemxub1pQZVpzTDlNNDZRQjNOUTlzZ0pxbk95ZnBRZWd6b1NDejRtMEVLdHlsNHFHY0UtNVFRMHdGTGFuSmpaTENkUzBmbDdXLWRuUHh1VVFEY2JFRUFiSFJRZEdpSEdSaWJmVWh0eHhaN3ZId2Y1SXNnNDBaZ2pfQm5kVE9yeVNKV2t2TGQzOF9IckdUVGduQ1dyQURNLTQ?oc=5",
+          "title": "Джон Джонс увидел возможность добиться больших успехов в тяжёлом дивизионе UFC"
+        },
+        {
+          "source": "bloodandsweat.ru",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQkE1Zk40MHpGNmVRZWFFT18tR0VudnViUVNhbWEzdmtOOVowQ05abGhtcDFYbTJPcWpCQkZlMUthUWdqNlF4ODA4R0pPZ2FTUUo2UzdxS0hXbDVTMkNTQTQwd0VheDFoQXJpdWVtaVVWSzRYVmx0ODJUQl9qM1pIMFg0SVpqV1BNQmU2dw?oc=5",
+          "title": "Джон Джонс не планирует возвращаться в ММА"
+        },
+        {
+          "source": "Sport24.ru",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdk9PWWpqRkRpUzZnYW91eGlFVVhhc2NPbXBPUEttSUY5S2l4WUtiVHZpSXlrd3ZHcGNnVlNyanJtY1g5WEI1TzBtZmlLV3hoOFN5UDlNY0k2dmh1aXRnUWZwaVNucDN5TzREbW5kTGZ2NEdVdjBIWm81bWhZUngzQ3NRcmNET2JyYlBaRUZCdDh3NDF6VTh2bnZzRmlKZF9MblhkVklnZThHODNxOXBPYk5wLXU0cHV5VWfSAb8BQVVfeXFMTmNobVNydUpIdXp5Rkl5QUVfTDdLY1hjTnluajdHMS0wMEJpR3RNZE05ZUpXbkZhVElfMWtkUTBodmdIeF9VMUsxNVh1MnhoUTk1bTQxRHBKM1gzU0NPYzI5TlhYejhVQ0NjQ2ZHQjJsc3R4dmV6bVM2LVJjSnZYa24yMXVGenYzV2tPdm1YZVRaS2h3UHRXQmx4R2txYUw3TGhLdnBBd2xjcURWZ0pqSU1uZzVoTWJZRjJCNTZ0a2M?oc=5",
+          "title": "Джон Джонс объяснил свои намеки на возвращение в ММА: «Я мог бы быть на вершине»"
+        },
+        {
+          "source": "МИА «Казинформ»",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaWpLRmFEakdqa0h1NWU0b283ZW5ZNS1xTFo5eWNpU29oUURpZHR3NWZFaE1JN1A4QkJBNzFLOVpHNGtiNGEwMmRsLUpmTWY2OExhc09kV0NsZlZ3TVBpMnA2cWtzbHpvaUo1dEhmMWNxRFRFek1aR2ZDWWM2akN1S19ONVZiVWR3bk1qbDFYN29uM05GTV9HQlFiQ2VDcW1xUy1j0gGkAUFVX3lxTE83bDJ2c0ZPVEZibkNEZFgxb0wtM2VEN2ZsLTFPRXBBbHdFS1hCMldYVlp6TDc4RWp0VnJwX1NvU1hUaWpRUEVmU0hDM1hKVF9udGI5LVZaM0xPTWJrVExyNFQ1TmM1UGhsbEN5dHA3OEhWeDNBRWFCQk4xajdTYUdJeGkyRy1TTG1IM2xGeF9VcXgxUlNjeHVtYThUbVROUWZwM2J3?oc=5",
+          "title": "Джон Джонс рассказал, почему задумывается о возвращении в UFC"
+        }
+      ],
+      "first_seen": "2026-12-29T08:51:06+00:00"
     }
   ],
   "combat_sent": [
@@ -4906,21 +4887,6 @@
     }
   ],
   "first_seen": {
-    "dfe1f2f15a": "2026-12-27T05:43:25+00:00",
-    "b053433c83": "2026-12-27T05:43:25+00:00",
-    "e772c972f7": "2026-12-27T05:43:25+00:00",
-    "8eafd4b5cd": "2026-12-27T05:43:25+00:00",
-    "cf64266c74": "2026-12-27T05:43:25+00:00",
-    "b5680554e2": "2026-12-27T05:43:25+00:00",
-    "c8a7a1758c": "2026-12-27T05:43:25+00:00",
-    "4f9d7c8b4e": "2026-12-27T05:43:25+00:00",
-    "f774828df9": "2026-12-27T05:43:25+00:00",
-    "59557b67df": "2026-12-27T05:43:25+00:00",
-    "2f77577398": "2026-12-27T05:43:25+00:00",
-    "659403d3d6": "2026-12-27T05:43:25+00:00",
-    "65bd80dffe": "2026-12-27T05:43:25+00:00",
-    "04abd07d2c": "2026-12-27T05:43:25+00:00",
-    "b909201153": "2026-12-27T07:48:38+00:00",
     "b4b915d352": "2026-12-27T07:48:38+00:00",
     "ca06ef6b25": "2026-12-27T07:48:38+00:00",
     "15f417aec5": "2026-12-27T07:48:38+00:00",
@@ -5205,7 +5171,22 @@
     "0057ec7f58": "2026-12-29T05:43:21+00:00",
     "0d3d40312d": "2026-12-29T05:43:21+00:00",
     "b648a9e542": "2026-12-29T05:43:21+00:00",
-    "bd0b8e9cf5": "2026-12-29T05:43:21+00:00"
+    "bd0b8e9cf5": "2026-12-29T05:43:21+00:00",
+    "9bba2b8ca3": "2026-12-29T08:51:06+00:00",
+    "5454135264": "2026-12-29T08:51:06+00:00",
+    "616339665c": "2026-12-29T08:51:06+00:00",
+    "8eb12a6a8e": "2026-12-29T08:51:06+00:00",
+    "fda9c806e1": "2026-12-29T08:51:06+00:00",
+    "1d909663fb": "2026-12-29T08:51:06+00:00",
+    "47d7cb64a5": "2026-12-29T08:51:06+00:00",
+    "8fec612628": "2026-12-29T08:51:06+00:00",
+    "f9e268f520": "2026-12-29T08:51:06+00:00",
+    "fa4bbcb40f": "2026-12-29T08:51:06+00:00",
+    "a65e0cbed7": "2026-12-29T08:51:06+00:00",
+    "a81e9c429e": "2026-12-29T08:51:06+00:00",
+    "83709f320a": "2026-12-29T08:51:06+00:00",
+    "0c0b81d57e": "2026-12-29T08:51:06+00:00",
+    "5db0f3e01e": "2026-12-29T08:51:06+00:00"
   },
   "board": {
     "en": [
@@ -5217,7 +5198,7 @@
         "sport": "basketball",
         "outlets": 2,
         "growth": 0,
-        "heat": 15.03,
+        "heat": 16.19,
         "published": "2026-12-29T11:24:50+00:00",
         "latest": "2026-12-29T13:22:39+00:00",
         "refs": [
@@ -5236,26 +5217,21 @@
         "headline_own": "Stephen Curry is listed as day-to-day due to a bruised right knee bone."
       },
       {
-        "key": "2da4ba335b",
-        "title": "Bullish Trescothick feels England can still do ‘something special’ against South Africa",
-        "summary": "Tourists will need record run chase to claim victory David Bedingham ‘emotional’ over ‘special’ innings Marcus Trescothick insisted England believe “we can achieve something pretty special” as they prepare to set out on what would be a record‑breaking run chase against South Africa in the second Test . The hosts batted through the third day to end on 405 for nine, their lead 385 and still growing.",
+        "key": "8fec612628",
+        "title": "South Africa v England: second men’s cricket Test, day four – live",
+        "summary": "Over-by-over updates from Centurion, 8am GMT start Email Tanya with your thoughts | Sign up for The Spin Farewell Jim Maxwell, a wonderful companion through the night – and day - for Ashes series down the years. Extreme heat at the Boxing Day Test in Melbourne, an endurance Test for players, spectators, officials, groundstaff and everyone else. Continue reading...",
         "lang": "en",
-        "sport": null,
-        "outlets": 5,
+        "sport": "combat",
+        "outlets": 4,
         "growth": 0,
-        "heat": 15.01,
-        "published": "2026-12-28T18:05:30+00:00",
-        "latest": "2026-12-28T18:05:30+00:00",
+        "heat": 12.04,
+        "published": "2026-12-29T08:47:40+00:00",
+        "latest": "2026-12-29T08:47:40+00:00",
         "refs": [
           {
-            "source": "The Guardian Sport",
-            "link": "https://www.theguardian.com/sport/2026/dec/28/marcus-trescothick-england-david-bedingham-south-africa-second-test-day-three-cricket",
-            "title": "Bullish Trescothick feels England can still do ‘something special’ against South Africa"
-          },
-          {
-            "source": "The Straits Times – Sport",
-            "link": "https://www.straitstimes.com/sport/bedingham-ton-puts-south-africa-180-runs-ahead-of-england",
-            "title": "South Africa take 385-run lead over England after Bedingham's 182"
+            "source": "The Guardian – Cricket",
+            "link": "https://www.theguardian.com/sport/live/2026/dec/29/south-africa-v-england-second-mens-cricket-test-day-four-live",
+            "title": "South Africa v England: second men’s cricket Test, day four – live"
           },
           {
             "source": "The Independent – Sport",
@@ -5263,45 +5239,81 @@
             "title": "Marcus Trescothick urges England to believe they can pull off record Test chase"
           },
           {
-            "source": "BBC Sport – Cricket",
-            "link": "https://www.bbc.co.uk/sport/cricket/articles/cq233ngvy10go?at_medium=RSS&at_campaign=rss",
-            "title": "South Africa apology after Markram's bat hits fan"
+            "source": "The Straits Times – Sport",
+            "link": "https://www.straitstimes.com/sport/rain-delays-start-of-day-four-in-south-africa-v-england-test",
+            "title": "Rain delays start of day four in South Africa v England test"
           },
           {
             "source": "Sky Sports",
-            "link": "https://www.skysports.com/cricket/news/12040/13628076/david-bedinghams-monster-knock-spurs-south-africa-to-commanding-385-run-lead-over-england-on-third-day-of-second-test",
-            "title": "Bedingham's monster knock spurs South Africa to big lead over England"
+            "link": "https://www.skysports.com/cricket/live-blog/12040/13628240/south-africa-vs-england-second-test-day-four-live-latest-cricket-score-updates-video-and-analysis-as-joe-roots-side-play-at-centurion",
+            "title": "South Africa lead over England nears 400 as day four begins after rain LIVE!"
           }
         ],
-        "first_seen": "2026-12-28T20:21:05+00:00",
-        "headline_own": "South Africa apologises to fan struck by Aiden Markram's bat"
+        "first_seen": "2026-12-29T08:51:06+00:00",
+        "headline_own": "Day four of second Test between England and South Africa starts following rain delay"
+      },
+      {
+        "key": "f9e268f520",
+        "title": "Van Veen 'just didn't perform' in shock defeat to resilient Gurney",
+        "summary": "Mark Webster says Gian van Veen \"didn't perform\" and credit must be given to Daryl Gurney after his remarkable comeback in the third round of the World Championship.",
+        "lang": "en",
+        "sport": null,
+        "outlets": 4,
+        "growth": 0,
+        "heat": 11.07,
+        "published": "2026-12-29T07:00:00+00:00",
+        "latest": "2026-12-29T07:00:00+00:00",
+        "refs": [
+          {
+            "source": "Sky Sports",
+            "link": "https://www.skysports.com/darts/news/12040/13628096/world-darts-championship-mark-webster-says-gian-van-veen-just-didnt-perform-in-surprise-defeat-to-daryl-gurney",
+            "title": "Van Veen 'just didn't perform' in shock defeat to resilient Gurney"
+          },
+          {
+            "source": "The Guardian Sport",
+            "link": "https://www.theguardian.com/sport/2026/dec/28/archie-self-andrew-gilding-gary-anderson-justin-hood-luke-humphries-pdc-world-darts-championship-alexandra-palace",
+            "title": "Gurney fights back to stun second seed Van Veen while Humphries sails through"
+          },
+          {
+            "source": "BBC Sport",
+            "link": "https://www.bbc.co.uk/sport/darts/articles/crwyywd0p0d7o?at_medium=RSS&at_campaign=rss",
+            "title": "Second seed Van Veen out after superb Gurney comeback"
+          },
+          {
+            "source": "The Independent – Sport",
+            "link": "https://www.independent.co.uk/sport/luke-humphries-daryl-gurney-luke-littler-sky-sports-gary-anderson-b3109336.html",
+            "title": "Luke Humphries marches on at Ally Pally as Gian van Veen stunned by Daryl Gurney"
+          }
+        ],
+        "first_seen": "2026-12-29T08:51:06+00:00",
+        "headline_own": "Gurney rallies past Van Veen as Humphries advances at Ally Pally"
       },
       {
         "key": "d31ceca02a",
-        "title": "Boston Celtics bag 12th straight NBA win with Cleveland Cavaliers victory",
-        "summary": "The victory helped Boston tighten their grip at the top of the Eastern Conference standings.",
+        "title": "NBA: Celtics extend win streak to 12 with win over Cavaliers",
+        "summary": "READ: NBA Scores, News, Schedules BOSTON— Payton Pritchard scored 28 points, including seven 3-pointers, and the Boston Celtics extended their NBA-best win streak to 12 games with an 134-120 victory over the Cleveland Cavaliers on Monday night. Jayson Tatum added 22 points and seven assists. Paul George finished with 20 points, eight rebounds and six",
         "lang": "en",
         "sport": "basketball",
         "outlets": 3,
         "growth": 0,
-        "heat": 14.12,
-        "published": "2026-12-29T05:16:00+00:00",
+        "heat": 11.04,
+        "published": "2026-12-29T13:20:04+00:00",
         "latest": "2026-12-29T13:20:04+00:00",
         "refs": [
-          {
-            "source": "The Straits Times – Sport",
-            "link": "https://www.straitstimes.com/sport/basketball/boston-celtics-bag-12th-straight-nba-win-with-cleveland-cavaliers-victory",
-            "title": "Boston Celtics bag 12th straight NBA win with Cleveland Cavaliers victory"
-          },
           {
             "source": "Inquirer Sports",
             "link": "https://sports.inquirer.net/713153/nba-celtics-extend-win-streak-to-12-with-win-over-cavaliers",
             "title": "NBA: Celtics extend win streak to 12 with win over Cavaliers"
           },
           {
+            "source": "The Straits Times – Sport",
+            "link": "https://www.straitstimes.com/sport/basketball/boston-celtics-bag-12th-straight-nba-win-with-cleveland-cavaliers-victory",
+            "title": "Boston Celtics bag 12th straight NBA win with Cleveland Cavaliers victory"
+          },
+          {
             "source": "Yahoo Sports – NBA",
-            "link": "https://sports.yahoo.com/nba/articles/cleveland-cavaliers-14-17-boston-220000830.html",
-            "title": "Cleveland Cavaliers (14-17) at Boston Celtics (23-8) Game #32 12/28/26"
+            "link": "https://sports.yahoo.com/nba/articles/pritchard-28-points-lead-celtics-034808778.html",
+            "title": "Pritchard’s 28 points lead Celtics over Cavaliers, 134-120"
           }
         ],
         "first_seen": "2026-12-29T05:43:21+00:00",
@@ -5315,7 +5327,7 @@
         "sport": "motorsport",
         "outlets": 3,
         "growth": 0,
-        "heat": 14.1,
+        "heat": 11.02,
         "published": "2026-12-29T05:07:00+00:00",
         "latest": "2026-12-29T05:30:00+00:00",
         "refs": [
@@ -5339,32 +5351,6 @@
         "headline_own": "Christian Horner is linked to Ferrari as the team evaluates potential new leaders."
       },
       {
-        "key": "0a3a9369bd",
-        "title": "NBA: DeMar DeRozan waived by Nuggets, ending short stint",
-        "summary": "DENVER— The Denver Nuggets waived DeMar DeRozan on Monday, ending a short stint with the team that saw the longtime guard/forward struggle to find his rhythm in his uncustomary role off the bench. DeRozan, who is the No. 16 scorer in NBA history, arrived in Denver on a one-year contract worth the veteran minimum of",
-        "lang": "en",
-        "sport": "basketball",
-        "outlets": 2,
-        "growth": 0,
-        "heat": 12.0,
-        "published": "2026-12-29T12:17:39+00:00",
-        "latest": "2026-12-29T12:17:39+00:00",
-        "refs": [
-          {
-            "source": "Inquirer Sports",
-            "link": "https://sports.inquirer.net/713145/nba-demar-derozan-waived-by-nuggets-ending-short-stint",
-            "title": "NBA: DeMar DeRozan waived by Nuggets, ending short stint"
-          },
-          {
-            "source": "Yahoo Sports – NBA",
-            "link": "https://sports.yahoo.com/nba/articles/demar-derozan-landing-spots-where-214139185.html",
-            "title": "DeMar DeRozan landing spots: Where might six-time All-Star end up?"
-          }
-        ],
-        "first_seen": "2026-12-29T05:43:21+00:00",
-        "headline_own": "The Denver Nuggets have decided to waive six-time All-Star DeMar DeRozan."
-      },
-      {
         "key": "a6daa3a06a",
         "title": "Paddy Pimblett ranks Islam Makhachev above Khabib Nurmagomedov",
         "summary": "Paddy Pimblett has placed Islam Makhachev above Khabib Nurmagomedov in his ranking of the Ultimate Fighting Championship ’s greatest lightweights.",
@@ -5372,7 +5358,7 @@
         "sport": "combat",
         "outlets": 3,
         "growth": 0,
-        "heat": 11.11,
+        "heat": 10.26,
         "published": "2026-12-28T20:15:16+00:00",
         "latest": "2026-12-29T02:39:15+00:00",
         "refs": [
@@ -5396,40 +5382,61 @@
         "headline_own": "Paddy Pimblett rates Islam Makhachev over Khabib Nurmagomedov"
       },
       {
-        "key": "7f1eedbdbe",
-        "title": "Highlights: Gurney produces epic comeback to stun World No 2 Van Veen!",
-        "summary": "Highlights of Daryl Gurney's epic comeback against Gian van Veen in the third round of the World Darts Championship at Alexandra Palace.",
+        "key": "5454135264",
+        "title": "Carlos Alcaraz reveals injury scare before Australian Open after Six Kings Slam loss",
+        "summary": "The Spaniard went down in straight sets to Lorenzo Musetti, who will meet Novak Djokovic in the exhibition’s final, but a lingering knee problem has sparked concern just weeks out from the first grand slam of the year",
         "lang": "en",
-        "sport": null,
-        "outlets": 4,
-        "growth": 0,
-        "heat": 9.95,
-        "published": "2026-12-28T23:42:00+00:00",
-        "latest": "2026-12-28T23:42:00+00:00",
+        "sport": "tennis",
+        "outlets": 2,
+        "growth": -10,
+        "heat": 9.96,
+        "published": "2026-12-29T07:57:19+00:00",
+        "latest": "2026-12-29T07:57:19+00:00",
         "refs": [
           {
-            "source": "Sky Sports",
-            "link": "https://www.skysports.com/watch/video/13628227/highlights-daryl-gurney-stuns-gian-van-veen-with-epic-comeback-at-world-championships",
-            "title": "Highlights: Gurney produces epic comeback to stun World No 2 Van Veen!"
-          },
-          {
-            "source": "The Guardian Sport",
-            "link": "https://www.theguardian.com/sport/2026/dec/28/archie-self-andrew-gilding-gary-anderson-justin-hood-luke-humphries-pdc-world-darts-championship-alexandra-palace",
-            "title": "Gurney fights back to stun second seed Van Veen while Humphries sails through"
-          },
-          {
-            "source": "BBC Sport",
-            "link": "https://www.bbc.co.uk/sport/darts/articles/crwyywd0p0d7o?at_medium=RSS&at_campaign=rss",
-            "title": "Second seed Van Veen out after superb Gurney comeback"
-          },
-          {
             "source": "The Independent – Sport",
-            "link": "https://www.independent.co.uk/sport/luke-humphries-daryl-gurney-luke-littler-sky-sports-gary-anderson-b3109336.html",
-            "title": "Luke Humphries marches on at Ally Pally as Gian van Veen stunned by Daryl Gurney"
+            "link": "https://www.independent.co.uk/sport/tennis/carlos-alcaraz-injury-australian-open-six-kings-slam-b3109410.html",
+            "title": "Carlos Alcaraz reveals injury scare before Australian Open after Six Kings Slam loss"
+          },
+          {
+            "source": "Sky Sports",
+            "link": "https://www.skysports.com/tennis/news/12040/13628194/six-kings-slam-carlos-alcaraz-upset-by-lorenzo-musetti-as-novak-djokovic-takes-down-alexander-zverev",
+            "title": "Alcaraz upset by Musetti as Djokovic takes down Zverev at Six Kings Slam"
           }
         ],
-        "first_seen": "2026-12-29T01:45:07+00:00",
-        "headline_own": "Daryl Gurney mounts rally to defeat Gian van Veen at Ally Pally"
+        "first_seen": "2026-12-29T08:51:06+00:00",
+        "headline_own": "Alcaraz suffers loss to Musetti at Six Kings Slam and shares injury concern"
+      },
+      {
+        "key": "eeefd60073",
+        "title": "Who is Beau Greaves? The woman creating history at 2027 World Darts Championship",
+        "summary": "Labelled ‘world class,’ the ‘Beau ‘n’ Arrow’ has taken Ally Pally by storm with victories over James Wade, Gabriel Clemens, and Jack Drayton, making history as the first woman to reach the fourth round",
+        "lang": "en",
+        "sport": null,
+        "outlets": 3,
+        "growth": 0,
+        "heat": 9.39,
+        "published": "2026-12-29T07:43:21+00:00",
+        "latest": "2026-12-29T07:43:21+00:00",
+        "refs": [
+          {
+            "source": "The Independent – Sport",
+            "link": "https://www.independent.co.uk/sport/darts/beau-greaves-world-darts-championship-next-match-b3109000.html",
+            "title": "Who is Beau Greaves? The woman creating history at 2027 World Darts Championship"
+          },
+          {
+            "source": "The Straits Times – Sport",
+            "link": "https://www.straitstimes.com/sport/darts-greaves-becomes-first-woman-to-reach-last-16-at-world-championship",
+            "title": "Beau Greaves becomes first woman to reach last 16 at darts world championship"
+          },
+          {
+            "source": "Sky Sports",
+            "link": "https://www.skysports.com/darts/news/12040/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title",
+            "title": "World Darts Championship: Littler, Greaves headline Tuesday's R4 action"
+          }
+        ],
+        "first_seen": "2026-12-28T08:53:11+00:00",
+        "headline_own": "Beau Greaves is first female player to make PDC World Championship round of 16"
       },
       {
         "key": "4edf78ea87",
@@ -5439,7 +5446,7 @@
         "sport": null,
         "outlets": 2,
         "growth": 0,
-        "heat": 9.32,
+        "heat": 8.48,
         "published": "2026-12-29T11:47:08+00:00",
         "latest": "2026-12-29T11:47:08+00:00",
         "refs": [
@@ -5456,68 +5463,6 @@
         ],
         "first_seen": "2026-12-29T05:43:21+00:00",
         "headline_own": "Pickleball gains popularity across Asia driven by social ties and financial perks."
-      },
-      {
-        "key": "edd80acc83",
-        "title": "‘Look at ourselves in the mirror’: Arteta fumes as messy Arsenal let lead slip at Palace",
-        "summary": "LONDON, Dec 28 — Mikel Arteta slammed Arsenal’s sloppy defending after the Premier League leaders allowed struggling Cry...",
-        "lang": "en",
-        "sport": "football",
-        "outlets": 3,
-        "growth": 0,
-        "heat": 8.9,
-        "published": "2026-12-28T01:12:00+00:00",
-        "latest": "2026-12-28T07:21:42+00:00",
-        "refs": [
-          {
-            "source": "Malay Mail – Sports",
-            "link": "https://www.malaymail.com/news/sports/2026/12/28/look-at-ourselves-in-the-mirror-arteta-fumes-as-messy-arsenal-let-lead-slip-at-palace/248689",
-            "title": "‘Look at ourselves in the mirror’: Arteta fumes as messy Arsenal let lead slip at Palace"
-          },
-          {
-            "source": "The Independent – Sport",
-            "link": "https://www.independent.co.uk/sport/football/arsenal-crystal-palace-score-result-havertz-disasi-dowman-b3108885.html",
-            "title": "More quality in the final third, you say? Arteta’s Arsenal come unstuck at Crystal Palace"
-          },
-          {
-            "source": "The Straits Times – Sport",
-            "link": "https://www.straitstimes.com/sport/football/arteta-fumes-at-sloppy-arsenal-after-palace-draw",
-            "title": "Mikel Arteta fumes at sloppy Arsenal after Palace draw"
-          }
-        ],
-        "first_seen": "2026-12-29T01:45:07+00:00",
-        "headline_own": "Mikel Arteta criticizes Arsenal display following draw with Crystal Palace"
-      },
-      {
-        "key": "4a97ba5cf5",
-        "title": "Jake Paul undecided on fighting future after 2nd straight brutal knockout loss",
-        "summary": "Jake Paul has a major decision to make after suffering a second straight knockout loss in a row. Falling to Anthony Joshua on short notice, which resulted in a broken jaw, wasn’t all that surprising given Paul’s experience versus one of the top heavyweights of the past decade. But getting knocked out cold by a […]",
-        "lang": "en",
-        "sport": "combat",
-        "outlets": 3,
-        "growth": 0,
-        "heat": 8.86,
-        "published": "2026-12-28T18:00:00+00:00",
-        "latest": "2026-12-29T01:50:51+00:00",
-        "refs": [
-          {
-            "source": "MMA Fighting",
-            "link": "https://www.mmafighting.com/boxing/528450/jake-paul-undecided-on-fighting-future-after-2nd-straight-brutal-knockout-loss",
-            "title": "Jake Paul undecided on fighting future after 2nd straight brutal knockout loss"
-          },
-          {
-            "source": "Sherdog",
-            "link": "https://www.sherdog.com/news/news/Jake-Paul-weighs-retirement-names-KSI-as-likely-opponent-if-he-returns-204138",
-            "title": "Jake Paul weighs retirement, names KSI as likely opponent if he returns"
-          },
-          {
-            "source": "Sky Sports",
-            "link": "https://www.skysports.com/boxing/news/12040/13628198/jake-paul-set-to-take-time-away-to-ponder-whether-he-will-return-to-the-boxing-ring-with-ksi-his-potential-next-opponent",
-            "title": "Jake Paul ponders retirement"
-          }
-        ],
-        "first_seen": "2026-12-29T01:45:07+00:00",
-        "headline_own": "Jake Paul considers his boxing future following consecutive knockout losses"
       }
     ],
     "zh": [],
@@ -5530,9 +5475,9 @@
         "sport": "tennis",
         "outlets": 2,
         "growth": 0,
-        "heat": 10.23,
+        "heat": 11.71,
         "published": "2026-12-28T20:44:00+00:00",
-        "latest": "2026-12-28T20:44:00+00:00",
+        "latest": "2026-12-29T07:12:43+00:00",
         "refs": [
           {
             "source": "Спорт-Экспресс",
@@ -5549,207 +5494,168 @@
         "headline_own": "Новак Джокович победил Александра Зверева на Six Kings Slam"
       },
       {
-        "key": "873a3b2d08",
-        "title": "Александр Овечкин набрал 1700 очков в НХЛ",
-        "summary": "Российский нападающий «Вашингтон Кэпиталз» Александр Овечкин достиг отметки в 1700 очков за карьеру в регулярных чемпионатах Национальной хоккейной лиги.",
+        "key": "fa4bbcb40f",
+        "title": "НБА. 17 очков и 20 подборов Гобера помогли «Миннесоте» обыграть «Денвер», «Бостон» разобрался с «Кливлендом» и другие результаты",
+        "summary": "Программа очередного игрового дня НБА включила четыре противостояния. « Бостона » обыграл « Кливленд » с помощью 28 очков Пэйтона Притчарда (7 из 12 трехочковых). « Денвера » уступил «Миннесоте», Руди Гобер принес «Вулвс» 17 очков и 20 подборов. НБА Регулярный чемпионат ПРИМЕЧАНИЕ: время начала матчей – московское. Таблица НБА Статистика НБА",
         "lang": "ru",
-        "sport": "olympic",
+        "sport": null,
         "outlets": 3,
         "growth": 0,
-        "heat": 9.53,
-        "published": "2026-12-29T02:40:43+00:00",
-        "latest": "2026-12-29T02:40:43+00:00",
+        "heat": 9.34,
+        "published": "2026-12-29T08:00:00+00:00",
+        "latest": "2026-12-29T08:00:00+00:00",
         "refs": [
           {
-            "source": "Чемпионат – Хоккей",
-            "link": "https://www.championat.com/hockey/news-6758416-aleksandr-ovechkin-nabral-1700-ochkov-v-nhl.html",
-            "title": "Александр Овечкин набрал 1700 очков в НХЛ"
-          },
-          {
-            "source": "РИА Новости Спорт",
-            "link": "https://ria.ru/20261229/khokkey-2142080425.html",
-            "title": "Овечкин первым из россиян набрал 1700 очков в НХЛ"
+            "source": "Sports.ru",
+            "link": "https://www.sports.ru/basketball/1117522684-nba-boston-primet-klivlend-denver-minnesotu-i-drugie-matchi.html",
+            "title": "НБА. 17 очков и 20 подборов Гобера помогли «Миннесоте» обыграть «Денвер», «Бостон» разобрался с «Кливлендом» и другие результаты"
           },
           {
             "source": "Спорт-Экспресс",
-            "link": "https://www.sport-express.ru/hockey/nhl/news/vashington-edmonton-aleksandr-ovechkin-nabral-1700-e-ochko-v-nhl-v-matche-29-dekabrya-2026-2490847/",
-            "title": "Овечкин набрал 1700-е очко в НХЛ"
-          }
-        ],
-        "first_seen": "2026-12-29T05:43:21+00:00",
-        "headline_own": "Александр Овечкин стал первым среди россиян с 1700 очками в НХЛ."
-      },
-      {
-        "key": "b49dc27bbb",
-        "title": "Два паса Свечникова помогли «Каролине» крупно победить «Тампу». У Кучерова — ассист",
-        "summary": "В ночь с 28 на 29 декабря на льду арены «Леново Центр» в Роли прошёл матч регулярного чемпионата НХЛ, в котором местная «Каролина Харрикейнз» принимала «Тампа-Бэй Лайтнинг».",
-        "lang": "ru",
-        "sport": "hockey",
-        "outlets": 3,
-        "growth": 0,
-        "heat": 8.95,
-        "published": "2026-12-29T02:42:31+00:00",
-        "latest": "2026-12-29T02:58:23+00:00",
-        "refs": [
-          {
-            "source": "Чемпионат – Хоккей",
-            "link": "https://www.championat.com/hockey/news-6758404-karolina-harrikejnz-tampa-bej-lajtning-rezultat-matcha-29-dekabrya-2026-schet-6-2-nhl-2026-2027.html",
-            "title": "Два паса Свечникова помогли «Каролине» крупно победить «Тампу». У Кучерова — ассист"
-          },
-          {
-            "source": "Спорт-Экспресс",
-            "link": "https://www.sport-express.ru/hockey/nhl/news/karolina-tampa-schet-6-2-rezultat-matcha-nhl-29-dekabrya-2026-2490849/",
-            "title": "«Каролина» победила «Тампу» в матче с 8 голами, у Свечникова 2 передачи, у Кучерова — 1"
+            "link": "https://www.sport-express.ru/basketball/nba/news/denver-minnesota-rezultat-matcha-regulyarnogo-chempionata-nba-29-dekabrya-2026-2490879/",
+            "title": "«Миннесота» в гостях победила «Денвер», Гобер оформил дабл-дабл"
           },
           {
             "source": "РИА Новости Спорт",
-            "link": "https://ria.ru/20261229/khokkey-2142081986.html",
-            "title": "Ассист Кучерова не помог \"Тампе\" избежать поражения в матче с \"Каролиной\""
+            "link": "https://ria.ru/20261229/denver-2142101569.html",
+            "title": "\"Миннесота\" обыграла \"Денвер\" в матче НБА"
           }
         ],
-        "first_seen": "2026-12-29T05:43:21+00:00",
-        "headline_own": "Две результативные передачи Свечникова помогли «Каролине» одолеть «Тампу»."
+        "first_seen": "2026-12-29T08:51:06+00:00",
+        "headline_own": "Дабл-дабл Гобера принес «Миннесоте» гостевую победу над «Денвером»"
       },
       {
-        "key": "4a4978fd90",
-        "title": "Две передачи Капризова и гол Шабанова помогли «Миннесоте» обыграть «Вегас»",
-        "summary": "Завершился матч регулярного чемпионата Национальной хоккейной лиги, в котором «Миннесота Уайлд» принимала «Вегас Голден Найтс».",
-        "lang": "ru",
-        "sport": "olympic",
-        "outlets": 3,
-        "growth": 0,
-        "heat": 8.75,
-        "published": "2026-12-28T22:13:18+00:00",
-        "latest": "2026-12-29T01:06:00+00:00",
-        "refs": [
-          {
-            "source": "Чемпионат – Хоккей",
-            "link": "https://www.championat.com/hockey/news-6758362-minnesota-uajld-vegas-golden-najts-rezultat-matcha-28-dekabrya-2026-schet-4-3-ot-regulyarnyj-chempionat-nhl-2026-2027.html",
-            "title": "Две передачи Капризова и гол Шабанова помогли «Миннесоте» обыграть «Вегас»"
-          },
-          {
-            "source": "РИА Новости Спорт",
-            "link": "https://ria.ru/20261229/nkhl-2142069805.html",
-            "title": "Гол Шабанова помог \"Миннесоте\" обыграть \"Вегас\" в матче НХЛ"
-          },
-          {
-            "source": "Спорт-Экспресс",
-            "link": "https://www.sport-express.ru/hockey/nhl/news/napadayuschiy-minnesoty-mett-boldi-maksim-shabanov-ochen-umnyy-igrok-2490842/",
-            "title": "Нападающий «Миннесоты» Болди: «Шабанов — очень умный игрок»"
-          }
-        ],
-        "first_seen": "2026-12-29T01:45:07+00:00",
-        "headline_own": "«Миннесота» одолела «Вегас» благодаря шайбе Шабанова и пасам Капризова"
-      },
-      {
-        "key": "246c294725",
-        "title": "Гол Панарина помог \"Лос‑Анджелесу\" обыграть \"Ванкувер\"",
-        "summary": "",
-        "lang": "ru",
-        "sport": "olympic",
-        "outlets": 2,
-        "growth": 0,
-        "heat": 8.22,
-        "published": "2026-12-29T05:15:15+00:00",
-        "latest": "2026-12-29T05:15:15+00:00",
-        "refs": [
-          {
-            "source": "РИА Новости Спорт",
-            "link": "https://ria.ru/20261229/khokkey-2142093060.html",
-            "title": "Гол Панарина помог \"Лос‑Анджелесу\" обыграть \"Ванкувер\""
-          },
-          {
-            "source": "Championat",
-            "link": "https://www.championat.com/hockey/news-6758498-vankuver-kenaks-los-andzheles-kingz-rezultat-matcha-29-dekabrya-2026-goda-schet-2-3-regulyarnyj-chempionat-nhl-2026-2027.html",
-            "title": "Шайба Панарина помогла «Лос-Анджелесу» победить в гостях «Ванкувер»"
-          }
-        ],
-        "first_seen": "2026-12-29T05:43:21+00:00",
-        "headline_own": "Шайба Панарина принесла «Лос-Анджелесу» гостевую победу над «Ванкувером»."
-      },
-      {
-        "key": "c73e4ecfee",
-        "title": "Александр Овечкин признан первой звездой матча с «Эдмонтоном», Макдэвид — третьей",
-        "summary": "Российский нападающий «Вашингтон Кэпиталз» Александр Овечкин признан первой звездой матча регулярного чемпионата НХЛ с «Эдмонтон Ойлерз».",
-        "lang": "ru",
-        "sport": "hockey",
-        "outlets": 2,
-        "growth": 0,
-        "heat": 7.84,
-        "published": "2026-12-29T04:29:38+00:00",
-        "latest": "2026-12-29T04:29:38+00:00",
-        "refs": [
-          {
-            "source": "Championat",
-            "link": "https://www.championat.com/hockey/news-6758470-aleksandr-ovechkin-priznan-pervoj-zvezdoj-matcha-s-edmontonom-makdevid-tretej.html",
-            "title": "Александр Овечкин признан первой звездой матча с «Эдмонтоном», Макдэвид — третьей"
-          },
-          {
-            "source": "Спорт-Экспресс",
-            "link": "https://www.sport-express.ru/hockey/nhl/news/napadayuschiy-aleksandr-ovechkin-priznan-pervoy-zvezdoy-matcha-vashington-edmonton-2490857/",
-            "title": "Овечкин признан первой звездой матча «Вашингтон» — «Эдмонтон»"
-          }
-        ],
-        "first_seen": "2026-12-29T05:43:21+00:00",
-        "headline_own": "Александра Овечкина признали лучшим игроком матча против «Эдмонтона»."
-      },
-      {
-        "key": "26082d6e16",
-        "title": "Мостовой о Лукаку в ЦСКА: «Кто такой Шевелев, который якобы зарубил эту идею? Болельщики «Спартака» и всех клубов РПЛ вздохнули бы с облегчением, если бы этот трансфер не состоялся»",
-        "summary": "Бывший полузащитник « Спартака » Александр Мостовой прокомментировал информацию о том, что нападающего Ромелу Лукаку предложили клубам РПЛ , в том числе ЦСКА. «Да ладно? Хоть бы ЦСКА и правда отказался от Ромелу Лукаку. Он бы и «Сельту» усилил! (Смеется). Да и болельщики «Спартака» и всех остальных клубов РПЛ вздохнули бы с облегчением, если бы этот трансфер не состоялся. Несмотря на то что бельги",
+        "key": "d8fcdc6577",
+        "title": "Жорже Мендеш: «Роналду превратил себя в настоящую машину. Он оставил след в каждой раздевалке – в «Реале», «Ювентусе», «МЮ». Криштиану – пример во всех отношениях»",
+        "summary": "Жорже Мендеш, бывший агент Криштиану Роналду , высказался о нападающем « Аль-Насра ». Мендеш на премии Globe Soccer Awards, которая прошла 28 декабря, получил награду как лучший агент. Приз ему вручил Роналду. «Да, это было очень трогательно. Для меня Криштиану всегда был по-настоящему особенным человеком. Мы начали свой путь вместе, когда ему было 15 лет. Он для меня как сын. Это был невероятно э",
         "lang": "ru",
         "sport": "football",
         "outlets": 2,
         "growth": 0,
-        "heat": 7.84,
-        "published": "2026-12-29T05:30:00+00:00",
-        "latest": "2026-12-29T05:30:00+00:00",
+        "heat": 7.85,
+        "published": "2026-12-29T08:41:00+00:00",
+        "latest": "2026-12-29T08:41:00+00:00",
         "refs": [
           {
             "source": "Sports.ru",
-            "link": "https://www.sports.ru/football/1117527065-mostovoj-o-lukaku-v-czska-kto-takoj-shevelev-kotoryj-yakoby-zarubil-et.html",
-            "title": "Мостовой о Лукаку в ЦСКА: «Кто такой Шевелев, который якобы зарубил эту идею? Болельщики «Спартака» и всех клубов РПЛ вздохнули бы с облегчением, если бы этот трансфер не состоялся»"
+            "link": "https://www.sports.ru/football/1117528050-zhorzhe-mendesh-ronaldu-prevratil-sebya-v-nastoyashhuyu-mashinu-on-ost.html",
+            "title": "Жорже Мендеш: «Роналду превратил себя в настоящую машину. Он оставил след в каждой раздевалке – в «Реале», «Ювентусе», «МЮ». Криштиану – пример во всех отношениях»"
           },
           {
             "source": "Спорт-Экспресс",
-            "link": "https://www.sport-express.ru/football/rfpl/news/spartak-vypustil-novogodniy-mini-film-s-uchastiem-mostovogo-i-futbolistov-komandy-2490691/",
-            "title": "«Спартак» выпустил новогодний мини-фильм с участием Мостового и футболистов команды"
+            "link": "https://www.sport-express.ru/football/foreign/news/krishtianu-ronaldu-prizval-mirovyh-liderov-ostanovit-voyny-lyudyam-nuzhen-mir-2490803/",
+            "title": "Криштиану Роналду призвал мировых лидеров остановить войны: «Людям нужен мир»"
           }
         ],
-        "first_seen": "2026-12-29T05:43:21+00:00",
-        "headline_own": "«Спартак» выпустил праздничное видео с Мостовым и своими футболистами."
+        "first_seen": "2026-12-28T20:21:05+00:00",
+        "headline_own": "Лауреаты Globe Soccer Awards подвели итоги церемонии"
       },
       {
-        "key": "2022a56176",
-        "title": "Фонбет Чемпионат КХЛ. «Авангард» примет «Нефтехимик», «Динамо» Москва в гостях у «Барыса», СКА сыграет с «Шанхаем», ЦСКА против «Спартака»",
-        "summary": "Продолжается Фонбет Чемпионат КХЛ. 29 декабря « Авангард » примет « Нефтехимик », « Барыс » встретится с « Динамо » Москва, СКА сыграет с «Шанхаем», ЦСКА будет противостоять «Спартаку». Фонбет Чемпионат КХЛ ПРИМЕЧАНИЕ: время начала матча – московское. Таблица Фонбет Чемпионата КХЛ Статистика Фонбет Чемпионата КХЛ",
+        "key": "a65e0cbed7",
+        "title": "«Не лучший белый или лучший чернокожий, а просто лучший». Джефф Тиг — о Купере Флэгге",
+        "summary": "Чемпион НБА 2021 года Джефф Тиг высоко оценил уровень игры 20-летнего форварда «Даллас Маверикс» Купера Флэгга, допустив, что тот превосходит всех американских баскетболистов, выступающих в лиге.",
+        "lang": "ru",
+        "sport": "basketball",
+        "outlets": 2,
+        "growth": 0,
+        "heat": 7.8,
+        "published": "2026-12-29T08:33:46+00:00",
+        "latest": "2026-12-29T08:43:00+00:00",
+        "refs": [
+          {
+            "source": "Championat",
+            "link": "https://www.championat.com/basketball/news-6758724-ne-luchshij-belyj-ili-luchshij-chernokozhij-a-prosto-luchshij-dzheff-tig-o-kuper-flegge.html",
+            "title": "«Не лучший белый или лучший чернокожий, а просто лучший». Джефф Тиг — о Купере Флэгге"
+          },
+          {
+            "source": "Sports.ru",
+            "link": "https://www.sports.ru/basketball/1117528133-bill-simmons-o-kupere-flegge-on-uzhe-po-suti-novyj-lebron.html",
+            "title": "Билл Симмонс о Купере Флэгге: «Он уже по сути новый Леброн»"
+          }
+        ],
+        "first_seen": "2026-12-29T08:51:06+00:00",
+        "headline_own": "Джефф Тиг и Билл Симмонс высказались об уровне игры Купера Флэгга"
+      },
+      {
+        "key": "a81e9c429e",
+        "title": "Олимпийский чемпион по конному спорту Виктор Угрюмов умер на 88-м году жизни",
+        "summary": "Олимпийский чемпион 1980 года по конному спорту Виктор Угрюмов скончался на 88-м году жизни, сообщает Федерация конного спорта России (ФКСР).",
+        "lang": "ru",
+        "sport": "olympic",
+        "outlets": 2,
+        "growth": 0,
+        "heat": 7.79,
+        "published": "2026-12-29T07:53:00+00:00",
+        "latest": "2026-12-29T07:53:00+00:00",
+        "refs": [
+          {
+            "source": "Спорт-Экспресс",
+            "link": "https://www.sport-express.ru/equestrian/news/olimpiyskiy-chempion-po-konnomu-sportu-viktor-ugryumov-umer-na-88-m-godu-zhizni-2490893/",
+            "title": "Олимпийский чемпион по конному спорту Виктор Угрюмов умер на 88-м году жизни"
+          },
+          {
+            "source": "РИА Новости Спорт",
+            "link": "https://ria.ru/20261229/ugryumov-2142123721.html",
+            "title": "Умер олимпийский чемпион по конному спорту Виктор Угрюмов"
+          }
+        ],
+        "first_seen": "2026-12-29T08:51:06+00:00"
+      },
+      {
+        "key": "83709f320a",
+        "title": "Маклин Селебрини побил рекорд «Сан-Хосе», набрав очки в 15-м матче подряд",
+        "summary": "Нападающий «Сан-Хосе Шаркс» Маклин Селебрини забросил шайбу и сделал результативную передачу в матче регулярного чемпионата НХЛ с «Виннипег Джетс».",
         "lang": "ru",
         "sport": "hockey",
         "outlets": 2,
         "growth": 0,
-        "heat": 7.61,
-        "published": "2026-12-29T05:25:00+00:00",
-        "latest": "2026-12-29T05:25:00+00:00",
+        "heat": 7.77,
+        "published": "2026-12-29T08:00:05+00:00",
+        "latest": "2026-12-29T08:17:00+00:00",
         "refs": [
           {
-            "source": "Sports.ru",
-            "link": "https://www.sports.ru/hockey/1117527117-fonbet-chempionat-kxl-avangard-primet-nefteximik-dinamo-moskva-v-gosty.html",
-            "title": "Фонбет Чемпионат КХЛ. «Авангард» примет «Нефтехимик», «Динамо» Москва в гостях у «Барыса», СКА сыграет с «Шанхаем», ЦСКА против «Спартака»"
+            "source": "Championat",
+            "link": "https://www.championat.com/hockey/news-6758630-maklin-selebrini-pobil-rekord-san-hose-nabrav-ochki-v-15-m-matche-podryad.html",
+            "title": "Маклин Селебрини побил рекорд «Сан-Хосе», набрав очки в 15-м матче подряд"
           },
           {
             "source": "Спорт-Экспресс",
-            "link": "https://www.sport-express.ru/hockey/khl/news/neftehimik-obmenyal-zaschitnika-fedotova-v-shanhay-dregons-2490657/",
-            "title": "«Нефтехимик» обменял защитника Федотова в «Шанхай Дрэгонс»"
+            "link": "https://www.sport-express.ru/hockey/nhl/news/selebrini-ustanovil-rekord-san-hose-po-prodolzhitelnosti-rezultativnoy-serii-2490907/",
+            "title": "Селебрини установил рекорд «Сан-Хосе» по продолжительности результативной серии"
           }
         ],
-        "first_seen": "2026-12-29T05:43:21+00:00",
-        "headline_own": "Защитник Федотов перешел в клуб «Шанхай Дрэгонс» в результате обмена."
+        "first_seen": "2026-12-29T08:51:06+00:00"
+      },
+      {
+        "key": "0c0b81d57e",
+        "title": "Полузащитник «Реала» Тьяго Питарч перейдёт в «Расинг» на правах аренды — Скира",
+        "summary": "19-летний полузащитник мадридского «Реала» Тьяго Питарч продолжит карьеру в сантандерском «Расинге».",
+        "lang": "ru",
+        "sport": null,
+        "outlets": 2,
+        "growth": 0,
+        "heat": 7.54,
+        "published": "2026-12-29T08:17:04+00:00",
+        "latest": "2026-12-29T08:17:04+00:00",
+        "refs": [
+          {
+            "source": "Championat",
+            "link": "https://www.championat.com/football/news-6758670-poluzaschitnik-reala-tyago-pitarch-perejdyot-v-rasing-na-pravah-arendy-skira.html",
+            "title": "Полузащитник «Реала» Тьяго Питарч перейдёт в «Расинг» на правах аренды — Скира"
+          },
+          {
+            "source": "Спорт-Экспресс",
+            "link": "https://www.sport-express.ru/football/transfers/news/real-soglasoval-perehod-pitarcha-v-rasing-na-pravah-arendy-2490670/",
+            "title": "«Реал» согласовал переход Питарча в «Расинг» на правах аренды"
+          }
+        ],
+        "first_seen": "2026-12-29T08:51:06+00:00",
+        "headline_own": "«Реал» отдаст полузащитника Питарча в аренду в «Расинг»"
       }
     ]
   },
   "spotlight_history": {
     "en": [
-      "football",
       "tennis",
       "basketball",
       "football",
@@ -5758,10 +5664,10 @@
       "football",
       "combat",
       "tennis",
-      "football"
+      "football",
+      "basketball"
     ],
     "ru": [
-      "olympic",
       "hockey",
       "tennis",
       "olympic",
@@ -5770,7 +5676,8 @@
       "olympic",
       "football",
       "tennis",
-      "hockey"
+      "hockey",
+      "football"
     ],
     "zh": [
       "olympic",
@@ -5779,200 +5686,117 @@
   },
   "spotlight": {
     "en": {
-      "sport": "football",
-      "total": 8,
+      "sport": "basketball",
+      "total": 12,
       "items": [
         {
-          "key": "a7528e4e17",
-          "title": "Russian football reportedly eyes move from Europe to Asia",
-          "summary": "Following a prolonged exile from international competition, Russian football is reportedly considering leaving the Union of European Football Associations (UEFA) to join the Asian Football Confederation (AFC).",
+          "key": "0a3a9369bd",
+          "title": "NBA: DeMar DeRozan waived by Nuggets, ending short stint",
+          "summary": "DENVER— The Denver Nuggets waived DeMar DeRozan on Monday, ending a short stint with the team that saw the longtime guard/forward struggle to find his rhythm in his uncustomary role off the bench. DeRozan, who is the No. 16 scorer in NBA history, arrived in Denver on a one-year contract worth the veteran minimum of",
           "lang": "en",
-          "sport": "football",
+          "sport": "basketball",
           "outlets": 2,
           "growth": 0,
-          "heat": 7.81,
-          "published": "2026-12-29T03:43:32+00:00",
-          "latest": "2026-12-29T03:43:32+00:00",
+          "heat": 8.77,
+          "published": "2026-12-29T12:17:39+00:00",
+          "latest": "2026-12-29T12:17:39+00:00",
           "refs": [
             {
-              "source": "VnExpress – Sports",
-              "link": "https://e.vnexpress.net/news/sports/football/russian-football-reportedly-eyes-move-from-europe-to-asia-5161317.html",
-              "title": "Russian football reportedly eyes move from Europe to Asia"
+              "source": "Inquirer Sports",
+              "link": "https://sports.inquirer.net/713145/nba-demar-derozan-waived-by-nuggets-ending-short-stint",
+              "title": "NBA: DeMar DeRozan waived by Nuggets, ending short stint"
             },
             {
-              "source": "BBC Sport – Football",
-              "link": "https://www.bbc.co.uk/sounds/play/p0pwgdry?at_medium=RSS&at_campaign=rss",
-              "title": "Football Daily"
+              "source": "Yahoo Sports – NBA",
+              "link": "https://sports.yahoo.com/nba/articles/demar-derozan-landing-spots-where-214139185.html",
+              "title": "DeMar DeRozan landing spots: Where might six-time All-Star end up?"
             }
           ],
           "first_seen": "2026-12-29T05:43:21+00:00",
-          "headline_own": "Russian soccer is reportedly weighing a transition from Europe to Asia."
+          "headline_own": "The Denver Nuggets have decided to waive six-time All-Star DeMar DeRozan."
         },
         {
-          "key": "db9f04315c",
-          "title": "Marmoush back in Spurs squad, but De Zerbi wants more from misfiring forward",
-          "summary": "LONDON, Dec 29 — Tottenham Hotspur manager Roberto De Zerbi has said Omar Marmoush will return for the Premier League ma...",
+          "key": "5db0f3e01e",
+          "title": "NBA: Raptors win, hand slumping Pelicans 11th loss in 12 games",
+          "summary": "READ: NBA Scores, News, Schedules TORONTO— RJ Barrett scored 27 points, Immanuel Quickley had 15 of his 23 in a decisive third quarter and the Toronto Raptors beat New Orleans 108-95 in the NBA on Monday night, handing the slumping Pelicans their eighth straight loss and 11th in 12 games. Toronto’s Jakob Poeltl scored 20",
           "lang": "en",
-          "sport": "football",
+          "sport": "basketball",
           "outlets": 2,
           "growth": 0,
-          "heat": 6.83,
-          "published": "2026-12-29T01:44:00+00:00",
-          "latest": "2026-12-29T01:44:00+00:00",
+          "heat": 8.59,
+          "published": "2026-12-29T11:37:50+00:00",
+          "latest": "2026-12-29T11:37:50+00:00",
           "refs": [
             {
-              "source": "Malay Mail – Sports",
-              "link": "https://www.malaymail.com/news/sports/2026/12/29/marmoush-back-in-spurs-squad-but-de-zerbi-wants-more-from-misfiring-forward/248812",
-              "title": "Marmoush back in Spurs squad, but De Zerbi wants more from misfiring forward"
+              "source": "Inquirer Sports",
+              "link": "https://sports.inquirer.net/713136/nba-raptors-win-hand-slumping-pelicans-11th-loss-in-12-games",
+              "title": "NBA: Raptors win, hand slumping Pelicans 11th loss in 12 games"
             },
             {
-              "source": "Yahoo Sports – Soccer",
-              "link": "https://sports.yahoo.com/soccer/articles/roberto-zerbi-confirms-spurs-star-205000362.html",
-              "title": "Roberto De Zerbi confirms Spurs star will return for Brighton clash"
+              "source": "Yahoo Sports – NBA",
+              "link": "https://sports.yahoo.com/nba/articles/others-look-role-players-raptors-033834167.html",
+              "title": "We the Others: A look at role players in Raptors 108-95 win over Pelicans"
             }
           ],
-          "first_seen": "2026-12-29T05:43:21+00:00",
-          "headline_own": "Marmoush returns to the Tottenham squad ahead of the match against Brighton."
+          "first_seen": "2026-12-29T08:51:06+00:00",
+          "headline_own": "Raptors defeat Pelicans 108-95 to extend New Orleans slump"
         },
         {
-          "key": "233a3a24cd",
-          "title": "Everton owners at heart of crisis - but Moyes must also take blame",
-          "summary": "Everton's absent owners are at the heart of the club's latest crisis - but manager David Moyes cannot escape responsibility, says chief football writer Phil McNulty.",
+          "key": "5044888c0d",
+          "title": "NBA: Tyrese Maxey erupts for 39 as 76ers edge scrappy Clippers",
+          "summary": "READ: NBA Scores, News, Schedules INGLEWOOD, California — Tyrese Maxey scored a season-high 39 points, hitting a season-best seven 3-pointers, and the Philadelphia 76ers without LeBron James beat the short-handed yet scrappy Los Angeles Clippers 119-117 in the NBA on Sunday night. Wearing a baseball cap and glasses, James watched from the Sixers bench while",
           "lang": "en",
-          "sport": "football",
+          "sport": "basketball",
           "outlets": 2,
           "growth": 0,
-          "heat": 6.75,
-          "published": "2026-12-28T22:05:34+00:00",
-          "latest": "2026-12-28T22:05:34+00:00",
+          "heat": 5.6,
+          "published": "2026-12-28T12:43:16+00:00",
+          "latest": "2026-12-29T01:24:06+00:00",
           "refs": [
             {
-              "source": "Yahoo Sports – Soccer",
-              "link": "https://sports.yahoo.com/soccer/articles/everton-owners-heart-crisis-moyes-192543914.html",
-              "title": "Everton owners at heart of crisis - but Moyes must also take blame"
+              "source": "Inquirer Sports",
+              "link": "https://sports.inquirer.net/713070/nba-tyrese-maxey-erupts-for-39-as-76ers-edge-scrappy-clippers",
+              "title": "NBA: Tyrese Maxey erupts for 39 as 76ers edge scrappy Clippers"
             },
             {
-              "source": "BBC Sport",
-              "link": "https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o?at_medium=RSS&at_campaign=rss",
-              "title": "Everton owners at heart of crisis - but Moyes must also take blame"
+              "source": "Yahoo Sports – NBA",
+              "link": "https://sports.yahoo.com/nba/articles/hes-back-himself-76ers-tyrese-012406592.html",
+              "title": "'He's back to himself,' 76ers Tyrese Maxey breaks out of slump in spectacular fashion"
             }
           ],
-          "first_seen": "2026-12-28T20:21:05+00:00",
-          "headline_own": "Everton leadership and David Moyes face scrutiny amid ongoing crisis"
+          "first_seen": "2026-12-28T05:43:17+00:00",
+          "headline_own": "Tyrese Maxey scores 39 points to push 76ers past Clippers"
         },
         {
-          "key": "0057ec7f58",
-          "title": "Fulham eye Vítor Pereira as replacement for under-fire Arbeloa",
-          "summary": "Arbeloa winless in nine as relegation threat grows Pereira kept up Wolves and Forest in previous roles Fulham have identified Vítor Pereira as a potential replacement for Álvaro Arbeloa, who is under intense ­pressure after his side’s slide into relegation trouble. Arbeloa is clinging on to his job after nine league games without a win and, although the ­Spaniard is expected to take charge of ­tom",
+          "key": "5044888c0d",
+          "title": "NBA: LeBron James sits out 76ers-Clippers game with lower back sciatica",
+          "summary": "READ: NBA Scores, News, Schedules INGLEWOOD, California— LeBron James is sitting out the Philadelphia 76ers’ game at the Los Angeles Clippers in the NBA on Sunday night. James, who turns 42 on Wednesday, has been managing lower back sciatica. He’s played in 24 of the team’s 32 games so far this season. “He just reported",
           "lang": "en",
-          "sport": "football",
+          "sport": "basketball",
           "outlets": 2,
           "growth": 0,
-          "heat": 6.63,
-          "published": "2026-12-28T23:18:38+00:00",
-          "latest": "2026-12-28T23:18:38+00:00",
+          "heat": 5.55,
+          "published": "2026-12-28T11:06:30+00:00",
+          "latest": "2026-12-29T01:20:29+00:00",
           "refs": [
             {
-              "source": "The Guardian Sport",
-              "link": "https://www.theguardian.com/football/2026/dec/28/fulham-vitor-pereira-alvaro-arbeloa-replacement-premier-league",
-              "title": "Fulham eye Vítor Pereira as replacement for under-fire Arbeloa"
+              "source": "Inquirer Sports",
+              "link": "https://sports.inquirer.net/713060/nba-lebron-james-sits-out-76ers-clippers-game-with-lower-back-sciatica",
+              "title": "NBA: LeBron James sits out 76ers-Clippers game with lower back sciatica"
             },
             {
-              "source": "Sky Sports – Football",
-              "link": "https://www.skysports.com/football/live-blog/11095/13279313/fulham-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-              "title": "Fulham latest: Arbeloa under increasing pressure ahead of Arsenal match"
+              "source": "Yahoo Sports – NBA",
+              "link": "https://sports.yahoo.com/nba/articles/lebron-james-joel-embiid-both-012029971.html",
+              "title": "LeBron James, Joel Embiid both listed questionable for Sixers-Kings"
             }
           ],
-          "first_seen": "2026-12-29T05:43:21+00:00",
-          "headline_own": "Fulham considers hiring Vitor Pereira with Arbeloa facing increasing pressure."
+          "first_seen": "2026-12-28T05:43:17+00:00",
+          "headline_own": "Tyrese Maxey scores 39 points to push 76ers past Clippers"
         }
       ]
     },
     "zh": {},
-    "ru": {
-      "sport": "hockey",
-      "total": 7,
-      "items": [
-        {
-          "key": "0d3d40312d",
-          "title": "НХЛ, результаты и видео голов 28-29 декабря: «Миннесота» победила «Вегас», «Вашингтон» обыграл «Эдмонтон». Все матчи",
-          "summary": "Матчи регулярного чемпионата НХЛ.",
-          "lang": "ru",
-          "sport": "hockey",
-          "outlets": 2,
-          "growth": 0,
-          "heat": 7.59,
-          "published": "2026-12-29T05:20:00+00:00",
-          "latest": "2026-12-29T05:20:00+00:00",
-          "refs": [
-            {
-              "source": "Спорт-Экспресс",
-              "link": "https://www.sport-express.ru/hockey/nhl/news/nhl-raspisanie-rezultaty-i-video-golov-28-29-dekabrya-2026-minnesota-vegas-vashington-edmonton-karolina-tampa-2490464/",
-              "title": "НХЛ, результаты и видео голов 28-29 декабря: «Миннесота» победила «Вегас», «Вашингтон» обыграл «Эдмонтон». Все матчи"
-            },
-            {
-              "source": "Sports.ru",
-              "link": "https://www.sports.ru/hockey/1117522371-nxl-minnesota-protiv-vegasa-vashington-primet-edmontona.html",
-              "title": "НХЛ. «Миннесота» одолела «Вегас», «Вашингтон» обыграл «Эдмонтон», «Каролина» забила 6 голов «Тампе»"
-            }
-          ],
-          "first_seen": "2026-12-29T05:43:21+00:00",
-          "headline_own": "«Вашингтон» победил «Эдмонтон», а «Миннесота» взяла верх над «Вегасом»."
-        },
-        {
-          "key": "b648a9e542",
-          "title": "Макдэвид набрал очки в 17-м матче подряд – 1+1 с «Вашингтоном». Он лидирует в гонке бомбардиров НХЛ – 87 очков в 41 игре против 73 у Драйзайтля (0+2 сегодня)",
-          "summary": "Капитан «Эдмонтона» Коннор Макдэвид забросил шайбу и сделал результативную передачу в матче регулярного чемпионата НХЛ с « Вашингтоном » (2:4). 29-летний канадец был признан третьей звездой встречи. Он продлил результативную серию до 17 игр (32 очка на отрезке, 15+17). В текущем сезоне Макдэвид набрал 87 (28+59) баллов в 41 игре. Лидер гонки бомбардиров лиги сохранил отрыв от ближайшего преследова",
-          "lang": "ru",
-          "sport": "hockey",
-          "outlets": 2,
-          "growth": 0,
-          "heat": 7.54,
-          "published": "2026-12-29T05:10:00+00:00",
-          "latest": "2026-12-29T05:10:00+00:00",
-          "refs": [
-            {
-              "source": "Sports.ru",
-              "link": "https://www.sports.ru/hockey/1117527043-makdevid-nabral-ochki-v-17-m-matche-podryad-11-s-vashingtonom-on-lidir.html",
-              "title": "Макдэвид набрал очки в 17-м матче подряд – 1+1 с «Вашингтоном». Он лидирует в гонке бомбардиров НХЛ – 87 очков в 41 игре против 73 у Драйзайтля (0+2 сегодня)"
-            },
-            {
-              "source": "Спорт-Экспресс",
-              "link": "https://www.sport-express.ru/hockey/nhl/news/makdevid-sravnyalsya-s-yagrom-i-aho-po-golam-v-overtaymah-v-istorii-nhl-2490648/",
-              "title": "Подколзин — об игре с Макдэвидом и Драйзайтлем: «Я самый везучий парень в НХЛ»"
-            }
-          ],
-          "first_seen": "2026-12-29T05:43:21+00:00",
-          "headline_own": "Результативная серия Макдэвида достигла 17 встреч после игры с «Вашингтоном»."
-        },
-        {
-          "key": "bd0b8e9cf5",
-          "title": "\"Ак Барс\" выиграл пятый матч подряд в КХЛ, победив \"Торпедо\"",
-          "summary": "",
-          "lang": "ru",
-          "sport": "hockey",
-          "outlets": 2,
-          "growth": 0,
-          "heat": 4.79,
-          "published": "2026-12-28T18:56:46+00:00",
-          "latest": "2026-12-28T18:56:46+00:00",
-          "refs": [
-            {
-              "source": "РИА Новости Спорт",
-              "link": "https://ria.ru/20261228/kkhl-2142051058.html",
-              "title": "\"Ак Барс\" выиграл пятый матч подряд в КХЛ, победив \"Торпедо\""
-            },
-            {
-              "source": "Спорт-Экспресс",
-              "link": "https://www.sport-express.ru/hockey/khl/news/torpedo-ak-bars-rezultat-matcha-khl-28-dekabrya-2026-goda-2490784/",
-              "title": "«Ак Барс» разгромил «Торпедо» в Нижнем Новгороде"
-            }
-          ],
-          "first_seen": "2026-12-29T05:43:21+00:00",
-          "headline_own": "Казанский «Ак Барс» одержал пятую победу подряд, обыграв «Торпедо»."
-        }
-      ]
-    }
+    "ru": {}
   },
   "local": {
     "en": [],
@@ -5980,13 +5804,6 @@
     "ru": []
   },
   "own_headlines": {
-    "ru:85d842335d": "Ушел из жизни экс-вратарь московского «Динамо» Сергей Бабарико",
-    "ru:cd0e0098d5": "Скончался чемпион СССР по футболу в составе «Торпедо» Дегтерев",
-    "ru:8de681e316": "Светлана Журова посчитала Трусову главным открытием сезона",
-    "ru:0717f45d91": "Александр Овечкин выступил сооснователем бренда хоккейного инвентаря",
-    "en:db3fda9486": "Jake Paul and Cedric Doumbe clash in Dubai following an altercation at the weigh-in",
-    "en:22691d0ffb": "Spurs prepare to face the Knicks in New York on Christmas Day",
-    "en:c5368e7853": "Asa Tribe isolated and doubtful for second Test with England after illness",
     "en:5792abbed5": "Richarlison departs Tottenham to sign for Trabzonspor in a 10 million pound move",
     "en:53a60febe2": "David Moyes supports Thierno Barry following discussions after a heated dispute",
     "en:edd79c369d": "Prop Kyle Sinckler agrees to a one-year contract with Saracens from Toulon",
@@ -6379,6 +6196,13 @@
     "ru:2022a56176": "Защитник Федотов перешел в клуб «Шанхай Дрэгонс» в результате обмена.",
     "ru:0d3d40312d": "«Вашингтон» победил «Эдмонтон», а «Миннесота» взяла верх над «Вегасом».",
     "ru:b648a9e542": "Результативная серия Макдэвида достигла 17 встреч после игры с «Вашингтоном».",
-    "ru:bd0b8e9cf5": "Казанский «Ак Барс» одержал пятую победу подряд, обыграв «Торпедо»."
+    "ru:bd0b8e9cf5": "Казанский «Ак Барс» одержал пятую победу подряд, обыграв «Торпедо».",
+    "en:8fec612628": "Day four of second Test between England and South Africa starts following rain delay",
+    "en:f9e268f520": "Gurney rallies past Van Veen as Humphries advances at Ally Pally",
+    "en:5454135264": "Alcaraz suffers loss to Musetti at Six Kings Slam and shares injury concern",
+    "en:5db0f3e01e": "Raptors defeat Pelicans 108-95 to extend New Orleans slump",
+    "ru:fa4bbcb40f": "Дабл-дабл Гобера принес «Миннесоте» гостевую победу над «Денвером»",
+    "ru:a65e0cbed7": "Джефф Тиг и Билл Симмонс высказались об уровне игры Купера Флэгга",
+    "ru:0c0b81d57e": "«Реал» отдаст полузащитника Питарча в аренду в «Расинг»"
   }
 }
