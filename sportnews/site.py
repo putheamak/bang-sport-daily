@@ -337,11 +337,44 @@ def _dims(im) -> str:
     return f' width="{wh[0]}" height="{wh[1]}"' if wh else ""
 
 
+_SMALL: dict = {}
+
+
+def _own_small(path: str) -> tuple[str, int] | None:
+    """640px phone copy of an editor's own photo (docs/photos/*.jpg, e.g. combined covers), made at build time.
+    29 Dec 2026: these covers were 200-250 KB each and made the home page the slowest page on phones."""
+    if path in _SMALL:
+        return _SMALL[path]
+    _SMALL[path] = None
+    if not re.match(r"^\.\./photos/[^/]+\.(jpe?g|png)$", path, re.I) or re.search(r"-640\.jpe?g$", path):
+        return None
+    try:
+        from PIL import Image
+        src = DOCS / path[3:]
+        small = src.with_name(src.stem + "-640.jpg")
+        with Image.open(src) as img:
+            w = img.width
+            if w <= 700:
+                return None
+            if not small.exists() or small.stat().st_mtime < src.stat().st_mtime:
+                sm = img.convert("RGB")
+                sm.thumbnail((640, 640 * img.height // w + 1), Image.LANCZOS)
+                sm.save(small, "JPEG", quality=78, optimize=True, progressive=True)
+        _SMALL[path] = (f"../photos/{small.name}", w)
+    except Exception:  # noqa: BLE001  (a missing small copy only costs speed)
+        _SMALL[path] = None
+    return _SMALL[path]
+
+
 def _srcset(im, cls="") -> str:
-    """Phones get the 640px copy, larger screens the full one (only for photos copied to our own site)."""
-    if not im.get("local_sm"):
-        return ""
+    """Phones get the 640px copy, larger screens the full one (photos copied to our own site, and the editor's
+    own photos in docs/photos/)."""
     sizes = "(max-width: 900px) 100vw, 760px" if cls == "heroimg" else "(max-width: 700px) 100vw, 50vw"
+    if not im.get("local_sm"):
+        own = _own_small(im.get("local") or im.get("url") or "")
+        if not own:
+            return ""
+        return f' srcset="{E(own[0])} 640w, {E(im.get("local") or im["url"])} {own[1]}w" sizes="{sizes}"'
     return f' srcset="{E(im["local_sm"])} 640w, {E(im["local"])} 1200w" sizes="{sizes}"'
 
 
