@@ -7,9 +7,19 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 ## 📝 DRAFT · Lorn Panha Beats Pankhurst to Reach K-1 World MAX Semi-Finals, Then Falls in 40 Seconds to Poland's Muszynski
 `2026-12-29-news-f4fa05` · 2026-12-29
 
+<img src="../docs/photos/panha-buakaw-yokohama-result-2026.jpg" width="240" align="left" hspace="10">
+
+**1. ⚪ not checked** · cover<br>Caption: **Lorn Panha (left), a K-1 World MAX semi-finalist, and Buakaw Banchamek, who fought in Japan for the last time on the same night**<br>2015 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Lorn_Panh.jpg)
+<br clear="left">
+
 <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Lorn_Panh.jpg/1280px-Lorn_Panh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
 
-**1. 🟢 OK** · cover<br>Caption: **Lorn Panha**<br>2023 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Lorn_Panh.jpg)<br>AI sees: _Lorn Panha posing with a Krud Kun Khmer championship belt_
+**2. ⚪ not checked**<br>Caption: **Cambodia's Lorn Panha, who reached the K-1 World MAX semi-finals in Yokohama on 29 December (photo from 2023)**<br>2023 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Lorn_Panh.jpg)
+<br clear="left">
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Picbuakaw.jpg/1280px-Picbuakaw.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**3. ⚪ not checked**<br>Caption: **Thailand's Buakaw Banchamek, two-time K-1 World MAX champion, who lost his last fight in Japan to Taio Asahisa**<br>2015 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Picbuakaw.jpg)
 <br clear="left">
 
 ---
