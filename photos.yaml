@@ -727,3 +727,18 @@
       caption: "Pich Sambath after winning the Krud Kun Khmer 60 kg title on 16 November 2024"
     - commons: "File:Kneestrike_kun_khmer.jpg"
       caption: "A knee strike in a Kun Khmer bout"
+
+# 29 Dec 2026: Lorn Panha's K-1 World MAX semi-final run. No free photo of Muszynski, Pankhurst or the Yokohama
+# event exists; Panha is the subject, Buakaw has his own section (his last fight in Japan).
+2026-12-29-news-f4fa05:
+  mode: replace
+  photos:
+    - combine:
+        - {commons: "File:Lorn_Panh.jpg", label: "Lorn Panha"}
+        - {commons: "File:Picbuakaw.jpg", label: "Buakaw Banchamek"}
+      name: "panha-buakaw-yokohama-result-2026.jpg"
+      caption: "Lorn Panha (left), a K-1 World MAX semi-finalist, and Buakaw Banchamek, who fought in Japan for the last time on the same night"
+    - commons: "File:Lorn_Panh.jpg"
+      caption: "Cambodia's Lorn Panha, who reached the K-1 World MAX semi-finals in Yokohama on 29 December (photo from 2023)"
+    - commons: "File:Picbuakaw.jpg"
+      caption: "Thailand's Buakaw Banchamek, two-time K-1 World MAX champion, who lost his last fight in Japan to Taio Asahisa"
