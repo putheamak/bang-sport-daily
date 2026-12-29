@@ -68,10 +68,13 @@ def import_inbox(cfg: dict, date: str, state: dict) -> list[dict]:
         parts = _split_langs(body) if tr else {}
         en = {"headline": meta["headline"], "subheadline": meta.get("subheadline", ""),
               "body_markdown": parts.get("en", body), "social_post": social}
+        if meta.get("seo_title"):              # short Google title (29 Dec 2026: editor's articles had none)
+            en["seo_title"] = str(meta["seo_title"]).strip()
         log.info("Importing editor's article: %s", f.name)
         if tr and parts:                       # ready-made translations: no AI needed
             loc = {l: {"headline": h.get("headline", ""), "subheadline": h.get("subheadline", ""),
-                       "body_markdown": parts.get(l, ""), "social_post": h.get("social_post", "")}
+                       "body_markdown": parts.get(l, ""), "social_post": h.get("social_post", ""),
+                       **({"seo_title": h["seo_title"]} if h.get("seo_title") else {})}
                    for l, h in tr.items() if isinstance(h, dict) and parts.get(l)}
         else:
             loc = localize(cfg, en)

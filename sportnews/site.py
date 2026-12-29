@@ -77,6 +77,15 @@ def _plain(md: str, n: int = 160) -> str:
     return t[:n] + ("…" if len(t) > n else "")
 
 
+def _cap(t: str, n: int = 158) -> str:
+    """Search snippet length (29 Dec 2026: 69 descriptions were over 160 characters and got cut by Google)."""
+    t = re.sub(r"\s+", " ", t or "").strip()
+    if len(t) <= n:
+        return t
+    cut = t[:n - 1].rsplit(" ", 1)[0] if " " in t[:n - 1] else t[:n - 1]
+    return cut.rstrip(",;:-—") + "…"
+
+
 def _feed_excerpt(L: dict, n: int = 420) -> str:
     """Feed summary: subheadline plus the start of the story, at least 300 characters (Flipboard's RSS guideline,
     checked 30 Nov 2026), cut at a word."""
@@ -435,8 +444,10 @@ def meta_desc(key: str, lang: str, fallback: str) -> str:
 
 
 def _page(cfg, lang, title, desc, body, alternates: dict[str, str], canonical: str, extra_head: str = "",
-          ticker: list | None = None, og_image: str = "", active: str = "", noindex: bool = False) -> str:
+          ticker: list | None = None, og_image: str = "", active: str = "", noindex: bool = False,
+          og_type: str = "website") -> str:
     base = _base(cfg)
+    desc = _cap(desc)
     hidden = (cfg.get("seo") or {}).get("noindex_langs") or []
     alt = "".join(f'<link rel="alternate" hreflang="{HTML_LANG[l]}" href="{base}/{pretty_path(p)}">'
                   for l, p in alternates.items() if l not in hidden) if base else ""      # no hreflang to no-index pages
@@ -481,7 +492,7 @@ def _page(cfg, lang, title, desc, body, alternates: dict[str, str], canonical: s
 <title>{E(title)}</title>
 <meta name="description" content="{E(desc)}">
 {f'<link rel="canonical" href="{base}/{pretty_path(canonical)}">' if base else ''}{alt}
-<meta property="og:title" content="{E(og_title)}"><meta property="og:site_name" content="{E(_site_name(cfg, lang))}"><meta property="og:description" content="{E(desc)}"><meta property="og:type" content="article">{og}
+<meta property="og:title" content="{E(og_title)}"><meta property="og:site_name" content="{E(_site_name(cfg, lang))}"><meta property="og:description" content="{E(desc)}"><meta property="og:type" content="{og_type}">{f'<meta property="og:url" content="{base}/{pretty_path(canonical)}">' if base else ''}{og}
 <meta name="twitter:card" content="summary_large_image">
 <link rel="alternate" type="application/rss+xml" href="feed.xml" title="RSS">
 <link rel="preload" href="../fonts/oswald-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -754,8 +765,23 @@ def _article_page(cfg, a, lang, related, latest, wire):
                      "author": ({"@type": "Person", "name": cfg["site"]["author"], "url": f"{_base(cfg)}/{lang}/author"}
                                 if byline_mode(cfg) != "pen_names" else
                                 {"@type": "Person", "name": name, "description": "Pen name, edited by " + cfg["site"]["author"]}),
-                     "publisher": {"@type": "Organization", "name": cfg["site"]["name"], "url": _base(cfg) or None}},
+                     "publisher": {"@type": "Organization", "name": cfg["site"]["name"], "url": _base(cfg) or None,
+                                   "logo": {"@type": "ImageObject", "url": f"{_base(cfg)}/icon-512.png",
+                                            "width": 512, "height": 512}},
+                     "mainEntityOfPage": f"{_base(cfg)}/{pretty_path(lang + '/' + a['slug'] + '.html')}",
+                     "description": _cap(L.get("subheadline") or _plain(L.get("body_markdown", "")))},
                     ensure_ascii=False)
+    crumbs_ld = json.dumps({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": UI2[lang]["home"], "item": f"{_base(cfg)}/{lang}/"},
+        {"@type": "ListItem", "position": 2, "name": section_name(cfg, key, lang),
+         "item": f"{_base(cfg)}/{pretty_path(lang + '/' + section_file(key))}"},
+        {"@type": "ListItem", "position": 3, "name": L["headline"][:110]}]}, ensure_ascii=False)
+    # 29 Dec 2026: Google shows about 60 characters; the brand suffix pushed 180 of 199 titles past that, so it
+    # is dropped when the title would get too long (og:site_name and the WebSite schema still name the site).
+    head = L.get("seo_title") or L["headline"]
+    suffix = f" — {_site_name(cfg, lang)}"
+    title = head + suffix if lang != "en" or len(head + suffix) <= 65 else head
+    pub_time = a.get("published_at") or a["created"]
     body = f"""<div class="wrap crumbs"><a href="index.html">{UI2[lang]['home']}</a> › <a href="{section_file(key)}">{E(section_name(cfg, key, lang))}</a></div>
 <div class="wrap artgrid">
 <article class="story">
@@ -779,9 +805,11 @@ def _article_page(cfg, a, lang, related, latest, wire):
 {_rail(cfg, lang, wire, latest)}
 </div>
 {f'<section class="wrap more"><h2 class="sech"><span>{grid_title}</span></h2><div class="grid g3">{rel}</div></section>' if rel else ''}"""
-    return _page(cfg, lang, f"{L.get('seo_title') or L['headline']} — {_site_name(cfg, lang)}", L.get("subheadline") or _plain(L.get("body_markdown", "")),
-                 body, alternates, f"{lang}/{a['slug']}.html", f'<script type="application/ld+json">{ld}</script>',
-                 og_image=_og_img(cfg, imgs[0]) if imgs else "", active=key)
+    return _page(cfg, lang, title, L.get("subheadline") or _plain(L.get("body_markdown", "")),
+                 body, alternates, f"{lang}/{a['slug']}.html",
+                 f'<meta property="article:published_time" content="{E(pub_time)}">'
+                 f'<script type="application/ld+json">{ld}</script><script type="application/ld+json">{crumbs_ld}</script>',
+                 og_image=_og_img(cfg, imgs[0]) if imgs else "", active=key, og_type="article")
 
 
 def _website_ld(cfg, lang) -> str:
@@ -1063,7 +1091,7 @@ def _rss(cfg, lang, items):
 # Absolute links (/en/, not en/): Cloudflare Pages used to serve this page for unknown addresses, and relative
 # links then built endless /en/en/en/... duplicates (21 Nov 2026). 404.html now stops that too.
 ROOT_INDEX = """<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{name}</title><meta name="description" content="{desc}"><link rel="canonical" href="{base}/"><link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="stylesheet" href="/style.css?v={ver}"></head><body class="pick">
+<title>{name}</title><meta name="description" content="{desc}"><link rel="canonical" href="{base}/en/"><link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="stylesheet" href="/style.css?v={ver}"></head><body class="pick">
 <main class="wrap"><h1 class="brand big"><b>BANG</b><span>SPORT</span><i>DAILY</i></h1>
 <div class="choose"><a href="/en/">English</a><a href="/zh/">中文</a><a href="/ru/">Русский</a></div></main>
 <script>try{{var l=(navigator.language||'en').slice(0,2);var m={{zh:'zh',ru:'ru',uk:'ru',be:'ru',kk:'ru'}}[l]||'en';
@@ -1131,6 +1159,7 @@ def build_site(cfg: dict) -> None:
     from .talking import load as tp_load
     _TP.update(data=tp_load(), articles=all_articles)
     urls = []
+    lastmod: dict[str, str] = {}                    # 29 Dec 2026: <lastmod> helps Google recrawl updated stories
     for lang in LANGS:
         d = DOCS / lang
         d.mkdir(parents=True, exist_ok=True)
@@ -1140,6 +1169,7 @@ def build_site(cfg: dict) -> None:
             latest = [r for r in items if r is not a][:5]
             (d / f"{a['slug']}.html").write_text(_article_page(cfg, a, lang, rel, latest, wire), encoding="utf-8")
             urls.append(f"{lang}/{a['slug']}.html")
+            lastmod[f"{lang}/{a['slug']}.html"] = max(a.get("updated_at") or "", a.get("published_at") or a["created"])[:10]
             for o in a.get("old_slugs") or []:          # renamed story: old links (Telegram, shares) still work
                 if o != a["slug"]:
                     (d / f"{o}.html").write_text(_redirect_page(a["slug"]), encoding="utf-8")
@@ -1173,7 +1203,9 @@ def build_site(cfg: dict) -> None:
     base = _base(cfg)
     if base:
         (DOCS / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
-                                          + "".join(f"<url><loc>{base}/{pretty_path(u)}</loc></url>" for u in urls
+                                          + "".join(f"<url><loc>{base}/{pretty_path(u)}</loc>"
+                                                            + (f"<lastmod>{lastmod[u]}</lastmod>" if lastmod.get(u) else "")
+                                                            + "</url>" for u in urls
                                                     if not _seo_noindex(cfg, u)) + "</urlset>", encoding="utf-8")
         (DOCS / "news-sitemap.xml").write_text(_news_sitemap(cfg, pub, base), encoding="utf-8")
         (DOCS / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {base}/sitemap.xml\n"
