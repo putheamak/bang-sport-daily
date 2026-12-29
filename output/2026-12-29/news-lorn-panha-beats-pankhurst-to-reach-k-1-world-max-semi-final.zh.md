@@ -22,7 +22,7 @@
 
 另一半区，荷兰的JJ·莫里斯（JJ Morris）第二回合开局不久用右高踢KO卫冕冠军、巴西的乔纳斯·萨尔西查（Jonas Salsicha）。巴西的琼斯·科利塞乌（Jones Coliseu）先后以一致判定战胜俄罗斯的弗拉基米尔·图拉耶夫（Vladimir Tulaev）和莫里斯，在决赛中对阵穆辛斯基。
 
-决赛由穆辛斯基对阵科利塞乌，这是当晚的最后一场比赛。
+决赛中，科利塞乌以一致判定（29-28、29-28、30-28）战胜穆辛斯基，首次参加K-1 World MAX便夺得冠军。
 
 ## 布阿卡的告别
 
@@ -45,3 +45,5 @@
 - [MiddleEasy: Buakaw says Japan farewell may not be his final fight (23 Dec 2026)](https://middleeasy.com/interviews/buakaw-japan-farewell-retirement-masato-k1-asahisa/)
 - [Wikipedia: Lorn Panha](https://en.wikipedia.org/wiki/Lorn_Panha)
 - [Bang Sport Daily: Lorn Panha at K-1 World MAX, start time and route to the title (26 Dec 2026)](https://bangsportdaily.com/en/lorn-panha-at-k-1-world-max-cambodia-start-time-how-to-watch-)
+- [MediaDogs (in Japanese): Jones Coliseu wins K-1 World MAX on his debut, beating Muszynski 3-0 (29 Dec 2026)](https://mediadogs.jp/2026/12/29/jones-coliseu-k1-max-champion/)
+- [Gong Kakutogi via Yahoo! News (in Japanese): Brazil's Jones Coliseu wins the tournament on his debut (29 Dec 2026)](https://news.yahoo.co.jp/articles/c64c6fc47e737e23a2aafeb6e71ee9c666280fe6)

@@ -22,7 +22,7 @@ Muszynski, 29, from Poland, had beaten Italy's Lorenzo Di Vara 3-0 earlier in th
 
 In the other half, the Netherlands' JJ Morris knocked out defending champion Jonas Salsicha of Brazil with a right high kick early in round two. Brazil's Jones Coliseu beat Russia's Vladimir Tulaev and then Morris, both by unanimous decision, to meet Muszynski in the final.
 
-Muszynski and Coliseu met in the final, the last bout of the night.
+Coliseu then won the final against Muszynski by unanimous decision (29-28, 29-28, 30-28), taking the title at his first K-1 World MAX.
 
 ## Buakaw's farewell
 
@@ -45,3 +45,5 @@ Panha holds ISKA and WKN world titles at 67kg in Kun Khmer. He got into the fina
 - [MiddleEasy: Buakaw says Japan farewell may not be his final fight (23 Dec 2026)](https://middleeasy.com/interviews/buakaw-japan-farewell-retirement-masato-k1-asahisa/)
 - [Wikipedia: Lorn Panha](https://en.wikipedia.org/wiki/Lorn_Panha)
 - [Bang Sport Daily: Lorn Panha at K-1 World MAX, start time and route to the title (26 Dec 2026)](https://bangsportdaily.com/en/lorn-panha-at-k-1-world-max-cambodia-start-time-how-to-watch-)
+- [MediaDogs (in Japanese): Jones Coliseu wins K-1 World MAX on his debut, beating Muszynski 3-0 (29 Dec 2026)](https://mediadogs.jp/2026/12/29/jones-coliseu-k1-max-champion/)
+- [Gong Kakutogi via Yahoo! News (in Japanese): Brazil's Jones Coliseu wins the tournament on his debut (29 Dec 2026)](https://news.yahoo.co.jp/articles/c64c6fc47e737e23a2aafeb6e71ee9c666280fe6)
