@@ -277,6 +277,19 @@
     },
     "images": [
       {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/EJ_Obiena_at_the_2026_Wanda_Diamond_League_Athletissima_athletics_competition.jpg/1280px-EJ_Obiena_at_the_2026_Wanda_Diamond_League_Athletissima_athletics_competition.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:EJ_Obiena_at_the_2026_Wanda_Diamond_League_Athletissima_athletics_competition.jpg",
+        "artist": "Quejaytee",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "EJ Obiena at the 2026 Wanda Diamond League Athletissima athletics competition.",
+        "width": 1200,
+        "height": 1800,
+        "year": 2026,
+        "subject": "EJ Obiena, who set an Asian Games record of 5.91 metres in Nagoya, at the 2026 Athletissima in Lausanne",
+        "editor": true
+      },
+      {
         "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Carlos_Yulo-20240813-FilOlympians-ph8-1_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
         "page": "https://commons.wikimedia.org/wiki/File:Carlos_Yulo-20240813-FilOlympians-ph8-1_(cropped).jpg",
         "artist": "Presidential Communications Operations Office",
@@ -290,29 +303,6 @@
         "editor": true
       },
       {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/EJ_Obiena_at_the_2026_Wanda_Diamond_League_Athletissima_athletics_competition.jpg/1280px-EJ_Obiena_at_the_2026_Wanda_Diamond_League_Athletissima_athletics_competition.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "page": "https://commons.wikimedia.org/wiki/File:EJ_Obiena_at_the_2026_Wanda_Diamond_League_Athletissima_athletics_competition.jpg",
-        "artist": "Quejaytee",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "description": "EJ Obiena at the 2026 Wanda Diamond League Athletissima athletics competition.",
-        "width": 1200,
-        "height": 1800,
-        "year": 2026,
-        "subject": "EJ Obiena",
-        "asked": "EJ Obiena",
-        "page_title": "EJ Obiena",
-        "check": {
-          "v": 2,
-          "key": "https://commons.wikimedia.org/wiki/file:ej_obiena_at_the_2026_wanda_diamond_league_athletissima_athletics_competition.jpg|EJ Obiena",
-          "verdict": "ok",
-          "flags": [],
-          "shows": "pole vaulter EJ Obiena running with a pole in competition",
-          "reason": "The image clearly shows Filipino pole vaulter EJ Obiena competing in pole vault.",
-          "by": "ai"
-        }
-      },
-      {
         "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Angela_Beard_playing_for_Brisbane_Roar_FC_vs_Melbourne_City_FC_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
         "page": "https://commons.wikimedia.org/wiki/File:Angela_Beard_playing_for_Brisbane_Roar_FC_vs_Melbourne_City_FC_(cropped).jpg",
         "artist": "Chris Simpson",
@@ -322,18 +312,8 @@
         "width": 1200,
         "height": 1779,
         "year": 2015,
-        "subject": "Angela Beard",
-        "asked": "Angela Beard",
-        "page_title": "Angela Beard",
-        "check": {
-          "v": 2,
-          "key": "https://commons.wikimedia.org/wiki/file:angela_beard_playing_for_brisbane_roar_fc_vs_melbourne_city_fc_(cropped).jpg|Angela Beard",
-          "verdict": "ok",
-          "flags": [],
-          "shows": "Angela Beard playing soccer for Brisbane Roar",
-          "reason": "Angela Beard played for Brisbane Roar in the W-League wearing number 6, matching the kit and appearance shown.",
-          "by": "ai"
-        }
+        "subject": "Angela Beard, who scored the first goal against Uzbekistan in March",
+        "editor": true
       },
       {
         "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Jaclyn_Sawicki_in_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -345,18 +325,8 @@
         "width": 1200,
         "height": 1478,
         "year": 2025,
-        "subject": "Jaclyn Sawicki",
-        "asked": "Jaclyn Sawicki",
-        "page_title": "Jaclyn Sawicki",
-        "check": {
-          "v": 2,
-          "key": "https://commons.wikimedia.org/wiki/file:jaclyn_sawicki_in_2025.jpg|Jaclyn Sawicki",
-          "verdict": "ok",
-          "flags": [],
-          "shows": "Jaclyn Sawicki wearing a Philippines national team jersey",
-          "reason": "The photo accurately shows Philippine football player Jaclyn Sawicki wearing national team kit number 6.",
-          "by": "ai"
-        }
+        "subject": "Jaclyn Sawicki, who headed the Filipinas' second goal against Uzbekistan",
+        "editor": true
       }
     ],
     "standards": [
@@ -371,7 +341,7 @@
         "msg": "Newest source is 48 days older than the story (2026-11-12). Check for later developments before publishing"
       }
     ],
-    "photos_override": "{\"mode\": \"add\", \"photos\": [{\"caption\": \"Carlos Yulo, who won floor and vault gold at the 2026 Asian Games\", \"commons\": \"File:Carlos_Yulo-20240813-FilOlympians-ph8-1_(cropped).jpg\"}]}",
+    "photos_override": "{\"mode\": \"replace\", \"photos\": [{\"caption\": \"EJ Obiena, who set an Asian Games record of 5.91 metres in Nagoya, at the 2026 Athletissima in Lausanne\", \"commons\": \"File:EJ_Obiena_at_the_2026_Wanda_Diamond_League_Athletissima_athletics_competition.jpg\"}, {\"caption\": \"Carlos Yulo, who won floor and vault gold at the 2026 Asian Games\", \"commons\": \"File:Carlos_Yulo-20240813-FilOlympians-ph8-1_(cropped).jpg\"}, {\"caption\": \"Angela Beard, who scored the first goal against Uzbekistan in March\", \"commons\": \"File:Angela_Beard_playing_for_Brisbane_Roar_FC_vs_Melbourne_City_FC_(cropped).jpg\"}, {\"caption\": \"Jaclyn Sawicki, who headed the Filipinas' second goal against Uzbekistan\", \"commons\": \"File:Jaclyn_Sawicki_in_2025.jpg\"}]}",
     "published_at": "2026-12-30T14:53:47+07:00"
   },
   {

@@ -7,24 +7,24 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 ## ✅ live · Two Curling Teams, the Filipinas and a 5.91m Record: The Philippines' Year of Firsts and What 2027 Brings
 `2026-12-30-news-f28ef1` · 2026-12-30
 
-<img src="../docs/photos/c/c26ba759af66c9d7.jpg" width="240" align="left" hspace="10">
-
-**1. ⚪ not checked** · cover<br>Caption: **Carlos Yulo, who won floor and vault gold at the 2026 Asian Games**<br>2024 · Public domain · [source](https://commons.wikimedia.org/wiki/File:Carlos_Yulo-20240813-FilOlympians-ph8-1_(cropped).jpg)
-<br clear="left">
-
 <img src="../docs/photos/c/96f124fa6eeca77a-640.jpg" width="240" align="left" hspace="10">
 
-**2. 🟢 OK**<br>Caption: **EJ Obiena**<br>2026 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:EJ_Obiena_at_the_2026_Wanda_Diamond_League_Athletissima_athletics_competition.jpg)<br>AI sees: _pole vaulter EJ Obiena running with a pole in competition_
+**1. ⚪ not checked** · cover<br>Caption: **EJ Obiena, who set an Asian Games record of 5.91 metres in Nagoya, at the 2026 Athletissima in Lausanne**<br>2026 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:EJ_Obiena_at_the_2026_Wanda_Diamond_League_Athletissima_athletics_competition.jpg)
+<br clear="left">
+
+<img src="../docs/photos/c/c26ba759af66c9d7.jpg" width="240" align="left" hspace="10">
+
+**2. ⚪ not checked**<br>Caption: **Carlos Yulo, who won floor and vault gold at the 2026 Asian Games**<br>2024 · Public domain · [source](https://commons.wikimedia.org/wiki/File:Carlos_Yulo-20240813-FilOlympians-ph8-1_(cropped).jpg)
 <br clear="left">
 
 <img src="../docs/photos/c/00ee4aa4d87e33bb-640.jpg" width="240" align="left" hspace="10">
 
-**3. 🟢 OK**<br>Caption: **Angela Beard**<br>2015 · CC BY 2.0 · [source](https://commons.wikimedia.org/wiki/File:Angela_Beard_playing_for_Brisbane_Roar_FC_vs_Melbourne_City_FC_(cropped).jpg)<br>AI sees: _Angela Beard playing soccer for Brisbane Roar_
+**3. ⚪ not checked**<br>Caption: **Angela Beard, who scored the first goal against Uzbekistan in March**<br>2015 · CC BY 2.0 · [source](https://commons.wikimedia.org/wiki/File:Angela_Beard_playing_for_Brisbane_Roar_FC_vs_Melbourne_City_FC_(cropped).jpg)
 <br clear="left">
 
 <img src="../docs/photos/c/13df9c3f5d496d2a-640.jpg" width="240" align="left" hspace="10">
 
-**4. 🟢 OK**<br>Caption: **Jaclyn Sawicki**<br>2025 · CC BY 4.0 · [source](https://commons.wikimedia.org/wiki/File:Jaclyn_Sawicki_in_2025.jpg)<br>AI sees: _Jaclyn Sawicki wearing a Philippines national team jersey_
+**4. ⚪ not checked**<br>Caption: **Jaclyn Sawicki, who headed the Filipinas' second goal against Uzbekistan**<br>2025 · CC BY 4.0 · [source](https://commons.wikimedia.org/wiki/File:Jaclyn_Sawicki_in_2025.jpg)
 <br clear="left">
 
 ---
