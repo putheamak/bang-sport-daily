@@ -743,17 +743,17 @@
     - commons: "File:Picbuakaw.jpg"
       caption: "Thailand's Buakaw Banchamek, two-time K-1 World MAX champion, who lost his last fight in Japan to Taio Asahisa"
 
-# 30 Dec 2026: the auto photo for 'Mitchell Baker' was WRONG (Mozilla's Mitchell Baker), removed. Squad photo as
-# cover, Herdman and Ivar Jenner (all free Commons files, as on the 11 Dec Indonesia story).
+# 30 Dec 2026: the auto photo for 'Mitchell Baker' was WRONG (Mozilla's Mitchell Baker), removed.
+# Ivar Jenner as cover (the squad photo was the 11 Dec story's cover), then Herdman and the squad.
 2026-12-30-news-98bdf9:
   mode: replace
   photos:
-    - commons: "File:Group_photo_of_Indonesia_national_football_team.jpg"
-      caption: "Indonesia's national team, June 2025"
-    - commons: "File:John_Herdman_WC2022.jpg"
-      caption: "John Herdman, Indonesia's head coach since January 2026"
     - commons: "File:Ivar_Jenner_(Indonesia-China_5_June_2025).jpg"
       caption: "Ivar Jenner, the only Indonesia player to appear in all 12 matches of 2026"
+    - commons: "File:John_Herdman_WC2022.jpg"
+      caption: "John Herdman, Indonesia's head coach since January 2026"
+    - commons: "File:Group_photo_of_Indonesia_national_football_team.jpg"
+      caption: "Indonesia's national team, June 2025"
 
 # 30 Dec 2026: Carlos Yulo added (the automatic search refused the small file; it is public domain).
 2026-12-30-news-f28ef1:
