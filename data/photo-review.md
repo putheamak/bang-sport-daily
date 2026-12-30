@@ -1,4 +1,4 @@
-# Photo review — 2026-12-30
+# Photo review — 2026-12-31
 
 Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look at: 0**
 
@@ -85,46 +85,6 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 <img src="../docs/photos/c/8701017b6135d5f0.jpg" width="240" align="left" hspace="10">
 
 **3. 🟢 OK**<br>Caption: **Mao Asada**<br>2014 · CC BY-SA 3.0 · [source](https://commons.wikimedia.org/wiki/File:Mao_Asada_Podium_2014_World_Championships.jpg)<br>AI sees: _Mao Asada holding a medal and flowers on the podium_
-<br clear="left">
-
----
-
-## ✅ live · 28 Fights, No Defeats: Pich Sambath's Record Year in Kun Khmer
-`2026-12-27-news-b6c621` · 2026-12-27
-
-<img src="../docs/photos/pich-sambath-sophann-2026.jpg" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **Pich Sambath (left) with the Krud Kun Khmer 60 kg belt in November 2024, and his coach Pich Sophann in his gym**<br>2024 · CC0 / CC BY 4.0 · [source](https://commons.wikimedia.org/wiki/File:Pich_Sambath_Wins_A_New_Krud_Kun_Khmer_60Kg_Title_Champion_-Nov_16_2024.jpg)
-<br clear="left">
-
-<img src="../docs/photos/c/9f46ec9c44aa93c1-640.jpg" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **Pich Sambath after winning the Krud Kun Khmer 60 kg title on 16 November 2024**<br>2024 · CC0 · [source](https://commons.wikimedia.org/wiki/File:Pich_Sambath_Wins_A_New_Krud_Kun_Khmer_60Kg_Title_Champion_-Nov_16_2024.jpg)
-<br clear="left">
-
-<img src="../docs/photos/c/d274d17a5100b244-640.jpg" width="240" align="left" hspace="10">
-
-**3. 🟢 OK**<br>Caption: **A knee strike in a Kun Khmer bout**<br>2023 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Kneestrike_kun_khmer.jpg)
-<br clear="left">
-
----
-
-## ✅ live · Five Grandmasters, One Point: Vietnam's 15-Year-Old Dau Khuong Duy Has a Hard First Day at the World Rapid
-`2026-12-27-news-20c56a` · 2026-12-27
-
-<img src="../docs/photos/c/e0821dd9b9f76329-640.jpg" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **Vietnam's Dau Khuong Duy at the 2026 Chess Olympiad, his first for the men's team**<br>2026 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Dau_Khuong_Duy_2026_Olympiad_(cropped).jpg)
-<br clear="left">
-
-<img src="../docs/photos/c/d5feb7f2eb2ddc87-640.jpg" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **Magnus Carlsen, defending champion in both rapid and blitz (photo from 2023)**<br>2023 · CC BY-SA 2.0 · [source](https://commons.wikimedia.org/wiki/File:Magnus_Carlsen_Tata_2023_-_71_(cropped_v4).jpg)
-<br clear="left">
-
-<img src="../docs/photos/c/48607315334fa935-640.jpg" width="240" align="left" hspace="10">
-
-**3. 🟢 OK**<br>Caption: **Alexey Sarana, who led the Open rapid with 5/5 after day one (photo from June 2026)**<br>2026 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Alexey_Sarana_in_June_2026.jpg)
 <br clear="left">
 
 ---
