@@ -92,27 +92,30 @@
     },
     "images": [
       {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Mitchell_Baker_2009_crop.png/1280px-Mitchell_Baker_2009_crop.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "page": "https://commons.wikimedia.org/wiki/File:Mitchell_Baker_2009_crop.png",
-        "artist": "Joi Ito, cropped by User:Vaticidalprophet",
-        "license": "CC BY 2.0",
-        "license_url": "https://creativecommons.org/licenses/by/2.0",
-        "description": "Mitchell Baker in 2009",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Group_photo_of_Indonesia_national_football_team.jpg/1280px-Group_photo_of_Indonesia_national_football_team.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Group_photo_of_Indonesia_national_football_team.jpg",
+        "artist": "BPMI Sekretariat Presiden/Muchlis Jr",
+        "license": "Public domain",
+        "license_url": "",
+        "description": "President Prabowo Subianto said that the Indonesia national football team's victory against the People's Republic of China (PRC) on the Asian Qualification for the 2026 FIFA World Cup was a big step f",
         "width": 1200,
-        "height": 1234,
-        "year": 2009,
-        "subject": "Mitchell Baker",
-        "asked": "Mitchell Baker",
-        "page_title": "Mitchell Baker",
-        "check": {
-          "v": 2,
-          "key": "https://commons.wikimedia.org/wiki/file:mitchell_baker_2009_crop.png|Mitchell Baker",
-          "verdict": "wrong",
-          "flags": [],
-          "shows": "Mitchell Baker, executive chairwoman of the Mozilla Corporation",
-          "reason": "This is tech executive Mitchell Baker, mistakenly used instead of a football figure associated with the sport story.",
-          "by": "ai"
-        }
+        "height": 780,
+        "year": 2025,
+        "subject": "Indonesia's national team, June 2025",
+        "editor": true
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/John_Herdman_WC2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File:John_Herdman_WC2022.jpg",
+        "artist": "Hossein Zohrevand",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "description": "Canadian football coach John Herdman with the national Canadian football team on the world cup 2022 in Qatar. First game against Belgium.",
+        "width": 1200,
+        "height": 1650,
+        "year": 2022,
+        "subject": "John Herdman, Indonesia's head coach since January 2026",
+        "editor": true
       },
       {
         "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Ivar_Jenner_%28Indonesia-China_5_June_2025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -124,18 +127,8 @@
         "width": 1200,
         "height": 1800,
         "year": 2025,
-        "subject": "Ivar Jenner",
-        "asked": "Ivar Jenner",
-        "page_title": "Ivar Jenner",
-        "check": {
-          "v": 2,
-          "key": "https://commons.wikimedia.org/wiki/file:ivar_jenner_(indonesia-china_5_june_2025).jpg|Ivar Jenner",
-          "verdict": "ok",
-          "flags": [],
-          "shows": "Ivar Jenner in Indonesia national football team jersey",
-          "reason": "The image correctly shows Indonesian footballer Ivar Jenner wearing his national team kit with number 18.",
-          "by": "ai"
-        }
+        "subject": "Ivar Jenner, the only Indonesia player to appear in all 12 matches of 2026",
+        "editor": true
       }
     ],
     "standards": [
@@ -159,7 +152,8 @@
         "area": "sources",
         "msg": "No major or official outlet among the sources (e.g. BBC, Reuters, AP, ESPN, the Guardian, FIFA/UEFA/AFC, the club or federation)"
       }
-    ]
+    ],
+    "photos_override": "{\"mode\": \"replace\", \"photos\": [{\"caption\": \"Indonesia's national team, June 2025\", \"commons\": \"File:Group_photo_of_Indonesia_national_football_team.jpg\"}, {\"caption\": \"John Herdman, Indonesia's head coach since January 2026\", \"commons\": \"File:John_Herdman_WC2022.jpg\"}, {\"caption\": \"Ivar Jenner, the only Indonesia player to appear in all 12 matches of 2026\", \"commons\": \"File:Ivar_Jenner_(Indonesia-China_5_June_2025).jpg\"}]}"
   },
   {
     "id": "2026-12-30-news-f28ef1",
@@ -167,7 +161,7 @@
     "date": "2026-12-30",
     "created": "2026-12-30T14:49:44+07:00",
     "type": "news",
-    "status": "draft",
+    "status": "published",
     "model": "editor",
     "sport": "olympic",
     "tags": [
@@ -261,7 +255,16 @@
         "url": "https://bangsportdaily.com/en/from-no-53-to-the-top-15-alex-eala-heads-for-melbourne-and-h.html"
       }
     ],
-    "published_to": [],
+    "published_to": [
+      {
+        "channel": "telegram-en",
+        "at": "2026-12-30T14:53:46+07:00"
+      },
+      {
+        "channel": "telegram-zh",
+        "at": "2026-12-30T14:53:47+07:00"
+      }
+    ],
     "en": {
       "headline": "Two Curling Teams, the Filipinas and a 5.91m Record: The Philippines' Year of Firsts and What 2027 Brings",
       "subheadline": "Both curling teams reached their first World Championships, the Filipinas will open their second World Cup against the United States, and EJ Obiena and Carlos Yulo struck gold in Nagoya.",
@@ -278,6 +281,19 @@
       "social_post": "两支冰壶队首次进军世锦赛，菲律宾女足重返世界杯，奥比纳和尤洛在名古屋夺金：回顾菲律宾体育的2026年，展望2027年。#菲律宾 #冰壶 #亚运会"
     },
     "images": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Carlos_Yulo-20240813-FilOlympians-ph8-1_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File:Carlos_Yulo-20240813-FilOlympians-ph8-1_(cropped).jpg",
+        "artist": "Presidential Communications Operations Office",
+        "license": "Public domain",
+        "license_url": "",
+        "description": "President Ferdinand R. Marcos Jr. honored 22 Filipino Olympians on Tuesday in a solemn ceremony at Malacañan Palace, where he awarded a total of PhP50 million in cash, Medals of Merit, and Presidentia",
+        "width": 1200,
+        "height": 1542,
+        "year": 2024,
+        "subject": "Carlos Yulo, who won floor and vault gold at the 2026 Asian Games",
+        "editor": true
+      },
       {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/EJ_Obiena_at_the_2026_Wanda_Diamond_League_Athletissima_athletics_competition.jpg/1280px-EJ_Obiena_at_the_2026_Wanda_Diamond_League_Athletissima_athletics_competition.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "page": "https://commons.wikimedia.org/wiki/File:EJ_Obiena_at_the_2026_Wanda_Diamond_League_Athletissima_athletics_competition.jpg",
@@ -359,7 +375,9 @@
         "area": "sources",
         "msg": "Newest source is 48 days older than the story (2026-11-12). Check for later developments before publishing"
       }
-    ]
+    ],
+    "photos_override": "{\"mode\": \"add\", \"photos\": [{\"caption\": \"Carlos Yulo, who won floor and vault gold at the 2026 Asian Games\", \"commons\": \"File:Carlos_Yulo-20240813-FilOlympians-ph8-1_(cropped).jpg\"}]}",
+    "published_at": "2026-12-30T14:53:47+07:00"
   },
   {
     "id": "2026-12-29-news-f4fa05",

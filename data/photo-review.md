@@ -1,40 +1,50 @@
 # Photo review — 2026-12-30
 
-Drafts and stories published in the last 3 days. **🔴 wrong: 1 · 🟠 to look at: 0**
+Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look at: 0**
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
-
-## 📝 DRAFT · Two Curling Teams, the Filipinas and a 5.91m Record: The Philippines' Year of Firsts and What 2027 Brings
-`2026-12-30-news-f28ef1` · 2026-12-30
-
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/EJ_Obiena_at_the_2026_Wanda_Diamond_League_Athletissima_athletics_competition.jpg/1280px-EJ_Obiena_at_the_2026_Wanda_Diamond_League_Athletissima_athletics_competition.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **EJ Obiena**<br>2026 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:EJ_Obiena_at_the_2026_Wanda_Diamond_League_Athletissima_athletics_competition.jpg)<br>AI sees: _pole vaulter EJ Obiena running with a pole in competition_
-<br clear="left">
-
-<img src="https://upload.wikimedia.org/wikipedia/commons/6/63/Angela_Beard_playing_for_Brisbane_Roar_FC_vs_Melbourne_City_FC_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **Angela Beard**<br>2015 · CC BY 2.0 · [source](https://commons.wikimedia.org/wiki/File:Angela_Beard_playing_for_Brisbane_Roar_FC_vs_Melbourne_City_FC_(cropped).jpg)<br>AI sees: _Angela Beard playing soccer for Brisbane Roar_
-<br clear="left">
-
-<img src="https://upload.wikimedia.org/wikipedia/commons/4/49/Jaclyn_Sawicki_in_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
-
-**3. 🟢 OK**<br>Caption: **Jaclyn Sawicki**<br>2025 · CC BY 4.0 · [source](https://commons.wikimedia.org/wiki/File:Jaclyn_Sawicki_in_2025.jpg)<br>AI sees: _Jaclyn Sawicki wearing a Philippines national team jersey_
-<br clear="left">
-
----
 
 ## 📝 DRAFT · Out of the AFF Cup, Champions of the FIFA ASEAN Cup: Indonesia's First Year Under Herdman in 12 Matches
 `2026-12-30-news-98bdf9` · 2026-12-30
 
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Mitchell_Baker_2009_crop.png/1280px-Mitchell_Baker_2009_crop.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Group_photo_of_Indonesia_national_football_team.jpg/1280px-Group_photo_of_Indonesia_national_football_team.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
 
-**1. 🔴 WRONG** · cover<br>Caption: **Mitchell Baker**<br>2009 · CC BY 2.0 · [source](https://commons.wikimedia.org/wiki/File:Mitchell_Baker_2009_crop.png)<br>AI sees: _Mitchell Baker, executive chairwoman of the Mozilla Corporation_<br>Why: This is tech executive Mitchell Baker, mistakenly used instead of a football figure associated with the sport story.
+**1. ⚪ not checked** · cover<br>Caption: **Indonesia's national team, June 2025**<br>2025 · Public domain · [source](https://commons.wikimedia.org/wiki/File:Group_photo_of_Indonesia_national_football_team.jpg)
+<br clear="left">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/ad/John_Herdman_WC2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+
+**2. ⚪ not checked**<br>Caption: **John Herdman, Indonesia's head coach since January 2026**<br>2022 · CC BY 4.0 · [source](https://commons.wikimedia.org/wiki/File:John_Herdman_WC2022.jpg)
 <br clear="left">
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/4/47/Ivar_Jenner_%28Indonesia-China_5_June_2025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
 
-**2. 🟢 OK**<br>Caption: **Ivar Jenner**<br>2025 · Public domain · [source](https://commons.wikimedia.org/wiki/File:Ivar_Jenner_(Indonesia-China_5_June_2025).jpg)<br>AI sees: _Ivar Jenner in Indonesia national football team jersey_
+**3. ⚪ not checked**<br>Caption: **Ivar Jenner, the only Indonesia player to appear in all 12 matches of 2026**<br>2025 · Public domain · [source](https://commons.wikimedia.org/wiki/File:Ivar_Jenner_(Indonesia-China_5_June_2025).jpg)
+<br clear="left">
+
+---
+
+## ✅ live · Two Curling Teams, the Filipinas and a 5.91m Record: The Philippines' Year of Firsts and What 2027 Brings
+`2026-12-30-news-f28ef1` · 2026-12-30
+
+<img src="../docs/photos/c/c26ba759af66c9d7.jpg" width="240" align="left" hspace="10">
+
+**1. ⚪ not checked** · cover<br>Caption: **Carlos Yulo, who won floor and vault gold at the 2026 Asian Games**<br>2024 · Public domain · [source](https://commons.wikimedia.org/wiki/File:Carlos_Yulo-20240813-FilOlympians-ph8-1_(cropped).jpg)
+<br clear="left">
+
+<img src="../docs/photos/c/96f124fa6eeca77a-640.jpg" width="240" align="left" hspace="10">
+
+**2. 🟢 OK**<br>Caption: **EJ Obiena**<br>2026 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:EJ_Obiena_at_the_2026_Wanda_Diamond_League_Athletissima_athletics_competition.jpg)<br>AI sees: _pole vaulter EJ Obiena running with a pole in competition_
+<br clear="left">
+
+<img src="../docs/photos/c/00ee4aa4d87e33bb-640.jpg" width="240" align="left" hspace="10">
+
+**3. 🟢 OK**<br>Caption: **Angela Beard**<br>2015 · CC BY 2.0 · [source](https://commons.wikimedia.org/wiki/File:Angela_Beard_playing_for_Brisbane_Roar_FC_vs_Melbourne_City_FC_(cropped).jpg)<br>AI sees: _Angela Beard playing soccer for Brisbane Roar_
+<br clear="left">
+
+<img src="../docs/photos/c/13df9c3f5d496d2a-640.jpg" width="240" align="left" hspace="10">
+
+**4. 🟢 OK**<br>Caption: **Jaclyn Sawicki**<br>2025 · CC BY 4.0 · [source](https://commons.wikimedia.org/wiki/File:Jaclyn_Sawicki_in_2025.jpg)<br>AI sees: _Jaclyn Sawicki wearing a Philippines national team jersey_
 <br clear="left">
 
 ---
