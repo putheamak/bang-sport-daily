@@ -92,16 +92,16 @@
     },
     "images": [
       {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Group_photo_of_Indonesia_national_football_team.jpg/1280px-Group_photo_of_Indonesia_national_football_team.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "page": "https://commons.wikimedia.org/wiki/File:Group_photo_of_Indonesia_national_football_team.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Ivar_Jenner_%28Indonesia-China_5_June_2025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File:Ivar_Jenner_(Indonesia-China_5_June_2025).jpg",
         "artist": "BPMI Sekretariat Presiden/Muchlis Jr",
         "license": "Public domain",
         "license_url": "",
         "description": "President Prabowo Subianto said that the Indonesia national football team's victory against the People's Republic of China (PRC) on the Asian Qualification for the 2026 FIFA World Cup was a big step f",
         "width": 1200,
-        "height": 780,
+        "height": 1800,
         "year": 2025,
-        "subject": "Indonesia's national team, June 2025",
+        "subject": "Ivar Jenner, the only Indonesia player to appear in all 12 matches of 2026",
         "editor": true
       },
       {
@@ -118,16 +118,16 @@
         "editor": true
       },
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Ivar_Jenner_%28Indonesia-China_5_June_2025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "page": "https://commons.wikimedia.org/wiki/File:Ivar_Jenner_(Indonesia-China_5_June_2025).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Group_photo_of_Indonesia_national_football_team.jpg/1280px-Group_photo_of_Indonesia_national_football_team.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Group_photo_of_Indonesia_national_football_team.jpg",
         "artist": "BPMI Sekretariat Presiden/Muchlis Jr",
         "license": "Public domain",
         "license_url": "",
         "description": "President Prabowo Subianto said that the Indonesia national football team's victory against the People's Republic of China (PRC) on the Asian Qualification for the 2026 FIFA World Cup was a big step f",
         "width": 1200,
-        "height": 1800,
+        "height": 780,
         "year": 2025,
-        "subject": "Ivar Jenner, the only Indonesia player to appear in all 12 matches of 2026",
+        "subject": "Indonesia's national team, June 2025",
         "editor": true
       }
     ],
@@ -143,7 +143,7 @@
         "msg": "No major or official outlet among the sources (e.g. BBC, Reuters, AP, ESPN, the Guardian, FIFA/UEFA/AFC, the club or federation)"
       }
     ],
-    "photos_override": "{\"mode\": \"replace\", \"photos\": [{\"caption\": \"Indonesia's national team, June 2025\", \"commons\": \"File:Group_photo_of_Indonesia_national_football_team.jpg\"}, {\"caption\": \"John Herdman, Indonesia's head coach since January 2026\", \"commons\": \"File:John_Herdman_WC2022.jpg\"}, {\"caption\": \"Ivar Jenner, the only Indonesia player to appear in all 12 matches of 2026\", \"commons\": \"File:Ivar_Jenner_(Indonesia-China_5_June_2025).jpg\"}]}"
+    "photos_override": "{\"mode\": \"replace\", \"photos\": [{\"caption\": \"Ivar Jenner, the only Indonesia player to appear in all 12 matches of 2026\", \"commons\": \"File:Ivar_Jenner_(Indonesia-China_5_June_2025).jpg\"}, {\"caption\": \"John Herdman, Indonesia's head coach since January 2026\", \"commons\": \"File:John_Herdman_WC2022.jpg\"}, {\"caption\": \"Indonesia's national team, June 2025\", \"commons\": \"File:Group_photo_of_Indonesia_national_football_team.jpg\"}]}"
   },
   {
     "id": "2026-12-30-news-f28ef1",

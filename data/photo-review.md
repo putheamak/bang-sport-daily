@@ -7,9 +7,9 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 ## 📝 DRAFT · Out of the AFF Cup, Champions of the FIFA ASEAN Cup: Indonesia's First Year Under Herdman in 12 Matches
 `2026-12-30-news-98bdf9` · 2026-12-30
 
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Group_photo_of_Indonesia_national_football_team.jpg/1280px-Group_photo_of_Indonesia_national_football_team.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+<img src="https://upload.wikimedia.org/wikipedia/commons/4/47/Ivar_Jenner_%28Indonesia-China_5_June_2025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
 
-**1. ⚪ not checked** · cover<br>Caption: **Indonesia's national team, June 2025**<br>2025 · Public domain · [source](https://commons.wikimedia.org/wiki/File:Group_photo_of_Indonesia_national_football_team.jpg)
+**1. ⚪ not checked** · cover<br>Caption: **Ivar Jenner, the only Indonesia player to appear in all 12 matches of 2026**<br>2025 · Public domain · [source](https://commons.wikimedia.org/wiki/File:Ivar_Jenner_(Indonesia-China_5_June_2025).jpg)
 <br clear="left">
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/a/ad/John_Herdman_WC2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
@@ -17,9 +17,9 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 **2. ⚪ not checked**<br>Caption: **John Herdman, Indonesia's head coach since January 2026**<br>2022 · CC BY 4.0 · [source](https://commons.wikimedia.org/wiki/File:John_Herdman_WC2022.jpg)
 <br clear="left">
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/4/47/Ivar_Jenner_%28Indonesia-China_5_June_2025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Group_photo_of_Indonesia_national_football_team.jpg/1280px-Group_photo_of_Indonesia_national_football_team.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
 
-**3. ⚪ not checked**<br>Caption: **Ivar Jenner, the only Indonesia player to appear in all 12 matches of 2026**<br>2025 · Public domain · [source](https://commons.wikimedia.org/wiki/File:Ivar_Jenner_(Indonesia-China_5_June_2025).jpg)
+**3. ⚪ not checked**<br>Caption: **Indonesia's national team, June 2025**<br>2025 · Public domain · [source](https://commons.wikimedia.org/wiki/File:Group_photo_of_Indonesia_national_football_team.jpg)
 <br clear="left">
 
 ---
