@@ -135,17 +135,7 @@
       {
         "level": "BLOCK",
         "area": "photos",
-        "msg": "Photo 1 (cover) captioned 'Mitchell Baker' looks WRONG (shows Mitchell Baker, executive chairwoman of the Mozilla Corporation; This is tech executive Mitchell Baker, mistakenly used instead of a football figure associated with the sport story.). Replace or remove it in photos.yaml — see data/photo-review.md"
-      },
-      {
-        "level": "BLOCK",
-        "area": "photos",
-        "msg": "Only 1 picture(s). Rule: at least 2 relevant pictures (people in the story, venue, match card). Add free photos in photos.yaml, or use publish-anyway if no free photo exists"
-      },
-      {
-        "level": "WARN",
-        "area": "photos",
-        "msg": "Cover photo is from 2009. Use the most recent free photo available (for example the latest title celebration), even if it is not from this event"
+        "msg": "The cover photo is already the cover of another recent story. Choose a different free photo in photos.yaml (a person in the story, another view of the venue), or use publish-anyway if none exists"
       },
       {
         "level": "WARN",
