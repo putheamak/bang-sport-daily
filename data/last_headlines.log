@@ -1,73 +1,73 @@
-2026-12-30 16:01:48,525 INFO BBC Sport                         36 items
-2026-12-30 16:01:48,634 INFO The Guardian Sport                21 items
-2026-12-30 16:01:48,691 INFO ESPN                              42 items
-2026-12-30 16:01:48,799 INFO Sky Sports                        20 items
-2026-12-30 16:01:49,288 WARNING Feed unreadable Google News – Sports (EN): <unknown>:2:252: not well-formed (invalid token)
-2026-12-30 16:01:49,548 WARNING Feed unreadable Google News – 体育 (ZH): <unknown>:2:252: not well-formed (invalid token)
-2026-12-30 16:01:49,998 WARNING Feed unreadable Google News – Спорт (RU): <unknown>:2:252: not well-formed (invalid token)
-2026-12-30 16:08:35,742 WARNING Feed unreadable Championat: <urlopen error [Errno 110] Connection timed out>
-2026-12-30 16:08:36,443 INFO Sports.ru                         19 items
-2026-12-30 16:08:38,415 INFO Спорт-Экспресс                   327 items
-2026-12-30 16:08:39,307 INFO РИА Новости Спорт                 20 items
-2026-12-30 16:08:39,804 INFO 中国新闻网 体育                           6 items
-2026-12-30 16:08:40,234 INFO Google News – Cambodia sport      29 items
-2026-12-30 16:08:40,704 INFO Google News – Southeast Asia sport  52 items
-2026-12-30 16:08:41,233 INFO Google News – Combat promotions   91 items
-2026-12-30 16:08:41,535 INFO Google News – Boxing              22 items
-2026-12-30 16:08:41,755 INFO Google News – Kun Khmer            5 items
-2026-12-30 16:08:41,915 INFO Google News – គុនខ្មែរ (Khmer)     0 items
-2026-12-30 16:08:42,440 INFO Google News – Единоборства (RU)   99 items
-2026-12-30 16:08:42,826 INFO Google News – 格斗 (ZH)             25 items
-2026-12-30 16:08:42,958 INFO MMA Fighting                      10 items
-2026-12-30 16:08:43,243 INFO Google News – Khmer Times sport   20 items
-2026-12-30 16:08:43,455 INFO BBC Sport – Tennis                 1 items
-2026-12-30 16:08:43,781 INFO BBC Sport – Formula 1              1 items
-2026-12-30 16:08:44,097 INFO BBC Sport – Cricket               10 items
-2026-12-30 16:08:44,458 INFO BBC Sport – Boxing                 0 items
-2026-12-30 16:08:44,794 INFO BBC Sport – Athletics              1 items
-2026-12-30 16:08:45,009 INFO The Guardian – Tennis              3 items
-2026-12-30 16:08:45,198 INFO The Guardian – Formula 1           1 items
-2026-12-30 16:08:45,405 INFO The Guardian – Cricket            14 items
-2026-12-30 16:08:45,478 INFO Sherdog                           16 items
-2026-12-30 16:08:45,584 INFO Sky Sports – Football             18 items
-2026-12-30 16:15:29,438 WARNING Feed unreadable Чемпионат – Теннис: <urlopen error [Errno 110] Connection timed out>
-2026-12-30 16:22:14,942 WARNING Feed unreadable Чемпионат – Хоккей: <urlopen error [Errno 110] Connection timed out>
-2026-12-30 16:22:15,022 INFO MMA Fighting – latest             10 items
-2026-12-30 16:22:15,209 INFO BBC Sport – Football              33 items
-2026-12-30 16:22:15,333 INFO The Guardian – Football           17 items
-2026-12-30 16:22:15,648 INFO Yahoo Sports – Soccer             49 items
-2026-12-30 16:22:15,944 INFO Yahoo Sports – MMA                26 items
-2026-12-30 16:22:16,587 INFO Yahoo Sports – Tennis             44 items
-2026-12-30 16:22:17,404 INFO Yahoo Sports – NBA                48 items
-2026-12-30 16:22:17,559 INFO The Independent – Sport           26 items
-2026-12-30 16:22:18,172 INFO Google News – Football            86 items
-2026-12-30 16:22:18,600 INFO Google News – 足球 (ZH)             96 items
-2026-12-30 16:22:19,100 INFO Google News – Футбол (RU)         98 items
-2026-12-30 16:22:19,600 INFO Google News – Tennis              75 items
-2026-12-30 16:22:20,155 INFO Google News – Basketball          93 items
-2026-12-30 16:22:20,681 INFO Google News – Motorsport          99 items
-2026-12-30 16:22:21,189 INFO Google News – Badminton, athletics, table tennis  78 items
-2026-12-30 16:22:21,736 INFO Google News – Cricket             91 items
-2026-12-30 16:22:22,187 INFO Google News – 网球与篮球 (ZH)          93 items
-2026-12-30 16:22:22,640 INFO Google News – 羽毛球与乒乓 (ZH)         77 items
-2026-12-30 16:22:23,176 INFO Google News – Теннис и баскетбол (RU)  99 items
-2026-12-30 16:22:23,685 INFO Google News – Формула-1 и биатлон (RU)  98 items
-2026-12-30 16:22:23,889 INFO Google News – AKP sport            0 items
-2026-12-30 16:22:24,104 INFO Google News – Cambodianess sport   0 items
-2026-12-30 16:22:24,369 INFO Google News – Cambodian Premier League  13 items
-2026-12-30 16:22:24,564 INFO Google News – Phnom Penh Post sport   3 items
-2026-12-30 16:22:24,818 WARNING Feed unreadable DAP News (Khmer): <unknown>:2:0: syntax error
-2026-12-30 16:22:26,637 INFO Kampuchea Thmey (Khmer)            2 items
-2026-12-30 16:22:27,921 INFO KBN News (Khmer)                   0 items
-2026-12-30 16:22:29,332 INFO ASEAN Football Federation          0 items
-2026-12-30 16:22:29,635 INFO Google News – AFC ASEAN            3 items
-2026-12-30 16:22:30,088 INFO Google News – ESPN ASEAN football   3 items
-2026-12-30 16:22:30,212 INFO Malay Mail – Sports               15 items
-2026-12-30 16:22:30,861 INFO Inquirer Sports                   33 items
-2026-12-30 16:22:32,032 INFO Tiebreaker Times                  10 items
-2026-12-30 16:22:33,077 INFO VnExpress – Sports                 7 items
-2026-12-30 16:22:35,114 INFO Bangkok Post – Sports              5 items
-2026-12-30 16:22:35,425 INFO The Straits Times – Sport         50 items
-2026-12-30 16:22:38,461 INFO Candidate stories after clustering: 1948
-2026-12-30 16:22:38,552 INFO Stories kept out of Google: 78
-2026-12-30 16:22:43,237 INFO Website built: 184 published stories, 541 pages
+2026-12-30 20:11:44,513 INFO BBC Sport                         36 items
+2026-12-30 20:11:44,820 INFO The Guardian Sport                18 items
+2026-12-30 20:11:44,938 INFO ESPN                               0 items
+2026-12-30 20:11:45,116 INFO Sky Sports                        20 items
+2026-12-30 20:11:45,644 INFO Google News – Sports (EN)         57 items
+2026-12-30 20:11:46,472 INFO Google News – 体育 (ZH)             53 items
+2026-12-30 20:11:46,926 INFO Google News – Спорт (RU)          52 items
+2026-12-30 20:11:48,597 INFO Championat                        31 items
+2026-12-30 20:11:49,304 INFO Sports.ru                         15 items
+2026-12-30 20:11:50,985 INFO Спорт-Экспресс                   344 items
+2026-12-30 20:11:52,036 INFO РИА Новости Спорт                 20 items
+2026-12-30 20:11:53,388 INFO 中国新闻网 体育                           4 items
+2026-12-30 20:11:53,891 INFO Google News – Cambodia sport      29 items
+2026-12-30 20:11:54,459 INFO Google News – Southeast Asia sport  57 items
+2026-12-30 20:11:55,134 INFO Google News – Combat promotions   93 items
+2026-12-30 20:11:55,536 INFO Google News – Boxing              26 items
+2026-12-30 20:11:55,812 INFO Google News – Kun Khmer            5 items
+2026-12-30 20:11:56,019 INFO Google News – គុនខ្មែរ (Khmer)     0 items
+2026-12-30 20:11:56,682 INFO Google News – Единоборства (RU)   99 items
+2026-12-30 20:11:57,179 INFO Google News – 格斗 (ZH)             19 items
+2026-12-30 20:11:57,512 INFO MMA Fighting                      10 items
+2026-12-30 20:11:57,832 INFO Google News – Khmer Times sport   23 items
+2026-12-30 20:11:57,989 INFO BBC Sport – Tennis                 1 items
+2026-12-30 20:11:58,131 INFO BBC Sport – Formula 1              1 items
+2026-12-30 20:11:58,350 INFO BBC Sport – Cricket               10 items
+2026-12-30 20:11:58,613 INFO BBC Sport – Boxing                 0 items
+2026-12-30 20:11:58,855 INFO BBC Sport – Athletics              1 items
+2026-12-30 20:11:59,071 INFO The Guardian – Tennis              2 items
+2026-12-30 20:11:59,271 INFO The Guardian – Formula 1           1 items
+2026-12-30 20:11:59,485 INFO The Guardian – Cricket            11 items
+2026-12-30 20:11:59,685 INFO Sherdog                           20 items
+2026-12-30 20:11:59,807 INFO Sky Sports – Football             18 items
+2026-12-30 20:12:00,686 INFO Чемпионат – Теннис                31 items
+2026-12-30 20:12:01,777 INFO Чемпионат – Хоккей                28 items
+2026-12-30 20:12:01,904 INFO MMA Fighting – latest             10 items
+2026-12-30 20:12:02,235 INFO BBC Sport – Football              30 items
+2026-12-30 20:12:02,431 INFO The Guardian – Football           17 items
+2026-12-30 20:12:02,992 INFO Yahoo Sports – Soccer             47 items
+2026-12-30 20:12:03,398 INFO Yahoo Sports – MMA                41 items
+2026-12-30 20:12:03,744 INFO Yahoo Sports – Tennis             45 items
+2026-12-30 20:12:04,371 INFO Yahoo Sports – NBA                47 items
+2026-12-30 20:12:04,575 INFO The Independent – Sport           33 items
+2026-12-30 20:12:04,913 WARNING Feed unreadable Google News – Football: <unknown>:2:252: not well-formed (invalid token)
+2026-12-30 20:12:05,499 INFO Google News – 足球 (ZH)             97 items
+2026-12-30 20:12:06,178 INFO Google News – Футбол (RU)         88 items
+2026-12-30 20:12:06,795 INFO Google News – Tennis              84 items
+2026-12-30 20:12:07,419 INFO Google News – Basketball          98 items
+2026-12-30 20:12:07,984 INFO Google News – Motorsport          99 items
+2026-12-30 20:12:08,392 WARNING Feed unreadable Google News – Badminton, athletics, table tennis: <unknown>:2:252: not well-formed (invalid token)
+2026-12-30 20:12:08,960 INFO Google News – Cricket             94 items
+2026-12-30 20:12:09,511 INFO Google News – 网球与篮球 (ZH)          91 items
+2026-12-30 20:12:10,024 INFO Google News – 羽毛球与乒乓 (ZH)         72 items
+2026-12-30 20:12:10,669 INFO Google News – Теннис и баскетбол (RU)  94 items
+2026-12-30 20:12:11,316 INFO Google News – Формула-1 и биатлон (RU)  97 items
+2026-12-30 20:12:11,565 INFO Google News – AKP sport            0 items
+2026-12-30 20:12:11,817 INFO Google News – Cambodianess sport   0 items
+2026-12-30 20:12:12,133 INFO Google News – Cambodian Premier League  15 items
+2026-12-30 20:12:12,465 INFO Google News – Phnom Penh Post sport   3 items
+2026-12-30 20:12:14,375 INFO DAP News (Khmer)                   0 items
+2026-12-30 20:12:17,279 INFO Kampuchea Thmey (Khmer)            2 items
+2026-12-30 20:12:18,801 INFO KBN News (Khmer)                   0 items
+2026-12-30 20:12:23,006 INFO ASEAN Football Federation          5 items
+2026-12-30 20:12:23,328 INFO Google News – AFC ASEAN            3 items
+2026-12-30 20:12:23,848 INFO Google News – ESPN ASEAN football   3 items
+2026-12-30 20:12:24,060 INFO Malay Mail – Sports               10 items
+2026-12-30 20:12:25,006 INFO Inquirer Sports                   33 items
+2026-12-30 20:12:25,882 INFO Tiebreaker Times                  10 items
+2026-12-30 20:12:27,372 INFO VnExpress – Sports                 7 items
+2026-12-30 20:12:29,746 INFO Bangkok Post – Sports              5 items
+2026-12-30 20:12:30,001 INFO The Straits Times – Sport         50 items
+2026-12-30 20:12:34,019 INFO Candidate stories after clustering: 2016
+2026-12-30 20:12:34,162 INFO Stories kept out of Google: 78
+2026-12-30 20:12:40,635 INFO Website built: 184 published stories, 541 pages
