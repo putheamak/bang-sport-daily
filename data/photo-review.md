@@ -4,6 +4,16 @@ Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
+## 📝 DRAFT · Muay Thai Is In, Kun Khmer Is Not: What Malaysia's 2027 SEA Games Programme Leaves Cambodia
+`2026-12-31-news-437a52` · 2026-12-31
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5b/Morodok_Techno_Stadium_in_2021.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+
+**1. 🟢 OK** · cover<br>Caption: **Morodok Techo National Stadium**<br>2021 · CC BY-SA 3.0 · [source](https://commons.wikimedia.org/wiki/File:Morodok_Techno_Stadium_in_2021.png)<br>AI sees: _interior of Morodok Techo National Stadium in Cambodia_
+<br clear="left">
+
+---
+
 ## ✅ live · Two Curling Teams, the Filipinas and a 5.91m Record: The Philippines' Year of Firsts and What 2027 Brings
 `2026-12-30-news-f28ef1` · 2026-12-30
 
