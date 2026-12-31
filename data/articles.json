@@ -75,54 +75,6 @@
     },
     "images": [
       {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/S%C3%A2n_v%E1%BA%ADn_%C4%91%E1%BB%99ng_Thi%C3%AAn_Tr%C6%B0%E1%BB%9Dng.jpg/1280px-S%C3%A2n_v%E1%BA%ADn_%C4%91%E1%BB%99ng_Thi%C3%AAn_Tr%C6%B0%E1%BB%9Dng.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "page": "https://commons.wikimedia.org/wiki/File:S%C3%A2n_v%E1%BA%ADn_%C4%91%E1%BB%99ng_Thi%C3%AAn_Tr%C6%B0%E1%BB%9Dng.jpg",
-        "artist": "ThoseDaysAreGone",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "description": "Sân Thiên Trường",
-        "width": 1200,
-        "height": 800,
-        "year": 2022,
-        "subject": "Thiên Trường Stadium",
-        "asked": "Thien Truong Stadium",
-        "page_title": "Thiên Trường Stadium",
-        "check": {
-          "v": 2,
-          "key": "https://commons.wikimedia.org/wiki/file:s%c3%a2n_v%e1%ba%adn_%c4%91%e1%bb%99ng_thi%c3%aan_tr%c6%b0%e1%bb%9dng.jpg|Thiên Trường Stadium",
-          "verdict": "ok",
-          "flags": [],
-          "shows": "Thiên Trường Stadium in Nam Định, Vietnam",
-          "reason": "The image shows Thiên Trường Stadium configured for football, matching the venue's distinctive grandstand roof and seating.",
-          "by": "ai"
-        }
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Hang_Day.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "page": "https://commons.wikimedia.org/wiki/File:Hang_Day.jpg",
-        "artist": "Riehjkd",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "description": "Hangday.png",
-        "width": 1200,
-        "height": 800,
-        "year": 2018,
-        "subject": "Hàng Đẫy Stadium",
-        "asked": "Hang Day Stadium",
-        "page_title": "Hàng Đẫy Stadium",
-        "check": {
-          "v": 2,
-          "key": "https://commons.wikimedia.org/wiki/file:hang_day.jpg|Hàng Đẫy Stadium",
-          "verdict": "wrong",
-          "flags": [
-            "asked for 'Hang Day Stadium' but the photo comes from the page 'Hàng Đẫy Stadium'"
-          ],
-          "shows": "Hàng Đẫy Stadium in Hanoi with empty stands and running track",
-          "reason": "The image accurately shows Hàng Đẫy Stadium in Hanoi, identifiable by its yellow and blue stands and layout.",
-          "by": "ai"
-        }
-      },
-      {
         "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Leo_Artur_6HN07113_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
         "page": "https://commons.wikimedia.org/wiki/File:Leo_Artur_6HN07113_(cropped).jpg",
         "artist": "AxitTDTbenzoic",
@@ -132,18 +84,21 @@
         "width": 1200,
         "height": 1501,
         "year": 2026,
-        "subject": "Léo Artur",
-        "asked": "Leo Artur",
-        "page_title": "Léo Artur",
-        "check": {
-          "v": 2,
-          "key": "https://commons.wikimedia.org/wiki/file:leo_artur_6hn07113_(cropped).jpg|Léo Artur",
-          "verdict": "ok",
-          "flags": [],
-          "shows": "Footballer Léo Artur wearing a Cong An Ha Noi FC shirt",
-          "reason": "The photo clearly shows Brazilian footballer Léo Artur in his Cong An Ha Noi FC club apparel.",
-          "by": "ai"
-        }
+        "subject": "Leo Artur, who scored in Cong An Ha Noi's 5-2 win over Bac Ninh, in 2026",
+        "editor": true
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/S%C3%A2n_v%E1%BA%ADn_%C4%91%E1%BB%99ng_Thi%C3%AAn_Tr%C6%B0%E1%BB%9Dng.jpg/1280px-S%C3%A2n_v%E1%BA%ADn_%C4%91%E1%BB%99ng_Thi%C3%AAn_Tr%C6%B0%E1%BB%9Dng.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:S%C3%A2n_v%E1%BA%ADn_%C4%91%E1%BB%99ng_Thi%C3%AAn_Tr%C6%B0%E1%BB%9Dng.jpg",
+        "artist": "ThoseDaysAreGone",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "Sân Thiên Trường",
+        "width": 1200,
+        "height": 800,
+        "year": 2022,
+        "subject": "Thien Truong Stadium, home of league leaders Thep Xanh Nam Dinh",
+        "editor": true
       }
     ],
     "standards": [
@@ -161,7 +116,8 @@
     "updated_at": "2026-12-31T14:36:04+07:00",
     "lang_updated": {
       "zh": "2026-12-31T14:36:04+07:00"
-    }
+    },
+    "photos_override": "{\"mode\": \"replace\", \"photos\": [{\"caption\": \"Leo Artur, who scored in Cong An Ha Noi's 5-2 win over Bac Ninh, in 2026\", \"commons\": \"File:Leo_Artur_6HN07113_(cropped).jpg\"}, {\"caption\": \"Thien Truong Stadium, home of league leaders Thep Xanh Nam Dinh\", \"commons\": \"File:Sân_vận_động_Thiên_Trường.jpg\"}]}"
   },
   {
     "id": "2026-12-31-news-437a52",
