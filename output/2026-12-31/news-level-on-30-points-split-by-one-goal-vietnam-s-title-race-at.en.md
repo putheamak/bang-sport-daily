@@ -12,7 +12,7 @@ Nam Dinh secured top spot at the halfway mark by coming from behind to beat Hano
 
 Cong An Ha Noi, the defending champions under Alexandre Polking, drew level on points with a 5-2 win over Bac Ninh in a rescheduled match on 25 December. Nguyen Dinh Bac scored twice, and Nguyen Quang Hai and Leo Artur were also on the scoresheet. It was not enough to go top, Bao Lao Cai noted, because of the goal difference.
 
-The race is not only a two-club affair. Ninh Binh have 25 points and Hanoi FC 24, and Thethaovanhoa counts both as contenders. Cong An TP.HCM have fallen away: they are seventh on 17 points after a 3-0 defeat at Dong Nai City, and they are under an interim coach, Phung Thanh Phuong, since Arthur Diles left.
+The race is not only between two clubs. Ninh Binh have 25 points and Hanoi FC 24, and Thethaovanhoa counts both as contenders. Cong An TP.HCM have fallen away: they are seventh on 17 points after a 3-0 defeat at Dong Nai City, and they are under an interim coach, Phung Thanh Phuong, since Arthur Diles left.
 
 ## Viettel at the bottom
 
