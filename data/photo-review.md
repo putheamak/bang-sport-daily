@@ -7,19 +7,14 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 ## 📝 DRAFT · Muay Thai Is In, Kun Khmer Is Not: What Malaysia's 2027 SEA Games Programme Leaves Cambodia
 `2026-12-31-news-437a52` · 2026-12-31
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/7/7d/Bjalilinterior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+<img src="../docs/photos/sea-games-2027-kun-khmer-bukit-jalil.jpg" width="240" align="left" hspace="10">
 
-**1. ⚪ not checked** · cover<br>Caption: **Bukit Jalil National Stadium in Kuala Lumpur, where the 2027 SEA Games will close**<br>2007 · Public domain · [source](https://commons.wikimedia.org/wiki/File:Bjalilinterior.jpg)
-<br clear="left">
-
-<img src="https://upload.wikimedia.org/wikipedia/commons/6/65/Kneestrike_kun_khmer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
-
-**2. ⚪ not checked**<br>Caption: **A knee strike in a Kun Khmer match. The sport is not on the 2027 SEA Games programme**<br>2023 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Kneestrike_kun_khmer.jpg)
+**1. ⚪ not checked** · cover<br>Caption: **Left: a Kun Khmer match in Cambodia. Right: Bukit Jalil National Stadium, where the 2027 SEA Games will close**<br>2007 · CC BY-SA 4.0 / Public domain · [source](https://commons.wikimedia.org/wiki/File:Kneestrike_kun_khmer.jpg)
 <br clear="left">
 
 <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/THA_vs_LAO_-_Petanque_W3s_2019_Southeast_Asian_Games.jpg/1280px-THA_vs_LAO_-_Petanque_W3s_2019_Southeast_Asian_Games.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
 
-**3. ⚪ not checked**<br>Caption: **Women's pétanque triples at the 2019 SEA Games. Pétanque stays on the programme for 2027**<br>2019 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:THA_vs_LAO_-_Petanque_W3s_2019_Southeast_Asian_Games.jpg)
+**2. ⚪ not checked**<br>Caption: **Women's pétanque triples at the 2019 SEA Games. Pétanque stays on the programme for 2027**<br>2019 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:THA_vs_LAO_-_Petanque_W3s_2019_Southeast_Asian_Games.jpg)
 <br clear="left">
 
 ---
