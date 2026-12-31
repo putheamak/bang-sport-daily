@@ -85,27 +85,43 @@
     },
     "images": [
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Morodok_Techno_Stadium_in_2021.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "page": "https://commons.wikimedia.org/wiki/File:Morodok_Techno_Stadium_in_2021.png",
-        "artist": "中国新闻社",
-        "license": "CC BY-SA 3.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-        "description": "Morodok Techno Stadium in 2021",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Bjalilinterior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File:Bjalilinterior.jpg",
+        "artist": "Fusion16 at English Wikipedia",
+        "license": "Public domain",
+        "license_url": "",
+        "description": "The interior of National Stadium, Bukit Jalil, taken during a Champions Youth Cup playoff match between AC Milan and Fluminense on August 19, 2007.",
         "width": 1200,
-        "height": 706,
-        "year": 2021,
-        "subject": "Morodok Techo National Stadium",
-        "asked": "Morodok Techo National Stadium",
-        "page_title": "Morodok Techo National Stadium",
-        "check": {
-          "v": 2,
-          "key": "https://commons.wikimedia.org/wiki/file:morodok_techno_stadium_in_2021.png|Morodok Techo National Stadium",
-          "verdict": "ok",
-          "flags": [],
-          "shows": "interior of Morodok Techo National Stadium in Cambodia",
-          "reason": "The distinctive pylon structure and blue athletics track correctly identify Cambodia's Morodok Techo National Stadium.",
-          "by": "ai"
-        }
+        "height": 900,
+        "year": 2007,
+        "subject": "Bukit Jalil National Stadium in Kuala Lumpur, where the 2027 SEA Games will close",
+        "editor": true
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Kneestrike_kun_khmer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File:Kneestrike_kun_khmer.jpg",
+        "artist": "AlexaForward",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "A knee strike in a pradal serey(Kun Khmer boxing) match. Khim Bora(right) uses a knee strike against Pich Sambath(left).",
+        "width": 1200,
+        "height": 751,
+        "year": 2023,
+        "subject": "A knee strike in a Kun Khmer match. The sport is not on the 2027 SEA Games programme",
+        "editor": true
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/THA_vs_LAO_-_Petanque_W3s_2019_Southeast_Asian_Games.jpg/1280px-THA_vs_LAO_-_Petanque_W3s_2019_Southeast_Asian_Games.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:THA_vs_LAO_-_Petanque_W3s_2019_Southeast_Asian_Games.jpg",
+        "artist": "Roel Balingit",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "Petanque Women's triples match: Thailand (yellow) vs Laos (navy blue) at the 2019 Southeast Asian Games at Clark Freeport, Mabalacat, Pampanga.",
+        "width": 1200,
+        "height": 900,
+        "year": 2019,
+        "subject": "Women's pétanque triples at the 2019 SEA Games. Pétanque stays on the programme for 2027",
+        "editor": true
       }
     ],
     "standards": [
@@ -134,7 +150,8 @@
         "area": "sources",
         "msg": "Newest source is 8 days older than the story (2026-12-23). Check for later developments before publishing"
       }
-    ]
+    ],
+    "photos_override": "{\"mode\": \"replace\", \"photos\": [{\"caption\": \"A knee strike in a Kun Khmer match. The sport is not on the 2027 SEA Games programme\", \"commons\": \"File:Kneestrike_kun_khmer.jpg\"}, {\"caption\": \"Bukit Jalil National Stadium in Kuala Lumpur, where the 2027 SEA Games will close\", \"commons\": \"File:Bjalilinterior.jpg\"}, {\"caption\": \"Women's pétanque triples at the 2019 SEA Games. Pétanque stays on the programme for 2027\", \"commons\": \"File:THA_vs_LAO_-_Petanque_W3s_2019_Southeast_Asian_Games.jpg\"}]}"
   },
   {
     "id": "2026-12-30-news-98bdf9",
