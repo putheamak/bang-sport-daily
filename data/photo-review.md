@@ -1,4 +1,4 @@
-# Photo review — 2026-12-31
+# Photo review — 2027-01-01
 
 Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look at: 0**
 
@@ -95,26 +95,6 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 <img src="../docs/photos/c/f3aa4e650e1c0b68-640.jpg" width="240" align="left" hspace="10">
 
 **3. ⚪ not checked**<br>Caption: **Thailand's Buakaw Banchamek, two-time K-1 World MAX champion, who lost his last fight in Japan to Taio Asahisa**<br>2015 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Picbuakaw.jpg)
-<br clear="left">
-
----
-
-## ✅ live · Tatiana Tarasova, 1947-2026: Japan's Arakawa Thanks the Moscow Coach Who 'Led Me to the Top'
-`2026-12-28-news-ae7f2c` · 2026-12-28
-
-<img src="../docs/photos/c/0b890c63a58c93eb-640.jpg" width="240" align="left" hspace="10">
-
-**1. 🟢 OK** · cover<br>Caption: **Tatiana Tarasova**<br>2018 · CC BY 4.0 · [source](https://commons.wikimedia.org/wiki/File:Tatiana_Tarasova_2018.jpg)<br>AI sees: _portrait of Russian figure skating coach Tatiana Tarasova wearing a blue scarf_
-<br clear="left">
-
-<img src="../docs/photos/c/b03cf55b46b0f141-640.jpg" width="240" align="left" hspace="10">
-
-**2. 🟢 OK**<br>Caption: **Shizuka Arakawa**<br>2009 · CC BY-SA 3.0 · [source](https://commons.wikimedia.org/wiki/File:Arakawa_2009_Festa_On_Ice.JPG)<br>AI sees: _figure skater Shizuka Arakawa performing on ice_
-<br clear="left">
-
-<img src="../docs/photos/c/8701017b6135d5f0.jpg" width="240" align="left" hspace="10">
-
-**3. 🟢 OK**<br>Caption: **Mao Asada**<br>2014 · CC BY-SA 3.0 · [source](https://commons.wikimedia.org/wiki/File:Mao_Asada_Podium_2014_World_Championships.jpg)<br>AI sees: _Mao Asada holding a medal and flowers on the podium_
 <br clear="left">
 
 ---
