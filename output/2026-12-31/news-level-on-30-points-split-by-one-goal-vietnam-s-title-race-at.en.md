@@ -16,11 +16,11 @@ The race is not only between two clubs. Ninh Binh have 25 points and Hanoi FC 24
 
 ## Viettel at the bottom
 
-The biggest fall belongs to The Cong-Viettel, last season's runners-up. They are 14th of 14 with 8 points and a single win. Their latest game was a 1-0 defeat at Ninh Binh, decided by an own goal, VTV reported on 22 December, and it made 18 games without a win in all competitions. Bulgarian coach Velizar Popov resigned at the end of October. Thethaovanhoa wrote that the Hanoi army club's priority is now to avoid relegation.
+The biggest fall belongs to The Cong-Viettel, last season's runners-up. They are 14th of 14 with 8 points and a single win. Their latest game was a 1-0 defeat at Ninh Binh, decided by an own goal, VTV reported on 22 December, and it made 18 games without a win in all competitions. Bulgarian coach Velizar Popov resigned at the end of October. On 30 December the club brought back Thach Bao Khanh, who led them to third place in 2023, on a contract to the end of the season, Bongda24h reported. Thethaovanhoa wrote that the Hanoi army club's priority is now to avoid relegation.
 
 ## What happens next
 
-The second half of the season runs to 9 May. Haiphong's Milan Makaric leads the scoring with 12 goals, four more than Cong An Ha Noi's Leo Artur. With nothing between the top two after 13 rounds, every point in the spring counts, including their second meeting.
+The second half starts on 8 January, when Viettel host Cong An TP.HCM. On 10 January Nam Dinh play Thanh Hoa and Cong An Ha Noi visit Hanoi FC. The season runs to 9 May. Haiphong's Milan Makaric leads the scorers with 12 goals. With nothing between the top two after 13 rounds, every point in the spring counts, including their second meeting.
 
 ---
 **Sources**
