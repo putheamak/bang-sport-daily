@@ -1,13 +1,19 @@
-2026-12-31 07:15:52,518 INFO Importing editor's article: 2026-12-31-sea-games-2027-cambodia-kun-khmer.md
-2026-12-31 07:15:52,526 INFO Looking up photos for 2026-12-31-news-437a52: ['Bukit Jalil National Stadium', 'Kun Khmer at the 2023 SEA Games', 'Morodok Techo National Stadium']
-2026-12-31 07:15:52,630 WARNING No free-licence photo for 'Bukit Jalil National Stadium' (Malaysia_-_Bukit_Jalil_Stadium_by_Bartosz_Sakwerda_(cropped).jpg)
-2026-12-31 07:15:53,209 INFO Photo check Morodok_Techno_Stadium_in_2021.png (Wikimedia Commons, 1073x631): OK, licence 'CC BY-SA 3.0'
-2026-12-31 07:15:53,209 INFO Photo for 'Morodok Techo National Stadium': Morodok_Techno_Stadium_in_2021.png (中国新闻社, CC BY-SA 3.0)
-2026-12-31 07:15:57,318 INFO Gemini models available: 32 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
-2026-12-31 07:16:03,392 INFO Photo check 2026-12-31-news-437a52 #1 'Morodok Techo National Stadium': OK
-2026-12-31 07:16:03,593 INFO Exported 1 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-31
-2026-12-31 07:16:04,344 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
-2026-12-31 07:16:04,394 INFO Stories kept out of Google: 78
-2026-12-31 07:16:08,180 INFO Website built: 184 published stories, 541 pages
-2026-12-31 07:16:08,180 INFO Imported 1 editor's article(s): 2026-12-31-news-437a52
-2026-12-31 07:16:08,183 INFO Gemini today (2026-12-30, Pacific): gemini-3.8-flash 1 ok / 0 failed (1,488 in / 142 out tokens) · estimated cost if billed: US$0.002
+2026-12-31 07:27:29,553 INFO Importing editor's article: 2026-12-31-vleague-halfway-nam-dinh-cahn.md
+2026-12-31 07:27:29,561 INFO Looking up photos for 2026-12-31-news-fad462: ['Thien Truong Stadium', 'Nguyen Quang Hai', 'Hang Day Stadium', 'Leo Artur', 'Caio Cesar', 'Milan Makaric']
+2026-12-31 07:27:29,866 INFO Photo check Sân_vận_động_Thiên_Trường.jpg (Wikimedia Commons, 1920x1280): OK, licence 'CC BY-SA 4.0'
+2026-12-31 07:27:29,867 INFO Photo for 'Thien Truong Stadium': Sân_vận_động_Thiên_Trường.jpg (ThoseDaysAreGone, CC BY-SA 4.0)
+2026-12-31 07:27:30,741 INFO Photo check Hang_Day.jpg (Wikimedia Commons, 660x440): OK, licence 'CC BY-SA 4.0'
+2026-12-31 07:27:30,741 INFO Photo for 'Hang Day Stadium': Hang_Day.jpg (Riehjkd, CC BY-SA 4.0)
+2026-12-31 07:27:31,048 INFO Photo check Leo_Artur_6HN07113_(cropped).jpg (Wikimedia Commons, 832x1041): OK, licence 'CC BY 4.0'
+2026-12-31 07:27:31,048 INFO Photo for 'Leo Artur': Leo_Artur_6HN07113_(cropped).jpg (AxitTDTbenzoic, CC BY 4.0)
+2026-12-31 07:27:32,469 INFO Gemini models available: 32 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
+2026-12-31 07:27:38,796 INFO Photo check 2026-12-31-news-fad462 #1 'Thiên Trường Stadium': OK
+2026-12-31 07:27:46,958 INFO Photo check 2026-12-31-news-fad462 #2 'Hàng Đẫy Stadium': WRONG — asked for 'Hang Day Stadium' but the photo comes from the page 'Hàng Đẫy Stadium'
+2026-12-31 07:27:53,583 INFO Photo check 2026-12-31-news-fad462 #3 'Léo Artur': OK
+2026-12-31 07:27:53,789 INFO Exported 2 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-31
+2026-12-31 07:27:54,851 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
+2026-12-31 07:27:54,899 INFO Stories kept out of Google: 78
+2026-12-31 07:27:54,902 INFO IndexNow: 1 page(s) waiting for the next run
+2026-12-31 07:27:59,641 INFO Website built: 185 published stories, 543 pages
+2026-12-31 07:27:59,641 INFO Imported 1 editor's article(s): 2026-12-31-news-fad462
+2026-12-31 07:27:59,643 INFO Gemini today (2026-12-30, Pacific): gemini-3.8-flash 4 ok / 0 failed (6,014 in / 948 out tokens) · estimated cost if billed: US$0.008

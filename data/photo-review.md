@@ -1,8 +1,28 @@
 # Photo review — 2026-12-31
 
-Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look at: 0**
+Drafts and stories published in the last 3 days. **🔴 wrong: 1 · 🟠 to look at: 0**
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
+
+## 📝 DRAFT · Level on 30 Points, Split by One Goal: Vietnam's Title Race at Halfway as Last Season's Runners-Up Sit Bottom
+`2026-12-31-news-fad462` · 2026-12-31
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/S%C3%A2n_v%E1%BA%ADn_%C4%91%E1%BB%99ng_Thi%C3%AAn_Tr%C6%B0%E1%BB%9Dng.jpg/1280px-S%C3%A2n_v%E1%BA%ADn_%C4%91%E1%BB%99ng_Thi%C3%AAn_Tr%C6%B0%E1%BB%9Dng.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**1. 🟢 OK** · cover<br>Caption: **Thiên Trường Stadium**<br>2022 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:S%C3%A2n_v%E1%BA%ADn_%C4%91%E1%BB%99ng_Thi%C3%AAn_Tr%C6%B0%E1%BB%9Dng.jpg)<br>AI sees: _Thiên Trường Stadium in Nam Định, Vietnam_
+<br clear="left">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/13/Hang_Day.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+
+**2. 🔴 WRONG**<br>Caption: **Hàng Đẫy Stadium**<br>Asked for: Hang Day Stadium → got page: Hàng Đẫy Stadium<br>2018 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Hang_Day.jpg)<br>AI sees: _Hàng Đẫy Stadium in Hanoi with empty stands and running track_<br>Why: The image accurately shows Hàng Đẫy Stadium in Hanoi, identifiable by its yellow and blue stands and layout.<br>⚑ asked for 'Hang Day Stadium' but the photo comes from the page 'Hàng Đẫy Stadium'
+<br clear="left">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/d6/Leo_Artur_6HN07113_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+
+**3. 🟢 OK**<br>Caption: **Léo Artur**<br>2026 · CC BY 4.0 · [source](https://commons.wikimedia.org/wiki/File:Leo_Artur_6HN07113_(cropped).jpg)<br>AI sees: _Footballer Léo Artur wearing a Cong An Ha Noi FC shirt_
+<br clear="left">
+
+---
 
 ## ✅ live · Muay Thai Is In, Kun Khmer Is Not: What Malaysia's 2027 SEA Games Programme Leaves Cambodia
 `2026-12-31-news-437a52` · 2026-12-31
