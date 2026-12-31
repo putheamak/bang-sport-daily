@@ -773,9 +773,11 @@
 2026-12-31-news-437a52:
   mode: replace
   photos:
-    - commons: "File:Kneestrike_kun_khmer.jpg"
-      caption: "A knee strike in a Kun Khmer match. The sport is not on the 2027 SEA Games programme"
-    - commons: "File:Bjalilinterior.jpg"
-      caption: "Bukit Jalil National Stadium in Kuala Lumpur, where the 2027 SEA Games will close"
+    - combine:
+        - {commons: "File:Kneestrike_kun_khmer.jpg", label: "Kun Khmer"}
+        - {commons: "File:Bjalilinterior.jpg", label: "Bukit Jalil, Kuala Lumpur"}
+      caption: "Left: a Kun Khmer match in Cambodia. Right: Bukit Jalil National Stadium, where the 2027 SEA Games will close"
+      name: "sea-games-2027-kun-khmer-bukit-jalil.jpg"
+      aspect: 2
     - commons: "File:THA_vs_LAO_-_Petanque_W3s_2019_Southeast_Asian_Games.jpg"
       caption: "Women's pétanque triples at the 2019 SEA Games. Pétanque stays on the programme for 2027"
