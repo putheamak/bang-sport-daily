@@ -1,99 +1,102 @@
-2026-12-31 17:31:37,369 INFO BBC Sport                         48 items
-2026-12-31 17:31:37,483 INFO The Guardian Sport                23 items
-2026-12-31 17:31:37,544 INFO ESPN                              47 items
-2026-12-31 17:31:37,621 INFO Sky Sports                        19 items
-2026-12-31 17:31:38,212 WARNING Feed unreadable Google News – Sports (EN): <unknown>:2:252: not well-formed (invalid token)
-2026-12-31 17:31:38,584 WARNING Feed unreadable Google News – 体育 (ZH): <unknown>:2:252: not well-formed (invalid token)
-2026-12-31 17:31:38,950 WARNING Feed unreadable Google News – Спорт (RU): <unknown>:2:252: not well-formed (invalid token)
-2026-12-31 17:31:40,102 INFO Championat                        29 items
-2026-12-31 17:31:40,789 INFO Sports.ru                         20 items
-2026-12-31 17:31:41,706 INFO Спорт-Экспресс                   295 items
-2026-12-31 17:31:42,716 INFO РИА Новости Спорт                 20 items
-2026-12-31 17:31:43,081 INFO 中国新闻网 体育                          16 items
-2026-12-31 17:31:43,497 INFO Google News – Cambodia sport      30 items
-2026-12-31 17:31:44,026 INFO Google News – Southeast Asia sport  72 items
-2026-12-31 17:31:44,563 INFO Google News – Combat promotions   93 items
-2026-12-31 17:31:44,912 INFO Google News – Boxing              33 items
-2026-12-31 17:31:45,402 WARNING Feed unreadable Google News – Kun Khmer: <unknown>:2:252: not well-formed (invalid token)
-2026-12-31 17:31:45,656 WARNING Feed unreadable Google News – គុនខ្មែរ (Khmer): <unknown>:2:252: not well-formed (invalid token)
-2026-12-31 17:31:46,197 INFO Google News – Единоборства (RU)   99 items
-2026-12-31 17:31:46,570 INFO Google News – 格斗 (ZH)             26 items
-2026-12-31 17:31:46,701 INFO MMA Fighting                      10 items
-2026-12-31 17:31:47,012 INFO Google News – Khmer Times sport   22 items
-2026-12-31 17:31:47,339 INFO BBC Sport – Tennis                 3 items
-2026-12-31 17:31:47,541 INFO BBC Sport – Formula 1              1 items
-2026-12-31 17:31:47,851 INFO BBC Sport – Cricket                8 items
-2026-12-31 17:31:48,168 INFO BBC Sport – Boxing                 1 items
-2026-12-31 17:31:48,523 INFO BBC Sport – Athletics              2 items
-2026-12-31 17:31:48,581 INFO The Guardian – Tennis              2 items
-2026-12-31 17:31:48,770 INFO The Guardian – Formula 1           1 items
-2026-12-31 17:31:48,968 INFO The Guardian – Cricket            11 items
-2026-12-31 17:31:49,079 INFO Sherdog                            8 items
-2026-12-31 17:31:49,132 INFO Sky Sports – Football             18 items
-2026-12-31 17:31:50,055 INFO Чемпионат – Теннис                31 items
-2026-12-31 17:31:51,038 INFO Чемпионат – Хоккей                29 items
-2026-12-31 17:31:51,112 INFO MMA Fighting – latest             10 items
-2026-12-31 17:31:51,521 INFO BBC Sport – Football              48 items
-2026-12-31 17:31:51,641 INFO The Guardian – Football           19 items
-2026-12-31 17:31:52,221 INFO Yahoo Sports – Soccer             48 items
-2026-12-31 17:31:52,518 INFO Yahoo Sports – MMA                33 items
-2026-12-31 17:31:53,162 INFO Yahoo Sports – Tennis             46 items
-2026-12-31 17:31:53,538 INFO Yahoo Sports – NBA                48 items
-2026-12-31 17:31:53,692 INFO The Independent – Sport           36 items
-2026-12-31 17:31:54,369 INFO Google News – Football            81 items
-2026-12-31 17:31:54,709 WARNING Feed unreadable Google News – 足球 (ZH): <unknown>:2:252: not well-formed (invalid token)
-2026-12-31 17:31:55,270 INFO Google News – Футбол (RU)        100 items
-2026-12-31 17:31:55,813 INFO Google News – Tennis              80 items
-2026-12-31 17:31:56,377 INFO Google News – Basketball          85 items
-2026-12-31 17:31:56,904 INFO Google News – Motorsport          96 items
-2026-12-31 17:31:57,360 INFO Google News – Badminton, athletics, table tennis  73 items
-2026-12-31 17:31:57,889 INFO Google News – Cricket             98 items
-2026-12-31 17:31:58,317 INFO Google News – 网球与篮球 (ZH)          93 items
-2026-12-31 17:31:58,777 INFO Google News – 羽毛球与乒乓 (ZH)         68 items
-2026-12-31 17:31:59,292 INFO Google News – Теннис и баскетбол (RU)  97 items
-2026-12-31 17:31:59,857 INFO Google News – Формула-1 и биатлон (RU)  98 items
-2026-12-31 17:32:00,102 INFO Google News – AKP sport            0 items
-2026-12-31 17:32:00,292 INFO Google News – Cambodianess sport   0 items
-2026-12-31 17:32:00,501 INFO Google News – Cambodian Premier League  16 items
-2026-12-31 17:32:00,696 INFO Google News – Phnom Penh Post sport   2 items
-2026-12-31 17:32:00,888 WARNING Feed unreadable DAP News (Khmer): <unknown>:2:0: syntax error
-2026-12-31 17:32:02,923 INFO Kampuchea Thmey (Khmer)            2 items
-2026-12-31 17:32:04,231 INFO KBN News (Khmer)                   1 items
-2026-12-31 17:32:05,515 INFO ASEAN Football Federation          5 items
-2026-12-31 17:32:05,752 INFO Google News – AFC ASEAN            2 items
-2026-12-31 17:32:06,126 INFO Google News – ESPN ASEAN football   4 items
-2026-12-31 17:32:06,223 INFO Malay Mail – Sports                9 items
-2026-12-31 17:32:06,585 INFO Inquirer Sports                   33 items
-2026-12-31 17:32:07,786 INFO Tiebreaker Times                   6 items
-2026-12-31 17:32:08,792 INFO VnExpress – Sports                 2 items
-2026-12-31 17:32:10,319 INFO Bangkok Post – Sports              2 items
-2026-12-31 17:32:10,623 INFO The Straits Times – Sport         48 items
-2026-12-31 17:32:13,836 INFO Candidate stories after clustering: 1948
-2026-12-31 17:32:17,890 INFO Trending skipped (not our audience): NFL officially hijacks Christmas Day from NBA as stunning TV viewership numbers roll in
-2026-12-31 17:32:17,891 INFO Trending skipped (not our audience): Security for UFC fights at White House will be at Super Bowl level, Secret Service says - 
-2026-12-31 17:32:17,898 INFO Trending skipped (not our audience): Сборная NCAA обыграла «Фрелунду» в финале Кубка Шпенглера
-2026-12-31 17:32:17,900 INFO Trending skipped (politics): Президент Единой лиги надеется на снятие санкций с российского спорта
-2026-12-31 17:32:19,024 INFO Trending skipped (not our audience): NFL officially hijacks Christmas Day from NBA as stunning TV viewership numbers roll in
-2026-12-31 17:32:19,027 INFO Trending skipped (not our audience): Сборная NCAA обыграла «Фрелунду» в финале Кубка Шпенглера
-2026-12-31 17:32:19,515 INFO Trending skipped (not our audience): NFL officially hijacks Christmas Day from NBA as stunning TV viewership numbers roll in
-2026-12-31 17:32:20,003 INFO Trending skipped (not our audience): NFL officially hijacks Christmas Day from NBA as stunning TV viewership numbers roll in
-2026-12-31 17:32:20,541 INFO Trending skipped (not our audience): Сборная NCAA обыграла «Фрелунду» в финале Кубка Шпенглера
-2026-12-31 17:32:21,077 INFO Trending skipped (not our audience): Сборная NCAA обыграла «Фрелунду» в финале Кубка Шпенглера
-2026-12-31 17:32:21,793 INFO Gemini models available: 32 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
-2026-12-31 17:32:21,926 WARNING First Gemini error in full: 402 RESOURCE_EXHAUSTED. {'error': {'code': 402, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. ', 'status': 'RESOURCE_EXHAUSTED'}}
-2026-12-31 17:32:21,926 WARNING Gemini gemini-3.8-flash failed [rate]: 402 RESOURCE_EXHAUSTED. {'error': {'code': 402, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Add
-2026-12-31 17:32:21,926 ERROR Gemini prepaid credit used up — no AI writing until it is topped up (AI Studio > your project > billing). The next run will try again.
-2026-12-31 17:32:21,926 WARNING Talking Points headlines: AI unavailable (Gemini prepaid credit used up (AI Studio billing)); plain labels are used
-2026-12-31 17:32:21,926 INFO Talking Points: 0 new own headlines
-2026-12-31 17:32:21,927 INFO Talking points: 5 stories (not sent now: due=False quiet=True)
-2026-12-31 17:32:21,927 INFO   1. [en 14 outlets, heat 33.0] Liverpool trio avoid Premier League ban after Aston Villa win
-2026-12-31 17:32:21,927 INFO   2. [en 12 outlets, heat 30.5] Lorenzo Musetti downs Novak Djokovic to win lucrative Six Kings Slam
-2026-12-31 17:32:21,927 INFO   3. [en 10 outlets, heat 23.5] Video: Shinya Aoki stomps Sakuraba’s son in retirement bout, – Super RIZIN 6 NYE results
-2026-12-31 17:32:21,927 INFO   4. [ru 8 outlets, heat 19.4] «Манчестер Юнайтед» сделал запрос о трансфере Влаховича
-2026-12-31 17:32:21,927 INFO   5. [ru 7 outlets, heat 17.6] Арман Царукян: «Дебют Махачева в RAF не приведет к колоссальным изменениям. Вот если они подпишут Ко
-2026-12-31 17:32:21,927 INFO   C1. [en 6 outlets, heat 15.6] Paddy Pimblett Reveals March UFC Return Plan, But Ilia Topuria May Not Be Ready
-2026-12-31 17:32:21,927 INFO   C2. [en 5 outlets, heat 13.2] Between the Links: Looking back on 2026, awards reaction; Plus, RAF exec Chad Bronstein reacts to Is
-2026-12-31 17:32:21,927 INFO   C3. [en 5 outlets, heat 13.2] Arman Tsarukyan statement sets UFC fandom alight with speculation over title fight
-2026-12-31 17:32:21,927 INFO   C4. [en 5 outlets, heat 13.0] Video: Shinya Aoki stomps Sakuraba’s son in retirement bout, – Super RIZIN 6 NYE results
-2026-12-31 17:32:21,927 INFO   C5. [ru 4 outlets, heat 11.4] Бетербиев проведет бой против Хассо на турнире RCC в Екатеринбурге
-2026-12-31 17:32:21,932 INFO Gemini today (2026-12-31, Pacific): gemini-3.8-flash 0 ok / 1 failed
+2026-12-31 17:42:18,104 INFO BBC Sport                         48 items
+2026-12-31 17:42:18,238 INFO The Guardian Sport                23 items
+2026-12-31 17:42:18,357 INFO ESPN                               0 items
+2026-12-31 17:42:18,520 INFO Sky Sports                        19 items
+2026-12-31 17:42:18,820 INFO Google News – Sports (EN)         55 items
+2026-12-31 17:42:19,019 INFO Google News – 体育 (ZH)             47 items
+2026-12-31 17:42:19,605 INFO Google News – Спорт (RU)          58 items
+2026-12-31 17:42:21,308 INFO Championat                        29 items
+2026-12-31 17:42:22,372 INFO Sports.ru                         16 items
+2026-12-31 17:42:24,305 INFO Спорт-Экспресс                   294 items
+2026-12-31 17:42:25,784 INFO РИА Новости Спорт                 20 items
+2026-12-31 17:42:26,486 INFO 中国新闻网 体育                          16 items
+2026-12-31 17:42:26,903 INFO Google News – Cambodia sport      31 items
+2026-12-31 17:42:27,449 INFO Google News – Southeast Asia sport  72 items
+2026-12-31 17:42:28,062 INFO Google News – Combat promotions   93 items
+2026-12-31 17:42:28,456 INFO Google News – Boxing              33 items
+2026-12-31 17:42:28,693 INFO Google News – Kun Khmer            4 items
+2026-12-31 17:42:28,851 INFO Google News – គុនខ្មែរ (Khmer)     0 items
+2026-12-31 17:42:29,388 INFO Google News – Единоборства (RU)   99 items
+2026-12-31 17:42:29,706 INFO Google News – 格斗 (ZH)             26 items
+2026-12-31 17:42:29,914 INFO MMA Fighting                      10 items
+2026-12-31 17:42:30,184 INFO Google News – Khmer Times sport   25 items
+2026-12-31 17:42:30,361 INFO BBC Sport – Tennis                 3 items
+2026-12-31 17:42:30,801 INFO BBC Sport – Formula 1              1 items
+2026-12-31 17:42:30,963 INFO BBC Sport – Cricket                8 items
+2026-12-31 17:42:31,300 INFO BBC Sport – Boxing                 1 items
+2026-12-31 17:42:31,640 INFO BBC Sport – Athletics              2 items
+2026-12-31 17:42:32,094 INFO The Guardian – Tennis              2 items
+2026-12-31 17:42:32,280 INFO The Guardian – Formula 1           1 items
+2026-12-31 17:42:32,486 INFO The Guardian – Cricket            11 items
+2026-12-31 17:42:32,644 INFO Sherdog                            9 items
+2026-12-31 17:42:32,731 INFO Sky Sports – Football             18 items
+2026-12-31 17:42:34,053 INFO Чемпионат – Теннис                31 items
+2026-12-31 17:42:35,343 INFO Чемпионат – Хоккей                29 items
+2026-12-31 17:42:35,423 INFO MMA Fighting – latest             10 items
+2026-12-31 17:42:35,619 INFO BBC Sport – Football              47 items
+2026-12-31 17:42:35,748 INFO The Guardian – Football           19 items
+2026-12-31 17:42:36,405 INFO Yahoo Sports – Soccer             48 items
+2026-12-31 17:42:36,731 INFO Yahoo Sports – MMA                33 items
+2026-12-31 17:42:37,077 INFO Yahoo Sports – Tennis             46 items
+2026-12-31 17:42:37,521 INFO Yahoo Sports – NBA                48 items
+2026-12-31 17:42:37,706 INFO The Independent – Sport           36 items
+2026-12-31 17:42:38,262 INFO Google News – Football            81 items
+2026-12-31 17:42:38,830 INFO Google News – 足球 (ZH)             93 items
+2026-12-31 17:42:39,307 INFO Google News – Футбол (RU)        100 items
+2026-12-31 17:42:39,820 INFO Google News – Tennis              79 items
+2026-12-31 17:42:40,345 INFO Google News – Basketball          85 items
+2026-12-31 17:42:40,871 INFO Google News – Motorsport          96 items
+2026-12-31 17:42:41,329 INFO Google News – Badminton, athletics, table tennis  72 items
+2026-12-31 17:42:41,840 INFO Google News – Cricket             98 items
+2026-12-31 17:42:42,278 INFO Google News – 网球与篮球 (ZH)          93 items
+2026-12-31 17:42:42,709 INFO Google News – 羽毛球与乒乓 (ZH)         68 items
+2026-12-31 17:42:43,249 INFO Google News – Теннис и баскетбол (RU)  97 items
+2026-12-31 17:42:43,735 INFO Google News – Формула-1 и биатлон (RU)  98 items
+2026-12-31 17:42:43,931 INFO Google News – AKP sport            0 items
+2026-12-31 17:42:44,127 INFO Google News – Cambodianess sport   0 items
+2026-12-31 17:42:44,415 INFO Google News – Cambodian Premier League  16 items
+2026-12-31 17:42:44,691 INFO Google News – Phnom Penh Post sport   2 items
+2026-12-31 17:42:46,165 INFO DAP News (Khmer)                   0 items
+2026-12-31 17:42:48,561 INFO Kampuchea Thmey (Khmer)            2 items
+2026-12-31 17:42:49,849 INFO KBN News (Khmer)                   1 items
+2026-12-31 17:42:59,105 INFO ASEAN Football Federation          5 items
+2026-12-31 17:42:59,352 INFO Google News – AFC ASEAN            2 items
+2026-12-31 17:42:59,751 INFO Google News – ESPN ASEAN football   4 items
+2026-12-31 17:43:00,810 INFO Malay Mail – Sports                9 items
+2026-12-31 17:43:01,222 INFO Inquirer Sports                   33 items
+2026-12-31 17:43:02,278 INFO Tiebreaker Times                   6 items
+2026-12-31 17:43:03,568 INFO VnExpress – Sports                 2 items
+2026-12-31 17:43:05,552 INFO Bangkok Post – Sports              2 items
+2026-12-31 17:43:05,901 INFO The Straits Times – Sport         48 items
+2026-12-31 17:43:09,584 INFO Candidate stories after clustering: 2118
+2026-12-31 17:43:15,709 INFO Trending skipped (not our audience): NFL officially hijacks Christmas Day from NBA as stunning TV viewership numbers roll in
+2026-12-31 17:43:15,714 INFO Trending skipped (not our audience): Security for UFC fights at White House will be at Super Bowl level, Secret Service says - 
+2026-12-31 17:43:15,717 INFO Trending skipped (not our audience): Fantasy playbook: Week 17's lineup locks and projected scores for each game
+2026-12-31 17:43:15,723 INFO Trending skipped (not our audience): Сборная NCAA обыграла «Фрелунду» в финале Кубка Шпенглера
+2026-12-31 17:43:15,727 INFO Trending skipped (politics): Президент Единой лиги надеется на снятие санкций с российского спорта
+2026-12-31 17:43:15,729 INFO Trending skipped (not our audience): Exclusive: Dak Prescott offers update on his Dallas Cowboys future
+2026-12-31 17:43:15,729 INFO Trending skipped (not our audience): Packers’ Zaire Franklin avoids suspension, fined $18K for leg pull that injured Bears’ Mon
+2026-12-31 17:43:17,018 INFO Trending skipped (not our audience): NFL officially hijacks Christmas Day from NBA as stunning TV viewership numbers roll in
+2026-12-31 17:43:17,023 INFO Trending skipped (not our audience): Сборная NCAA обыграла «Фрелунду» в финале Кубка Шпенглера
+2026-12-31 17:43:17,516 INFO Trending skipped (not our audience): NFL officially hijacks Christmas Day from NBA as stunning TV viewership numbers roll in
+2026-12-31 17:43:18,010 INFO Trending skipped (not our audience): NFL officially hijacks Christmas Day from NBA as stunning TV viewership numbers roll in
+2026-12-31 17:43:18,664 INFO Trending skipped (not our audience): Сборная NCAA обыграла «Фрелунду» в финале Кубка Шпенглера
+2026-12-31 17:43:19,318 INFO Trending skipped (not our audience): Сборная NCAA обыграла «Фрелунду» в финале Кубка Шпенглера
+2026-12-31 17:43:20,465 INFO Gemini models available: 32 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
+2026-12-31 17:43:20,560 WARNING First Gemini error in full: 402 RESOURCE_EXHAUSTED. {'error': {'code': 402, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. ', 'status': 'RESOURCE_EXHAUSTED'}}
+2026-12-31 17:43:20,560 WARNING Gemini gemini-3.8-flash failed [rate]: 402 RESOURCE_EXHAUSTED. {'error': {'code': 402, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Add
+2026-12-31 17:43:20,560 ERROR Gemini prepaid credit used up — no AI writing until it is topped up (AI Studio > your project > billing). The next run will try again.
+2026-12-31 17:43:20,560 WARNING Talking Points headlines: AI unavailable (Gemini prepaid credit used up (AI Studio billing)); plain labels are used
+2026-12-31 17:43:20,560 INFO Talking Points: 0 new own headlines
+2026-12-31 17:43:20,560 INFO Talking points: 5 stories (not sent now: due=False quiet=True)
+2026-12-31 17:43:20,560 INFO   1. [en 15 outlets, heat 36.5] Liverpool trio avoid Premier League ban after Aston Villa win
+2026-12-31 17:43:20,560 INFO   2. [en 12 outlets, heat 30.4] Lorenzo Musetti downs Novak Djokovic to win lucrative Six Kings Slam
+2026-12-31 17:43:20,560 INFO   3. [en 11 outlets, heat 27.8] Video: Shinya Aoki stomps Sakuraba’s son in retirement bout, – Super RIZIN 6 NYE results
+2026-12-31 17:43:20,560 INFO   4. [zh 10 outlets, heat 25.1] 国足公布2027年首期集训名单
+2026-12-31 17:43:20,560 INFO   5. [ru 7 outlets, heat 17.1] "Пусть рядом будут те, кого мы любим и кем дорожим": Дмитрий Медведев поздравил россиян с Новым годо
+2026-12-31 17:43:20,560 INFO   C1. [en 7 outlets, heat 20.0] Video: Shinya Aoki stomps Sakuraba’s son in retirement bout, – Super RIZIN 6 NYE results
+2026-12-31 17:43:20,560 INFO   C2. [en 6 outlets, heat 15.6] Paddy Pimblett Reveals March UFC Return Plan, But Ilia Topuria May Not Be Ready
+2026-12-31 17:43:20,561 INFO   C3. [en 5 outlets, heat 13.2] Between the Links: Looking back on 2026, awards reaction; Plus, RAF exec Chad Bronstein reacts to Is
+2026-12-31 17:43:20,561 INFO   C4. [ru 4 outlets, heat 11.4] Бетербиев проведет бой против Хассо на турнире RCC в Екатеринбурге
+2026-12-31 17:43:20,561 INFO   C5. [en 4 outlets, heat 10.8] Arman Tsarukyan statement sets UFC fandom alight with speculation over title fight
+2026-12-31 17:43:20,568 INFO Gemini today (2026-12-31, Pacific): gemini-3.8-flash 0 ok / 1 failed
