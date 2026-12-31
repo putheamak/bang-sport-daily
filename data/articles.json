@@ -5,7 +5,7 @@
     "date": "2026-12-31",
     "created": "2026-12-31T14:27:29+07:00",
     "type": "news",
-    "status": "draft",
+    "status": "published",
     "model": "editor",
     "sport": "football",
     "tags": [
@@ -56,7 +56,16 @@
         "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_V.League_1"
       }
     ],
-    "published_to": [],
+    "published_to": [
+      {
+        "channel": "telegram-en",
+        "at": "2026-12-31T18:16:52+07:00"
+      },
+      {
+        "channel": "telegram-zh",
+        "at": "2026-12-31T18:16:52+07:00"
+      }
+    ],
     "en": {
       "headline": "Level on 30 Points, Split by One Goal: Vietnam's Title Race at Halfway as Last Season's Runners-Up Sit Bottom",
       "subheadline": "Nam Dinh and champions Cong An Ha Noi finished the V.League's first half with identical records. Viettel, second last season, have won once in 13 games.",
@@ -101,23 +110,13 @@
         "editor": true
       }
     ],
-    "standards": [
-      {
-        "level": "BLOCK",
-        "area": "photos",
-        "msg": "Photo 2 captioned 'Hàng Đẫy Stadium' looks WRONG (shows Hàng Đẫy Stadium in Hanoi with empty stands and running track; asked for 'Hang Day Stadium' but the photo comes from the page 'Hàng Đẫy Stadium'; The image accurately shows Hàng Đẫy Stadium in Hanoi, identifiable b). Replace or remove it in photos.yaml — see data/photo-review.md"
-      },
-      {
-        "level": "WARN",
-        "area": "photos",
-        "msg": "Cover photo is from 2022. Use the most recent free photo available (for example the latest title celebration), even if it is not from this event"
-      }
-    ],
+    "standards": [],
     "updated_at": "2026-12-31T14:36:04+07:00",
     "lang_updated": {
       "zh": "2026-12-31T14:36:04+07:00"
     },
-    "photos_override": "{\"mode\": \"replace\", \"photos\": [{\"caption\": \"Leo Artur, who scored in Cong An Ha Noi's 5-2 win over Bac Ninh, in 2026\", \"commons\": \"File:Leo_Artur_6HN07113_(cropped).jpg\"}, {\"caption\": \"Thien Truong Stadium, home of league leaders Thep Xanh Nam Dinh\", \"commons\": \"File:Sân_vận_động_Thiên_Trường.jpg\"}]}"
+    "photos_override": "{\"mode\": \"replace\", \"photos\": [{\"caption\": \"Leo Artur, who scored in Cong An Ha Noi's 5-2 win over Bac Ninh, in 2026\", \"commons\": \"File:Leo_Artur_6HN07113_(cropped).jpg\"}, {\"caption\": \"Thien Truong Stadium, home of league leaders Thep Xanh Nam Dinh\", \"commons\": \"File:Sân_vận_động_Thiên_Trường.jpg\"}]}",
+    "published_at": "2026-12-31T18:16:52+07:00"
   },
   {
     "id": "2026-12-31-news-437a52",
