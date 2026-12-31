@@ -4,7 +4,7 @@ Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
 
-## 📝 DRAFT · Muay Thai Is In, Kun Khmer Is Not: What Malaysia's 2027 SEA Games Programme Leaves Cambodia
+## ✅ live · Muay Thai Is In, Kun Khmer Is Not: What Malaysia's 2027 SEA Games Programme Leaves Cambodia
 `2026-12-31-news-437a52` · 2026-12-31
 
 <img src="../docs/photos/sea-games-2027-kun-khmer-bukit-jalil.jpg" width="240" align="left" hspace="10">
@@ -12,7 +12,7 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 **1. ⚪ not checked** · cover<br>Caption: **Left: a Kun Khmer match in Cambodia. Right: Bukit Jalil National Stadium, where the 2027 SEA Games will close**<br>2007 · CC BY-SA 4.0 / Public domain · [source](https://commons.wikimedia.org/wiki/File:Kneestrike_kun_khmer.jpg)
 <br clear="left">
 
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/THA_vs_LAO_-_Petanque_W3s_2019_Southeast_Asian_Games.jpg/1280px-THA_vs_LAO_-_Petanque_W3s_2019_Southeast_Asian_Games.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+<img src="../docs/photos/c/5e868369a422704a-640.jpg" width="240" align="left" hspace="10">
 
 **2. ⚪ not checked**<br>Caption: **Women's pétanque triples at the 2019 SEA Games. Pétanque stays on the programme for 2027**<br>2019 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:THA_vs_LAO_-_Petanque_W3s_2019_Southeast_Asian_Games.jpg)
 <br clear="left">
