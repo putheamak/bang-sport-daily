@@ -781,3 +781,12 @@
       aspect: 2
     - commons: "File:THA_vs_LAO_-_Petanque_W3s_2019_Southeast_Asian_Games.jpg"
       caption: "Women's pétanque triples at the 2019 SEA Games. Pétanque stays on the programme for 2027"
+
+# 31 Dec 2026: V.League at halfway (editor's article). Hang Day photo removed after the photo check flagged it.
+2026-12-31-news-fad462:
+  mode: replace
+  photos:
+    - commons: "File:Leo_Artur_6HN07113_(cropped).jpg"
+      caption: "Leo Artur, who scored in Cong An Ha Noi's 5-2 win over Bac Ninh, in 2026"
+    - commons: "File:Sân_vận_động_Thiên_Trường.jpg"
+      caption: "Thien Truong Stadium, home of league leaders Thep Xanh Nam Dinh"
