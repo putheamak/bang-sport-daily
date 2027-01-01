@@ -1,8 +1,28 @@
 # Photo review — 2027-01-01
 
-Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look at: 0**
+Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look at: 3**
 
 How to use (about a minute): look at each picture next to its caption. 🔴 photos block publishing. To remove or replace a photo, add the story ID to `photos.yaml` (examples at the top of that file), or tell Claude the story ID and which photo is wrong. Official Instagram/Facebook posts can be added with `embed:` lines in `photos.yaml`.
+
+## 📝 DRAFT · 50 Wins, Four Nights With Folayang: Shinya Aoki Ends His MMA Career in Nagoya
+`2027-01-01-news-e3de2b` · 2027-01-01
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Eduard_Folayang_in_Singapore.JPG/1280px-Eduard_Folayang_in_Singapore.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**1. ⚪ not checked** · cover<br>Caption: **Eduard Folayang**<br>2011 · Public domain · [source](https://commons.wikimedia.org/wiki/File:Eduard_Folayang_in_Singapore.JPG)
+<br clear="left">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/81/KO-D%E7%84%A1%E5%B7%AE%E5%88%A5%E7%B4%9A%E7%8E%8B%E8%80%85%E3%83%BB%E9%9D%92%E6%9C%A8%E7%9C%9F%E4%B9%9F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" width="240" align="left" hspace="10">
+
+**2. ⚪ not checked**<br>Caption: **Shinya Aoki**<br>2024 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:KO-D%E7%84%A1%E5%B7%AE%E5%88%A5%E7%B4%9A%E7%8E%8B%E8%80%85%E3%83%BB%E9%9D%92%E6%9C%A8%E7%9C%9F%E4%B9%9F.jpg)
+<br clear="left">
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/20230122saku1.jpg/1280px-20230122saku1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="240" align="left" hspace="10">
+
+**3. ⚪ not checked**<br>Caption: **Kazushi Sakuraba**<br>2023 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:20230122saku1.jpg)
+<br clear="left">
+
+---
 
 ## ✅ live · Level on 30 Points, Split by One Goal: Vietnam's Title Race at Halfway as Last Season's Runners-Up Sit Bottom
 `2026-12-31-news-fad462` · 2026-12-31

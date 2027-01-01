@@ -1,7 +1,25 @@
-2026-12-31 11:39:06,654 INFO Corrected English for 2026-12-31-news-fad462
-2026-12-31 11:39:06,655 INFO Added zh translation for 2026-12-31-news-fad462
-2026-12-31 11:39:07,029 INFO Exported 2 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2026-12-31
-2026-12-31 11:39:08,239 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
-2026-12-31 11:39:08,352 INFO Stories kept out of Google: 78
-2026-12-31 11:39:15,340 INFO Website built: 186 published stories, 545 pages
-2026-12-31 11:39:15,340 INFO Imported 1 editor's article(s): 2026-12-31-news-fad462
+2027-01-01 09:57:35,278 INFO Importing editor's article: 2027-01-01-shinya-aoki-retires-folayang-one.md
+2027-01-01 09:57:35,290 INFO Looking up photos for 2027-01-01-news-e3de2b: ['Shinya Aoki', 'Eduard Folayang', 'Kazushi Sakuraba', 'Taisei Sakuraba']
+2027-01-01 09:57:35,544 INFO Photo check KO-D無差別級王者・青木真也.jpg (Wikimedia Commons, 559x772): OK, licence 'CC BY-SA 4.0'
+2027-01-01 09:57:35,544 INFO Photo for 'Shinya Aoki': KO-D無差別級王者・青木真也.jpg (Yoccy441, CC BY-SA 4.0)
+2027-01-01 09:57:35,782 INFO Photo check Eduard_Folayang_in_Singapore.JPG (Wikimedia Commons, 1282x855): OK, licence 'Public domain'
+2027-01-01 09:57:35,782 INFO Photo for 'Eduard Folayang': Eduard_Folayang_in_Singapore.JPG (James Goyder, Public domain)
+2027-01-01 09:57:35,964 INFO Photo check 20230122saku1.jpg (Wikimedia Commons, 2708x4118): OK, licence 'CC BY-SA 4.0'
+2027-01-01 09:57:35,964 INFO Photo for 'Kazushi Sakuraba': 20230122saku1.jpg (Yuzunet, CC BY-SA 4.0)
+2027-01-01 09:57:36,029 INFO Cover photo of 2027-01-01-news-e3de2b changed: another story already uses that picture
+2027-01-01 09:57:36,828 INFO Gemini models available: 32 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
+2027-01-01 09:57:36,956 WARNING First Gemini error in full: 402 RESOURCE_EXHAUSTED. {'error': {'code': 402, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. ', 'status': 'RESOURCE_EXHAUSTED'}}
+2027-01-01 09:57:36,956 WARNING Gemini gemini-3.8-flash failed [rate]: 402 RESOURCE_EXHAUSTED. {'error': {'code': 402, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Add
+2027-01-01 09:57:36,956 ERROR Gemini prepaid credit used up — no AI writing until it is topped up (AI Studio > your project > billing). The next run will try again.
+2027-01-01 09:57:36,957 WARNING AI photo check failed for 2027-01-01-news-e3de2b photo 1: Gemini prepaid credit used up (AI Studio billing)
+2027-01-01 09:57:36,957 INFO Photo check 2027-01-01-news-e3de2b #1 'Eduard Folayang': UNCHECKED
+2027-01-01 09:57:37,059 WARNING AI photo check failed for 2027-01-01-news-e3de2b photo 2: Skipped — Gemini already failed on every model this run: prepaid credit used up
+2027-01-01 09:57:37,059 INFO Photo check 2027-01-01-news-e3de2b #2 'Shinya Aoki': UNCHECKED
+2027-01-01 09:57:37,271 WARNING AI photo check failed for 2027-01-01-news-e3de2b photo 3: Skipped — Gemini already failed on every model this run: prepaid credit used up
+2027-01-01 09:57:37,271 INFO Photo check 2027-01-01-news-e3de2b #3 'Kazushi Sakuraba': UNCHECKED
+2027-01-01 09:57:37,521 INFO Exported 1 articles to /home/runner/work/bang-sport-daily/bang-sport-daily/output/2027-01-01
+2027-01-01 09:57:38,277 INFO Email digest skipped (SMTP_USER / SMTP_PASS / EMAIL_TO not set)
+2027-01-01 09:57:38,338 INFO Stories kept out of Google: 78
+2027-01-01 09:57:44,634 INFO Website built: 186 published stories, 545 pages
+2027-01-01 09:57:44,634 INFO Imported 1 editor's article(s): 2027-01-01-news-e3de2b
+2027-01-01 09:57:44,636 INFO Gemini today (2027-01-01, Pacific): gemini-3.8-flash 0 ok / 1 failed
