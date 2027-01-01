@@ -1,4 +1,4 @@
-# Photo review — 2027-01-01
+# Photo review — 2027-01-02
 
 Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look at: 3**
 
@@ -95,26 +95,6 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 <img src="../docs/photos/c/b54799bd78db1ec7-640.jpg" width="240" align="left" hspace="10">
 
 **3. ⚪ not checked**<br>Caption: **Indonesia's national team, June 2025**<br>2025 · Public domain · [source](https://commons.wikimedia.org/wiki/File:Group_photo_of_Indonesia_national_football_team.jpg)
-<br clear="left">
-
----
-
-## ✅ live · Lorn Panha Beats Pankhurst to Reach K-1 World MAX Semi-Finals, Then Falls in 40 Seconds to Poland's Muszynski
-`2026-12-29-news-f4fa05` · 2026-12-29
-
-<img src="../docs/photos/panha-buakaw-yokohama-result-2026.jpg" width="240" align="left" hspace="10">
-
-**1. ⚪ not checked** · cover<br>Caption: **Lorn Panha (left), a K-1 World MAX semi-finalist, and Buakaw Banchamek, who fought in Japan for the last time on the same night**<br>2015 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Lorn_Panh.jpg)
-<br clear="left">
-
-<img src="../docs/photos/c/e8e1a50f5e3cf8a4-640.jpg" width="240" align="left" hspace="10">
-
-**2. ⚪ not checked**<br>Caption: **Cambodia's Lorn Panha, who reached the K-1 World MAX semi-finals in Yokohama on 29 December (photo from 2023)**<br>2023 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Lorn_Panh.jpg)
-<br clear="left">
-
-<img src="../docs/photos/c/f3aa4e650e1c0b68-640.jpg" width="240" align="left" hspace="10">
-
-**3. ⚪ not checked**<br>Caption: **Thailand's Buakaw Banchamek, two-time K-1 World MAX champion, who lost his last fight in Japan to Taio Asahisa**<br>2015 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:Picbuakaw.jpg)
 <br clear="left">
 
 ---
