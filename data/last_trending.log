@@ -1,99 +1,95 @@
-2027-01-01 01:42:31,097 INFO BBC Sport                         38 items
-2027-01-01 01:42:31,220 INFO The Guardian Sport                21 items
-2027-01-01 01:42:31,286 INFO ESPN                              41 items
-2027-01-01 01:42:31,391 INFO Sky Sports                        19 items
-2027-01-01 01:42:31,622 INFO Google News – Sports (EN)         59 items
-2027-01-01 01:42:31,816 INFO Google News – 体育 (ZH)             37 items
-2027-01-01 01:42:32,016 INFO Google News – Спорт (RU)          50 items
-2027-01-01 01:49:17,742 WARNING Feed unreadable Championat: <urlopen error [Errno 110] Connection timed out>
-2027-01-01 01:49:18,326 INFO Sports.ru                          9 items
-2027-01-01 01:49:19,284 INFO Спорт-Экспресс                   244 items
-2027-01-01 01:49:20,286 INFO РИА Новости Спорт                 20 items
-2027-01-01 01:49:20,645 INFO 中国新闻网 体育                          15 items
-2027-01-01 01:49:21,052 INFO Google News – Cambodia sport      27 items
-2027-01-01 01:49:21,528 INFO Google News – Southeast Asia sport  56 items
-2027-01-01 01:49:22,034 INFO Google News – Combat promotions   96 items
-2027-01-01 01:49:22,382 INFO Google News – Boxing              32 items
-2027-01-01 01:49:22,589 INFO Google News – Kun Khmer            4 items
-2027-01-01 01:49:22,756 INFO Google News – គុនខ្មែរ (Khmer)     0 items
-2027-01-01 01:49:23,265 INFO Google News – Единоборства (RU)   95 items
-2027-01-01 01:49:23,550 INFO Google News – 格斗 (ZH)             34 items
-2027-01-01 01:49:23,681 INFO MMA Fighting                      10 items
-2027-01-01 01:49:23,971 INFO Google News – Khmer Times sport   26 items
-2027-01-01 01:49:24,353 INFO BBC Sport – Tennis                 1 items
-2027-01-01 01:49:24,516 INFO BBC Sport – Formula 1              0 items
-2027-01-01 01:49:24,879 INFO BBC Sport – Cricket                5 items
-2027-01-01 01:49:25,243 INFO BBC Sport – Boxing                 0 items
-2027-01-01 01:49:25,604 INFO BBC Sport – Athletics              0 items
-2027-01-01 01:49:25,819 INFO The Guardian – Tennis              0 items
-2027-01-01 01:49:26,010 INFO The Guardian – Formula 1           0 items
-2027-01-01 01:49:26,211 INFO The Guardian – Cricket             6 items
-2027-01-01 01:49:26,286 INFO Sherdog                            8 items
-2027-01-01 01:49:26,373 INFO Sky Sports – Football             18 items
-2027-01-01 01:56:11,438 WARNING Feed unreadable Чемпионат – Теннис: <urlopen error [Errno 110] Connection timed out>
-2027-01-01 02:02:56,942 WARNING Feed unreadable Чемпионат – Хоккей: <urlopen error [Errno 110] Connection timed out>
-2027-01-01 02:02:57,033 INFO MMA Fighting – latest             10 items
-2027-01-01 02:02:57,424 INFO BBC Sport – Football              45 items
-2027-01-01 02:02:57,559 INFO The Guardian – Football           22 items
-2027-01-01 02:02:58,174 INFO Yahoo Sports – Soccer             50 items
-2027-01-01 02:02:58,802 INFO Yahoo Sports – MMA                43 items
-2027-01-01 02:02:59,448 INFO Yahoo Sports – Tennis             47 items
-2027-01-01 02:03:00,080 INFO Yahoo Sports – NBA                44 items
-2027-01-01 02:03:00,225 INFO The Independent – Sport           15 items
-2027-01-01 02:03:00,802 INFO Google News – Football            81 items
-2027-01-01 02:03:01,225 INFO Google News – 足球 (ZH)             69 items
-2027-01-01 02:03:01,728 INFO Google News – Футбол (RU)         94 items
-2027-01-01 02:03:02,251 INFO Google News – Tennis              83 items
-2027-01-01 02:03:02,769 INFO Google News – Basketball          92 items
-2027-01-01 02:03:03,320 INFO Google News – Motorsport          97 items
-2027-01-01 02:03:03,781 INFO Google News – Badminton, athletics, table tennis  59 items
-2027-01-01 02:03:04,389 INFO Google News – Cricket             95 items
-2027-01-01 02:03:04,850 INFO Google News – 网球与篮球 (ZH)          58 items
-2027-01-01 02:03:05,281 INFO Google News – 羽毛球与乒乓 (ZH)         49 items
-2027-01-01 02:03:05,805 INFO Google News – Теннис и баскетбол (RU)  89 items
-2027-01-01 02:03:06,307 INFO Google News – Формула-1 и биатлон (RU)  88 items
-2027-01-01 02:03:06,501 INFO Google News – AKP sport            0 items
-2027-01-01 02:03:06,689 INFO Google News – Cambodianess sport   0 items
-2027-01-01 02:03:06,893 INFO Google News – Cambodian Premier League  18 items
-2027-01-01 02:03:07,083 INFO Google News – Phnom Penh Post sport   2 items
-2027-01-01 02:03:07,325 WARNING Feed unreadable DAP News (Khmer): <unknown>:2:0: syntax error
-2027-01-01 02:03:09,190 INFO Kampuchea Thmey (Khmer)            1 items
-2027-01-01 02:03:10,407 INFO KBN News (Khmer)                   1 items
-2027-01-01 02:03:41,340 INFO ASEAN Football Federation          5 items
-2027-01-01 02:03:41,627 INFO Google News – AFC ASEAN            2 items
-2027-01-01 02:03:42,018 INFO Google News – ESPN ASEAN football   3 items
-2027-01-01 02:03:43,394 INFO Malay Mail – Sports                6 items
-2027-01-01 02:03:44,033 INFO Inquirer Sports                   25 items
-2027-01-01 02:03:45,199 INFO Tiebreaker Times                   4 items
-2027-01-01 02:03:46,252 INFO VnExpress – Sports                 2 items
-2027-01-01 02:03:47,846 INFO Bangkok Post – Sports              3 items
-2027-01-01 02:03:47,979 INFO The Straits Times – Sport         36 items
-2027-01-01 02:03:50,930 INFO Candidate stories after clustering: 1884
-2027-01-01 02:03:54,668 INFO Trending skipped (not our audience): Fantasy football Week 17 Start 'Em & Sit 'Em: Kaelon Black vaults into must-start RB1 with
-2027-01-01 02:03:54,668 INFO Trending skipped (not our audience): Utah, Wake Forest helmets lead College Football Playoff quarterfinal uniforms
-2027-01-01 02:03:54,672 INFO Trending skipped (not our audience): Falcons release Pearce after 2 fights with teammate Smith
-2027-01-01 02:03:54,674 INFO Trending skipped (not our audience): Follow live: Bengals host Ravens in AFC North clash
-2027-01-01 02:03:54,674 INFO Trending skipped (not our audience): Vikings waive QB Wentz; Murray, Brosmer to back up Cousins
-2027-01-01 02:03:54,678 INFO Trending skipped (politics): Президент Единой лиги надеется на снятие санкций с российского спорта
-2027-01-01 02:03:54,678 INFO Trending skipped (not our audience): Packers’ Zaire Franklin avoids suspension, fined $18K for leg pull that injured Bears’ Mon
-2027-01-01 02:03:55,426 INFO Trending skipped (not our audience): Falcons release Pearce after 2 fights with teammate Smith
-2027-01-01 02:03:55,821 INFO Trending skipped (not our audience): Falcons release Pearce after 2 fights with teammate Smith
-2027-01-01 02:03:56,216 INFO Trending skipped (not our audience): Falcons release Pearce after 2 fights with teammate Smith
-2027-01-01 02:03:57,482 INFO Gemini models available: 32 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
-2027-01-01 02:03:57,640 WARNING First Gemini error in full: 402 RESOURCE_EXHAUSTED. {'error': {'code': 402, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. ', 'status': 'RESOURCE_EXHAUSTED'}}
-2027-01-01 02:03:57,640 WARNING Gemini gemini-3.8-flash failed [rate]: 402 RESOURCE_EXHAUSTED. {'error': {'code': 402, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Add
-2027-01-01 02:03:57,640 ERROR Gemini prepaid credit used up — no AI writing until it is topped up (AI Studio > your project > billing). The next run will try again.
-2027-01-01 02:03:57,640 WARNING Talking Points headlines: AI unavailable (Gemini prepaid credit used up (AI Studio billing)); plain labels are used
-2027-01-01 02:03:57,641 INFO Talking Points: 0 new own headlines
-2027-01-01 02:03:58,881 INFO Talking points sent to Telegram (5 stories)
-2027-01-01 02:03:58,881 INFO   1. [zh 12 outlets, heat 28.3] 国足公布2027年首期集训名单
-2027-01-01 02:03:58,881 INFO   2. [en 11 outlets, heat 26.4] Anthony Davis trade official, Warriors send Draymond Green to Wizards
-2027-01-01 02:03:58,881 INFO   3. [en 10 outlets, heat 24.8] Musetti stuns Djokovic in Six Kings Slam final to claim $6 million and second title
-2027-01-01 02:03:58,881 INFO   4. [en 11 outlets, heat 24.5] Video: Shinya Aoki stomps Sakuraba’s son in retirement bout, – Super RIZIN 6 NYE results
-2027-01-01 02:03:58,881 INFO   5. [ru 7 outlets, heat 16.6] Медведев поздравил россиян с Новым годом и заявил о приближении победы над врагами России
-2027-01-01 02:03:58,881 INFO   C1. [en 7 outlets, heat 17.4] Josh Hokit makes his RAF debut against Corey Anderson at RAF 18
-2027-01-01 02:03:58,881 INFO   C2. [en 7 outlets, heat 16.1] Video: Shinya Aoki stomps Sakuraba’s son in retirement bout, – Super RIZIN 6 NYE results
-2027-01-01 02:03:58,881 INFO   C3. [ru 5 outlets, heat 13.4] Meta MMA поздравляет всех поклонников единоборств с наступившим Новым годом!
-2027-01-01 02:03:58,881 INFO   C4. [en 5 outlets, heat 12.3] Islam Makhachev’s RAF Debut Confirmed as Arman Tsarukyan Pulls Out
-2027-01-01 02:03:58,881 INFO   C5. [ru 5 outlets, heat 12.2] Бетербиев проведет бой против Хассо на турнире RCC в Екатеринбурге
-2027-01-01 02:03:58,887 INFO Gemini today (2026-12-31, Pacific): gemini-3.8-flash 0 ok / 1 failed
+2027-01-01 05:42:23,960 INFO BBC Sport                         37 items
+2027-01-01 05:42:24,206 INFO The Guardian Sport                22 items
+2027-01-01 05:42:24,253 INFO ESPN                               0 items
+2027-01-01 05:42:24,398 INFO Sky Sports                        19 items
+2027-01-01 05:42:24,685 INFO Google News – Sports (EN)         56 items
+2027-01-01 05:42:25,320 INFO Google News – 体育 (ZH)             43 items
+2027-01-01 05:42:25,910 INFO Google News – Спорт (RU)          48 items
+2027-01-01 05:42:26,925 INFO Championat                        28 items
+2027-01-01 05:42:27,943 INFO Sports.ru                         17 items
+2027-01-01 05:42:29,682 INFO Спорт-Экспресс                   212 items
+2027-01-01 05:42:30,561 INFO РИА Новости Спорт                 20 items
+2027-01-01 05:42:31,188 INFO 中国新闻网 体育                          16 items
+2027-01-01 05:42:31,592 INFO Google News – Cambodia sport      22 items
+2027-01-01 05:42:32,117 INFO Google News – Southeast Asia sport  60 items
+2027-01-01 05:42:32,716 INFO Google News – Combat promotions   96 items
+2027-01-01 05:42:33,130 INFO Google News – Boxing              28 items
+2027-01-01 05:42:33,358 INFO Google News – Kun Khmer            4 items
+2027-01-01 05:42:33,521 INFO Google News – គុនខ្មែរ (Khmer)     0 items
+2027-01-01 05:42:33,994 INFO Google News – Единоборства (RU)   90 items
+2027-01-01 05:42:34,317 INFO Google News – 格斗 (ZH)             36 items
+2027-01-01 05:42:34,443 INFO MMA Fighting                      10 items
+2027-01-01 05:42:34,727 INFO Google News – Khmer Times sport   14 items
+2027-01-01 05:42:34,951 INFO BBC Sport – Tennis                 1 items
+2027-01-01 05:42:35,161 INFO BBC Sport – Formula 1              0 items
+2027-01-01 05:42:35,459 INFO BBC Sport – Cricket                4 items
+2027-01-01 05:42:35,769 INFO BBC Sport – Boxing                 0 items
+2027-01-01 05:42:35,997 INFO BBC Sport – Athletics              0 items
+2027-01-01 05:42:36,037 INFO The Guardian – Tennis              0 items
+2027-01-01 05:42:36,470 INFO The Guardian – Formula 1           0 items
+2027-01-01 05:42:36,671 INFO The Guardian – Cricket             5 items
+2027-01-01 05:42:36,848 INFO Sherdog                            8 items
+2027-01-01 05:42:36,929 INFO Sky Sports – Football             18 items
+2027-01-01 05:42:37,964 INFO Чемпионат – Теннис                31 items
+2027-01-01 05:42:38,745 INFO Чемпионат – Хоккей                31 items
+2027-01-01 05:42:38,806 INFO MMA Fighting – latest             10 items
+2027-01-01 05:42:39,066 INFO BBC Sport – Football              44 items
+2027-01-01 05:42:39,184 INFO The Guardian – Football           20 items
+2027-01-01 05:42:39,950 INFO Yahoo Sports – Soccer             50 items
+2027-01-01 05:42:40,317 INFO Yahoo Sports – MMA                42 items
+2027-01-01 05:42:40,641 INFO Yahoo Sports – Tennis             48 items
+2027-01-01 05:42:40,921 INFO Yahoo Sports – NBA                45 items
+2027-01-01 05:42:41,053 INFO The Independent – Sport           15 items
+2027-01-01 05:42:41,648 INFO Google News – Football            76 items
+2027-01-01 05:42:42,115 INFO Google News – 足球 (ZH)             76 items
+2027-01-01 05:42:42,636 INFO Google News – Футбол (RU)         93 items
+2027-01-01 05:42:43,182 INFO Google News – Tennis              83 items
+2027-01-01 05:42:43,692 INFO Google News – Basketball          93 items
+2027-01-01 05:42:44,199 INFO Google News – Motorsport          91 items
+2027-01-01 05:42:44,661 INFO Google News – Badminton, athletics, table tennis  60 items
+2027-01-01 05:42:45,229 INFO Google News – Cricket             93 items
+2027-01-01 05:42:45,703 INFO Google News – 网球与篮球 (ZH)          71 items
+2027-01-01 05:42:46,099 INFO Google News – 羽毛球与乒乓 (ZH)         54 items
+2027-01-01 05:42:46,649 INFO Google News – Теннис и баскетбол (RU)  86 items
+2027-01-01 05:42:47,155 INFO Google News – Формула-1 и биатлон (RU)  73 items
+2027-01-01 05:42:47,347 INFO Google News – AKP sport            0 items
+2027-01-01 05:42:47,539 INFO Google News – Cambodianess sport   0 items
+2027-01-01 05:42:47,839 INFO Google News – Cambodian Premier League  18 items
+2027-01-01 05:42:48,035 INFO Google News – Phnom Penh Post sport   1 items
+2027-01-01 05:42:49,948 INFO DAP News (Khmer)                   1 items
+2027-01-01 05:42:52,305 INFO Kampuchea Thmey (Khmer)            0 items
+2027-01-01 05:42:53,531 INFO KBN News (Khmer)                   1 items
+2027-01-01 05:42:56,772 INFO ASEAN Football Federation          5 items
+2027-01-01 05:42:57,047 INFO Google News – AFC ASEAN            0 items
+2027-01-01 05:42:57,504 INFO Google News – ESPN ASEAN football   3 items
+2027-01-01 05:42:58,246 INFO Malay Mail – Sports                6 items
+2027-01-01 05:42:59,177 INFO Inquirer Sports                   20 items
+2027-01-01 05:42:59,959 INFO Tiebreaker Times                   4 items
+2027-01-01 05:43:01,285 INFO VnExpress – Sports                 2 items
+2027-01-01 05:43:02,849 INFO Bangkok Post – Sports              3 items
+2027-01-01 05:43:03,003 INFO The Straits Times – Sport         38 items
+2027-01-01 05:43:06,040 INFO Candidate stories after clustering: 1876
+2027-01-01 05:43:10,535 INFO Trending skipped (not our audience): Bengals claw back to beat Ravens in overtime, clinch AFC North title
+2027-01-01 05:43:10,537 INFO Trending skipped (not our audience): Fantasy football Week 17 Start 'Em & Sit 'Em: Kaelon Black vaults into must-start RB1 with
+2027-01-01 05:43:10,543 INFO Trending skipped (clickbait): «Тампа-Бэй» крупно проиграла в первом матче после скандального отстранения Кучерова
+2027-01-01 05:43:10,547 INFO Trending skipped (not our audience): Falcons cut former first-round pick James Pearce Jr after reported fight left teammate inj
+2027-01-01 05:43:10,548 INFO Trending skipped (not our audience): Packers’ Zaire Franklin avoids suspension, fined $18K for leg pull that injured Bears’ Mon
+2027-01-01 05:43:11,470 INFO Trending skipped (clickbait): «Тампа-Бэй» крупно проиграла в первом матче после скандального отстранения Кучерова
+2027-01-01 05:43:13,686 INFO Gemini models available: 32 · fallback chain: gemini-3.8-flash > gemini-3.7-flash > gemini-omni-flash-preview > gemini-flash-latest
+2027-01-01 05:43:13,805 WARNING First Gemini error in full: 402 RESOURCE_EXHAUSTED. {'error': {'code': 402, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. ', 'status': 'RESOURCE_EXHAUSTED'}}
+2027-01-01 05:43:13,805 WARNING Gemini gemini-3.8-flash failed [rate]: 402 RESOURCE_EXHAUSTED. {'error': {'code': 402, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Add
+2027-01-01 05:43:13,805 ERROR Gemini prepaid credit used up — no AI writing until it is topped up (AI Studio > your project > billing). The next run will try again.
+2027-01-01 05:43:13,806 WARNING Talking Points headlines: AI unavailable (Gemini prepaid credit used up (AI Studio billing)); plain labels are used
+2027-01-01 05:43:13,806 INFO Talking Points: 0 new own headlines
+2027-01-01 05:43:15,041 INFO Talking points sent to Telegram (5 stories)
+2027-01-01 05:43:15,041 INFO   1. [en 15 outlets, heat 34.5] Swiatek: No extra pressure on Australian Open career Grand Slam bid
+2027-01-01 05:43:15,041 INFO   2. [en 11 outlets, heat 26.9] Teenager JJ Gabriel joins Real Madrid after Manchester United exit​
+2027-01-01 05:43:15,041 INFO   3. [en 12 outlets, heat 25.6] Super RIZIN 6 Results: Shinya Aoki wins retirement fight and more
+2027-01-01 05:43:15,041 INFO   4. [zh 7 outlets, heat 18.0] 中国男足公布2027年第一期集训名单
+2027-01-01 05:43:15,041 INFO   5. [ru 7 outlets, heat 15.7] Медведев поздравил россиян с Новым годом и заявил о приближении победы над врагами России
+2027-01-01 05:43:15,041 INFO   C1. [en 8 outlets, heat 18.2] Super RIZIN 6 Results: Shinya Aoki wins retirement fight and more
+2027-01-01 05:43:15,041 INFO   C2. [en 6 outlets, heat 15.5] Islam Makhachev’s RAF Debut Confirmed as Arman Tsarukyan Pulls Out
+2027-01-01 05:43:15,041 INFO   C3. [en 6 outlets, heat 15.1] Josh Hokit makes his RAF debut against Corey Anderson at RAF 18
+2027-01-01 05:43:15,041 INFO   C4. [en 4 outlets, heat 11.1] A.J. McKee Among Hundreds of MVP MMA Fighters Released
+2027-01-01 05:43:15,041 INFO   C5. [ru 4 outlets, heat 10.8] Meta MMA поздравляет всех поклонников единоборств с наступившим Новым годом!
+2027-01-01 05:43:15,048 INFO Gemini today (2026-12-31, Pacific): gemini-3.8-flash 0 ok / 1 failed
