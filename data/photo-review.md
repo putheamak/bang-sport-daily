@@ -1,4 +1,4 @@
-# Photo review — 2027-01-02
+# Photo review — 2027-01-03
 
 Drafts and stories published in the last 3 days. **🔴 wrong: 0 · 🟠 to look at: 3**
 
@@ -50,51 +50,6 @@ How to use (about a minute): look at each picture next to its caption. 🔴 phot
 <img src="../docs/photos/c/5e868369a422704a-640.jpg" width="240" align="left" hspace="10">
 
 **2. ⚪ not checked**<br>Caption: **Women's pétanque triples at the 2019 SEA Games. Pétanque stays on the programme for 2027**<br>2019 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:THA_vs_LAO_-_Petanque_W3s_2019_Southeast_Asian_Games.jpg)
-<br clear="left">
-
----
-
-## ✅ live · Two Curling Teams, the Filipinas and a 5.91m Record: The Philippines' Year of Firsts and What 2027 Brings
-`2026-12-30-news-f28ef1` · 2026-12-30
-
-<img src="../docs/photos/c/96f124fa6eeca77a-640.jpg" width="240" align="left" hspace="10">
-
-**1. ⚪ not checked** · cover<br>Caption: **EJ Obiena, who set an Asian Games record of 5.91 metres in Nagoya, at the 2026 Athletissima in Lausanne**<br>2026 · CC BY-SA 4.0 · [source](https://commons.wikimedia.org/wiki/File:EJ_Obiena_at_the_2026_Wanda_Diamond_League_Athletissima_athletics_competition.jpg)
-<br clear="left">
-
-<img src="../docs/photos/c/c26ba759af66c9d7.jpg" width="240" align="left" hspace="10">
-
-**2. ⚪ not checked**<br>Caption: **Carlos Yulo, who won floor and vault gold at the 2026 Asian Games**<br>2024 · Public domain · [source](https://commons.wikimedia.org/wiki/File:Carlos_Yulo-20240813-FilOlympians-ph8-1_(cropped).jpg)
-<br clear="left">
-
-<img src="../docs/photos/c/00ee4aa4d87e33bb-640.jpg" width="240" align="left" hspace="10">
-
-**3. ⚪ not checked**<br>Caption: **Angela Beard, who scored the first goal against Uzbekistan in March**<br>2015 · CC BY 2.0 · [source](https://commons.wikimedia.org/wiki/File:Angela_Beard_playing_for_Brisbane_Roar_FC_vs_Melbourne_City_FC_(cropped).jpg)
-<br clear="left">
-
-<img src="../docs/photos/c/13df9c3f5d496d2a-640.jpg" width="240" align="left" hspace="10">
-
-**4. ⚪ not checked**<br>Caption: **Jaclyn Sawicki, who headed the Filipinas' second goal against Uzbekistan**<br>2025 · CC BY 4.0 · [source](https://commons.wikimedia.org/wiki/File:Jaclyn_Sawicki_in_2025.jpg)
-<br clear="left">
-
----
-
-## ✅ live · Out of the AFF Cup, Champions of the FIFA ASEAN Cup: Indonesia's First Year Under Herdman in 12 Matches
-`2026-12-30-news-98bdf9` · 2026-12-30
-
-<img src="../docs/photos/c/bcc81a02b9486d75-640.jpg" width="240" align="left" hspace="10">
-
-**1. ⚪ not checked** · cover<br>Caption: **Ivar Jenner, the only Indonesia player to appear in all 12 matches of 2026**<br>2025 · Public domain · [source](https://commons.wikimedia.org/wiki/File:Ivar_Jenner_(Indonesia-China_5_June_2025).jpg)
-<br clear="left">
-
-<img src="../docs/photos/c/d4a568cd4c136ca5.jpg" width="240" align="left" hspace="10">
-
-**2. ⚪ not checked**<br>Caption: **John Herdman, Indonesia's head coach since January 2026**<br>2022 · CC BY 4.0 · [source](https://commons.wikimedia.org/wiki/File:John_Herdman_WC2022.jpg)
-<br clear="left">
-
-<img src="../docs/photos/c/b54799bd78db1ec7-640.jpg" width="240" align="left" hspace="10">
-
-**3. ⚪ not checked**<br>Caption: **Indonesia's national team, June 2025**<br>2025 · Public domain · [source](https://commons.wikimedia.org/wiki/File:Group_photo_of_Indonesia_national_football_team.jpg)
 <br clear="left">
 
 ---
