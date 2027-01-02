@@ -1,4 +1,4 @@
-# Talking points (2027-01-02T08:31:26+00:00 UTC)
+# Talking points (2027-01-02T09:43:09+00:00 UTC)
 
 Stories many outlets are covering right now. Write any of them with the **Write trending stories** workflow (numbers refer to the list last sent to Telegram).
 
